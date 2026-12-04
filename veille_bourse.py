@@ -2426,13 +2426,34 @@ def main() -> int:
         print(texte)
         log.info("Rapport écrit dans %s (sujet : %s)", args.sortie, sujet)
         return 0
-    if nb_alertes or config.envoyer_sans_alerte:
+    # Plusieurs analyses par jour : e-mail seulement pour les titres NOUVELLEMENT en alerte (pas déjà
+    # signalés dans les dernières 24 h) ; le récapitulatif sans alerte, lui, part au plus une fois par jour.
+    etat_chemin = (base or config.dossier / "data") / "alertes_envoyees.json"
+    try:
+        etat = json.loads(etat_chemin.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        etat = {}
+    maintenant = datetime.now()
+    recent = lambda cle: cle in etat and maintenant - datetime.fromisoformat(etat[cle]) < timedelta(hours=24)  # noqa: E731
+    nouvelles = [r for r in resultats if r.en_alerte and not recent(r.titre.identifiant)]
+    if nouvelles:
+        noms = ", ".join(r.titre.nom for r in nouvelles)[:120]
+        sujet = (f"📉 {len(nouvelles)} nouvelle(s) alerte(s) plus bas — {noms}"
+                 + (f" ({nb_alertes} titres en alerte au total)" if nb_alertes > len(nouvelles) else ""))
+    envoyer = bool(nouvelles) or (config.envoyer_sans_alerte and not recent("_recap"))
+    if envoyer:
         try:
             envoyer_email(config.destinataire, sujet, html, texte)
+            for r in nouvelles:
+                etat[r.titre.identifiant] = maintenant.isoformat(timespec="minutes")
+            etat["_recap"] = maintenant.isoformat(timespec="minutes")
+            etat = {k: v for k, v in etat.items() if maintenant - datetime.fromisoformat(v) < timedelta(days=7)}
+            etat_chemin.parent.mkdir(parents=True, exist_ok=True)
+            etat_chemin.write_text(json.dumps(etat, indent=1, sort_keys=True), encoding="utf-8")
         except Exception as e:  # noqa: BLE001 — l'appli doit être publiée même si l'e-mail échoue
             log.error("Échec de l'envoi de l'e-mail : %s", e)
     else:
-        log.info("Aucune alerte, aucun e-mail envoyé (envoyer_recap_sans_alerte: false).")
+        log.info("Pas de nouvelle alerte depuis le dernier e-mail : aucun e-mail envoyé.")
     return 0 if resultats else 1
 
 
