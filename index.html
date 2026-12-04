@@ -105,6 +105,10 @@ svg text{fill:var(--sub);font-size:10px}
 .arg b{font-size:13px}.arg ul.l{font-size:13px;margin-top:4px}
 .carnet{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:6px}
 .c-val{font-size:17px;font-weight:700;font-variant-numeric:tabular-nums}
+.resume-carnet{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0 4px;font-variant-numeric:tabular-nums}
+.resume-carnet .sub{white-space:normal;font-size:11px}
+.q-barre{display:inline-block;width:34px;height:6px;border-radius:3px;background:var(--line);vertical-align:middle;margin-right:4px;overflow:hidden}
+.q-barre span{display:block;height:100%;background:var(--acc)}
 .ok{color:var(--green)}
 ul.actus{list-style:none;margin:0;padding:0}
 li.actu{padding:9px 0;border-bottom:1px solid var(--line)}li.actu:last-child{border-bottom:0}
@@ -493,24 +497,36 @@ function carteDecision(t) {
 }
 
 /* ---------- Carnet d'ordres (Maroc) ---------- */
+const NQ = new Intl.NumberFormat("fr-FR", {notation: "compact", maximumFractionDigits: 1});
 function carteCarnet(t) {
   if (t.marche !== "MA") return "";
   const c = t.carnet;
-  if (!c) return `<div class="carte"><h2>Carnet d'ordres ${aide("Carnet d'ordres (Maroc)")}<div class="sub" style="white-space:normal">Pas encore de relevé : ils sont faits pendant la séance (heure par heure) et apparaissent ici le soir.</div></div>`;
+  if (!c) return `<div class="carte"><h2>Carnet d'ordres ${aide("Carnet d'ordres (Maroc)")}<div class="sub" style="white-space:normal">Pas encore de données : elles apparaissent après la prochaine analyse du soir.</div></div>`;
   const r = c.dernier_releve;
-  const heure = r.horodatage_utc ? new Date(r.horodatage_utc.replace(" ", "T") + ":00Z").toLocaleString("fr-FR", {day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit"}) : "—";
-  const jours = c.jours.slice().reverse().map(j => `<tr><td>${dateFr(j.jour)}</td><td>${num(j.achat_moyen, N2)}</td><td>${num(j.vente_moyenne, N2)}</td><td>${j.ecart_moyen_pct == null ? "—" : N2.format(j.ecart_moyen_pct) + " %"}</td><td>${j.releves}</td></tr>`).join("");
-  return `<div class="carte"><h2>Carnet d'ordres ${aide("Carnet d'ordres (Maroc)")}
-    <div class="carnet">
+  const heure = r && r.horodatage_utc ? new Date(r.horodatage_utc.replace(" ", "T") + ":00Z").toLocaleString("fr-FR", {day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit"}) : null;
+  const direct = r ? `<div class="carnet">
       <div><div class="sub">Meilleur acheteur</div><div class="c-val ok">${prix(r.meilleur_achat, t)}</div></div>
       <div><div class="sub">Meilleur vendeur</div><div class="c-val ko">${prix(r.meilleure_vente, t)}</div></div>
       <div><div class="sub">Écart</div><div class="c-val">${r.ecart_pct == null ? "—" : N2.format(r.ecart_pct) + " %"}</div></div>
+    </div><div class="sub">Dernier relevé réel : ${heure}</div>`
+    : `<div class="sub" style="white-space:normal">Pas encore de relevé réel pendant la séance : les lignes ≈ ci-dessous sont des estimations.</div>`;
+  const qmax = Math.max(...c.jours.map(j => j.quantite || 0), 1);
+  const lignes = c.jours.slice().reverse().map(j => `<tr>
+      <td>${dateFr(j.jour).slice(0, 5)} ${j.source === "relevés" ? '<span class="ok" title="relevés réels">✓</span>' : '<span class="sub" title="estimation">≈</span>'}</td>
+      <td>${num(j.achat_moyen, N2)}</td><td>${num(j.vente_moyenne, N2)}</td>
+      <td>${j.ecart_moyen_pct == null ? "—" : N2.format(j.ecart_moyen_pct) + " %"}</td>
+      <td><div class="q-barre"><span style="width:${((j.quantite || 0) / qmax * 100).toFixed(0)}%"></span></div>${j.quantite == null ? "—" : NQ.format(j.quantite)}</td></tr>`).join("");
+  return `<div class="carte"><h2>Carnet d'ordres ${aide("Carnet d'ordres (Maroc)")}
+    ${direct}
+    <div class="resume-carnet">
+      <div><div class="sub">Quantité moy./jour (20 j)</div><b>${c.quantite_moyenne_20j == null ? "—" : NQ.format(c.quantite_moyenne_20j)}</b></div>
+      <div><div class="sub">Quantité totale (20 j)</div><b>${c.quantite_totale_20j == null ? "—" : NQ.format(c.quantite_totale_20j)}</b></div>
+      <div><div class="sub">Écart moyen (20 j)</div><b>${c.ecart_moyen_20j == null ? "—" : N2.format(c.ecart_moyen_20j) + " %"}</b></div>
     </div>
-    <div class="sub">Dernier relevé : ${heure}</div>
-    <table style="margin-top:8px"><tr><th>Jour</th><th>Achat moyen</th><th>Vente moyenne</th><th>Écart moyen</th><th>Relevés</th></tr>${jours}</table>
+    <table class="t-dec" style="margin-top:6px"><tr><th>Jour</th><th>Achat moy.</th><th>Vente moy.</th><th>Écart</th><th>Quantité</th></tr>${lignes}</table>
+    <div class="note" style="text-align:left">✓ moyenne des relevés réels de la séance · ≈ estimation à partir des plus hauts / plus bas (méthode Corwin-Schultz). Quantité = titres échangés dans la journée (réel).</div>
   </div>`;
 }
-
 
 /* ---------- Actualités ---------- */
 const ICONES_THEMES = {"Résultats": "💰", "Dette & notation": "🏦", "Crédit bancaire": "💳", "Dividende & capital": "💵",
