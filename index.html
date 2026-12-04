@@ -97,6 +97,23 @@ svg text{fill:var(--sub);font-size:10px}
 .legende i.pointille{background:none;border-top:2px dashed var(--red);height:0}
 .mini{margin-left:auto;border:1px solid var(--line);background:none;border-radius:8px;padding:4px 8px;font-size:12px;color:var(--acc)}
 #svg-graph{cursor:crosshair;-webkit-user-select:none;user-select:none}
+.barre{display:inline-block;width:46px;height:6px;border-radius:3px;background:var(--line);vertical-align:middle;margin-right:5px;overflow:hidden}
+.barre span{display:block;height:100%}
+.b-g{background:var(--green)}.b-y{background:var(--yel)}.b-r{background:var(--red)}
+.arg{margin-top:10px;border-radius:10px;padding:8px 10px}
+.arg.pour{background:var(--green-bg)}.arg.contre{background:var(--red-bg)}
+.arg b{font-size:13px}.arg ul.l{font-size:13px;margin-top:4px}
+.carnet{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:6px}
+.c-val{font-size:17px;font-weight:700;font-variant-numeric:tabular-nums}
+.ok{color:var(--green)}
+ul.actus{list-style:none;margin:0;padding:0}
+li.actu{padding:9px 0;border-bottom:1px solid var(--line)}li.actu:last-child{border-bottom:0}
+.a-tete{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--sub);margin-bottom:3px}
+li.actu a{color:var(--txt);text-decoration:none;font-size:14px;line-height:1.35;font-weight:500}
+.a-themes{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:12px;color:var(--sub);margin-top:4px}
+.pill-mini{margin-left:auto;font-size:11px;padding:1px 7px;border-radius:10px;background:var(--yel-bg);color:var(--yel)}
+.t-dec{font-size:12px}.t-dec td,.t-dec th{white-space:nowrap;padding:7px 3px}
+.sub.dec{margin-top:2px;color:var(--txt)}
 .note{font-size:12px;color:var(--sub);text-align:center;margin:16px 8px}
 .bandeau{background:var(--yel-bg);color:var(--yel);border-radius:10px;padding:8px 12px;font-size:13px;margin-bottom:10px}
 dl{margin:0}dt{font-weight:600;margin-top:14px}dt:first-child{margin-top:0}dd{margin:4px 0 0;color:var(--sub);font-size:14px;line-height:1.5}
@@ -136,6 +153,11 @@ const sauver = () => { try { localStorage.setItem("vb-filtres", JSON.stringify(e
 function classeVerdict(v) {
   return v.startsWith("🟢") ? "v-g" : v.startsWith("🟡") ? "v-y" : v.startsWith("🔴") ? "v-r" : "v-n";
 }
+function actuNeg(t) {
+  const lim = new Date(Date.now() - 14 * 864e5).toISOString().slice(0, 10);
+  return (t.actualites || []).some(a => a.impact === "fort" && a.ton < 0 && a.date >= lim);
+}
+function p3(t) { return t.proba && t.proba.horizons ? t.proba.horizons["3 mois"] : null; }
 function glossaire(titre) {
   const g = DATA && DATA.glossaire.find(x => x.titre === titre);
   return g ? g.texte : "";
@@ -171,6 +193,7 @@ function filtrer(liste) {
     ecart3: (a, b) => a.periodes["3 mois"].ecart_pct - b.periodes["3 mois"].ecart_pct,
     baisse: (a, b) => a.ind.baisse_depuis_haut_pct - b.ind.baisse_depuis_haut_pct,
     rsi: (a, b) => (a.ind.rsi ?? 999) - (b.ind.rsi ?? 999),
+    proba: (a, b) => (p3(b)?.proba_hausse ?? -1) - (p3(a)?.proba_hausse ?? -1),
     nom: (a, b) => a.nom.localeCompare(b.nom, "fr"),
   };
   return out.sort(tris[etat.tri] || tris.score);
@@ -181,7 +204,8 @@ function ligne(t) {
   const sous = t.type === "etf" ? "ETF · " + (MARCHES[t.marche] || t.marche) : esc(t.secteur) + " · " + (MARCHES[t.marche] || t.marche);
   return `<button class="row" data-id="${esc(t.id)}">
     <div class="l"><div class="nom">${t.prioritaire ? "‼️ " : ""}${esc(t.nom)}</div>
-      <div class="sub">${sous} · ${pct(t.periodes["1 an"].ecart_pct)} vs bas 1 an</div></div>
+      <div class="sub">${sous} · ${pct(t.periodes["1 an"].ecart_pct)} vs bas 1 an</div>
+      ${t.decision ? `<div class="sub dec">${actuNeg(t) ? "📰⚠️ " : ""}${{g: "🟢", y: "🟡", r: "🔴", n: "⚪"}[t.decision.niveau] || "⚪"} ${esc(t.decision.verdict)}${p3(t) ? ` · 3 mois ↑ <b class="${p3(t).proba_hausse >= .6 ? "ok" : p3(t).proba_hausse < .5 ? "ko" : ""}">${N0.format(p3(t).proba_hausse * 100)} %</b>` : ""}</div>` : ""}</div>
     <div class="r"><div class="prix">${prix(t.cours, t)}</div><div class="dots">${dots}</div></div>
     <div class="score ${classeVerdict(t.verdict)}">${num(t.score)}</div></button>`;
 }
@@ -202,7 +226,7 @@ function vueListe(seulementAlertes) {
       <div class="selects">
         <select id="secteur"><option value="">Tous les secteurs</option>${secteurs.map(s => `<option ${s === etat.secteur ? "selected" : ""}>${esc(s)}</option>`).join("")}</select>
         <select id="tri">
-          ${[["score", "Tri : score"], ["ecart", "Tri : proche bas 1 an"], ["ecart3", "Tri : proche bas 3 mois"], ["baisse", "Tri : plus forte baisse"], ["rsi", "Tri : RSI le plus bas"], ["nom", "Tri : nom"]]
+          ${[["score", "Tri : score"], ["proba", "Tri : probabilité 3 mois"], ["ecart", "Tri : proche bas 1 an"], ["ecart3", "Tri : proche bas 3 mois"], ["baisse", "Tri : plus forte baisse"], ["rsi", "Tri : RSI le plus bas"], ["nom", "Tri : nom"]]
             .map(([k, l]) => `<option value="${k}" ${etat.tri === k ? "selected" : ""}>${l}</option>`).join("")}
         </select>
       </div>
@@ -377,7 +401,8 @@ function vueDetail(id) {
       ${ind("Rendement du dividende", pct(f.rendement_pct, false))}
       ${ind("Dette / fonds propres", num(f.dette_fp, N2))}
       ${ind("Croissance CA / bénéfices", pct(f.croissance_ca_pct) + " / " + pct(f.croissance_bpa_pct))}
-      ${ind("Marge nette", pct(f.marge_nette_pct, false))}</div>`
+      ${ind("Marge nette", pct(f.marge_nette_pct, false))}
+      ${f.objectif ? ind("Objectif des analystes", prix(f.objectif, t) + " (" + pct(f.potentiel_pct) + ")" + (f.recommandation ? " · " + esc(f.recommandation) : "")) : ""}</div>`
     : `<div class="carte"><h2>Fondamentaux</h2><div class="sub" style="white-space:normal">${t.type === "etf" ? "Non applicable à un ETF : le score repose sur les indicateurs de prix." : "Non disponibles pour ce titre : le score repose sur les indicateurs de prix."}</div></div>`;
 
   $("#vue").innerHTML = `
@@ -393,6 +418,9 @@ function vueDetail(id) {
       </div>
       ${t.drapeaux.length ? `<div class="alarme">⚠️ <b>Signaux d'alarme :</b> ${t.drapeaux.map(esc).join(" ; ")}</div>` : ""}
     </div>
+    ${carteDecision(t)}
+    ${carteActualites(t)}
+    ${carteCarnet(t)}
     <div class="carte">
       <div class="plages">${["3M", "6M", "1A", "2A"].map(p => `<button data-plage="${p}" class="${p === plage ? "on" : ""}">${p}</button>`).join("")}</div>
       <div id="graph">${graphique(t, plage)}</div>
@@ -427,6 +455,79 @@ function vueDetail(id) {
   }));
   document.querySelectorAll(".ind .h").forEach(b => b.addEventListener("click", () => b.parentElement.classList.toggle("ouvert")));
   document.querySelectorAll("[data-aide]").forEach(b => b.addEventListener("click", () => b.parentElement.nextElementSibling.classList.toggle("ouvert")));
+  document.querySelectorAll("[data-aide-direct]").forEach(b => b.addEventListener("click", () => b.nextElementSibling.classList.toggle("ouvert")));
+}
+
+
+/* ---------- Aide à la décision ---------- */
+function carteDecision(t) {
+  const d = t.decision, pr = t.proba;
+  if (!d) return "";
+  const cls = {g: "v-g", y: "v-y", r: "v-r", n: "v-n"}[d.niveau] || "v-n";
+  const icone = {g: "🟢", y: "🟡", r: "🔴", n: "⚪"}[d.niveau] || "⚪";
+  let tableau = "";
+  if (pr && pr.horizons) {
+    const lignes = ["1 mois", "3 mois", "6 mois"].map(h => {
+      const v = pr.horizons[h];
+      if (!v) return `<tr><td>${h}</td><td colspan="4">—</td></tr>`;
+      const ph = v.proba_hausse * 100, pn = v.proba_hausse_normale * 100;
+      return `<tr><td>${h}</td>
+        <td><div class="barre"><span style="width:${ph.toFixed(0)}%" class="${ph >= 60 ? "b-g" : ph < 50 ? "b-r" : "b-y"}"></span></div><b>${N0.format(ph)} %</b> <span class="sub">(${N0.format(pn)} %)</span></td>
+        <td class="${v.gain_median_pct >= 0 ? "ok" : "ko"}">${pct(v.gain_median_pct)}</td>
+        <td class="ko">${pct(v.defavorable_pct)}</td>
+        <td>${v.episodes}</td></tr>`;
+    }).join("");
+    const v3 = pr.horizons["3 mois"];
+    tableau = `<div class="sub" style="white-space:normal;margin:8px 0 4px">Situation actuelle : ${esc(pr.situation)}.<br>Comparée aux jours semblables des ${N1.format(pr.annees)} dernières années (${esc(pr.criteres)}).</div>
+      <table class="t-dec"><tr><th>Horizon</th><th>Hausse <span class="sub">(normal)</span></th><th>Médian</th><th>10 % pires</th><th>Épis.</th></tr>${lignes}</table>
+      ${v3 && v3.proba_baisse_5_avant != null ? `<div class="note" style="text-align:left;margin:6px 0 0">Acheter maintenant ou attendre ? Dans ${N0.format(v3.proba_baisse_5_avant * 100)} % des cas, le cours est encore descendu d'au moins 5 % dans les 3 mois (baisse médiane avant reprise : ${pct(v3.baisse_mediane_avant_pct)}).</div>` : ""}`;
+  }
+  const liste = (titre, items, c) => items.length ? `<div class="arg ${c}"><b>${titre}</b><ul class="l">${items.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>` : "";
+  return `<div class="carte"><h2>Aide à la décision ${aide("Aide à la décision")}
+    <div class="ligne" style="margin-top:0"><span class="pill ${cls}">${icone} ${esc(d.verdict)}</span><span class="pill v-n">Confiance ${esc(d.confiance)}</span></div>
+    ${tableau}
+    ${pr ? `<div style="margin-top:6px"><button class="mini" data-aide-direct>Comment sont calculées ces probabilités ?</button><div class="aide">${glossaire("Probabilités historiques (1, 3, 6 mois)")}</div></div>` : ""}
+    ${liste("Arguments pour", d.pour, "pour")}${liste("Arguments contre", d.contre, "contre")}
+    <div class="note" style="text-align:left">Statistiques sur le passé du titre : utiles pour peser une décision, sans garantie pour l'avenir.</div>
+  </div>`;
+}
+
+/* ---------- Carnet d'ordres (Maroc) ---------- */
+function carteCarnet(t) {
+  if (t.marche !== "MA") return "";
+  const c = t.carnet;
+  if (!c) return `<div class="carte"><h2>Carnet d'ordres ${aide("Carnet d'ordres (Maroc)")}<div class="sub" style="white-space:normal">Pas encore de relevé : ils sont faits pendant la séance (heure par heure) et apparaissent ici le soir.</div></div>`;
+  const r = c.dernier_releve;
+  const heure = r.horodatage_utc ? new Date(r.horodatage_utc.replace(" ", "T") + ":00Z").toLocaleString("fr-FR", {day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit"}) : "—";
+  const jours = c.jours.slice().reverse().map(j => `<tr><td>${dateFr(j.jour)}</td><td>${num(j.achat_moyen, N2)}</td><td>${num(j.vente_moyenne, N2)}</td><td>${j.ecart_moyen_pct == null ? "—" : N2.format(j.ecart_moyen_pct) + " %"}</td><td>${j.releves}</td></tr>`).join("");
+  return `<div class="carte"><h2>Carnet d'ordres ${aide("Carnet d'ordres (Maroc)")}
+    <div class="carnet">
+      <div><div class="sub">Meilleur acheteur</div><div class="c-val ok">${prix(r.meilleur_achat, t)}</div></div>
+      <div><div class="sub">Meilleur vendeur</div><div class="c-val ko">${prix(r.meilleure_vente, t)}</div></div>
+      <div><div class="sub">Écart</div><div class="c-val">${r.ecart_pct == null ? "—" : N2.format(r.ecart_pct) + " %"}</div></div>
+    </div>
+    <div class="sub">Dernier relevé : ${heure}</div>
+    <table style="margin-top:8px"><tr><th>Jour</th><th>Achat moyen</th><th>Vente moyenne</th><th>Écart moyen</th><th>Relevés</th></tr>${jours}</table>
+  </div>`;
+}
+
+
+/* ---------- Actualités ---------- */
+const ICONES_THEMES = {"Résultats": "💰", "Dette & notation": "🏦", "Crédit bancaire": "💳", "Dividende & capital": "💵",
+  "Opérations": "🤝", "Activité & contrats": "📝", "Analystes": "🎯", "Juridique & régulation": "⚖️", "Direction": "👔", "Risques": "⚠️"};
+function carteActualites(t) {
+  if (t.type === "etf") return "";
+  const a = t.actualites || [];
+  if (!a.length) return `<div class="carte"><h2>Actualités ${aide("Actualités")}<div class="sub" style="white-space:normal">Aucun article de source reconnue sur les 60 derniers jours.</div></div>`;
+  const items = a.map(x => `<li class="actu">
+      <div class="a-tete">${x.ton > 0 ? "🟢" : x.ton < 0 ? "🔴" : "⚪"} <span>${dateFr(x.date)} · ${esc(x.source)} ✓</span>${x.impact === "fort" ? '<span class="pill-mini">impact fort</span>' : ""}</div>
+      <a href="${esc(x.lien)}" target="_blank" rel="noopener">${esc(x.titre)}</a>
+      ${x.themes.length ? `<div class="a-themes">${x.themes.map(th => `<span>${ICONES_THEMES[th] || "•"} ${esc(th)}</span>`).join("")}</div>` : ""}
+    </li>`).join("");
+  const neg = a.filter(x => x.impact === "fort" && x.ton < 0).length, pos = a.filter(x => x.impact === "fort" && x.ton > 0).length;
+  return `<div class="carte"><h2>Actualités ${aide("Actualités")}
+    <div class="sub" style="margin-bottom:6px">${a.length} article(s) sur 60 jours · impact fort : ${pos} 🟢 / ${neg} 🔴</div>
+    <ul class="actus">${items}</ul></div>`;
 }
 
 /* ---------- Guide ---------- */
