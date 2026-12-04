@@ -272,6 +272,7 @@ CB_HEADERS = {
     "Referer": CB_SITE + "/fr/live-market/marche-actions-listing",
 }
 _CB_IDS: dict[str, int] | None = None
+_CB_HS: str = ""  # renseigné si le site est injoignable pendant cette exécution
 
 
 _CB_VERIFY: bool | str = True
@@ -440,6 +441,87 @@ TV_COLONNES = ["close", "Low.3M", "High.3M", "Low.6M", "High.6M", "price_52_week
                "average_volume_10d_calc", "Perf.3M"]
 
 
+TV_WS = "wss://data.tradingview.com/socket.io/websocket"
+
+
+def _tv_trame(methode: str, params: list[Any]) -> str:
+    msg = json.dumps({"m": methode, "p": params}, separators=(",", ":"))
+    return f"~m~{len(msg)}~m~{msg}"
+
+
+def _tv_decouper(brut: str) -> list[str]:
+    """Découpe le flux « ~m~longueur~m~contenu » en messages."""
+    messages, i = [], 0
+    while i < len(brut):
+        if not brut.startswith("~m~", i):
+            break
+        j = brut.index("~m~", i + 3)
+        n = int(brut[i + 3:j])
+        messages.append(brut[j + 3:j + 3 + n])
+        i = j + 3 + n
+    return messages
+
+
+def charger_tradingview_historique(code: str, seances: int = 560) -> pd.DataFrame:
+    """Historique journalier (OHLCV) d'une action de la Bourse de Casablanca via TradingView."""
+    import random
+    import string
+    import time
+
+    import websocket  # paquet websocket-client
+
+    symbole = f"CSEMA:{code.upper()}"
+    suffixe = "".join(random.choices(string.ascii_lowercase, k=12))
+    session = "cs_" + suffixe
+    ws = websocket.create_connection(TV_WS, timeout=20, origin="https://www.tradingview.com",
+                                     header=[f"User-Agent: {CB_HEADERS['User-Agent']}"])
+    barres: dict[int, list[float]] = {}
+    try:
+        for methode, params in [
+            ("set_auth_token", ["unauthorized_user_token"]),
+            ("chart_create_session", [session, ""]),
+            ("resolve_symbol", [session, "sds_sym_1",
+                                "=" + json.dumps({"symbol": symbole, "adjustment": "splits",
+                                                  "session": "regular"}, separators=(",", ":"))]),
+            ("create_series", [session, "sds_1", "s1", "sds_sym_1", "1D", seances, ""]),
+        ]:
+            ws.send(_tv_trame(methode, params))
+        fin = time.time() + 25
+        termine = False
+        while not termine and time.time() < fin:
+            brut = ws.recv()
+            for m in _tv_decouper(brut):
+                if m.startswith("~h~"):  # battement de cœur : on le renvoie
+                    ws.send(f"~m~{len(m)}~m~{m}")
+                    continue
+                try:
+                    obj = json.loads(m)
+                except ValueError:
+                    continue
+                if not isinstance(obj, dict):
+                    continue
+                if obj.get("m") in ("timescale_update", "du"):
+                    serie = (obj.get("p") or [None, {}])[1].get("sds_1", {}).get("s", [])
+                    for b in serie:
+                        v = b.get("v") or []
+                        if len(v) >= 5:
+                            barres[int(v[0])] = v
+                elif obj.get("m") in ("series_completed",):
+                    termine = True
+                elif obj.get("m") in ("symbol_error", "series_error", "critical_error", "protocol_error"):
+                    raise DonneesIndisponibles(f"TradingView : {obj.get('m')} pour {symbole}")
+    finally:
+        try:
+            ws.close()
+        except Exception:  # noqa: BLE001
+            pass
+    if not barres:
+        raise DonneesIndisponibles(f"TradingView : aucun historique pour {symbole}")
+    lignes = [{"Date": pd.Timestamp(ts, unit="s").strftime("%Y-%m-%d"), "Close": v[4], "Low": v[3],
+               "High": v[2], "Volume": v[5] if len(v) > 5 else None} for ts, v in sorted(barres.items())]
+    return normaliser(_mapper_colonnes(pd.DataFrame(lignes)))
+
+
 def tradingview_instantanes(codes: list[str]) -> dict[str, dict[str, Any]]:
     """Code valeur -> indicateurs du jour (cours, plus bas 3M/6M/52 semaines, RSI, MM, Bollinger…)."""
     corps = {"symbols": {"tickers": [f"CSEMA:{c.upper()}" for c in codes], "query": {"types": []}},
@@ -467,12 +549,23 @@ def charger_medias24(isin: str) -> pd.DataFrame:
 
 def charger_casablanca(t: "Titre") -> pd.DataFrame:
     """Site officiel de la Bourse de Casablanca, puis Medias24 en secours."""
+    global _CB_HS
     raisons = []
     if t.code:
+        if _CB_HS:
+            raisons.append(f"casablanca-bourse.com : {_CB_HS}")
+        else:
+            try:
+                return charger_bourse_casablanca(t.code)
+            except requests.exceptions.ConnectionError as e:  # site injoignable : inutile d'insister
+                _CB_HS = f"injoignable ({type(e).__name__})"
+                raisons.append(f"casablanca-bourse.com : {_CB_HS}")
+            except Exception as e:  # noqa: BLE001
+                raisons.append(f"casablanca-bourse.com : {e}")
         try:
-            return charger_bourse_casablanca(t.code)
+            return charger_tradingview_historique(t.code)
         except Exception as e:  # noqa: BLE001
-            raisons.append(f"casablanca-bourse.com : {e}")
+            raisons.append(f"TradingView historique : {e}")
     if t.isin:
         try:
             return charger_medias24(t.isin)
