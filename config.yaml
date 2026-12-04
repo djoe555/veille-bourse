@@ -1,0 +1,245 @@
+# =====================================================================
+#  Veille des plus bas boursiers — configuration
+# =====================================================================
+
+email:
+  destinataire: bahmaad.youssef@gmail.com
+  # L'expéditeur et son mot de passe d'application sont lus dans les variables
+  # d'environnement GMAIL_USER et GMAIL_APP_PASSWORD (jamais dans ce fichier).
+
+# Adresse de l'appli une fois publiée (lien affiché dans l'e-mail).
+# Exemple : https://ton-pseudo.github.io/veille-bourse/
+app_url: "https://djoe555.github.io/veille-bourse/"
+
+alertes:
+  # Alerte quand le cours est à moins de X % au-dessus de son plus bas
+  # (0 = uniquement quand le plus bas est touché ou cassé).
+  marge_pct: 3.0
+  # true  : e-mail tous les jours, même sans alerte
+  # false : e-mail uniquement s'il y a au moins une alerte
+  envoyer_recap_sans_alerte: false
+
+# Indice de référence par marché (pour la performance relative)
+indices_reference:
+  EU: { ticker: "^STOXX50E" }  # Euro Stoxx 50
+  US: { ticker: "^GSPC" }      # S&P 500
+  MA: { source: masi }         # MASI (Bourse de Casablanca)
+
+# ---------------------------------------------------------------------
+#  Titres surveillés
+#    ticker -> Yahoo Finance (Europe, USA, ETF)   isin -> Bourse de Casablanca
+#    fichier -> CSV local (secours)
+#    type: action (par défaut) | etf      marche: MA | EU | US
+#    devise: MAD | EUR | USD | GBp (pence, Londres) | CHF | DKK | NOK
+#  Pour ajouter un titre : copier une ligne et changer les valeurs.
+#  Pour en retirer un : supprimer la ligne (ou la commenter avec #).
+# ---------------------------------------------------------------------
+titres:
+  # ================= MAROC — Bourse de Casablanca (20) =================
+  - { nom: Attijariwafa bank,            isin: MA0000012445, secteur: Banques & assurance,           marche: MA, devise: MAD }
+  - { nom: Maroc Telecom,                isin: MA0000011488, secteur: Télécoms,                      marche: MA, devise: MAD }
+  - { nom: Banque Centrale Populaire,    isin: MA0000011884, secteur: Banques & assurance,           marche: MA, devise: MAD }
+  - { nom: Bank of Africa,               isin: MA0000012437, secteur: Banques & assurance,           marche: MA, devise: MAD }
+  - { nom: CIH Bank,                     isin: MA0000011454, secteur: Banques & assurance,           marche: MA, devise: MAD }
+  - { nom: Wafa Assurance,               isin: MA0000010928, secteur: Banques & assurance,           marche: MA, devise: MAD }
+  - { nom: LafargeHolcim Maroc,          isin: MA0000012320, secteur: Matériaux & mines,             marche: MA, devise: MAD }
+  - { nom: Ciments du Maroc,             isin: MA0000010506, secteur: Matériaux & mines,             marche: MA, devise: MAD }
+  - { nom: Managem,                      isin: MA0000011058, secteur: Matériaux & mines,             marche: MA, devise: MAD }
+  - { nom: TAQA Morocco,                 isin: MA0000012205, secteur: Électricité & renouvelables,   marche: MA, devise: MAD }
+  - { nom: Afriquia Gaz,                 isin: MA0000010951, secteur: Pétrole & gaz,                 marche: MA, devise: MAD }
+  - { nom: TotalEnergies Marketing Maroc, isin: MA0000012262, secteur: Pétrole & gaz,                marche: MA, devise: MAD }
+  - { nom: Cosumar,                      isin: MA0000012247, secteur: Luxe & consommation,           marche: MA, devise: MAD }
+  - { nom: Label'Vie,                    isin: MA0000011801, secteur: Luxe & consommation,           marche: MA, devise: MAD }
+  - { nom: Marsa Maroc,                  isin: MA0000012312, secteur: "Industrie, défense & transport", marche: MA, devise: MAD }
+  - { nom: Akdital,                      isin: MA0000012585, secteur: Santé,                         marche: MA, devise: MAD }
+  - { nom: Sothema,                      isin: MA0000012502, secteur: Santé,                         marche: MA, devise: MAD }
+  - { nom: HPS,                          isin: MA0000011611, secteur: Tech & logiciels,              marche: MA, devise: MAD }
+  - { nom: TGCC,                         isin: MA0000012528, secteur: Immobilier & BTP,              marche: MA, devise: MAD }
+  - { nom: Douja Prom Addoha,            isin: MA0000011512, secteur: Immobilier & BTP,              marche: MA, devise: MAD }
+
+  # ================= EUROPE =================
+  # --- Tech & logiciels / semi-conducteurs ---
+  - { nom: ASML,                    ticker: ASML.AS,   secteur: Semi-conducteurs,            marche: EU, devise: EUR }
+  - { nom: STMicroelectronics,      ticker: STMPA.PA,  secteur: Semi-conducteurs,            marche: EU, devise: EUR }
+  - { nom: Infineon,                ticker: IFX.DE,    secteur: Semi-conducteurs,            marche: EU, devise: EUR }
+  - { nom: SAP,                     ticker: SAP.DE,    secteur: Tech & logiciels,            marche: EU, devise: EUR }
+  - { nom: Capgemini,               ticker: CAP.PA,    secteur: Tech & logiciels,            marche: EU, devise: EUR }
+  - { nom: Dassault Systèmes,       ticker: DSY.PA,    secteur: Tech & logiciels,            marche: EU, devise: EUR }
+  - { nom: Adyen,                   ticker: ADYEN.AS,  secteur: Tech & logiciels,            marche: EU, devise: EUR }
+  # --- Pétrole & gaz ---
+  - { nom: TotalEnergies,           ticker: TTE.PA,    secteur: Pétrole & gaz,               marche: EU, devise: EUR }
+  - { nom: Shell,                   ticker: SHELL.AS,  secteur: Pétrole & gaz,               marche: EU, devise: EUR }
+  - { nom: BP,                      ticker: BP.L,      secteur: Pétrole & gaz,               marche: EU, devise: GBp }
+  - { nom: Eni,                     ticker: ENI.MI,    secteur: Pétrole & gaz,               marche: EU, devise: EUR }
+  - { nom: Equinor,                 ticker: EQNR.OL,   secteur: Pétrole & gaz,               marche: EU, devise: NOK }
+  - { nom: Repsol,                  ticker: REP.MC,    secteur: Pétrole & gaz,               marche: EU, devise: EUR }
+  # --- Nucléaire ---
+  - { nom: Rolls-Royce (SMR nucléaire), ticker: RR.L,  secteur: Nucléaire & uranium,         marche: EU, devise: GBp }
+  - { nom: Fortum,                  ticker: FORTUM.HE, secteur: Nucléaire & uranium,         marche: EU, devise: EUR }
+  - { nom: Assystem,                ticker: ASY.PA,    secteur: Nucléaire & uranium,         marche: EU, devise: EUR }
+  # --- Électricité & renouvelables ---
+  - { nom: Engie,                   ticker: ENGI.PA,   secteur: Électricité & renouvelables, marche: EU, devise: EUR }
+  - { nom: Iberdrola,               ticker: IBE.MC,    secteur: Électricité & renouvelables, marche: EU, devise: EUR }
+  - { nom: Enel,                    ticker: ENEL.MI,   secteur: Électricité & renouvelables, marche: EU, devise: EUR }
+  - { nom: Siemens Energy,          ticker: ENR.DE,    secteur: Électricité & renouvelables, marche: EU, devise: EUR }
+  - { nom: Vestas,                  ticker: VWS.CO,    secteur: Électricité & renouvelables, marche: EU, devise: DKK }
+  - { nom: Ørsted,                  ticker: ORSTED.CO, secteur: Électricité & renouvelables, marche: EU, devise: DKK }
+  - { nom: Schneider Electric,      ticker: SU.PA,     secteur: Électricité & renouvelables, marche: EU, devise: EUR }
+  - { nom: Legrand,                 ticker: LR.PA,     secteur: Électricité & renouvelables, marche: EU, devise: EUR }
+  # --- Banques & assurance ---
+  - { nom: BNP Paribas,             ticker: BNP.PA,    secteur: Banques & assurance,         marche: EU, devise: EUR }
+  - { nom: Société Générale,        ticker: GLE.PA,    secteur: Banques & assurance,         marche: EU, devise: EUR }
+  - { nom: Crédit Agricole,         ticker: ACA.PA,    secteur: Banques & assurance,         marche: EU, devise: EUR }
+  - { nom: AXA,                     ticker: CS.PA,     secteur: Banques & assurance,         marche: EU, devise: EUR }
+  - { nom: Allianz,                 ticker: ALV.DE,    secteur: Banques & assurance,         marche: EU, devise: EUR }
+  - { nom: Santander,               ticker: SAN.MC,    secteur: Banques & assurance,         marche: EU, devise: EUR }
+  - { nom: ING,                     ticker: INGA.AS,   secteur: Banques & assurance,         marche: EU, devise: EUR }
+  - { nom: UniCredit,               ticker: UCG.MI,    secteur: Banques & assurance,         marche: EU, devise: EUR }
+  - { nom: Deutsche Bank,           ticker: DBK.DE,    secteur: Banques & assurance,         marche: EU, devise: EUR }
+  # --- Santé ---
+  - { nom: Sanofi,                  ticker: SAN.PA,    secteur: Santé,                       marche: EU, devise: EUR }
+  - { nom: Novo Nordisk,            ticker: NOVO-B.CO, secteur: Santé,                       marche: EU, devise: DKK }
+  - { nom: Roche,                   ticker: ROG.SW,    secteur: Santé,                       marche: EU, devise: CHF }
+  - { nom: Novartis,                ticker: NOVN.SW,   secteur: Santé,                       marche: EU, devise: CHF }
+  - { nom: AstraZeneca,             ticker: AZN.L,     secteur: Santé,                       marche: EU, devise: GBp }
+  - { nom: EssilorLuxottica,        ticker: EL.PA,     secteur: Santé,                       marche: EU, devise: EUR }
+  # --- Luxe & consommation ---
+  - { nom: LVMH,                    ticker: MC.PA,     secteur: Luxe & consommation,         marche: EU, devise: EUR }
+  - { nom: Hermès,                  ticker: RMS.PA,    secteur: Luxe & consommation,         marche: EU, devise: EUR }
+  - { nom: Kering,                  ticker: KER.PA,    secteur: Luxe & consommation,         marche: EU, devise: EUR }
+  - { nom: L'Oréal,                 ticker: OR.PA,     secteur: Luxe & consommation,         marche: EU, devise: EUR }
+  - { nom: Danone,                  ticker: BN.PA,     secteur: Luxe & consommation,         marche: EU, devise: EUR }
+  - { nom: Pernod Ricard,           ticker: RI.PA,     secteur: Luxe & consommation,         marche: EU, devise: EUR }
+  - { nom: Carrefour,               ticker: CA.PA,     secteur: Luxe & consommation,         marche: EU, devise: EUR }
+  - { nom: Nestlé,                  ticker: NESN.SW,   secteur: Luxe & consommation,         marche: EU, devise: CHF }
+  - { nom: Unilever,                ticker: ULVR.L,    secteur: Luxe & consommation,         marche: EU, devise: GBp }
+  # --- Industrie, défense & transport ---
+  - { nom: Airbus,                  ticker: AIR.PA,    secteur: "Industrie, défense & transport", marche: EU, devise: EUR }
+  - { nom: Safran,                  ticker: SAF.PA,    secteur: "Industrie, défense & transport", marche: EU, devise: EUR }
+  - { nom: Thales,                  ticker: HO.PA,     secteur: "Industrie, défense & transport", marche: EU, devise: EUR }
+  - { nom: Dassault Aviation,       ticker: AM.PA,     secteur: "Industrie, défense & transport", marche: EU, devise: EUR }
+  - { nom: Rheinmetall,             ticker: RHM.DE,    secteur: "Industrie, défense & transport", marche: EU, devise: EUR }
+  - { nom: BAE Systems,             ticker: BA.L,      secteur: "Industrie, défense & transport", marche: EU, devise: GBp }
+  - { nom: Siemens,                 ticker: SIE.DE,    secteur: "Industrie, défense & transport", marche: EU, devise: EUR }
+  - { nom: Vinci,                   ticker: DG.PA,     secteur: Immobilier & BTP,            marche: EU, devise: EUR }
+  - { nom: Saint-Gobain,            ticker: SGO.PA,    secteur: Immobilier & BTP,            marche: EU, devise: EUR }
+  # --- Automobile ---
+  - { nom: Stellantis,              ticker: STLAP.PA,  secteur: Automobile,                  marche: EU, devise: EUR }
+  - { nom: Renault,                 ticker: RNO.PA,    secteur: Automobile,                  marche: EU, devise: EUR }
+  - { nom: Mercedes-Benz,           ticker: MBG.DE,    secteur: Automobile,                  marche: EU, devise: EUR }
+  - { nom: BMW,                     ticker: BMW.DE,    secteur: Automobile,                  marche: EU, devise: EUR }
+  - { nom: Volkswagen,              ticker: VOW3.DE,   secteur: Automobile,                  marche: EU, devise: EUR }
+  - { nom: Ferrari,                 ticker: RACE.MI,   secteur: Automobile,                  marche: EU, devise: EUR }
+  # --- Télécoms ---
+  - { nom: Orange,                  ticker: ORA.PA,    secteur: Télécoms,                    marche: EU, devise: EUR }
+  - { nom: Deutsche Telekom,        ticker: DTE.DE,    secteur: Télécoms,                    marche: EU, devise: EUR }
+  # --- Matériaux & chimie ---
+  - { nom: Air Liquide,             ticker: AI.PA,     secteur: Matériaux & mines,           marche: EU, devise: EUR }
+  - { nom: ArcelorMittal,           ticker: MT.AS,     secteur: Matériaux & mines,           marche: EU, devise: EUR }
+  - { nom: BASF,                    ticker: BAS.DE,    secteur: Matériaux & mines,           marche: EU, devise: EUR }
+
+  # ================= USA =================
+  # --- Tech & logiciels ---
+  - { nom: Apple,                   ticker: AAPL,  secteur: Tech & logiciels,            marche: US, devise: USD }
+  - { nom: Microsoft,               ticker: MSFT,  secteur: Tech & logiciels,            marche: US, devise: USD }
+  - { nom: Alphabet (Google),       ticker: GOOGL, secteur: Tech & logiciels,            marche: US, devise: USD }
+  - { nom: Amazon,                  ticker: AMZN,  secteur: Tech & logiciels,            marche: US, devise: USD }
+  - { nom: Meta,                    ticker: META,  secteur: Tech & logiciels,            marche: US, devise: USD }
+  - { nom: Netflix,                 ticker: NFLX,  secteur: Tech & logiciels,            marche: US, devise: USD }
+  - { nom: Oracle,                  ticker: ORCL,  secteur: Tech & logiciels,            marche: US, devise: USD }
+  - { nom: Salesforce,              ticker: CRM,   secteur: Tech & logiciels,            marche: US, devise: USD }
+  - { nom: Adobe,                   ticker: ADBE,  secteur: Tech & logiciels,            marche: US, devise: USD }
+  - { nom: ServiceNow,              ticker: NOW,   secteur: Tech & logiciels,            marche: US, devise: USD }
+  - { nom: Palantir,                ticker: PLTR,  secteur: Tech & logiciels,            marche: US, devise: USD }
+  - { nom: IBM,                     ticker: IBM,   secteur: Tech & logiciels,            marche: US, devise: USD }
+  - { nom: Cisco,                   ticker: CSCO,  secteur: Tech & logiciels,            marche: US, devise: USD }
+  - { nom: CrowdStrike,             ticker: CRWD,  secteur: Tech & logiciels,            marche: US, devise: USD }
+  - { nom: Palo Alto Networks,      ticker: PANW,  secteur: Tech & logiciels,            marche: US, devise: USD }
+  # --- Semi-conducteurs ---
+  - { nom: Nvidia,                  ticker: NVDA,  secteur: Semi-conducteurs,            marche: US, devise: USD }
+  - { nom: Broadcom,                ticker: AVGO,  secteur: Semi-conducteurs,            marche: US, devise: USD }
+  - { nom: AMD,                     ticker: AMD,   secteur: Semi-conducteurs,            marche: US, devise: USD }
+  - { nom: TSMC (ADR),              ticker: TSM,   secteur: Semi-conducteurs,            marche: US, devise: USD }
+  - { nom: Intel,                   ticker: INTC,  secteur: Semi-conducteurs,            marche: US, devise: USD }
+  - { nom: Qualcomm,                ticker: QCOM,  secteur: Semi-conducteurs,            marche: US, devise: USD }
+  - { nom: Micron,                  ticker: MU,    secteur: Semi-conducteurs,            marche: US, devise: USD }
+  # --- Pétrole & gaz ---
+  - { nom: ExxonMobil,              ticker: XOM,   secteur: Pétrole & gaz,               marche: US, devise: USD }
+  - { nom: Chevron,                 ticker: CVX,   secteur: Pétrole & gaz,               marche: US, devise: USD }
+  - { nom: ConocoPhillips,          ticker: COP,   secteur: Pétrole & gaz,               marche: US, devise: USD }
+  - { nom: Occidental Petroleum,    ticker: OXY,   secteur: Pétrole & gaz,               marche: US, devise: USD }
+  - { nom: SLB (Schlumberger),      ticker: SLB,   secteur: Pétrole & gaz,               marche: US, devise: USD }
+  # --- Nucléaire & uranium ---
+  - { nom: Cameco,                  ticker: CCJ,   secteur: Nucléaire & uranium,         marche: US, devise: USD }
+  - { nom: Constellation Energy,    ticker: CEG,   secteur: Nucléaire & uranium,         marche: US, devise: USD }
+  - { nom: Vistra,                  ticker: VST,   secteur: Nucléaire & uranium,         marche: US, devise: USD }
+  - { nom: Talen Energy,            ticker: TLN,   secteur: Nucléaire & uranium,         marche: US, devise: USD }
+  - { nom: BWX Technologies,        ticker: BWXT,  secteur: Nucléaire & uranium,         marche: US, devise: USD }
+  - { nom: Centrus Energy,          ticker: LEU,   secteur: Nucléaire & uranium,         marche: US, devise: USD }
+  - { nom: NuScale Power,           ticker: SMR,   secteur: Nucléaire & uranium,         marche: US, devise: USD }
+  - { nom: Oklo,                    ticker: OKLO,  secteur: Nucléaire & uranium,         marche: US, devise: USD }
+  - { nom: Uranium Energy,          ticker: UEC,   secteur: Nucléaire & uranium,         marche: US, devise: USD }
+  - { nom: NexGen Energy,           ticker: NXE,   secteur: Nucléaire & uranium,         marche: US, devise: USD }
+  # --- Électricité & renouvelables ---
+  - { nom: NextEra Energy,          ticker: NEE,   secteur: Électricité & renouvelables, marche: US, devise: USD }
+  - { nom: GE Vernova,              ticker: GEV,   secteur: Électricité & renouvelables, marche: US, devise: USD }
+  - { nom: First Solar,             ticker: FSLR,  secteur: Électricité & renouvelables, marche: US, devise: USD }
+  - { nom: Enphase Energy,          ticker: ENPH,  secteur: Électricité & renouvelables, marche: US, devise: USD }
+  - { nom: Duke Energy,             ticker: DUK,   secteur: Électricité & renouvelables, marche: US, devise: USD }
+  - { nom: Southern Company,        ticker: SO,    secteur: Électricité & renouvelables, marche: US, devise: USD }
+  # --- Banques, assurance & paiement ---
+  - { nom: JPMorgan Chase,          ticker: JPM,   secteur: Banques & assurance,         marche: US, devise: USD }
+  - { nom: Bank of America,         ticker: BAC,   secteur: Banques & assurance,         marche: US, devise: USD }
+  - { nom: Goldman Sachs,           ticker: GS,    secteur: Banques & assurance,         marche: US, devise: USD }
+  - { nom: Morgan Stanley,          ticker: MS,    secteur: Banques & assurance,         marche: US, devise: USD }
+  - { nom: BlackRock,               ticker: BLK,   secteur: Banques & assurance,         marche: US, devise: USD }
+  - { nom: Berkshire Hathaway B,    ticker: BRK-B, secteur: Banques & assurance,         marche: US, devise: USD }
+  - { nom: Visa,                    ticker: V,     secteur: Banques & assurance,         marche: US, devise: USD }
+  - { nom: Mastercard,              ticker: MA,    secteur: Banques & assurance,         marche: US, devise: USD }
+  # --- Santé ---
+  - { nom: Eli Lilly,               ticker: LLY,   secteur: Santé,                       marche: US, devise: USD }
+  - { nom: Johnson & Johnson,       ticker: JNJ,   secteur: Santé,                       marche: US, devise: USD }
+  - { nom: UnitedHealth,            ticker: UNH,   secteur: Santé,                       marche: US, devise: USD }
+  - { nom: Pfizer,                  ticker: PFE,   secteur: Santé,                       marche: US, devise: USD }
+  - { nom: Merck & Co,              ticker: MRK,   secteur: Santé,                       marche: US, devise: USD }
+  - { nom: AbbVie,                  ticker: ABBV,  secteur: Santé,                       marche: US, devise: USD }
+  - { nom: Intuitive Surgical,      ticker: ISRG,  secteur: Santé,                       marche: US, devise: USD }
+  # --- Consommation ---
+  - { nom: Coca-Cola,               ticker: KO,    secteur: Luxe & consommation,         marche: US, devise: USD }
+  - { nom: PepsiCo,                 ticker: PEP,   secteur: Luxe & consommation,         marche: US, devise: USD }
+  - { nom: Procter & Gamble,        ticker: PG,    secteur: Luxe & consommation,         marche: US, devise: USD }
+  - { nom: Walmart,                 ticker: WMT,   secteur: Luxe & consommation,         marche: US, devise: USD }
+  - { nom: Costco,                  ticker: COST,  secteur: Luxe & consommation,         marche: US, devise: USD }
+  - { nom: McDonald's,              ticker: MCD,   secteur: Luxe & consommation,         marche: US, devise: USD }
+  - { nom: Nike,                    ticker: NKE,   secteur: Luxe & consommation,         marche: US, devise: USD }
+  # --- Industrie & défense ---
+  - { nom: Lockheed Martin,         ticker: LMT,   secteur: "Industrie, défense & transport", marche: US, devise: USD }
+  - { nom: RTX (Raytheon),          ticker: RTX,   secteur: "Industrie, défense & transport", marche: US, devise: USD }
+  - { nom: Northrop Grumman,        ticker: NOC,   secteur: "Industrie, défense & transport", marche: US, devise: USD }
+  - { nom: GE Aerospace,            ticker: GE,    secteur: "Industrie, défense & transport", marche: US, devise: USD }
+  - { nom: Boeing,                  ticker: BA,    secteur: "Industrie, défense & transport", marche: US, devise: USD }
+  - { nom: Caterpillar,             ticker: CAT,   secteur: "Industrie, défense & transport", marche: US, devise: USD }
+  - { nom: Honeywell,               ticker: HON,   secteur: "Industrie, défense & transport", marche: US, devise: USD }
+  # --- Automobile ---
+  - { nom: Tesla,                   ticker: TSLA,  secteur: Automobile,                  marche: US, devise: USD }
+
+  # ================= ETF =================
+  # --- Achetables depuis la France (UCITS) — les "PEA" sont éligibles au PEA ---
+  - { nom: Amundi MSCI World (PEA),        ticker: CW8.PA,   type: etf, secteur: ETF Monde & pays,   marche: EU, devise: EUR }
+  - { nom: Amundi PEA S&P 500,             ticker: PE500.PA, type: etf, secteur: ETF Monde & pays,   marche: EU, devise: EUR }
+  - { nom: Amundi PEA Nasdaq-100,          ticker: PUST.PA,  type: etf, secteur: ETF Monde & pays,   marche: EU, devise: EUR }
+  - { nom: Amundi PEA MSCI Emerging Markets, ticker: PAEEM.PA, type: etf, secteur: ETF Monde & pays, marche: EU, devise: EUR }
+  - { nom: Amundi CAC 40,                  ticker: C40.PA,   type: etf, secteur: ETF Monde & pays,   marche: EU, devise: EUR }
+  - { nom: Amundi Stoxx Europe 600,        ticker: MEUD.PA,  type: etf, secteur: ETF Monde & pays,   marche: EU, devise: EUR }
+  - { nom: iShares Core MSCI World,        ticker: IWDA.AS,  type: etf, secteur: ETF Monde & pays,   marche: EU, devise: EUR }
+  - { nom: Vanguard FTSE All-World,        ticker: VWCE.DE,  type: etf, secteur: ETF Monde & pays,   marche: EU, devise: EUR }
+  - { nom: iShares Core S&P 500,           ticker: SXR8.DE,  type: etf, secteur: ETF Monde & pays,   marche: EU, devise: EUR }
+  # --- Références US (souvent NON achetables par un particulier en France : suivi seulement) ---
+  - { nom: SPDR S&P 500 (US),              ticker: SPY,  type: etf, secteur: ETF Monde & pays,   marche: US, devise: USD }
+  - { nom: Invesco QQQ Nasdaq-100 (US),    ticker: QQQ,  type: etf, secteur: ETF Monde & pays,   marche: US, devise: USD }
+  - { nom: Vanguard Total Stock Market (US), ticker: VTI, type: etf, secteur: ETF Monde & pays,  marche: US, devise: USD }
+  - { nom: VanEck Semiconductor (US),      ticker: SMH,  type: etf, secteur: ETF thématiques,    marche: US, devise: USD }
+  - { nom: Energy Select Sector (US),      ticker: XLE,  type: etf, secteur: ETF thématiques,    marche: US, devise: USD }
+  - { nom: Global X Uranium (US),          ticker: URA,  type: etf, secteur: ETF thématiques,    marche: US, devise: USD }
+  - { nom: VanEck Uranium & Nuclear (US),  ticker: NLR,  type: etf, secteur: ETF thématiques,    marche: US, devise: USD }
+  - { nom: iShares Global Clean Energy (US), ticker: ICLN, type: etf, secteur: ETF thématiques,  marche: US, devise: USD }

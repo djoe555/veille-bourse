@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Veille Bourse">
+<meta name="theme-color" content="#0f2f5c">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" type="image/png" href="icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<title>Veille Bourse</title>
+<style>
+:root{
+  --bg:#f2f4f7;--card:#fff;--txt:#17202b;--sub:#667085;--line:#e4e7ec;--acc:#1f5fbf;--head:#0f2f5c;
+  --red:#d92d20;--red-bg:#fef3f2;--green:#079455;--green-bg:#ecfdf3;--yel:#b54708;--yel-bg:#fffaeb;--grey-bg:#f2f4f7;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0c111d;--card:#161b26;--txt:#f5f5f6;--sub:#94969c;--line:#2a303c;--acc:#5b9bff;--head:#0b1f3d;
+  --red:#f97066;--red-bg:#3a1513;--green:#47cd89;--green-bg:#0f2e1f;--yel:#fdb022;--yel-bg:#33230b;--grey-bg:#1f242f;}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.4 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif}
+button,select,input{font:inherit;color:inherit}
+header{position:sticky;top:0;z-index:5;background:var(--head);color:#fff;padding:calc(env(safe-area-inset-top) + 10px) 16px 10px}
+header .t{display:flex;align-items:center;justify-content:space-between;gap:8px}
+header h1{font-size:19px;margin:0}
+header .maj{font-size:12px;opacity:.8}
+header button{background:rgba(255,255,255,.15);border:0;border-radius:8px;padding:6px 10px;color:#fff}
+main{padding:12px 12px calc(env(safe-area-inset-bottom) + 76px)}
+.outils{display:flex;flex-direction:column;gap:8px;margin-bottom:10px}
+.recherche{width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card)}
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;padding:6px 12px;border-radius:16px;border:1px solid var(--line);background:var(--card);font-size:13px}
+.chip.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.selects{display:flex;gap:8px}
+.selects select{flex:1;min-width:0;padding:8px;border-radius:10px;border:1px solid var(--line);background:var(--card);font-size:13px}
+.compte{font-size:12px;color:var(--sub);margin:2px 2px 6px}
+.liste{background:var(--card);border-radius:12px;overflow:hidden}
+.row{display:flex;align-items:center;gap:10px;width:100%;padding:11px 12px;border:0;border-bottom:1px solid var(--line);background:none;text-align:left}
+.row:last-child{border-bottom:0}
+.row .l{flex:1;min-width:0}
+.nom{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sub{font-size:12px;color:var(--sub);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row .r{text-align:right;flex:none}
+.prix{font-weight:600;font-variant-numeric:tabular-nums}
+.dots{display:flex;gap:3px;justify-content:flex-end;margin-top:3px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--line)}
+.dot.on{background:var(--red)}
+.score{flex:none;width:40px;text-align:center;font-weight:700;border-radius:8px;padding:6px 0;font-size:14px;font-variant-numeric:tabular-nums}
+.v-g{background:var(--green-bg);color:var(--green)}.v-y{background:var(--yel-bg);color:var(--yel)}
+.v-r{background:var(--red-bg);color:var(--red)}.v-n{background:var(--grey-bg);color:var(--sub)}
+.vide{padding:30px 16px;text-align:center;color:var(--sub)}
+nav.tabs{position:fixed;left:0;right:0;bottom:0;z-index:5;display:flex;background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+nav.tabs button{flex:1;border:0;background:none;padding:9px 0 8px;font-size:11px;color:var(--sub);display:flex;flex-direction:column;align-items:center;gap:2px}
+nav.tabs button .i{font-size:20px;line-height:1}
+nav.tabs button.on{color:var(--acc);font-weight:600}
+.badge{display:inline-block;min-width:18px;padding:0 5px;border-radius:9px;background:var(--red);color:#fff;font-size:11px;line-height:18px;text-align:center}
+/* Détail */
+.retour{border:0;background:none;color:var(--acc);padding:4px 0 10px;font-size:16px}
+.carte{background:var(--card);border-radius:12px;padding:14px;margin-bottom:12px}
+.carte h2{font-size:15px;margin:0 0 8px;display:flex;align-items:center;gap:6px}
+.titre-detail{font-size:22px;font-weight:700;margin:0}
+.gros-prix{font-size:28px;font-weight:700;font-variant-numeric:tabular-nums}
+.ligne{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:6px}
+.pill{padding:4px 10px;border-radius:14px;font-size:13px;font-weight:600}
+.alarme{background:var(--red-bg);color:var(--red);border-radius:10px;padding:10px 12px;font-size:13px;margin-top:10px}
+.prio{background:var(--red);color:#fff}
+table{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}
+th,td{padding:7px 4px;border-bottom:1px solid var(--line);text-align:right}
+th:first-child,td:first-child{text-align:left}
+th{color:var(--sub);font-weight:500;font-size:12px}
+tr:last-child td{border-bottom:0}
+.ko{color:var(--red);font-weight:600}
+.ind{border-bottom:1px solid var(--line);padding:8px 0}
+.ind:last-child{border-bottom:0}
+.ind .h{display:flex;justify-content:space-between;gap:8px;align-items:center;width:100%;border:0;background:none;padding:0;text-align:left}
+.ind .h span:last-child{font-weight:600;font-variant-numeric:tabular-nums;text-align:right}
+.ind .x{display:none;font-size:13px;color:var(--sub);margin-top:6px;line-height:1.45}
+.ind.ouvert .x{display:block}
+.info{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:50%;border:1px solid var(--sub);color:var(--sub);font-size:11px;font-weight:700;flex:none;margin-left:4px;background:none;padding:0}
+.aide{display:none;font-size:13px;color:var(--sub);margin:4px 0 8px;line-height:1.45}
+.aide.ouvert{display:block}
+ul.l{margin:0;padding-left:18px;font-size:14px}ul.l li{margin:4px 0}
+.plages{display:flex;gap:6px;margin-bottom:8px}
+.plages button{flex:1;padding:6px 0;border-radius:8px;border:1px solid var(--line);background:none;font-size:13px}
+.plages button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+svg text{fill:var(--sub);font-size:10px}
+.note{font-size:12px;color:var(--sub);text-align:center;margin:16px 8px}
+.bandeau{background:var(--yel-bg);color:var(--yel);border-radius:10px;padding:8px 12px;font-size:13px;margin-bottom:10px}
+dl{margin:0}dt{font-weight:600;margin-top:14px}dt:first-child{margin-top:0}dd{margin:4px 0 0;color:var(--sub);font-size:14px;line-height:1.5}
+</style>
+</head>
+<body>
+<header>
+  <div class="t">
+    <div><h1>📉 Veille Bourse</h1><div class="maj" id="maj">Chargement…</div></div>
+    <button id="rafraichir" aria-label="Actualiser">↻</button>
+  </div>
+</header>
+<main id="vue"></main>
+<nav class="tabs">
+  <button data-onglet="alertes"><span class="i">🔔</span><span>Alertes <span class="badge" id="nb-alertes" hidden></span></span></button>
+  <button data-onglet="tous"><span class="i">📋</span><span>Tous</span></button>
+  <button data-onglet="guide"><span class="i">📘</span><span>Guide</span></button>
+</nav>
+<script>
+"use strict";
+const $ = (s, el = document) => el.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const nf = (d) => new Intl.NumberFormat("fr-FR", {minimumFractionDigits: d, maximumFractionDigits: d});
+const N0 = nf(0), N1 = nf(1), N2 = nf(2);
+const num = (v, f = N1) => v == null ? "—" : f.format(v);
+const pct = (v, signe = true) => v == null ? "—" : (signe && v > 0 ? "+" : "") + N1.format(v) + " %";
+const prix = (v, t) => v == null ? "—" : N2.format(v) + " " + t.symbole;
+const dateFr = iso => iso ? iso.slice(8, 10) + "/" + iso.slice(5, 7) + "/" + iso.slice(0, 4) : "—";
+const MARCHES = {MA: "Maroc", EU: "Europe", US: "USA"};
+const PER_COURTES = {"3 mois": "3M", "6 mois": "6M", "1 an": "1A", "2 ans": "2A"};
+
+let DATA = null;
+const etat = {onglet: "alertes", q: "", marche: "tout", secteur: "", tri: "score"};
+try { Object.assign(etat, JSON.parse(localStorage.getItem("vb-filtres") || "{}")); } catch (e) {}
+const sauver = () => { try { localStorage.setItem("vb-filtres", JSON.stringify(etat)); } catch (e) {} };
+
+function classeVerdict(v) {
+  return v.startsWith("🟢") ? "v-g" : v.startsWith("🟡") ? "v-y" : v.startsWith("🔴") ? "v-r" : "v-n";
+}
+function glossaire(titre) {
+  const g = DATA && DATA.glossaire.find(x => x.titre === titre);
+  return g ? g.texte : "";
+}
+
+async function charger() {
+  $("#maj").textContent = "Chargement…";
+  try {
+    const r = await fetch("data.json", {cache: "no-store"});
+    if (!r.ok) throw new Error("HTTP " + r.status);
+    DATA = await r.json();
+    const d = DATA.genere_le;
+    $("#maj").textContent = "Données du " + dateFr(d) + " à " + d.slice(11, 16) + (DATA.demo ? " · DÉMO" : "");
+    const nb = DATA.titres.filter(t => t.alerte).length;
+    const b = $("#nb-alertes"); b.textContent = nb; b.hidden = nb === 0;
+  } catch (e) {
+    $("#maj").textContent = "Hors ligne ou données indisponibles";
+    if (!DATA) { $("#vue").innerHTML = '<div class="vide">Impossible de charger les données.<br>Vérifie ta connexion puis appuie sur ↻.</div>'; return; }
+  }
+  route();
+}
+
+/* ---------- Liste ---------- */
+function filtrer(liste) {
+  const q = etat.q.trim().toLowerCase();
+  let out = liste.filter(t =>
+    (etat.marche === "tout" || (etat.marche === "ETF" ? t.type === "etf" : t.marche === etat.marche && t.type !== "etf")) &&
+    (!etat.secteur || t.secteur === etat.secteur) &&
+    (!q || t.nom.toLowerCase().includes(q) || t.id.toLowerCase().includes(q) || t.secteur.toLowerCase().includes(q)));
+  const tris = {
+    score: (a, b) => (b.prioritaire - a.prioritaire) || (b.score - a.score),
+    ecart: (a, b) => a.periodes["1 an"].ecart_pct - b.periodes["1 an"].ecart_pct,
+    ecart3: (a, b) => a.periodes["3 mois"].ecart_pct - b.periodes["3 mois"].ecart_pct,
+    baisse: (a, b) => a.ind.baisse_depuis_haut_pct - b.ind.baisse_depuis_haut_pct,
+    rsi: (a, b) => (a.ind.rsi ?? 999) - (b.ind.rsi ?? 999),
+    nom: (a, b) => a.nom.localeCompare(b.nom, "fr"),
+  };
+  return out.sort(tris[etat.tri] || tris.score);
+}
+
+function ligne(t) {
+  const dots = DATA.periodes.map(p => `<span class="dot ${t.periodes[p].touche ? "on" : ""}" title="${p}"></span>`).join("");
+  const sous = t.type === "etf" ? "ETF · " + (MARCHES[t.marche] || t.marche) : esc(t.secteur) + " · " + (MARCHES[t.marche] || t.marche);
+  return `<button class="row" data-id="${esc(t.id)}">
+    <div class="l"><div class="nom">${t.prioritaire ? "‼️ " : ""}${esc(t.nom)}</div>
+      <div class="sub">${sous} · ${pct(t.periodes["1 an"].ecart_pct)} vs bas 1 an</div></div>
+    <div class="r"><div class="prix">${prix(t.cours, t)}</div><div class="dots">${dots}</div></div>
+    <div class="score ${classeVerdict(t.verdict)}">${num(t.score)}</div></button>`;
+}
+
+function vueListe(seulementAlertes) {
+  const base = seulementAlertes ? DATA.titres.filter(t => t.alerte) : DATA.titres;
+  const secteurs = [...new Set(DATA.titres.map(t => t.secteur))].sort((a, b) => a.localeCompare(b, "fr"));
+  const chips = [["tout", "Tous"], ["MA", "🇲🇦 Maroc"], ["EU", "🇪🇺 Europe"], ["US", "🇺🇸 USA"], ["ETF", "ETF"]]
+    .map(([k, l]) => `<button class="chip ${etat.marche === k ? "on" : ""}" data-marche="${k}">${l}</button>`).join("");
+  const liste = filtrer(base);
+  const bandeau = DATA.demo ? '<div class="bandeau">Données fictives de démonstration.</div>' : "";
+  const err = !seulementAlertes && DATA.erreurs.length
+    ? `<div class="note">${DATA.erreurs.length} titre(s) non analysé(s) aujourd'hui : ${DATA.erreurs.map(e => esc(e.nom)).join(", ")}</div>` : "";
+  $("#vue").innerHTML = `${bandeau}
+    <div class="outils">
+      <input class="recherche" id="q" type="search" placeholder="Rechercher un titre, un secteur…" value="${esc(etat.q)}">
+      <div class="chips">${chips}</div>
+      <div class="selects">
+        <select id="secteur"><option value="">Tous les secteurs</option>${secteurs.map(s => `<option ${s === etat.secteur ? "selected" : ""}>${esc(s)}</option>`).join("")}</select>
+        <select id="tri">
+          ${[["score", "Tri : score"], ["ecart", "Tri : proche bas 1 an"], ["ecart3", "Tri : proche bas 3 mois"], ["baisse", "Tri : plus forte baisse"], ["rsi", "Tri : RSI le plus bas"], ["nom", "Tri : nom"]]
+            .map(([k, l]) => `<option value="${k}" ${etat.tri === k ? "selected" : ""}>${l}</option>`).join("")}
+        </select>
+      </div>
+    </div>
+    <div class="compte">${liste.length} titre(s)${seulementAlertes ? " proche(s) d'un plus bas (marge " + N1.format(DATA.marge_pct) + " %)" : ""} · points rouges = plus bas 3M · 6M · 1A · 2A atteints</div>
+    <div class="liste">${liste.map(ligne).join("") || `<div class="vide">${seulementAlertes ? "Aucune alerte avec ces filtres 👌" : "Aucun titre."}</div>`}</div>${err}
+    <p class="note">Aide à l'analyse, pas un conseil en investissement.</p>`;
+  const q = $("#q");
+  q.addEventListener("input", () => { etat.q = q.value; sauver(); majListe(seulementAlertes); });
+  $("#secteur").addEventListener("change", e => { etat.secteur = e.target.value; sauver(); vueListe(seulementAlertes); });
+  $("#tri").addEventListener("change", e => { etat.tri = e.target.value; sauver(); vueListe(seulementAlertes); });
+  document.querySelectorAll("[data-marche]").forEach(b => b.addEventListener("click", () => { etat.marche = b.dataset.marche; sauver(); vueListe(seulementAlertes); }));
+  brancherLignes();
+}
+function majListe(seulementAlertes) {
+  const base = seulementAlertes ? DATA.titres.filter(t => t.alerte) : DATA.titres;
+  const liste = filtrer(base);
+  $(".liste").innerHTML = liste.map(ligne).join("") || '<div class="vide">Aucun titre.</div>';
+  brancherLignes();
+}
+function brancherLignes() {
+  document.querySelectorAll(".row").forEach(b => b.addEventListener("click", () => { location.hash = "#/t/" + encodeURIComponent(b.dataset.id); }));
+}
+
+/* ---------- Détail ---------- */
+function graphique(t, plage) {
+  const mois = {"3M": 3, "6M": 6, "1A": 12, "2A": 24}[plage];
+  const t0 = new Date(t.h.t0 + "T00:00:00");
+  const pts = t.h.d.map((d, i) => [new Date(t0.getTime() + d * 864e5), t.h.c[i]]);
+  if (pts.length < 2) return '<div class="vide">Historique indisponible</div>';
+  const fin = pts[pts.length - 1][0];
+  const debut = new Date(fin); debut.setMonth(debut.getMonth() - mois);
+  const s = pts.filter(p => p[0] > debut);
+  const label = Object.keys(PER_COURTES).find(k => PER_COURTES[k] === plage);
+  const bas = t.periodes[label].min;
+  const ys = s.map(p => p[1]).concat([bas]);
+  let lo = Math.min(...ys), hi = Math.max(...ys);
+  const m = (hi - lo) * 0.08 || 1; lo -= m; hi += m;
+  const W = 340, H = 170, G = 4, D = 62, B = 18;
+  const x = d => G + (d - s[0][0]) / (fin - s[0][0] || 1) * (W - G - D);
+  const y = v => 6 + (hi - v) / (hi - lo) * (H - 6 - B);
+  const ligneSvg = s.map(p => x(p[0]).toFixed(1) + "," + y(p[1]).toFixed(1)).join(" ");
+  const aire = `${x(s[0][0]).toFixed(1)},${H - B} ${ligneSvg} ${x(fin).toFixed(1)},${H - B}`;
+  const dern = s[s.length - 1];
+  const hausse = dern[1] >= s[0][1];
+  const coul = hausse ? "var(--green)" : "var(--red)";
+  // Étiquettes : on écarte « cours » et « bas » quand elles se chevauchent
+  let yBas = y(bas) + 3, yCours = y(dern[1]) + 3;
+  if (Math.abs(yBas - yCours) < 12) { if (yCours <= yBas) { yCours = yBas - 12; } else { yCours = yBas + 12; } }
+  yBas = Math.max(10, Math.min(H - B - 2, yBas)); yCours = Math.max(10, Math.min(H - B - 2, yCours));
+  const fmtD = d => d.toLocaleDateString("fr-FR", {day: "2-digit", month: "short", year: "2-digit"});
+  return `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Cours sur ${label}">
+    <polygon points="${aire}" fill="${coul}" opacity=".08"/>
+    <polyline points="${ligneSvg}" fill="none" stroke="${coul}" stroke-width="1.8" stroke-linejoin="round"/>
+    <line x1="${G}" x2="${W - D}" y1="${y(bas)}" y2="${y(bas)}" stroke="var(--red)" stroke-dasharray="4 3" stroke-width="1"/>
+    <text x="${W - D + 4}" y="${yBas}" style="fill:var(--red)">bas ${N2.format(bas)}</text>
+    <circle cx="${x(dern[0])}" cy="${y(dern[1])}" r="3.5" fill="${coul}"/>
+    <text x="${W - D + 4}" y="${yCours}" style="fill:var(--txt);font-weight:600">${N2.format(dern[1])}</text>
+    <text x="${G}" y="${H - 4}">${fmtD(s[0][0])}</text>
+    <text x="${W - D}" y="${H - 4}" text-anchor="end">${fmtD(fin)}</text>
+  </svg>
+  <div class="note" style="margin:4px 0 0">${hausse ? "▲" : "▼"} ${pct((dern[1] / s[0][1] - 1) * 100)} sur ${label} · pointillés = plus bas de la période</div>`;
+}
+
+function ind(label, valeur, cleGlossaire) {
+  const txt = glossaire(cleGlossaire || label);
+  return `<div class="ind"><button class="h"><span>${label}${txt ? '<span class="info">i</span>' : ""}</span><span>${valeur}</span></button>${txt ? `<div class="x">${txt}</div>` : ""}</div>`;
+}
+function aide(cle) {
+  const txt = glossaire(cle);
+  return txt ? `<button class="info" data-aide>i</button></h2><div class="aide">${txt}</div>` : "</h2>";
+}
+
+let plage = "1A";
+function vueDetail(id) {
+  const t = DATA.titres.find(x => x.id === id);
+  if (!t) { $("#vue").innerHTML = '<div class="vide">Titre introuvable.</div>'; return; }
+  const i = t.ind, f = t.fond || {};
+  const lignesPer = DATA.periodes.map(p => {
+    const v = t.periodes[p];
+    return `<tr><td>${p}${v.complet ? "" : " *"}</td><td>${prix(v.min, t)}</td><td>${dateFr(v.date_min)}</td><td class="${v.touche ? "ko" : ""}">${pct(v.ecart_pct)}</td><td>${prix(v.max, t)}</td></tr>`;
+  }).join("");
+  const partiel = DATA.periodes.some(p => !t.periodes[p].complet) ? '<div class="note">* historique incomplet sur cette période</div>' : "";
+  const fondHtml = Object.keys(f).length ? `<div class="carte"><h2>Fondamentaux</h2>
+      ${ind("PER (actuel / prévisionnel)", num(f.per) + " / " + num(f.per_prev), "PER (Price Earning Ratio)")}
+      ${ind("Rendement du dividende", pct(f.rendement_pct, false))}
+      ${ind("Dette / fonds propres", num(f.dette_fp, N2))}
+      ${ind("Croissance CA / bénéfices", pct(f.croissance_ca_pct) + " / " + pct(f.croissance_bpa_pct))}
+      ${ind("Marge nette", pct(f.marge_nette_pct, false))}</div>`
+    : `<div class="carte"><h2>Fondamentaux</h2><div class="sub" style="white-space:normal">${t.type === "etf" ? "Non applicable à un ETF : le score repose sur les indicateurs de prix." : "Non disponibles pour ce titre : le score repose sur les indicateurs de prix."}</div></div>`;
+
+  $("#vue").innerHTML = `
+    <button class="retour" id="retour">‹ Retour</button>
+    <div class="carte">
+      <p class="titre-detail">${esc(t.nom)}</p>
+      <div class="sub">${esc(t.id)} · ${t.type === "etf" ? "ETF" : esc(t.secteur)} · ${MARCHES[t.marche] || t.marche}</div>
+      <div class="ligne"><span class="gros-prix">${prix(t.cours, t)}</span><span class="sub">clôture du ${dateFr(t.date)}</span></div>
+      <div class="ligne">
+        <span class="pill ${classeVerdict(t.verdict)}">${esc(t.verdict)}</span>
+        <span class="pill ${classeVerdict(t.verdict)}">Score ${num(t.score)}/10</span>
+        ${t.prioritaire ? '<span class="pill prio">Alerte prioritaire</span>' : t.alerte ? '<span class="pill v-r">Alerte</span>' : ""}
+      </div>
+      ${t.drapeaux.length ? `<div class="alarme">⚠️ <b>Signaux d'alarme :</b> ${t.drapeaux.map(esc).join(" ; ")}</div>` : ""}
+    </div>
+    <div class="carte">
+      <div class="plages">${["3M", "6M", "1A", "2A"].map(p => `<button data-plage="${p}" class="${p === plage ? "on" : ""}">${p}</button>`).join("")}</div>
+      <div id="graph">${graphique(t, plage)}</div>
+    </div>
+    <div class="carte"><h2>Plus bas et plus hauts ${aide("Plus bas 3 mois / 6 mois / 1 an / 2 ans")}
+      <table><tr><th>Période</th><th>Plus bas</th><th>Date</th><th>Écart</th><th>Plus haut</th></tr>${lignesPer}</table>${partiel}
+    </div>
+    <div class="carte"><h2>Lecture rapide</h2><ul class="l">${t.lectures.map(l => `<li>${esc(l)}</li>`).join("")}</ul></div>
+    <div class="carte"><h2>Indicateurs techniques</h2><div class="sub" style="margin:-4px 0 4px">Touche une ligne pour lire l'explication</div>
+      ${ind("Baisse depuis le plus haut 1 an", pct(i.baisse_depuis_haut_pct))}
+      ${ind("MM50 / MM200", prix(i.mm50, t) + " / " + prix(i.mm200, t), "MM50 / MM200 (moyennes mobiles)")}
+      ${ind("RSI 14 jours", num(i.rsi, N0) + (i.rsi_remonte ? " ↗" : ""))}
+      ${ind("Bollinger %B", num(i.pct_b, N2))}
+      ${ind("Volume relatif", i.volume_relatif == null ? "—" : num(i.volume_relatif) + "×")}
+      ${ind("Volatilité annualisée", pct(i.volatilite_pct, false))}
+      ${ind("Perf. 3 mois titre / marché", pct(i.perf_3m_pct) + " / " + pct(i.perf_indice_3m_pct), "Performance relative vs marché (3 mois)")}
+    </div>
+    ${fondHtml}
+    <div class="carte"><h2>Détail du score ${aide("Score /10")}
+      <ul class="l">${t.criteres.map(c => `<li>${esc(c)}</li>`).join("") || "<li>Aucun critère favorable.</li>"}</ul>
+    </div>
+    <div class="carte"><h2>Que veut dire le verdict ? ${aide("Verdict")}<div class="sub" style="white-space:normal">Touche le « i » pour l'explication.</div></div>
+    <p class="note">Aide à l'analyse fondée sur des données publiques, pas un conseil en investissement.<br>Un plus bas peut être suivi d'une nouvelle baisse.</p>`;
+  window.scrollTo(0, 0);
+  $("#retour").addEventListener("click", () => history.length > 1 ? history.back() : (location.hash = ""));
+  document.querySelectorAll("[data-plage]").forEach(b => b.addEventListener("click", () => {
+    plage = b.dataset.plage;
+    document.querySelectorAll("[data-plage]").forEach(x => x.classList.toggle("on", x === b));
+    $("#graph").innerHTML = graphique(t, plage);
+  }));
+  document.querySelectorAll(".ind .h").forEach(b => b.addEventListener("click", () => b.parentElement.classList.toggle("ouvert")));
+  document.querySelectorAll("[data-aide]").forEach(b => b.addEventListener("click", () => b.parentElement.nextElementSibling.classList.toggle("ouvert")));
+}
+
+/* ---------- Guide ---------- */
+function vueGuide() {
+  $("#vue").innerHTML = `<div class="carte"><h2>Comment lire l'appli</h2>
+    <ul class="l">
+      <li><b>Alertes</b> : les titres dont le cours est proche (marge ${N1.format(DATA.marge_pct)} %) d'un plus bas sur 3 mois, 6 mois, 1 an ou 2 ans.</li>
+      <li>Les 4 points sous le prix = plus bas <b>3M · 6M · 1A · 2A</b>. Rouge = atteint.</li>
+      <li>‼️ = alerte prioritaire : proche du plus bas sur toutes les périodes.</li>
+      <li>La pastille de couleur = score sur 10 et verdict (vert, jaune, rouge, gris).</li>
+      <li>Touche un titre pour voir son graphique, ses indicateurs et leur explication.</li>
+      <li>Les données sont mises à jour chaque soir de semaine après la clôture des marchés.</li>
+    </ul></div>
+    <div class="carte"><h2>Les indicateurs expliqués</h2><dl>${DATA.glossaire.map(g => `<dt>${esc(g.titre)}</dt><dd>${g.texte}</dd>`).join("")}</dl></div>
+    <p class="note">Sources : Yahoo Finance, Medias24 (Bourse de Casablanca). Données pouvant comporter des retards ou des erreurs.<br>Outil d'aide à l'analyse, pas un conseil en investissement.</p>`;
+}
+
+/* ---------- Navigation ---------- */
+function route() {
+  if (!DATA) return;
+  const m = location.hash.match(/^#\/t\/(.+)$/);
+  document.querySelectorAll("nav.tabs button").forEach(b => b.classList.toggle("on", !m && b.dataset.onglet === etat.onglet));
+  if (m) return vueDetail(decodeURIComponent(m[1]));
+  if (etat.onglet === "guide") return vueGuide();
+  vueListe(etat.onglet === "alertes");
+}
+document.querySelectorAll("nav.tabs button").forEach(b => b.addEventListener("click", () => {
+  etat.onglet = b.dataset.onglet; sauver();
+  if (location.hash) location.hash = ""; else route();
+  window.scrollTo(0, 0);
+}));
+window.addEventListener("hashchange", route);
+$("#rafraichir").addEventListener("click", charger);
+document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") charger(); });
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+charger();
+</script>
+</body>
+</html>
