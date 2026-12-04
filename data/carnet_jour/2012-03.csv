@@ -1,0 +1,9 @@
+date,id,source,prix_moyen,achat_moyen,vente_moyenne,ecart_moyen_pct,quantite_totale,valeur_echangee_estimee,releves
+2012-03-26,GAZ,estimation,1580,,,,50,79000,0
+2012-03-26,SOT,estimation,52,,,,12800,665600,0
+2012-03-26,WAA,estimation,3702,,,,133,492366,0
+2012-03-27,GAZ,estimation,1580.33,,,,22,34767,0
+2012-03-27,WAA,estimation,3695.67,,,,39,144131,0
+2012-03-28,GAZ,estimation,1556,,,,49,76244,0
+2012-03-30,GAZ,estimation,1531,,,,324,496044,0
+2012-03-30,WAA,estimation,3726.67,,,,550,2.04967e+06,0
