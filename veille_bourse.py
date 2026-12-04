@@ -297,6 +297,25 @@ def _cb_bundle_complet() -> str:
         return [d.access_location.value for d in aia
                 if d.access_method == AuthorityInformationAccessOID.CA_ISSUERS]
 
+    from cryptography.hazmat.primitives.serialization import pkcs7
+
+    def lire_certificats(brut: bytes, url: str) -> list["x509.Certificate"]:
+        """Accepte les formats publiés par les autorités : DER, PEM, PKCS#7 (.p7c/.p7b)."""
+        lecteurs = (
+            lambda b: [x509.load_der_x509_certificate(b)],
+            lambda b: x509.load_pem_x509_certificates(b),
+            lambda b: pkcs7.load_der_pkcs7_certificates(b),
+            lambda b: pkcs7.load_pem_pkcs7_certificates(b),
+        )
+        for lire in lecteurs:
+            try:
+                certs = lire(brut)
+                if certs:
+                    return list(certs)
+            except Exception:  # noqa: BLE001 — on essaie le format suivant
+                continue
+        raise DonneesIndisponibles(f"format de certificat inconnu à {url} (début : {brut[:40]!r})")
+
     feuille = x509.load_pem_x509_certificate(
         ssl.get_server_certificate(("www.casablanca-bourse.com", 443)).encode())
     chaine: list[bytes] = []
@@ -304,12 +323,11 @@ def _cb_bundle_complet() -> str:
     for _ in range(3):  # remonte au plus 3 niveaux d'intermédiaires
         if not a_traiter:
             break
-        brut = requests.get(a_traiter[0], timeout=30).content
-        try:
-            inter = x509.load_der_x509_certificate(brut)
-        except ValueError:
-            inter = x509.load_pem_x509_certificate(brut)
-        chaine.append(inter.public_bytes(Encoding.PEM))
+        url = a_traiter[0]
+        certs = lire_certificats(requests.get(url, timeout=30).content, url)
+        for c in certs:
+            chaine.append(c.public_bytes(Encoding.PEM))
+        inter = certs[0]
         a_traiter = emetteurs(inter) if inter.issuer != inter.subject else []
     if not chaine:
         raise DonneesIndisponibles("certificat intermédiaire de casablanca-bourse.com introuvable")
