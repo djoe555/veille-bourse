@@ -433,6 +433,30 @@ def charger_bourse_casablanca(code: str) -> pd.DataFrame:
     return normaliser(df)
 
 
+# --- TradingView (secours Maroc) : valeurs instantanées, sans historique jour par jour ---
+TV_SCAN = "https://scanner.tradingview.com/morocco/scan"
+TV_COLONNES = ["close", "Low.3M", "High.3M", "Low.6M", "High.6M", "price_52_week_low", "price_52_week_high",
+               "RSI", "RSI[1]", "SMA50", "SMA200", "BB.lower", "BB.upper", "volume",
+               "average_volume_10d_calc", "Perf.3M"]
+
+
+def tradingview_instantanes(codes: list[str]) -> dict[str, dict[str, Any]]:
+    """Code valeur -> indicateurs du jour (cours, plus bas 3M/6M/52 semaines, RSI, MM, Bollinger…)."""
+    corps = {"symbols": {"tickers": [f"CSEMA:{c.upper()}" for c in codes], "query": {"types": []}},
+             "columns": TV_COLONNES}
+    r = requests.post(TV_SCAN, json=corps, timeout=30, headers={
+        "User-Agent": CB_HEADERS["User-Agent"], "Origin": "https://www.tradingview.com",
+        "Referer": "https://www.tradingview.com/"})
+    r.raise_for_status()
+    sortie = {}
+    for ligne in r.json().get("data") or []:
+        code = str(ligne.get("s", "")).split(":")[-1].upper()
+        valeurs = dict(zip(TV_COLONNES, ligne.get("d") or []))
+        if code and valeurs.get("close"):
+            sortie[code] = valeurs
+    return sortie
+
+
 def charger_medias24(isin: str) -> pd.DataFrame:
     fin = date.today()
     debut = fin - timedelta(days=365 * ANNEES_HISTORIQUE + 10)
@@ -755,7 +779,8 @@ def lire_indicateurs(r: "Resultat") -> list[str]:
     p1 = r.periodes["1 an"]
     out.append(
         f"Le cours est à {fmt_pct(p1['ecart_pct'])} de son plus bas sur 1 an "
-        f"({fmt_prix(p1['min'], r.titre.devise)} le {p1['date_min']:%d/%m/%Y})."
+        f"({fmt_prix(p1['min'], r.titre.devise)}"
+        + (f" le {p1['date_min']:%d/%m/%Y}" if p1['date_min'] else "") + ")."
     )
     out.append(f"Il a perdu {fmt_pct(abs(ind['baisse_depuis_haut_pct']), signe=False)} depuis son plus haut sur 1 an."
                if ind["baisse_depuis_haut_pct"] < 0 else "Il est à son plus haut sur 1 an.")
@@ -796,6 +821,52 @@ def analyser(t: Titre, df: pd.DataFrame, indice: pd.DataFrame | None,
                  score, verdict, criteres, drapeaux, [])
     r.lectures = lire_indicateurs(r)
     r.historique = df["Close"][df.index > df.index[-1] - pd.DateOffset(months=24)]
+    return r
+
+
+def analyser_instantane(t: Titre, d: dict[str, Any], marge_pct: float) -> Resultat:
+    """Analyse à partir des valeurs instantanées TradingView (pas d'historique jour par jour).
+    Le plus bas « 2 ans » n'existe pas dans cette source : on reprend celui sur 52 semaines,
+    marqué comme historique partiel."""
+    def f(cle: str) -> float | None:
+        v = d.get(cle)
+        try:
+            v = float(v)
+        except (TypeError, ValueError):
+            return None
+        return v if math.isfinite(v) and v > 0 or cle == "Perf.3M" else None
+
+    cours = f("close")
+    if cours is None:
+        raise DonneesIndisponibles("cours TradingView absent")
+    bornes = {"3 mois": ("Low.3M", "High.3M"), "6 mois": ("Low.6M", "High.6M"),
+              "1 an": ("price_52_week_low", "price_52_week_high"),
+              "2 ans": ("price_52_week_low", "price_52_week_high")}
+    periodes: dict[str, dict[str, Any]] = {}
+    for p, (cb, ch) in bornes.items():
+        mini = min(f(cb) or cours, cours)
+        ecart = (cours / mini - 1) * 100
+        periodes[p] = {"min": mini, "date_min": None, "max": max(f(ch) or cours, cours),
+                       "ecart_pct": ecart, "touche": ecart <= marge_pct, "complet": p != "2 ans"}
+    bb_bas, bb_haut = f("BB.lower"), f("BB.upper")
+    haut_1an = periodes["1 an"]["max"]
+    rsi, rsi_veille = f("RSI"), f("RSI[1]")
+    vol, vol_moy = f("volume"), f("average_volume_10d_calc")
+    ind = {
+        "mm50": f("SMA50"), "mm200": f("SMA200"), "rsi": rsi,
+        "rsi_remonte": bool(rsi is not None and rsi_veille is not None and rsi > rsi_veille),
+        "pct_b": (cours - bb_bas) / (bb_haut - bb_bas) if bb_bas and bb_haut and bb_haut > bb_bas else None,
+        "plus_haut_1an": haut_1an, "baisse_depuis_haut_pct": (cours / haut_1an - 1) * 100,
+        "volatilite_pct": None,
+        "volume_relatif": vol / vol_moy if vol and vol_moy else None,
+        "perf_3m_pct": d.get("Perf.3M") if isinstance(d.get("Perf.3M"), (int, float)) else None,
+        "perf_indice_3m_pct": None, "perf_relative_3m": None,
+    }
+    score, verdict, criteres, drapeaux = noter(periodes, ind, {}, t)
+    r = Resultat(t, date.today(), cours, periodes, ind, {}, score, verdict, criteres, drapeaux, [])
+    r.lectures = lire_indicateurs(r) + [
+        "Source de secours TradingView : pas de graphique ni de date des plus bas ; "
+        "le plus bas « 2 ans » reprend celui sur 52 semaines."]
     return r
 
 
@@ -901,9 +972,10 @@ def _tableau_periodes(r: Resultat) -> str:
     for p, v in r.periodes.items():
         cls = "ko" if v["touche"] else ""
         partiel = "" if v["complet"] else " <span class='muted'>(historique partiel)</span>"
+        date_min = f"{v['date_min']:%d/%m/%Y}" if v["date_min"] else "—"
         lignes.append(
             f"<tr><td>{p}{partiel}</td><td>{fmt_prix(v['min'], r.titre.devise)}</td>"
-            f"<td>{v['date_min']:%d/%m/%Y}</td><td class='{cls}'>{fmt_pct(v['ecart_pct'])}</td>"
+            f"<td>{date_min}</td><td class='{cls}'>{fmt_pct(v['ecart_pct'])}</td>"
             f"<td>{fmt_prix(v['max'], r.titre.devise)}</td></tr>"
         )
     return ("<table><tr><th>Période</th><th>Plus bas</th><th>Date</th><th>Écart cours/plus bas</th>"
@@ -1155,6 +1227,32 @@ def executer(config: Config, demo: bool) -> tuple[list[Resultat], list[tuple[Tit
         except Exception as e:  # noqa: BLE001 — un titre en erreur ne bloque pas les autres
             log.exception("Erreur inattendue sur %s", t.nom)
             erreurs.append((t, f"erreur inattendue : {e}"))
+
+    # Repli TradingView pour les actions marocaines dont l'historique n'a pas pu être téléchargé
+    a_rattraper = [(t, m) for t, m in erreurs if t.source == "casablanca" and t.code]
+    if a_rattraper and not demo:
+        try:
+            instantanes = tradingview_instantanes([t.code for t, _ in a_rattraper])  # type: ignore[misc]
+        except Exception as e:  # noqa: BLE001
+            log.warning("TradingView indisponible : %s", e)
+            instantanes = {}
+            erreurs = [(t, m + f" | TradingView : {e}") if (t, m) in a_rattraper else (t, m) for t, m in erreurs]
+        for t, m in a_rattraper:
+            d = instantanes.get(str(t.code).upper())
+            if not d:
+                if instantanes:
+                    erreurs = [(x, y + " | TradingView : aucune donnée pour ce code") if x is t else (x, y)
+                               for x, y in erreurs]
+                continue
+            try:
+                resultats.append(analyser_instantane(t, d, config.marge_pct))
+                erreurs = [(x, y) for x, y in erreurs if x is not t]
+                log.info("%s : données instantanées TradingView", t.nom)
+            except Exception as e:  # noqa: BLE001
+                log.warning("%s : TradingView inexploitable (%s)", t.nom, e)
+        manquants = [t.nom for t, _ in a_rattraper if str(t.code).upper() not in instantanes]
+        if instantanes and manquants:
+            log.warning("TradingView sans données pour : %s", ", ".join(manquants))
     return resultats, erreurs
 
 
