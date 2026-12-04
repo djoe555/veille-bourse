@@ -1407,12 +1407,21 @@ def collecter_actualites(t: Titre) -> list[dict[str, Any]]:
 
 
 def actualites_tous(titres: list[Titre], base: Path | None) -> dict[str, list[dict[str, Any]]]:
-    """Collecte en parallèle, enregistre en base, renvoie les 60 derniers jours par titre."""
+    """Collecte en parallèle (au plus toutes les ~4 h), enregistre en base, renvoie 60 jours par titre."""
     from concurrent.futures import ThreadPoolExecutor
 
     cibles = [t for t in titres if t.type != "etf"]
     nouvelles: list[dict[str, Any]] = []
     echecs = 0
+    marqueur = base / "actualites_derniere_collecte.txt" if base is not None else None
+    try:
+        derniere = datetime.fromisoformat(marqueur.read_text().strip()) if marqueur and marqueur.exists() else None
+    except ValueError:
+        derniere = None
+    if derniere and datetime.now() - derniere < timedelta(hours=3, minutes=45):
+        log.info("Actualités collectées à %s : on réutilise la base (prochaine collecte dans ~4 h)",
+                 derniere.strftime("%H:%M"))
+        cibles = []
 
     def une(t: Titre) -> list[dict[str, Any]]:
         for essai in range(2):
@@ -1428,7 +1437,11 @@ def actualites_tous(titres: list[Titre], base: Path | None) -> dict[str, list[di
                 nouvelles += fut.result()
             except Exception:  # noqa: BLE001
                 echecs += 1
-    log.info("Actualités : %d articles de sources reconnues (%d titre(s) sans réponse)", len(nouvelles), echecs)
+    if cibles:
+        log.info("Actualités : %d articles de sources reconnues (%d titre(s) sans réponse)", len(nouvelles), echecs)
+        if marqueur is not None and echecs < len(cibles):
+            marqueur.parent.mkdir(parents=True, exist_ok=True)
+            marqueur.write_text(datetime.now().isoformat(timespec="minutes"))
     df = pd.DataFrame(nouvelles)
     if base is not None and not df.empty:
         df_base = df.assign(themes=df["themes"].map(lambda x: "|".join(x)),

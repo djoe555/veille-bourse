@@ -2,7 +2,7 @@
 
 Du lundi au vendredi, **toutes les 2 heures de 8h à minuit (heure du Maroc)**, le programme :
 
-1. analyse **178 titres** : 20 actions marocaines, 77 européennes, 64 américaines et 17 ETF, répartis par secteur (Tech, Semi-conducteurs, Pétrole & gaz, Nucléaire & uranium, Électricité & renouvelables, Banques, Santé, Luxe & conso, Défense, Auto, Télécoms, Matériaux, BTP, ETF) ;
+1. analyse **236 titres** : les **78 sociétés cotées à la Bourse de Casablanca**, 77 actions européennes, 64 américaines et 17 ETF, répartis par secteur (Tech, Semi-conducteurs, Pétrole & gaz, Nucléaire & uranium, Électricité & renouvelables, Banques, Santé, Luxe & conso, Défense, Auto, Télécoms, Matériaux, BTP, ETF) ;
 2. compare le cours actuel aux **plus bas sur 3 mois, 6 mois, 1 an et 2 ans** ;
 3. calcule les indicateurs (MM50/MM200, RSI, Bollinger, volume, volatilité, performance comparée au marché ; pour les actions : PER, dividende, dette, croissance), un **score sur 10** et un verdict 🟢 🟡 🔴 ⚪ ;
 4. met à jour **l'appli iPhone** (filtres par marché et par secteur, graphique, explication de chaque indicateur) ;
@@ -13,7 +13,7 @@ Du lundi au vendredi, **toutes les 2 heures de 8h à minuit (heure du Maroc)**, 
 | Fichier | Rôle |
 |---|---|
 | `veille_bourse.py` | Le programme (données, indicateurs, score, e-mail, export pour l'appli) |
-| `config.yaml` | Les 178 titres, l'adresse e-mail, la marge d'alerte, l'adresse de l'appli |
+| `config.yaml` | Les 236 titres, l'adresse e-mail, la marge d'alerte, l'adresse de l'appli |
 | `app/` | L'appli web installable sur iPhone (`index.html`, icônes, manifest, mode hors ligne) |
 | `requirements.txt` | Bibliothèques Python |
 | `.github/workflows/veille_bourse.yml` | Lancement automatique chaque soir et publication de l'appli |
@@ -52,7 +52,7 @@ L'icône « Veille Bourse » apparaît sur l'écran d'accueil. Elle s'ouvre en p
 ## Utiliser l'appli
 
 - **🔔 Alertes** : les titres proches d'un plus bas, triés par score.
-- **📋 Tous** : les 178 titres, avec filtres Maroc / Europe / USA / ETF, par secteur, et recherche.
+- **📋 Tous** : les 236 titres, avec filtres Maroc / Europe / USA / ETF, par secteur, et recherche.
 - **Tri** : score, proche du plus bas sur 1 an ou 3 mois, plus forte baisse, RSI le plus bas, nom.
 - **Les 4 points** sous le prix : plus bas 3M · 6M · 1A · 2A. Rouge = atteint. ‼️ = alerte prioritaire (toutes les périodes).
 - **Touche un titre** pour voir son graphique (3M / 6M / 1A / 2A, avec le plus bas en pointillés), le tableau des plus bas et plus hauts, la lecture rapide, les indicateurs et le détail du score.
@@ -104,7 +104,7 @@ Chaque soir, le programme récupère sur Google Actualités les articles des **6
 - **Thèmes :** 💰 résultats · 🏦 dette & notation · 💳 crédit bancaire (créances en souffrance, coût du risque…) · 💵 dividende & capital · 🤝 opérations · 📝 activité & contrats · 🎯 analystes · ⚖️ juridique & régulation · 👔 direction · ⚠️ risques.
 - **Ton** (🟢 / 🔴 / ⚪) et **impact « fort »** pour les thèmes qui font bouger un cours. Le ton tient compte des indicateurs « mauvais quand ils montent » : une hausse des créances en souffrance ou de l'endettement compte comme négative.
 - Les actualités fortes des 30 derniers jours entrent dans l'**aide à la décision**. Une actualité négative forte de moins de 2 semaines empêche le verdict « Favorable ».
-- Tout est enregistré dans `data/actualites/`.
+- Tout est enregistré dans `data/actualites/`. Pour ne pas être bloqué par Google Actualités, la collecte se fait au plus toutes les ~4 h ; entre-temps, l'appli utilise les articles déjà enregistrés.
 
 Le classement se fait par mots-clés : il repère bien les sujets, mais lis toujours le titre avant de décider. Si une entreprise a peu de résultats ou des articles hors sujet, ajuste `recherche` et `alias` dans `config.yaml`.
 

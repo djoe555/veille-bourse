@@ -40,7 +40,7 @@ indices_reference:
 #  Pour en retirer un : supprimer la ligne (ou la commenter avec #).
 # ---------------------------------------------------------------------
 titres:
-  # ================= MAROC — Bourse de Casablanca (20) =================
+  # ================= MAROC — Bourse de Casablanca (77 sociétés) =================
   - { nom: Attijariwafa bank,            code: ATW , isin: MA0000012445, secteur: Banques & assurance,           marche: MA, devise: MAD }
   - { nom: Maroc Telecom,                code: IAM , isin: MA0000011488, secteur: Télécoms,                      marche: MA, devise: MAD, alias: "Itissalat Al-Maghrib, IAM" }
   - { nom: Banque Centrale Populaire,    code: BCP , isin: MA0000011884, secteur: Banques & assurance,           marche: MA, devise: MAD, recherche: "BCP", alias: "Banque Centrale Populaire, Banque Populaire, Groupe BCP" }
@@ -61,6 +61,75 @@ titres:
   - { nom: HPS,                          code: HPS , isin: MA0000011611, secteur: Tech & logiciels,              marche: MA, devise: MAD, alias: "Hightech Payment Systems" }
   - { nom: TGCC,                         code: TGC , isin: MA0000012528, secteur: Immobilier & BTP,              marche: MA, devise: MAD }
   - { nom: Douja Prom Addoha,            code: ADH , isin: MA0000011512, secteur: Immobilier & BTP,              marche: MA, devise: MAD, recherche: "Addoha" }
+
+
+  # --- Maroc : autres sociétés cotées à la Bourse de Casablanca ---
+  # Banques & assurance
+  - { nom: "Crédit du Maroc", code: CDM, secteur: Banques & assurance, marche: MA, devise: MAD }
+  - { nom: "BMCI", code: BCI, secteur: Banques & assurance, marche: MA, devise: MAD, alias: "Banque Marocaine pour le Commerce et l'Industrie" }
+  - { nom: "CFG Bank", code: CFG, secteur: Banques & assurance, marche: MA, devise: MAD }
+  - { nom: "SanlamAllianz Maroc", code: SAH, secteur: Banques & assurance, marche: MA, devise: MAD, alias: "Sanlam Maroc, SanlamAllianz, Saham Assurance" }
+  - { nom: "AtlantaSanad", code: ATL, secteur: Banques & assurance, marche: MA, devise: MAD, alias: "Atlanta Sanad" }
+  - { nom: "Cash Plus", code: CAP, secteur: Banques & assurance, marche: MA, devise: MAD }
+  - { nom: "Eqdom", code: EQD, secteur: Banques & assurance, marche: MA, devise: MAD }
+  - { nom: "Salafin", code: SLF, secteur: Banques & assurance, marche: MA, devise: MAD }
+  - { nom: "Maghrebail", code: MAB, secteur: Banques & assurance, marche: MA, devise: MAD }
+  - { nom: "Maroc Leasing", code: MLE, secteur: Banques & assurance, marche: MA, devise: MAD }
+  - { nom: "AFMA", code: AFM, secteur: Banques & assurance, marche: MA, devise: MAD }
+  - { nom: "Agma", code: AGM, secteur: Banques & assurance, marche: MA, devise: MAD }
+  # Immobilier & BTP
+  - { nom: "SGTM", code: GTM, secteur: Immobilier & BTP, marche: MA, devise: MAD, alias: "Société Générale des Travaux du Maroc" }
+  - { nom: "Alliances Développement Immobilier", code: ADI, secteur: Immobilier & BTP, marche: MA, devise: MAD, alias: "Alliances" }
+  - { nom: "Aradei Capital", code: ARD, secteur: Immobilier & BTP, marche: MA, devise: MAD }
+  - { nom: "Jet Contractors", code: JET, secteur: Immobilier & BTP, marche: MA, devise: MAD }
+  - { nom: "Résidences Dar Saada", code: RDS, secteur: Immobilier & BTP, marche: MA, devise: MAD, alias: "Dar Saada" }
+  - { nom: "Immorente Invest", code: IMO, secteur: Immobilier & BTP, marche: MA, devise: MAD, alias: "Immorente" }
+  - { nom: "Balima", code: BAL, secteur: Immobilier & BTP, marche: MA, devise: MAD }
+  - { nom: "Rebab Company", code: REB, secteur: Immobilier & BTP, marche: MA, devise: MAD, alias: "Rebab" }
+  # Matériaux & mines
+  - { nom: "SMI (Imiter)", code: SMI, secteur: Matériaux & mines, marche: MA, devise: MAD, recherche: "SMI", alias: "Société Métallurgique d'Imiter" }
+  - { nom: "Compagnie Minière de Touissit", code: CMT, secteur: Matériaux & mines, marche: MA, devise: MAD, alias: "Touissit" }
+  - { nom: "Sonasid", code: SID, secteur: Matériaux & mines, marche: MA, devise: MAD }
+  - { nom: "Aluminium du Maroc", code: ALM, secteur: Matériaux & mines, marche: MA, devise: MAD }
+  - { nom: "SNEP", code: SNP, secteur: Matériaux & mines, marche: MA, devise: MAD }
+  - { nom: "Colorado", code: COL, secteur: Matériaux & mines, marche: MA, devise: MAD, recherche: "Colorado Maroc", alias: "Colorado" }
+  - { nom: "Maghreb Oxygène", code: MOX, secteur: Matériaux & mines, marche: MA, devise: MAD }
+  - { nom: "Zellidja", code: ZDJ, secteur: Matériaux & mines, marche: MA, devise: MAD }
+  - { nom: "Med Paper", code: MDP, secteur: Matériaux & mines, marche: MA, devise: MAD }
+  # Luxe & consommation
+  - { nom: "Lesieur Cristal", code: LES, secteur: Luxe & consommation, marche: MA, devise: MAD }
+  - { nom: "Société des Boissons du Maroc", code: SBM, secteur: Luxe & consommation, marche: MA, devise: MAD, alias: "SBM" }
+  - { nom: "Les Eaux Minérales d'Oulmès", code: OUL, secteur: Luxe & consommation, marche: MA, devise: MAD, recherche: "Oulmès", alias: "Oulmes" }
+  - { nom: "Mutandis", code: MUT, secteur: Luxe & consommation, marche: MA, devise: MAD }
+  - { nom: "Unimer", code: UMR, secteur: Luxe & consommation, marche: MA, devise: MAD }
+  - { nom: "Dari Couspate", code: DRI, secteur: Luxe & consommation, marche: MA, devise: MAD }
+  - { nom: "Cartier Saada", code: CRS, secteur: Luxe & consommation, marche: MA, devise: MAD }
+  - { nom: "Risma", code: RIS, secteur: Luxe & consommation, marche: MA, devise: MAD }
+  # Automobile
+  - { nom: "Auto Hall", code: ATH, secteur: Automobile, marche: MA, devise: MAD }
+  - { nom: "Auto Nejma", code: NEJ, secteur: Automobile, marche: MA, devise: MAD }
+  - { nom: "Ennakl", code: NKL, secteur: Automobile, marche: MA, devise: MAD }
+  # Santé
+  - { nom: "Vicenne", code: VCN, secteur: Santé, marche: MA, devise: MAD }
+  - { nom: "Promopharm", code: PRO, secteur: Santé, marche: MA, devise: MAD }
+  # Tech & logiciels
+  - { nom: "Disway", code: DWY, secteur: Tech & logiciels, marche: MA, devise: MAD }
+  - { nom: "Microdata", code: MIC, secteur: Tech & logiciels, marche: MA, devise: MAD }
+  - { nom: "Disty Technologies", code: DYT, secteur: Tech & logiciels, marche: MA, devise: MAD, alias: "Disty" }
+  - { nom: "M2M Group", code: M2M, secteur: Tech & logiciels, marche: MA, devise: MAD }
+  - { nom: "S2M", code: S2M, secteur: Tech & logiciels, marche: MA, devise: MAD }
+  - { nom: "T2S Group", code: T2S, secteur: Tech & logiciels, marche: MA, devise: MAD, alias: "T2S" }
+  - { nom: "Involys", code: INV, secteur: Tech & logiciels, marche: MA, devise: MAD }
+  - { nom: "IB Maroc.com", code: IBC, secteur: Tech & logiciels, marche: MA, devise: MAD, alias: "IB Maroc" }
+  # Industrie, défense & transport
+  - { nom: "CMGP Group", code: CMG, secteur: "Industrie, défense & transport", marche: MA, devise: MAD, alias: "CMGP" }
+  - { nom: "Delta Holding", code: DHO, secteur: "Industrie, défense & transport", marche: MA, devise: MAD }
+  - { nom: "CTM", code: CTM, secteur: "Industrie, défense & transport", marche: MA, devise: MAD }
+  - { nom: "Stokvis Nord Afrique", code: SNA, secteur: "Industrie, défense & transport", marche: MA, devise: MAD, alias: "Stokvis" }
+  - { nom: "Fenie Brossette", code: FBR, secteur: "Industrie, défense & transport", marche: MA, devise: MAD }
+  - { nom: "Stroc Industrie", code: STR, secteur: "Industrie, défense & transport", marche: MA, devise: MAD, alias: "Stroc" }
+  - { nom: "SRM (Réalisations Mécaniques)", code: SRM, secteur: "Industrie, défense & transport", marche: MA, devise: MAD, recherche: "SRM Maroc", alias: "SRM" }
+  - { nom: "Afric Industries", code: AFI, secteur: "Industrie, défense & transport", marche: MA, devise: MAD }
 
   # ================= EUROPE =================
   # --- Tech & logiciels / semi-conducteurs ---
