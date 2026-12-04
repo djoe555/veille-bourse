@@ -27,6 +27,7 @@ import argparse
 import json
 import logging
 import math
+import re
 import os
 import smtplib
 import sys
@@ -50,7 +51,7 @@ PERIODES: list[tuple[str, int]] = [("3 mois", 3), ("6 mois", 6), ("1 an", 12), (
 # Poids de chaque période dans le score "prix bas" (total = 3 points)
 POIDS_PERIODES = {"3 mois": 0.5, "6 mois": 0.5, "1 an": 1.0, "2 ans": 1.0}
 
-ANNEES_HISTORIQUE = 3  # 2 ans + marge pour la MM200
+ANNEES_HISTORIQUE = 10  # long historique : probabilités sur situations passées comparables
 MEDIAS24_API = "https://medias24.com/content/api"
 HTTP_HEADERS = {"User-Agent": "Mozilla/5.0 (veille-bourse)"}
 
@@ -74,6 +75,13 @@ class Titre:
     isin: str | None = None  # Casablanca (secours Medias24)
     code: str | None = None  # Casablanca : code valeur (ex. ATW, IAM)
     fichier: str | None = None  # CSV
+    # Informations facultatives saisies à la main (ex. notes BMCE Capital Bourse, Attijari…)
+    objectif: float | None = None  # objectif de cours des analystes
+    recommandation: str | None = None  # ex. Acheter, Accumuler, Conserver, Alléger
+    per: float | None = None
+    dividende: float | None = None  # rendement en %
+    recherche: str | None = None  # nom à chercher dans les actualités (si différent du nom affiché)
+    alias: str | None = None  # autres noms possibles dans les titres d'articles, séparés par des virgules
 
     def __post_init__(self) -> None:
         if not self.source:
@@ -462,7 +470,7 @@ def _tv_decouper(brut: str) -> list[str]:
     return messages
 
 
-def charger_tradingview_historique(code: str, seances: int = 560) -> pd.DataFrame:
+def charger_tradingview_historique(code: str, seances: int = 2600) -> pd.DataFrame:
     """Historique journalier (OHLCV) d'une action de la Bourse de Casablanca via TradingView."""
     import random
     import string
@@ -693,6 +701,11 @@ class Resultat:
     drapeaux: list[str]
     lectures: list[str]
     historique: pd.Series | None = None
+    df_complet: pd.DataFrame | None = None  # historique complet (base de données, probabilités)
+    proba: dict[str, Any] | None = None
+    decision: dict[str, Any] | None = None
+    carnet: dict[str, Any] | None = None
+    actualites: list[dict[str, Any]] = field(default_factory=list)
 
     @property
     def periodes_touchees(self) -> list[str]:
@@ -914,6 +927,7 @@ def analyser(t: Titre, df: pd.DataFrame, indice: pd.DataFrame | None,
                  score, verdict, criteres, drapeaux, [])
     r.lectures = lire_indicateurs(r)
     r.historique = df["Close"][df.index > df.index[-1] - pd.DateOffset(months=24)]
+    r.df_complet = df
     return r
 
 
@@ -1037,6 +1051,28 @@ GLOSSAIRE: list[tuple[str, str]] = [
      "Somme de points sur cinq familles : prix bas (3 pts), survente (2), tendance/retournement (2), "
      "comportement vs marché (1), fondamentaux (2). Si une famille n'est pas disponible (ETF, actions marocaines "
      "sans fondamentaux), le score est ramené sur 10 avec les familles disponibles."),
+    ("Probabilités historiques (1, 3, 6 mois)",
+     "Pour chaque titre, on cherche dans ses ~10 dernières années les jours où il était dans une situation "
+     "semblable à aujourd'hui : même distance à son plus bas sur 1 an (par tranches), RSI proche (± 10 points) et "
+     "même tendance longue (MM50 au-dessus ou en dessous de la MM200). On regarde ensuite ce que le cours a fait "
+     "1, 3 et 6 mois plus tard. <b>Probabilité de hausse</b> = part des cas où le cours était plus haut. "
+     "<b>Gain médian</b> = résultat du cas « du milieu ». <b>Scénario défavorable</b> = résultat des 10 % de cas "
+     "les pires. On compare aussi à la probabilité « en temps normal » (tous les jours de l'historique) : si la "
+     "situation actuelle ne fait pas mieux que le hasard, ce n'est pas un vrai signal. <b>Épisodes</b> = nombre de "
+     "périodes distinctes (des jours qui se suivent comptent pour un seul épisode) : moins de 5, c'est fragile."),
+    ("Aide à la décision",
+     "Synthèse des arguments pour et contre : probabilités historiques, plus bas atteints, tendance, RSI, "
+     "comportement par rapport au marché, valorisation, objectif des analystes si tu l'as saisi, et signaux "
+     "d'alarme. <b>Favorable</b> : hausse dans au moins 60 % des cas comparables, mieux qu'en temps normal, gain "
+     "médian positif, score ≥ 5 et aucun signal d'alarme. <b>Défavorable</b> : moins de 50 % de hausse, gain médian "
+     "négatif ou signal d'alarme. Sinon <b>Neutre</b>. La <b>confiance</b> dépend du nombre d'épisodes comparables "
+     "(élevée ≥ 8, moyenne ≥ 5, sinon faible). Le passé ne garantit pas l'avenir."),
+    ("Carnet d'ordres (Maroc)",
+     "Plusieurs fois par séance, on relève pour chaque action marocaine le <b>meilleur prix acheteur</b> (le plus "
+     "haut prix auquel quelqu'un veut acheter) et le <b>meilleur prix vendeur</b> (le plus bas prix auquel quelqu'un "
+     "veut vendre). L'<b>écart</b> entre les deux mesure la liquidité : plus il est faible, plus il est facile "
+     "d'acheter ou vendre sans perdre. Les moyennes du jour aident à placer un ordre à cours limité réaliste. "
+     "Source : TradingView ; seules les meilleures limites sont disponibles, pas toute la profondeur du carnet."),
     ("Verdict",
      "🟢 Intéressant : proche d'un plus bas avec un bon score et aucun signal d'alarme. "
      "🟡 À surveiller : proche d'un plus bas mais signaux mitigés (souvent tendance encore baissière). "
@@ -1172,6 +1208,580 @@ def generer_texte(resultats: list[Resultat], erreurs: list[tuple[Titre, str]]) -
 
 
 # --------------------------------------------------------------------------------------
+# Actualités par entreprise : sources reconnues uniquement, classées par thème et impact
+# --------------------------------------------------------------------------------------
+GNEWS = "https://news.google.com/rss/search"
+JOURS_ACTUALITES = 60
+
+# Sources de presse économique reconnues (domaine -> nom affiché). Les autres sont ignorées.
+SOURCES_FIABLES = {
+    # Maroc
+    "medias24.com": "Médias24", "leseco.ma": "L'Economiste", "leconomiste.com": "L'Economiste",
+    "boursenews.ma": "Boursenews", "le360.com": "Le360", "lavieeco.com": "La Vie éco",
+    "challenge.ma": "Challenge", "lematin.ma": "Le Matin", "telquel.ma": "TelQuel",
+    "h24info.ma": "H24info", "hespress.com": "Hespress", "lopinion.ma": "L'Opinion",
+    "aujourdhui.ma": "Aujourd'hui le Maroc", "financenews.press.ma": "Finances News",
+    "ecoactu.ma": "EcoActu", "mapexpress.ma": "MAP", "mapnews.ma": "MAP", "ammc.ma": "AMMC",
+    "casablanca-bourse.com": "Bourse de Casablanca", "bkam.ma": "Bank Al-Maghrib",
+    "lesinspirations.ma": "Les Inspirations ÉCO", "leseco.info": "L'Economiste",
+    # France / Europe
+    "lesechos.fr": "Les Echos", "investir.lesechos.fr": "Investir", "lefigaro.fr": "Le Figaro",
+    "boursorama.com": "Boursorama", "zonebourse.com": "Zonebourse", "bfmtv.com": "BFM",
+    "latribune.fr": "La Tribune", "lemonde.fr": "Le Monde", "capital.fr": "Capital", "agefi.fr": "L'Agefi",
+    "challenges.fr": "Challenges", "usinenouvelle.com": "L'Usine Nouvelle", "boursier.com": "Boursier.com",
+    "abcbourse.com": "ABC Bourse", "cercle-finance.com": "Cercle Finance", "handelsblatt.com": "Handelsblatt",
+    "faz.net": "FAZ", "ilsole24ore.com": "Il Sole 24 Ore", "expansion.com": "Expansión",
+    "afp.com": "AFP",
+    # International / USA
+    "reuters.com": "Reuters", "bloomberg.com": "Bloomberg", "ft.com": "Financial Times", "wsj.com": "WSJ",
+    "cnbc.com": "CNBC", "marketwatch.com": "MarketWatch", "barrons.com": "Barron's", "apnews.com": "AP",
+    "finance.yahoo.com": "Yahoo Finance", "investing.com": "Investing.com", "economist.com": "The Economist",
+    "forbes.com": "Forbes", "fortune.com": "Fortune", "businessinsider.com": "Business Insider",
+    "nytimes.com": "New York Times", "theguardian.com": "The Guardian", "nasdaq.com": "Nasdaq",
+    "investors.com": "Investor's Business Daily", "spglobal.com": "S&P Global", "moodys.com": "Moody's",
+    "fitchratings.com": "Fitch Ratings",
+}
+
+THEMES: dict[str, list[str]] = {
+    "Résultats": ["resultat", "chiffre d'affaires", "benefice", "perte nette", "rnpg", "produit net bancaire",
+                  "pnb", "earnings", "revenue", "profit", "quarter", "trimestre", "semestre", "semestriel",
+                  "annuel", "guidance", "previsions", "ebitda", "marge"],
+    "Dette & notation": ["dette", "endettement", "emprunt", "obligataire", "obligation", "notation",
+                         "note de credit", "moody", "fitch", "s&p global ratings", "credit rating", "bonds",
+                         "refinanc", "credit syndique", "levee de fonds", "debt", "leverage"],
+    "Crédit bancaire": ["encours de credit", "credits a l'economie", "creances en souffrance", "cout du risque",
+                        "creances douteuses", "npl", "provisions", "loan", "lending", "credit immobilier",
+                        "credit a la consommation", "taux directeur"],
+    "Dividende & capital": ["dividende", "dividend", "rachat d'actions", "buyback", "share repurchase",
+                            "augmentation de capital", "split"],
+    "Opérations": ["acquisition", "rachete", "rachat de", "fusion", "cession", "merger", "acquire", "takeover",
+                   "opa", "ope ", "introduction en bourse", "ipo", "prise de participation", "filiale"],
+    "Activité & contrats": ["contrat", "commande", "remporte", "partenariat", "contract", "wins", "deal",
+                            "investissement", "usine", "projet", "lancement", "launch", "expansion"],
+    "Analystes": ["objectif de cours", "recommandation", "releve son objectif", "abaisse son objectif",
+                  "upgrade", "downgrade", "price target", "surponderer", "sous-ponderer", "relevement",
+                  "abaissement", "outperform", "underperform", "overweight", "underweight"],
+    "Juridique & régulation": ["enquete", "sanction", "amende", "ammc", "amf", "sec ", "plainte", "proces",
+                               "tribunal", "condamn", "investigation", "probe", "lawsuit", " fine", "antitrust",
+                               "regulateur", "conseil de la concurrence", "litige", "justice"],
+    "Direction": ["pdg", "directeur general", "ceo", "demission", "nomination", "nomme", "resign", "steps down",
+                  "appointed", "gouvernance", "president du conseil", "cfo"],
+    "Risques": ["cyberattaque", "piratage", "rappel", "recall", "greve", "strike", "incident", "accident",
+                "defaut de paiement", "faillite", "bankruptcy", "avertissement", "profit warning",
+                "redressement", "suspension de cotation", "suspendu"],
+}
+MOTS_NEGATIFS = ["baisse", "recul", "chute", "plonge", "deficit", "degrad", "abaisse", "downgrade",
+                 "avertissement", "warning", "sanction", "amende", "enquete", "plainte", "proces", "demission",
+                 "suspend", "faillite", "defaut", "cyberattaque", "rappel", "greve", "misses", "falls", "drops",
+                 "plunge", "slump", "lawsuit", "probe", "decline", "loss", "weak", "sous-ponderer", "underweight",
+                 "underperform", "inquiet", "deterior", "repli", "perte", "degringol", "effondr", "tumble",
+                 "cuts", "lowers", "miss "]
+MOTS_POSITIFS = ["hausse", "progress", "croissance", "record", "releve", "upgrade", "amelior", "depasse",
+                 "beats", "surge", "jumps", "rises", "strong", "remporte", "wins", "envol", "solide",
+                 "surponderer", "overweight", "outperform", "rebond", "raises", "boost", "tops", "renforce",
+                 "accelere", "bondit", "grimpe"]
+INDICATEURS_INVERSES = ["creances en souffrance", "cout du risque", "creances douteuses", "endettement",
+                        "dette nette", "taux de defaut", "chomage", "provisions pour risques", "non-performing"]
+THEMES_FORTS = {"Résultats", "Dette & notation", "Analystes", "Juridique & régulation", "Risques",
+                "Direction", "Crédit bancaire"}
+
+
+def _sans_accents(texte: str) -> str:
+    import unicodedata
+
+    return "".join(c for c in unicodedata.normalize("NFKD", texte.lower()) if not unicodedata.combining(c))
+
+
+def classer_actualite(titre: str) -> dict[str, Any]:
+    t = " " + _sans_accents(titre) + " "
+    themes = [nom for nom, mots in THEMES.items() if any(m in t for m in mots)]
+    neg = sum(m in t for m in MOTS_NEGATIFS)
+    pos = sum(m in t for m in MOTS_POSITIFS)
+    ton = 1 if pos > neg else -1 if neg > pos else 0
+    # Grandeurs « mauvaises quand elles montent » : une hausse est négative, une baisse positive
+    if any(m in t for m in INDICATEURS_INVERSES):
+        ton = -ton
+    if themes and ton != 0 and any(th in THEMES_FORTS for th in themes):
+        impact = "fort"
+    elif themes:
+        impact = "moyen"
+    else:
+        impact = "faible"
+    return {"themes": themes, "ton": ton, "impact": impact}
+
+
+def _requete_actus(t: Titre) -> tuple[str, dict[str, str], list[str]]:
+    """Requête Google Actualités + mots dont l'un doit figurer dans le titre (pertinence)."""
+    nom = t.recherche or re.sub(r"\s*\(.*?\)", "", t.nom).strip()
+    alias = [nom]
+    if t.code:
+        alias.append(t.code)
+    if t.ticker and re.fullmatch(r"[A-Z]{3,5}", t.ticker.split(".")[0]):
+        alias.append(t.ticker.split(".")[0])
+    alias += [a.strip() for a in str(t.alias or "").split(",") if a.strip()]
+    if t.marche == "MA":
+        q, langue = f'"{nom}" when:{JOURS_ACTUALITES}d', {"hl": "fr", "gl": "MA", "ceid": "MA:fr"}
+    elif t.marche == "US":
+        q, langue = f'"{nom}" (stock OR shares OR earnings) when:{JOURS_ACTUALITES}d', {
+            "hl": "en-US", "gl": "US", "ceid": "US:en"}
+    else:
+        q, langue = f'"{nom}" (action OR bourse OR résultats OR groupe) when:{JOURS_ACTUALITES}d', {
+            "hl": "fr", "gl": "FR", "ceid": "FR:fr"}
+    return q, langue, alias
+
+
+def _source_fiable(url: str) -> str | None:
+    from urllib.parse import urlparse
+
+    hote = urlparse(url or "").netloc.lower().removeprefix("www.")
+    for domaine, nom in SOURCES_FIABLES.items():
+        if hote == domaine or hote.endswith("." + domaine):
+            return nom
+    return None
+
+
+def collecter_actualites(t: Titre) -> list[dict[str, Any]]:
+    import xml.etree.ElementTree as ET
+    from email.utils import parsedate_to_datetime
+
+    q, langue, alias = _requete_actus(t)
+    r = requests.get(GNEWS, params={"q": q, **langue}, timeout=20,
+                     headers={"User-Agent": CB_HEADERS["User-Agent"]})
+    r.raise_for_status()
+    racine = ET.fromstring(r.content)
+    cles = [_sans_accents(a) for a in alias if len(a) >= 3]
+    vus, sortie = set(), []
+    for item in racine.iter("item"):
+        source_el = item.find("source")
+        source = _source_fiable(source_el.get("url", "") if source_el is not None else "")
+        if not source:
+            continue  # source non reconnue : ignorée
+        titre = (item.findtext("title") or "").strip()
+        if source_el is not None and source_el.text and titre.endswith(" - " + source_el.text.strip()):
+            titre = titre[: -len(source_el.text.strip()) - 3].strip()
+        tn = _sans_accents(titre)
+        if not any(re.search(r"(?<![a-z0-9])" + re.escape(c) + r"(?![a-z0-9])", tn) for c in cles):
+            continue  # l'entreprise n'est pas citée dans le titre : hors sujet
+        cle_doublon = re.sub(r"[^a-z0-9]", "", tn)[:80]
+        if cle_doublon in vus:
+            continue
+        vus.add(cle_doublon)
+        try:
+            publie = parsedate_to_datetime(item.findtext("pubDate") or "").strftime("%Y-%m-%d %H:%M")
+        except (TypeError, ValueError):
+            continue
+        sortie.append({"date_publication": publie, "id": t.identifiant, "titre": titre, "source": source,
+                       "lien": (item.findtext("link") or "").strip(), **classer_actualite(titre)})
+    return sortie
+
+
+def actualites_tous(titres: list[Titre], base: Path | None) -> dict[str, list[dict[str, Any]]]:
+    """Collecte en parallèle, enregistre en base, renvoie les 60 derniers jours par titre."""
+    from concurrent.futures import ThreadPoolExecutor
+
+    cibles = [t for t in titres if t.type != "etf"]
+    nouvelles: list[dict[str, Any]] = []
+    echecs = 0
+
+    def une(t: Titre) -> list[dict[str, Any]]:
+        for essai in range(2):
+            try:
+                return collecter_actualites(t)
+            except Exception as e:  # noqa: BLE001
+                log.debug("Actualités %s, essai %d : %s", t.nom, essai + 1, e)
+        raise RuntimeError(t.nom)
+
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        for t, fut in [(t, pool.submit(une, t)) for t in cibles]:
+            try:
+                nouvelles += fut.result()
+            except Exception:  # noqa: BLE001
+                echecs += 1
+    log.info("Actualités : %d articles de sources reconnues (%d titre(s) sans réponse)", len(nouvelles), echecs)
+    df = pd.DataFrame(nouvelles)
+    if base is not None and not df.empty:
+        df_base = df.assign(themes=df["themes"].map(lambda x: "|".join(x)),
+                            collecte=date.today().isoformat())
+        ecrire_table(base, "actualites", df_base, "date_publication")
+        df = lire_table(base, "actualites")  # base complète : garde les articles des jours précédents
+        df["themes"] = df["themes"].fillna("").map(lambda x: [s for s in str(x).split("|") if s])
+    elif base is not None:
+        df = lire_table(base, "actualites")
+        if not df.empty:
+            df["themes"] = df["themes"].fillna("").map(lambda x: [s for s in str(x).split("|") if s])
+    if df.empty:
+        return {}
+    limite = (date.today() - timedelta(days=JOURS_ACTUALITES)).isoformat()
+    df = df[df["date_publication"].astype(str) >= limite].sort_values("date_publication", ascending=False)
+    par_titre: dict[str, list[dict[str, Any]]] = {}
+    for ident, g in df.groupby("id"):
+        par_titre[str(ident)] = [
+            {"date": str(a["date_publication"])[:10], "titre": a["titre"], "source": a["source"], "lien": a["lien"],
+             "themes": a["themes"], "ton": int(a["ton"]), "impact": a["impact"]}
+            for a in g.head(15).to_dict("records")]
+    return par_titre
+
+
+# --------------------------------------------------------------------------------------
+# Probabilités historiques : que s'est-il passé quand le titre était dans la même situation ?
+# --------------------------------------------------------------------------------------
+HORIZONS = {"1 mois": 21, "3 mois": 63, "6 mois": 126}
+BANDES_ECART = [(-1e9, 3.0, "0 à 3 %"), (3.0, 8.0, "3 à 8 %"), (8.0, 15.0, "8 à 15 %"),
+                (15.0, 30.0, "15 à 30 %"), (30.0, 1e9, "plus de 30 %")]
+
+
+def _bande(v: float) -> int:
+    for i, (lo, hi, _) in enumerate(BANDES_ECART):
+        if lo < v <= hi:
+            return i
+    return len(BANDES_ECART) - 1
+
+
+def _episodes(positions: np.ndarray, ecart_min: int = 15) -> int:
+    """Nombre de périodes distinctes : des jours consécutifs comptent pour un seul épisode."""
+    if len(positions) == 0:
+        return 0
+    return int(1 + np.sum(np.diff(np.sort(positions)) > ecart_min))
+
+
+def probabilites(df: pd.DataFrame) -> dict[str, Any] | None:
+    """Compare la situation du jour aux jours passés semblables du même titre.
+
+    Situation = distance au plus bas sur 1 an (par tranches), niveau du RSI (± 10 points)
+    et tendance longue (MM50 au-dessus ou en dessous de la MM200). Si trop peu de cas,
+    on assouplit les critères (RSI puis tendance). Pour chaque horizon : probabilité de
+    hausse, gain médian, scénario défavorable (10 % des cas les pires), et pour 3 mois la
+    probabilité que le cours baisse encore d'au moins 5 % avant la fin de la période.
+    """
+    close = df["Close"].astype(float)
+    if len(close) < 400:
+        return None
+    bas_1an = df["Low"].rolling(252, min_periods=200).min()
+    ecart = (close / bas_1an - 1) * 100
+    rsi = rsi_wilder(close)
+    tendance = (close.rolling(50).mean() > close.rolling(200).mean()).where(close.rolling(200).count() >= 200)
+    e0, r0, t0 = ecart.iloc[-1], rsi.iloc[-1], tendance.iloc[-1]
+    if pd.isna(e0) or pd.isna(r0):
+        return None
+    b0 = _bande(float(e0))
+    bandes = ecart.map(lambda v: _bande(v) if pd.notna(v) else -1)
+    futurs = {h: close.shift(-n) / close - 1 for h, n in HORIZONS.items()}
+    # Plus bas atteint dans les 3 mois suivants (pour « attendre ou acheter maintenant »)
+    plus_bas_futur = close[::-1].rolling(63, min_periods=63).min()[::-1].shift(-1) / close - 1
+
+    base = (bandes == b0) & rsi.notna()
+    niveaux = [
+        ("même distance au plus bas, RSI proche, même tendance",
+         base & ((rsi - r0).abs() <= 10) & (tendance == t0)),
+        ("même distance au plus bas, même tendance", base & (tendance == t0)),
+        ("même distance au plus bas", base),
+    ]
+    choisi, masque = niveaux[-1]
+    for nom, m in niveaux:
+        valides = m & futurs["3 mois"].notna()
+        if valides.sum() >= 30 and _episodes(np.flatnonzero(valides.to_numpy())) >= 4:
+            choisi, masque = nom, m
+            break
+
+    resultats: dict[str, Any] = {}
+    for h, fut in futurs.items():
+        sel = masque & fut.notna()
+        tous = fut.dropna()
+        if sel.sum() < 10 or len(tous) < 100:
+            resultats[h] = None
+            continue
+        r = fut[sel]
+        resultats[h] = {
+            "proba_hausse": float((r > 0).mean()),
+            "gain_median_pct": float(r.median() * 100),
+            "defavorable_pct": float(r.quantile(0.10) * 100),
+            "favorable_pct": float(r.quantile(0.90) * 100),
+            "jours": int(sel.sum()),
+            "episodes": _episodes(np.flatnonzero(sel.to_numpy())),
+            "proba_hausse_normale": float((tous > 0).mean()),
+            "gain_median_normal_pct": float(tous.median() * 100),
+        }
+    sel3 = masque & plus_bas_futur.notna()
+    if resultats.get("3 mois") and sel3.sum() >= 10:
+        resultats["3 mois"]["proba_baisse_5_avant"] = float((plus_bas_futur[sel3] <= -0.05).mean())
+        resultats["3 mois"]["baisse_mediane_avant_pct"] = float(plus_bas_futur[sel3].median() * 100)
+    if not any(resultats.get(h) for h in HORIZONS):
+        return None
+    return {
+        "situation": (f"à {float(e0):.1f} % de son plus bas 1 an (tranche {BANDES_ECART[b0][2]}), "
+                      f"RSI {float(r0):.0f}, tendance longue "
+                      f"{'positive' if t0 is True or t0 == 1 else 'négative' if pd.notna(t0) else 'inconnue'}"
+                      ).replace(".", ","),
+        "criteres": choisi,
+        "annees": round(len(close) / 252, 1),
+        "horizons": resultats,
+    }
+
+
+def decision(r: "Resultat") -> dict[str, Any]:
+    """Synthèse argumentée : arguments pour / contre, verdict et niveau de confiance."""
+    pour: list[str] = []
+    contre: list[str] = []
+    p = (r.proba or {}).get("horizons", {}) if r.proba else {}
+    p3 = p.get("3 mois")
+    fmt = lambda v: f"{v:+.1f} %".replace(".", ",")  # noqa: E731
+    if p3:
+        ph, pn = p3["proba_hausse"] * 100, p3["proba_hausse_normale"] * 100
+        txt = (f"Dans cette situation, le cours était plus haut 3 mois après dans {ph:.0f} % des cas "
+               f"(contre {pn:.0f} % en temps normal), gain médian {fmt(p3['gain_median_pct'])}.")
+        (pour if ph >= 60 and ph >= pn else contre if ph < 50 else pour if ph >= pn else contre).append(txt)
+        if p3["defavorable_pct"] <= -15:
+            contre.append(f"Scénario défavorable (10 % des cas) : {fmt(p3['defavorable_pct'])} en 3 mois.")
+        if p3.get("proba_baisse_5_avant") is not None and p3["proba_baisse_5_avant"] >= 0.5:
+            contre.append(f"Dans {p3['proba_baisse_5_avant'] * 100:.0f} % des cas, le cours a encore baissé d'au moins "
+                          f"5 % dans les 3 mois : acheter en plusieurs fois peut être plus prudent.")
+        if p3["episodes"] < 5:
+            contre.append(f"Peu de situations comparables dans l'historique ({p3['episodes']} épisodes) : "
+                          f"probabilités à prendre avec prudence.")
+    p6 = p.get("6 mois")
+    if p6 and p6["proba_hausse"] >= 0.65 and p6["gain_median_pct"] > 0:
+        pour.append(f"À 6 mois : hausse dans {p6['proba_hausse'] * 100:.0f} % des cas, gain médian "
+                    f"{fmt(p6['gain_median_pct'])}.")
+    if r.en_alerte:
+        pour.append("Cours proche d'un plus bas (" + ", ".join(r.periodes_touchees) + ").")
+    i = r.ind
+    if i.get("mm50") and i.get("mm200"):
+        (pour if i["mm50"] > i["mm200"] else contre).append(
+            "Tendance longue positive (MM50 au-dessus de la MM200)." if i["mm50"] > i["mm200"]
+            else "Tendance longue négative (MM50 sous la MM200) : la baisse peut continuer.")
+    if i.get("rsi") is not None and i["rsi"] < 30:
+        pour.append(f"RSI {i['rsi']:.0f} : titre survendu, rebond technique fréquent.")
+    if i.get("perf_relative_3m") is not None and -20 <= i["perf_relative_3m"] < -15:  # < -20 : déjà en alarme
+        contre.append(f"Baisse bien plus forte que le marché sur 3 mois "
+                      f"({i['perf_relative_3m']:+.1f} points d'écart).".replace(".", ",", 1))
+    if i.get("volatilite_pct") and i["volatilite_pct"] > 40:
+        contre.append(f"Titre très volatil ({i['volatilite_pct']:.0f} % par an).")
+    f = r.fond or {}
+    if f.get("potentiel_pct") is not None:
+        (pour if f["potentiel_pct"] >= 15 else contre if f["potentiel_pct"] < 0 else pour).append(
+            f"Objectif des analystes : {fmt(f['potentiel_pct'])} de potentiel"
+            + (f" (recommandation « {f['recommandation']} »)." if f.get("recommandation") else "."))
+    if f.get("per") is not None and 0 < f["per"] <= 15:
+        pour.append(f"Valorisation modérée (PER {f['per']:.1f}).".replace(".", ",", 1))
+    for d in r.drapeaux:
+        contre.append("Signal d'alarme : " + d + ".")
+    limite_30 = (date.today() - timedelta(days=30)).isoformat()
+    limite_14 = (date.today() - timedelta(days=14)).isoformat()
+    fortes = [a for a in r.actualites if a["impact"] == "fort" and a["date"] >= limite_30]
+    neg = [a for a in fortes if a["ton"] < 0]
+    posi = [a for a in fortes if a["ton"] > 0]
+    jour = lambda a: f"{a['date'][8:10]}/{a['date'][5:7]}"  # noqa: E731
+    for a in neg[:3]:
+        contre.append(f"Actualité négative ({jour(a)}, {a['source']}, {', '.join(a['themes'])}) : {a['titre']}")
+    for a in posi[:3]:
+        pour.append(f"Actualité positive ({jour(a)}, {a['source']}, {', '.join(a['themes'])}) : {a['titre']}")
+    neg_recente = any(a["date"] >= limite_14 for a in neg)
+
+    # Verdict
+    if not p3:
+        verdict, niveau = "Données insuffisantes", "n"
+    elif r.drapeaux or p3["proba_hausse"] < 0.5 or p3["gain_median_pct"] < 0:
+        verdict, niveau = "Défavorable", "r"
+    elif (p3["proba_hausse"] >= 0.6 and p3["proba_hausse"] >= p3["proba_hausse_normale"]
+          and p3["gain_median_pct"] > 0 and r.score >= 5):
+        verdict, niveau = ("Neutre", "y") if neg_recente else ("Favorable", "g")
+        if neg_recente:
+            contre.append("Verdict ramené à « Neutre » : actualité négative importante il y a moins de 2 semaines.")
+    else:
+        verdict, niveau = "Neutre", "y"
+    eps = p3["episodes"] if p3 else 0
+    confiance = "élevée" if eps >= 8 else "moyenne" if eps >= 5 else "faible"
+    return {"verdict": verdict, "niveau": niveau, "confiance": confiance, "pour": pour, "contre": contre}
+
+
+# --------------------------------------------------------------------------------------
+# Carnet d'ordres Maroc : meilleur prix acheteur / vendeur relevés pendant la séance
+# --------------------------------------------------------------------------------------
+TV_CARNET = ["close", "bid", "ask", "volume", "change"]
+
+
+def releve_carnet(codes: list[str]) -> pd.DataFrame:
+    corps = {"symbols": {"tickers": [f"CSEMA:{c.upper()}" for c in codes], "query": {"types": []}},
+             "columns": TV_CARNET}
+    r = requests.post(TV_SCAN, json=corps, timeout=30, headers={
+        "User-Agent": CB_HEADERS["User-Agent"], "Origin": "https://www.tradingview.com",
+        "Referer": "https://www.tradingview.com/"})
+    r.raise_for_status()
+    from datetime import timezone
+
+    maintenant = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M")
+    lignes = []
+    for ligne in r.json().get("data") or []:
+        v = dict(zip(TV_CARNET, ligne.get("d") or []))
+        achat, vente = v.get("bid"), v.get("ask")
+        ecart = ((vente - achat) / ((vente + achat) / 2) * 100
+                 if isinstance(achat, (int, float)) and isinstance(vente, (int, float)) and achat > 0 and vente > 0
+                 else None)
+        lignes.append({"horodatage_utc": maintenant, "id": str(ligne.get("s", "")).split(":")[-1].upper(),
+                       "dernier": v.get("close"), "meilleur_achat": achat, "meilleure_vente": vente,
+                       "ecart_pct": round(ecart, 3) if ecart is not None else None,
+                       "volume_cumule": v.get("volume"), "variation_pct": v.get("change")})
+    return pd.DataFrame(lignes)
+
+
+def synthese_carnet(base: Path, code: str) -> dict[str, Any] | None:
+    """Moyennes des relevés du jour (et des 5 séances précédentes) pour une valeur."""
+    df = lire_table(base, "carnet")
+    if df.empty:
+        return None
+    df = df[df["id"] == code.upper()].copy()
+    if df.empty:
+        return None
+    df["jour"] = df["horodatage_utc"].astype(str).str[:10]
+    jours = []
+    for jour, g in df.groupby("jour"):
+        jours.append({"jour": jour, "releves": int(len(g)),
+                      "achat_moyen": _moy(g["meilleur_achat"]), "vente_moyenne": _moy(g["meilleure_vente"]),
+                      "ecart_moyen_pct": _moy(g["ecart_pct"]), "dernier": _dernier(g["dernier"]),
+                      "volume": _dernier(g["volume_cumule"])})
+    jours.sort(key=lambda j: j["jour"])
+    dernier = df.sort_values("horodatage_utc").iloc[-1]
+    return {"jours": jours[-6:], "dernier_releve": {
+        "horodatage_utc": str(dernier["horodatage_utc"]), "meilleur_achat": _num(dernier["meilleur_achat"]),
+        "meilleure_vente": _num(dernier["meilleure_vente"]), "ecart_pct": _num(dernier["ecart_pct"])}}
+
+
+def _num(v: Any) -> float | None:
+    try:
+        v = float(v)
+    except (TypeError, ValueError):
+        return None
+    return v if math.isfinite(v) else None
+
+
+def _moy(s: pd.Series) -> float | None:
+    s = pd.to_numeric(s, errors="coerce").dropna()
+    return float(s.mean()) if len(s) else None
+
+
+def _dernier(s: pd.Series) -> float | None:
+    s = pd.to_numeric(s, errors="coerce").dropna()
+    return float(s.iloc[-1]) if len(s) else None
+
+
+# --------------------------------------------------------------------------------------
+# Base de données : fichiers CSV mensuels (petits, versionnés dans GitHub), lus par DuckDB
+#   data/cours/AAAA-MM.csv     cours journaliers de chaque titre
+#   data/analyses/AAAA-MM.csv  indicateurs, score, probabilités et verdict, chaque soir
+#   data/carnet/AAAA-MM.csv    relevés du carnet d'ordres (Maroc) pendant la séance
+# --------------------------------------------------------------------------------------
+CLES_TABLES = {"cours": ["date", "id"], "analyses": ["date", "id"], "carnet": ["horodatage_utc", "id"],
+               "actualites": ["id", "lien"]}
+
+
+def lire_table(base: Path, table: str) -> pd.DataFrame:
+    fichiers = sorted((base / table).glob("*.csv"))
+    if not fichiers:
+        return pd.DataFrame()
+    return pd.concat([pd.read_csv(f) for f in fichiers], ignore_index=True)
+
+
+def ecrire_table(base: Path, table: str, df: pd.DataFrame, colonne_date: str) -> int:
+    """Ajoute / met à jour des lignes, un fichier par mois. Renvoie le nombre de fichiers modifiés."""
+    if df.empty:
+        return 0
+    dossier = base / table
+    dossier.mkdir(parents=True, exist_ok=True)
+    cles = CLES_TABLES[table]
+    df = df.copy()
+    df["_mois"] = df[colonne_date].astype(str).str[:7]
+    modifies = 0
+    for mois, bloc in df.groupby("_mois"):
+        chemin = dossier / f"{mois}.csv"
+        nouveau = bloc.drop(columns="_mois")
+        if chemin.exists():
+            ancien = pd.read_csv(chemin)
+            nouveau = pd.concat([ancien, nouveau], ignore_index=True)
+        nouveau = (nouveau.drop_duplicates(subset=cles, keep="last")
+                   .sort_values(cles).reset_index(drop=True))
+        texte = nouveau.to_csv(index=False, float_format="%.6g")
+        if not chemin.exists() or chemin.read_text(encoding="utf-8") != texte:
+            chemin.write_text(texte, encoding="utf-8")
+            modifies += 1
+    return modifies
+
+
+_COURS_BASE: dict[str, pd.DataFrame] = {}
+
+
+def historique_depuis_base(base: Path, t: Titre) -> pd.DataFrame | None:
+    """Repli : si toutes les sources tombent, on reprend l'historique déjà sauvegardé."""
+    if str(base) not in _COURS_BASE:
+        _COURS_BASE[str(base)] = lire_table(base, "cours")
+    df = _COURS_BASE[str(base)]
+    if df.empty:
+        return None
+    df = df[df["id"] == t.identifiant]
+    if len(df) < 30:
+        return None
+    out = pd.DataFrame({"Close": df["cloture"].to_numpy(), "Low": df["bas"].to_numpy(),
+                        "High": df["haut"].to_numpy(), "Volume": df["volume"].to_numpy()},
+                       index=pd.to_datetime(df["date"]))
+    return normaliser(out)
+
+
+def sauver_base(base: Path, resultats: list["Resultat"]) -> None:
+    connus = set(lire_table(base, "cours").get("id", pd.Series(dtype=str)).unique())
+    lignes_cours = []
+    for r in resultats:
+        if r.df_complet is None:
+            continue
+        df = r.df_complet
+        if r.titre.identifiant in connus:  # déjà en base : on ne réécrit que les 60 dernières séances
+            df = df.iloc[-60:]
+        lignes_cours.append(pd.DataFrame({
+            "date": df.index.strftime("%Y-%m-%d"), "id": r.titre.identifiant, "cloture": df["Close"].round(4),
+            "bas": df["Low"].round(4), "haut": df["High"].round(4), "volume": df["Volume"]}))
+    n1 = ecrire_table(base, "cours", pd.concat(lignes_cours, ignore_index=True), "date") if lignes_cours else 0
+
+    aujourd_hui = date.today().isoformat()
+    lignes = []
+    for r in resultats:
+        p = (r.proba or {}).get("horizons", {}) if r.proba else {}
+        ligne = {"date": aujourd_hui, "id": r.titre.identifiant, "nom": r.titre.nom, "marche": r.titre.marche,
+                 "secteur": r.titre.secteur, "type": r.titre.type, "devise": r.titre.devise,
+                 "date_cours": r.date_cours.isoformat(), "cours": round(r.cours, 4)}
+        for per, v in r.periodes.items():
+            cle = per.replace(" ", "")
+            ligne[f"plus_bas_{cle}"] = round(v["min"], 4)
+            ligne[f"ecart_{cle}_pct"] = round(v["ecart_pct"], 3)
+        for k in ("rsi", "mm50", "mm200", "pct_b", "volatilite_pct", "volume_relatif", "perf_3m_pct",
+                  "perf_relative_3m", "baisse_depuis_haut_pct"):
+            ligne[k] = r.ind.get(k)
+        for k in ("per", "rendement_pct", "dette_fp", "croissance_bpa_pct", "potentiel_pct"):
+            ligne[k] = (r.fond or {}).get(k)
+        for h in HORIZONS:
+            v = p.get(h) or {}
+            cle = h.replace(" ", "")
+            ligne[f"proba_hausse_{cle}"] = v.get("proba_hausse")
+            ligne[f"gain_median_{cle}_pct"] = v.get("gain_median_pct")
+        ligne.update({"score": r.score, "verdict": r.verdict, "alerte": r.en_alerte,
+                      "prioritaire": r.en_alerte and r.prioritaire,
+                      "decision": (r.decision or {}).get("verdict"), "confiance": (r.decision or {}).get("confiance")})
+        lignes.append(ligne)
+    n2 = ecrire_table(base, "analyses", pd.DataFrame(lignes), "date")
+    log.info("Base de données : %d fichier(s) cours, %d fichier(s) analyses mis à jour", n1, n2)
+
+
+def creer_duckdb(base: Path, chemin: Path) -> None:
+    """Construit un fichier DuckDB (tables cours, analyses, carnet) à partir des CSV de la base."""
+    import duckdb
+
+    con = duckdb.connect(str(chemin))
+    for table in CLES_TABLES:
+        motif = (base / table / "*.csv").as_posix()
+        if list((base / table).glob("*.csv")):
+            con.execute(f"CREATE OR REPLACE TABLE {table} AS SELECT * FROM read_csv_auto('{motif}', union_by_name=true)")
+    con.close()
+    log.info("Base DuckDB écrite : %s", chemin)
+
+
+# --------------------------------------------------------------------------------------
 # Export pour l'appli mobile
 # --------------------------------------------------------------------------------------
 def _propre(v: Any) -> Any:
@@ -1204,6 +1814,7 @@ def resultat_vers_dict(r: Resultat) -> dict[str, Any]:
         # Historique compact : date de départ + décalages en jours + clôtures
         "h": {"t0": t0, "d": [int((x - t0).days) for x in h.index] if t0 is not None else [],
               "c": [round(float(x), 2 if abs(x) >= 10 else 4) for x in h.to_numpy()]},
+        "proba": r.proba, "decision": r.decision, "carnet": r.carnet, "actualites": r.actualites,
     })
 
 
@@ -1288,7 +1899,23 @@ def fond_demo(i: int) -> dict[str, float | None]:
 # --------------------------------------------------------------------------------------
 # Programme principal
 # --------------------------------------------------------------------------------------
-def executer(config: Config, demo: bool) -> tuple[list[Resultat], list[tuple[Titre, str]]]:
+def enrichir_fond(r: Resultat) -> None:
+    """Ajoute les informations saisies à la main (PER, dividende, objectif d'analystes)."""
+    t, f = r.titre, dict(r.fond or {})
+    if t.per is not None:
+        f["per"] = float(t.per)
+    if t.dividende is not None:
+        f["rendement_pct"] = float(t.dividende)
+    if t.objectif:
+        f["objectif"] = float(t.objectif)
+        f["potentiel_pct"] = (float(t.objectif) / r.cours - 1) * 100
+    if t.recommandation:
+        f["recommandation"] = str(t.recommandation)
+    r.fond = f
+
+
+def executer(config: Config, demo: bool, base: Path | None = None
+             ) -> tuple[list[Resultat], list[tuple[Titre, str]]]:
     indices: dict[str, pd.DataFrame | None] = {}
     resultats: list[Resultat] = []
     erreurs: list[tuple[Titre, str]] = []
@@ -1316,7 +1943,14 @@ def executer(config: Config, demo: bool) -> tuple[list[Resultat], list[tuple[Tit
             resultats.append(analyser(t, df, indice, fond, config.marge_pct))
         except DonneesIndisponibles as e:
             log.warning("%s : %s", t.nom, e)
-            erreurs.append((t, str(e)))
+            df_base = historique_depuis_base(base, t) if base is not None and not demo else None
+            if df_base is not None:
+                r = analyser(t, df_base, None, {}, config.marge_pct)
+                r.lectures.append(f"Source indisponible aujourd'hui : analyse faite avec la base de données "
+                                  f"(dernier cours du {r.date_cours:%d/%m/%Y}).")
+                resultats.append(r)
+            else:
+                erreurs.append((t, str(e)))
         except Exception as e:  # noqa: BLE001 — un titre en erreur ne bloque pas les autres
             log.exception("Erreur inattendue sur %s", t.nom)
             erreurs.append((t, f"erreur inattendue : {e}"))
@@ -1346,6 +1980,36 @@ def executer(config: Config, demo: bool) -> tuple[list[Resultat], list[tuple[Tit
         manquants = [t.nom for t, _ in a_rattraper if str(t.code).upper() not in instantanes]
         if instantanes and manquants:
             log.warning("TradingView sans données pour : %s", ", ".join(manquants))
+
+    # Dernier repli Maroc : base de données ; puis enrichissements (probabilités, décision, carnet)
+    if base is not None and not demo:
+        for t, m in list(erreurs):
+            df_base = historique_depuis_base(base, t)
+            if df_base is not None:
+                r = analyser(t, df_base, None, {}, config.marge_pct)
+                r.lectures.append(f"Source indisponible aujourd'hui : analyse faite avec la base de données "
+                                  f"(dernier cours du {r.date_cours:%d/%m/%Y}).")
+                resultats.append(r)
+                erreurs = [(x, y) for x, y in erreurs if x is not t]
+    actus: dict[str, list[dict[str, Any]]] = {}
+    if not demo:
+        try:
+            actus = actualites_tous(config.titres, base)
+        except Exception as e:  # noqa: BLE001 — les actualités ne doivent jamais bloquer l'analyse
+            log.warning("Actualités indisponibles : %s", e)
+    for r in resultats:
+        r.actualites = actus.get(r.titre.identifiant, [])
+        enrichir_fond(r)
+        try:
+            r.proba = probabilites(r.df_complet) if r.df_complet is not None else None
+        except Exception as e:  # noqa: BLE001
+            log.warning("Probabilités impossibles pour %s : %s", r.titre.nom, e)
+        r.decision = decision(r)
+        if base is not None and r.titre.marche == "MA" and r.titre.code:
+            try:
+                r.carnet = synthese_carnet(base, r.titre.code)
+            except Exception as e:  # noqa: BLE001
+                log.warning("Carnet illisible pour %s : %s", r.titre.nom, e)
     return resultats, erreurs
 
 
@@ -1356,13 +2020,32 @@ def main() -> int:
     ap.add_argument("--demo", action="store_true", help="données fictives, sans connexion (implique --dry-run)")
     ap.add_argument("--sortie", default="rapport.html", help="fichier HTML écrit en --dry-run")
     ap.add_argument("--site", help="dossier où écrire l'appli (app/ + data.json), ex. _site")
+    ap.add_argument("--base", help="dossier de la base de données (par défaut : data/ à côté du programme)")
+    ap.add_argument("--carnet", action="store_true",
+                    help="relève seulement le carnet d'ordres des actions marocaines (pendant la séance)")
+    ap.add_argument("--duckdb", help="construit un fichier DuckDB à partir de la base, ex. veille.duckdb")
     ap.add_argument("-v", "--verbose", action="store_true")
     args = ap.parse_args()
     logging.basicConfig(level=logging.DEBUG if args.verbose else logging.INFO,
                         format="%(asctime)s %(levelname)s %(message)s")
 
     config = charger_config(Path(args.config))
-    resultats, erreurs = executer(config, args.demo)
+    base = Path(args.base) if args.base else (None if args.demo else config.dossier / "data")
+    if args.duckdb:
+        creer_duckdb(base or config.dossier / "data", Path(args.duckdb))
+        return 0
+    if args.carnet:
+        codes = [t.code for t in config.titres if t.source == "casablanca" and t.code]
+        releve = releve_carnet(codes)  # type: ignore[arg-type]
+        n = ecrire_table(base or config.dossier / "data", "carnet", releve, "horodatage_utc")
+        log.info("Carnet d'ordres : %d valeurs relevées (%d fichier(s) mis à jour)", len(releve), n)
+        return 0
+    resultats, erreurs = executer(config, args.demo, base)
+    if base is not None and resultats:
+        try:
+            sauver_base(base, resultats)
+        except Exception as e:  # noqa: BLE001 — la sauvegarde ne doit pas bloquer l'appli ni l'e-mail
+            log.error("Sauvegarde de la base impossible : %s", e)
     if not resultats:
         log.error("Aucun titre n'a pu être analysé.")
     html = generer_html(resultats, erreurs, config.marge_pct, config.app_url)
