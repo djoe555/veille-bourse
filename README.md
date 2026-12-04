@@ -86,6 +86,71 @@ cd _site && python -m http.server 8000                   # puis http://localhost
 - `marge_pct: 3.0` : alerte quand le cours est à moins de 3 % au-dessus d'un plus bas.
 - `envoyer_recap_sans_alerte: false` : e-mail uniquement les jours où il y a une alerte. Mets `true` pour un e-mail tous les soirs.
 
+## Aide à la décision (probabilités historiques)
+
+Pour chaque titre, le programme cherche, dans ses **~10 dernières années**, les jours où il était dans la même situation qu'aujourd'hui. Il compare trois critères : la distance au plus bas sur 1 an (par tranches), le RSI à ± 10 points près, et le sens de la tendance longue (MM50 au-dessus ou en dessous de la MM200). Il regarde ensuite ce que le cours a fait **1, 3 et 6 mois plus tard** :
+
+- **probabilité de hausse**, comparée à la probabilité « en temps normal » (si la situation ne fait pas mieux que le hasard, ce n'est pas un signal) ;
+- **gain médian** et **scénario défavorable** (résultat des 10 % de cas les pires) ;
+- **acheter maintenant ou attendre** : part des cas où le cours a encore baissé d'au moins 5 % dans les 3 mois ;
+- **nombre d'épisodes** indépendants : des jours qui se suivent comptent pour un seul épisode. En dessous de 5 épisodes, la confiance est faible.
+
+Une synthèse **Favorable / Neutre / Défavorable** est ensuite affichée, avec la liste des arguments pour et contre.
+
+## Actualités des entreprises
+
+Chaque soir, le programme récupère sur Google Actualités les articles des **60 derniers jours** qui citent l'entreprise dans leur titre. Il ne garde que ceux des **sources de presse économique reconnues** : Médias24, L'Economiste, Boursenews, Le360, La Vie éco, Challenge, Les Echos, Investir, Boursorama, Zonebourse, Reuters, Bloomberg, FT, WSJ, CNBC… Les blogs, les sites inconnus et les doublons sont écartés.
+
+- **Thèmes :** 💰 résultats · 🏦 dette & notation · 💳 crédit bancaire (créances en souffrance, coût du risque…) · 💵 dividende & capital · 🤝 opérations · 📝 activité & contrats · 🎯 analystes · ⚖️ juridique & régulation · 👔 direction · ⚠️ risques.
+- **Ton** (🟢 / 🔴 / ⚪) et **impact « fort »** pour les thèmes qui font bouger un cours. Le ton tient compte des indicateurs « mauvais quand ils montent » : une hausse des créances en souffrance ou de l'endettement compte comme négative.
+- Les actualités fortes des 30 derniers jours entrent dans l'**aide à la décision**. Une actualité négative forte de moins de 2 semaines empêche le verdict « Favorable ».
+- Tout est enregistré dans `data/actualites/`.
+
+Le classement se fait par mots-clés : il repère bien les sujets, mais lis toujours le titre avant de décider. Si une entreprise a peu de résultats ou des articles hors sujet, ajuste `recherche` et `alias` dans `config.yaml`.
+
+## Carnet d'ordres (Maroc)
+
+Pendant la séance, environ toutes les heures de 10h à 15h (heure du Maroc), le programme relève pour chaque action marocaine le **meilleur prix acheteur**, le **meilleur prix vendeur**, l'écart entre les deux, le dernier cours et le volume. L'appli affiche le dernier relevé et les **moyennes par jour**.
+
+- La source est TradingView, qui ne donne que les meilleures limites, pas toute la profondeur du carnet.
+- La Bourse de Casablanca et BMCE Capital Bourse bloquent les serveurs GitHub.
+- GitHub peut décaler les lancements planifiés de quelques minutes.
+
+## Base de données
+
+Tout est conservé dans le dossier `data/` du dépôt, mis à jour automatiquement :
+
+| Dossier | Contenu |
+|---|---|
+| `data/cours/` | Cours journaliers de chaque titre : clôture, plus bas, plus haut, volume (jusqu'à 10 ans) |
+| `data/analyses/` | Chaque soir : écarts aux plus bas, RSI, MM, score, probabilités, décision, alerte |
+| `data/carnet/` | Relevés du carnet d'ordres Maroc pendant la séance |
+| `data/actualites/` | Articles de presse par entreprise : thème, ton, impact, source, lien |
+
+Les données sont rangées en un fichier CSV par mois. Ces fichiers restent petits, donc le dépôt ne grossit presque pas, et DuckDB les lit directement. Si une source tombe un jour, le programme reprend l'historique depuis cette base.
+
+Pour avoir un fichier **DuckDB** sur ton PC :
+
+```bash
+git clone https://github.com/djoe555/veille-bourse.git && cd veille-bourse
+pip install -r requirements.txt duckdb
+python veille_bourse.py --duckdb veille.duckdb
+duckdb veille.duckdb
+```
+
+Exemples de requêtes :
+
+```sql
+-- Les titres « Favorable » du jour, par probabilité de hausse à 3 mois
+SELECT nom, cours, proba_hausse_3mois, gain_median_3mois_pct, confiance
+FROM analyses WHERE date = (SELECT max(date) FROM analyses) AND decision = 'Favorable'
+ORDER BY proba_hausse_3mois DESC;
+
+-- Prix acheteur / vendeur moyens par jour pour Attijariwafa
+SELECT substr(horodatage_utc, 1, 10) AS jour, avg(meilleur_achat), avg(meilleure_vente), avg(ecart_pct)
+FROM carnet WHERE id = 'ATW' GROUP BY jour ORDER BY jour;
+```
+
 ## Score sur 10
 
 | Famille | Points | Critères |
