@@ -71,17 +71,18 @@ class Titre:
     devise: str = "EUR"
     secteur: str = "Autre"
     ticker: str | None = None  # Yahoo
-    isin: str | None = None  # Casablanca
+    isin: str | None = None  # Casablanca (secours Medias24)
+    code: str | None = None  # Casablanca : code valeur (ex. ATW, IAM)
     fichier: str | None = None  # CSV
 
     def __post_init__(self) -> None:
         if not self.source:
-            self.source = "yahoo" if self.ticker else "casablanca" if self.isin else "csv"
+            self.source = "yahoo" if self.ticker else "casablanca" if (self.code or self.isin) else "csv"
         self.nom, self.secteur = str(self.nom), str(self.secteur)
 
     @property
     def identifiant(self) -> str:
-        return self.ticker or self.isin or self.fichier or self.nom
+        return self.ticker or self.code or self.isin or self.fichier or self.nom
 
 
 @dataclass
@@ -104,8 +105,8 @@ def charger_config(chemin: Path) -> Config:
     for t in titres:
         if t.source == "yahoo" and not t.ticker:
             raise ValueError(f"{t.nom} : 'ticker' obligatoire pour la source yahoo.")
-        if t.source == "casablanca" and not t.isin:
-            raise ValueError(f"{t.nom} : 'isin' obligatoire pour la source casablanca.")
+        if t.source == "casablanca" and not (t.code or t.isin):
+            raise ValueError(f"{t.nom} : 'code' (ou 'isin') obligatoire pour la source casablanca.")
         if t.source == "csv" and not t.fichier:
             raise ValueError(f"{t.nom} : 'fichier' obligatoire pour la source csv.")
         if t.source not in {"yahoo", "casablanca", "csv"}:
@@ -151,8 +152,8 @@ def _dates(serie: pd.Series) -> pd.DatetimeIndex:
         return pd.DatetimeIndex(pd.to_datetime(serie, unit=unite, errors="coerce"))
     texte = serie.astype(str)
     iso = texte.str.match(r"^\d{4}-\d{2}-\d{2}")
-    if iso.all():
-        return pd.DatetimeIndex(pd.to_datetime(texte, errors="coerce"))
+    if iso.all():  # on garde AAAA-MM-JJ : évite les fuseaux mélangés (heure d'été, Ramadan au Maroc)
+        return pd.DatetimeIndex(pd.to_datetime(texte.str[:10], format="%Y-%m-%d", errors="coerce"))
     return pd.DatetimeIndex(pd.to_datetime(texte, dayfirst=True, errors="coerce"))
 
 
@@ -260,17 +261,130 @@ def _medias24(params: dict[str, str]) -> pd.DataFrame:
     return _mapper_colonnes(brut)
 
 
-def charger_casablanca(isin: str) -> pd.DataFrame:
+# --- Bourse de Casablanca : API publique du site officiel (JSON:API Drupal) ---
+CB_SITE = "https://www.casablanca-bourse.com"
+CB_HISTO = CB_SITE + "/api/proxy/fr/api/bourse_data/instrument_history"
+CB_HEADERS = {
+    "User-Agent": ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                   "(KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"),
+    "Accept": "application/vnd.api+json",
+    "Accept-Language": "fr-FR,fr;q=0.9",
+    "Referer": CB_SITE + "/fr/live-market/marche-actions-listing",
+}
+_CB_IDS: dict[str, int] | None = None
+
+
+def _cb_get(url: str, params: Any = None, accept_html: bool = False) -> requests.Response:
+    headers = dict(CB_HEADERS)
+    if accept_html:
+        headers["Accept"] = "text/html,application/xhtml+xml"
+    r = requests.get(url, params=params, headers=headers, timeout=40)
+    r.raise_for_status()
+    return r
+
+
+def _cb_ids_symboles() -> dict[str, int]:
+    """Table code valeur -> identifiant interne du site (calculée une fois par exécution)."""
+    global _CB_IDS
+    if _CB_IDS is not None:
+        return _CB_IDS
+    import re
+
+    _CB_IDS = {}
+    page = _cb_get(CB_SITE + "/fr", accept_html=True).text
+    m = re.search(r'"buildId"\s*:\s*"([^"]+)"', page)
+    if not m:
+        raise DonneesIndisponibles("buildId introuvable sur casablanca-bourse.com")
+    liste = _cb_get(f"{CB_SITE}/_next/data/{m.group(1)}/fr/live-market/marche-actions-listing.json").json()
+    for bloc in liste["pageProps"]["node"]["field_vactory_paragraphs"]:
+        comp = bloc.get("field_vactory_component", {})
+        if comp.get("widget_id") != "bourse_data_listing:marches-actions":
+            continue
+        donnees = json.loads(comp["widget_data"])["extra_field"]["collection"]["data"]["data"]
+        for item in donnees:
+            try:
+                lien = item["relationships"]["symbol"]["links"]["related"]["href"]
+                attr = _cb_get(lien).json()["data"]["attributes"]
+                if attr.get("symbol") and attr.get("drupal_internal__id"):
+                    _CB_IDS[str(attr["symbol"]).upper()] = int(attr["drupal_internal__id"])
+            except Exception as e:  # noqa: BLE001
+                log.debug("Instrument ignoré : %s", e)
+    log.info("Bourse de Casablanca : %d valeurs référencées", len(_CB_IDS))
+    return _CB_IDS
+
+
+def _cb_historique(chemin_filtre: str, valeur: str, debut: date, fin: date) -> pd.DataFrame:
+    lignes: list[dict[str, Any]] = []
+    offset, limite = 0, 250
+    while True:
+        params = [
+            ("fields[instrument_history]", "symbol,created,openingPrice,coursCourant,highPrice,lowPrice,"
+                                           "cumulTitresEchanges,cumulVolumeEchange,closingPrice"),
+            ("sort[date-seance][path]", "created"),
+            ("sort[date-seance][direction]", "DESC"),
+            ("filter[published]", "1"),
+            ("filter[f-titre][condition][path]", chemin_filtre),
+            ("filter[f-titre][condition][operator]", "="),
+            ("filter[f-titre][condition][value]", valeur),
+            ("filter[f-debut][condition][path]", "field_seance_date"),
+            ("filter[f-debut][condition][operator]", ">="),
+            ("filter[f-debut][condition][value]", debut.isoformat()),
+            ("filter[f-fin][condition][path]", "field_seance_date"),
+            ("filter[f-fin][condition][operator]", "<="),
+            ("filter[f-fin][condition][value]", fin.isoformat()),
+            ("page[offset]", str(offset)),
+            ("page[limit]", str(limite)),
+        ]
+        data = _cb_get(CB_HISTO, params=params).json().get("data") or []
+        for item in data:
+            a = item.get("attributes", {})
+            cloture = a.get("closingPrice") or a.get("coursCourant")
+            lignes.append({"Date": a.get("created"), "Close": cloture, "Low": a.get("lowPrice"),
+                           "High": a.get("highPrice"), "Volume": a.get("cumulTitresEchanges")})
+        if len(data) < limite:
+            break
+        offset += limite
+    if not lignes:
+        return pd.DataFrame()
+    return _mapper_colonnes(pd.DataFrame(lignes))
+
+
+def charger_bourse_casablanca(code: str) -> pd.DataFrame:
     fin = date.today()
     debut = fin - timedelta(days=365 * ANNEES_HISTORIQUE + 10)
-    try:
-        df = _medias24(
-            {"method": "getPriceHistory", "ISIN": isin, "format": "json",
-             "from": debut.isoformat(), "to": fin.isoformat()}
-        )
-    except (requests.RequestException, ValueError, KeyError) as e:
-        raise DonneesIndisponibles(f"Bourse de Casablanca (Medias24) indisponible : {e}") from e
+    df = _cb_historique("symbol.symbol", code.upper(), debut, fin)  # filtre direct par code valeur
+    if df.empty:
+        ident = _cb_ids_symboles().get(code.upper())
+        if ident is None:
+            raise DonneesIndisponibles(f"Code {code} introuvable sur casablanca-bourse.com")
+        df = _cb_historique("symbol.meta.drupal_internal__target_id", str(ident), debut, fin)
+    if df.empty:
+        raise DonneesIndisponibles(f"Aucun historique pour {code} sur casablanca-bourse.com")
     return normaliser(df)
+
+
+def charger_medias24(isin: str) -> pd.DataFrame:
+    fin = date.today()
+    debut = fin - timedelta(days=365 * ANNEES_HISTORIQUE + 10)
+    df = _medias24({"method": "getPriceHistory", "ISIN": isin, "format": "json",
+                    "from": debut.isoformat(), "to": fin.isoformat()})
+    return normaliser(df)
+
+
+def charger_casablanca(t: "Titre") -> pd.DataFrame:
+    """Site officiel de la Bourse de Casablanca, puis Medias24 en secours."""
+    raisons = []
+    if t.code:
+        try:
+            return charger_bourse_casablanca(t.code)
+        except Exception as e:  # noqa: BLE001
+            raisons.append(f"casablanca-bourse.com : {e}")
+    if t.isin:
+        try:
+            return charger_medias24(t.isin)
+        except Exception as e:  # noqa: BLE001
+            raisons.append(f"Medias24 : {e}")
+    raise DonneesIndisponibles(" | ".join(raisons) or "aucune source")
 
 
 def charger_masi() -> pd.DataFrame:
@@ -292,7 +406,7 @@ def charger_historique(t: Titre, dossier: Path) -> pd.DataFrame:
     if t.source == "yahoo":
         return charger_yahoo(t.ticker)  # type: ignore[arg-type]
     if t.source == "casablanca":
-        return charger_casablanca(t.isin)  # type: ignore[arg-type]
+        return charger_casablanca(t)
     chemin = Path(t.fichier)  # type: ignore[arg-type]
     return charger_csv(chemin if chemin.is_absolute() else dossier / chemin)
 

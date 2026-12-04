@@ -27,7 +27,8 @@ indices_reference:
 
 # ---------------------------------------------------------------------
 #  Titres surveillés
-#    ticker -> Yahoo Finance (Europe, USA, ETF)   isin -> Bourse de Casablanca
+#    ticker -> Yahoo Finance (Europe, USA, ETF)
+#    code   -> code valeur Bourse de Casablanca (ATW, IAM…) ; isin -> secours Medias24
 #    fichier -> CSV local (secours)
 #    type: action (par défaut) | etf      marche: MA | EU | US
 #    devise: MAD | EUR | USD | GBp (pence, Londres) | CHF | DKK | NOK
@@ -36,26 +37,26 @@ indices_reference:
 # ---------------------------------------------------------------------
 titres:
   # ================= MAROC — Bourse de Casablanca (20) =================
-  - { nom: Attijariwafa bank,            isin: MA0000012445, secteur: Banques & assurance,           marche: MA, devise: MAD }
-  - { nom: Maroc Telecom,                isin: MA0000011488, secteur: Télécoms,                      marche: MA, devise: MAD }
-  - { nom: Banque Centrale Populaire,    isin: MA0000011884, secteur: Banques & assurance,           marche: MA, devise: MAD }
-  - { nom: Bank of Africa,               isin: MA0000012437, secteur: Banques & assurance,           marche: MA, devise: MAD }
-  - { nom: CIH Bank,                     isin: MA0000011454, secteur: Banques & assurance,           marche: MA, devise: MAD }
-  - { nom: Wafa Assurance,               isin: MA0000010928, secteur: Banques & assurance,           marche: MA, devise: MAD }
-  - { nom: LafargeHolcim Maroc,          isin: MA0000012320, secteur: Matériaux & mines,             marche: MA, devise: MAD }
-  - { nom: Ciments du Maroc,             isin: MA0000010506, secteur: Matériaux & mines,             marche: MA, devise: MAD }
-  - { nom: Managem,                      isin: MA0000011058, secteur: Matériaux & mines,             marche: MA, devise: MAD }
-  - { nom: TAQA Morocco,                 isin: MA0000012205, secteur: Électricité & renouvelables,   marche: MA, devise: MAD }
-  - { nom: Afriquia Gaz,                 isin: MA0000010951, secteur: Pétrole & gaz,                 marche: MA, devise: MAD }
-  - { nom: TotalEnergies Marketing Maroc, isin: MA0000012262, secteur: Pétrole & gaz,                marche: MA, devise: MAD }
-  - { nom: Cosumar,                      isin: MA0000012247, secteur: Luxe & consommation,           marche: MA, devise: MAD }
-  - { nom: Label'Vie,                    isin: MA0000011801, secteur: Luxe & consommation,           marche: MA, devise: MAD }
-  - { nom: Marsa Maroc,                  isin: MA0000012312, secteur: "Industrie, défense & transport", marche: MA, devise: MAD }
-  - { nom: Akdital,                      isin: MA0000012585, secteur: Santé,                         marche: MA, devise: MAD }
-  - { nom: Sothema,                      isin: MA0000012502, secteur: Santé,                         marche: MA, devise: MAD }
-  - { nom: HPS,                          isin: MA0000011611, secteur: Tech & logiciels,              marche: MA, devise: MAD }
-  - { nom: TGCC,                         isin: MA0000012528, secteur: Immobilier & BTP,              marche: MA, devise: MAD }
-  - { nom: Douja Prom Addoha,            isin: MA0000011512, secteur: Immobilier & BTP,              marche: MA, devise: MAD }
+  - { nom: Attijariwafa bank,            code: ATW , isin: MA0000012445, secteur: Banques & assurance,           marche: MA, devise: MAD }
+  - { nom: Maroc Telecom,                code: IAM , isin: MA0000011488, secteur: Télécoms,                      marche: MA, devise: MAD }
+  - { nom: Banque Centrale Populaire,    code: BCP , isin: MA0000011884, secteur: Banques & assurance,           marche: MA, devise: MAD }
+  - { nom: Bank of Africa,               code: BOA , isin: MA0000012437, secteur: Banques & assurance,           marche: MA, devise: MAD }
+  - { nom: CIH Bank,                     code: CIH , isin: MA0000011454, secteur: Banques & assurance,           marche: MA, devise: MAD }
+  - { nom: Wafa Assurance,               code: WAA , isin: MA0000010928, secteur: Banques & assurance,           marche: MA, devise: MAD }
+  - { nom: LafargeHolcim Maroc,          code: LHM , isin: MA0000012320, secteur: Matériaux & mines,             marche: MA, devise: MAD }
+  - { nom: Ciments du Maroc,             code: CMA , isin: MA0000010506, secteur: Matériaux & mines,             marche: MA, devise: MAD }
+  - { nom: Managem,                      code: MNG , isin: MA0000011058, secteur: Matériaux & mines,             marche: MA, devise: MAD }
+  - { nom: TAQA Morocco,                 code: TQM , isin: MA0000012205, secteur: Électricité & renouvelables,   marche: MA, devise: MAD }
+  - { nom: Afriquia Gaz,                 code: GAZ , isin: MA0000010951, secteur: Pétrole & gaz,                 marche: MA, devise: MAD }
+  - { nom: TotalEnergies Marketing Maroc, code: TMA , isin: MA0000012262, secteur: Pétrole & gaz,                marche: MA, devise: MAD }
+  - { nom: Cosumar,                      code: CSR , isin: MA0000012247, secteur: Luxe & consommation,           marche: MA, devise: MAD }
+  - { nom: Label'Vie,                    code: LBV , isin: MA0000011801, secteur: Luxe & consommation,           marche: MA, devise: MAD }
+  - { nom: Marsa Maroc,                  code: MSA , isin: MA0000012312, secteur: "Industrie, défense & transport", marche: MA, devise: MAD }
+  - { nom: Akdital,                      code: AKT , isin: MA0000012585, secteur: Santé,                         marche: MA, devise: MAD }
+  - { nom: Sothema,                      code: SOT , isin: MA0000012502, secteur: Santé,                         marche: MA, devise: MAD }
+  - { nom: HPS,                          code: HPS , isin: MA0000011611, secteur: Tech & logiciels,              marche: MA, devise: MAD }
+  - { nom: TGCC,                         code: TGC , isin: MA0000012528, secteur: Immobilier & BTP,              marche: MA, devise: MAD }
+  - { nom: Douja Prom Addoha,            code: ADH , isin: MA0000011512, secteur: Immobilier & BTP,              marche: MA, devise: MAD }
 
   # ================= EUROPE =================
   # --- Tech & logiciels / semi-conducteurs ---
