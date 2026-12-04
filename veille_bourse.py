@@ -3,7 +3,7 @@
 Veille des plus bas boursiers — alerte e-mail quotidienne.
 
 Pour chaque titre de config.yaml (actions / ETF : Maroc, Europe, USA) :
-  1. télécharge l'historique (Yahoo Finance, Bourse de Casablanca via Medias24, ou CSV local) ;
+  1. télécharge l'historique (Yahoo Finance, site officiel de la Bourse de Casablanca (Medias24 en secours), ou CSV local) ;
   2. calcule les plus bas sur 3 mois, 6 mois, 1 an, 2 ans et l'écart avec le cours actuel ;
   3. calcule des indicateurs techniques (MM50/MM200, RSI, Bollinger, volume, volatilité,
      performance relative au marché) et fondamentaux (PER, dividende, dette, croissance) ;
@@ -274,11 +274,63 @@ CB_HEADERS = {
 _CB_IDS: dict[str, int] | None = None
 
 
+_CB_VERIFY: bool | str = True
+
+
+def _cb_bundle_complet() -> str:
+    """Le site n'envoie pas son certificat intermédiaire : on le télécharge à l'adresse indiquée
+    dans son propre certificat (champ AIA « CA Issuers ») et on l'ajoute aux autorités de confiance
+    habituelles (certifi). La vérification TLS reste complète."""
+    import ssl
+    import tempfile
+
+    import certifi
+    from cryptography import x509
+    from cryptography.hazmat.primitives.serialization import Encoding
+    from cryptography.x509.oid import AuthorityInformationAccessOID, ExtensionOID
+
+    def emetteurs(cert: "x509.Certificate") -> list[str]:
+        try:
+            aia = cert.extensions.get_extension_for_oid(ExtensionOID.AUTHORITY_INFORMATION_ACCESS).value
+        except x509.ExtensionNotFound:
+            return []
+        return [d.access_location.value for d in aia
+                if d.access_method == AuthorityInformationAccessOID.CA_ISSUERS]
+
+    feuille = x509.load_pem_x509_certificate(
+        ssl.get_server_certificate(("www.casablanca-bourse.com", 443)).encode())
+    chaine: list[bytes] = []
+    a_traiter = emetteurs(feuille)
+    for _ in range(3):  # remonte au plus 3 niveaux d'intermédiaires
+        if not a_traiter:
+            break
+        brut = requests.get(a_traiter[0], timeout=30).content
+        try:
+            inter = x509.load_der_x509_certificate(brut)
+        except ValueError:
+            inter = x509.load_pem_x509_certificate(brut)
+        chaine.append(inter.public_bytes(Encoding.PEM))
+        a_traiter = emetteurs(inter) if inter.issuer != inter.subject else []
+    if not chaine:
+        raise DonneesIndisponibles("certificat intermédiaire de casablanca-bourse.com introuvable")
+    bundle = Path(tempfile.gettempdir()) / "casablanca_bourse_ca.pem"
+    bundle.write_bytes(Path(certifi.where()).read_bytes() + b"\n" + b"".join(chaine))
+    log.info("Bourse de Casablanca : %d certificat(s) intermédiaire(s) ajouté(s)", len(chaine))
+    return str(bundle)
+
+
 def _cb_get(url: str, params: Any = None, accept_html: bool = False) -> requests.Response:
+    global _CB_VERIFY
     headers = dict(CB_HEADERS)
     if accept_html:
         headers["Accept"] = "text/html,application/xhtml+xml"
-    r = requests.get(url, params=params, headers=headers, timeout=40)
+    try:
+        r = requests.get(url, params=params, headers=headers, timeout=40, verify=_CB_VERIFY)
+    except requests.exceptions.SSLError:
+        if _CB_VERIFY is not True:
+            raise
+        _CB_VERIFY = _cb_bundle_complet()  # chaîne complétée, vérification toujours active
+        r = requests.get(url, params=params, headers=headers, timeout=40, verify=_CB_VERIFY)
     r.raise_for_status()
     return r
 

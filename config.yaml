@@ -100,7 +100,7 @@ titres:
   # --- Santé ---
   - { nom: Sanofi,                  ticker: SAN.PA,    secteur: Santé,                       marche: EU, devise: EUR }
   - { nom: Novo Nordisk,            ticker: NOVO-B.CO, secteur: Santé,                       marche: EU, devise: DKK }
-  - { nom: Roche,                   ticker: ROG.SW,    secteur: Santé,                       marche: EU, devise: CHF }
+  - { nom: Roche (ADR),             ticker: RHHBY,     secteur: Santé,                       marche: EU, devise: USD }
   - { nom: Novartis,                ticker: NOVN.SW,   secteur: Santé,                       marche: EU, devise: CHF }
   - { nom: AstraZeneca,             ticker: AZN.L,     secteur: Santé,                       marche: EU, devise: GBp }
   - { nom: EssilorLuxottica,        ticker: EL.PA,     secteur: Santé,                       marche: EU, devise: EUR }
