@@ -1067,12 +1067,25 @@ GLOSSAIRE: list[tuple[str, str]] = [
      "médian positif, score ≥ 5 et aucun signal d'alarme. <b>Défavorable</b> : moins de 50 % de hausse, gain médian "
      "négatif ou signal d'alarme. Sinon <b>Neutre</b>. La <b>confiance</b> dépend du nombre d'épisodes comparables "
      "(élevée ≥ 8, moyenne ≥ 5, sinon faible). Le passé ne garantit pas l'avenir."),
+    ("Actualités",
+     "Les articles des 60 derniers jours qui citent l'entreprise dans leur titre, <b>uniquement de sources de presse "
+     "économique reconnues</b> (Médias24, L'Economiste, Boursenews, Le360, Les Echos, Reuters, Bloomberg…) ; "
+     "les autres sites et les doublons sont écartés. Chaque article est classé par <b>thème</b> (résultats, dette & "
+     "notation, crédit bancaire, dividende, opérations, juridique & régulation, direction, risques, analystes…), "
+     "avec un <b>ton</b> (🟢 positif, 🔴 négatif, ⚪ neutre) et un <b>impact</b> : « fort » pour les thèmes qui font "
+     "bouger un cours (résultats, notation, sanctions, avertissements, avis d'analystes…). Les actualités fortes "
+     "des 30 derniers jours entrent dans les arguments pour / contre ; une actualité négative forte de moins de "
+     "2 semaines empêche le verdict « Favorable ». Le classement se fait par mots-clés : lis toujours le titre."),
     ("Carnet d'ordres (Maroc)",
      "Plusieurs fois par séance, on relève pour chaque action marocaine le <b>meilleur prix acheteur</b> (le plus "
      "haut prix auquel quelqu'un veut acheter) et le <b>meilleur prix vendeur</b> (le plus bas prix auquel quelqu'un "
      "veut vendre). L'<b>écart</b> entre les deux mesure la liquidité : plus il est faible, plus il est facile "
      "d'acheter ou vendre sans perdre. Les moyennes du jour aident à placer un ordre à cours limité réaliste. "
-     "Source : TradingView ; seules les meilleures limites sont disponibles, pas toute la profondeur du carnet."),
+     "Source : TradingView ; seules les meilleures limites sont disponibles, pas toute la profondeur du carnet. "
+     "<b>Historique par jour</b> : ✓ = moyenne des relevés réels de la séance ; ≈ = estimation pour les jours sans "
+     "relevé (avant la mise en place, ou relevé manqué) : prix moyen ≈ (plus haut + plus bas + clôture) / 3 et écart "
+     "acheteur/vendeur estimé par la méthode de Corwin et Schultz à partir des plus hauts et plus bas, lissé sur 21 "
+     "séances. La <b>quantité</b> est le nombre réel de titres échangés dans la journée."),
     ("Verdict",
      "🟢 Intéressant : proche d'un plus bas avec un bon score et aucun signal d'alarme. "
      "🟡 À surveiller : proche d'un plus bas mais signaux mitigés (souvent tendance encore baissière). "
@@ -1139,13 +1152,21 @@ def _carte(r: Resultat) -> str:
     drap = ("<p class='ko'>⚠️ Signaux d'alarme : " + escape(" ; ".join(r.drapeaux)) + "</p>") if r.drapeaux else ""
     crit = "".join(f"<li>{escape(c)}</li>" for c in r.criteres) or "<li>Aucun critère favorable.</li>"
     lect = "".join(f"<li>{escape(l)}</li>" for l in r.lectures)
+    fortes = [a for a in r.actualites if a["impact"] == "fort"][:3]
+    actus = ("<p><b>Actualités importantes</b></p><ul>" + "".join(
+        f"<li>{'🟢' if a['ton'] > 0 else '🔴' if a['ton'] < 0 else '⚪'} {a['date'][8:10]}/{a['date'][5:7]} · "
+        f"{escape(a['source'])} — <a href='{escape(a['lien'])}'>{escape(a['titre'])}</a></li>" for a in fortes)
+        + "</ul>") if fortes else ""
+    dec = (f"<p><b>Aide à la décision : {escape(r.decision['verdict'])}</b> (confiance {escape(r.decision['confiance'])})"
+           + (f" — hausse à 3 mois dans {r.proba['horizons']['3 mois']['proba_hausse'] * 100:.0f} % des cas comparables"
+              if r.proba and r.proba.get('horizons', {}).get('3 mois') else "") + "</p>") if r.decision else ""
     return (
         f"<div class='{cls}'><h3>{escape(r.titre.nom)} <span class='muted'>{escape(r.titre.identifiant)} · "
         f"{r.titre.type.upper()} · {r.titre.marche}</span>{prio}</h3>"
         f"<p><b>{fmt_prix(r.cours, r.titre.devise)}</b> <span class='muted'>(clôture du {r.date_cours:%d/%m/%Y})</span>"
         f" &nbsp; {r.verdict} <span class='badge'>score {fmt_num(r.score)}/10</span></p>{drap}"
         f"{_tableau_periodes(r)}<p></p>{_tableau_indicateurs(r)}"
-        f"<p><b>Lecture</b></p><ul>{lect}</ul>"
+        f"{dec}{actus}<p><b>Lecture</b></p><ul>{lect}</ul>"
         f"<p><b>Détail du score</b></p><ul>{crit}</ul></div>"
     )
 
@@ -1245,7 +1266,8 @@ SOURCES_FIABLES = {
 THEMES: dict[str, list[str]] = {
     "Résultats": ["resultat", "chiffre d'affaires", "benefice", "perte nette", "rnpg", "produit net bancaire",
                   "pnb", "earnings", "revenue", "profit", "quarter", "trimestre", "semestre", "semestriel",
-                  "annuel", "guidance", "previsions", "ebitda", "marge"],
+                  "annuel", "guidance", "previsions", "ebitda", "marge", "sales", "deliveries", "ventes",
+                  "livraisons", "outlook", "forecast"],
     "Dette & notation": ["dette", "endettement", "emprunt", "obligataire", "obligation", "notation",
                          "note de credit", "moody", "fitch", "s&p global ratings", "credit rating", "bonds",
                          "refinanc", "credit syndique", "levee de fonds", "debt", "leverage"],
@@ -1262,7 +1284,7 @@ THEMES: dict[str, list[str]] = {
                   "upgrade", "downgrade", "price target", "surponderer", "sous-ponderer", "relevement",
                   "abaissement", "outperform", "underperform", "overweight", "underweight"],
     "Juridique & régulation": ["enquete", "sanction", "amende", "ammc", "amf", "sec ", "plainte", "proces",
-                               "tribunal", "condamn", "investigation", "probe", "lawsuit", " fine", "antitrust",
+                               "tribunal", "condamn", "investigation", "probe", "lawsuit", "fine", "fined", "antitrust",
                                "regulateur", "conseil de la concurrence", "litige", "justice"],
     "Direction": ["pdg", "directeur general", "ceo", "demission", "nomination", "nomme", "resign", "steps down",
                   "appointed", "gouvernance", "president du conseil", "cfo"],
@@ -1272,12 +1294,12 @@ THEMES: dict[str, list[str]] = {
 }
 MOTS_NEGATIFS = ["baisse", "recul", "chute", "plonge", "deficit", "degrad", "abaisse", "downgrade",
                  "avertissement", "warning", "sanction", "amende", "enquete", "plainte", "proces", "demission",
-                 "suspend", "faillite", "defaut", "cyberattaque", "rappel", "greve", "misses", "falls", "drops",
-                 "plunge", "slump", "lawsuit", "probe", "decline", "loss", "weak", "sous-ponderer", "underweight",
+                 "suspend", "faillite", "defaut", "cyberattaque", "rappel", "greve", "miss", "fall", "drop",
+                 "plung", "slump", "sink", "slid", "tumbl", "lawsuit", "probe", "decline", "loss", "weak", "sous-ponderer", "underweight",
                  "underperform", "inquiet", "deterior", "repli", "perte", "degringol", "effondr", "tumble",
-                 "cuts", "lowers", "miss "]
+                 "cut", "lower", "reduit", "diminu", "abaiss"]
 MOTS_POSITIFS = ["hausse", "progress", "croissance", "record", "releve", "upgrade", "amelior", "depasse",
-                 "beats", "surge", "jumps", "rises", "strong", "remporte", "wins", "envol", "solide",
+                 "beat", "surg", "jump", "rise", "soar", "climb", "strong", "remporte", "wins", "envol", "solide",
                  "surponderer", "overweight", "outperform", "rebond", "raises", "boost", "tops", "renforce",
                  "accelere", "bondit", "grimpe"]
 INDICATEURS_INVERSES = ["creances en souffrance", "cout du risque", "creances douteuses", "endettement",
@@ -1294,12 +1316,16 @@ def _sans_accents(texte: str) -> str:
 
 def classer_actualite(titre: str) -> dict[str, Any]:
     t = " " + _sans_accents(titre) + " "
-    themes = [nom for nom, mots in THEMES.items() if any(m in t for m in mots)]
-    neg = sum(m in t for m in MOTS_NEGATIFS)
-    pos = sum(m in t for m in MOTS_POSITIFS)
+
+    def present(mot: str) -> bool:  # début de mot : « rise » ne trouve pas « enterprise »
+        return re.search(r"(?<![a-z0-9])" + re.escape(mot), t) is not None
+
+    themes = [nom for nom, mots in THEMES.items() if any(present(m) for m in mots)]
+    neg = sum(present(m) for m in MOTS_NEGATIFS)
+    pos = sum(present(m) for m in MOTS_POSITIFS)
     ton = 1 if pos > neg else -1 if neg > pos else 0
     # Grandeurs « mauvaises quand elles montent » : une hausse est négative, une baisse positive
-    if any(m in t for m in INDICATEURS_INVERSES):
+    if any(present(m) for m in INDICATEURS_INVERSES):
         ton = -ton
     if themes and ton != 0 and any(th in THEMES_FORTS for th in themes):
         impact = "fort"
@@ -1624,26 +1650,107 @@ def releve_carnet(codes: list[str]) -> pd.DataFrame:
     return pd.DataFrame(lignes)
 
 
-def synthese_carnet(base: Path, code: str) -> dict[str, Any] | None:
-    """Moyennes des relevés du jour (et des 5 séances précédentes) pour une valeur."""
+def estimation_carnet_jour(df: pd.DataFrame, ident: str) -> pd.DataFrame:
+    """Historique journalier estimé du carnet à partir des cours (pour les jours sans relevé réel).
+
+    - prix moyen du jour ≈ prix typique (plus haut + plus bas + clôture) / 3 ;
+    - écart acheteur/vendeur estimé par la méthode de Corwin & Schultz (2012), qui le déduit des plus
+      hauts et plus bas de deux séances consécutives, lissé sur 21 séances ;
+    - meilleur acheteur / vendeur moyens ≈ prix moyen ∓ la moitié de l'écart ;
+    - quantité totale = volume réel de la séance (titres échangés).
+    """
+    h, lo, c, v = (df[k].astype(float) for k in ("High", "Low", "Close", "Volume"))
+    typique = (h + lo + c) / 3
+    hl = np.log(h / lo) ** 2
+    beta = hl + hl.shift(1)
+    gamma = np.log(np.maximum(h, h.shift(1)) / np.minimum(lo, lo.shift(1))) ** 2
+    k = 3 - 2 * np.sqrt(2)
+    alpha = (np.sqrt(2 * beta) - np.sqrt(beta)) / k - np.sqrt(gamma / k)
+    ecart = (2 * (np.exp(alpha) - 1) / (1 + np.exp(alpha))).clip(lower=0)
+    ecart_lisse = ecart.rolling(21, min_periods=5).mean()
+    return pd.DataFrame({
+        "date": df.index.strftime("%Y-%m-%d"), "id": ident, "source": "estimation",
+        "prix_moyen": typique.round(4), "achat_moyen": (typique * (1 - ecart_lisse / 2)).round(4),
+        "vente_moyenne": (typique * (1 + ecart_lisse / 2)).round(4), "ecart_moyen_pct": (ecart_lisse * 100).round(3),
+        "quantite_totale": v, "valeur_echangee_estimee": (v * typique).round(0), "releves": 0,
+    })
+
+
+def agregats_releves(base: Path) -> pd.DataFrame:
+    """Moyennes réelles par jour et par valeur à partir des relevés du carnet."""
     df = lire_table(base, "carnet")
     if df.empty:
+        return pd.DataFrame()
+    df["date"] = df["horodatage_utc"].astype(str).str[:10]
+    for col in ("dernier", "meilleur_achat", "meilleure_vente", "ecart_pct", "volume_cumule"):
+        df[col] = pd.to_numeric(df[col], errors="coerce")
+    g = df.sort_values("horodatage_utc").groupby(["date", "id"])
+    return pd.DataFrame({
+        "prix_moyen": g["dernier"].mean(), "achat_moyen": g["meilleur_achat"].mean(),
+        "vente_moyenne": g["meilleure_vente"].mean(), "ecart_moyen_pct": g["ecart_pct"].mean(),
+        "quantite_releves": g["volume_cumule"].last(), "releves": g.size(),
+    }).reset_index()
+
+
+def construire_carnet_jour(base: Path, resultats: list["Resultat"]) -> int:
+    """Table data/carnet_jour : une ligne par jour et par action marocaine.
+    Les jours avec relevés réels remplacent l'estimation (source = « relevés »)."""
+    connus = set(lire_table(base, "carnet_jour").get("id", pd.Series(dtype=str)).unique())
+    blocs = []
+    for r in resultats:
+        if r.titre.marche != "MA" or r.df_complet is None:
+            continue
+        df = r.df_complet if r.titre.identifiant not in connus else r.df_complet.iloc[-80:]
+        est = estimation_carnet_jour(df, r.titre.identifiant)
+        blocs.append(est if r.titre.identifiant not in connus else est.iloc[-60:])
+    if not blocs:
+        return 0
+    jour = pd.concat(blocs, ignore_index=True)
+    reel = agregats_releves(base)
+    if not reel.empty:
+        jour = jour.merge(reel, on=["date", "id"], how="left", suffixes=("", "_r"))
+        a_releve = jour["releves_r"].fillna(0) > 0
+        for col in ("prix_moyen", "achat_moyen", "vente_moyenne", "ecart_moyen_pct"):
+            jour.loc[a_releve & jour[col + "_r"].notna(), col] = jour.loc[a_releve, col + "_r"]
+        jour.loc[a_releve, "releves"] = jour.loc[a_releve, "releves_r"]
+        jour.loc[a_releve, "source"] = "relevés"
+        manque_qte = jour["quantite_totale"].isna() & jour["quantite_releves"].notna()
+        jour.loc[manque_qte, "quantite_totale"] = jour.loc[manque_qte, "quantite_releves"]
+        jour = jour.drop(columns=[c for c in jour.columns if c.endswith("_r") or c == "quantite_releves"])
+    jour["releves"] = jour["releves"].astype(int)
+    return ecrire_table(base, "carnet_jour", jour, "date")
+
+
+def synthese_carnet(base: Path, code: str) -> dict[str, Any] | None:
+    """Pour l'appli : 20 dernières séances (moyennes par jour) et dernier relevé réel."""
+    jours = lire_table(base, "carnet_jour")
+    if jours.empty:
         return None
-    df = df[df["id"] == code.upper()].copy()
-    if df.empty:
+    jours = jours[jours["id"] == code.upper()].sort_values("date")
+    if jours.empty:
         return None
-    df["jour"] = df["horodatage_utc"].astype(str).str[:10]
-    jours = []
-    for jour, g in df.groupby("jour"):
-        jours.append({"jour": jour, "releves": int(len(g)),
-                      "achat_moyen": _moy(g["meilleur_achat"]), "vente_moyenne": _moy(g["meilleure_vente"]),
-                      "ecart_moyen_pct": _moy(g["ecart_pct"]), "dernier": _dernier(g["dernier"]),
-                      "volume": _dernier(g["volume_cumule"])})
-    jours.sort(key=lambda j: j["jour"])
-    dernier = df.sort_values("horodatage_utc").iloc[-1]
-    return {"jours": jours[-6:], "dernier_releve": {
-        "horodatage_utc": str(dernier["horodatage_utc"]), "meilleur_achat": _num(dernier["meilleur_achat"]),
-        "meilleure_vente": _num(dernier["meilleure_vente"]), "ecart_pct": _num(dernier["ecart_pct"])}}
+    recents = jours.tail(20)
+    liste = [{"jour": str(j["date"]), "source": str(j["source"]), "releves": int(j["releves"]),
+              "prix_moyen": _num(j["prix_moyen"]), "achat_moyen": _num(j["achat_moyen"]),
+              "vente_moyenne": _num(j["vente_moyenne"]), "ecart_moyen_pct": _num(j["ecart_moyen_pct"]),
+              "quantite": _num(j["quantite_totale"]), "valeur": _num(j.get("valeur_echangee_estimee"))}
+             for j in recents.to_dict("records")]
+    qte = pd.to_numeric(recents["quantite_totale"], errors="coerce")
+    sortie: dict[str, Any] = {
+        "jours": liste,
+        "quantite_moyenne_20j": _num(qte.mean()), "quantite_totale_20j": _num(qte.sum()),
+        "ecart_moyen_20j": _num(pd.to_numeric(recents["ecart_moyen_pct"], errors="coerce").mean()),
+        "jours_releves": int((recents["source"] == "relevés").sum()), "dernier_releve": None,
+    }
+    brut = lire_table(base, "carnet")
+    if not brut.empty:
+        brut = brut[brut["id"] == code.upper()].sort_values("horodatage_utc")
+        if not brut.empty:
+            d = brut.iloc[-1]
+            sortie["dernier_releve"] = {
+                "horodatage_utc": str(d["horodatage_utc"]), "meilleur_achat": _num(d["meilleur_achat"]),
+                "meilleure_vente": _num(d["meilleure_vente"]), "ecart_pct": _num(d["ecart_pct"])}
+    return sortie
 
 
 def _num(v: Any) -> float | None:
@@ -1671,7 +1778,7 @@ def _dernier(s: pd.Series) -> float | None:
 #   data/carnet/AAAA-MM.csv    relevés du carnet d'ordres (Maroc) pendant la séance
 # --------------------------------------------------------------------------------------
 CLES_TABLES = {"cours": ["date", "id"], "analyses": ["date", "id"], "carnet": ["horodatage_utc", "id"],
-               "actualites": ["id", "lien"]}
+               "carnet_jour": ["date", "id"], "actualites": ["id", "lien"]}
 
 
 def lire_table(base: Path, table: str) -> pd.DataFrame:
@@ -1765,6 +1872,8 @@ def sauver_base(base: Path, resultats: list["Resultat"]) -> None:
                       "decision": (r.decision or {}).get("verdict"), "confiance": (r.decision or {}).get("confiance")})
         lignes.append(ligne)
     n2 = ecrire_table(base, "analyses", pd.DataFrame(lignes), "date")
+    n3 = construire_carnet_jour(base, resultats)
+    log.info("Carnet par jour (Maroc) : %d fichier(s) mis à jour", n3)
     log.info("Base de données : %d fichier(s) cours, %d fichier(s) analyses mis à jour", n1, n2)
 
 
@@ -2005,11 +2114,6 @@ def executer(config: Config, demo: bool, base: Path | None = None
         except Exception as e:  # noqa: BLE001
             log.warning("Probabilités impossibles pour %s : %s", r.titre.nom, e)
         r.decision = decision(r)
-        if base is not None and r.titre.marche == "MA" and r.titre.code:
-            try:
-                r.carnet = synthese_carnet(base, r.titre.code)
-            except Exception as e:  # noqa: BLE001
-                log.warning("Carnet illisible pour %s : %s", r.titre.nom, e)
     return resultats, erreurs
 
 
@@ -2046,6 +2150,12 @@ def main() -> int:
             sauver_base(base, resultats)
         except Exception as e:  # noqa: BLE001 — la sauvegarde ne doit pas bloquer l'appli ni l'e-mail
             log.error("Sauvegarde de la base impossible : %s", e)
+        for r in resultats:  # carnet affiché dans l'appli, lu dans la base fraîchement mise à jour
+            if r.titre.marche == "MA" and r.titre.code:
+                try:
+                    r.carnet = synthese_carnet(base, r.titre.code)
+                except Exception as e:  # noqa: BLE001
+                    log.warning("Carnet illisible pour %s : %s", r.titre.nom, e)
     if not resultats:
         log.error("Aucun titre n'a pu être analysé.")
     html = generer_html(resultats, erreurs, config.marge_pct, config.app_url)
