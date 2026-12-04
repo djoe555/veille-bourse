@@ -112,6 +112,11 @@ Le classement se fait par mots-clés : il repère bien les sujets, mais lis touj
 
 Pendant la séance, environ toutes les heures de 10h à 15h (heure du Maroc), le programme relève pour chaque action marocaine le **meilleur prix acheteur**, le **meilleur prix vendeur**, l'écart entre les deux, le dernier cours et le volume. L'appli affiche le dernier relevé et les **moyennes par jour**.
 
+- **Historique par jour** (table `data/carnet_jour/`), pour chaque action marocaine :
+  - prix acheteur moyen, prix vendeur moyen, écart moyen, prix moyen ;
+  - **quantité totale échangée** (réelle) et valeur échangée estimée.
+
+  Les jours avec relevés réels sont marqués ✓. Les jours passés (≈) sont **estimés** à partir des plus hauts et plus bas (méthode de Corwin-Schultz), car aucune source gratuite ne fournit l'historique des prix acheteur et vendeur. Chaque nouveau jour de relevés remplace l'estimation par les vraies moyennes.
 - La source est TradingView, qui ne donne que les meilleures limites, pas toute la profondeur du carnet.
 - La Bourse de Casablanca et BMCE Capital Bourse bloquent les serveurs GitHub.
 - GitHub peut décaler les lancements planifiés de quelques minutes.
@@ -125,6 +130,7 @@ Tout est conservé dans le dossier `data/` du dépôt, mis à jour automatiqueme
 | `data/cours/` | Cours journaliers de chaque titre : clôture, plus bas, plus haut, volume (jusqu'à 10 ans) |
 | `data/analyses/` | Chaque soir : écarts aux plus bas, RSI, MM, score, probabilités, décision, alerte |
 | `data/carnet/` | Relevés du carnet d'ordres Maroc pendant la séance |
+| `data/carnet_jour/` | Par jour et par action marocaine : achat / vente moyens, écart, quantité totale (✓ réel ou ≈ estimé) |
 | `data/actualites/` | Articles de presse par entreprise : thème, ton, impact, source, lien |
 
 Les données sont rangées en un fichier CSV par mois. Ces fichiers restent petits, donc le dépôt ne grossit presque pas, et DuckDB les lit directement. Si une source tombe un jour, le programme reprend l'historique depuis cette base.
@@ -146,9 +152,9 @@ SELECT nom, cours, proba_hausse_3mois, gain_median_3mois_pct, confiance
 FROM analyses WHERE date = (SELECT max(date) FROM analyses) AND decision = 'Favorable'
 ORDER BY proba_hausse_3mois DESC;
 
--- Prix acheteur / vendeur moyens par jour pour Attijariwafa
-SELECT substr(horodatage_utc, 1, 10) AS jour, avg(meilleur_achat), avg(meilleure_vente), avg(ecart_pct)
-FROM carnet WHERE id = 'ATW' GROUP BY jour ORDER BY jour;
+-- Historique par jour pour Attijariwafa : achat / vente moyens, écart, quantité
+SELECT date, source, achat_moyen, vente_moyenne, ecart_moyen_pct, quantite_totale
+FROM carnet_jour WHERE id = 'ATW' ORDER BY date DESC LIMIT 30;
 ```
 
 ## Score sur 10
