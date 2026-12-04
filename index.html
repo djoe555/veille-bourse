@@ -91,6 +91,7 @@ svg text{fill:var(--sub);font-size:10px}
 .bulle{min-height:92px;padding:2px 2px 6px}
 .b-date{font-size:12px;color:var(--sub)}
 .b-prix{font-size:22px;font-weight:700;font-variant-numeric:tabular-nums}
+.b-ligne{display:flex;gap:14px;font-size:15px;font-variant-numeric:tabular-nums;margin:2px 0}
 .b-det{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:12px;color:var(--sub);font-variant-numeric:tabular-nums}
 .legende{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;font-size:12px;color:var(--sub);margin-top:6px}
 .legende i{display:inline-block;width:12px;height:3px;border-radius:2px;vertical-align:middle;margin-right:4px}
@@ -110,6 +111,24 @@ svg text{fill:var(--sub);font-size:10px}
 .q-barre{display:inline-block;width:34px;height:6px;border-radius:3px;background:var(--line);vertical-align:middle;margin-right:4px;overflow:hidden}
 .q-barre span{display:block;height:100%;background:var(--acc)}
 .ok{color:var(--green)}
+.clair .phrase{font-size:17px;font-weight:650;line-height:1.35;margin:2px 0 10px}
+.avis-grille{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.avis{border-radius:12px;padding:10px}
+.a-qui{font-size:12px;opacity:.85}
+.a-avis{font-size:15px;font-weight:700;margin:3px 0 4px}
+.a-txt{font-size:12.5px;line-height:1.4;color:var(--txt);opacity:.9}
+.fourchette{margin:12px 0 4px}
+.f-titre{font-size:13px;font-weight:600;margin-bottom:8px}
+.f-barre{position:relative;height:10px;border-radius:5px;background:linear-gradient(90deg,var(--red),var(--yel) 50%,var(--green))}
+.f-curseur{position:absolute;top:-4px;width:4px;height:18px;margin-left:-2px;border-radius:2px;background:var(--txt);box-shadow:0 0 0 2px var(--card)}
+.f-legende{display:flex;justify-content:space-between;font-size:12px;margin-top:6px;font-variant-numeric:tabular-nums}
+ul.points{list-style:none;margin:10px 0 0;padding:0}
+ul.points li{display:flex;gap:10px;padding:9px 0;border-top:1px solid var(--line);font-size:13.5px;line-height:1.45}
+ul.points li b{font-size:14px}
+.p-ic{font-size:20px;line-height:1.2;flex:none;width:26px;text-align:center}
+.surv{margin-top:8px;padding:10px;border-radius:10px;background:var(--grey-bg);font-size:13.5px}
+.surv ul.l{font-size:13px;margin-top:4px}
+
 ul.actus{list-style:none;margin:0;padding:0}
 li.actu{padding:9px 0;border-bottom:1px solid var(--line)}li.actu:last-child{border-bottom:0}
 .a-tete{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--sub);margin-bottom:3px}
@@ -209,7 +228,7 @@ function ligne(t) {
   return `<button class="row" data-id="${esc(t.id)}">
     <div class="l"><div class="nom">${t.prioritaire ? "‼️ " : ""}${esc(t.nom)}</div>
       <div class="sub">${sous} · ${pct(t.periodes["1 an"].ecart_pct)} vs bas 1 an</div>
-      ${t.decision ? `<div class="sub dec">${actuNeg(t) ? "📰⚠️ " : ""}${{g: "🟢", y: "🟡", r: "🔴", n: "⚪"}[t.decision.niveau] || "⚪"} ${esc(t.decision.verdict)}${p3(t) ? ` · 3 mois ↑ <b class="${p3(t).proba_hausse >= .6 ? "ok" : p3(t).proba_hausse < .5 ? "ko" : ""}">${N0.format(p3(t).proba_hausse * 100)} %</b>` : ""}</div>` : ""}</div>
+      ${t.decision ? `<div class="sub dec">${actuNeg(t) ? "📰⚠️ " : ""}${t.interpretation ? niveauIcone(t.interpretation.achat.niveau) + " " + esc(t.interpretation.achat.avis) : esc(t.decision.verdict)}${p3(t) ? ` · 3 mois ↑ <b class="${p3(t).proba_hausse >= .6 ? "ok" : p3(t).proba_hausse < .5 ? "ko" : ""}">${N0.format(p3(t).proba_hausse * 100)} %</b>` : ""}</div>` : ""}</div>
     <div class="r"><div class="prix">${prix(t.cours, t)}</div><div class="dots">${dots}</div></div>
     <div class="score ${classeVerdict(t.verdict)}">${num(t.score)}</div></button>`;
 }
@@ -422,6 +441,7 @@ function vueDetail(id) {
       </div>
       ${t.drapeaux.length ? `<div class="alarme">⚠️ <b>Signaux d'alarme :</b> ${t.drapeaux.map(esc).join(" ; ")}</div>` : ""}
     </div>
+    ${carteClair(t)}
     ${carteDecision(t)}
     ${carteActualites(t)}
     ${carteCarnet(t)}
@@ -450,6 +470,15 @@ function vueDetail(id) {
     <p class="note">Aide à l'analyse fondée sur des données publiques, pas un conseil en investissement.<br>Un plus bas peut être suivi d'une nouvelle baisse.</p>`;
   window.scrollTo(0, 0);
   $("#retour").addEventListener("click", () => history.length > 1 ? history.back() : (location.hash = ""));
+  if ($("#graph-carnet")) {
+    brancherSvgCarnet();
+    document.querySelectorAll("[data-plage-c]").forEach(b => b.addEventListener("click", () => {
+      plageCarnet = b.dataset.plageC;
+      document.querySelectorAll("[data-plage-c]").forEach(x => x.classList.toggle("on", x === b));
+      $("#graph-carnet").innerHTML = graphCarnet(t);
+      brancherSvgCarnet();
+    }));
+  }
   const dessiner = () => { $("#graph").innerHTML = graphique(t, plage); brancherGraph(dessiner); };
   brancherGraph(dessiner);
   document.querySelectorAll("[data-plage]").forEach(b => b.addEventListener("click", () => {
@@ -462,6 +491,35 @@ function vueDetail(id) {
   document.querySelectorAll("[data-aide-direct]").forEach(b => b.addEventListener("click", () => b.nextElementSibling.classList.toggle("ouvert")));
 }
 
+
+/* ---------- En clair ---------- */
+function niveauCls(n) { return {g: "v-g", y: "v-y", r: "v-r", n: "v-n"}[n] || "v-n"; }
+function niveauIcone(n) { return {g: "🟢", y: "🟡", r: "🔴", n: "⚪"}[n] || "⚪"; }
+function carteClair(t) {
+  const it = t.interpretation;
+  if (!it) return "";
+  let fourchette = "";
+  if (it.fourchette_3m) {
+    const {bas, haut} = it.fourchette_3m;
+    const pos = Math.max(0, Math.min(100, (t.cours - bas) / (haut - bas || 1) * 100));
+    fourchette = `<div class="fourchette">
+      <div class="f-titre">📏 Où sera le prix dans 3 mois ? <span class="sub">(8 fois sur 10 dans le passé)</span></div>
+      <div class="f-barre"><span class="f-zone"></span><span class="f-curseur" style="left:${pos.toFixed(1)}%"></span></div>
+      <div class="f-legende"><span class="ko">${prix(bas, t)}</span><span>aujourd'hui ${prix(t.cours, t)}</span><span class="ok">${prix(haut, t)}</span></div>
+    </div>`;
+  }
+  return `<div class="carte clair"><h2>🧭 En clair</h2>
+    <p class="phrase">${esc(it.phrase)}</p>
+    <div class="avis-grille">
+      <div class="avis ${niveauCls(it.achat.niveau)}"><div class="a-qui">🛒 Tu n'as pas le titre</div><div class="a-avis">${niveauIcone(it.achat.niveau)} ${esc(it.achat.avis)}</div><div class="a-txt">${esc(it.achat.texte)}</div></div>
+      <div class="avis ${niveauCls(it.vente.niveau)}"><div class="a-qui">💼 Tu l'as déjà</div><div class="a-avis">${niveauIcone(it.vente.niveau)} ${esc(it.vente.avis)}</div><div class="a-txt">${esc(it.vente.texte)}</div></div>
+    </div>
+    ${fourchette}
+    <ul class="points">${it.points.map(p => `<li><span class="p-ic">${p.icone}</span><div><b>${esc(p.titre)}</b><div>${esc(p.texte)}</div></div></li>`).join("")}</ul>
+    <div class="surv"><b>🎯 Les prix à surveiller</b><ul class="l">${it.surveiller.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>
+    <div class="note" style="text-align:left">Ces explications résument les données ; elles t'aident à décider mais ne garantissent rien. N'investis que l'argent que tu peux laisser plusieurs mois.</div>
+  </div>`;
+}
 
 /* ---------- Aide à la décision ---------- */
 function carteDecision(t) {
@@ -496,8 +554,93 @@ function carteDecision(t) {
   </div>`;
 }
 
-/* ---------- Carnet d'ordres (Maroc) ---------- */
+/* ---------- Carnet d'ordres (Maroc) : graphique interactif ---------- */
 const NQ = new Intl.NumberFormat("fr-FR", {notation: "compact", maximumFractionDigits: 1});
+let plageCarnet = "1M";
+let GC = null;
+
+function graphCarnet(t) {
+  GC = null;
+  const n = {"1M": 21, "3M": 63, "1A": 252}[plageCarnet];
+  const jours = (t.carnet.jours || []).filter(j => j.prix_moyen != null).slice(-n);
+  if (jours.length < 2) return '<div class="vide">Pas assez de séances</div>';
+  const W = 340, H = 220, Gm = 4, D = 50, haut = 140, bas0 = 150, bas1 = 200;
+  const ys = jours.flatMap(j => [j.achat_moyen ?? j.prix_moyen, j.vente_moyenne ?? j.prix_moyen]);
+  let lo = Math.min(...ys), hi = Math.max(...ys); const m = (hi - lo) * 0.1 || hi * 0.01 || 1; lo -= m; hi += m;
+  const qmax = Math.max(...jours.map(j => j.quantite || 0), 1);
+  const pasX = (W - Gm - D) / jours.length;
+  const x = i => Gm + pasX * (i + 0.5);
+  const y = v => 6 + (hi - v) / (hi - lo) * (haut - 6);
+  const yq = q => bas1 - (q / qmax) * (bas1 - bas0);
+  const ach = jours.map((j, i) => [x(i), y(j.achat_moyen ?? j.prix_moyen)]);
+  const ven = jours.map((j, i) => [x(i), y(j.vente_moyenne ?? j.prix_moyen)]);
+  const pts = a => a.map(p => p[0].toFixed(1) + "," + p[1].toFixed(1)).join(" ");
+  const bande = pts(ven) + " " + pts(ach.slice().reverse());
+  const moyen = pts(jours.map((j, i) => [x(i), y(j.prix_moyen)]));
+  const barres = jours.map((j, i) => `<rect x="${(x(i) - pasX * 0.38).toFixed(1)}" y="${yq(j.quantite || 0).toFixed(1)}" width="${Math.max(1, pasX * 0.76).toFixed(1)}" height="${(bas1 - yq(j.quantite || 0)).toFixed(1)}" rx="1" fill="${j.source === "relevés" ? "var(--acc)" : "var(--sub)"}" opacity="${j.source === "relevés" ? 0.9 : 0.45}"/>`).join("");
+  const reels = jours.map((j, i) => j.source === "relevés" ? `<circle cx="${x(i)}" cy="${y(j.prix_moyen)}" r="2.6" fill="var(--acc)"/>` : "").join("");
+  const grille = [0.25, 0.5, 0.75].map(f => { const v = hi - (hi - lo) * f; return `<line x1="${Gm}" x2="${W - D}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)" stroke-width=".6"/><text x="${W - D + 4}" y="${y(v) + 3}">${N2.format(v)}</text>`; }).join("");
+  const fmtD = iso => dateFr(iso).slice(0, 5);
+  GC = {t, jours, x, y, W, H, Gm, D, haut, bas1, pasX};
+  return `<div class="bulle" id="bulle-c"></div>
+  <svg id="svg-carnet" viewBox="0 0 ${W} ${H}" width="100%" style="touch-action:pan-y;display:block;cursor:crosshair">
+    ${grille}
+    <polygon points="${bande}" fill="var(--acc)" opacity=".18"/>
+    <polyline points="${pts(ven)}" fill="none" stroke="var(--red)" stroke-width="1.3"/>
+    <polyline points="${pts(ach)}" fill="none" stroke="var(--green)" stroke-width="1.3"/>
+    <polyline points="${moyen}" fill="none" stroke="var(--txt)" stroke-width="1" stroke-dasharray="3 2" opacity=".6"/>
+    ${reels}
+    <line x1="${Gm}" x2="${W - D}" y1="${bas1}" y2="${bas1}" stroke="var(--line)"/>
+    ${barres}
+    <text x="${W - D + 4}" y="${bas0 + 8}">quantité</text>
+    <text x="${W - D + 4}" y="${bas0 + 20}">${NQ.format(qmax)}</text>
+    <text x="${Gm}" y="${H - 4}">${fmtD(jours[0].jour)}</text>
+    <text x="${W - D}" y="${H - 4}" text-anchor="end">${fmtD(jours[jours.length - 1].jour)}</text>
+    <g id="cur-c" style="display:none">
+      <line id="cur-c-v" y1="6" y2="${bas1}" stroke="var(--sub)" stroke-width=".8" stroke-dasharray="2 2"/>
+      <circle id="cur-c-a" r="3.5" fill="var(--card)" stroke="var(--green)" stroke-width="2"/>
+      <circle id="cur-c-b" r="3.5" fill="var(--card)" stroke="var(--red)" stroke-width="2"/>
+    </g>
+  </svg>
+  <div class="legende">
+    <span><i style="background:var(--green)"></i>Acheteur moyen</span><span><i style="background:var(--red)"></i>Vendeur moyen</span>
+    <span><i style="background:var(--acc)"></i>Quantité (réel)</span><span><i style="background:var(--sub);opacity:.5"></i>Quantité (jour estimé)</span>
+  </div>`;
+}
+
+function majBulleCarnet(i) {
+  if (!GC) return;
+  const j = GC.jours[i], t = GC.t;
+  const dateTxt = new Date(j.jour + "T00:00:00").toLocaleDateString("fr-FR", {weekday: "short", day: "numeric", month: "long", year: "numeric"});
+  $("#bulle-c").innerHTML = `<div class="b-date">${dateTxt} · ${j.source === "relevés" ? `<span class="ok">✓ ${j.releves} relevé(s) réel(s)</span>` : "≈ estimation"}</div>
+    <div class="b-ligne"><span>Acheteur <b class="ok">${prix(j.achat_moyen, t)}</b></span><span>Vendeur <b class="ko">${prix(j.vente_moyenne, t)}</b></span></div>
+    <div class="b-det"><span>Écart ${j.ecart_moyen_pct == null ? "—" : N2.format(j.ecart_moyen_pct) + " %"}</span><span>Prix moyen ${num(j.prix_moyen, N2)}</span><span>Quantité <b>${j.quantite == null ? "—" : N0.format(j.quantite)}</b> titres</span>${j.valeur ? `<span>≈ ${NQ.format(j.valeur)} ${t.symbole} échangés</span>` : ""}</div>`;
+}
+
+function brancherSvgCarnet() {
+  const svg = $("#svg-carnet");
+  if (!svg || !GC) return;
+  const cur = $("#cur-c"), cv = $("#cur-c-v"), ca = $("#cur-c-a"), cb = $("#cur-c-b");
+  const positionner = clientX => {
+    const r = svg.getBoundingClientRect();
+    const vx = (clientX - r.left) / r.width * GC.W;
+    const i = Math.max(0, Math.min(GC.jours.length - 1, Math.floor((vx - GC.Gm) / GC.pasX)));
+    const j = GC.jours[i], px = GC.x(i);
+    cur.style.display = "";
+    cv.setAttribute("x1", px); cv.setAttribute("x2", px);
+    ca.setAttribute("cx", px); ca.setAttribute("cy", GC.y(j.achat_moyen ?? j.prix_moyen));
+    cb.setAttribute("cx", px); cb.setAttribute("cy", GC.y(j.vente_moyenne ?? j.prix_moyen));
+    majBulleCarnet(i);
+  };
+  const relacher = () => { cur.style.display = "none"; majBulleCarnet(GC.jours.length - 1); };
+  svg.addEventListener("pointerdown", e => positionner(e.clientX));
+  svg.addEventListener("pointermove", e => { if (e.pointerType === "mouse" || e.buttons || e.pressure > 0) positionner(e.clientX); });
+  svg.addEventListener("pointerup", e => { if (e.pointerType !== "mouse") setTimeout(relacher, 1800); });
+  svg.addEventListener("pointerleave", e => { if (e.pointerType === "mouse") relacher(); });
+  svg.addEventListener("pointercancel", relacher);
+  majBulleCarnet(GC.jours.length - 1);
+}
+
 function carteCarnet(t) {
   if (t.marche !== "MA") return "";
   const c = t.carnet;
@@ -509,13 +652,7 @@ function carteCarnet(t) {
       <div><div class="sub">Meilleur vendeur</div><div class="c-val ko">${prix(r.meilleure_vente, t)}</div></div>
       <div><div class="sub">Écart</div><div class="c-val">${r.ecart_pct == null ? "—" : N2.format(r.ecart_pct) + " %"}</div></div>
     </div><div class="sub">Dernier relevé réel : ${heure}</div>`
-    : `<div class="sub" style="white-space:normal">Pas encore de relevé réel pendant la séance : les lignes ≈ ci-dessous sont des estimations.</div>`;
-  const qmax = Math.max(...c.jours.map(j => j.quantite || 0), 1);
-  const lignes = c.jours.slice().reverse().map(j => `<tr>
-      <td>${dateFr(j.jour).slice(0, 5)} ${j.source === "relevés" ? '<span class="ok" title="relevés réels">✓</span>' : '<span class="sub" title="estimation">≈</span>'}</td>
-      <td>${num(j.achat_moyen, N2)}</td><td>${num(j.vente_moyenne, N2)}</td>
-      <td>${j.ecart_moyen_pct == null ? "—" : N2.format(j.ecart_moyen_pct) + " %"}</td>
-      <td><div class="q-barre"><span style="width:${((j.quantite || 0) / qmax * 100).toFixed(0)}%"></span></div>${j.quantite == null ? "—" : NQ.format(j.quantite)}</td></tr>`).join("");
+    : `<div class="sub" style="white-space:normal">Pas encore de relevé réel pendant la séance : les jours ≈ sont des estimations.</div>`;
   return `<div class="carte"><h2>Carnet d'ordres ${aide("Carnet d'ordres (Maroc)")}
     ${direct}
     <div class="resume-carnet">
@@ -523,8 +660,9 @@ function carteCarnet(t) {
       <div><div class="sub">Quantité totale (20 j)</div><b>${c.quantite_totale_20j == null ? "—" : NQ.format(c.quantite_totale_20j)}</b></div>
       <div><div class="sub">Écart moyen (20 j)</div><b>${c.ecart_moyen_20j == null ? "—" : N2.format(c.ecart_moyen_20j) + " %"}</b></div>
     </div>
-    <table class="t-dec" style="margin-top:6px"><tr><th>Jour</th><th>Achat moy.</th><th>Vente moy.</th><th>Écart</th><th>Quantité</th></tr>${lignes}</table>
-    <div class="note" style="text-align:left">✓ moyenne des relevés réels de la séance · ≈ estimation à partir des plus hauts / plus bas (méthode Corwin-Schultz). Quantité = titres échangés dans la journée (réel).</div>
+    <div class="plages" style="margin-top:8px">${["1M", "3M", "1A"].map(p => `<button data-plage-c="${p}" class="${p === plageCarnet ? "on" : ""}">${p}</button>`).join("")}</div>
+    <div id="graph-carnet">${graphCarnet(t)}</div>
+    <div class="note" style="text-align:left">Glisse le doigt sur le graphique pour lire chaque séance. ✓ = moyenne des relevés réels · ≈ = estimation à partir des plus hauts / plus bas. La quantité (titres échangés) est toujours réelle.</div>
   </div>`;
 }
 
