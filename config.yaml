@@ -32,14 +32,18 @@ indices_reference:
 #    fichier -> CSV local (secours)
 #    type: action (par défaut) | etf      marche: MA | EU | US
 #    devise: MAD | EUR | USD | GBp (pence, Londres) | CHF | DKK | NOK
+#  Facultatif (utile pour le Maroc, ex. notes de BMCE Capital Bourse ou de ta banque) :
+#    objectif: 335  recommandation: Accumuler  per: 18.5  dividende: 3.2
+#    ex. - { nom: Attijariwafa bank, code: ATW, ..., objectif: 760, recommandation: Acheter }
+#  Actualités : recherche: "nom à chercher"  alias: "autres noms, séparés par des virgules"
 #  Pour ajouter un titre : copier une ligne et changer les valeurs.
 #  Pour en retirer un : supprimer la ligne (ou la commenter avec #).
 # ---------------------------------------------------------------------
 titres:
   # ================= MAROC — Bourse de Casablanca (20) =================
   - { nom: Attijariwafa bank,            code: ATW , isin: MA0000012445, secteur: Banques & assurance,           marche: MA, devise: MAD }
-  - { nom: Maroc Telecom,                code: IAM , isin: MA0000011488, secteur: Télécoms,                      marche: MA, devise: MAD }
-  - { nom: Banque Centrale Populaire,    code: BCP , isin: MA0000011884, secteur: Banques & assurance,           marche: MA, devise: MAD }
+  - { nom: Maroc Telecom,                code: IAM , isin: MA0000011488, secteur: Télécoms,                      marche: MA, devise: MAD, alias: "Itissalat Al-Maghrib, IAM" }
+  - { nom: Banque Centrale Populaire,    code: BCP , isin: MA0000011884, secteur: Banques & assurance,           marche: MA, devise: MAD, recherche: "BCP", alias: "Banque Centrale Populaire, Banque Populaire, Groupe BCP" }
   - { nom: Bank of Africa,               code: BOA , isin: MA0000012437, secteur: Banques & assurance,           marche: MA, devise: MAD }
   - { nom: CIH Bank,                     code: CIH , isin: MA0000011454, secteur: Banques & assurance,           marche: MA, devise: MAD }
   - { nom: Wafa Assurance,               code: WAA , isin: MA0000010928, secteur: Banques & assurance,           marche: MA, devise: MAD }
@@ -48,15 +52,15 @@ titres:
   - { nom: Managem,                      code: MNG , isin: MA0000011058, secteur: Matériaux & mines,             marche: MA, devise: MAD }
   - { nom: TAQA Morocco,                 code: TQM , isin: MA0000012205, secteur: Électricité & renouvelables,   marche: MA, devise: MAD }
   - { nom: Afriquia Gaz,                 code: GAZ , isin: MA0000010951, secteur: Pétrole & gaz,                 marche: MA, devise: MAD }
-  - { nom: TotalEnergies Marketing Maroc, code: TMA , isin: MA0000012262, secteur: Pétrole & gaz,                marche: MA, devise: MAD }
+  - { nom: TotalEnergies Marketing Maroc, code: TMA , isin: MA0000012262, secteur: Pétrole & gaz,                marche: MA, devise: MAD, alias: "TotalEnergies Maroc" }
   - { nom: Cosumar,                      code: CSR , isin: MA0000012247, secteur: Luxe & consommation,           marche: MA, devise: MAD }
-  - { nom: Label'Vie,                    code: LBV , isin: MA0000011801, secteur: Luxe & consommation,           marche: MA, devise: MAD }
+  - { nom: Label'Vie,                    code: LBV , isin: MA0000011801, secteur: Luxe & consommation,           marche: MA, devise: MAD, alias: "LabelVie, Label Vie" }
   - { nom: Marsa Maroc,                  code: MSA , isin: MA0000012312, secteur: "Industrie, défense & transport", marche: MA, devise: MAD }
   - { nom: Akdital,                      code: AKT , isin: MA0000012585, secteur: Santé,                         marche: MA, devise: MAD }
   - { nom: Sothema,                      code: SOT , isin: MA0000012502, secteur: Santé,                         marche: MA, devise: MAD }
-  - { nom: HPS,                          code: HPS , isin: MA0000011611, secteur: Tech & logiciels,              marche: MA, devise: MAD }
+  - { nom: HPS,                          code: HPS , isin: MA0000011611, secteur: Tech & logiciels,              marche: MA, devise: MAD, alias: "Hightech Payment Systems" }
   - { nom: TGCC,                         code: TGC , isin: MA0000012528, secteur: Immobilier & BTP,              marche: MA, devise: MAD }
-  - { nom: Douja Prom Addoha,            code: ADH , isin: MA0000011512, secteur: Immobilier & BTP,              marche: MA, devise: MAD }
+  - { nom: Douja Prom Addoha,            code: ADH , isin: MA0000011512, secteur: Immobilier & BTP,              marche: MA, devise: MAD, recherche: "Addoha" }
 
   # ================= EUROPE =================
   # --- Tech & logiciels / semi-conducteurs ---
@@ -75,7 +79,7 @@ titres:
   - { nom: Equinor,                 ticker: EQNR.OL,   secteur: Pétrole & gaz,               marche: EU, devise: NOK }
   - { nom: Repsol,                  ticker: REP.MC,    secteur: Pétrole & gaz,               marche: EU, devise: EUR }
   # --- Nucléaire ---
-  - { nom: Rolls-Royce (SMR nucléaire), ticker: RR.L,  secteur: Nucléaire & uranium,         marche: EU, devise: GBp }
+  - { nom: Rolls-Royce (SMR nucléaire), ticker: RR.L,  secteur: Nucléaire & uranium,         marche: EU, devise: GBp, recherche: "Rolls-Royce" }
   - { nom: Fortum,                  ticker: FORTUM.HE, secteur: Nucléaire & uranium,         marche: EU, devise: EUR }
   - { nom: Assystem,                ticker: ASY.PA,    secteur: Nucléaire & uranium,         marche: EU, devise: EUR }
   # --- Électricité & renouvelables ---
@@ -100,7 +104,7 @@ titres:
   # --- Santé ---
   - { nom: Sanofi,                  ticker: SAN.PA,    secteur: Santé,                       marche: EU, devise: EUR }
   - { nom: Novo Nordisk,            ticker: NOVO-B.CO, secteur: Santé,                       marche: EU, devise: DKK }
-  - { nom: Roche (ADR),             ticker: RHHBY,     secteur: Santé,                       marche: EU, devise: USD }
+  - { nom: Roche (ADR),             ticker: RHHBY,     secteur: Santé,                       marche: EU, devise: USD, recherche: "Roche" }
   - { nom: Novartis,                ticker: NOVN.SW,   secteur: Santé,                       marche: EU, devise: CHF }
   - { nom: AstraZeneca,             ticker: AZN.L,     secteur: Santé,                       marche: EU, devise: GBp }
   - { nom: EssilorLuxottica,        ticker: EL.PA,     secteur: Santé,                       marche: EU, devise: EUR }
@@ -143,9 +147,9 @@ titres:
   # --- Tech & logiciels ---
   - { nom: Apple,                   ticker: AAPL,  secteur: Tech & logiciels,            marche: US, devise: USD }
   - { nom: Microsoft,               ticker: MSFT,  secteur: Tech & logiciels,            marche: US, devise: USD }
-  - { nom: Alphabet (Google),       ticker: GOOGL, secteur: Tech & logiciels,            marche: US, devise: USD }
+  - { nom: Alphabet (Google),       ticker: GOOGL, secteur: Tech & logiciels,            marche: US, devise: USD, alias: "Google" }
   - { nom: Amazon,                  ticker: AMZN,  secteur: Tech & logiciels,            marche: US, devise: USD }
-  - { nom: Meta,                    ticker: META,  secteur: Tech & logiciels,            marche: US, devise: USD }
+  - { nom: Meta,                    ticker: META,  secteur: Tech & logiciels,            marche: US, devise: USD, recherche: "Meta Platforms", alias: "Meta" }
   - { nom: Netflix,                 ticker: NFLX,  secteur: Tech & logiciels,            marche: US, devise: USD }
   - { nom: Oracle,                  ticker: ORCL,  secteur: Tech & logiciels,            marche: US, devise: USD }
   - { nom: Salesforce,              ticker: CRM,   secteur: Tech & logiciels,            marche: US, devise: USD }
@@ -160,7 +164,7 @@ titres:
   - { nom: Nvidia,                  ticker: NVDA,  secteur: Semi-conducteurs,            marche: US, devise: USD }
   - { nom: Broadcom,                ticker: AVGO,  secteur: Semi-conducteurs,            marche: US, devise: USD }
   - { nom: AMD,                     ticker: AMD,   secteur: Semi-conducteurs,            marche: US, devise: USD }
-  - { nom: TSMC (ADR),              ticker: TSM,   secteur: Semi-conducteurs,            marche: US, devise: USD }
+  - { nom: TSMC (ADR),              ticker: TSM,   secteur: Semi-conducteurs,            marche: US, devise: USD, recherche: "TSMC" }
   - { nom: Intel,                   ticker: INTC,  secteur: Semi-conducteurs,            marche: US, devise: USD }
   - { nom: Qualcomm,                ticker: QCOM,  secteur: Semi-conducteurs,            marche: US, devise: USD }
   - { nom: Micron,                  ticker: MU,    secteur: Semi-conducteurs,            marche: US, devise: USD }
@@ -169,7 +173,7 @@ titres:
   - { nom: Chevron,                 ticker: CVX,   secteur: Pétrole & gaz,               marche: US, devise: USD }
   - { nom: ConocoPhillips,          ticker: COP,   secteur: Pétrole & gaz,               marche: US, devise: USD }
   - { nom: Occidental Petroleum,    ticker: OXY,   secteur: Pétrole & gaz,               marche: US, devise: USD }
-  - { nom: SLB (Schlumberger),      ticker: SLB,   secteur: Pétrole & gaz,               marche: US, devise: USD }
+  - { nom: SLB (Schlumberger),      ticker: SLB,   secteur: Pétrole & gaz,               marche: US, devise: USD, recherche: "SLB", alias: "Schlumberger" }
   # --- Nucléaire & uranium ---
   - { nom: Cameco,                  ticker: CCJ,   secteur: Nucléaire & uranium,         marche: US, devise: USD }
   - { nom: Constellation Energy,    ticker: CEG,   secteur: Nucléaire & uranium,         marche: US, devise: USD }
@@ -194,7 +198,7 @@ titres:
   - { nom: Goldman Sachs,           ticker: GS,    secteur: Banques & assurance,         marche: US, devise: USD }
   - { nom: Morgan Stanley,          ticker: MS,    secteur: Banques & assurance,         marche: US, devise: USD }
   - { nom: BlackRock,               ticker: BLK,   secteur: Banques & assurance,         marche: US, devise: USD }
-  - { nom: Berkshire Hathaway B,    ticker: BRK-B, secteur: Banques & assurance,         marche: US, devise: USD }
+  - { nom: Berkshire Hathaway B,    ticker: BRK-B, secteur: Banques & assurance,         marche: US, devise: USD, recherche: "Berkshire Hathaway" }
   - { nom: Visa,                    ticker: V,     secteur: Banques & assurance,         marche: US, devise: USD }
   - { nom: Mastercard,              ticker: MA,    secteur: Banques & assurance,         marche: US, devise: USD }
   # --- Santé ---
@@ -202,7 +206,7 @@ titres:
   - { nom: Johnson & Johnson,       ticker: JNJ,   secteur: Santé,                       marche: US, devise: USD }
   - { nom: UnitedHealth,            ticker: UNH,   secteur: Santé,                       marche: US, devise: USD }
   - { nom: Pfizer,                  ticker: PFE,   secteur: Santé,                       marche: US, devise: USD }
-  - { nom: Merck & Co,              ticker: MRK,   secteur: Santé,                       marche: US, devise: USD }
+  - { nom: Merck & Co,              ticker: MRK,   secteur: Santé,                       marche: US, devise: USD, recherche: "Merck" }
   - { nom: AbbVie,                  ticker: ABBV,  secteur: Santé,                       marche: US, devise: USD }
   - { nom: Intuitive Surgical,      ticker: ISRG,  secteur: Santé,                       marche: US, devise: USD }
   # --- Consommation ---
@@ -215,7 +219,7 @@ titres:
   - { nom: Nike,                    ticker: NKE,   secteur: Luxe & consommation,         marche: US, devise: USD }
   # --- Industrie & défense ---
   - { nom: Lockheed Martin,         ticker: LMT,   secteur: "Industrie, défense & transport", marche: US, devise: USD }
-  - { nom: RTX (Raytheon),          ticker: RTX,   secteur: "Industrie, défense & transport", marche: US, devise: USD }
+  - { nom: RTX (Raytheon),          ticker: RTX,   secteur: "Industrie, défense & transport", marche: US, devise: USD, recherche: "RTX", alias: "Raytheon" }
   - { nom: Northrop Grumman,        ticker: NOC,   secteur: "Industrie, défense & transport", marche: US, devise: USD }
   - { nom: GE Aerospace,            ticker: GE,    secteur: "Industrie, défense & transport", marche: US, devise: USD }
   - { nom: Boeing,                  ticker: BA,    secteur: "Industrie, défense & transport", marche: US, devise: USD }
