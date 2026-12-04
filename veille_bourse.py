@@ -706,6 +706,7 @@ class Resultat:
     decision: dict[str, Any] | None = None
     carnet: dict[str, Any] | None = None
     actualites: list[dict[str, Any]] = field(default_factory=list)
+    interpretation: dict[str, Any] | None = None
 
     @property
     def periodes_touchees(self) -> list[str]:
@@ -1157,6 +1158,10 @@ def _carte(r: Resultat) -> str:
         f"<li>{'🟢' if a['ton'] > 0 else '🔴' if a['ton'] < 0 else '⚪'} {a['date'][8:10]}/{a['date'][5:7]} · "
         f"{escape(a['source'])} — <a href='{escape(a['lien'])}'>{escape(a['titre'])}</a></li>" for a in fortes)
         + "</ul>") if fortes else ""
+    it = r.interpretation
+    clair = (f"<p style='font-size:15px'><b>{escape(it['phrase'])}</b></p>"
+             f"<p>🛒 <b>Tu n'as pas le titre : {escape(it['achat']['avis'])}.</b> {escape(it['achat']['texte'])}<br>"
+             f"💼 <b>Tu l'as déjà : {escape(it['vente']['avis'])}.</b> {escape(it['vente']['texte'])}</p>") if it else ""
     dec = (f"<p><b>Aide à la décision : {escape(r.decision['verdict'])}</b> (confiance {escape(r.decision['confiance'])})"
            + (f" — hausse à 3 mois dans {r.proba['horizons']['3 mois']['proba_hausse'] * 100:.0f} % des cas comparables"
               if r.proba and r.proba.get('horizons', {}).get('3 mois') else "") + "</p>") if r.decision else ""
@@ -1166,7 +1171,7 @@ def _carte(r: Resultat) -> str:
         f"<p><b>{fmt_prix(r.cours, r.titre.devise)}</b> <span class='muted'>(clôture du {r.date_cours:%d/%m/%Y})</span>"
         f" &nbsp; {r.verdict} <span class='badge'>score {fmt_num(r.score)}/10</span></p>{drap}"
         f"{_tableau_periodes(r)}<p></p>{_tableau_indicateurs(r)}"
-        f"{dec}{actus}<p><b>Lecture</b></p><ul>{lect}</ul>"
+        f"{clair}{dec}{actus}<p><b>Lecture</b></p><ul>{lect}</ul>"
         f"<p><b>Détail du score</b></p><ul>{crit}</ul></div>"
     )
 
@@ -1734,7 +1739,7 @@ def synthese_carnet(base: Path, code: str) -> dict[str, Any] | None:
               "prix_moyen": _num(j["prix_moyen"]), "achat_moyen": _num(j["achat_moyen"]),
               "vente_moyenne": _num(j["vente_moyenne"]), "ecart_moyen_pct": _num(j["ecart_moyen_pct"]),
               "quantite": _num(j["quantite_totale"]), "valeur": _num(j.get("valeur_echangee_estimee"))}
-             for j in recents.to_dict("records")]
+             for j in jours.tail(260).to_dict("records")]
     qte = pd.to_numeric(recents["quantite_totale"], errors="coerce")
     sortie: dict[str, Any] = {
         "jours": liste,
@@ -1891,6 +1896,245 @@ def creer_duckdb(base: Path, chemin: Path) -> None:
 
 
 # --------------------------------------------------------------------------------------
+# Interprétation « en clair » : pour quelqu'un qui ne connaît rien à la bourse
+# --------------------------------------------------------------------------------------
+def _fr(v: float, dec: int = 1) -> str:
+    return f"{v:,.{dec}f}".replace(",", " ").replace(".", ",")
+
+
+def _sur10(p: float) -> str:
+    n = int(round(p * 10))
+    return f"{n} fois sur 10"
+
+
+def _raison_simple(r: "Resultat", neg_recente: list[dict[str, Any]]) -> str:
+    """Explique en mots simples le principal signal d'alarme."""
+    traductions = [
+        ("sous-performe fortement", "il baisse beaucoup plus que l'ensemble de la bourse, signe d'un problème "
+                                    "propre à l'entreprise"),
+        ("entreprise en perte", "l'entreprise perd actuellement de l'argent"),
+        ("bénéfices en forte baisse", "ses bénéfices sont en forte baisse"),
+        ("bénéfices attendus négatifs", "les analystes s'attendent à ce qu'elle perde de l'argent"),
+        ("endettement élevé", "elle est très endettée"),
+    ]
+    for d in r.drapeaux:
+        for cle, simple in traductions:
+            if cle in d:
+                return simple
+    if neg_recente:
+        a = neg_recente[0]
+        return f"mauvaise nouvelle importante récente ({a['source']} : « {a['titre']} »)"
+    return "plusieurs signaux négatifs"
+
+
+def interpreter(r: "Resultat") -> dict[str, Any]:
+    """Traduit tous les indicateurs en phrases simples + avis achat / vente + niveaux à surveiller."""
+    d, cours, i, f = r.titre.devise, r.cours, r.ind, r.fond or {}
+    px = lambda v: fmt_prix(v, d)  # noqa: E731
+    p1 = r.periodes["1 an"]
+    bas, haut = p1["min"], p1["max"]
+    position = (cours - bas) / (haut - bas) if haut > bas else 0.5
+    pr = (r.proba or {}).get("horizons", {}) if r.proba else {}
+    p3 = pr.get("3 mois")
+    mm50, mm200, rsi = i.get("mm50"), i.get("mm200"), i.get("rsi")
+    tendance_hausse = bool(mm200 and cours > mm200 and (not mm50 or mm50 > mm200))
+    tendance_baisse = bool(mm200 and cours < mm200 and (not mm50 or mm50 < mm200))
+    limite_14 = (date.today() - timedelta(days=14)).isoformat()
+    neg_recente = [a for a in r.actualites if a["impact"] == "fort" and a["ton"] < 0 and a["date"] >= limite_14]
+    pos_recente = [a for a in r.actualites if a["impact"] == "fort" and a["ton"] > 0 and a["date"] >= limite_14]
+    points: list[dict[str, str]] = []
+
+    # 1. Où est le prix ?
+    if position <= 0.15:
+        txt = (f"Le prix ({px(cours)}) est tout près de son niveau le plus bas de l'année ({px(bas)}). "
+               "Il a donc beaucoup baissé : c'est « en solde », mais il faut comprendre pourquoi.")
+        icone = "🔻"
+    elif position >= 0.85:
+        txt = (f"Le prix ({px(cours)}) est proche de son niveau le plus haut de l'année ({px(haut)}). "
+               "Il a beaucoup monté : acheter maintenant, c'est payer cher par rapport à l'année écoulée.")
+        icone = "🔺"
+    else:
+        txt = (f"Le prix ({px(cours)}) est au milieu de sa fourchette de l'année "
+               f"(entre {px(bas)} et {px(haut)}).")
+        icone = "↔️"
+    points.append({"icone": icone, "titre": "Le prix aujourd'hui", "texte": txt})
+
+    # 2. Tendance de fond
+    if tendance_hausse:
+        txt = ("Sur plusieurs mois, le titre est dans une tendance de hausse : son prix est au-dessus de sa moyenne "
+               "des 200 dernières séances. Une baisse dans ce contexte est souvent passagère.")
+        icone = "📈"
+    elif tendance_baisse:
+        txt = ("Sur plusieurs mois, le titre est dans une tendance de baisse : son prix est sous sa moyenne des "
+               "200 dernières séances. Acheter maintenant, c'est parier sur un retournement qui n'a pas encore eu lieu.")
+        icone = "📉"
+    else:
+        txt = "La tendance de fond n'est pas nette : le titre hésite entre hausse et baisse."
+        icone = "➡️"
+    points.append({"icone": icone, "titre": "La tendance de fond", "texte": txt})
+
+    # 3. Élan récent (RSI)
+    if rsi is not None:
+        if rsi < 30:
+            txt = (f"Le titre a chuté très vite ces dernières semaines (indicateur RSI à {rsi:.0f} sur 100). "
+                   "Les vendeurs finissent souvent par s'essouffler : un rebond est fréquent, sans être garanti.")
+        elif rsi > 70:
+            txt = (f"Le titre a monté très vite ces dernières semaines (RSI à {rsi:.0f} sur 100). "
+                   "Après une telle accélération, une pause ou un petit recul est fréquent.")
+        else:
+            txt = f"Le rythme récent est normal (RSI à {rsi:.0f} sur 100) : ni emballement, ni panique."
+        points.append({"icone": "⚡", "titre": "L'élan récent", "texte": txt})
+
+    # 4. Ce que dit le passé
+    fourchette = None
+    if p3:
+        bas3, haut3 = cours * (1 + p3["defavorable_pct"] / 100), cours * (1 + p3["favorable_pct"] / 100)
+        fourchette = {"bas": bas3, "haut": haut3}
+        ecart_hab = p3["proba_hausse"] - p3["proba_hausse_normale"]
+        compare = ("nettement mieux que d'habitude" if ecart_hab >= 0.08 else
+                   "moins bien que d'habitude" if ecart_hab <= -0.08 else "à peu près comme d'habitude")
+        txt = (f"Dans le passé, quand ce titre était dans la même situation qu'aujourd'hui, son prix était plus haut "
+               f"3 mois après {_sur10(p3['proba_hausse'])}, {compare} ({_sur10(p3['proba_hausse_normale'])} en temps "
+               f"normal). Dans 8 cas sur 10, il se trouvait alors entre {px(bas3)} et {px(haut3)}.")
+        if p3["episodes"] < 5:
+            txt += " Attention : peu de situations comparables, ce chiffre est fragile."
+        points.append({"icone": "🕰️", "titre": "Ce que dit le passé", "texte": txt})
+
+    # 5. Le risque (amplitude normale)
+    if i.get("volatilite_pct"):
+        v3 = i["volatilite_pct"] / 2
+        niveau = "faible" if i["volatilite_pct"] < 20 else "élevé" if i["volatilite_pct"] > 35 else "modéré"
+        points.append({"icone": "🎢", "titre": "Le risque", "texte":
+                       f"Risque {niveau} : sur 3 mois, une variation d'environ ± {_fr(v3, 0)} % est normale pour ce "
+                       "titre, à la hausse comme à la baisse. "
+                       "N'investis que de l'argent que tu peux laisser plusieurs mois sans en avoir besoin."})
+
+    # 6. Actualités
+    if neg_recente or pos_recente:
+        morceaux = []
+        if neg_recente:
+            morceaux.append(f"une mauvaise nouvelle importante récente ({neg_recente[0]['source']} : "
+                            f"« {neg_recente[0]['titre']} »)")
+        if pos_recente:
+            morceaux.append(f"une bonne nouvelle récente ({pos_recente[0]['source']} : « {pos_recente[0]['titre']} »)")
+        points.append({"icone": "📰", "titre": "L'actualité", "texte": "Il y a " + " et ".join(morceaux) +
+                       ". Les nouvelles importantes expliquent souvent les fortes variations : lis l'article."})
+    elif r.titre.type != "etf":
+        points.append({"icone": "📰", "titre": "L'actualité",
+                       "texte": "Pas de nouvelle importante ces 2 dernières semaines dans la presse économique reconnue."})
+
+    # 7. Valorisation / analystes
+    phrases = []
+    if f.get("per") is not None and f["per"] > 0:
+        per = f["per"]
+        avis_per = "c'est bon marché" if per < 12 else "c'est un prix raisonnable" if per <= 20 else "c'est cher"
+        phrases.append(f"À ce prix, tu paies l'équivalent d'environ {per:.0f} années de bénéfices de l'entreprise : "
+                       f"{avis_per} (à comparer aux entreprises du même secteur).")
+    elif f.get("marge_nette_pct") is not None and f["marge_nette_pct"] < 0:
+        phrases.append("Attention : l'entreprise perd actuellement de l'argent.")
+    if f.get("potentiel_pct") is not None:
+        phrases.append(f"Les analystes visent {px(f['objectif'])}, soit {fmt_pct(f['potentiel_pct'])} par rapport "
+                       "à aujourd'hui" + (f" (avis : {f['recommandation']})." if f.get("recommandation") else "."))
+    if phrases:
+        points.append({"icone": "🏷️", "titre": "Le prix de l'entreprise", "texte": " ".join(phrases)})
+
+    # 8. Facilité d'achat / vente (Maroc)
+    c = r.carnet or {}
+    if c.get("ecart_moyen_20j") is not None and c.get("quantite_moyenne_20j"):
+        e = c["ecart_moyen_20j"]
+        facile = "facile" if e < 0.5 else "moyennement facile" if e < 1.5 else "difficile"
+        points.append({"icone": "🔁", "titre": "Facilité d'achat et de vente", "texte":
+                       f"Il s'échange environ {_fr(c['quantite_moyenne_20j'], 0)} titres par jour et l'écart entre "
+                       f"acheteurs et vendeurs est d'environ {_fr(e, 2)} % : il est {facile} d'acheter ou vendre "
+                       "sans perdre sur le prix. Utilise plutôt un ordre « à cours limité »."})
+
+    # ---- Avis achat (tu n'as pas le titre) ----
+    dec = (r.decision or {}).get("verdict", "Données insuffisantes")
+    attendre_baisse = bool(p3 and p3.get("proba_baisse_5_avant") is not None and p3["proba_baisse_5_avant"] >= 0.5)
+    if dec == "Défavorable" and (r.drapeaux or neg_recente):
+        achat = ("Éviter pour l'instant", "r",
+                 f"Signal d'alerte : {_raison_simple(r, neg_recente)}. Un prix bas peut encore baisser quand "
+                 "l'entreprise a un problème : mieux vaut attendre que la situation se clarifie.")
+    elif dec == "Défavorable":
+        achat = ("Attendre", "r",
+                 "Dans le passé, cette situation n'a pas souvent bien fini à court terme. "
+                 "Attends un signe de reprise avant d'acheter.")
+    elif dec == "Favorable" and (attendre_baisse or tendance_baisse):
+        achat = ("Acheter en plusieurs fois", "g",
+                 "Les chances sont plutôt bonnes d'après le passé, mais "
+                 + ("la tendance de fond est encore à la baisse" if tendance_baisse
+                    else "le prix a souvent encore baissé avant de remonter")
+                 + ". Achète par exemple en 2 ou 3 fois, à quelques semaines d'écart, et fixe-toi un seuil de sortie "
+                 f"sous {px(bas * 0.95)} (5 % sous le plus bas de l'année).")
+    elif dec == "Favorable":
+        achat = ("Intéressant à l'achat", "g",
+                 "La situation a souvent été une bonne occasion par le passé, sans signal d'alarme aujourd'hui.")
+    elif r.en_alerte and tendance_baisse:
+        achat = ("Attendre un signe de reprise", "y",
+                 "Le prix est bas, mais il baisse encore. Un bon signe serait qu'il repasse au-dessus de sa "
+                 "moyenne des 50 dernières séances.")
+    elif dec == "Données insuffisantes":
+        achat = ("Surveiller", "n", "Pas assez d'historique pour juger : à suivre avant de décider.")
+    else:
+        achat = ("Surveiller", "y", "Rien de décisif pour l'instant : ni vraie occasion, ni danger particulier.")
+
+    # ---- Avis vente (tu as déjà le titre) ----
+    proche_haut = position >= 0.9
+    if (neg_recente or r.drapeaux) and tendance_baisse:
+        vente = ("Protéger ton capital", "r",
+                 f"Tendance en baisse et signal d'alerte ({_raison_simple(r, neg_recente)}) : envisage de vendre tout "
+                 f"ou partie si le prix passe sous {px(bas)} (son plus bas de l'année).")
+    elif rsi is not None and rsi > 70 and proche_haut:
+        vente = ("Alléger, prendre une partie des gains", "y",
+                 "Le titre a beaucoup et vite monté, près de son plus haut de l'année : vendre une partie permet de "
+                 "sécuriser des gains tout en restant investi.")
+    elif tendance_baisse and p3 and p3["proba_hausse"] < 0.45:
+        vente = ("Surveiller de près", "y",
+                 f"La tendance est négative. Fixe-toi un seuil de sortie, par exemple sous {px(bas * 0.95)} "
+                 "(5 % sous son plus bas de l'année).")
+    elif tendance_hausse or (p3 and p3["proba_hausse"] >= 0.55):
+        raison = ("La tendance de fond reste positive" if tendance_hausse else
+                  f"Dans le passé, le prix était plus haut 3 mois après {_sur10(p3['proba_hausse'])}" if p3 else
+                  "Les signaux restent plutôt favorables")
+        vente = ("Conserver", "g", f"{raison} : pas de raison de vendre pour l'instant.")
+    else:
+        vente = ("Conserver et surveiller", "n", "Pas de signal de vente clair pour l'instant.")
+
+    # ---- Niveaux à surveiller ----
+    surveiller = []
+    if mm50 and cours < mm50:
+        surveiller.append(f"Au-dessus de {px(mm50)} (moyenne des 50 dernières séances) : la reprise se confirme.")
+    elif mm50:
+        surveiller.append(f"Sous {px(mm50)} (moyenne des 50 dernières séances) : l'élan positif s'affaiblit.")
+    surveiller.append(f"Sous {px(bas)} (plus bas de l'année) : nouvelle baisse, prudence.")
+    if mm200 and cours < mm200:
+        surveiller.append(f"Au-dessus de {px(mm200)} (moyenne des 200 séances) : la tendance de fond redevient positive.")
+    if c.get("jours"):
+        dernier = c["jours"][-1]
+        if dernier.get("achat_moyen"):
+            surveiller.append(f"Pour acheter avec un ordre à cours limité, un prix réaliste est autour de "
+                              f"{px(dernier['achat_moyen'])} (prix acheteur moyen de la dernière séance).")
+
+    # ---- Phrase clé ----
+    if achat[1] == "g":
+        cle = f"{r.titre.nom} : une situation qui a souvent été une bonne occasion d'achat par le passé."
+    elif achat[0] == "Éviter pour l'instant":
+        cle = f"{r.titre.nom} : prudence — {_raison_simple(r, neg_recente)}."
+    elif r.en_alerte and tendance_baisse:
+        cle = f"{r.titre.nom} est au plus bas, mais la baisse n'est pas terminée : mieux vaut attendre un signe de reprise."
+    elif r.en_alerte:
+        cle = f"{r.titre.nom} est à un prix bas dans une tendance qui reste correcte : à étudier de près."
+    elif proche_haut:
+        cle = f"{r.titre.nom} est proche de son plus haut de l'année : pas le moment idéal pour acheter."
+    else:
+        cle = f"{r.titre.nom} : pas de signal fort aujourd'hui, à surveiller."
+    return {"phrase": cle, "points": points,
+            "achat": {"avis": achat[0], "niveau": achat[1], "texte": achat[2]},
+            "vente": {"avis": vente[0], "niveau": vente[1], "texte": vente[2]},
+            "surveiller": surveiller, "fourchette_3m": fourchette}
+
+
+# --------------------------------------------------------------------------------------
 # Export pour l'appli mobile
 # --------------------------------------------------------------------------------------
 def _propre(v: Any) -> Any:
@@ -1924,6 +2168,7 @@ def resultat_vers_dict(r: Resultat) -> dict[str, Any]:
         "h": {"t0": t0, "d": [int((x - t0).days) for x in h.index] if t0 is not None else [],
               "c": [round(float(x), 2 if abs(x) >= 10 else 4) for x in h.to_numpy()]},
         "proba": r.proba, "decision": r.decision, "carnet": r.carnet, "actualites": r.actualites,
+        "interpretation": r.interpretation,
     })
 
 
@@ -2158,6 +2403,11 @@ def main() -> int:
                     log.warning("Carnet illisible pour %s : %s", r.titre.nom, e)
     if not resultats:
         log.error("Aucun titre n'a pu être analysé.")
+    for r in resultats:
+        try:
+            r.interpretation = interpreter(r)
+        except Exception as e:  # noqa: BLE001
+            log.warning("Interprétation impossible pour %s : %s", r.titre.nom, e)
     html = generer_html(resultats, erreurs, config.marge_pct, config.app_url)
     if args.site:
         ecrire_site(Path(args.site), resultats, erreurs, config.marge_pct, args.demo)
