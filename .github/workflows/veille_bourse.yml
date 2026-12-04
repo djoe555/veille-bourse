@@ -2,7 +2,7 @@ name: Veille des plus bas boursiers
 
 on:
   schedule:
-    - cron: "37 22 * * 1-5"   # analyse complète, du lundi au vendredi après la clôture des marchés
+    - cron: "7 7-23/2 * * 1-5" # analyse complète toutes les 2 h, de 8h à minuit heure du Maroc (lundi-vendredi)
     - cron: "17 9-14 * * 1-5" # carnet d'ordres Maroc pendant la séance (≈ 10h17 à 15h17 heure du Maroc)
   workflow_dispatch: {}       # bouton « Run workflow » = analyse complète
 
