@@ -1,19 +1,48 @@
 name: Veille des plus bas boursiers
+
 on:
   schedule:
-    - cron: "37 22 * * 1-5"
-  workflow_dispatch: {}
+    - cron: "37 22 * * 1-5"   # analyse complète, du lundi au vendredi après la clôture des marchés
+    - cron: "17 9-14 * * 1-5" # carnet d'ordres Maroc pendant la séance (≈ 10h17 à 15h17 heure du Maroc)
+  workflow_dispatch: {}       # bouton « Run workflow » = analyse complète
+
 permissions:
-  contents: read
+  contents: write   # sauvegarde de la base de données (dossier data/)
   pages: write
   id-token: write
+
 concurrency:
   group: veille-bourse
   cancel-in-progress: false
+
 jobs:
-  veille:
+  carnet:
+    if: github.event.schedule == '17 9-14 * * 1-5'
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Relever le carnet d'ordres
+        run: python veille_bourse.py --carnet
+      - name: Sauvegarder la base
+        run: |
+          git config user.name "veille-bourse-bot"
+          git config user.email "veille-bourse-bot@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Carnet d'ordres $(date -u +'%Y-%m-%d %H:%M')"
+          git pull --rebase --autostash
+          git push
+
+  veille:
+    if: github.event.schedule != '17 9-14 * * 1-5'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
     environment:
       name: github-pages
       url: ${{ steps.deploiement.outputs.page_url }}
@@ -29,6 +58,15 @@ jobs:
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
         run: python veille_bourse.py --site _site
+      - name: Sauvegarder la base
+        run: |
+          git config user.name "veille-bourse-bot"
+          git config user.email "veille-bourse-bot@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Analyse du $(date -u +'%Y-%m-%d')"
+          git pull --rebase --autostash
+          git push
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
