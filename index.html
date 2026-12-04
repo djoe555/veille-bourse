@@ -88,6 +88,15 @@ ul.l{margin:0;padding-left:18px;font-size:14px}ul.l li{margin:4px 0}
 .plages button{flex:1;padding:6px 0;border-radius:8px;border:1px solid var(--line);background:none;font-size:13px}
 .plages button.on{background:var(--acc);border-color:var(--acc);color:#fff}
 svg text{fill:var(--sub);font-size:10px}
+.bulle{min-height:92px;padding:2px 2px 6px}
+.b-date{font-size:12px;color:var(--sub)}
+.b-prix{font-size:22px;font-weight:700;font-variant-numeric:tabular-nums}
+.b-det{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:12px;color:var(--sub);font-variant-numeric:tabular-nums}
+.legende{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;font-size:12px;color:var(--sub);margin-top:6px}
+.legende i{display:inline-block;width:12px;height:3px;border-radius:2px;vertical-align:middle;margin-right:4px}
+.legende i.pointille{background:none;border-top:2px dashed var(--red);height:0}
+.mini{margin-left:auto;border:1px solid var(--line);background:none;border-radius:8px;padding:4px 8px;font-size:12px;color:var(--acc)}
+#svg-graph{cursor:crosshair;-webkit-user-select:none;user-select:none}
 .note{font-size:12px;color:var(--sub);text-align:center;margin:16px 8px}
 .bandeau{background:var(--yel-bg);color:var(--yel);border-radius:10px;padding:8px 12px;font-size:13px;margin-bottom:10px}
 dl{margin:0}dt{font-weight:600;margin-top:14px}dt:first-child{margin-top:0}dd{margin:4px 0 0;color:var(--sub);font-size:14px;line-height:1.5}
@@ -219,43 +228,129 @@ function brancherLignes() {
 }
 
 /* ---------- Détail ---------- */
+let G = null;          // état du graphique affiché (pour l'interaction)
+let afficherMM = true; // moyennes mobiles 50 / 200 jours visibles
+try { afficherMM = localStorage.getItem("vb-mm") !== "0"; } catch (e) {}
+
+function moyenne(vals, n) {
+  const out = new Array(vals.length).fill(null); let somme = 0;
+  for (let i = 0; i < vals.length; i++) {
+    somme += vals[i]; if (i >= n) somme -= vals[i - n];
+    if (i >= n - 1) out[i] = somme / n;
+  }
+  return out;
+}
+
 function graphique(t, plage) {
+  G = null;
   const mois = {"3M": 3, "6M": 6, "1A": 12, "2A": 24}[plage];
+  if (!t.h || !t.h.t0 || t.h.d.length < 2) return '<div class="vide">Historique indisponible</div>';
   const t0 = new Date(t.h.t0 + "T00:00:00");
-  const pts = t.h.d.map((d, i) => [new Date(t0.getTime() + d * 864e5), t.h.c[i]]);
-  if (pts.length < 2) return '<div class="vide">Historique indisponible</div>';
-  const fin = pts[pts.length - 1][0];
+  const tous = t.h.d.map((d, i) => [new Date(t0.getTime() + d * 864e5), t.h.c[i]]);
+  const mm50 = moyenne(t.h.c, 50), mm200 = moyenne(t.h.c, 200);
+  const fin = tous[tous.length - 1][0];
   const debut = new Date(fin); debut.setMonth(debut.getMonth() - mois);
-  const s = pts.filter(p => p[0] > debut);
+  const idx = tous.map((p, i) => i).filter(i => tous[i][0] > debut);
+  const s = idx.map(i => tous[i]);
+  const s50 = idx.map(i => mm50[i]), s200 = idx.map(i => mm200[i]);
   const label = Object.keys(PER_COURTES).find(k => PER_COURTES[k] === plage);
   const bas = t.periodes[label].min;
-  const ys = s.map(p => p[1]).concat([bas]);
+  let ys = s.map(p => p[1]).concat([bas]);
+  if (afficherMM) ys = ys.concat(s50.filter(v => v != null), s200.filter(v => v != null));
   let lo = Math.min(...ys), hi = Math.max(...ys);
   const m = (hi - lo) * 0.08 || 1; lo -= m; hi += m;
-  const W = 340, H = 170, G = 4, D = 62, B = 18;
-  const x = d => G + (d - s[0][0]) / (fin - s[0][0] || 1) * (W - G - D);
+  const W = 340, H = 190, Gm = 4, D = 58, B = 18;
+  const x = d => Gm + (d - s[0][0]) / (fin - s[0][0] || 1) * (W - Gm - D);
   const y = v => 6 + (hi - v) / (hi - lo) * (H - 6 - B);
-  const ligneSvg = s.map(p => x(p[0]).toFixed(1) + "," + y(p[1]).toFixed(1)).join(" ");
+  const ligne = arr => arr.map(p => x(p[0]).toFixed(1) + "," + y(p[1]).toFixed(1)).join(" ");
+  const ligneMM = vals => s.map((p, i) => vals[i] == null ? null : [p[0], vals[i]]).filter(Boolean);
+  const ligneSvg = ligne(s);
   const aire = `${x(s[0][0]).toFixed(1)},${H - B} ${ligneSvg} ${x(fin).toFixed(1)},${H - B}`;
   const dern = s[s.length - 1];
   const hausse = dern[1] >= s[0][1];
   const coul = hausse ? "var(--green)" : "var(--red)";
-  // Étiquettes : on écarte « cours » et « bas » quand elles se chevauchent
   let yBas = y(bas) + 3, yCours = y(dern[1]) + 3;
   if (Math.abs(yBas - yCours) < 12) { if (yCours <= yBas) { yCours = yBas - 12; } else { yCours = yBas + 12; } }
   yBas = Math.max(10, Math.min(H - B - 2, yBas)); yCours = Math.max(10, Math.min(H - B - 2, yCours));
   const fmtD = d => d.toLocaleDateString("fr-FR", {day: "2-digit", month: "short", year: "2-digit"});
-  return `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Cours sur ${label}">
+  // grille horizontale légère : 4 niveaux de prix
+  const grille = [0.25, 0.5, 0.75].map(f => { const v = hi - (hi - lo) * f; return `<line x1="${Gm}" x2="${W - D}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)" stroke-width=".6"/><text x="${W - D + 4}" y="${y(v) + 3}" style="opacity:.7">${N2.format(v)}</text>`; }).join("");
+  const p50 = ligneMM(s50), p200 = ligneMM(s200);
+  const mmSvg = afficherMM ? `${p50.length > 1 ? `<polyline points="${ligne(p50)}" fill="none" stroke="#3b82f6" stroke-width="1.2" opacity=".9"/>` : ""}
+    ${p200.length > 1 ? `<polyline points="${ligne(p200)}" fill="none" stroke="#f59e0b" stroke-width="1.2" opacity=".9"/>` : ""}` : "";
+  G = {t, s, s50, s200, x, y, W, H, Gm, D, B, label, bas, debutVal: s[0][1]};
+  return `<div class="bulle" id="bulle"></div>
+  <svg id="svg-graph" viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Cours sur ${label}" style="touch-action:pan-y;display:block">
+    ${grille}
     <polygon points="${aire}" fill="${coul}" opacity=".08"/>
+    ${mmSvg}
     <polyline points="${ligneSvg}" fill="none" stroke="${coul}" stroke-width="1.8" stroke-linejoin="round"/>
-    <line x1="${G}" x2="${W - D}" y1="${y(bas)}" y2="${y(bas)}" stroke="var(--red)" stroke-dasharray="4 3" stroke-width="1"/>
+    <line x1="${Gm}" x2="${W - D}" y1="${y(bas)}" y2="${y(bas)}" stroke="var(--red)" stroke-dasharray="4 3" stroke-width="1"/>
     <text x="${W - D + 4}" y="${yBas}" style="fill:var(--red)">bas ${N2.format(bas)}</text>
     <circle cx="${x(dern[0])}" cy="${y(dern[1])}" r="3.5" fill="${coul}"/>
     <text x="${W - D + 4}" y="${yCours}" style="fill:var(--txt);font-weight:600">${N2.format(dern[1])}</text>
-    <text x="${G}" y="${H - 4}">${fmtD(s[0][0])}</text>
+    <text x="${Gm}" y="${H - 4}">${fmtD(s[0][0])}</text>
     <text x="${W - D}" y="${H - 4}" text-anchor="end">${fmtD(fin)}</text>
+    <g id="curseur" style="display:none">
+      <line id="cur-v" y1="6" y2="${H - B}" stroke="var(--sub)" stroke-width=".8" stroke-dasharray="2 2"/>
+      <line id="cur-h" x1="${Gm}" x2="${W - D}" stroke="var(--sub)" stroke-width=".6" stroke-dasharray="2 2"/>
+      <circle id="cur-p" r="4.5" fill="var(--card)" stroke="${coul}" stroke-width="2"/>
+    </g>
   </svg>
-  <div class="note" style="margin:4px 0 0">${hausse ? "▲" : "▼"} ${pct((dern[1] / s[0][1] - 1) * 100)} sur ${label} · pointillés = plus bas de la période</div>`;
+  <div class="legende">
+    <span><i style="background:${coul}"></i>Cours</span>
+    ${afficherMM ? '<span><i style="background:#3b82f6"></i>MM50</span><span><i style="background:#f59e0b"></i>MM200</span>' : ""}
+    <span><i class="pointille"></i>Plus bas ${label}</span>
+    <button id="bascule-mm" class="mini">${afficherMM ? "Masquer" : "Afficher"} MM50/200</button>
+  </div>
+  <div class="note" style="margin:4px 0 0">${hausse ? "▲" : "▼"} ${pct((dern[1] / s[0][1] - 1) * 100)} sur ${label} · glisse le doigt sur la courbe pour lire chaque jour</div>`;
+}
+
+function majBulle(i) {
+  if (!G) return;
+  const {t, s, s50, s200} = G;
+  const [d, v] = s[i];
+  const varPeriode = (v / G.debutVal - 1) * 100, vsBas = (v / G.bas - 1) * 100;
+  const dern = s[s.length - 1][1], vsAuj = (dern / v - 1) * 100;
+  const dateTxt = d.toLocaleDateString("fr-FR", {weekday: "short", day: "numeric", month: "long", year: "numeric"});
+  $("#bulle").innerHTML = `<div class="b-date">${dateTxt}${i === s.length - 1 ? " · dernière clôture" : ""}</div>
+    <div class="b-prix">${prix(v, t)}</div>
+    <div class="b-det"><span>${pct(varPeriode)} depuis le début (${G.label})</span><span>${pct(vsBas)} vs plus bas</span>
+    ${i < s.length - 1 ? `<span>${pct(vsAuj)} jusqu'à aujourd'hui</span>` : ""}
+    ${afficherMM && s50[i] != null ? `<span>MM50 ${N2.format(s50[i])}</span>` : ""}${afficherMM && s200[i] != null ? `<span>MM200 ${N2.format(s200[i])}</span>` : ""}</div>`;
+}
+
+function brancherGraph(rafraichir) {
+  const svg = $("#svg-graph");
+  if (!svg || !G) return;
+  const cur = $("#curseur"), cv = $("#cur-v"), ch = $("#cur-h"), cp = $("#cur-p");
+  const xs = G.s.map(p => G.x(p[0]));
+  const positionner = clientX => {
+    const r = svg.getBoundingClientRect();
+    const vx = (clientX - r.left) / r.width * G.W;
+    let lo = 0, hi = xs.length - 1;  // recherche du point le plus proche
+    while (hi - lo > 1) { const mid = (lo + hi) >> 1; if (xs[mid] < vx) lo = mid; else hi = mid; }
+    const i = Math.abs(xs[lo] - vx) <= Math.abs(xs[hi] - vx) ? lo : hi;
+    const px = xs[i], py = G.y(G.s[i][1]);
+    cur.style.display = "";
+    cv.setAttribute("x1", px); cv.setAttribute("x2", px);
+    ch.setAttribute("y1", py); ch.setAttribute("y2", py);
+    cp.setAttribute("cx", px); cp.setAttribute("cy", py);
+    majBulle(i);
+  };
+  const relacher = () => { cur.style.display = "none"; majBulle(G.s.length - 1); };
+  svg.addEventListener("pointerdown", e => { positionner(e.clientX); });
+  svg.addEventListener("pointermove", e => { if (e.pointerType === "mouse" || e.buttons || e.pressure > 0) positionner(e.clientX); });
+  svg.addEventListener("pointerup", e => { if (e.pointerType !== "mouse") setTimeout(relacher, 1800); });
+  svg.addEventListener("pointerleave", e => { if (e.pointerType === "mouse") relacher(); });
+  svg.addEventListener("pointercancel", relacher);
+  majBulle(G.s.length - 1);
+  const b = $("#bascule-mm");
+  if (b) b.addEventListener("click", () => {
+    afficherMM = !afficherMM;
+    try { localStorage.setItem("vb-mm", afficherMM ? "1" : "0"); } catch (e) {}
+    rafraichir();
+  });
 }
 
 function ind(label, valeur, cleGlossaire) {
@@ -323,10 +418,12 @@ function vueDetail(id) {
     <p class="note">Aide à l'analyse fondée sur des données publiques, pas un conseil en investissement.<br>Un plus bas peut être suivi d'une nouvelle baisse.</p>`;
   window.scrollTo(0, 0);
   $("#retour").addEventListener("click", () => history.length > 1 ? history.back() : (location.hash = ""));
+  const dessiner = () => { $("#graph").innerHTML = graphique(t, plage); brancherGraph(dessiner); };
+  brancherGraph(dessiner);
   document.querySelectorAll("[data-plage]").forEach(b => b.addEventListener("click", () => {
     plage = b.dataset.plage;
     document.querySelectorAll("[data-plage]").forEach(x => x.classList.toggle("on", x === b));
-    $("#graph").innerHTML = graphique(t, plage);
+    dessiner();
   }));
   document.querySelectorAll(".ind .h").forEach(b => b.addEventListener("click", () => b.parentElement.classList.toggle("ouvert")));
   document.querySelectorAll("[data-aide]").forEach(b => b.addEventListener("click", () => b.parentElement.nextElementSibling.classList.toggle("ouvert")));
