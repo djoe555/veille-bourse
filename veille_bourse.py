@@ -2478,8 +2478,14 @@ def envoyer_email(destinataire: str, sujet: str, html: str, texte: str) -> None:
     msg["To"] = destinataire
     msg.attach(MIMEText(texte, "plain", "utf-8"))
     msg.attach(MIMEText(html, "html", "utf-8"))
-    user = user.strip()
-    mdp = "".join(mdp.split())  # retire espaces et retours à la ligne copiés avec le secret
+    import re as _re
+    brut_user, brut_mdp = user, mdp
+    user = _re.sub(r"[^\x21-\x7e]", "", user).strip("\"'<>")  # caractères invisibles, guillemets
+    mdp = _re.sub(r"[^A-Za-z0-9]", "", mdp)  # un mot de passe d'application = 16 lettres
+    log.info("Diagnostic Gmail : adresse de %d caractères (%d retirés), contient @ : %s, se termine par %s ; "
+             "mot de passe de %d caractères (%d retirés), lettres minuscules uniquement : %s",
+             len(user), len(brut_user) - len(user), "@" in user, user.split("@")[-1] if "@" in user else "?",
+             len(mdp), len(brut_mdp) - len(mdp), mdp.isalpha() and mdp.islower())
     if len(mdp) != 16:
         log.warning("Le mot de passe d'application Gmail fait %d caractères au lieu de 16 : vérifie le secret "
                     "GMAIL_APP_PASSWORD (il se crée sur myaccount.google.com/apppasswords).", len(mdp))
