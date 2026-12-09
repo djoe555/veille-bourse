@@ -119,6 +119,8 @@ titres:
   - { nom: "M2M Group", code: M2M, secteur: Tech & logiciels, marche: MA, devise: MAD }
   - { nom: "S2M", code: S2M, secteur: Tech & logiciels, marche: MA, devise: MAD }
   - { nom: "T2S Group", code: T2S, secteur: Tech & logiciels, marche: MA, devise: MAD, alias: "T2S" }
+  - { nom: "Laprophan", code: LPH, secteur: Santé, marche: MA, devise: MAD, recherche: "Laprophan" }
+  - { nom: "Jet Energy", code: NRJ, secteur: Électricité & renouvelables, marche: MA, devise: MAD, recherche: "Jet Energy", alias: "Jet Energy" }
   - { nom: "Involys", code: INV, secteur: Tech & logiciels, marche: MA, devise: MAD }
   - { nom: "IB Maroc.com", code: IBC, secteur: Tech & logiciels, marche: MA, devise: MAD, alias: "IB Maroc" }
   # Industrie, défense & transport
