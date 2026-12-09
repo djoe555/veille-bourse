@@ -1914,7 +1914,8 @@ def construire_carnet_jour(base: Path, resultats: list["Resultat"]) -> int:
         jour = jour.merge(reel, on=["date", "id"], how="left", suffixes=("", "_r"))
         a_releve = jour["releves_r"].fillna(0) > 0
         for col in ("prix_moyen", "achat_moyen", "vente_moyenne", "ecart_moyen_pct"):
-            jour.loc[a_releve & jour[col + "_r"].notna(), col] = jour.loc[a_releve, col + "_r"]
+            m = a_releve & jour[col + "_r"].notna()  # même masque des deux côtés (sinon tailles différentes)
+            jour.loc[m, col] = jour.loc[m, col + "_r"]
         jour.loc[a_releve, "releves"] = jour.loc[a_releve, "releves_r"]
         jour.loc[a_releve, "source"] = "relevés"
         manque_qte = jour["quantite_totale"].isna() & jour["quantite_releves"].notna()
@@ -2477,10 +2478,38 @@ def envoyer_email(destinataire: str, sujet: str, html: str, texte: str) -> None:
     msg["To"] = destinataire
     msg.attach(MIMEText(texte, "plain", "utf-8"))
     msg.attach(MIMEText(html, "html", "utf-8"))
-    with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=60) as smtp:
-        smtp.login(user, mdp.replace(" ", ""))
-        smtp.sendmail(user, [destinataire], msg.as_string())
-    log.info("E-mail envoyé à %s", destinataire)
+    user = user.strip()
+    mdp = "".join(mdp.split())  # retire espaces et retours à la ligne copiés avec le secret
+    if len(mdp) != 16:
+        log.warning("Le mot de passe d'application Gmail fait %d caractères au lieu de 16 : vérifie le secret "
+                    "GMAIL_APP_PASSWORD (il se crée sur myaccount.google.com/apppasswords).", len(mdp))
+    msg.replace_header("From", f"Veille Bourse <{user}>")
+    derniere: Exception | None = None
+    for mode in ("ssl465", "starttls587"):
+        etape = "connexion"
+        try:
+            if mode == "ssl465":
+                smtp = smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=60)
+            else:
+                smtp = smtplib.SMTP("smtp.gmail.com", 587, timeout=60)
+                smtp.ehlo()
+                smtp.starttls()
+            with smtp:
+                smtp.ehlo()
+                etape = "identification"
+                smtp.login(user, mdp)
+                etape = "envoi"
+                smtp.sendmail(user, [destinataire], msg.as_string())
+            log.info("E-mail envoyé à %s (%s)", destinataire, mode)
+            return
+        except smtplib.SMTPAuthenticationError as e:
+            raise RuntimeError("Gmail refuse l'identification : vérifie GMAIL_USER (adresse Gmail complète) et "
+                               "GMAIL_APP_PASSWORD (mot de passe d'application de 16 lettres, validation en "
+                               f"2 étapes activée). Détail : {e.smtp_code} {e.smtp_error!r}") from e
+        except Exception as e:  # noqa: BLE001
+            log.warning("E-mail (%s) : échec à l'étape « %s » : %s: %s", mode, etape, type(e).__name__, e)
+            derniere = e
+    raise RuntimeError(f"envoi impossible ({derniere})")
 
 
 # --------------------------------------------------------------------------------------

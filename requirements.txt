@@ -7,3 +7,4 @@ certifi>=2023.7
 cryptography>=41.0
 websocket-client>=1.6
 xgboost-cpu>=2.1
+scikit-learn>=1.3
