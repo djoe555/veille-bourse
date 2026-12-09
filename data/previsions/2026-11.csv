@@ -1,0 +1,7 @@
+date,id,nom,horizon,cours,date_cible,proba_hausse,prix_median,prix_bas_80,prix_haut_80,fiable
+2026-11-27,AFM,AFMA,1 mois,1240,2026-12-28,0.562,1238.06,1143.27,1344.57,False
+2026-11-27,AFM,AFMA,1 semaine,1240,2026-12-04,0.591,1244.29,1195.36,1286.39,False
+2026-11-27,AFM,AFMA,3 mois,1240,2027-02-24,0.58,1242.86,1109.16,1488.44,False
+2026-11-27,REB,Rebab Company,1 mois,88,2026-12-28,0.355,87.1748,78.4771,98.186,False
+2026-11-27,REB,Rebab Company,1 semaine,88,2026-12-04,0.475,88.1198,82.566,94.8231,False
+2026-11-27,REB,Rebab Company,3 mois,88,2027-02-24,0.435,87.0258,72.8873,111.282,False
