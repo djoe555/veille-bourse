@@ -13,6 +13,7 @@ Du lundi au vendredi, **toutes les 2 heures de 8h à minuit (heure du Maroc)**, 
 | Fichier | Rôle |
 |---|---|
 | `veille_bourse.py` | Le programme (données, indicateurs, score, e-mail, export pour l'appli) |
+| `modele_ml.py` | Prévision par intelligence artificielle (XGBoost) : variables, données externes, entraînement, validation, explications |
 | `config.yaml` | Les 236 titres, l'adresse e-mail, la marge d'alerte, l'adresse de l'appli |
 | `app/` | L'appli web installable sur iPhone (`index.html`, icônes, manifest, mode hors ligne) |
 | `requirements.txt` | Bibliothèques Python |
@@ -55,7 +56,8 @@ L'icône « Veille Bourse » apparaît sur l'écran d'accueil. Elle s'ouvre en p
 - **📋 Tous** : les 236 titres, avec filtres Maroc / Europe / USA / ETF, par secteur, et recherche.
 - **Tri** : score, proche du plus bas sur 1 an ou 3 mois, plus forte baisse, RSI le plus bas, nom.
 - **Les 4 points** sous le prix : plus bas 3M · 6M · 1A · 2A. Rouge = atteint. ‼️ = alerte prioritaire (toutes les périodes).
-- **Touche un titre** pour voir son graphique (3M / 6M / 1A / 2A, avec le plus bas en pointillés), le tableau des plus bas et plus hauts, la lecture rapide, les indicateurs et le détail du score.
+- **Variations** : sous chaque prix, la variation du jour en %. Dans la fiche, le tableau des variations en devise (DH, €, $…) et en % sur 1 jour, 1 semaine, 1 mois, 3 mois, 6 mois, depuis le 1er janvier, 1 an, 2 ans, 5 ans et 10 ans. Tri possible par plus forte baisse ou hausse du jour.
+- **Touche un titre** pour voir son graphique (3M / 6M / 1A / 2A / 3A / 4A / 5A, avec le plus bas en pointillés et les actualités marquées ▼ en bas de la courbe), le tableau des plus bas et plus hauts, la lecture rapide, les indicateurs et le détail du score.
 - **Touche un indicateur** (ou un « i ») pour lire son explication. L'onglet **📘 Guide** les regroupe toutes.
 
 ## Modifier la liste des titres
@@ -106,6 +108,15 @@ Chaque soir, le programme récupère sur Google Actualités les articles des **6
 - Les actualités fortes des 30 derniers jours entrent dans l'**aide à la décision**. Une actualité négative forte de moins de 2 semaines empêche le verdict « Favorable ».
 - Tout est enregistré dans `data/actualites/`. Pour ne pas être bloqué par Google Actualités, la collecte se fait au plus toutes les ~4 h ; entre-temps, l'appli utilise les articles déjà enregistrés.
 
+**Sentiment de la presse et impact des actualités :**
+
+- chaque article reçoit un **score de −1 à +1** (lexique financier français/anglais, mots forts comptés double, négations gérées) ;
+- un **indice de sentiment de −100 à +100** sur 30 jours, pondéré par l'impact et la fraîcheur, avec sa tendance (s'améliore / se dégrade) ;
+- la **réaction du cours** après chaque article, le jour même et 5 séances plus tard, et l'impact moyen des bonnes et des mauvaises nouvelles sur le titre ;
+- tout est pris en compte dans l'aide à la décision : un indice ≤ −30 compte contre, ≥ +30 pour, et ≤ −50 empêche le verdict « Favorable » ;
+- les actualités sont marquées sur le graphique du cours : en glissant le doigt, tu vois le titre et la réaction du cours ;
+- l'indice est enregistré chaque jour dans `data/analyses/` (colonne `sentiment_presse`).
+
 Le classement se fait par mots-clés : il repère bien les sujets, mais lis toujours le titre avant de décider. Si une entreprise a peu de résultats ou des articles hors sujet, ajuste `recherche` et `alias` dans `config.yaml`.
 
 ## Carnet d'ordres (Maroc)
@@ -132,6 +143,9 @@ Tout est conservé dans le dossier `data/` du dépôt, mis à jour automatiqueme
 | `data/carnet/` | Relevés du carnet d'ordres Maroc pendant la séance |
 | `data/carnet_jour/` | Par jour et par action marocaine : achat / vente moyens, écart, quantité totale (✓ réel ou ≈ estimé) |
 | `data/actualites/` | Articles de presse par entreprise : thème, ton, impact, source, lien |
+| `data/previsions/` | Chaque prévision de l'IA (1 semaine, 1 mois, 3 mois) : probabilité de hausse, prix central, fourchette 80 % — pour vérifier après coup |
+| `data/gdelt/` | Ton quotidien de la presse mondiale par entreprise (GDELT, depuis 2017) |
+| `data/modele_metriques.json` | Précision du modèle mesurée sur l'année de test |
 
 Les données sont rangées en un fichier CSV par mois. Ces fichiers restent petits, donc le dépôt ne grossit presque pas, et DuckDB les lit directement. Si une source tombe un jour, le programme reprend l'historique depuis cette base.
 
@@ -157,6 +171,40 @@ SELECT date, source, achat_moyen, vente_moyenne, ecart_moyen_pct, quantite_total
 FROM carnet_jour WHERE id = 'ATW' ORDER BY date DESC LIMIT 30;
 ```
 
+## Prévision par intelligence artificielle (XGBoost)
+
+Le fichier `modele_ml.py` fait une prévision à 1 semaine, 1 mois et 3 mois. Elle est **dessinée en violet sur le graphique** du cours : une trajectoire centrale en pointillé et une zone où le cours a 8 chances sur 10 de finir.
+
+- **Un modèle de panel** : un seul modèle par horizon apprend sur les 236 titres et environ 10 ans d'historique, soit plus de 500 000 exemples.
+- **Environ 45 variables** :
+  - rendements de 1 jour à 1 an ;
+  - volatilité et son accélération ;
+  - écarts aux moyennes 20, 50 et 200 jours ;
+  - RSI et Bollinger ;
+  - distance aux plus bas et plus hauts ;
+  - volume inhabituel et illiquidité (Amihud) ;
+  - performance relative à son marché et bêta.
+- **Données externes** (Yahoo Finance), décalées d'une séance pour éviter toute fuite : VIX (peur des marchés), taux américains à 10 ans, pétrole Brent, or, EUR/USD, USD/MAD, S&P 500, Euro Stoxx 50.
+- **Sentiment** :
+  - le score des articles de la base (moyennes sur 7 et 30 jours) ;
+  - le **ton de la presse mondiale GDELT** (65 langues, depuis 2017, moyenne 30 jours et évolution). GDELT est interrogé 15 entreprises par exécution et mis en cache 7 jours.
+- **XGBoost** :
+  - en régression quantile (10 %, 50 %, 90 %) pour la trajectoire et la fourchette ;
+  - en classification pour la probabilité de hausse.
+- **Validation walk-forward honnête** : le modèle apprend sur le passé et il est testé sur la **dernière année, jamais vue**. Une purge égale à l'horizon sépare les deux périodes. Les métriques mesurées sont la précision de direction comparée au hasard, l'AUC, l'IC de rang (comme les fonds quantitatifs), la couverture de la fourchette 80 % et l'écart entre le top 20 % et le flop 20 %. Elles sont mesurées par marché et par titre et affichées dans l'onglet **Guide → Fiabilité du modèle**.
+- **Explications** : les 3 facteurs qui pèsent le plus pour chaque titre, calculés avec les contributions SHAP.
+- **Garde-fou** : l'avis de l'IA n'entre dans l'aide à la décision **que si**, sur ce marché, elle a battu le hasard pendant l'année de test (AUC ≥ 0,55, au moins 2 points de mieux que le hasard, IC > 0,02). Sinon, il est seulement affiché, à titre indicatif.
+- **Rythme** : ré-entraînement une fois par jour, en 2 à 4 minutes. Les modèles sont gardés dans le cache GitHub (dossier `modeles/`, non versionné). Les prévisions sont recalculées toutes les 2 h.
+
+> En bourse, 53 à 56 % de bonnes directions, c'est déjà un très bon résultat. Un outil qui annonce 80 % de précision se trompe ou triche. C'est pour cela que la précision affichée est mesurée sur des données que le modèle n'a jamais vues.
+
+```sql
+-- Vérifier après coup les prévisions de l'IA à 1 mois
+SELECT p.date, p.nom, p.cours, p.prix_median, c.cloture AS cours_reel, p.prix_bas_80, p.prix_haut_80
+FROM previsions p JOIN cours c ON c.id = p.id AND c.date = p.date_cible
+WHERE p.horizon = '1 mois' ORDER BY p.date DESC;
+```
+
 ## Score sur 10
 
 | Famille | Points | Critères |
@@ -172,7 +220,8 @@ Quand une famille n'est pas disponible (ETF, actions marocaines), le score est r
 
 ## Limites à connaître
 
-- **Bourse de Casablanca** : les cours viennent de l'API publique non officielle de Medias24. Si elle change, les titres marocains passent en « non analysés » sans bloquer le reste. Solution de secours : `fichier: mon_titre.csv`.
+- **Bourse de Casablanca** : les cours viennent de TradingView (historique et séance), avec la base de données en secours. Si la source change, les titres marocains restent analysés à partir de la base. Autre secours possible : `fichier: mon_titre.csv`.
+- **Prévisions IA** : ce sont des probabilités, pas des certitudes. Le sentiment de la base n'existe que depuis le début de la collecte ; avant cette date, le modèle s'appuie sur GDELT.
 - **ETF américains** (SPY, QQQ, URA…) : en général **non achetables** par un particulier résidant en France (réglementation PRIIPs). Ils sont là pour suivre les tendances. Pour investir, utilise les ETF UCITS de la liste (Amundi, iShares, Vanguard).
 - **Cotations à Londres** (BP, AstraZeneca, Rolls-Royce, BAE, Unilever) : prix en **pence** (« p »).
 - Les tickers ont été choisis avec soin mais pas vérifiés en direct. Un ticker invalide apparaît en bas de l'onglet *Tous* (« non analysés ») ; il suffit de le corriger dans `config.yaml`.

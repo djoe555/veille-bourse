@@ -707,6 +707,9 @@ class Resultat:
     carnet: dict[str, Any] | None = None
     actualites: list[dict[str, Any]] = field(default_factory=list)
     interpretation: dict[str, Any] | None = None
+    sentiment: dict[str, Any] | None = None
+    impact_actus: dict[str, Any] | None = None
+    prevision: dict[str, Any] | None = None
 
     @property
     def periodes_touchees(self) -> list[str]:
@@ -719,6 +722,38 @@ class Resultat:
     @property
     def prioritaire(self) -> bool:
         return all(v["touche"] for v in self.periodes.values() if v["complet"])
+
+
+VARIATIONS = [("1 jour", None), ("1 semaine", pd.DateOffset(weeks=1)), ("1 mois", pd.DateOffset(months=1)),
+              ("3 mois", pd.DateOffset(months=3)), ("6 mois", pd.DateOffset(months=6)),
+              ("Depuis le 1er janvier", "ytd"), ("1 an", pd.DateOffset(years=1)),
+              ("2 ans", pd.DateOffset(years=2)), ("5 ans", pd.DateOffset(years=5)), ("10 ans", pd.DateOffset(years=10))]
+
+
+def calculer_variations(close: pd.Series) -> list[dict[str, Any]]:
+    """Variation du cours actuel par rapport au cours de clôture de référence de chaque période,
+    en devise du titre et en %. La référence est la dernière clôture connue à la date de début."""
+    close = close.dropna()
+    cours, fin = float(close.iloc[-1]), close.index[-1]
+    sortie = []
+    for libelle, decalage in VARIATIONS:
+        if decalage is None:
+            if len(close) < 2:
+                continue
+            ref_date, ref = close.index[-2], float(close.iloc[-2])
+        else:
+            debut = pd.Timestamp(year=fin.year - 1, month=12, day=31) if decalage == "ytd" else fin - decalage
+            if close.index[0] > debut + pd.Timedelta(days=7):
+                continue  # historique trop court pour cette période
+            avant = close[close.index <= debut]
+            if avant.empty:
+                continue
+            ref_date, ref = avant.index[-1], float(avant.iloc[-1])
+        if ref <= 0:
+            continue
+        sortie.append({"periode": libelle, "date_ref": ref_date.date(), "ref": ref,
+                       "abs": cours - ref, "pct": (cours / ref - 1) * 100})
+    return sortie
 
 
 def calculer_indicateurs(df: pd.DataFrame, indice: pd.DataFrame | None) -> dict[str, Any]:
@@ -763,6 +798,7 @@ def calculer_indicateurs(df: pd.DataFrame, indice: pd.DataFrame | None) -> dict[
         "perf_3m_pct": perf_3m,
         "perf_indice_3m_pct": perf_ind_3m,
         "perf_relative_3m": (perf_3m - perf_ind_3m) if perf_3m is not None and perf_ind_3m is not None else None,
+        "variations": calculer_variations(close),
     }
 
 
@@ -927,7 +963,7 @@ def analyser(t: Titre, df: pd.DataFrame, indice: pd.DataFrame | None,
     r = Resultat(t, df.index[-1].date(), float(df["Close"].iloc[-1]), periodes, ind, fond,
                  score, verdict, criteres, drapeaux, [])
     r.lectures = lire_indicateurs(r)
-    r.historique = df["Close"][df.index > df.index[-1] - pd.DateOffset(months=24)]
+    r.historique = df["Close"][df.index > df.index[-1] - pd.DateOffset(months=60)]  # 5 ans pour les graphiques
     r.df_complet = df
     return r
 
@@ -968,7 +1004,7 @@ def analyser_instantane(t: Titre, d: dict[str, Any], marge_pct: float) -> Result
         "volatilite_pct": None,
         "volume_relatif": vol / vol_moy if vol and vol_moy else None,
         "perf_3m_pct": d.get("Perf.3M") if isinstance(d.get("Perf.3M"), (int, float)) else None,
-        "perf_indice_3m_pct": None, "perf_relative_3m": None,
+        "perf_indice_3m_pct": None, "perf_relative_3m": None, "variations": [],
     }
     score, verdict, criteres, drapeaux = noter(periodes, ind, {}, t)
     r = Resultat(t, date.today(), cours, periodes, ind, {}, score, verdict, criteres, drapeaux, [])
@@ -1068,6 +1104,17 @@ GLOSSAIRE: list[tuple[str, str]] = [
      "médian positif, score ≥ 5 et aucun signal d'alarme. <b>Défavorable</b> : moins de 50 % de hausse, gain médian "
      "négatif ou signal d'alarme. Sinon <b>Neutre</b>. La <b>confiance</b> dépend du nombre d'épisodes comparables "
      "(élevée ≥ 8, moyenne ≥ 5, sinon faible). Le passé ne garantit pas l'avenir."),
+    ("Prévision par intelligence artificielle (XGBoost)",
+     "Un modèle d'apprentissage automatique (XGBoost, très utilisé par les data scientists en finance) a appris "
+     "sur ~10 ans d'historique de TOUS les titres suivis. Il regarde ~45 informations à chaque date : variations "
+     "passées, volatilité, moyennes mobiles, RSI, distance aux plus bas/plus hauts, volumes, liquidité, comportement "
+     "par rapport au marché, contexte mondial (peur des marchés VIX, taux américains, pétrole, or, euro/dollar, "
+     "dollar/dirham, Wall Street, bourses européennes), ton de la presse (nos articles + presse mondiale GDELT). "
+     "Il donne une probabilité de hausse et une fourchette (80 % de chances que le cours y termine) à 1 semaine, "
+     "1 mois et 3 mois, dessinées sur le graphique. Sa précision est mesurée HONNÊTEMENT sur la dernière année, "
+     "qu'il n'a jamais vue pendant son apprentissage (voir « Fiabilité du modèle »). En bourse, 53-56 % de bonnes "
+     "directions est déjà un très bon résultat : personne ne prédit le marché à 80 %. Son avis n'entre dans "
+     "l'aide à la décision que s'il a battu le hasard sur ce marché."),
     ("Actualités",
      "Les articles des 60 derniers jours qui citent l'entreprise dans leur titre, <b>uniquement de sources de presse "
      "économique reconnues</b> (Médias24, L'Economiste, Boursenews, Le360, Les Echos, Reuters, Bloomberg…) ; "
@@ -1076,7 +1123,14 @@ GLOSSAIRE: list[tuple[str, str]] = [
      "avec un <b>ton</b> (🟢 positif, 🔴 négatif, ⚪ neutre) et un <b>impact</b> : « fort » pour les thèmes qui font "
      "bouger un cours (résultats, notation, sanctions, avertissements, avis d'analystes…). Les actualités fortes "
      "des 30 derniers jours entrent dans les arguments pour / contre ; une actualité négative forte de moins de "
-     "2 semaines empêche le verdict « Favorable ». Le classement se fait par mots-clés : lis toujours le titre."),
+     "2 semaines empêche le verdict « Favorable ». "
+     "<b>Sentiment de la presse</b> : chaque titre d'article reçoit un score de −1 à +1 (lexique financier "
+     "français/anglais, mots forts comptés double, négations prises en compte). L'indice de −100 à +100 en fait la "
+     "moyenne sur 30 jours, pondérée par l'impact et la fraîcheur (un article perd la moitié de son poids en "
+     "10 jours). Un indice ≤ −30 compte contre, ≥ +30 pour ; ≤ −50 empêche le verdict « Favorable ». "
+     "<b>Réaction du cours</b> : variation entre la clôture qui précède la publication et la séance du jour, puis "
+     "5 séances après (elle peut aussi refléter le mouvement général du marché). Le classement se fait par "
+     "mots-clés : lis toujours le titre."),
     ("Carnet d'ordres (Maroc)",
      "Plusieurs fois par séance, on relève pour chaque action marocaine le <b>meilleur prix acheteur</b> (le plus "
      "haut prix auquel quelqu'un veut acheter) et le <b>meilleur prix vendeur</b> (le plus bas prix auquel quelqu'un "
@@ -1147,6 +1201,16 @@ def _tableau_indicateurs(r: Resultat) -> str:
     return "<table>" + "".join(f"<tr><td>{a}</td><td>{b}</td></tr>" for a, b in rows) + "</table>"
 
 
+def _var_jour_html(r: Resultat) -> str:
+    v = next((x for x in r.ind.get("variations", []) if x["periode"] == "1 jour"), None)
+    if not v:
+        return ""
+    couleur = "#1f7a3a" if v["pct"] >= 0 else "#c62828"
+    signe = "+" if v["abs"] >= 0 else "−"
+    return (f" <span style='color:{couleur};font-weight:600'>{signe}{fmt_prix(abs(v['abs']), r.titre.devise)} "
+            f"({fmt_pct(v['pct'])})</span>")
+
+
 def _carte(r: Resultat) -> str:
     cls = "card prio" if r.en_alerte and r.prioritaire else "card alerte" if r.en_alerte else "card"
     prio = "<span class='badge ko'>ALERTE PRIORITAIRE</span>" if r.en_alerte and r.prioritaire else ""
@@ -1168,7 +1232,7 @@ def _carte(r: Resultat) -> str:
     return (
         f"<div class='{cls}'><h3>{escape(r.titre.nom)} <span class='muted'>{escape(r.titre.identifiant)} · "
         f"{r.titre.type.upper()} · {r.titre.marche}</span>{prio}</h3>"
-        f"<p><b>{fmt_prix(r.cours, r.titre.devise)}</b> <span class='muted'>(clôture du {r.date_cours:%d/%m/%Y})</span>"
+        f"<p><b>{fmt_prix(r.cours, r.titre.devise)}</b>{_var_jour_html(r)} <span class='muted'>(cours du {r.date_cours:%d/%m/%Y})</span>"
         f" &nbsp; {r.verdict} <span class='badge'>score {fmt_num(r.score)}/10</span></p>{drap}"
         f"{_tableau_periodes(r)}<p></p>{_tableau_indicateurs(r)}"
         f"{clair}{dec}{actus}<p><b>Lecture</b></p><ul>{lect}</ul>"
@@ -1319,26 +1383,120 @@ def _sans_accents(texte: str) -> str:
     return "".join(c for c in unicodedata.normalize("NFKD", texte.lower()) if not unicodedata.combining(c))
 
 
+MOTS_NEG_FORTS = ["effondr", "plonge", "plung", "chute", "degringol", "faillite", "defaut", "avertissement",
+                  "profit warning", "sanction", "amende", "fraude", "enquete", "downgrade", "abaisse", "tumbl",
+                  "slump", "lawsuit", "probe", "scandale", "suspend", "crash", "plombe", "decroch"]
+MOTS_POS_FORTS = ["record", "envol", "bondit", "surg", "soar", "upgrade", "releve", "beat", "depasse", "explose",
+                  "flamb", "historique", "triple", "double"]
+NEGATIONS = {"pas", "ne", "n", "sans", "not", "no", "aucun", "aucune", "never", "jamais", "ni", "non"}
+POIDS_IMPACT = {"fort": 1.0, "moyen": 0.6, "faible": 0.3}
+
+
 def classer_actualite(titre: str) -> dict[str, Any]:
+    """Thèmes, ton, impact et score de sentiment (−1 à +1) d'un titre d'article.
+
+    Lexique financier FR/EN pondéré : mots forts (chute, sanction, record, upgrade…) comptent double,
+    une négation proche (« pas », « sans », « not »…) inverse le mot, et les grandeurs « mauvaises quand
+    elles montent » (créances en souffrance, endettement…) inversent le sens global.
+    """
     t = " " + _sans_accents(titre) + " "
+    mots = re.findall(r"[a-z0-9']+", t)
 
     def present(mot: str) -> bool:  # début de mot : « rise » ne trouve pas « enterprise »
         return re.search(r"(?<![a-z0-9])" + re.escape(mot), t) is not None
 
-    themes = [nom for nom, mots in THEMES.items() if any(present(m) for m in mots)]
-    neg = sum(present(m) for m in MOTS_NEGATIFS)
-    pos = sum(present(m) for m in MOTS_POSITIFS)
-    ton = 1 if pos > neg else -1 if neg > pos else 0
-    # Grandeurs « mauvaises quand elles montent » : une hausse est négative, une baisse positive
+    def poids(liste: list[str], forts: list[str]) -> float:
+        total = 0.0
+        for m in liste:
+            for occ in re.finditer(r"(?<![a-z0-9])" + re.escape(m), t):
+                avant = re.findall(r"[a-z0-9']+", t[:occ.start()])[-3:]
+                signe = -1 if any(a.strip("'") in NEGATIONS for a in avant) else 1
+                total += signe * (2.0 if any(m.startswith(f) or f.startswith(m) for f in forts) else 1.0)
+        return total
+
+    themes = [nom for nom, mots_th in THEMES.items() if any(present(m) for m in mots_th)]
+    brut_pos = poids(MOTS_POSITIFS + [m for m in MOTS_POS_FORTS if m not in MOTS_POSITIFS], MOTS_POS_FORTS)
+    brut_neg = poids(MOTS_NEGATIFS + [m for m in MOTS_NEG_FORTS if m not in MOTS_NEGATIFS], MOTS_NEG_FORTS)
+    pos = max(brut_pos, 0) + max(-brut_neg, 0)  # une négation transforme un mot négatif en positif
+    neg = max(brut_neg, 0) + max(-brut_pos, 0)
+    total = pos + neg
+    score = ((pos - neg) / total) * min(1.0, total / 2) if total else 0.0
     if any(present(m) for m in INDICATEURS_INVERSES):
-        ton = -ton
+        score = -score
+    ton = 1 if score >= 0.15 else -1 if score <= -0.15 else 0
     if themes and ton != 0 and any(th in THEMES_FORTS for th in themes):
         impact = "fort"
     elif themes:
         impact = "moyen"
     else:
         impact = "faible"
-    return {"themes": themes, "ton": ton, "impact": impact}
+    del mots
+    return {"themes": themes, "ton": ton, "impact": impact, "score": round(score, 2)}
+
+
+def sentiment_presse(actualites: list[dict[str, Any]], jours: int = 30) -> dict[str, Any] | None:
+    """Indice de sentiment −100 (très négatif) à +100 (très positif) sur les 30 derniers jours,
+    pondéré par l'impact de chaque article et sa fraîcheur (un article perd la moitié de son poids en 10 jours)."""
+    aujourd_hui = date.today()
+    num_, den = 0.0, 0.0
+    recents, anciens = [], []
+    n_pos = n_neg = 0
+    for a in actualites:
+        try:
+            age = (aujourd_hui - date.fromisoformat(a["date"][:10])).days
+        except ValueError:
+            continue
+        if age > jours or age < 0:
+            continue
+        sc = a.get("score")
+        sc = float(sc) if sc is not None and sc == sc else 0.5 * a.get("ton", 0)
+        w = POIDS_IMPACT.get(a.get("impact"), 0.3) * 0.5 ** (age / 10)
+        num_ += w * sc
+        den += w
+        (recents if age <= 7 else anciens).append(sc)
+        n_pos += sc >= 0.15
+        n_neg += sc <= -0.15
+    if den == 0:
+        return None
+    indice = round(100 * num_ / den)
+    if recents and anciens:
+        delta = (sum(recents) / len(recents) - sum(anciens) / len(anciens)) * 100
+        tendance = "s'améliore" if delta >= 20 else "se dégrade" if delta <= -20 else "stable"
+    else:
+        tendance = "stable"
+    etiquette = ("très négatif" if indice <= -50 else "négatif" if indice <= -15 else
+                 "très positif" if indice >= 50 else "positif" if indice >= 15 else "neutre")
+    n_total = len(recents) + len(anciens)
+    return {"indice": indice, "etiquette": etiquette, "tendance": tendance, "articles": n_total,
+            "positifs": n_pos, "negatifs": n_neg, "jours": jours}
+
+
+def reactions_cours(actualites: list[dict[str, Any]], df: pd.DataFrame | None) -> dict[str, Any] | None:
+    """Pour chaque article : variation du cours entre la clôture précédant la publication et 1 / 5 séances
+    après. Puis l'impact moyen observé des bonnes et des mauvaises nouvelles sur ce titre."""
+    if df is None or df.empty or not actualites:
+        return None
+    close = df["Close"]
+    idx = close.index
+    pos_5, neg_5 = [], []
+    for a in actualites:
+        try:
+            jour = pd.Timestamp(a["date"][:10])
+        except ValueError:
+            continue
+        avant = close[idx < jour]
+        apres = close[idx >= jour]
+        if avant.empty or apres.empty:
+            continue
+        ref = float(avant.iloc[-1])
+        a["reaction_1j"] = round((float(apres.iloc[0]) / ref - 1) * 100, 2)
+        if len(apres) >= 5:
+            a["reaction_5j"] = round((float(apres.iloc[4]) / ref - 1) * 100, 2)
+            if a.get("impact") in ("fort", "moyen"):
+                (pos_5 if a["ton"] > 0 else neg_5 if a["ton"] < 0 else []).append(a["reaction_5j"])
+    moy = lambda l: round(sum(l) / len(l), 2) if l else None  # noqa: E731
+    return {"apres_positives_5j": moy(pos_5), "nb_positives": len(pos_5),
+            "apres_negatives_5j": moy(neg_5), "nb_negatives": len(neg_5)}
 
 
 def _requete_actus(t: Titre) -> tuple[str, dict[str, str], list[str]]:
@@ -1461,8 +1619,9 @@ def actualites_tous(titres: list[Titre], base: Path | None) -> dict[str, list[di
     for ident, g in df.groupby("id"):
         par_titre[str(ident)] = [
             {"date": str(a["date_publication"])[:10], "titre": a["titre"], "source": a["source"], "lien": a["lien"],
-             "themes": a["themes"], "ton": int(a["ton"]), "impact": a["impact"]}
-            for a in g.head(15).to_dict("records")]
+             "themes": a["themes"], "ton": int(a["ton"]), "impact": a["impact"],
+             "score": _num(a.get("score")) if _num(a.get("score")) is not None else 0.5 * int(a["ton"])}
+            for a in g.to_dict("records")]
     return par_titre
 
 
@@ -1620,6 +1779,32 @@ def decision(r: "Resultat") -> dict[str, Any]:
     for a in posi[:3]:
         pour.append(f"Actualité positive ({jour(a)}, {a['source']}, {', '.join(a['themes'])}) : {a['titre']}")
     neg_recente = any(a["date"] >= limite_14 for a in neg)
+    se = r.sentiment
+    if se and se["articles"] >= 2:
+        txt_se = (f"Sentiment de la presse {se['etiquette']} sur {se['jours']} jours (indice {se['indice']:+d}/100, "
+                  f"{se['positifs']} article(s) positif(s), {se['negatifs']} négatif(s)), tendance {se['tendance']}.")
+        if se["indice"] <= -30:
+            contre.append(txt_se)
+        elif se["indice"] >= 30:
+            pour.append(txt_se)
+    im = r.impact_actus or {}
+    if im.get("apres_negatives_5j") is not None and im["nb_negatives"] >= 2 and im["apres_negatives_5j"] <= -3:
+        contre.append(f"Les mauvaises nouvelles récentes ont pesé : {fmt(im['apres_negatives_5j'])} en moyenne "
+                      f"sur 5 séances après publication ({im['nb_negatives']} articles).")
+    if im.get("apres_positives_5j") is not None and im["nb_positives"] >= 2 and im["apres_positives_5j"] >= 3:
+        pour.append(f"Les bonnes nouvelles récentes ont porté le cours : {fmt(im['apres_positives_5j'])} en moyenne "
+                    f"sur 5 séances après publication ({im['nb_positives']} articles).")
+    if se and se["indice"] <= -50 and se["articles"] >= 3:
+        neg_recente = True  # presse très négative : pas de verdict « Favorable »
+    pv = (r.prevision or {}).get("3 mois")
+    if pv and pv.get("fiable"):
+        txt_ml = (f"Modèle XGBoost (validé sur 1 an de données jamais vues) : {pv['proba_hausse'] * 100:.0f} % de "
+                  f"chances de hausse à 3 mois, scénario central {fmt(pv['rendement_median_pct'])}.")
+        if pv["proba_hausse"] >= 0.58 and pv["rendement_median_pct"] > 0:
+            pour.append(txt_ml)
+        elif pv["proba_hausse"] <= 0.42 and pv["rendement_median_pct"] < 0:
+            contre.append(txt_ml)
+            neg_recente = True  # le modèle fiable voit plutôt une baisse : pas de « Favorable »
 
     # Verdict
     if not p3:
@@ -1796,7 +1981,7 @@ def _dernier(s: pd.Series) -> float | None:
 #   data/carnet/AAAA-MM.csv    relevés du carnet d'ordres (Maroc) pendant la séance
 # --------------------------------------------------------------------------------------
 CLES_TABLES = {"cours": ["date", "id"], "analyses": ["date", "id"], "carnet": ["horodatage_utc", "id"],
-               "carnet_jour": ["date", "id"], "actualites": ["id", "lien"]}
+               "carnet_jour": ["date", "id"], "actualites": ["id", "lien"], "previsions": ["date", "id", "horizon"]}
 
 
 def lire_table(base: Path, table: str) -> pd.DataFrame:
@@ -1878,6 +2063,11 @@ def sauver_base(base: Path, resultats: list["Resultat"]) -> None:
         for k in ("rsi", "mm50", "mm200", "pct_b", "volatilite_pct", "volume_relatif", "perf_3m_pct",
                   "perf_relative_3m", "baisse_depuis_haut_pct"):
             ligne[k] = r.ind.get(k)
+        vars_ = {v["periode"]: v for v in r.ind.get("variations", [])}
+        for per, cle in (("1 jour", "1j"), ("1 semaine", "1s"), ("1 mois", "1m"), ("Depuis le 1er janvier", "ytd"),
+                         ("1 an", "1a")):
+            ligne[f"var_{cle}_pct"] = round(vars_[per]["pct"], 3) if per in vars_ else None
+            ligne[f"var_{cle}_abs"] = round(vars_[per]["abs"], 4) if per in vars_ else None
         for k in ("per", "rendement_pct", "dette_fp", "croissance_bpa_pct", "potentiel_pct"):
             ligne[k] = (r.fond or {}).get(k)
         for h in HORIZONS:
@@ -1885,6 +2075,8 @@ def sauver_base(base: Path, resultats: list["Resultat"]) -> None:
             cle = h.replace(" ", "")
             ligne[f"proba_hausse_{cle}"] = v.get("proba_hausse")
             ligne[f"gain_median_{cle}_pct"] = v.get("gain_median_pct")
+        ligne["sentiment_presse"] = (r.sentiment or {}).get("indice")
+        ligne["articles_30j"] = (r.sentiment or {}).get("articles")
         ligne.update({"score": r.score, "verdict": r.verdict, "alerte": r.en_alerte,
                       "prioritaire": r.en_alerte and r.prioritaire,
                       "decision": (r.decision or {}).get("verdict"), "confiance": (r.decision or {}).get("confiance")})
@@ -1892,6 +2084,15 @@ def sauver_base(base: Path, resultats: list["Resultat"]) -> None:
     n2 = ecrire_table(base, "analyses", pd.DataFrame(lignes), "date")
     n3 = construire_carnet_jour(base, resultats)
     log.info("Carnet par jour (Maroc) : %d fichier(s) mis à jour", n3)
+    prev = []
+    for r in resultats:
+        for h, p in (r.prevision or {}).items():
+            prev.append({"date": r.date_cours.isoformat()[:10], "id": r.titre.identifiant, "nom": r.titre.nom,
+                         "horizon": h, "cours": r.cours, "date_cible": p["date_cible"],
+                         "proba_hausse": p["proba_hausse"], "prix_median": p["prix_median"],
+                         "prix_bas_80": p["prix_bas_80"], "prix_haut_80": p["prix_haut_80"], "fiable": p["fiable"]})
+    if prev:
+        ecrire_table(base, "previsions", pd.DataFrame(prev), "date")
     log.info("Base de données : %d fichier(s) cours, %d fichier(s) analyses mis à jour", n1, n2)
 
 
@@ -2022,8 +2223,27 @@ def interpreter(r: "Resultat") -> dict[str, Any]:
                        "titre, à la hausse comme à la baisse. "
                        "N'investis que de l'argent que tu peux laisser plusieurs mois sans en avoir besoin."})
 
-    # 6. Actualités
-    if neg_recente or pos_recente:
+    # 6. Actualités et sentiment de la presse
+    se = r.sentiment
+    if se and se["articles"] >= 1:
+        humeur = {"très négatif": "de façon très négative 😟", "négatif": "plutôt négativement",
+                  "neutre": "de façon neutre", "positif": "plutôt positivement",
+                  "très positif": "de façon très positive 😀"}[se["etiquette"]]
+        evolution = {"s'améliore": "et le ton s'améliore", "se dégrade": "et le ton se dégrade",
+                     "stable": "sur un ton stable"}[se["tendance"]]
+        txt = (f"Ces {se['jours']} derniers jours, la presse économique parle de ce titre {humeur} "
+               f"({se['articles']} article(s) : {se['positifs']} positif(s), {se['negatifs']} négatif(s)), {evolution}.")
+        im = r.impact_actus or {}
+        if im.get("apres_negatives_5j") is not None and im["nb_negatives"] >= 1:
+            txt += f" Après les mauvaises nouvelles, le cours a fait en moyenne {fmt_pct(im['apres_negatives_5j'])} en 5 séances."
+        if im.get("apres_positives_5j") is not None and im["nb_positives"] >= 1:
+            txt += f" Après les bonnes nouvelles : {fmt_pct(im['apres_positives_5j'])}."
+        if neg_recente:
+            txt += f" Dernière mauvaise nouvelle importante : « {neg_recente[0]['titre']} » ({neg_recente[0]['source']})."
+        elif pos_recente:
+            txt += f" Dernière bonne nouvelle importante : « {pos_recente[0]['titre']} » ({pos_recente[0]['source']})."
+        points.append({"icone": "📰", "titre": "L'actualité et la presse", "texte": txt})
+    elif neg_recente or pos_recente:
         morceaux = []
         if neg_recente:
             morceaux.append(f"une mauvaise nouvelle importante récente ({neg_recente[0]['source']} : "
@@ -2035,6 +2255,23 @@ def interpreter(r: "Resultat") -> dict[str, Any]:
     elif r.titre.type != "etf":
         points.append({"icone": "📰", "titre": "L'actualité",
                        "texte": "Pas de nouvelle importante ces 2 dernières semaines dans la presse économique reconnue."})
+
+    # 6 bis. Prévision du modèle XGBoost
+    pv = (r.prevision or {}).get("3 mois")
+    if pv:
+        fac = ", ".join(f"{f['libelle']} (pousse à la {f['effet']})" for f in pv.get("facteurs", [])[:3])
+        txt = (f"Le modèle d'intelligence artificielle donne {pv['proba_hausse'] * 100:.0f} % de chances que le cours "
+               f"soit plus haut dans 3 mois. Scénario central : {fmt_pct(pv['rendement_median_pct'])} ; "
+               f"dans 8 cas sur 10, le cours devrait finir entre {fmt_prix(pv['prix_bas_80'], r.titre.devise)} et "
+               f"{fmt_prix(pv['prix_haut_80'], r.titre.devise)}. ")
+        if fac:
+            txt += f"Ce qui pèse le plus dans son calcul : {fac}. "
+        if pv.get("fiable"):
+            txt += "Sur l'année de test, ce modèle a fait mieux que le hasard pour ce marché : son avis compte dans la décision."
+        else:
+            txt += ("Attention : sur l'année de test, il n'a pas fait nettement mieux que le hasard pour ce marché, "
+                    "donc son avis est montré à titre indicatif et n'entre PAS dans la décision.")
+        points.append({"icone": "🤖", "titre": "La prévision de l'intelligence artificielle", "texte": txt})
 
     # 7. Valorisation / analystes
     phrases = []
@@ -2180,9 +2417,19 @@ def resultat_vers_dict(r: Resultat) -> dict[str, Any]:
         # Historique compact : date de départ + décalages en jours + clôtures
         "h": {"t0": t0, "d": [int((x - t0).days) for x in h.index] if t0 is not None else [],
               "c": [round(float(x), 2 if abs(x) >= 10 else 4) for x in h.to_numpy()]},
-        "proba": r.proba, "decision": r.decision, "carnet": r.carnet, "actualites": r.actualites,
-        "interpretation": r.interpretation,
+        "proba": r.proba, "decision": r.decision, "carnet": r.carnet, "actualites": r.actualites[:15],
+        "sentiment": r.sentiment, "impact_actus": r.impact_actus,
+        "interpretation": r.interpretation, "prevision": r.prevision,
     })
+
+
+def _resume_modele(m: dict[str, Any] | None) -> dict[str, Any] | None:
+    """Métriques du modèle pour l'appli (sans le détail par titre, déjà dans chaque fiche)."""
+    if not m:
+        return None
+    out = {k: v for k, v in m.items() if k != "horizons"}
+    out["horizons"] = {h: {k: v for k, v in x.items() if k != "par_titre"} for h, x in m.get("horizons", {}).items()}
+    return _propre(out)
 
 
 def ecrire_site(dossier: Path, resultats: list[Resultat], erreurs: list[tuple[Titre, str]],
@@ -2209,6 +2456,7 @@ def ecrire_site(dossier: Path, resultats: list[Resultat], erreurs: list[tuple[Ti
         "titres": [resultat_vers_dict(r) for r in resultats],
         "erreurs": [{"nom": t.nom, "id": t.identifiant, "message": m} for t, m in erreurs],
         "glossaire": [{"titre": a, "texte": b} for a, b in GLOSSAIRE],
+        "modele": _resume_modele(ML_METRIQUES),
     }
     (dossier / "data.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")),
                                        encoding="utf-8")
@@ -2281,7 +2529,10 @@ def enrichir_fond(r: Resultat) -> None:
     r.fond = f
 
 
-def executer(config: Config, demo: bool, base: Path | None = None
+ML_METRIQUES: dict[str, Any] | None = None
+
+
+def executer(config: Config, demo: bool, base: Path | None = None, avec_ml: bool = True
              ) -> tuple[list[Resultat], list[tuple[Titre, str]]]:
     indices: dict[str, pd.DataFrame | None] = {}
     resultats: list[Resultat] = []
@@ -2366,11 +2617,26 @@ def executer(config: Config, demo: bool, base: Path | None = None
             log.warning("Actualités indisponibles : %s", e)
     for r in resultats:
         r.actualites = actus.get(r.titre.identifiant, [])
+        try:
+            r.impact_actus = reactions_cours(r.actualites, r.df_complet)
+            r.sentiment = sentiment_presse(r.actualites)
+        except Exception as e:  # noqa: BLE001
+            log.warning("Sentiment impossible pour %s : %s", r.titre.nom, e)
         enrichir_fond(r)
         try:
             r.proba = probabilites(r.df_complet) if r.df_complet is not None else None
         except Exception as e:  # noqa: BLE001
             log.warning("Probabilités impossibles pour %s : %s", r.titre.nom, e)
+    global ML_METRIQUES
+    if avec_ml:
+        try:
+            import modele_ml
+
+            ML_METRIQUES = modele_ml.executer_ml(resultats, base, config.dossier / "modeles",
+                                                 avec_externe=not demo)
+        except Exception as e:  # noqa: BLE001 — le modèle est un plus, jamais bloquant
+            log.warning("Prévisions XGBoost indisponibles : %s", e)
+    for r in resultats:
         r.decision = decision(r)
     return resultats, erreurs
 
@@ -2386,6 +2652,7 @@ def main() -> int:
     ap.add_argument("--carnet", action="store_true",
                     help="relève seulement le carnet d'ordres des actions marocaines (pendant la séance)")
     ap.add_argument("--duckdb", help="construit un fichier DuckDB à partir de la base, ex. veille.duckdb")
+    ap.add_argument("--sans-ml", action="store_true", help="désactive les prévisions XGBoost")
     ap.add_argument("-v", "--verbose", action="store_true")
     args = ap.parse_args()
     logging.basicConfig(level=logging.DEBUG if args.verbose else logging.INFO,
@@ -2402,7 +2669,7 @@ def main() -> int:
         n = ecrire_table(base or config.dossier / "data", "carnet", releve, "horodatage_utc")
         log.info("Carnet d'ordres : %d valeurs relevées (%d fichier(s) mis à jour)", len(releve), n)
         return 0
-    resultats, erreurs = executer(config, args.demo, base)
+    resultats, erreurs = executer(config, args.demo, base, avec_ml=not args.sans_ml)
     if base is not None and resultats:
         try:
             sauver_base(base, resultats)

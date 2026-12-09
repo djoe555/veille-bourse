@@ -88,6 +88,7 @@ ul.l{margin:0;padding-left:18px;font-size:14px}ul.l li{margin:4px 0}
 .plages button{flex:1;padding:6px 0;border-radius:8px;border:1px solid var(--line);background:none;font-size:13px}
 .plages button.on{background:var(--acc);border-color:var(--acc);color:#fff}
 svg text{fill:var(--sub);font-size:10px}
+.b-actu{font-size:12px;margin-top:4px;line-height:1.35}
 .bulle{min-height:92px;padding:2px 2px 6px}
 .b-date{font-size:12px;color:var(--sub)}
 .b-prix{font-size:22px;font-weight:700;font-variant-numeric:tabular-nums}
@@ -111,6 +112,21 @@ svg text{fill:var(--sub);font-size:10px}
 .q-barre{display:inline-block;width:34px;height:6px;border-radius:3px;background:var(--line);vertical-align:middle;margin-right:4px;overflow:hidden}
 .q-barre span{display:block;height:100%;background:var(--acc)}
 .ok{color:var(--green)}
+.senti{background:var(--grey-bg);border-radius:10px;padding:10px}
+.s-tete{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;margin-bottom:8px}
+.s-barre{position:relative;height:8px;border-radius:4px;background:linear-gradient(90deg,var(--red),var(--line) 50%,var(--green))}
+.s-curseur{position:absolute;top:-4px;width:4px;height:16px;margin-left:-2px;border-radius:2px;background:var(--txt);box-shadow:0 0 0 2px var(--card)}
+.s-impact{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px;font-size:13px}
+.a-reac{font-size:12px;color:var(--sub);margin-top:3px}
+
+.var-j{font-size:12px;font-weight:600;font-variant-numeric:tabular-nums}
+.var-gros{font-size:16px;font-weight:700;font-variant-numeric:tabular-nums}
+.t-var td,.t-var th{white-space:nowrap;padding:7px 3px;font-size:13px}
+.t-var td .sub{font-size:11px;font-weight:400}
+.v-barre{position:relative;width:48px;height:8px;background:var(--line);border-radius:4px;overflow:hidden}
+.v-barre span{position:absolute;top:0;bottom:0}
+.v-pos{left:50%;background:var(--green)}.v-neg{right:50%;background:var(--red)}
+
 .clair .phrase{font-size:17px;font-weight:650;line-height:1.35;margin:2px 0 10px}
 .avis-grille{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .avis{border-radius:12px;padding:10px}
@@ -180,6 +196,9 @@ function actuNeg(t) {
   const lim = new Date(Date.now() - 14 * 864e5).toISOString().slice(0, 10);
   return (t.actualites || []).some(a => a.impact === "fort" && a.ton < 0 && a.date >= lim);
 }
+function var1j(t) { return (t.ind.variations || []).find(v => v.periode === "1 jour") || null; }
+function absTxt(v, t) { return v == null ? "—" : (v > 0 ? "+" : v < 0 ? "−" : "") + N2.format(Math.abs(v)) + " " + t.symbole; }
+function varCls(v) { return v == null ? "" : v > 0 ? "ok" : v < 0 ? "ko" : ""; }
 function p3(t) { return t.proba && t.proba.horizons ? t.proba.horizons["3 mois"] : null; }
 function glossaire(titre) {
   const g = DATA && DATA.glossaire.find(x => x.titre === titre);
@@ -216,6 +235,8 @@ function filtrer(liste) {
     ecart3: (a, b) => a.periodes["3 mois"].ecart_pct - b.periodes["3 mois"].ecart_pct,
     baisse: (a, b) => a.ind.baisse_depuis_haut_pct - b.ind.baisse_depuis_haut_pct,
     rsi: (a, b) => (a.ind.rsi ?? 999) - (b.ind.rsi ?? 999),
+    varjour_h: (a, b) => (var1j(b)?.pct ?? -999) - (var1j(a)?.pct ?? -999),
+    varjour_b: (a, b) => (var1j(a)?.pct ?? 999) - (var1j(b)?.pct ?? 999),
     proba: (a, b) => (p3(b)?.proba_hausse ?? -1) - (p3(a)?.proba_hausse ?? -1),
     nom: (a, b) => a.nom.localeCompare(b.nom, "fr"),
   };
@@ -229,7 +250,7 @@ function ligne(t) {
     <div class="l"><div class="nom">${t.prioritaire ? "‼️ " : ""}${esc(t.nom)}</div>
       <div class="sub">${sous} · ${pct(t.periodes["1 an"].ecart_pct)} vs bas 1 an</div>
       ${t.decision ? `<div class="sub dec">${actuNeg(t) ? "📰⚠️ " : ""}${t.interpretation ? niveauIcone(t.interpretation.achat.niveau) + " " + esc(t.interpretation.achat.avis) : esc(t.decision.verdict)}${p3(t) ? ` · 3 mois ↑ <b class="${p3(t).proba_hausse >= .6 ? "ok" : p3(t).proba_hausse < .5 ? "ko" : ""}">${N0.format(p3(t).proba_hausse * 100)} %</b>` : ""}</div>` : ""}</div>
-    <div class="r"><div class="prix">${prix(t.cours, t)}</div><div class="dots">${dots}</div></div>
+    <div class="r"><div class="prix">${prix(t.cours, t)}</div>${var1j(t) ? `<div class="var-j ${varCls(var1j(t).pct)}">${pct(var1j(t).pct)}</div>` : ""}<div class="dots">${dots}</div></div>
     <div class="score ${classeVerdict(t.verdict)}">${num(t.score)}</div></button>`;
 }
 
@@ -249,7 +270,7 @@ function vueListe(seulementAlertes) {
       <div class="selects">
         <select id="secteur"><option value="">Tous les secteurs</option>${secteurs.map(s => `<option ${s === etat.secteur ? "selected" : ""}>${esc(s)}</option>`).join("")}</select>
         <select id="tri">
-          ${[["score", "Tri : score"], ["proba", "Tri : probabilité 3 mois"], ["ecart", "Tri : proche bas 1 an"], ["ecart3", "Tri : proche bas 3 mois"], ["baisse", "Tri : plus forte baisse"], ["rsi", "Tri : RSI le plus bas"], ["nom", "Tri : nom"]]
+          ${[["score", "Tri : score"], ["varjour_b", "Tri : plus forte baisse du jour"], ["varjour_h", "Tri : plus forte hausse du jour"], ["proba", "Tri : probabilité 3 mois"], ["ecart", "Tri : proche bas 1 an"], ["ecart3", "Tri : proche bas 3 mois"], ["baisse", "Tri : plus forte baisse"], ["rsi", "Tri : RSI le plus bas"], ["nom", "Tri : nom"]]
             .map(([k, l]) => `<option value="${k}" ${etat.tri === k ? "selected" : ""}>${l}</option>`).join("")}
         </select>
       </div>
@@ -278,6 +299,9 @@ function brancherLignes() {
 let G = null;          // état du graphique affiché (pour l'interaction)
 let afficherMM = true; // moyennes mobiles 50 / 200 jours visibles
 try { afficherMM = localStorage.getItem("vb-mm") !== "0"; } catch (e) {}
+let afficherPrev = true; // prévision XGBoost dessinée sur le graphique
+try { afficherPrev = localStorage.getItem("vb-prev") !== "0"; } catch (e) {}
+const HORIZONS_IA = ["1 semaine", "1 mois", "3 mois"];
 
 function moyenne(vals, n) {
   const out = new Array(vals.length).fill(null); let somme = 0;
@@ -290,7 +314,7 @@ function moyenne(vals, n) {
 
 function graphique(t, plage) {
   G = null;
-  const mois = {"3M": 3, "6M": 6, "1A": 12, "2A": 24}[plage];
+  const mois = {"3M": 3, "6M": 6, "1A": 12, "2A": 24, "3A": 36, "4A": 48, "5A": 60}[plage];
   if (!t.h || !t.h.t0 || t.h.d.length < 2) return '<div class="vide">Historique indisponible</div>';
   const t0 = new Date(t.h.t0 + "T00:00:00");
   const tous = t.h.d.map((d, i) => [new Date(t0.getTime() + d * 864e5), t.h.c[i]]);
@@ -300,14 +324,29 @@ function graphique(t, plage) {
   const idx = tous.map((p, i) => i).filter(i => tous[i][0] > debut);
   const s = idx.map(i => tous[i]);
   const s50 = idx.map(i => mm50[i]), s200 = idx.map(i => mm200[i]);
-  const label = Object.keys(PER_COURTES).find(k => PER_COURTES[k] === plage);
-  const bas = t.periodes[label].min;
+  const label = Object.keys(PER_COURTES).find(k => PER_COURTES[k] === plage) || (plage[0] + " ans");
+  // plus bas de la période : calculé côté serveur jusqu'à 2 ans, sinon sur les clôtures affichées
+  const bas = t.periodes[label] ? t.periodes[label].min : Math.min(...s.map(p => p[1]));
+  // actualités situées dans la période, rattachées à la séance la plus proche
+  const actus = (t.actualites || []).map(a => {
+    const da = new Date(a.date + "T00:00:00");
+    if (da < s[0][0]) return null;
+    let k = s.findIndex(p => p[0] >= da); if (k < 0) k = s.length - 1;
+    return {...a, i: k};
+  }).filter(Boolean);
+  // Prévision XGBoost : points futurs (médiane + fourchette 80 %) ; 3 mois masqué sur la vue 3M
+  const pv = t.prevision || {};
+  const prev = !afficherPrev ? [] : HORIZONS_IA.filter(h => pv[h] && !(plage === "3M" && h === "3 mois"))
+    .map(h => ({h, d: new Date(pv[h].date_cible + "T00:00:00"), med: pv[h].prix_median, lo: pv[h].prix_bas_80,
+                hi: pv[h].prix_haut_80, proba: pv[h].proba_hausse, fiable: pv[h].fiable, rend: pv[h].rendement_median_pct}));
+  const finX = prev.length ? prev[prev.length - 1].d : fin;
   let ys = s.map(p => p[1]).concat([bas]);
   if (afficherMM) ys = ys.concat(s50.filter(v => v != null), s200.filter(v => v != null));
+  prev.forEach(p => { ys.push(p.lo, p.hi); });
   let lo = Math.min(...ys), hi = Math.max(...ys);
   const m = (hi - lo) * 0.08 || 1; lo -= m; hi += m;
   const W = 340, H = 190, Gm = 4, D = 58, B = 18;
-  const x = d => Gm + (d - s[0][0]) / (fin - s[0][0] || 1) * (W - Gm - D);
+  const x = d => Gm + (d - s[0][0]) / (finX - s[0][0] || 1) * (W - Gm - D);
   const y = v => 6 + (hi - v) / (hi - lo) * (H - 6 - B);
   const ligne = arr => arr.map(p => x(p[0]).toFixed(1) + "," + y(p[1]).toFixed(1)).join(" ");
   const ligneMM = vals => s.map((p, i) => vals[i] == null ? null : [p[0], vals[i]]).filter(Boolean);
@@ -325,19 +364,34 @@ function graphique(t, plage) {
   const p50 = ligneMM(s50), p200 = ligneMM(s200);
   const mmSvg = afficherMM ? `${p50.length > 1 ? `<polyline points="${ligne(p50)}" fill="none" stroke="#3b82f6" stroke-width="1.2" opacity=".9"/>` : ""}
     ${p200.length > 1 ? `<polyline points="${ligne(p200)}" fill="none" stroke="#f59e0b" stroke-width="1.2" opacity=".9"/>` : ""}` : "";
-  G = {t, s, s50, s200, x, y, W, H, Gm, D, B, label, bas, debutVal: s[0][1]};
+  G = {t, s, s50, s200, x, y, W, H, Gm, D, B, label, bas, debutVal: s[0][1], actus};
+  let prevSvg = "";
+  if (prev.length) {
+    const dep = [dern[0], dern[1]];
+    const haut = [dep].concat(prev.map(p => [p.d, p.hi])), basP = [dep].concat(prev.map(p => [p.d, p.lo])).reverse();
+    const fiab = prev.some(p => p.fiable);
+    prevSvg = `<rect x="${x(fin).toFixed(1)}" y="6" width="${(x(finX) - x(fin)).toFixed(1)}" height="${H - 6 - B}" fill="var(--sub)" opacity=".05"/>
+      <polygon points="${ligne(haut)} ${ligne(basP)}" fill="#8b5cf6" opacity=".16"/>
+      <polyline points="${ligne([dep].concat(prev.map(p => [p.d, p.med])))}" fill="none" stroke="#8b5cf6" stroke-width="1.6" stroke-dasharray="4 3"/>
+      ${prev.map(p => `<circle cx="${x(p.d).toFixed(1)}" cy="${y(p.med).toFixed(1)}" r="2.6" fill="#8b5cf6"/>`).join("")}
+      <text x="${(x(fin) + 3).toFixed(1)}" y="15" style="fill:#8b5cf6;font-size:9px">prévision IA${fiab ? "" : " (indicative)"}</text>`;
+  }
+  G.prev = prev; G.xFin = x(fin);
+  const marqueurs = actus.map(a => `<path d="M${x(s[a.i][0]).toFixed(1)} ${H - B - 1} l-4 -7 h8 z" fill="${a.ton > 0 ? "var(--green)" : a.ton < 0 ? "var(--red)" : "var(--sub)"}" opacity="${a.impact === "fort" ? 1 : 0.55}"/>`).join("");
   return `<div class="bulle" id="bulle"></div>
   <svg id="svg-graph" viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Cours sur ${label}" style="touch-action:pan-y;display:block">
     ${grille}
     <polygon points="${aire}" fill="${coul}" opacity=".08"/>
     ${mmSvg}
+    ${prevSvg}
     <polyline points="${ligneSvg}" fill="none" stroke="${coul}" stroke-width="1.8" stroke-linejoin="round"/>
     <line x1="${Gm}" x2="${W - D}" y1="${y(bas)}" y2="${y(bas)}" stroke="var(--red)" stroke-dasharray="4 3" stroke-width="1"/>
     <text x="${W - D + 4}" y="${yBas}" style="fill:var(--red)">bas ${N2.format(bas)}</text>
+    ${marqueurs}
     <circle cx="${x(dern[0])}" cy="${y(dern[1])}" r="3.5" fill="${coul}"/>
     <text x="${W - D + 4}" y="${yCours}" style="fill:var(--txt);font-weight:600">${N2.format(dern[1])}</text>
     <text x="${Gm}" y="${H - 4}">${fmtD(s[0][0])}</text>
-    <text x="${W - D}" y="${H - 4}" text-anchor="end">${fmtD(fin)}</text>
+    <text x="${W - D}" y="${H - 4}" text-anchor="end">${fmtD(finX)}</text>
     <g id="curseur" style="display:none">
       <line id="cur-v" y1="6" y2="${H - B}" stroke="var(--sub)" stroke-width=".8" stroke-dasharray="2 2"/>
       <line id="cur-h" x1="${Gm}" x2="${W - D}" stroke="var(--sub)" stroke-width=".6" stroke-dasharray="2 2"/>
@@ -348,7 +402,10 @@ function graphique(t, plage) {
     <span><i style="background:${coul}"></i>Cours</span>
     ${afficherMM ? '<span><i style="background:#3b82f6"></i>MM50</span><span><i style="background:#f59e0b"></i>MM200</span>' : ""}
     <span><i class="pointille"></i>Plus bas ${label}</span>
+    ${actus.length ? '<span>▼ actualité (🟢/🔴)</span>' : ""}
+    ${prev.length ? '<span><i style="background:#8b5cf6"></i>Prévision IA (zone = 8 chances / 10)</span>' : ""}
     <button id="bascule-mm" class="mini">${afficherMM ? "Masquer" : "Afficher"} MM50/200</button>
+    ${Object.keys(pv).length ? `<button id="bascule-prev" class="mini">${afficherPrev ? "Masquer" : "Afficher"} prévision IA</button>` : ""}
   </div>
   <div class="note" style="margin:4px 0 0">${hausse ? "▲" : "▼"} ${pct((dern[1] / s[0][1] - 1) * 100)} sur ${label} · glisse le doigt sur la courbe pour lire chaque jour</div>`;
 }
@@ -364,7 +421,17 @@ function majBulle(i) {
     <div class="b-prix">${prix(v, t)}</div>
     <div class="b-det"><span>${pct(varPeriode)} depuis le début (${G.label})</span><span>${pct(vsBas)} vs plus bas</span>
     ${i < s.length - 1 ? `<span>${pct(vsAuj)} jusqu'à aujourd'hui</span>` : ""}
-    ${afficherMM && s50[i] != null ? `<span>MM50 ${N2.format(s50[i])}</span>` : ""}${afficherMM && s200[i] != null ? `<span>MM200 ${N2.format(s200[i])}</span>` : ""}</div>`;
+    ${afficherMM && s50[i] != null ? `<span>MM50 ${N2.format(s50[i])}</span>` : ""}${afficherMM && s200[i] != null ? `<span>MM200 ${N2.format(s200[i])}</span>` : ""}</div>
+    ${(G.actus || []).filter(a => Math.abs(a.i - i) <= 1).slice(0, 2).map(a => `<div class="b-actu">${a.ton > 0 ? "🟢" : a.ton < 0 ? "🔴" : "⚪"} ${esc(a.titre)} <span class="sub">— ${esc(a.source)}${a.reaction_5j != null ? ` · cours ${pct(a.reaction_5j)} en 5 séances` : ""}</span></div>`).join("")}`;
+}
+
+function majBullePrev(k) {
+  const p = G.prev[k], t = G.t, dern = G.s[G.s.length - 1][1];
+  $("#bulle").innerHTML = `<div class="b-date">🤖 Prévision à ${p.h} · ${p.d.toLocaleDateString("fr-FR", {day: "numeric", month: "long", year: "numeric"})}</div>
+    <div class="b-prix">${prix(p.med, t)} <span class="sub">scénario central (${pct((p.med / dern - 1) * 100)})</span></div>
+    <div class="b-det"><span>Probabilité de hausse ${N0.format(p.proba * 100)} %</span>
+    <span>8 chances / 10 entre ${prix(p.lo, t)} et ${prix(p.hi, t)}</span>
+    <span>${p.fiable ? "✅ modèle fiable sur ce marché" : "⚠️ indicatif : pas mieux que le hasard en test"}</span></div>`;
 }
 
 function brancherGraph(rafraichir) {
@@ -375,6 +442,15 @@ function brancherGraph(rafraichir) {
   const positionner = clientX => {
     const r = svg.getBoundingClientRect();
     const vx = (clientX - r.left) / r.width * G.W;
+    if (G.prev && G.prev.length && vx > G.xFin + 4) {  // zone de prévision
+      let k = 0;
+      G.prev.forEach((p, j) => { if (Math.abs(G.x(p.d) - vx) < Math.abs(G.x(G.prev[k].d) - vx)) k = j; });
+      const p = G.prev[k], px = G.x(p.d), py = G.y(p.med);
+      cur.style.display = "";
+      cv.setAttribute("x1", px); cv.setAttribute("x2", px); ch.setAttribute("y1", py); ch.setAttribute("y2", py);
+      cp.setAttribute("cx", px); cp.setAttribute("cy", py);
+      return majBullePrev(k);
+    }
     let lo = 0, hi = xs.length - 1;  // recherche du point le plus proche
     while (hi - lo > 1) { const mid = (lo + hi) >> 1; if (xs[mid] < vx) lo = mid; else hi = mid; }
     const i = Math.abs(xs[lo] - vx) <= Math.abs(xs[hi] - vx) ? lo : hi;
@@ -396,6 +472,12 @@ function brancherGraph(rafraichir) {
   if (b) b.addEventListener("click", () => {
     afficherMM = !afficherMM;
     try { localStorage.setItem("vb-mm", afficherMM ? "1" : "0"); } catch (e) {}
+    rafraichir();
+  });
+  const bp = $("#bascule-prev");
+  if (bp) bp.addEventListener("click", () => {
+    afficherPrev = !afficherPrev;
+    try { localStorage.setItem("vb-prev", afficherPrev ? "1" : "0"); } catch (e) {}
     rafraichir();
   });
 }
@@ -433,7 +515,8 @@ function vueDetail(id) {
     <div class="carte">
       <p class="titre-detail">${esc(t.nom)}</p>
       <div class="sub">${esc(t.id)} · ${t.type === "etf" ? "ETF" : esc(t.secteur)} · ${MARCHES[t.marche] || t.marche}</div>
-      <div class="ligne"><span class="gros-prix">${prix(t.cours, t)}</span><span class="sub">clôture du ${dateFr(t.date)}</span></div>
+      <div class="ligne"><span class="gros-prix">${prix(t.cours, t)}</span>${var1j(t) ? `<span class="var-gros ${varCls(var1j(t).pct)}">${absTxt(var1j(t).abs, t)} (${pct(var1j(t).pct)})</span>` : ""}</div>
+      <div class="sub">cours du ${dateFr(t.date)}${var1j(t) ? ` · vs clôture du ${dateFr(var1j(t).date_ref)}` : ""}</div>
       <div class="ligne">
         <span class="pill ${classeVerdict(t.verdict)}">${esc(t.verdict)}</span>
         <span class="pill ${classeVerdict(t.verdict)}">Score ${num(t.score)}/10</span>
@@ -441,12 +524,14 @@ function vueDetail(id) {
       </div>
       ${t.drapeaux.length ? `<div class="alarme">⚠️ <b>Signaux d'alarme :</b> ${t.drapeaux.map(esc).join(" ; ")}</div>` : ""}
     </div>
+    ${carteVariations(t)}
     ${carteClair(t)}
     ${carteDecision(t)}
+    ${cartePrevision(t)}
     ${carteActualites(t)}
     ${carteCarnet(t)}
     <div class="carte">
-      <div class="plages">${["3M", "6M", "1A", "2A"].map(p => `<button data-plage="${p}" class="${p === plage ? "on" : ""}">${p}</button>`).join("")}</div>
+      <div class="plages">${["3M", "6M", "1A", "2A", "3A", "4A", "5A"].map(p => `<button data-plage="${p}" class="${p === plage ? "on" : ""}">${p}</button>`).join("")}</div>
       <div id="graph">${graphique(t, plage)}</div>
     </div>
     <div class="carte"><h2>Plus bas et plus hauts ${aide("Plus bas 3 mois / 6 mois / 1 an / 2 ans")}
@@ -491,6 +576,22 @@ function vueDetail(id) {
   document.querySelectorAll("[data-aide-direct]").forEach(b => b.addEventListener("click", () => b.nextElementSibling.classList.toggle("ouvert")));
 }
 
+
+/* ---------- Variations ---------- */
+function carteVariations(t) {
+  const v = t.ind.variations || [];
+  if (!v.length) return "";
+  const max = Math.max(...v.map(x => Math.abs(x.pct)), 1);
+  const lignes = v.map(x => `<tr>
+      <td>${esc(x.periode)}<div class="sub">depuis ${num(x.ref, N2)} (${dateFr(x.date_ref).slice(0, 5)}${x.periode.match(/an|janvier/) ? "/" + x.date_ref.slice(2, 4) : ""})</div></td>
+      <td class="${varCls(x.abs)}">${absTxt(x.abs, t)}</td>
+      <td class="${varCls(x.pct)}"><b>${pct(x.pct)}</b></td>
+      <td><div class="v-barre"><span class="${x.pct >= 0 ? "v-pos" : "v-neg"}" style="width:${(Math.abs(x.pct) / max * 50).toFixed(1)}%"></span></div></td></tr>`).join("");
+  return `<div class="carte"><h2>Variations du cours</h2>
+    <table class="t-var"><tr><th>Période</th><th>En ${esc(t.symbole)}</th><th>En %</th><th></th></tr>${lignes}</table>
+    <div class="note" style="text-align:left">Variation entre le cours actuel et le cours de clôture au début de chaque période (« Depuis le 1er janvier » = depuis la clôture du 31 décembre).</div>
+  </div>`;
+}
 
 /* ---------- En clair ---------- */
 function niveauCls(n) { return {g: "v-g", y: "v-y", r: "v-r", n: "v-n"}[n] || "v-n"; }
@@ -676,12 +777,76 @@ function carteActualites(t) {
   const items = a.map(x => `<li class="actu">
       <div class="a-tete">${x.ton > 0 ? "🟢" : x.ton < 0 ? "🔴" : "⚪"} <span>${dateFr(x.date)} · ${esc(x.source)} ✓</span>${x.impact === "fort" ? '<span class="pill-mini">impact fort</span>' : ""}</div>
       <a href="${esc(x.lien)}" target="_blank" rel="noopener">${esc(x.titre)}</a>
+      ${x.reaction_1j != null ? `<div class="a-reac">Réaction du cours : <b class="${varCls(x.reaction_1j)}">${pct(x.reaction_1j)}</b> le jour même${x.reaction_5j != null ? ` · <b class="${varCls(x.reaction_5j)}">${pct(x.reaction_5j)}</b> en 5 séances` : ""}</div>` : ""}
       ${x.themes.length ? `<div class="a-themes">${x.themes.map(th => `<span>${ICONES_THEMES[th] || "•"} ${esc(th)}</span>`).join("")}</div>` : ""}
     </li>`).join("");
   const neg = a.filter(x => x.impact === "fort" && x.ton < 0).length, pos = a.filter(x => x.impact === "fort" && x.ton > 0).length;
-  return `<div class="carte"><h2>Actualités ${aide("Actualités")}
-    <div class="sub" style="margin-bottom:6px">${a.length} article(s) sur 60 jours · impact fort : ${pos} 🟢 / ${neg} 🔴</div>
+  const se = t.sentiment, im = t.impact_actus || {};
+  const jauge = se ? `<div class="senti">
+      <div class="s-tete"><b>Sentiment de la presse (${se.jours} j)</b><span class="pill ${se.indice >= 15 ? "v-g" : se.indice <= -15 ? "v-r" : "v-n"}">${se.indice > 0 ? "+" : ""}${se.indice} · ${esc(se.etiquette)}</span></div>
+      <div class="s-barre"><span class="s-curseur" style="left:${((se.indice + 100) / 2).toFixed(1)}%"></span></div>
+      <div class="f-legende"><span>très négatif</span><span>neutre</span><span>très positif</span></div>
+      <div class="sub" style="white-space:normal;margin-top:4px">${se.articles} article(s) : ${se.positifs} positif(s), ${se.negatifs} négatif(s) · tendance : ${esc(se.tendance)}</div>
+      ${im.nb_negatives || im.nb_positives ? `<div class="s-impact">
+        ${im.apres_positives_5j != null ? `<div><div class="sub">Après une bonne nouvelle</div><b class="${varCls(im.apres_positives_5j)}">${pct(im.apres_positives_5j)}</b> <span class="sub">en 5 séances (${im.nb_positives})</span></div>` : ""}
+        ${im.apres_negatives_5j != null ? `<div><div class="sub">Après une mauvaise nouvelle</div><b class="${varCls(im.apres_negatives_5j)}">${pct(im.apres_negatives_5j)}</b> <span class="sub">en 5 séances (${im.nb_negatives})</span></div>` : ""}
+      </div>` : ""}
+    </div>` : "";
+  return `<div class="carte"><h2>Actualités et sentiment ${aide("Actualités")}
+    ${jauge}
+    <div class="sub" style="margin:8px 0 6px">${a.length} article(s) récents · impact fort : ${pos} 🟢 / ${neg} 🔴</div>
     <ul class="actus">${items}</ul></div>`;
+}
+
+/* ---------- Prévision XGBoost ---------- */
+function cartePrevision(t) {
+  const pv = t.prevision;
+  if (!pv || !Object.keys(pv).length) return "";
+  const M = DATA.modele && DATA.modele.horizons || {};
+  const lignes = HORIZONS_IA.filter(h => pv[h]).map(h => {
+    const p = pv[h], mk = (M[h] && M[h].par_marche && M[h].par_marche[t.marche]) || M[h] || {};
+    const cls = p.proba_hausse >= 0.58 ? "ok" : p.proba_hausse <= 0.42 ? "ko" : "";
+    return `<tr><td><b>${h}</b><div class="sub">${dateFr(p.date_cible)}</div></td>
+      <td class="${cls}"><b>${N0.format(p.proba_hausse * 100)} %</b></td>
+      <td class="${varCls(p.rendement_median_pct)}">${pct(p.rendement_median_pct)}<div class="sub">${prix(p.prix_median, t)}</div></td>
+      <td>${prix(p.prix_bas_80, t)}<br>${prix(p.prix_haut_80, t)}</td>
+      <td>${mk.precision_direction != null ? N0.format(mk.precision_direction * 100) + " %" : "—"}<div class="sub">${p.fiable ? "✅ fiable" : "⚠️ indicatif"}</div></td></tr>`;
+  }).join("");
+  const p3 = pv["3 mois"] || pv["1 mois"] || pv["1 semaine"];
+  const facteurs = (p3.facteurs || []).map(f => `<li>${f.effet === "hausse" ? "🟢" : "🔴"} ${esc(f.libelle)} <span class="sub">pousse à la ${f.effet}</span></li>`).join("");
+  return `<div class="carte"><h2>🤖 Prévision IA (XGBoost) ${aide("Prévision par intelligence artificielle (XGBoost)")}
+    <div class="sub" style="white-space:normal;margin-bottom:6px">Dessinée en violet sur le graphique ci-dessous. Précision = part de bonnes directions sur l'année de test (marché ${MARCHES[t.marche] || t.marche}) ; le hasard fait ~50 %.</div>
+    <div style="overflow-x:auto"><table><tr><th>Horizon</th><th>Proba hausse</th><th>Central</th><th>Fourchette 80 %</th><th>Précision</th></tr>${lignes}</table></div>
+    ${facteurs ? `<div class="sub" style="margin-top:8px">Ce qui pèse le plus pour ce titre (${pv["3 mois"] ? "3 mois" : "horizon court"}) :</div><ul class="l">${facteurs}</ul>` : ""}
+    <div class="note">Une prévision n'est jamais une certitude. Son avis n'entre dans l'aide à la décision que si le modèle a battu le hasard sur ce marché pendant l'année de test.</div></div>`;
+}
+
+function carteFiabiliteModele() {
+  const M = DATA.modele;
+  if (!M || !M.horizons || !Object.keys(M.horizons).length) return "";
+  const pc = v => v == null ? "—" : N1.format(v * 100) + " %";
+  const n3 = v => v == null ? "—" : N2.format(v);
+  const lignes = Object.entries(M.horizons).map(([h, m]) => `<tr><td><b>${h}</b></td>
+    <td class="${m.precision_direction > m.precision_hasard + 0.02 ? "ok" : ""}">${pc(m.precision_direction)}<div class="sub">(${pc(m.precision_hasard)})</div></td>
+    <td>${n3(m.auc)}</td><td>${n3(m.ic_rang)}</td><td>${pc(m.couverture_80)}</td>
+    <td>${m.ecart_top_bas_quintile_pct == null ? "—" : pct(m.ecart_top_bas_quintile_pct)}</td></tr>`).join("");
+  const parMarche = Object.entries(M.horizons).map(([h, m]) => Object.entries(m.par_marche || {}).map(([mk, x]) =>
+    `<tr><td>${h}</td><td>${MARCHES[mk] || mk}</td><td>${pc(x.precision_direction)}</td><td>${n3(x.auc)}</td><td>${n3(x.ic_rang)}</td></tr>`).join("")).join("");
+  const imp = (M.importance && (M.importance["3 mois"] || Object.values(M.importance)[0]) || []).slice(0, 10)
+    .map(v => `<li>${esc(v.libelle)} <span class="sub">${N1.format(v.part * 100)} %</span></li>`).join("");
+  const per = Object.values(M.horizons)[0].periode_test || [];
+  return `<div class="carte"><h2>🤖 Fiabilité du modèle de prévision</h2>
+    <div class="sub" style="white-space:normal">Entraîné le ${dateFr(M.date)} sur ${M.titres} titres, ${N0.format(M.lignes)} séances-titres et ${M.variables} variables. Testé sur une année jamais vue (${per.map(dateFr).join(" → ")}), avec une « purge » entre apprentissage et test pour qu'aucune information du futur ne fuite.</div>
+    <div style="overflow-x:auto"><table style="font-size:13px"><tr><th>Horizon</th><th>Direction<br><span class="sub">(hasard)</span></th><th>AUC</th><th>IC</th><th>Fourch. 80 %</th><th>Top−flop</th></tr>${lignes}</table></div>
+    <ul class="l" style="margin-top:8px">
+      <li><b>Direction</b> : part des fois où le modèle a annoncé le bon sens (hausse/baisse). <b>Hasard</b> = toujours parier sur le sens le plus fréquent.</li>
+      <li><b>AUC</b> : 0,50 = pile ou face, 0,55 = utile, 0,60+ = très bon en bourse.</li>
+      <li><b>IC rang</b> : le modèle classe-t-il bien les titres entre eux ? Au-dessus de 0,03 c'est déjà exploitable par les pros.</li>
+      <li><b>Fourch. 80 %</b> : part des cas où le cours a bien fini dans la zone ; doit être proche de 80 % ; sinon les zones violettes sont trop étroites ou trop larges.</li>
+      <li><b>Top−flop</b> : écart de performance réel entre les 20 % de titres préférés du modèle et les 20 % qu'il aimait le moins.</li>
+    </ul>
+    ${parMarche ? `<div class="sub" style="margin-top:6px">Par marché</div><div style="overflow-x:auto"><table><tr><th>Horizon</th><th>Marché</th><th>Direction</th><th>AUC</th><th>IC</th></tr>${parMarche}</table></div>` : ""}
+    ${imp ? `<div class="sub" style="margin-top:8px">Ce qui compte le plus pour le modèle (3 mois)</div><ul class="l">${imp}</ul>` : ""}</div>`;
 }
 
 /* ---------- Guide ---------- */
@@ -693,10 +858,12 @@ function vueGuide() {
       <li>‼️ = alerte prioritaire : proche du plus bas sur toutes les périodes.</li>
       <li>La pastille de couleur = score sur 10 et verdict (vert, jaune, rouge, gris).</li>
       <li>Touche un titre pour voir son graphique, ses indicateurs et leur explication.</li>
-      <li>Les données sont mises à jour chaque soir de semaine après la clôture des marchés.</li>
+      <li>Les données sont mises à jour toutes les 2 heures de 8 h à minuit (heure du Maroc), du lundi au vendredi.</li>
+      <li>En <b style="color:#8b5cf6">violet</b> sur les graphiques : la prévision de l'IA (XGBoost) à 1 semaine, 1 mois et 3 mois, avec sa zone de confiance.</li>
     </ul></div>
+    ${carteFiabiliteModele()}
     <div class="carte"><h2>Les indicateurs expliqués</h2><dl>${DATA.glossaire.map(g => `<dt>${esc(g.titre)}</dt><dd>${g.texte}</dd>`).join("")}</dl></div>
-    <p class="note">Sources : Yahoo Finance, Medias24 (Bourse de Casablanca). Données pouvant comporter des retards ou des erreurs.<br>Outil d'aide à l'analyse, pas un conseil en investissement.</p>`;
+    <p class="note">Sources : Yahoo Finance, TradingView et Bourse de Casablanca, Google Actualités (sources reconnues), GDELT (presse mondiale). Données pouvant comporter des retards ou des erreurs.<br>Outil d'aide à l'analyse, pas un conseil en investissement.</p>`;
 }
 
 /* ---------- Navigation ---------- */

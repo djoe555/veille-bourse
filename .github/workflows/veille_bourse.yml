@@ -53,7 +53,13 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
-      - name: Analyser, générer l'appli, envoyer l'e-mail
+      - name: Récupérer les modèles XGBoost déjà entraînés
+        uses: actions/cache@v4
+        with:
+          path: modeles
+          key: modeles-${{ github.run_id }}
+          restore-keys: modeles-
+      - name: Analyser, prévoir (XGBoost), générer l'appli, envoyer l'e-mail
         env:
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
