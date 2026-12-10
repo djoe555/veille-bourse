@@ -1,0 +1,35 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Royal Air Maroc",
+  "url": "https://fr.wikipedia.org/wiki/Royal_Air_Maroc",
+  "description_courte": "compagnie aérienne nationale marocaine",
+  "resume": "Royal Air Maroc (en arabe : الخطوط الملكية المغربية (Al-Khoutout al-Malikiyah al-Maghribiyah) ; en berbère : ⴰⵎⵓⵏⵉ ⴰⵢⵍⴰⵍ ⴰⴳⵍⴷⴰⵏ ⵏ ⴰⵎⵓⵔⴰⴽⵓⵛ), également appelée RAM, est la compagnie aérienne nationale du Maroc, fondée le 29 juin 1957. Sa principale plate-forme de correspondance est située à l’aéroport Mohammed-V de Casablanca. Elle dessert de nombreuses destinations en Afrique, en Europe, en Amérique et en Asie. Son code IATA est AT et son code OACI est RAM. Elle est certifiée IOSA par l’IATA et fait partie de l’alliance Oneworld. La compagnie est certifiée 4 étoiles par l’organisme spécialisé Skytrax. Elle a été élue « meilleure compagnie aérienne en Afrique » par l’enquête GT Tested Reader Survey du magazine Global Traveler en 2023, distinction renouvelée en décembre 2024 lors de la 21e édition des GT Tested Reader Survey Awards.",
+  "activites": [
+   {
+    "titre": "Filiales du Groupe Royal Air Maroc",
+    "texte": "Aerotechnic Industries : filiale 50 % de la RAM et 50 % d'Air France, chargée de l'entretien des avions B737 de la RAM et des A320 d'Air France à l'aéroport Mohammed V à Casablanca. Le Directeur Général en exercice, depuis 2016, est Tommaso Auriemma. Atlas Multiservices : créée en 2007, a pour mission fondamentale de servir d'intermédiaire en matière de recrutement et d’embauche. Royal Air Maroc Express : filiale à 100 % de la RAM, exploite les lignes régionales. Atlas Servair : depuis février 2013, une coentreprise entre Royal Air Maroc (60 %) et Servair (40 %). L’entreprise s’appelait Atlas Catering Airlines Services (ACAS), créée par Royal Air Maroc le 29 décembre 2004, en détenant l'intégralité du capital. Elle est spécialisée dans le catering aérien, les ventes à bord et le nettoyage cabine."
+   },
+   {
+    "titre": "Activité fret",
+    "texte": "Vu la connectivité maritime et l'emplacement géographique du Maroc le marché du fret aérien a toujours été dominé par les autres modes de transport, le pays, réalisant une grande partie de ses échanges avec l'Europe, l'export se fait majoritairement par transport TIR contrairement à des pays sans accès à la mer comme l'Éthiopie dont la compagnie nationale est leader du fret aérien en Afrique avec la flotte la plus grande du continent. Royal Air Maroc Cargo réalise 20 000 tonnes de fret par an soit 40 % du marché au Maroc qui est dominé par le leader mondial DHL. Royal Air Maroc détient un seul Boeing 737-300F cargo qui lui permet d'acheminer 5 000 tonnes de fret soit 25 % de son activité, le reste est transporté en vols mixtes ou en affrétant en wet lease des 767-300F à la demande."
+   }
+  ]
+ },
+ "tradingview": {
+  "capitalisation": 988529397,
+  "chiffre_affaires": 4413943000,
+  "resultat_net": 107295000,
+  "effectif": 54,
+  "per": 8.988832133559905,
+  "roe_pct": 9.09704922670573,
+  "dette_fp": 10.0641270422906,
+  "pbr": 0.7943593701426375,
+  "marge_brute_pct": 8.31034458962289,
+  "marge_nette_pct": 2.37161455165911,
+  "bpa": 39.6047,
+  "secteur_en": "Finance",
+  "industrie_en": "Real Estate Development",
+  "actions": 2776770
+ }
+}

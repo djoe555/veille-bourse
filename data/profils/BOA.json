@@ -1,0 +1,29 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Bank of Africa",
+  "url": "https://fr.wikipedia.org/wiki/Bank_of_Africa",
+  "description_courte": "banque africaine",
+  "resume": "Bank of Africa (BOA) est une banque africaine multinationale, filiale du groupe marocain Bank of Africa Group. Son siège social est situé à Dakar, au Sénégal. En 2017, elle comptait près de 6000 collaborateurs.",
+  "activites": [
+   {
+    "titre": "Filiales bancaires",
+    "texte": "BOA-BENIN (PNB 2017 : 60,3 millions d'euros) BOA-MADAGASCAR (PNB 2017 : 57,8 millions d'euros) BOA-COTE D'IVOIRE (PNB 2017 : 46,3 millions d'euros) BOA-MALI (PNB 2017 : 45.4 millions d'euros) BOA-BURKINA FASO (PNB 2017 : 56,4 millions d'euros) BOA-NIGER (PNB 2017 : 29,9 millions d'euros) BOA-KENYA (PNB 2017 : 19,7 millions d'euros) BOA-SENEGAL (PNB 2017 : 38,5 millions d'euros) BOA-UGANDA (PNB 2017 : 19,5 millions d'euros) Banque de Crédit du Bujumbura (PNB 2015 : 17,5 millions d'euros) BOA-TANZANIA (PNB 2017 : 19,0 millions d'euros) BOA-RDC (PNB 2017 : 15,0 millions d'euros) BOA-MER ROUGE (PNB 2017 : 20,0 millions d'euros) BOA-GHANA (PNB 2017 : 23,0 millions d'euros) BOA-TOGO (PNB 2017 : 8,3 millions d'euros) BOA-RWANDA (PNB 2017 : 2,0 millions d'euros) BOA-FRANCE (PNB 2017 : 2,4 millions d'euros)"
+   }
+  ]
+ },
+ "tradingview": {
+  "capitalisation": 41925278687,
+  "chiffre_affaires": 28463612000,
+  "resultat_net": 3813552000,
+  "per": 9.942642711668707,
+  "roe_pct": 12.8094765993399,
+  "dette_fp": 2.96273150534519,
+  "pbr": 1.204270420606336,
+  "marge_nette_pct": 18.654905662063502,
+  "bpa": 18.7073,
+  "secteur_en": "Finance",
+  "industrie_en": "Major Banks",
+  "actions": 225405000
+ }
+}

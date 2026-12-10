@@ -1,0 +1,25 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Sonasid",
+  "url": "https://fr.wikipedia.org/wiki/Sonasid",
+  "description_courte": "entreprise marocaine",
+  "resume": "Sonasid ou Société nationale de sidérurgie est une entreprise spécialisée principalement dans le secteur de la construction. Elle est le leader de l'acier sur le marché marocain.",
+  "activites": []
+ },
+ "tradingview": {
+  "capitalisation": 7016100172,
+  "chiffre_affaires": 6385800000,
+  "resultat_net": 271800000,
+  "per": 20.421605122181468,
+  "roe_pct": 18.1062842537126,
+  "dette_fp": 0.04718284632311551,
+  "pbr": 3.5704928246066947,
+  "marge_brute_pct": 9.39779055033834,
+  "marge_nette_pct": 5.35243849097182,
+  "bpa": 87.6033,
+  "secteur_en": "Non-Energy Minerals",
+  "industrie_en": "Steel",
+  "actions": 3900000
+ }
+}

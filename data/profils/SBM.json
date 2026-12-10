@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Société des boissons du Maroc",
+  "url": "https://fr.wikipedia.org/wiki/Soci%C3%A9t%C3%A9_des_boissons_du_Maroc",
+  "description_courte": "société de production de boissons alcoolisées, eau minérale et huile d'olive",
+  "resume": "La Société des Boissons du Maroc (SBM), anciennement Brasseries du Maroc, est une entreprise marocaine créée en 1919 par le Groupe BGI. L’entreprise, dont le siège est situé à Casablanca, était une filiale de la SNI jusqu'en 2003, date de sa reprise par le Groupe Castel.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Elle est présente dans la bière, le vin, l'eau potable et l'huile d'olive. Elle détient également les 11 magasins Nicolas sur le territoire marocain."
+   }
+  ]
+ },
+ "tradingview": {
+  "capitalisation": 5517823398,
+  "chiffre_affaires": 3080236000,
+  "resultat_net": 343357000,
+  "effectif": 809,
+  "per": 16.419835565751374,
+  "roe_pct": 25.627498855485996,
+  "dette_fp": 0.16098677909415401,
+  "pbr": 4.246052396722291,
+  "marge_brute_pct": 68.9593730002312,
+  "marge_nette_pct": 10.725275034071903,
+  "bpa": 118.6979,
+  "secteur_en": "Consumer Non-Durables",
+  "industrie_en": "Beverages: Alcoholic",
+  "actions": 2829650
+ }
+}

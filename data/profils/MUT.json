@@ -1,0 +1,26 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Mutandis",
+  "url": "https://fr.wikipedia.org/wiki/Mutandis",
+  "description_courte": null,
+  "resume": "Mutandis SCA ou Mutandis est une entreprise marocaine spécialisée dans la fabrication et la vente de biens de consommation courante. Le groupe est notamment présent dans les détergents, les jus de fruit, les bouteilles alimentaires, et la conserverie des produits de la mer. Fondée par Adil Douiri en 2008, elle introduite en bourse en décembre 2018. Son siège est basé à Casablanca.",
+  "activites": []
+ },
+ "tradingview": {
+  "capitalisation": 2126749620,
+  "chiffre_affaires": 2021823000,
+  "resultat_net": 126161000,
+  "effectif": 3778,
+  "per": 40.05606630449924,
+  "roe_pct": 3.59661144019887,
+  "dette_fp": 0.883492233322413,
+  "pbr": 1.4702651104331752,
+  "marge_brute_pct": 10.2715202076631,
+  "marge_nette_pct": 2.55092384887556,
+  "bpa": 5.7432,
+  "secteur_en": "Consumer Non-Durables",
+  "industrie_en": "Household/Personal Care",
+  "actions": 9246740
+ }
+}

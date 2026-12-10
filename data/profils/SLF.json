@@ -1,0 +1,25 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Salafin",
+  "url": "https://fr.wikipedia.org/wiki/Salafin",
+  "description_courte": null,
+  "resume": "Salafin est une société marocaine de crédit à la consommation, offrant une large gamme de financements aux particuliers: Crédit personnel, financements automobiles et Crédit Revolving. Elle est introduite en bourse en décembre 2007. Salafin est en majorité détenue (62%) par le groupe Bank of Africa",
+  "activites": []
+ },
+ "tradingview": {
+  "capitalisation": 1302757542,
+  "chiffre_affaires": 816843000,
+  "resultat_net": 96117000,
+  "effectif": 300,
+  "per": 13.097926632764919,
+  "roe_pct": 12.0661690401583,
+  "dette_fp": 2.44968404814896,
+  "pbr": 1.5749328104203901,
+  "marge_nette_pct": 25.41496744651928,
+  "bpa": 31.8371,
+  "secteur_en": "Finance",
+  "industrie_en": "Finance/Rental/Leasing",
+  "actions": 3124120
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Ciments du Maroc",
+  "url": "https://fr.wikipedia.org/wiki/Ciments_du_Maroc",
+  "description_courte": null,
+  "resume": "Ciments du Maroc (CIMAR) est une entreprise marocaine spécialisée dans la fabrication et la commercialisation de matériaux de construction. Filiale du groupe allemand Heidelberg Materials, elle est le deuxième producteur de ciment au Maroc. Cotée à la Bourse de Casablanca, l'entreprise dispose d'un réseau industriel comprenant quatre cimenteries (Aït Baha, Safi, Mzoudia et Témara) ainsi que quatre centres de broyage (Laâyoune, Jorf Lasfar et Nador). Son siège social est situé à Casablanca.",
+  "activites": []
+ },
+ "tradingview": {
+  "capitalisation": 19344244938,
+  "chiffre_affaires": 5458828000,
+  "resultat_net": 1377432000,
+  "effectif": 905,
+  "per": 14.98795929986097,
+  "roe_pct": 40.7146255074139,
+  "dette_fp": 0.550119929479952,
+  "pbr": 5.854751565632661,
+  "marge_brute_pct": 37.0206089403039,
+  "marge_nette_pct": 21.6881273461547,
+  "bpa": 89.4051,
+  "secteur_en": "Non-Energy Minerals",
+  "industrie_en": "Construction Materials",
+  "actions": 14436000
+ }
+}

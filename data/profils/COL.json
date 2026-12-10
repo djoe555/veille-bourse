@@ -1,0 +1,26 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Colorado (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Colorado_(entreprise)",
+  "description_courte": "société industrielle marocaine",
+  "resume": "Colorado est une entreprise marocaine fondée en 1962 par la famille Berrada. Elle est spécialisée dans la fabrication et la distribution de peintures et machine à teinter. Le groupe est coté à la Bourse de casablanca depuis 2006.",
+  "activites": []
+ },
+ "tradingview": {
+  "capitalisation": 1174973861,
+  "chiffre_affaires": 624013253.82,
+  "resultat_net": 65479341.980000004,
+  "effectif": 216,
+  "per": 17.827103366832958,
+  "roe_pct": 20.501550002820103,
+  "dette_fp": 0.152203479581542,
+  "pbr": 3.5984767405204923,
+  "marge_brute_pct": 15.1734615601098,
+  "marge_nette_pct": 10.2891637141277,
+  "bpa": 4.1493,
+  "secteur_en": "Process Industries",
+  "industrie_en": "Industrial Specialties",
+  "actions": 16117600
+ }
+}

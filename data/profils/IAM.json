@@ -1,0 +1,30 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Maroc Telecom",
+  "url": "https://fr.wikipedia.org/wiki/Maroc_Telecom",
+  "description_courte": "groupe marocain de télécommunication",
+  "resume": "Maroc Telecom, acronymisé IAM, est une entreprise marocaine de télécommunications fondée en 1998. L'entreprise est privatisée en 2001 par l'État marocain, puis introduite en bourse en 2004, à la fois à la Bourse de Casablanca et sur Euronext Paris. Depuis 2014, son principal actionnaire est l'opérateur émirati Etisalat. Leader du secteur des télécommunications au Maroc, Maroc Telecom est également présent dans plusieurs pays d'Afrique francophone, où il réalise environ 40 % de son chiffre d'affaires. Le siège social de Maroc Telecom est situé à Rabat.",
+  "activites": [
+   {
+    "titre": "Filiales et Participations",
+    "texte": "Mauritel (51 %) - Mauritanie Moov (Côte d'Ivoire, Bénin, Togo, Niger, Centrafrique) Onatel (51 %) - Burkina Faso. L'opérateur burkinabé, qui compte 6,8 millions d’abonnés, a été racheté par Maroc Telecom en 2007 pour la somme de 144 milliards de F CFA. Gabon Télécom (51 %) qui a fusionné avec Moov Gabon - Gabon SOTELMA (44 %)- Mali Tigo Tchad (100 %) - Tchad Medi 1 TV (télévision) (39 %) - Maroc Menara Portail FAI (100 %) - Maroc Le portail menara.ma a cessé son activité le 21 juillet 2025. L'ensemble de son personnel a été intégré dans Maroc Telecom Le groupe est implanté dans dix pays d'Afrique, dont neuf en Afrique subsaharienne."
+   }
+  ]
+ },
+ "tradingview": {
+  "capitalisation": 77975759115,
+  "chiffre_affaires": 36681000000,
+  "resultat_net": 6968000000,
+  "per": 14.505893019038986,
+  "roe_pct": 28.8629106456676,
+  "dette_fp": 1.03704466999845,
+  "pbr": 3.98579968276658,
+  "marge_brute_pct": 58.5141703630907,
+  "marge_nette_pct": 14.1650508645648,
+  "bpa": 6.0665,
+  "secteur_en": "Communications",
+  "industrie_en": "Wireless Telecommunications",
+  "actions": 879095000
+ }
+}

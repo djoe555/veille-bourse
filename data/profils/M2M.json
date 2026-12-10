@@ -1,0 +1,25 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "M2M group",
+  "url": "https://fr.wikipedia.org/wiki/M2M_group",
+  "description_courte": null,
+  "resume": "M2M Group ou M2M est une entreprise marocaine spécialisée dans les systèmes électroniques de paiement, de documents d'identité et de titres de transport magnétiques. M2M Group est créée en 2002 et introduite en bourse en 2007. Elle est majoritairement détenue par RMK SA, une société qui regroupe ses fondateurs Redouan Bayed, Mounir Essayegh et Abdelkrim Matrouf.",
+  "activites": []
+ },
+ "tradingview": {
+  "capitalisation": 243628919,
+  "chiffre_affaires": 126682451,
+  "resultat_net": 5305374,
+  "per": 19.095791246653118,
+  "roe_pct": 8.05612086865276,
+  "dette_fp": 0.00194814639424157,
+  "pbr": 1.4776544576754602,
+  "marge_brute_pct": 16.3678883269783,
+  "marge_nette_pct": 8.50017011963474,
+  "bpa": 19.5331,
+  "secteur_en": "Technology Services",
+  "industrie_en": "Information Technology Services",
+  "actions": 647777
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Disty Technologies",
+  "url": "https://fr.wikipedia.org/wiki/Disty_Technologies",
+  "description_courte": null,
+  "resume": "Disty Technologies (en arabe: ديستي تكنولوجيز) est une entreprise marocaine de distribution IT. Fondée en 2012 par Younès Elhimdy, elle est introduite à la Bourse de Casablanca en juillet 2022.",
+  "activites": []
+ },
+ "tradingview": {
+  "capitalisation": 347342279,
+  "chiffre_affaires": 637384403.73,
+  "resultat_net": 25878107.91,
+  "per": 11.543458424214466,
+  "roe_pct": 16.6414143210009,
+  "dette_fp": 0.890121194986183,
+  "pbr": 1.8694959947572807,
+  "marge_brute_pct": 6.374973716583419,
+  "marge_nette_pct": 4.228981257956,
+  "bpa": 29.4799,
+  "secteur_en": "Distribution Services",
+  "industrie_en": "Electronics Distributors",
+  "actions": 998110
+ }
+}

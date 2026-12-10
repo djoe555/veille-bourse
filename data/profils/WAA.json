@@ -1,0 +1,29 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Wafa Assurance",
+  "url": "https://fr.wikipedia.org/wiki/Wafa_Assurance",
+  "description_courte": "compagnie d'assurance",
+  "resume": "Wafa Assurance est une compagnie marocaine d'assurance filiale du groupe Attijariwafa bank, lui-même détenu par la holding Al Mada. Depuis 2008, la compagnie est leader du secteur de l'assurance au Maroc et depuis 2014 dans le monde arabe.",
+  "activites": [
+   {
+    "titre": "Implantations internationales",
+    "texte": "Wafa Assurance opère principalement sur le continent africain dans les pays suivants : Côte d'Ivoire : En février 2016, Wafa Assurance reçoit les agréments pour pouvoir opérer en Côte d’Ivoire. En novembre de la même année, Wafa Assurance procède au lancement officiel de deux filiales : Wafa Assurance Vie Côte d’Ivoire et Wafa Assurance Côte d’Ivoire. Dans cette optique, l’assureur compte s’appuyer sur le réseau de la Société Ivoirienne de Banques (SIB). Cameroun : Le 8 juillet 2015, Wafa Assurance obtient l’agrément pour sa filiale Wafa Assurance Vie Cameroun. Sénégal : Filiales de Wafa Assurance Vie et Wafa Assurance. Tunisie : Wafa Assurance est présent en Tunisie depuis 2012."
+   }
+  ]
+ },
+ "tradingview": {
+  "capitalisation": 17850000000,
+  "chiffre_affaires": 11426680000,
+  "resultat_net": 1026036000,
+  "per": 16.384893007064605,
+  "roe_pct": 7.54531084339078,
+  "dette_fp": 0.060587632677374104,
+  "pbr": 1.2198845352726706,
+  "marge_nette_pct": 8.72312887018151,
+  "bpa": 312.544,
+  "secteur_en": "Finance",
+  "industrie_en": "Multi-Line Insurance",
+  "actions": 3500000
+ }
+}

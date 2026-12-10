@@ -1,0 +1,25 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Crédit du Maroc",
+  "url": "https://fr.wikipedia.org/wiki/Cr%C3%A9dit_du_Maroc",
+  "description_courte": "banque marocaine",
+  "resume": "Crédit du Maroc (CDM ; en arabe : مصرف المغرب) est une banque commerciale marocaine fondée en 1929 et dont le siège est à Casablanca. Elle opère sous sa dénomination actuelle depuis 1966. Crédit du Maroc a connu plusieurs évolutions de son actionnariat au fil du temps. Elle a précédemment fait partie de groupes bancaires internationaux et est actuellement une filiale du groupe holding marocain Holmarcom.",
+  "activites": []
+ },
+ "tradingview": {
+  "capitalisation": 10696379242,
+  "chiffre_affaires": 4405871000,
+  "resultat_net": 863551000,
+  "effectif": 2380,
+  "per": 10.27029863125944,
+  "roe_pct": 11.5745475876167,
+  "dette_fp": 1.2375101976448901,
+  "pbr": 1.1779469232736974,
+  "marge_nette_pct": 24.271991250040244,
+  "bpa": 89.5787,
+  "secteur_en": "Finance",
+  "industrie_en": "Regional Banks",
+  "actions": 11626500
+ }
+}

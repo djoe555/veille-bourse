@@ -1,0 +1,26 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Balima",
+  "url": "https://fr.wikipedia.org/wiki/Balima",
+  "description_courte": "entreprise marocaine",
+  "resume": "La Société Immobilière Balima ou Balima est une entreprise marocaine spécialisée dans l'hôtellerie et l'immobilier locatif. Fondée en 1928, elle est introduite en bourse en 1946 mais reste longtemps discrète. La société détient plusieurs milliers de m2 dans la ville de Rabat ainsi que le célèbre Hôtel Balima. Son siège est basé à Rabat.",
+  "activites": []
+ },
+ "tradingview": {
+  "capitalisation": 345311992,
+  "chiffre_affaires": 63219911,
+  "resultat_net": 13649664,
+  "effectif": 46,
+  "per": 23.315815189541553,
+  "roe_pct": 11.4019026876971,
+  "dette_fp": 0.255567609040652,
+  "pbr": 2.6072264347840917,
+  "marge_brute_pct": 89.7749559456709,
+  "marge_nette_pct": 23.4136069820602,
+  "bpa": 8.3913,
+  "secteur_en": "Finance",
+  "industrie_en": "Real Estate Development",
+  "actions": 1744000
+ }
+}

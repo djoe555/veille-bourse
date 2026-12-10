@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Attijariwafa Bank",
+  "url": "https://fr.wikipedia.org/wiki/Attijariwafa_Bank",
+  "description_courte": "banque marocaine",
+  "resume": "Attijariwafa bank est un groupe bancaire marocain actif dans la banque de détail, la banque d’investissement, la gestion d’actifs, l’assurance et d’autres services financiers. Le groupe dispose d’une présence régionale étendue, à travers des filiales dans plusieurs pays d’Afrique, ainsi qu’en Europe et au Moyen-Orient. Première banque du Maroc, et cinquième d’Afrique, elle sert près de 10,6 millions de clients particuliers, professionnels, entreprises et institutionnels, et emploie 20 583 collaborateurs dans 26 pays. Attijariwafa bank est née sous sa forme actuelle en 2003, à la suite de la fusion de deux banques marocaines, la Wafabank, contrôlée par la famille Kettani, et la Banque Commerciale du Maroc (BCM). Ses origines remontent à 1904, date de création de la Wafabank. Le nom est formé à partir des mots arabes attijari, signifiant « commercial », et wafa, signifiant « fidélité ». Son principal actionnaire est Al Mada, la holding de la famille royale du Maroc. La banque est cotée à la Bourse de Casablanca.",
+  "activites": [
+   {
+    "titre": "Filiales au Maroc",
+    "texte": "Bank Assafa (banque participative, filiale créée en 2017). Wafa Assurance Wafasalaf Wafabail Wafa LLD Wafa Immobilier Wafacash Attijari Factoring Wafa IMA Assistance Attijari Payment Processing"
+   },
+   {
+    "titre": "Activités de marché",
+    "texte": "Attijari Wafa banque Gestion Attijari Finances Corp. Attijari Intermédiation Wafa Bourse"
+   },
+   {
+    "titre": "Autres activités",
+    "texte": "==== Éducation et entrepreneuriat ==== Créée dans les années 1980, la fondation Attijariwafa bank œuvre en faveur de l’éducation et de l'entrepreneuriat, la promotion de l’art et de la culture, le débat d’idées, la production intellectuelle, et assure un soutien à diverses associations. La banque est partenaire stratégique de l’association Injaz Al-Maghrib, qui accompagne des entrepreneurs ou agit dans les établissements d’enseignement publics (collège à université). La fondation mobilise gratuitement chaque année plusieurs centaines de collaborateurs pour cette association. Elle participe également à l’équipement et la formation du personnel de ces mêmes établissements. ==== Art et culture ==== La banque participe à plusieurs opérations pour favoriser l’art et la culture, notamment en milieu scolaire."
+   }
+  ]
+ },
+ "tradingview": {
+  "capitalisation": 136292115784,
+  "chiffre_affaires": 47696456000,
+  "resultat_net": 10644852000,
+  "effectif": 8365,
+  "per": 12.699577558873616,
+  "roe_pct": 15.9098191654097,
+  "dette_fp": 1.3935620249462202,
+  "pbr": 1.9393431842043847,
+  "marge_nette_pct": 27.563639858011573,
+  "bpa": 53.1435,
+  "secteur_en": "Finance",
+  "industrie_en": "Regional Banks",
+  "actions": 201538985
+ }
+}

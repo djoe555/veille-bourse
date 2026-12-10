@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Delta Holding (Maroc)",
+  "url": "https://fr.wikipedia.org/wiki/Delta_Holding_(Maroc)",
+  "description_courte": null,
+  "resume": "Delta Holding est une entreprise marocaine principalement spécialisée dans le BTP, les Travaux Lourds et la Métallurgie. Crée en 1974, elle est introduite en bourse en mai 2008. Son siège se situe à Skhirat.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "L'activité du Groupe est axée autour de cinq domaines, dépendant de cinq divisions administratives. Infrastructures : matériaux destinés au BTP et équipement des voiries ; Industrie : équipements pour industriels, matériaux et structures métalliques ; Parachimie : alcools, gaz techniques, fluides médicaux et peintures industrielles ; Environnement : eau potable et assainissement ; Services : développement et prospection des marchés, gestion déléguée des services publics, promotion immobilière."
+   }
+  ]
+ },
+ "tradingview": {
+  "capitalisation": 4015583943,
+  "chiffre_affaires": 3049817757.71,
+  "resultat_net": 307191429.85,
+  "effectif": 3312,
+  "per": 12.835139760410724,
+  "roe_pct": 12.29415852448,
+  "dette_fp": 0.0469446978551158,
+  "pbr": 1.5428336917850276,
+  "marge_brute_pct": 13.492325472702202,
+  "marge_nette_pct": 10.105694232223,
+  "bpa": 3.506,
+  "secteur_en": "Industrial Services",
+  "industrie_en": "Engineering & Construction",
+  "actions": 87600000
+ }
+}

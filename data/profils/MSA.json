@@ -1,0 +1,26 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Marsa Maroc",
+  "url": "https://fr.wikipedia.org/wiki/Marsa_Maroc",
+  "description_courte": "entreprise marocaine",
+  "resume": "Marsa Maroc (en arabe : مارسا ماروك ou مرسى المغرب) est une entreprise marocaine spécialisée dans l’exploitation et le développement des ports commerciaux. Marsa Maroc est le premier opérateur à conteneurs du Maroc et le quatrième en Afrique, avec 63,3 millions de tonnes de marchandises manutentionnées en 2024. Créée en 2006 par la réforme portuaire 15-02 sous le nom SODEP (Société d’exploitation des ports) à la suite de la réforme portuaire qui a scindé les missions de l’ancien Office d’exploitation des ports (ODEP), Marsa Maroc est aujourd’hui le leader national dans l'exploitation de terminaux et de quais portuaires, opérant sur l’ensemble des façades maritimes du pays. L'entreprise assure des prestations liées à l’accueil des navires, à la manutention, au stockage et au transit de diverses marchandises. Elle joue un rôle stratégique dans le commerce extérieur marocain et dans la mise en œuvre de la politique portuaire nationale. Marsa Maroc est privatisée en 2016 sous le gouvernement El Othmani, L'État introduit près de 40% du capital à la Bourse de Casablanca. En 2025, Marsa Maroc confirme ses ambitions internationales et annonce la création de trois nouvelles filiales internationales: Marsa Maroc International Logistics, Marsa Djibouti et Marsa Bénin. Ces entités seront chargées de piloter les projets d’investissements internationaux du groupe.",
+  "activites": []
+ },
+ "tradingview": {
+  "capitalisation": 57982523499,
+  "chiffre_affaires": 5784894000,
+  "resultat_net": 1588764000,
+  "effectif": 2034,
+  "per": 33.973013232053106,
+  "roe_pct": 45.8950586223712,
+  "dette_fp": 0.400665993164922,
+  "pbr": 13.92620148749686,
+  "marge_brute_pct": 46.0850542075165,
+  "marge_nette_pct": 27.370032791369205,
+  "bpa": 22.9594,
+  "secteur_en": "Transportation",
+  "industrie_en": "Other Transportation",
+  "actions": 73395600
+ }
+}

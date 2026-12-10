@@ -1,0 +1,30 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Lesieur Cristal",
+  "url": "https://fr.wikipedia.org/wiki/Lesieur_Cristal",
+  "description_courte": null,
+  "resume": "Lesieur Cristal est une entreprise marocaine spécialisée dans l’huile de table et l’huile d’olive ainsi que les produits d’hygiène corporel et de ménage. Son principal actionnaire (43,5%) est le groupe Sofiproteol, filiale de la multinationale française Groupe Avril. Son siège est basé à Casablanca.",
+  "activites": [
+   {
+    "titre": "Implantation",
+    "texte": "Le groupe Lesieur Cristal est présent sur l’ensemble du territoire du Royaume. Implanté sur deux sites industriels de production basés à Casablanca, Il détient trois filiales à vocation oléicole : SEO, localisée dans la province de Kelâat Sraghnas, Les Domaines Jawhara et OLIVCO situées dans la commune Aïn Orma, près de Meknès. Le développement international de Lesieur Cristal se traduit par une dynamique d’expansion et le renforcement de sa présence sur de nouveaux marchés. Cette stratégie a permis d’ouvrir de nouvelles voies de croissance, tant sur le continent africain, européen que sur les marchés américain, asiatique et le Moyen Orient."
+   }
+  ]
+ },
+ "tradingview": {
+  "capitalisation": 7294718582,
+  "chiffre_affaires": 5378000000,
+  "resultat_net": 8000000,
+  "effectif": 1613,
+  "roe_pct": -3.08064028994262,
+  "dette_fp": 0.658866995073892,
+  "pbr": 4.372720485497881,
+  "marge_brute_pct": 1.7479122159642697,
+  "marge_nette_pct": -0.990483589046417,
+  "bpa": -1.8457,
+  "secteur_en": "Consumer Non-Durables",
+  "industrie_en": "Food: Specialty/Candy",
+  "actions": 27631500
+ }
+}

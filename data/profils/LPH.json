@@ -1,0 +1,34 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Laprophan",
+  "url": "https://fr.wikipedia.org/wiki/Laprophan",
+  "description_courte": "entreprise pharmaceutique marocaine",
+  "resume": "Laprophan est une entreprise pharmaceutique marocaine fondée en 1949 à Casablanca par Abderrahim Bennis. Décrite par des sources de presse et des institutions internationales comme l’un des pionniers de l’industrie pharmaceutique au Maroc et en Afrique, le groupe fabrique et distribue des médicaments au Maroc et à l’export, notamment vers l’Afrique et le Moyen-Orient. Depuis 2020, il est dirigé par le Dr Farid Bennis, président-directeur général et actionnaire majoritaire.En juin 2026, le groupe annonce la finalisation de sa première acquisition européenne, avec une participation majoritaire dans le groupe suisse Rivopharm.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Laprophan fabrique, importe et distribue des médicaments couvrant plusieurs aires thérapeutiques, avec des exportations vers des marchés africains et moyen-orientaux. En 2024, le groupe annonce Europhan, une plateforme européenne."
+   },
+   {
+    "titre": "Produits",
+    "texte": "Parmi les spécialités commercialisées au Maroc figurent l’oméprazole effervescent IXOR (IPP), l’indométacine Di-Indo, l’amoxicilline/acide clavulanique Levamox et le phloroglucinol Neofortan."
+   }
+  ]
+ },
+ "tradingview": {
+  "capitalisation": 5541032104,
+  "chiffre_affaires": 1820218000,
+  "resultat_net": 109117000,
+  "per": 34.88068848611292,
+  "roe_pct": 17.0668648736645,
+  "dette_fp": 1.8095740177346802,
+  "pbr": 6.274699298230594,
+  "marge_brute_pct": 11.5420187378776,
+  "marge_nette_pct": 6.9160970668412,
+  "bpa": 9.2028,
+  "secteur_en": "Health Technology",
+  "industrie_en": "Biotechnology",
+  "actions": 17315725
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "CIH Bank",
+  "url": "https://fr.wikipedia.org/wiki/CIH_Bank",
+  "description_courte": "banque marocaine",
+  "resume": "CIH Bank, anciennement Crédit Immobilier et Hôtelier, est une banque marocaine basée à Casablanca. Initialement spécialisée dans le financement de l'immobilier et de l'hôtellerie, la banque a élargi son champ d’activité pour devenir un établissement à vocation universelle, proposant une gamme complète de services bancaires aux particuliers et aux entreprises. CIH Bank est contrôlée par la Caisse de Dépôt et de Gestion (CDG), qui détient 67,55 % de son capital principalement via sa filiale Massira Capital Management.",
+  "activites": []
+ },
+ "tradingview": {
+  "capitalisation": 12172021580,
+  "chiffre_affaires": 8617424000,
+  "resultat_net": 1089362000,
+  "effectif": 2469,
+  "per": 9.683789541881064,
+  "roe_pct": 11.2531315445387,
+  "dette_fp": 3.96773292843514,
+  "pbr": 1.0761685740361402,
+  "marge_nette_pct": 16.45088234325277,
+  "bpa": 32.1052,
+  "secteur_en": "Finance",
+  "industrie_en": "Regional Banks",
+  "actions": 38641300
+ }
+}

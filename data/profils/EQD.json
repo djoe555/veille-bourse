@@ -1,0 +1,30 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Eqdom",
+  "url": "https://fr.wikipedia.org/wiki/Eqdom",
+  "description_courte": null,
+  "resume": "EQDOM est une entreprise marocaine spécialisée dans le crédit à la consommation.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "EQDOM diversifie son activité dans les années 2020 en proposant ses services aux particuliers et en élargissant son offre. En 2023, elle est considérée comme une « spécialiste du crédit à la consommation » mais son produit net bancaire est en diminution."
+   }
+  ]
+ },
+ "tradingview": {
+  "capitalisation": 2455267586,
+  "chiffre_affaires": 2169464000,
+  "resultat_net": 98561000,
+  "effectif": 281,
+  "per": 28.625695817166907,
+  "roe_pct": 5.9743240013131,
+  "dette_fp": 4.99251871362685,
+  "pbr": 1.7156986285400717,
+  "marge_nette_pct": 13.594994938578111,
+  "bpa": 51.7018,
+  "secteur_en": "Finance",
+  "industrie_en": "Finance/Rental/Leasing",
+  "actions": 1700000
+ }
+}

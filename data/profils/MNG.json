@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Groupe Managem",
+  "url": "https://fr.wikipedia.org/wiki/Groupe_Managem",
+  "description_courte": null,
+  "resume": "Managem est une entreprise marocaine fondée en 1930, spécialisée dans le secteur minier et l’hydrométallurgie. Ses activités couvrent l’exploration, l’extraction, le traitement et la commercialisation de métaux de base, de métaux précieux, du cobalt ainsi que d’autres substances minérales, au Maroc et en Afrique.",
+  "activites": [
+   {
+    "titre": "Années 1980 : Structuration et modernisation de l’activité minière",
+    "texte": "Afin de structurer et de moderniser son activité minière, Managem met en place des structures d’ingénierie, de sondages et de travaux souterrains, pour appuyer les activités opérationnelles du groupe. Dans la même période, l’activité R&D voit le jour et le projet de cuivre de la mine de Bleida, est entièrement conçu et réalisé. Années 1990 : développement de projets d’envergure et intégration en aval dans la chaîne de valeur Les années 1990 ont été marquées par le démarrage de la mine de Guemassa, la plus importante mine polymétallique au Maroc, avec un investissement de 1 milliard de DH. Le groupe commence la production des cathodes de cobalt à haute pureté à partir de la valorisation hydrométallurgique des haldes et des concentrés de la mine de Bou-Azzer. Il fait l’acquisition de la Société Métallurgique d’Imiter."
+   },
+   {
+    "titre": "Activités et chiffres-clés",
+    "texte": "Managem Group est présent sur l’ensemble de la chaine de valeur de l’exploitation minière, de l’exploration, à la commercialisation en passant par l’ingénierie et la gestion de projet."
+   },
+   {
+    "titre": "Produits",
+    "texte": "Lingots d’argent Lingots d’or Concentré de cuivre Concentré de zinc Concentré de plomb Cathode de cobalt Fluorine Oxyde de zinc Trioxyde d'arsenic Hydroxyde de nickel Sulfate de cuivre Sulfate de sodium Acide sulfurique Oxyde de Fer"
+   }
+  ]
+ },
+ "tradingview": {
+  "capitalisation": 150088150177,
+  "chiffre_affaires": 13693600000,
+  "resultat_net": 3002000000,
+  "effectif": 4767,
+  "per": 23.56435423286996,
+  "roe_pct": 51.70874390455759,
+  "dette_fp": 1.01204741239718,
+  "pbr": 9.767474172677261,
+  "marge_brute_pct": 17.7941204434387,
+  "marge_nette_pct": 30.422236589400804,
+  "bpa": 53.9374,
+  "secteur_en": "Non-Energy Minerals",
+  "industrie_en": "Other Metals/Minerals",
+  "actions": 118647000
+ }
+}

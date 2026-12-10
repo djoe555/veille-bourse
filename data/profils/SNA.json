@@ -1,0 +1,28 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Stokvis Nord Afrique",
+  "url": "https://fr.wikipedia.org/wiki/Stokvis_Nord_Afrique",
+  "description_courte": null,
+  "resume": "Stokvis Nord Afrique ou Groupe Stokvis est une société d'import et de distribution du matériel technique à destination des professionnels. Elle est fondée en 1953 par la compagnie néerlandaise R.S.Stokvis, dans le but de créer un comptoir commercial africain. Stokvis distribue notamment des engins de BTP (grues, bulldozers, chargeuses), du matériel agricole (tracteurs, égreneurs, moulins broyeurs, moissonneuses), et du matériel thermique et de manutention (climatiseurs, compresseurs hermétiques, chariots élévateurs, nettoyeurs à jets d'eau) Introduite à la bourse de Casablanca en décembre 2007, ses principaux actionnaires sont la famille El Alj, via Sanastock (50,2%), et le groupe Sanlam Maroc (12,8%).",
+  "activites": [
+   {
+    "titre": "Filiales",
+    "texte": "SNA compte cinq filiales. Trois d'entre elles, Mobylette Maroc, Serit et International Call sont en arrêt d'activités."
+   }
+  ]
+ },
+ "tradingview": {
+  "capitalisation": 796458689,
+  "chiffre_affaires": 219426000,
+  "resultat_net": 26218000,
+  "effectif": 85,
+  "per": 41.20804148094242,
+  "marge_brute_pct": 5.48644423362152,
+  "marge_nette_pct": 8.66393190716071,
+  "bpa": 1.0993,
+  "secteur_en": "Distribution Services",
+  "industrie_en": "Wholesale Distributors",
+  "actions": 17695200
+ }
+}

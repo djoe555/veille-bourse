@@ -1,0 +1,24 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "CFG Bank",
+  "url": "https://fr.wikipedia.org/wiki/CFG_Bank",
+  "description_courte": "banque marocaine",
+  "resume": "CFG Bank, anciennement Casablanca Finance Group, est une banque marocaine fondée en 1992. Première banque d'affaires du Maroc, elle devient en 2015 une banque universelle offrant des services au grand public. En décembre 2023, la banque est introduite à la Bourse de Casablanca.",
+  "activites": []
+ },
+ "tradingview": {
+  "capitalisation": 6651512642,
+  "chiffre_affaires": 1795389000,
+  "resultat_net": 370445000,
+  "per": 17.087560256133536,
+  "roe_pct": 19.4299932988835,
+  "dette_fp": 6.26589864369579,
+  "pbr": 3.123454711879386,
+  "marge_nette_pct": 27.941197582439663,
+  "bpa": 11.1192,
+  "secteur_en": "Finance",
+  "industrie_en": "Regional Banks",
+  "actions": 35007960
+ }
+}

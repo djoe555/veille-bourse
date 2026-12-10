@@ -1,0 +1,26 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Aluminium du Maroc",
+  "url": "https://fr.wikipedia.org/wiki/Aluminium_du_Maroc",
+  "description_courte": null,
+  "resume": "Aluminium du Maroc est une entreprise marocaine spécialisée dans la fabrication de profilés en alliages d'aluminium.",
+  "activites": []
+ },
+ "tradingview": {
+  "capitalisation": 838717210,
+  "chiffre_affaires": 1304909750,
+  "resultat_net": 62406070,
+  "effectif": 651,
+  "per": 11.857053686929843,
+  "roe_pct": 29.855630954534,
+  "dette_fp": 1.2990805682763702,
+  "pbr": 3.394230200798589,
+  "marge_brute_pct": 12.4554947296422,
+  "marge_nette_pct": 5.72996446380166,
+  "bpa": 154.7602,
+  "secteur_en": "Producer Manufacturing",
+  "industrie_en": "Building Products",
+  "actions": 465954
+ }
+}

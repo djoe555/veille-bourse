@@ -1,0 +1,26 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Dari Couspate",
+  "url": "https://fr.wikipedia.org/wiki/Dari_Couspate",
+  "description_courte": "entreprise agroalimentaire marocaine",
+  "resume": "Dari Couspate est une entreprise agroalimentaire marocaine fondée en 1995 par Mohamed Khalil. Elle est le premier exportateur mondial de couscous et produit également des pâtes alimentaires. Dari Couspate est leader marocain de son secteur d'activité.",
+  "activites": [
+   {
+    "titre": "Implantation à l'international",
+    "texte": "En 2020, Dari Couspate inaugure sa troisième unité de production à Salé, au Maroc, pour un montant de 92 millions de dirhams. Ses trois usines sont situées dans la ville. En 2022, la société fonde la filiale Dari Foods International et rachète une usine de production en Belgique, dans le but de s'implanter sur me marché international. En 2023, lors du Salon international de l'agriculture au Maroc, Dari Couspate reçoit le prix de la qualité, qui récompense notamment sa production de couscous et de pâtes alimentaires. L'entreprise est par ailleurs cotée à la Bourse de Casablanca. Elle est le premier exportateur mondial de semoule pour couscous et produit 130 000 tonnes de nourriture par an. Les produits de marque Dari sont vendus sur tous les continents, dans 60 pays, par d'importantes chaînes de grande distribution (Carrefour, Auchan, Leclerc)."
+   }
+  ]
+ },
+ "tradingview": {
+  "capitalisation": 1187532542,
+  "chiffre_affaires": 818399882,
+  "resultat_net": 52395028,
+  "effectif": 186,
+  "marge_nette_pct": 6.659478205245091,
+  "bpa": 182.3521,
+  "secteur_en": "Consumer Non-Durables",
+  "industrie_en": "Food: Specialty/Candy",
+  "actions": 298375
+ }
+}

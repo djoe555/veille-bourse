@@ -1,0 +1,29 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Banque populaire (Maroc)",
+  "url": "https://fr.wikipedia.org/wiki/Banque_populaire_(Maroc)",
+  "description_courte": "banque marocaine",
+  "resume": "Le Groupe BCP, également connu sous le nom de Banque Populaire ou Chaabi, est un groupe bancaire et financier marocain. Il constitue l’un des principaux acteurs du secteur bancaire au Maroc et en Afrique. Le groupe est structuré autour de la Banque Centrale Populaire (BCP), qui en assure le rôle d’organe central. Il comprend également huit entités régionales, appelées Banques Populaires Régionales. Le groupe exerce des activités couvrant principalement la banque de détail, la banque des entreprises, les services financiers spécialisés et la finance de marché. Il joue un rôle significatif dans le financement de l’économie marocaine, notamment auprès des petites et moyennes entreprises, des collectivités territoriales et des Marocains résidant à l’étranger. La Banque Centrale Populaire est cotée à la Bourse de Casablanca. Depuis le 5 novembre 2024, elle est dirigée par Naziha Belkeziz, présidente-directrice générale.",
+  "activites": [
+   {
+    "titre": "Organisation",
+    "texte": "La Banque centrale populaire (BCP), société anonyme à conseil d'administration dont le siège social se trouve à Casablanca, est un établissement de crédit et l'organisme central bancaire des Banques populaires régionales (BPR), qui sont des coopératives à capital variable. Elle fait partie du Crédit populaire du Maroc (CPM), un groupe appartenant au Groupe Banque populaire (GBP) — pouvant être nommé, comme elle, « Banque populaire », d'où un risque de confusion — et comprenant les BPR. Par ailleurs, elle détient majoritairement des participations, équivalentes, dans chaque BPR (donnée de 2015). Le groupe en plus de la Banque centrale populaire et composé d'un comité directeur et de dix banques populaires régionales."
+   }
+  ]
+ },
+ "tradingview": {
+  "capitalisation": 50706128648,
+  "chiffre_affaires": 33293119000,
+  "resultat_net": 4503361000,
+  "effectif": 2589,
+  "roe_pct": 13.4316513741464,
+  "dette_fp": 1.18567343652123,
+  "pbr": 1.2506548709663636,
+  "marge_nette_pct": 16.663783772801928,
+  "bpa": 24.7656,
+  "secteur_en": "Finance",
+  "industrie_en": "Regional Banks",
+  "actions": 203312000
+ }
+}

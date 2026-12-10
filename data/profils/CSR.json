@@ -1,0 +1,26 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Cosumar",
+  "url": "https://fr.wikipedia.org/wiki/Cosumar",
+  "description_courte": "Groupe marocain spécialisé dans l'extraction, le raffinage et le conditionnement du sucre",
+  "resume": "Cosumar ou Compagnie sucrière marocaine et de raffinage est un groupe marocain spécialisé dans l’extraction, le raffinage et le conditionnement du sucre. Le groupe produit du sucre à partir de la canne et de la betterave cultivées dans différentes régions du Maroc, et assure également le raffinage du sucre brut importé. Il bénéficie d’une subvention de l’État marocain via la caisse de compensation afin de maintenir un niveau de prix du sucre relativement faible. Selon les statistiques de la Cosumar, la consommation annuelle de sucre par habitant est estimée à 37 kg, soit 101 g par jour. Les principaux actionnaires du groupe Cosumar sont le groupe MAMDA/MCMA (19,97 %), la CIMR (18,20 %), la RCAR (10,45 %), SUCDEN (10 %) et Wafa Assurance (7,26 %).",
+  "activites": []
+ },
+ "tradingview": {
+  "capitalisation": 16440761810,
+  "chiffre_affaires": 10487100000,
+  "resultat_net": 703700000,
+  "effectif": 1149,
+  "per": 25.171741281946787,
+  "roe_pct": 12.5536605174614,
+  "dette_fp": 0.400712891791788,
+  "pbr": 3.254122405804022,
+  "marge_brute_pct": -21.6959134856982,
+  "marge_nette_pct": 6.524754266417421,
+  "bpa": 6.8708,
+  "secteur_en": "Process Industries",
+  "industrie_en": "Agricultural Commodities/Milling",
+  "actions": 94487100
+ }
+}

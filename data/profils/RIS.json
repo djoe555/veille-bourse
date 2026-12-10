@@ -1,0 +1,35 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Risma",
+  "url": "https://fr.wikipedia.org/wiki/Risma",
+  "description_courte": "entreprise marocaine spécialisée dans l’hôtellerie",
+  "resume": "Risma est un groupe hôtelier marocain fondé en 1993 en partenariat avec le groupe Accor et plusieurs institutions financières marocaines, dont Bank of Africa et CFG Bank. Le groupe développe, possède et exploite des hôtels à travers le Maroc sous diverses enseignes internationales. Introduit à la Bourse de Casablanca en mai 2006, Risma est l’un des principaux acteurs du secteur hôtelier au Maroc. Son capital est détenu en grande partie par la holding marocaine O Capital Group (36,7 %) et la société d’investissement Mutris (33,3 %), cette dernière ayant racheté en 2023 la participation du groupe Accor.",
+  "activites": [
+   {
+    "titre": "Partenariats et marques exploitées",
+    "texte": "Risma est le principal partenaire du groupe Accor au Maroc. Elle exploite des établissements sous les enseignes suivantes : Mercure, Ibis, Ibis Budget, MGallery, Sofitel, Pullman, Novotel et Coralia Club. La marque Ibis n’est pas entièrement détenue par Risma. Les hôtels Ibis Budget sont exploités dans le cadre d’un partenariat avec la holding Akwa."
+   },
+   {
+    "titre": "Marques du groupe",
+    "texte": "Ibis Sofitel MGallery Mercure Novotel Mövenpick Hotels & Resorts Pullman Fairmont Hotels and Resorts Adagio Aparthotel"
+   }
+  ]
+ },
+ "tradingview": {
+  "capitalisation": 4707566998,
+  "chiffre_affaires": 1633532000,
+  "resultat_net": 269622000,
+  "effectif": 1225,
+  "per": 9.80116223241337,
+  "roe_pct": 23.5817675360851,
+  "dette_fp": 0.712462781794981,
+  "pbr": 2.0159891092999143,
+  "marge_brute_pct": 27.5347539397201,
+  "marge_nette_pct": 25.2570609026586,
+  "bpa": 30.2005,
+  "secteur_en": "Consumer Services",
+  "industrie_en": "Hotels/Resorts/Cruise lines",
+  "actions": 16012100
+ }
+}

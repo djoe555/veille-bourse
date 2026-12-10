@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Afriquia Gaz",
+  "url": "https://fr.wikipedia.org/wiki/Afriquia_Gaz",
+  "description_courte": null,
+  "resume": "Afriquia Gaz est une entreprise marocaine spécialisée dans le gaz de pétrole liquéfié (GPL), cotée en bourse depuis 1999. C'est la filiale gazière de Afriquia, elle-même une filiale de Akwa Group. Son siège se situe à Casablanca.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Afriquia Gaz est spécialisée dans l'importation, le stockage et la distribution de gaz de pétrole liquéfié. Elle vend principalement du propane et du butane. Elle détient des participations dans plusieurs filiales : National Gaz Sodipit Gazafric Stogaz Dragon Gaz SOMAS"
+   }
+  ]
+ },
+ "tradingview": {
+  "capitalisation": 12650000000,
+  "chiffre_affaires": 8989425000,
+  "resultat_net": 750500000,
+  "effectif": 1079,
+  "per": 16.895912861316905,
+  "roe_pct": 24.425836330300204,
+  "dette_fp": 0.488951697903218,
+  "pbr": 4.02835688736554,
+  "marge_brute_pct": 18.7250695112822,
+  "marge_nette_pct": 8.38105550208534,
+  "bpa": 218.8695,
+  "secteur_en": "Distribution Services",
+  "industrie_en": "Wholesale Distributors",
+  "actions": 3437500
+ }
+}
