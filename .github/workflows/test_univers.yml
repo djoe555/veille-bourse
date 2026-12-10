@@ -18,6 +18,13 @@ jobs:
           from pathlib import Path
           logging.basicConfig(level=logging.INFO, format="%(message)s")
           import univers, veille_bourse as v
+          for page in ["Nasdaq-100", "fr:SBF_120", "fr:CAC_Mid_60"]:
+              try:
+                  for k, d in enumerate(univers._page(page)):
+                      if len(d) >= 20:
+                          print("PAGE", page, k, d.shape, list(d.columns)[:8]); print(d.head(3).to_string()[:600])
+              except Exception as e:
+                  print("PAGE", page, "ERREUR", e)
           c = v.charger_config(Path("config.yaml"))
           deja = {t.ticker for t in c.titres if t.ticker}
           df = univers.construire_univers(Path("/tmp/univers.csv"), deja)

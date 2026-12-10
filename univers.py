@@ -168,6 +168,7 @@ def lire_indice(indice: str, page: str, marche: str, suffixe: str, pays: str, mi
     meilleure: list[dict[str, Any]] = []
     for df in tables:
         df = _entetes(df)
+        df = df.loc[:, ~pd.Index([str(c) for c in df.columns]).duplicated()]  # colonnes en double
         cols = " ".join(" ".join(map(str, c)) if isinstance(c, tuple) else str(c) for c in df.columns).lower()
         if re.search(r"removed|retir|sortie", cols):  # tableau des changements de composition
             continue
