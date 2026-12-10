@@ -18,7 +18,9 @@ jobs:
           from pathlib import Path
           logging.basicConfig(level=logging.INFO, format="%(message)s")
           import univers, veille_bourse as v
-          for page in ["Nasdaq-100", "fr:SBF_120", "fr:CAC_Mid_60"]:
+          for page in ["fr:SBF_120"]:
+              print("LISTE", page, univers.noms_en_liste(page)[:200])
+          for page in []:
               try:
                   for k, d in enumerate(univers._page(page)):
                       if len(d) >= 20:

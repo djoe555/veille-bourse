@@ -30,7 +30,6 @@ REFRESH_JOURS = 30
 SOURCES = [
     ("S&P 500", "List_of_S%26P_500_companies", "US", "", "États-Unis", 400),
     ("S&P MidCap 400", "List_of_S%26P_400_companies", "US", "", "États-Unis", 300),
-    ("Nasdaq-100", "Nasdaq-100", "US", "", "États-Unis", 80),
     ("CAC 40", "CAC_40", "EU", ".PA", "France", 35),
     ("SBF 120", "fr:SBF_120", "EU", ".PA", "France", 80),
     ("CAC Mid 60", "fr:CAC_Mid_60", "EU", ".PA", "France", 40),
@@ -163,6 +162,29 @@ def _col_tickers(df: pd.DataFrame, c_nom: Any) -> Any:
     return meilleure
 
 
+def noms_en_liste(page: str) -> list[str]:
+    """Composition donnée sous forme de liste à puces (ex. SBF 120 sur Wikipédia en français)."""
+    from bs4 import BeautifulSoup
+
+    lang, _, nom = page.rpartition(":") if re.match(r"^[a-z]{2}:", page) else ("en", "", page)
+    api = f"https://{lang}.wikipedia.org/w/api.php"
+    sections = requests.get(api, headers=UA, timeout=30, params={"action": "parse", "page": nom, "prop": "sections",
+                                                                  "format": "json"}).json()["parse"]["sections"]
+    sec = next((x["index"] for x in sections if re.search(r"composition|constituents|composants|valeurs|sociétés",
+                                                            x["line"], re.I)), None)
+    if sec is None:
+        return []
+    html = requests.get(api, headers=UA, timeout=30, params={"action": "parse", "page": nom, "section": sec,
+                                                             "prop": "text", "format": "json"}).json()["parse"]["text"]["*"]
+    soup = BeautifulSoup(html, "lxml")
+    noms = []
+    for li in soup.select("li"):
+        a = li.find("a")
+        if a and a.get("title") and not a.get("title", "").startswith(("Fichier", "File", "Aide")):
+            noms.append(a.get_text(strip=True) or a["title"])
+    return list(dict.fromkeys(n for n in noms if len(n) > 1))
+
+
 def lire_indice(indice: str, page: str, marche: str, suffixe: str, pays: str, mini: int) -> list[dict[str, Any]]:
     tables = _page(page)
     meilleure: list[dict[str, Any]] = []
@@ -206,6 +228,16 @@ def lire_indice(indice: str, page: str, marche: str, suffixe: str, pays: str, mi
             break
         if len(lignes) > len(meilleure):
             meilleure = lignes
+    if len(meilleure) < mini and suffixe:  # pas de tableau exploitable : liste à puces + recherche Yahoo
+        lignes = []
+        for nom in noms_en_liste(page):
+            tk = chercher_ticker(nom, suffixe)
+            if tk:
+                devise, pays_t = SUFFIXES[suffixe]
+                lignes.append({"ticker": tk, "nom": nom, "marche": marche, "devise": devise, "pays": pays_t,
+                               "secteur": "Autre", "indices": indice})
+        if len(lignes) > len(meilleure):
+            meilleure = list({x["ticker"]: x for x in lignes}.values())
     if len(meilleure) < mini:
         raise ValueError(f"{indice} : seulement {len(meilleure)} lignes lues (attendu ≥ {mini})")
     return meilleure
