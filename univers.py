@@ -121,21 +121,74 @@ def _ticker_yahoo(brut: str, suffixe: str, marche: str = "US") -> str | None:
     return s.replace(".", "-").replace("/", "-") + suffixe
 
 
+EXCHANGES = {".PA": {"PAR", "ENX"}, ".DE": {"GER", "FRA", "XETRA", "ETR"}, ".AS": {"AMS"}, ".MC": {"MCE"},
+             ".MI": {"MIL"}, ".BR": {"BRU"}, ".LS": {"LIS"}, ".VI": {"VIE"}, ".HE": {"HEL"}, ".L": {"LSE"},
+             ".SW": {"EBS", "VTX"}, ".ST": {"STO"}, ".OL": {"OSL"}, ".CO": {"CPH"}}
+
+
+def chercher_ticker(nom: str, suffixe: str) -> str | None:
+    """Ticker Yahoo d'une société à partir de son nom (pages qui ne donnent pas les codes)."""
+    import yfinance as yf
+
+    try:
+        quotes = yf.Search(nom, max_results=8, news_count=0).quotes
+    except Exception:  # noqa: BLE001
+        return None
+    for q in quotes:
+        sym = str(q.get("symbol", ""))
+        if q.get("quoteType") == "EQUITY" and (sym.endswith(suffixe) or q.get("exchange") in EXCHANGES.get(suffixe, ())):
+            return sym if sym.endswith(suffixe) else None
+    return None
+
+
+def _entetes(df: pd.DataFrame) -> pd.DataFrame:
+    """Si les en-têtes ont été lus comme une ligne de données, on les remonte."""
+    if all(isinstance(c, int) for c in df.columns) and len(df) > 2:
+        df = df.copy()
+        df.columns = [str(x) for x in df.iloc[0]]
+        df = df.iloc[1:]
+    return df
+
+
+def _col_tickers(df: pd.DataFrame, c_nom: Any) -> Any:
+    """Colonne dont les valeurs ressemblent à des tickers (courtes, majuscules)."""
+    meilleure, score = None, 0.0
+    for c in df.columns:
+        if c == c_nom:
+            continue
+        v = df[c].astype(str).str.strip()
+        part = v.str.fullmatch(r"[A-Z0-9][A-Z0-9.\- ]{0,9}").mean()
+        if part > max(score, 0.8):
+            meilleure, score = c, part
+    return meilleure
+
+
 def lire_indice(indice: str, page: str, marche: str, suffixe: str, pays: str, mini: int) -> list[dict[str, Any]]:
     tables = _page(page)
     meilleure: list[dict[str, Any]] = []
     for df in tables:
+        df = _entetes(df)
         cols = " ".join(" ".join(map(str, c)) if isinstance(c, tuple) else str(c) for c in df.columns).lower()
-        if re.search(r"added|removed|ajout|retir|date", cols):  # tableau des changements de composition
+        if re.search(r"removed|retir|sortie", cols):  # tableau des changements de composition
             continue
-        c_tk = _col(df, r"^(ticker|symbol|ticker symbol|epic|code|mnémo)|ticker|symbol|mnémonique|symbole|kürzel|code")
+        if len(df) < mini * 0.6:
+            continue
         c_nom = _col(df, r"company|security|name|constituent|issuer|entreprise|société|nom|unternehmen")
-        if c_tk is None or c_nom is None or c_tk == c_nom or len(df) < mini * 0.6:
+        c_tk = _col(df, r"^(ticker|symbol|ticker symbol|epic|code|mnémo)|ticker|symbol|mnémonique|symbole|kürzel|code")
+        if c_tk is None or c_tk == c_nom:
+            c_tk = _col_tickers(df, c_nom)
+        if c_nom is None:
             continue
+        if c_tk is None and suffixe:  # noms seuls : recherche du ticker sur Yahoo
+            df = df.copy()
+            df["_tk"] = [chercher_ticker(re.sub(r"\[.*?\]", "", str(n)).strip(), suffixe) for n in df[c_nom]]
+            c_tk = "_tk"
         c_sec = _col(df, r"gics sector|sector|industry|icb|secteur|branche")
         c_sous = _col(df, r"sub-industry|subsector|sub-sector")
         lignes = []
         for _, row in df.iterrows():
+            if row[c_tk] is None or str(row[c_tk]) in ("None", "nan"):
+                continue
             tk = _ticker_yahoo(row[c_tk], suffixe, marche)
             nom = str(row[c_nom]).strip()
             if not tk or not nom or nom.lower() == "nan":
