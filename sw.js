@@ -1,5 +1,5 @@
 // Service worker : réseau d'abord, cache en secours (consultation hors ligne des dernières données).
-const CACHE = "veille-bourse-v1";
+const CACHE = "veille-bourse-v2";
 const COQUILLE = ["./", "index.html", "manifest.webmanifest", "icon-180.png", "icon-512.png", "data.json"];
 
 self.addEventListener("install", (e) => {

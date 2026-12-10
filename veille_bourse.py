@@ -2585,7 +2585,17 @@ def ecrire_site(dossier: Path, resultats: list[Resultat], erreurs: list[tuple[Ti
                 shutil.copy2(ici / nom, dossier / nom)
             else:
                 log.warning("Fichier de l'appli manquant : %s", nom)
+    # empreinte de l'appli : la page se recharge d'elle-même quand une nouvelle version est publiée
+    import hashlib
+
+    page = dossier / "index.html"
+    version = ""
+    if page.exists():
+        contenu = page.read_text(encoding="utf-8")
+        version = hashlib.sha1(contenu.encode()).hexdigest()[:12]
+        page.write_text(contenu.replace("__VERSION_APPLI__", version), encoding="utf-8")
     data = {
+        "version_appli": version,
         "genere_le": datetime.now().strftime("%Y-%m-%dT%H:%M"),
         "demo": demo,
         "marge_pct": marge,

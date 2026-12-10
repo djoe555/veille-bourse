@@ -227,6 +227,7 @@ const dateFr = iso => iso ? iso.slice(8, 10) + "/" + iso.slice(5, 7) + "/" + iso
 const MARCHES = {MA: "Maroc", EU: "Europe", US: "USA"};
 const PER_COURTES = {"3 mois": "3M", "6 mois": "6M", "1 an": "1A", "2 ans": "2A"};
 
+const VERSION_APPLI = "__VERSION_APPLI__";   // remplacé à la publication par l'empreinte de ce fichier
 let DATA = null;
 const etat = {onglet: "accueil", q: "", marche: "tout", secteur: "", tri: "score", pays: "", indice: ""};
 const PAGE = 100;
@@ -257,6 +258,12 @@ async function charger() {
     const r = await fetch("data.json", {cache: "no-store"});
     if (!r.ok) throw new Error("HTTP " + r.status);
     DATA = await r.json();
+    // nouvelle version de l'appli publiée : on recharge la page une fois (sinon Safari garde l'ancienne)
+    if (DATA.version_appli && DATA.version_appli !== VERSION_APPLI && !sessionStorage.getItem("vb-recharge-" + DATA.version_appli)) {
+      sessionStorage.setItem("vb-recharge-" + DATA.version_appli, "1");
+      location.reload();
+      return;
+    }
     const d = DATA.genere_le;
     $("#maj").textContent = "Données du " + dateFr(d) + " à " + d.slice(11, 16) + (DATA.demo ? " · DÉMO" : "");
     const nb = DATA.titres.filter(t => t.alerte).length;
