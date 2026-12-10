@@ -23,7 +23,7 @@ import requests
 
 log = logging.getLogger("veille_bourse.univers")
 UA = {"User-Agent": "VeilleBourse/1.0 (outil personnel; https://github.com/djoe555/veille-bourse)"}
-WIKI = "https://en.wikipedia.org/wiki/"
+WIKI = "https://{lang}.wikipedia.org/wiki/"
 REFRESH_JOURS = 30
 
 # (indice, page Wikipédia, marché, suffixe Yahoo par défaut, pays, nombre minimal de lignes attendu)
@@ -32,7 +32,8 @@ SOURCES = [
     ("S&P MidCap 400", "List_of_S%26P_400_companies", "US", "", "États-Unis", 300),
     ("Nasdaq-100", "Nasdaq-100", "US", "", "États-Unis", 80),
     ("CAC 40", "CAC_40", "EU", ".PA", "France", 35),
-    ("SBF 120", "SBF_120", "EU", ".PA", "France", 80),
+    ("SBF 120", "fr:SBF_120", "EU", ".PA", "France", 80),
+    ("CAC Mid 60", "fr:CAC_Mid_60", "EU", ".PA", "France", 40),
     ("DAX", "DAX", "EU", ".DE", "Allemagne", 35),
     ("MDAX", "MDAX", "EU", ".DE", "Allemagne", 40),
     ("FTSE 100", "FTSE_100_Index", "EU", ".L", "Royaume-Uni", 90),
@@ -48,7 +49,7 @@ SOURCES = [
     ("OMX Helsinki 25", "OMX_Helsinki_25", "EU", ".HE", "Finlande", 20),
     ("BEL 20", "BEL_20", "EU", ".BR", "Belgique", 15),
     ("PSI", "PSI-20", "EU", ".LS", "Portugal", 10),
-    ("ATX", "Austrian_Traded_Index", "EU", ".VI", "Autriche", 15),
+    ("ATX", "de:Austrian_Traded_Index", "EU", ".VI", "Autriche", 15),
     ("Euro Stoxx 50", "EURO_STOXX_50", "EU", "", "Zone euro", 45),
 ]
 SUFFIXES = {".PA": ("EUR", "France"), ".DE": ("EUR", "Allemagne"), ".F": ("EUR", "Allemagne"),
@@ -85,7 +86,8 @@ def secteur_fr(*textes: str | None) -> str:
 
 
 def _page(nom: str) -> list[pd.DataFrame]:
-    r = requests.get(WIKI + nom, headers=UA, timeout=30)
+    lang, _, nom = nom.rpartition(":") if re.match(r"^[a-z]{2}:", nom) else ("en", "", nom)
+    r = requests.get(WIKI.format(lang=lang) + nom, headers=UA, timeout=30)
     r.raise_for_status()
     return pd.read_html(io.StringIO(r.text))
 
@@ -123,11 +125,14 @@ def lire_indice(indice: str, page: str, marche: str, suffixe: str, pays: str, mi
     tables = _page(page)
     meilleure: list[dict[str, Any]] = []
     for df in tables:
-        c_tk = _col(df, r"^(ticker|symbol|ticker symbol|epic|code)\b|ticker|symbol")
-        c_nom = _col(df, r"company|security|name|constituent|issuer|entreprise")
-        if c_tk is None or c_nom is None or len(df) < mini * 0.6:
+        cols = " ".join(" ".join(map(str, c)) if isinstance(c, tuple) else str(c) for c in df.columns).lower()
+        if re.search(r"added|removed|ajout|retir|date", cols):  # tableau des changements de composition
             continue
-        c_sec = _col(df, r"gics sector|sector|industry|icb")
+        c_tk = _col(df, r"^(ticker|symbol|ticker symbol|epic|code|mnémo)|ticker|symbol|mnémonique|symbole|kürzel|code")
+        c_nom = _col(df, r"company|security|name|constituent|issuer|entreprise|société|nom|unternehmen")
+        if c_tk is None or c_nom is None or c_tk == c_nom or len(df) < mini * 0.6:
+            continue
+        c_sec = _col(df, r"gics sector|sector|industry|icb|secteur|branche")
         c_sous = _col(df, r"sub-industry|subsector|sub-sector")
         lignes = []
         for _, row in df.iterrows():
@@ -142,6 +147,9 @@ def lire_indice(indice: str, page: str, marche: str, suffixe: str, pays: str, mi
                            "secteur": secteur_fr(str(row[c_sec]) if c_sec is not None else "",
                                                  str(row[c_sous]) if c_sous is not None else ""),
                            "indices": indice})
+        if len(lignes) >= mini:  # premier tableau de composition complet
+            meilleure = lignes
+            break
         if len(lignes) > len(meilleure):
             meilleure = lignes
     if len(meilleure) < mini:
