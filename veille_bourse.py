@@ -83,6 +83,9 @@ class Titre:
     recherche: str | None = None  # nom à chercher dans les actualités (si différent du nom affiché)
     alias: str | None = None  # autres noms possibles dans les titres d'articles, séparés par des virgules
     wiki: str | None = None  # titre exact de l'article Wikipédia (si la recherche automatique se trompe)
+    pays: str | None = None
+    indices: str | None = None  # indices dont le titre fait partie (« CAC 40 | Euro Stoxx 50 »)
+    origine: str = "config"  # config (suivi détaillé) | univers (ajouté depuis les compositions d'indices)
 
     def __post_init__(self) -> None:
         if not self.source:
@@ -103,6 +106,9 @@ class Config:
     titres: list[Titre]
     dossier: Path = field(default_factory=Path.cwd)
     app_url: str = ""
+    univers: bool = False
+    portefeuille: list[str] = field(default_factory=list)
+    email_top: int = 15
 
 
 def charger_config(chemin: Path) -> Config:
@@ -129,6 +135,9 @@ def charger_config(chemin: Path) -> Config:
         titres=titres,
         dossier=chemin.resolve().parent,
         app_url=str(brut.get("app_url") or ""),
+        univers=bool((brut.get("univers") or {}).get("actif", False)),
+        portefeuille=[str(x) for x in (brut.get("portefeuille") or [])],
+        email_top=int((brut.get("email") or {}).get("top_alertes", 15)),
     )
 
 
@@ -198,7 +207,7 @@ def _mapper_colonnes(df: pd.DataFrame) -> pd.DataFrame:
     return out
 
 
-def normaliser(df: pd.DataFrame) -> pd.DataFrame:
+def normaliser(df: pd.DataFrame, mini: int = 30) -> pd.DataFrame:
     df = df.copy()
     idx = pd.DatetimeIndex(df.index)
     if idx.tz is not None:
@@ -216,7 +225,7 @@ def normaliser(df: pd.DataFrame) -> pd.DataFrame:
     df["Low"] = df["Low"].where((df["Low"] > 0) & (df["Low"] <= df["Close"]), df["Close"])
     df["High"] = df["High"].where(df["High"] >= df["Close"], df["Close"])
     df = df[~df.index.duplicated(keep="last")].sort_index()
-    if len(df) < 30:
+    if len(df) < mini:
         raise DonneesIndisponibles(f"Historique trop court ({len(df)} séances).")
     return df
 
@@ -230,27 +239,80 @@ def charger_yahoo(ticker: str) -> pd.DataFrame:
     return normaliser(df)
 
 
-def precharger_yahoo(tickers: list[str]) -> dict[str, pd.DataFrame]:
-    """Télécharge l'historique de tous les tickers Yahoo en un seul appel groupé."""
-    if not tickers:
-        return {}
+def _telecharger(tickers: list[str], periode: str, lot: int) -> dict[str, pd.DataFrame]:
+    import time
+
     import yfinance as yf
 
-    log.info("Téléchargement groupé Yahoo Finance (%d tickers)…", len(tickers))
-    brut = yf.download(tickers, period=f"{ANNEES_HISTORIQUE}y", auto_adjust=False, actions=False,
-                       group_by="ticker", threads=True, progress=False)
     resultat: dict[str, pd.DataFrame] = {}
-    if brut is None or brut.empty:
-        return resultat
-    for t in tickers:
+    for i in range(0, len(tickers), lot):
+        morceau = tickers[i:i + lot]
         try:
-            df = brut[t] if isinstance(brut.columns, pd.MultiIndex) else brut
-            df = df.dropna(how="all")
-            if not df.empty:
-                resultat[t] = normaliser(df)
-        except (KeyError, DonneesIndisponibles) as e:
-            log.debug("Groupé : %s absent (%s)", t, e)
-    log.info("%d/%d tickers récupérés en groupé", len(resultat), len(tickers))
+            brut = yf.download(morceau, period=periode, auto_adjust=False, actions=False,
+                               group_by="ticker", threads=True, progress=False)
+        except Exception as e:  # noqa: BLE001
+            log.warning("Yahoo (%s, lot %d) : %s", periode, i // lot, e)
+            continue
+        if brut is None or brut.empty:
+            continue
+        for t in morceau:
+            try:
+                df = brut[t] if isinstance(brut.columns, pd.MultiIndex) else brut
+                df = df.dropna(how="all")
+                if not df.empty:
+                    resultat[t] = normaliser(df, mini=1)
+            except (KeyError, DonneesIndisponibles) as e:
+                log.debug("Groupé : %s absent (%s)", t, e)
+        if len(tickers) > lot:
+            time.sleep(1.0)  # politesse envers Yahoo
+    return resultat
+
+
+def precharger_yahoo(tickers: list[str], cache: Path | None = None) -> dict[str, pd.DataFrame]:
+    """Historique de tous les tickers Yahoo. Avec un cache (fichier parquet), seules les dernières séances sont
+    téléchargées à chaque passage ; l'historique complet n'est demandé que pour les nouveaux titres ou après un
+    ajustement (division d'action…) détecté par comparaison des cours communs."""
+    if not tickers:
+        return {}
+    hist: dict[str, pd.DataFrame] = {}
+    if cache is not None and cache.exists():
+        try:
+            long = pd.read_parquet(cache)
+            for tk, g in long.groupby("ticker", sort=False):
+                hist[str(tk)] = g.drop(columns="ticker").set_index("date").sort_index()
+        except Exception as e:  # noqa: BLE001
+            log.warning("Cache d'historique illisible (%s) : téléchargement complet", e)
+    aujourd_hui = pd.Timestamp.today().normalize()
+    recents = [tk for tk in tickers if tk in hist and len(hist[tk]) > 200
+               and (aujourd_hui - hist[tk].index[-1]).days <= 12]
+    a_completer = [tk for tk in tickers if tk not in set(recents)]
+    log.info("Historique Yahoo : %d titres mis à jour par les dernières séances, %d téléchargés en entier",
+             len(recents), len(a_completer))
+    resultat: dict[str, pd.DataFrame] = {}
+    if recents:
+        frais = _telecharger(recents, "1mo", 400)
+        for tk in recents:
+            ancien, neuf = hist[tk], frais.get(tk)
+            if neuf is None or neuf.empty:
+                resultat[tk] = ancien  # Yahoo n'a rien renvoyé : on garde l'historique connu
+                continue
+            communs = ancien.index.intersection(neuf.index)
+            if len(communs) >= 3 and (neuf.loc[communs, "Close"] / ancien.loc[communs, "Close"] - 1).abs().max() > 0.02:
+                a_completer.append(tk)  # cours passés ajustés (division, regroupement…) : on recharge tout
+                continue
+            resultat[tk] = pd.concat([ancien[ancien.index < neuf.index[0]], neuf])
+    if a_completer:
+        resultat.update(_telecharger(a_completer, f"{ANNEES_HISTORIQUE}y", 150))
+    resultat = {tk: df for tk, df in resultat.items() if len(df) >= 30}
+    log.info("%d/%d tickers disponibles", len(resultat), len(tickers))
+    if cache is not None and resultat:
+        try:
+            cache.parent.mkdir(parents=True, exist_ok=True)
+            long = pd.concat([df.assign(ticker=tk).rename_axis("date").reset_index() for tk, df in resultat.items()])
+            long[["Close", "Low", "High"]] = long[["Close", "Low", "High"]].astype("float32")
+            long.to_parquet(cache, index=False)
+        except Exception as e:  # noqa: BLE001
+            log.warning("Cache d'historique non écrit : %s", e)
     return resultat
 
 
@@ -2452,8 +2514,8 @@ def resultat_vers_dict(r: Resultat) -> dict[str, Any]:
     t0 = h.index[0] if len(h) else None
     return _propre({
         "id": r.titre.identifiant, "nom": r.titre.nom, "type": r.titre.type, "marche": r.titre.marche,
-        "code": r.titre.code, "ticker": r.titre.ticker, "isin": r.titre.isin,
-        "secteur": r.titre.secteur, "devise": r.titre.devise, "symbole": SYMBOLES.get(r.titre.devise, r.titre.devise),
+        "code": r.titre.code, "ticker": r.titre.ticker, "isin": r.titre.isin, "pays": r.titre.pays,
+        "indices": r.titre.indices, "origine": r.titre.origine, "secteur": r.titre.secteur, "devise": r.titre.devise, "symbole": SYMBOLES.get(r.titre.devise, r.titre.devise),
         "source": r.titre.source, "cours": r.cours, "date": r.date_cours,
         "periodes": r.periodes, "ind": r.ind, "fond": r.fond, "score": r.score, "verdict": r.verdict,
         "criteres": r.criteres, "drapeaux": r.drapeaux, "lectures": r.lectures,
@@ -2467,6 +2529,35 @@ def resultat_vers_dict(r: Resultat) -> dict[str, Any]:
         "vol": ({k: r.quant.get(k) for k in ("vol_prevue_pct", "vol_long_terme_pct", "demi_vie_jours", "modele",
                                                "persistance", "gamma", "nu")} if r.quant else None),
     })
+
+
+CLES_LISTE = ("id", "nom", "type", "marche", "code", "ticker", "pays", "indices", "origine", "secteur", "devise",
+              "symbole", "cours", "date", "score", "verdict", "alerte", "prioritaire", "vol")
+
+
+def resume_liste(d: dict[str, Any]) -> dict[str, Any]:
+    """Version légère d'un titre pour les listes, l'accueil et le portefeuille (le détail est chargé à part)."""
+    out = {k: d.get(k) for k in CLES_LISTE if d.get(k) is not None}
+    out["periodes"] = {p: {"ecart_pct": v.get("ecart_pct"), "touche": v.get("touche")}
+                       for p, v in (d.get("periodes") or {}).items()}
+    ind = d.get("ind") or {}
+    out["ind"] = {"variations": [v for v in ind.get("variations") or [] if v.get("periode") == "1 jour"],
+                  "baisse_depuis_haut_pct": ind.get("baisse_depuis_haut_pct"), "rsi": ind.get("rsi")}
+    h3 = ((d.get("proba") or {}).get("horizons") or {}).get("3 mois")
+    if h3:
+        out["proba"] = {"horizons": {"3 mois": {"proba_hausse": h3.get("proba_hausse")}}}
+    if d.get("decision"):
+        out["decision"] = {"verdict": d["decision"].get("verdict")}
+    ach = (d.get("interpretation") or {}).get("achat")
+    if ach:
+        out["interpretation"] = {"achat": {"avis": ach.get("avis"), "niveau": ach.get("niveau")}}
+    if d.get("prevision"):
+        out["prevision"] = {h: {k: v for k, v in p.items() if k != "facteurs"} for h, p in d["prevision"].items()}
+    lim = (date.today() - timedelta(days=14)).isoformat()
+    out["actu_neg"] = any(a.get("impact") == "fort" and (a.get("ton") or 0) < 0 and (a.get("date") or "") >= lim
+                          for a in d.get("actualites") or [])
+    out["nb_actus"] = len(d.get("actualites") or [])
+    return out
 
 
 def _resume_modele(m: dict[str, Any] | None) -> dict[str, Any] | None:
@@ -2499,13 +2590,23 @@ def ecrire_site(dossier: Path, resultats: list[Resultat], erreurs: list[tuple[Ti
         "demo": demo,
         "marge_pct": marge,
         "periodes": [p for p, _ in PERIODES],
-        "titres": [resultat_vers_dict(r) for r in resultats],
+        "titres": [],
         "erreurs": [{"nom": t.nom, "id": t.identifiant, "message": m} for t, m in erreurs],
         "glossaire": [{"titre": a, "texte": b} for a, b in GLOSSAIRE],
         "modele": _resume_modele(ML_METRIQUES),
         "regimes": (QUANT_GLOBAL or {}).get("regimes"),
         "changes": (QUANT_GLOBAL or {}).get("changes"),
     }
+    # un fichier détaillé par titre (chargé à l'ouverture de la fiche) + une liste légère dans data.json
+    (dossier / "titres").mkdir(parents=True, exist_ok=True)
+    actus_fortes = []
+    for r in resultats:
+        d = resultat_vers_dict(r)
+        (dossier / "titres" / f"{r.titre.identifiant}.json").write_text(
+            json.dumps(d, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        data["titres"].append(resume_liste(d))
+        actus_fortes += [{**a, "id": d["id"], "nom": d["nom"]} for a in d.get("actualites") or [] if a.get("impact") == "fort"]
+    data["actus_fortes"] = sorted(actus_fortes, key=lambda a: a.get("date") or "", reverse=True)[:30]
     try:
         import quant
 
@@ -2617,6 +2718,75 @@ def enrichir_fond(r: Resultat) -> None:
     r.fond = f
 
 
+def pays_de(t: Titre) -> str:
+    if t.marche == "MA":
+        return "Maroc"
+    if t.marche == "US":
+        return "États-Unis"
+    import univers
+
+    suf = next((s for s in univers.SUFFIXES if (t.ticker or "").endswith(s)), None)
+    return univers.SUFFIXES[suf][1] if suf else "Europe"
+
+
+def etendre_univers(config: Config, base: Path | None) -> None:
+    """Ajoute les sociétés des grands indices (data/univers.csv, reconstruit chaque mois)."""
+    for t in config.titres:
+        t.pays = t.pays or pays_de(t)
+    if not config.univers or base is None:
+        return
+    import profils
+    import univers
+
+    deja = {t.ticker for t in config.titres if t.ticker}
+    try:
+        df = univers.construire_univers(base / "univers.csv", deja)
+    except Exception as e:  # noqa: BLE001
+        log.warning("Univers élargi indisponible : %s", e)
+        df = pd.read_csv(base / "univers.csv") if (base / "univers.csv").exists() else None
+    if df is None or df.empty:
+        return
+    membres = dict(zip(df["ticker"], df["indices"]))
+    for t in config.titres:
+        if t.ticker in membres:
+            t.indices = membres[t.ticker]
+    n = 0
+    for row in df.itertuples(index=False):
+        if row.ticker in deja:
+            continue
+        secteur = row.secteur
+        if secteur == "Autre":  # secteur inconnu dans la page d'indice : celui de Yahoo (profil)
+            y = (profils.lire_profil(base, row.ticker) or {}).get("yahoo") or {}
+            secteur = univers.secteur_fr(y.get("secteur"), y.get("industrie"))
+        config.titres.append(Titre(nom=row.nom, ticker=row.ticker, marche=row.marche, devise=row.devise,
+                                   secteur=secteur, type="action", pays=row.pays, indices=row.indices,
+                                   origine="univers"))
+        n += 1
+    log.info("Univers élargi : %d sociétés ajoutées (%d titres au total)", n, len(config.titres))
+
+
+def fondamentaux_profil(base: Path | None, t: Titre, cours: float) -> dict[str, float | None] | None:
+    """Fondamentaux tirés du profil Yahoo en cache (rafraîchi chaque mois) ; le PER suit le cours du jour."""
+    if base is None or t.type != "action" or not t.ticker:
+        return None
+    import profils
+
+    y = (profils.lire_profil(base, t.identifiant) or {}).get("yahoo") or {}
+    if not y.get("cours_ref"):
+        return None
+    ratio = cours / y["cours_ref"] if y["cours_ref"] else 1.0
+    pc = lambda v: v * 100 if v is not None else None  # noqa: E731
+    return {
+        "per": y["per"] * ratio if y.get("per") else None,
+        "per_prev": y["per_prev"] * ratio if y.get("per_prev") else None,
+        "rendement_pct": pc(y["rendement_div"] / ratio) if y.get("rendement_div") is not None else None,
+        "dette_fp": y.get("dette_fp"),
+        "croissance_ca_pct": pc(y.get("croissance_ca")),
+        "croissance_bpa_pct": pc(y.get("croissance_bpa")),
+        "marge_nette_pct": pc(y.get("marge_nette")),
+    }
+
+
 ML_METRIQUES: dict[str, Any] | None = None
 QUANT_GLOBAL: dict[str, Any] | None = None
 
@@ -2629,11 +2799,13 @@ def executer(config: Config, demo: bool, base: Path | None = None, avec_ml: bool
     groupe: dict[str, pd.DataFrame] = {}
     if not demo:
         try:
-            groupe = precharger_yahoo([t.ticker for t in config.titres if t.source == "yahoo" and t.ticker])
+            groupe = precharger_yahoo([t.ticker for t in config.titres if t.source == "yahoo" and t.ticker],
+                                      cache=config.dossier / "cache" / "historique.parquet")
         except Exception as e:  # noqa: BLE001 — repli titre par titre
             log.warning("Téléchargement groupé impossible (%s), repli titre par titre.", e)
     for i, t in enumerate(config.titres):
-        log.info("Analyse de %s (%s)", t.nom, t.identifiant)
+        if t.origine == "config" or i % 200 == 0:
+            log.info("Analyse de %s (%s)", t.nom, t.identifiant)
         try:
             if demo:
                 df = normaliser(donnees_demo(i, tendance_fin=[-0.30, -0.18, 0.10, -0.25][i % 4]))
@@ -2646,11 +2818,14 @@ def executer(config: Config, demo: bool, base: Path | None = None, avec_ml: bool
                 if t.marche not in indices:
                     indices[t.marche] = charger_indice(config.indices.get(t.marche), config.dossier)
                 indice = indices[t.marche]
-                fond = charger_fondamentaux(t)
+                fond = fondamentaux_profil(base, t, float(df["Close"].iloc[-1]))
+                if fond is None:  # pas encore de profil : appel direct (titres suivis seulement)
+                    fond = charger_fondamentaux(t) if t.origine == "config" else {}
             resultats.append(analyser(t, df, indice, fond, config.marge_pct))
         except DonneesIndisponibles as e:
             log.warning("%s : %s", t.nom, e)
-            df_base = historique_depuis_base(base, t) if base is not None and not demo else None
+            df_base = (historique_depuis_base(base, t) if base is not None and not demo and t.origine == "config"
+                       else None)
             if df_base is not None:
                 r = analyser(t, df_base, None, {}, config.marge_pct)
                 r.lectures.append(f"Source indisponible aujourd'hui : analyse faite avec la base de données "
@@ -2691,6 +2866,8 @@ def executer(config: Config, demo: bool, base: Path | None = None, avec_ml: bool
     # Dernier repli Maroc : base de données ; puis enrichissements (probabilités, décision, carnet)
     if base is not None and not demo:
         for t, m in list(erreurs):
+            if t.origine != "config":
+                continue
             df_base = historique_depuis_base(base, t)
             if df_base is not None:
                 r = analyser(t, df_base, None, {}, config.marge_pct)
@@ -2701,7 +2878,10 @@ def executer(config: Config, demo: bool, base: Path | None = None, avec_ml: bool
     actus: dict[str, list[dict[str, Any]]] = {}
     if not demo:
         try:
-            actus = actualites_tous(config.titres, base)
+            top_univers = sorted((r for r in resultats if r.titre.origine == "univers" and r.en_alerte),
+                                 key=lambda r: (not r.prioritaire, -r.score))[:40]
+            cibles = [t for t in config.titres if t.origine == "config"] + [r.titre for r in top_univers]
+            actus = actualites_tous(cibles, base)
         except Exception as e:  # noqa: BLE001 — les actualités ne doivent jamais bloquer l'analyse
             log.warning("Actualités indisponibles : %s", e)
     for r in resultats:
@@ -2758,6 +2938,8 @@ def main() -> int:
 
     config = charger_config(Path(args.config))
     base = Path(args.base) if args.base else (None if args.demo else config.dossier / "data")
+    if not args.carnet and not args.duckdb:
+        etendre_univers(config, base)
     if args.duckdb:
         creer_duckdb(base or config.dossier / "data", Path(args.duckdb))
         return 0
@@ -2770,7 +2952,7 @@ def main() -> int:
     resultats, erreurs = executer(config, args.demo, base, avec_ml=not args.sans_ml)
     if base is not None and resultats:
         try:
-            sauver_base(base, resultats)
+            sauver_base(base, [r for r in resultats if r.titre.origine == "config"])  # base Git : titres suivis
         except Exception as e:  # noqa: BLE001 — la sauvegarde ne doit pas bloquer l'appli ni l'e-mail
             log.error("Sauvegarde de la base impossible : %s", e)
         for r in resultats:  # carnet affiché dans l'appli, lu dans la base fraîchement mise à jour
@@ -2786,7 +2968,13 @@ def main() -> int:
             r.interpretation = interpreter(r)
         except Exception as e:  # noqa: BLE001
             log.warning("Interprétation impossible pour %s : %s", r.titre.nom, e)
-    html = generer_html(resultats, erreurs, config.marge_pct, config.app_url)
+    # e-mail : ton portefeuille + les meilleures alertes du jour (sinon des centaines de lignes)
+    pf = set(config.portefeuille)
+    top = sorted((r for r in resultats if r.en_alerte and r.titre.identifiant not in pf),
+                 key=lambda r: (not r.prioritaire, -r.score))[:config.email_top]
+    pour_email = [r for r in resultats if r.titre.identifiant in pf] + top
+    erreurs_email = [(t, m) for t, m in erreurs if t.origine == "config"]
+    html = generer_html(pour_email, erreurs_email, config.marge_pct, config.app_url)
     if base is not None and not args.demo and not args.sans_profils:
         try:
             import profils
@@ -2802,12 +2990,12 @@ def main() -> int:
             log.info("Profils copiés dans l'appli : %d", profils.ecrire_profils_site(Path(args.site), base, resultats))
         except Exception as e:  # noqa: BLE001
             log.warning("Profils non copiés : %s", e)
-    texte = generer_texte(resultats, erreurs)
+    texte = generer_texte(pour_email, erreurs_email)
 
     nb_alertes = sum(r.en_alerte for r in resultats)
     nb_prio = sum(r.en_alerte and r.prioritaire for r in resultats)
     if nb_alertes:
-        noms = ", ".join(r.titre.nom for r in resultats if r.en_alerte)[:120]
+        noms = ", ".join(r.titre.nom for r in pour_email if r.en_alerte)[:120]
         sujet = f"📉 {nb_alertes} alerte(s) plus bas{f' dont {nb_prio} prioritaire(s)' if nb_prio else ''} — {noms}"
     else:
         sujet = f"Veille bourse {date.today():%d/%m/%Y} — aucune alerte"
@@ -2826,7 +3014,7 @@ def main() -> int:
         etat = {}
     maintenant = datetime.now()
     recent = lambda cle: cle in etat and maintenant - datetime.fromisoformat(etat[cle]) < timedelta(hours=24)  # noqa: E731
-    nouvelles = [r for r in resultats if r.en_alerte and not recent(r.titre.identifiant)]
+    nouvelles = [r for r in pour_email if r.en_alerte and not recent(r.titre.identifiant)]
     if nouvelles:
         noms = ", ".join(r.titre.nom for r in nouvelles)[:120]
         sujet = (f"📉 {len(nouvelles)} nouvelle(s) alerte(s) plus bas — {noms}"

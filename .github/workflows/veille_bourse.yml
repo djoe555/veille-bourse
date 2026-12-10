@@ -53,12 +53,16 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
-      - name: Récupérer les modèles XGBoost déjà entraînés
+      - name: Récupérer les modèles XGBoost et l'historique des cours déjà téléchargés
         uses: actions/cache@v4
         with:
-          path: modeles
-          key: modeles-${{ github.run_id }}
-          restore-keys: modeles-
+          path: |
+            modeles
+            cache
+          key: modeles-cache-${{ github.run_id }}
+          restore-keys: |
+            modeles-cache-
+            modeles-
       - name: Analyser, prévoir (XGBoost), générer l'appli, envoyer l'e-mail
         env:
           GMAIL_USER: ${{ secrets.GMAIL_USER }}

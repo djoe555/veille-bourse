@@ -32,7 +32,7 @@ TV_CHAMPS = ["market_cap_basic", "total_revenue", "net_income", "number_of_emplo
              "dividend_yield_recent", "return_on_equity", "debt_to_equity", "price_book_fq", "gross_margin",
              "net_margin", "earnings_per_share_basic_ttm", "sector", "industry", "total_shares_outstanding"]
 REFRESH_JOURS = 30
-PAR_EXECUTION = 80
+PAR_EXECUTION = 150
 MOTS_ENTREPRISE = ("entreprise", "société", "groupe", "banque", "compagnie", "holding", "fabricant", "constructeur",
                    "assureur", "assurance", "opérateur", "conglomérat", "laboratoire", "chaîne", "cimentier",
                    "producteur", "distributeur", "éditeur", "firme", "multinationale", "fonds", "exchange-traded",
@@ -157,7 +157,11 @@ def yahoo(ticker: str) -> dict[str, Any] | None:
         "capitalisation": info.get("marketCap"), "chiffre_affaires": info.get("totalRevenue"),
         "ebitda": info.get("ebitda"), "resultat_net": info.get("netIncomeToCommon"),
         "marge_nette": info.get("profitMargins"), "marge_operationnelle": info.get("operatingMargins"),
-        "croissance_ca": info.get("revenueGrowth"), "roe": info.get("returnOnEquity"),
+        "croissance_ca": info.get("revenueGrowth"), "croissance_bpa": info.get("earningsGrowth"),
+        "roe": info.get("returnOnEquity"),
+        "cours_ref": info.get("currentPrice") or info.get("regularMarketPrice") or info.get("previousClose"),
+        "objectif": info.get("targetMeanPrice"), "recommandation": info.get("recommendationKey"),
+        "nb_analystes": info.get("numberOfAnalystOpinions"),
         "dette_fp": (info["debtToEquity"] / 100 if info.get("debtToEquity") is not None else None),  # Yahoo : en %
         "per": info.get("trailingPE"), "per_prev": info.get("forwardPE"),
         "rendement_div": info.get("trailingAnnualDividendYield"),  # toujours une fraction (0,03 = 3 %)
@@ -213,9 +217,20 @@ def mettre_a_jour_profils(titres: list[Any], base: Path) -> None:
 
     def age(t: Any) -> float:
         f = dossier / f"{t.identifiant}.json"
-        return (maintenant - datetime.fromtimestamp(f.stat().st_mtime)).days if f.exists() else 9999
+        if not f.exists():
+            return 9999
+        if t.ticker and t.type == "action":  # ancien profil sans les données de fondamentaux : à refaire
+            try:
+                if "cours_ref" not in (json.loads(f.read_text(encoding="utf-8")).get("yahoo") or {"cours_ref": 1}):
+                    return 5000
+            except Exception:  # noqa: BLE001
+                return 9999
+        return (maintenant - datetime.fromtimestamp(f.stat().st_mtime)).days
 
-    a_faire = sorted([t for t in titres if age(t) >= REFRESH_JOURS], key=age, reverse=True)[:PAR_EXECUTION]
+    ages = {t.identifiant: age(t) for t in titres}
+    # titres suivis d'abord, puis les plus anciens
+    a_faire = sorted([t for t in titres if ages[t.identifiant] >= REFRESH_JOURS],
+                     key=lambda t: (getattr(t, "origine", "config") != "config", -ages[t.identifiant]))[:PAR_EXECUTION]
     if not a_faire:
         return
     tv = {}
@@ -264,7 +279,7 @@ def mettre_a_jour_profils(titres: list[Any], base: Path) -> None:
             time.sleep(1)
     log.info("Profils : %d mis à jour (Wikipédia %d, Yahoo %d, TradingView %d), %d restant(s) à rafraîchir",
              len(a_faire), n_wiki, n_yahoo, len(tv),
-             max(0, sum(1 for t in titres if age(t) >= REFRESH_JOURS)))
+             max(0, sum(1 for t in titres if ages[t.identifiant] >= REFRESH_JOURS) - len(a_faire)))
 
 
 def lire_profil(base: Path | None, ident: str) -> dict[str, Any] | None:

@@ -284,3 +284,15 @@ Les profils sont gardés 30 jours dans `data/profils/` et rafraîchis par lots d
 - **Fiche d'un titre** : un en-tête fixe (nom, cours, variation) et six sous-pages : Aperçu, Profil, Analyse, IA & Trading, Actualités, Carnet d'ordres (Maroc).
 - **Portefeuille** : optimisation et régimes.
 - **Guide** : explications et fiabilité du modèle.
+
+## Univers élargi (environ 1 580 titres)
+
+En plus des titres de `config.yaml` (les 80 sociétés marocaines, les ETF et les favoris), `univers.py` ajoute toutes les sociétés des grands indices.
+- **Indices** : S&P 500, S&P MidCap 400, CAC 40, SBF 120, CAC Mid 60, DAX, MDAX, FTSE 100, AEX, AMX, IBEX 35, FTSE MIB, SMI, SMIM, OMX Stockholm 30, OBX, OMX Copenhague 25, OMX Helsinki 25, BEL 20, PSI, ATX, Euro Stoxx 50.
+- **Liste** : les compositions sont lues sur Wikipédia (en français pour SBF 120 et CAC Mid 60). Chaque ticker est vérifié sur Yahoo, et la liste est reconstruite chaque mois dans `data/univers.csv`.
+- **Historique** : il est gardé dans le cache GitHub (`cache/historique.parquet`). Chaque passage ne télécharge que les dernières séances. Si un ajustement est détecté (division d'action…), l'historique complet est rechargé.
+- **Fondamentaux** : ils sont lus dans les profils mis en cache. Le PER est recalculé avec le cours du jour.
+- **Actualités** : elles sont collectées pour les titres de `config.yaml` et les 40 meilleures alertes de l'univers.
+- **Base Git** (CSV et DuckDB) : elle garde l'historique détaillé des titres de `config.yaml`.
+- **E-mail** : il contient les titres de `portefeuille:` (dans `config.yaml`) et les 15 meilleures alertes du jour (`email.top_alertes`).
+- **Appli** : `data.json` est une liste légère. Le détail de chaque titre est dans `titres/<id>.json`, chargé à l'ouverture de la fiche. Les listes s'affichent par pages de 100, avec des filtres par pays, par indice et « ⭐ Mes titres suivis ».

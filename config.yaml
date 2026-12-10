@@ -6,6 +6,19 @@ email:
   destinataire: bahmaad.youssef@gmail.com
   # L'expéditeur et son mot de passe d'application sont lus dans les variables
   # d'environnement GMAIL_USER et GMAIL_APP_PASSWORD (jamais dans ce fichier).
+  # Nombre d'alertes « hors portefeuille » envoyées par e-mail (les meilleures du jour).
+  top_alertes: 15
+
+# Mon portefeuille : identifiants des titres (code Maroc ou ticker Yahoo) dont je veux TOUTES les alertes
+# par e-mail. Exemple : [ATW, IAM, MC.PA, CW8.PA, NVDA]
+portefeuille: []
+
+# Univers élargi : en plus des titres listés plus bas, toutes les sociétés des grands indices
+# (S&P 500, S&P MidCap 400, CAC 40, SBF 120, CAC Mid 60, DAX, MDAX, FTSE 100, AEX, AMX, IBEX 35, FTSE MIB,
+#  SMI, SMIM, OMX Stockholm 30, OBX, OMX Copenhague 25, OMX Helsinki 25, BEL 20, PSI, ATX, Euro Stoxx 50).
+# Liste reconstruite chaque mois dans data/univers.csv.
+univers:
+  actif: true
 
 # Adresse de l'appli une fois publiée (lien affiché dans l'e-mail).
 # Exemple : https://ton-pseudo.github.io/veille-bourse/

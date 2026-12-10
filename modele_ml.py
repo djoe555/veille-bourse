@@ -35,6 +35,7 @@ log = logging.getLogger("veille_bourse.ml")
 
 HORIZONS_ML = {"1 semaine": 5, "1 mois": 21, "3 mois": 63}
 QUANTILES = np.array([0.1, 0.5, 0.9])
+MAX_LIGNES_TRAIN = 900_000
 SEANCES_TEST = 252  # dernière année = période de test jamais vue pendant l'entraînement
 MACRO = {"vix": "^VIX", "taux_us10": "^TNX", "petrole": "BZ=F", "or": "GC=F", "eurusd": "EURUSD=X",
          "usdmad": "MAD=X", "sp500": "^GSPC", "stoxx50": "^STOXX50E"}
@@ -288,6 +289,8 @@ def construire_panel(series: dict[str, tuple[Any, pd.DataFrame]], macro: pd.Data
     panel = pd.concat(morceaux)
     panel.index.name = "date"
     panel = panel.reset_index()
+    flottants = panel.select_dtypes("float64").columns
+    panel[flottants] = panel[flottants].astype("float32")  # mémoire divisée par 2 (univers élargi)
     for col in CATEGORIELLES:
         panel[col] = panel[col].astype("category")
     return panel.replace([np.inf, -np.inf], np.nan)
@@ -372,7 +375,8 @@ def entrainer(panel: pd.DataFrame, dossier: Path) -> dict[str, Any]:
         debut_test = d_cible[-SEANCES_TEST]
         purge = dates[max(0, np.searchsorted(dates, debut_test) - n)]  # écart = horizon : aucune fuite
         train = data[data["date"] < purge]
-        train = train[train["date"].isin(d_cible[::2])]  # 1 jour sur 2 : moins de redondance, plus rapide
+        pas = max(2, int(np.ceil(len(train) / MAX_LIGNES_TRAIN)))  # ≤ ~900 000 lignes, quel que soit l'univers
+        train = train[train["date"].isin(d_cible[::pas])]
         test = data[data["date"] >= debut_test].copy()
         clf, reg = _modeles(xgb)
         clf.fit(train[feats], train[y] > 0)
@@ -389,7 +393,7 @@ def entrainer(panel: pd.DataFrame, dossier: Path) -> dict[str, Any]:
         m["periode_test"] = [str(pd.Timestamp(debut_test).date()), str(pd.Timestamp(d_cible[-1]).date())]
         metriques["horizons"][nom] = m
         # Modèle final : tout l'historique disponible
-        final = data[data["date"].isin(d_cible[::2])]
+        final = data[data["date"].isin(d_cible[::max(2, int(np.ceil(len(data) / MAX_LIGNES_TRAIN)))])]
         clf, reg = _modeles(xgb)
         clf.fit(final[feats], final[y] > 0)
         reg.fit(final[feats], final[y])
@@ -464,7 +468,7 @@ def executer_ml(resultats: list[Any], base: Path | None, dossier_modeles: Path, 
     macro = charger_macro() if avec_externe else pd.DataFrame()
     if avec_externe and base is not None:
         try:
-            mettre_a_jour_gdelt([t for t, _ in series.values()], base)
+            mettre_a_jour_gdelt([t for t, _ in series.values() if getattr(t, "origine", "config") == "config"], base)
         except Exception as e:  # noqa: BLE001
             log.warning("GDELT indisponible : %s", e)
     t0 = time.time()

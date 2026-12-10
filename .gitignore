@@ -1,3 +1,4 @@
-modeles/
 __pycache__/
 _site/
+cache/
+modeles/
