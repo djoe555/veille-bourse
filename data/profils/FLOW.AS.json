@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Flow Traders",
+  "url": "https://en.wikipedia.org/wiki/Flow_Traders",
+  "description_courte": "Financial services company",
+  "langue": "en",
+  "resume": "Flow Traders is a proprietary trading firm. A market maker, it provides liquidity in the securities market by using high frequency and quantitative trading strategies. Originally founded in Amsterdam, Flow Traders also has offices in New York, London, Milan, Paris, Cluj, Shanghai, Singapore, Chicago, and Hong Kong.",
+  "activites": [
+   {
+    "titre": "Activities",
+    "texte": "Flow Traders continuously quotes bid and ask prices for Exchange Traded Products (ETPs), options, fixed income products, and currencies. In 2019, Flow Traders announced that it would also begin trading cryptocurrencies. One of the world's largest ETP market makers, it provides liquidity for more than 13,000 ETP listings across North America, Europe, and Asia Pacific. As of 2020, Flow Traders is Europe's largest ETF market maker. In April 2020, Flow Traders established the Flow Traders Foundation, a charitable foundation that focuses on poverty alleviation. https://flowtradersfoundation.org/ In 2022, Flow Traders announced the departures of its Chief Risk Officer, Britta Achmann, Chief Technology Officer, Thomas Wolff, and Chief Executive Officer, Dennis Dijkstra. In 2023, Mike Kuehnel assumed the role of CEO at Flow Traders."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Capital Markets",
+  "siege": "Amsterdam, Netherlands",
+  "effectif": 630,
+  "site": "https://www.flowtraders.com",
+  "dirigeant": "Mr. Thomas  Spitz (CEO & Executive director)",
+  "resume_en": "Flow Traders Ltd. operates as a financial technology-enabled multi-asset class liquidity provider in Europe, the Americas, and Asia. The company provides exchange traded products, including equities, fixed income, digital assets, commodities, and foreign exchange. It also offers institutional grade liquidity services; and multi-faceted partner for the digital asset ecosystem. Flow Traders Ltd. was founded in 2004 and is headquartered in Amsterdam, the Netherlands.",
+  "capitalisation": 1003057408,
+  "chiffre_affaires": 830323008,
+  "ebitda": 349408736,
+  "resultat_net": 132665000,
+  "marge_nette": 0.15978,
+  "marge_operationnelle": 0.40877,
+  "croissance_ca": 0.075,
+  "croissance_bpa": -0.44,
+  "cours_ref": 22.76,
+  "objectif": 27.77,
+  "recommandation": "none",
+  "nb_analystes": 4,
+  "dette_fp": 4.72195,
+  "per": 7.5866666,
+  "per_prev": 6.57171,
+  "rendement_div": 0.0,
+  "beta": 0.21,
+  "devise_comptes": "EUR"
+ }
+}

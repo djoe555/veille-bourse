@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Technoprobe",
+  "url": "https://en.wikipedia.org/wiki/Technoprobe",
+  "description_courte": "Italian semiconductor equipment manufacturer",
+  "langue": "en",
+  "resume": "Technoprobe is a designer and manufacturer of probe cards and measurement technologies for integrated circuits headquartered in Italy.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Semiconductors",
+  "siege": "Cernusco Lombardone, Italy",
+  "effectif": 3238,
+  "site": "https://www.technoprobe.com",
+  "dirigeant": "Mr. Stefano  Felici (CEO and Executive & Non-Independent Director)",
+  "resume_en": "Technoprobe S.p.A., together with its subsidiaries, produces and sells electronic circuits in Italy, Asia, the United States, and rest of Europe. The company provides mechanical interfaces for electrical contacting of hybrid circuits and semiconductor devices; and engages in the design, development, and production of probe cards for testing the operation of chips. Its products are used in digital data and 5G, IoT, data center, automotive and self-driving car, telecommunications and media, industry and aerospace, and consumer electronics applications. Technoprobe S.p.A. was founded in 1993 and is headquartered in Cernusco Lombardone, Italy. Technoprobe S.p.A. operates as a subsidiary of T- Plus S.P.A.",
+  "capitalisation": 11698634752,
+  "chiffre_affaires": 766571008,
+  "ebitda": 286148000,
+  "resultat_net": 206275008,
+  "marge_nette": 0.26909,
+  "marge_operationnelle": 0.30355,
+  "croissance_ca": 0.424,
+  "croissance_bpa": 3.316,
+  "roe": 0.15774,
+  "cours_ref": 18.27,
+  "objectif": 38.33333,
+  "recommandation": "buy",
+  "nb_analystes": 12,
+  "dette_fp": 0.016399999999999998,
+  "per": 57.093754,
+  "per_prev": 20.562748,
+  "rendement_div": 0.0,
+  "beta": 1.171,
+  "devise_comptes": "EUR"
+ }
+}

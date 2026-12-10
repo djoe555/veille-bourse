@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "NN Group",
+  "url": "https://fr.wikipedia.org/wiki/NN_Group",
+  "description_courte": "compagnie d'assurance néerlandaise",
+  "langue": "fr",
+  "resume": "NN Group est une compagnie d'assurance néerlandaise. Son nom provient de Nationale-Nederlanden, sa marque principale.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance - Diversified",
+  "siege": "The Hague, Netherlands",
+  "effectif": 13393,
+  "site": "https://www.nn-group.com",
+  "dirigeant": "Dr. David E. Knibbe (Chairman of Executive Board & CEO)",
+  "resume_en": "NN Group N.V., a financial services company, provides life and non-life insurance products in the Netherlands and internationally. It operates through the Netherlands Life, the Netherlands Non-Life, Insurance Europe, Japan Life, and NN Bank segments. The company provides insured defined benefit, defined contribution, pensions under the Nationale-Nederlanden brand name; premium pension institution services under the BeFrank brand name; and general pension fund administration and advisory services under AZL brand name, as well as non-life insurance products, including motor, fire, liability, transport, travel, health, and disability and accident insurance products. It also provides long-term protection to cover a variety of risks including disability, critical illness and health; and protection, savings and retirement solutions. In addition, the company offers financial services, such as savings, investments, bancassurance and mortgages under the Woonnu brand name. The company offers its products to individuals, small and medium-sized enterprises, and corporate customers directly through tied agents, advisors, brokers, and direct channels. The company was formerly known as ING Insurance Topholding N.V. and changed its name to NN Group N.V. in March 2014. NN Group N.V. was founded in 1845 and is headquartered in The Hague, the Netherlands.",
+  "capitalisation": 20673302528,
+  "chiffre_affaires": 14030999552,
+  "ebitda": 5029000192,
+  "resultat_net": 1783000064,
+  "marge_nette": 0.13278,
+  "marge_operationnelle": 0.35379001,
+  "croissance_ca": -0.045,
+  "croissance_bpa": 1.997,
+  "roe": 0.08754,
+  "cours_ref": 80.06,
+  "objectif": 85.32071,
+  "recommandation": "buy",
+  "nb_analystes": 14,
+  "dette_fp": 0.62156,
+  "per": 11.808259,
+  "per_prev": 8.966842,
+  "rendement_div": 0.049644522,
+  "beta": 0.512,
+  "devise_comptes": "EUR"
+ }
+}

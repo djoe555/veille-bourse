@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "DBV Technologies",
+  "url": "https://fr.wikipedia.org/wiki/DBV_Technologies",
+  "description_courte": "entreprise française, créée en 2002 qui développe des solutions de diagnostic et de traitement des allergies alimentaires, arachide et lait de vache",
+  "langue": "fr",
+  "resume": "DBV Technologies est une entreprise française, créée en 2002 qui développe des solutions de diagnostic et de traitement des allergies alimentaires, arachide et lait de vache. Pour l'instant, aucun de ses produits n'a obtenu d'autorisation de mise sur le marché, ni en Europe ni aux USA. Elle est cotée à la bourse de Paris et au Nasdaq.",
+  "activites": [
+   {
+    "titre": "Produits en développement",
+    "texte": "DBV Technologies a trois produits en cours de développement : Viaskin Peanuts : Allergie à l'arachide, pour lequel une licence est demandée à la FDA. Viaskin Milk : Allergie au lait de vache, qui est en phase de test de 36 mois sur des enfants. Viaskin Egg : Allergie à l'œuf de poule, qui est dans une phase de recherche pré-clinique."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Biotechnology",
+  "siege": "Châtillon, France",
+  "effectif": 179,
+  "site": "https://www.dbv-technologies.com",
+  "dirigeant": "Mr. Daniel  Tassé (CEO & Director)",
+  "resume_en": "DBV Technologies S.A., a clinical-stage biopharmaceutical company, engages in the research and development of epicutaneous immunotherapy products in France. Its product pipeline comprising Viaskin Peanut, an immunotherapy product, which has completed Phase 3 clinical trial for the treatment of peanut allergies; and Viaskin Milk which is in Phase 1/2 clinical trial for the treatment of immunoglobulin E (IgE) mediated or cow's milk protein allergy and eosinophilic esophagitis. The company's earlier stage research programs include celiac disease. In addition, the company develops Viaskin technology platform, a platform to potentially treat food allergy. It has a collaboration with Nestlé Health Science to develop MAG1C, a ready-to-use atopy patch test for the diagnosis of non-IgE mediated CMPA in infants and toddlers. DBV Technologies S.A. was incorporated in 2002 and is headquartered in Châtillon, France.",
+  "capitalisation": 468469184,
+  "chiffre_affaires": 3736000,
+  "ebitda": -205862000,
+  "resultat_net": -207347008,
+  "marge_nette": 0.0,
+  "marge_operationnelle": -55.76981,
+  "croissance_ca": -0.429,
+  "roe": -2.0585,
+  "cours_ref": 1.487,
+  "objectif": 3.6,
+  "recommandation": "none",
+  "nb_analystes": 3,
+  "dette_fp": 0.050469999999999994,
+  "per_prev": -9.979865,
+  "rendement_div": 0.0,
+  "beta": -0.186,
+  "devise_comptes": "USD"
+ }
+}

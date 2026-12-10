@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Technip Energies",
+  "url": "https://fr.wikipedia.org/wiki/Technip_Energies",
+  "description_courte": "entreprise française de droit néerlandais de l'industrie de l'énergie",
+  "langue": "fr",
+  "resume": "Technip Energies est une entreprise d'origine française présente dans le management de projets et l’ingénierie pour l’industrie de l’énergie (pétrole, gaz, éolien, hydrogène) mais aussi de la chimie, des sciences de la vie et mines et métaux. L'entreprise est issue de la scission de la multinationale TechnipFMC, elle-même issue du groupe français Technip. Technip Energies et Technip FMC sont deux sociétés distinctes, issues de la scission de la même entreprise, désormais indépendantes et sans lien capitalistique.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Technip Energies est une entreprise de technologies et d’ingénierie pour l’énergie, qui est particulièrement présente dans la conception et la réalisation de projets d’infrastructures (et notamment d’usines). L'entreprise est organisée autour de deux grands segments d’activité : technologies, produits et services d’une part ; livraison de projets d’autre part. L'entreprise est présente dans 34 pays est cotée au marché NYSE Euronext Paris et au marché hors cote américain en tant qu’American Depositary Receipt (ADR : TKPPK). En France, Technip Energies est notamment numéro 1 en sciences de la vie, avec notamment les réalisations en maîtrise d'œuvre des laboratoires d'Arras du LFB (Laboratoire français du fractionnement et des biotechnologies), le laboratoire d'Antares de Boehringer Ingelheim, et d'autres projets pour Sanofi Pasteur, AstraZeneca, etc."
+   },
+   {
+    "titre": "Métiers",
+    "texte": "Elle intervient dans le gaz naturel liquéfié, l’hydrogène, l’éthylène, la pétrochimie, le raffinage, la chimie durable, la gestion du CO2 (capture, utilisation et stockage) , les carburants d’aviation durables, l’économie circulaire avec le recyclage des textiles (filiale Reju), l’éolien flottant, le nucléaire. Technip Energies est leader dans la conception et la construction d'usines de gaz naturel liquéfié. ==== Gaz naturel liquéfié ==== Fin février 2021, Technip Energies remporte un important contrat de 13 milliards de dollars en partenariat avec son allié japonais Chiyoda. Le projet porte sur la construction au Qatar de quatre usines de liquéfaction de gaz naturel, lesquelles devraient permettre au pays d'augmenter de 40 % sa production de gaz naturel liquéfié."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas Equipment & Services",
+  "siege": "Nanterre, France",
+  "effectif": 18000,
+  "site": "https://www.ten.com/en",
+  "dirigeant": "Mr. Arnaud  Pieton (CEO & Executive Director)",
+  "resume_en": "Technip Energies N.V., together with its subsidiaries, operates as an engineering and technology company in Europe, Central Asia, Africa, the Middle East, the Asia Pacific, and the Americas. It operates in two segments, Technology, Products & Services and Project Delivery. The company offers consulting solutions, such as advisory, project management consultancy, operations and maintenance, and T.EN, a digital service; engineering studies for pressure vessels, rotating equipment, instrumentation, electrical facilities, computing, piping, civil works, and cost control and scheduling for facilities and revamps; and sourcing and procurement solutions. It also provides transport and installation, construction management, and commissioning solutions; T.EN loading systems; CO2Connect, a marine loading arm to transfer CO2under the T.EN brand; Beyond LS, a digital platform; and monitoring, automation, and inspection solutions. In addition, the company offers silica and zeolite-based solutions under the Alpha and Opal brands; Capture.Now, a set of decarbonization solutions to capture and transform carbon; Canopy by T.EN, a suite of post-combustion carbon capture solutions; BlueH2, which produces low-carbon hydrogen from fossil sources; and SnapLNG by T.EN, which combines a compact modular design for mid-scale LNG trains.",
+  "capitalisation": 6057164288,
+  "chiffre_affaires": 7596499968,
+  "ebitda": 414600000,
+  "resultat_net": 270800000,
+  "marge_nette": 0.03565,
+  "marge_operationnelle": 0.05447,
+  "croissance_ca": 0.095,
+  "croissance_bpa": -0.001,
+  "roe": 0.12335,
+  "cours_ref": 35.18,
+  "objectif": 39.97059,
+  "recommandation": "buy",
+  "nb_analystes": 17,
+  "dette_fp": 0.7536499999999999,
+  "per": 22.551283,
+  "per_prev": 12.258395,
+  "rendement_div": 0.0,
+  "beta": 0.6,
+  "devise_comptes": "EUR"
+ }
+}

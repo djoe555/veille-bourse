@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Azimut Yachts",
+  "url": "https://fr.wikipedia.org/wiki/Azimut_Yachts",
+  "description_courte": "entreprise italienne de construction de yachts",
+  "langue": "fr",
+  "resume": "Azimut Yachts est une entreprise italienne de construction navale basée à Veillane, dans la province de Turin. Elle a été fondée en 1969 par Paolo Vitelli.",
+  "activites": [
+   {
+    "titre": "Marques",
+    "texte": "Azimut Yachts La marque Azimut Yachts produit des yachts de 10 à 37 mètres longueur. Benetti Yachts La marque Benetti Yachts s'est spécialisé aux 'mega' yachts jusqu'à une longueur de 100 mètres."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Asset Management",
+  "siege": "Milan, Italy",
+  "effectif": 1111,
+  "site": "https://www.azimut-group.com",
+  "dirigeant": "Dr. Zambotti  Alessandro (CEO, CFO, Head of Administration & Finance and Executive Director)",
+  "resume_en": "Azimut Holding S.p.A. provides asset management and advisory solutions in Italy, Europe, the Middle East, the Americas, and the Asia-Pacific. It offers public and private markets, discretionary portfolio management, and token and digital asset solutions; advisory services; corporate investment banking and fintech solutions; mutual funds harmonized with the UCITS directive; alternative investment funds and open pension funds; and individual management of investment portfolios on behalf of third parties. The company also provides private insurance, unit linked insurance plans, and optional coverage; and pensions for individuals and companies. Azimut Holding S.p.A. was incorporated in 1990 and is headquartered in Milan, Italy.",
+  "capitalisation": 4912993792,
+  "chiffre_affaires": 1578321024,
+  "ebitda": 690785024,
+  "resultat_net": 512929984,
+  "marge_nette": 0.32498002,
+  "marge_operationnelle": 0.43034,
+  "croissance_ca": 0.011,
+  "croissance_bpa": -0.097,
+  "roe": 0.27388,
+  "cours_ref": 36.13,
+  "objectif": 42.4875,
+  "recommandation": "buy",
+  "nb_analystes": 8,
+  "dette_fp": 0.12492,
+  "per": 9.925824,
+  "per_prev": 9.3831,
+  "rendement_div": 0.055187635,
+  "beta": 0.973,
+  "devise_comptes": "EUR"
+ }
+}

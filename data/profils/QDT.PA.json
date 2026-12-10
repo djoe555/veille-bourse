@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Quadient",
+  "url": "https://fr.wikipedia.org/wiki/Quadient",
+  "description_courte": "entreprise spécialisée dans le matériel logistique et le traitement du courrier",
+  "langue": "fr",
+  "resume": "Quadient, anciennement connue sous le nom de Neopost, est une entreprise française spécialisée la gestion des communications client, l'automatisation des processus métier, les consignes colis automatiques et les solutions liées au courrier. Quadient est une société cotée en bourse. Au fil des années, son activité a évolué, passant de la fabrication de machines à affranchir et d'équipements pour salles de courrier à un portefeuille diversifié. Actuellement, ses principaux domaines d'activité comprennent la gestion de l'expérience client (CXM), l'automatisation des processus métier, les solutions liées au courrier et les consignes colis automatiques.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Application",
+  "siege": "Bagneux, France",
+  "effectif": 4525,
+  "site": "https://www.quadient.com",
+  "dirigeant": "Mr. Geoffrey  Godet (CEO & Director)",
+  "resume_en": "Quadient S.A. provides digital, mail, and lockers for customers through digital and physical channels in North America, Austria, Benelux, France, Germany, Ireland, Italy, Switzerland, and the United Kingdom, and internationally. It provides open network infrastructure, as well as sells and rents lockers. The company also offers Inspire Evolve, a SaaS customer communication management; Inspire Flex, an enterprise customer communication management; Inspire iForms, enterprise forms automation software; Inspire Journey, a customer journey mapping software; Impress automate, for document preparation; and Impress Distribute, automated document delivery solutions. In addition, it supplies software, equipment, and services for managing incoming and outgoing mails; and provides a hardware and software platform that facilitates invoicing and customer communications, multichannel mail processing, last-mile parcel delivery, and the consolidation of their returns. Further, the company operates a pick-up, drop-off solution that offers businesses and people who need to manage their deliveries and returns; and postage meters and mailing systems, folder inserters, mail openers, digital printers and addressing, parcel shipping and tracking solutions, smart mailing software, and ink and supplies, as well as offers small business mailing and shipping, mail automation, production mail, and healthcare solutions.",
+  "capitalisation": 519549440,
+  "chiffre_affaires": 1018600000,
+  "ebitda": 160500000,
+  "resultat_net": -74200000,
+  "marge_nette": -0.07834,
+  "marge_operationnelle": 0.13371,
+  "croissance_ca": -0.037,
+  "croissance_bpa": -0.589,
+  "roe": -0.06985,
+  "cours_ref": 15.24,
+  "objectif": 21.54,
+  "recommandation": "strong_buy",
+  "nb_analystes": 5,
+  "dette_fp": 0.8315600000000001,
+  "per_prev": 8.218247,
+  "rendement_div": 0.049342107,
+  "beta": 0.901,
+  "devise_comptes": "EUR"
+ }
+}

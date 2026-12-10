@@ -1,0 +1,52 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Sodexo",
+  "url": "https://fr.wikipedia.org/wiki/Sodexo",
+  "description_courte": "société française de gestion de restauration et facility management",
+  "langue": "fr",
+  "resume": "Sodexo est une entreprise multinationale française spécialisée dans la sous-traitance de services. Elle est fondée par Pierre Bellon en 1966 et contrôlée à près de 40 % par la famille Bellon. Sodexo est l'un des plus gros fournisseurs mondiaux de services de restauration collective pour toutes formes d'entreprises, métier historique qu'elle a ensuite élargi à partir de 2010 à d'autres activités connexes. En 2022, elle regroupe 522 000 salariés, et est le 10e employeur au niveau mondial. Sodexo est coté à la Bourse de Paris depuis 1983.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Depuis 2010, Sodexo offre des services de solutions globales pour ses clients au-delà de la restauration collective."
+   },
+   {
+    "titre": "Services sur site",
+    "texte": "Entreprises et administrations : aménagement des espaces, espaces de remise en forme, création et entretien des espaces verts, restauration, services de réception et de sécurité… Santé : services de restauration, services de maintenance du matériel médical, services de transport des patients et du matériel… Éducation : services de restauration scolaire, conception de lieux d’apprentissage (écoles ou campus) ergonomiques Défense : accompagnement à la reconversion, programmes nutritionnels, gestion des approvisionnements, centres de décompression, entretien des terrains d’entraînement et gestion des équipements sportifs… Bases vie : gestion des approvisionnements et des services sur des sites industriels situés dans des lieux isolés (plateformes pétrolières en mer, sites miniers dans le désert…)."
+   },
+   {
+    "titre": "Les services aux particuliers et à domicile",
+    "texte": "Cette branche regroupait les activités de garde d’enfants, d’aide à domicile et de conciergerie. Dans le cadre de son recentrage sur son cœur de métier, la restauration et les services aux entreprises, Sodexo a progressivement cédé ces activités entre 2022 et 2024 : La garde d'enfant : Sodexo a acquis Crèche Attitude en 2013 et Crèches de France en 2018, regroupées ensuite sous la marque Liveli by Sodexo en 2021. Ces activités ont été vendues au Groupe Grandir en 2022. Services d’aide à domicile : Cette activité regroupait les sociétés Comfort Keepers acquise en 2009 (États-Unis et Irlande), Prestige Nursing + Care, en 2017 (Royaume-Uni), The Good Care Group (Royaume-Uni) en 2019 , Pronep en 2018 (Brésil) et Amelis en 2012 (France)."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Business Services",
+  "siege": "Issy-les-Moulineaux, France",
+  "effectif": 326786,
+  "site": "https://www.sodexo.com",
+  "dirigeant": "Ms. Nathalie  Bellon-Szabo (CEO Sodexo Live! & Worldwide and Director)",
+  "resume_en": "Sodexo S.A. engages in the provision of food services and facilities management services in North America, Europe, and internationally. The company operates in Business and Administration, Sodexo Live, Healthcare and Seniors, and Education segments. It offers food services, facility management, critical infrastructure services, hospitality, and procurement services. The company was formerly known as Sodexho Alliance and changed its name to Sodexo S.A. in 2008. Sodexo S.A. was founded in 1966 and is headquartered in Issy-les-Moulineaux, France.",
+  "capitalisation": 9340505088,
+  "chiffre_affaires": 23963000832,
+  "ebitda": 1027000000,
+  "resultat_net": 304000000,
+  "marge_nette": 0.01269,
+  "marge_operationnelle": 0.03021,
+  "croissance_ca": 0.03,
+  "croissance_bpa": -0.553,
+  "roe": 0.080019996,
+  "cours_ref": 64.15,
+  "objectif": 61.01667,
+  "recommandation": "hold",
+  "nb_analystes": 18,
+  "dette_fp": 1.23291,
+  "per": 30.693783,
+  "per_prev": 15.676547,
+  "rendement_div": 0.026934985,
+  "beta": 0.152,
+  "devise_comptes": "EUR"
+ }
+}

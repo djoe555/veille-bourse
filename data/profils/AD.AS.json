@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Ahold Delhaize",
+  "url": "https://fr.wikipedia.org/wiki/Ahold_Delhaize",
+  "description_courte": "distribution et commerce alimentaire néerlandaise",
+  "langue": "fr",
+  "resume": "Ahold Delhaize est un groupe international du secteur de la grande distribution d’origine belgo-néerlandaise, né en 2016 à la suite de la fusion du néerlandais Ahold et du belge Delhaize. Le siège social se trouve aux Pays-Bas à Zaandam.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Grocery Stores",
+  "siege": "Zaandam, Netherlands",
+  "effectif": 384000,
+  "site": "https://www.aholddelhaize.com",
+  "dirigeant": "Mr. Frans W. H. Muller (President, CEO & Chairman of Management Board)",
+  "resume_en": "Koninklijke Ahold Delhaize N.V. operates retail food stores and e-commerce in the Netherlands, the United States, and internationally. The company's stores offer produce, dairy, meat, deli, bakery, seafood, and frozen products; grocery, beer, and wine; floral, pet food, health and beauty care, kitchen and cookware, gardening tools, general merchandise articles, electronics, newspapers and magazines, and tobacco; gasoline; and pharmacy products. It operates its supermarkets, convenience stores, and online stores under the Albert, Albert Heijin, Alfa Beta Vassilopoulos, bol, Delhaize, ENA, Food Lion, Gall & Gall, Giant Food, The GIANT Company, Hannaford, Maxi, Mega Image, Stop & Shop, Profi, and Super Indo brands. The company was formerly known as Koninklijke Ahold N.V. and changed its name to Koninklijke Ahold Delhaize N.V. in July 2016. The company was founded in 1867 and is headquartered in Zaandam, the Netherlands.",
+  "capitalisation": 30983196672,
+  "chiffre_affaires": 92018999296,
+  "ebitda": 5448999936,
+  "resultat_net": 2280000000,
+  "marge_nette": 0.02478,
+  "marge_operationnelle": 0.04092,
+  "croissance_ca": 0.026,
+  "croissance_bpa": 0.106,
+  "roe": 0.16149001,
+  "cours_ref": 35.49,
+  "objectif": 37.57333,
+  "recommandation": "buy",
+  "nb_analystes": 18,
+  "dette_fp": 1.3737000000000001,
+  "per": 13.755815,
+  "per_prev": 12.244181,
+  "rendement_div": 0.03502825,
+  "beta": 0.312,
+  "devise_comptes": "EUR"
+ }
+}

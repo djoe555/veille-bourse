@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Publicis Groupe",
+  "url": "https://fr.wikipedia.org/wiki/Publicis_Groupe",
+  "description_courte": "groupe de communication français fondé en 1926",
+  "langue": "fr",
+  "resume": "Publicis Groupe est une entreprise multinationale française de communication fondée en 1926 par Marcel Bleustein-Blanchet dont la principale actionnaire est sa fille, Élisabeth Badinter. Dirigé par Arthur Sadoun, c'est l'un des trois principaux groupes de communication au monde par le chiffre d'affaires, présent dans une centaine de pays sur les cinq continents et comptant environ 100 000 salariés.",
+  "activites": [
+   {
+    "titre": "Liste des filiales et participations",
+    "texte": "En 2010, les principales sociétés du groupe sont les suivantes. Pour les réseaux internationaux, Leo Burnett Worldwide, Publicis Worldwide et Saatchi & Saatchi Worldwide. Pour les médias Starcom MediaVestGroup, ZenithOptimedia et Médias & Régies Europe. En ce qui concerne les agences spécialisées et le marketing on compte Digitas, Razorfish, MSLGROUP, Publicis Net, Publicis Modem, Nurun, Yssup Research. Enfin en informatique la société principale est Publicis Technology."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Communication Services",
+  "industrie": "Advertising Agencies",
+  "siege": "Paris, France",
+  "effectif": 115782,
+  "site": "https://www.publicisgroupe.com",
+  "dirigeant": "Mr. Arthur  Sadoun (Chairman & CEO)",
+  "resume_en": "Publicis Groupe S.A., together with its subsidiaries, provides marketing, communications, and digital business transformation services in North America, Europe, the Asia Pacific, Latin America, Africa, and the Middle East, and internationally. The company offers power of one, publicis communications; publicis sapient; publicis media; publicis health; and other services. Publicis Groupe S.A. was founded in 1926 and is headquartered in Paris, France.",
+  "chiffre_affaires": 17649999872,
+  "ebitda": 2926000128,
+  "resultat_net": 1622000000,
+  "marge_nette": 0.0919,
+  "marge_operationnelle": 0.14861,
+  "croissance_ca": 0.03,
+  "croissance_bpa": -0.031,
+  "roe": 0.16179001,
+  "cours_ref": 105.4,
+  "objectif": 116.9375,
+  "recommandation": "buy",
+  "nb_analystes": 16,
+  "dette_fp": 0.51925,
+  "per": 16.417446,
+  "per_prev": 12.212092,
+  "rendement_div": 0.03443526,
+  "beta": 0.628,
+  "devise_comptes": "EUR"
+ }
+}

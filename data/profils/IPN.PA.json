@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Ipsen",
+  "url": "https://fr.wikipedia.org/wiki/Ipsen",
+  "description_courte": "entreprise pharmaceutique française",
+  "langue": "fr",
+  "resume": "Ipsen est un groupe biopharmaceutique français fondé en 1929, spécialisé en oncologie, en neurosciences, dans les maladies rares, ainsi qu'en santé familiale. L'entreprise réalise un chiffre d’affaires de 3,4 milliards d’euros (2024) et commercialise une vingtaine de médicaments dans 88 pays. Il réunit plus de 5 300 salariés dans le monde. IPSEN est l'acronyme de « Institut des produits de synthèse et d'extraction naturelle ». Les activités actuelles du groupe sont davantage diversifiées qu'à l'origine.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Drug Manufacturers - Specialty & Generic",
+  "siege": "Paris, France",
+  "effectif": 5535,
+  "site": "https://www.ipsen.com",
+  "dirigeant": "Mr. David  Loew (MD, CEO & Director)",
+  "resume_en": "Ipsen S.A., a biopharmaceutical company, develops and commercializes medicines in the areas of oncology, rare disease, and neuroscience in North America, Europe, and internationally. It engages in the development of Somatuline for neuroendocrine tumors and acromegaly indications; and Dysport for motor muscular disorders and medical aesthetics indications; and Decapeptyl for advanced metastatic prostate cancer, uterine fibroids, central precocious puberty, endometriosis, female infertility, and early-stage breast cancer in combination with hormone therapy. The company also develops Cabometyx for renal cell carcinoma, second line hepatocellular carcinoma, differentiated thyroid cancer, and neuroendocrine tumors; Onivyde for second-line metastatic pancreatic cancer; and Bylvay for the treatment of progressive familial intrahepatic cholestasis and cholestatic pruritus in patients with both PFIC and Alagille syndrome. In addition, it is involved in the development of Iqirvo for the second line treatment for primary biliary cholangitis; Sohonos for the treatment to reduce new, abnormal bone formation in soft and connective tissues, in people living with ultra-rare bone disease, and fibrodysplasia ossificans progressiva; and IPN60340 in Phase I/II clinical trial for first line acute myeloid leukemia indications.",
+  "capitalisation": 14508179456,
+  "chiffre_affaires": 4291300096,
+  "ebitda": 1493600000,
+  "resultat_net": 512600000,
+  "marge_nette": 0.119449995,
+  "marge_operationnelle": 0.27379,
+  "croissance_ca": 0.187,
+  "croissance_bpa": 0.215,
+  "roe": 0.114429995,
+  "cours_ref": 176.0,
+  "objectif": 167.38461,
+  "recommandation": "hold",
+  "nb_analystes": 13,
+  "dette_fp": 0.20443,
+  "per": 28.947369,
+  "per_prev": 11.940808,
+  "rendement_div": 0.0090548955,
+  "beta": 0.286,
+  "devise_comptes": "EUR"
+ }
+}

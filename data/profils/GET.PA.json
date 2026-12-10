@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Getlink",
+  "url": "https://fr.wikipedia.org/wiki/Getlink",
+  "description_courte": "société privée européenne, concessionnaire jusqu'en 2086 de l'infrastructure du tunnel sous la Manche",
+  "langue": "fr",
+  "resume": "Getlink, précédemment Groupe Eurotunnel, est une entreprise française, concessionnaire jusqu'en 2086 de l'infrastructure du tunnel sous la Manche. Getlink englobe Eurotunnel (leader des échanges transmanches avec ses marques LeShuttle et LeShuttle Freight), Europorte (opérateur privé de fret ferroviaire en France), ElecLink (interconnexion électrique entre la Grande-Bretagne et la France) et le CIFFCO (centre de formation voué aux métiers du ferroviaire). Cotée à la Bourse de Paris (Euronext Paris), Getlink a connu des difficultés financières surmontées par une restructuration financière puis un essor important.",
+  "activites": [
+   {
+    "titre": "1995 : l’exploitation courante de l’activité historique",
+    "texte": "Depuis la fin de l’année 1994, le groupe Eurotunnel poursuit l’exploitation courante de l’activité ferroviaire du tunnel à un rythme régulier. Le service s’enrichit progressivement, entre autres avec l’ouverture commerciale du service pour les autocars puis les camping-cars et les caravanes en 1995 et avec l’ouverture du service de transport des animaux domestiques, le « Pet Travel Scheme », en 2000. Seul un incendie, provoqué par un camion embarqué sur une navette, perturbe cette régularité en 1996."
+   },
+   {
+    "titre": "Activités",
+    "texte": "Getlink réalise son chiffre d'affaires via cinq activités : Gestionnaire d'infrastructure ferroviaire (Navette d'Eurotunnel) ; Fret ferroviaire (Europorte) ; Interconnexion électrique entre la Grande-Bretagne et la France (ElecLink) ; Formation ferroviaire (CIFFCO) ; Transport de voyageurs (Régionéo)."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Railroads",
+  "siege": "Paris, France",
+  "effectif": 3626,
+  "site": "https://www.getlinkgroup.com",
+  "dirigeant": "Mr. Yann  Leriche (CEO & Vice-Chairman of the Board)",
+  "resume_en": "Getlink SE, together with its subsidiaries, engages in the design, finance, construction, and operation of fixed link infrastructure and transport system in France and the United Kingdom. It operates through Eurotunnel, Europorte, and ElecLink segments. The Eurotunnel segment operates tunnels of a length of approximately 50 kilometres each under the English Channel, as well as terminals at Folkestone in the United Kingdom and the Coquelles in France. It also provides passenger shuttle services for the transport of trucks, cars, motor homes, caravans, coaches, motorcycles, trailers, commercial vans, and other vehicles. In addition, this segment manages passenger trains and rail freight, as well as fixed equipment and related installations. Its Europorte segment offers a range of integrated rail freight services, including national and international haulage, local services for secondary lines, individual junction management, infrastructure maintenance, and wagon loading and unloading services. The ElecLink segment engages in the construction and operation of a 1-gigawatt electricity interconnector between France and the Great Britain. The company also engages in consultancy and custom services; professional training services for the rail sector; and third-party retail, telecommunication cables, and property businesses, as well as the sale of travel insurance products. The company was formerly known as Groupe Eurotunnel S.E. and changed its name to Getlink SE in April 2018.",
+  "capitalisation": 11165619200,
+  "chiffre_affaires": 1730000000,
+  "ebitda": 877000000,
+  "resultat_net": 325000000,
+  "marge_nette": 0.18786,
+  "marge_operationnelle": 0.38612998,
+  "croissance_ca": 0.108,
+  "croissance_bpa": 0.044,
+  "roe": 0.13260001,
+  "cours_ref": 20.58,
+  "objectif": 20.20938,
+  "recommandation": "buy",
+  "nb_analystes": 16,
+  "dette_fp": 2.17021,
+  "per": 34.3,
+  "per_prev": 32.141685,
+  "rendement_div": 0.03831418,
+  "beta": 0.516,
+  "devise_comptes": "EUR"
+ }
+}

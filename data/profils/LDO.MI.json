@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Leonardo (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Leonardo_(entreprise)",
+  "description_courte": "entreprise italienne d'aéronautique et de transport",
+  "langue": "fr",
+  "resume": "Leonardo S.p.A., anciennement Finmeccanica S.p.A., est le deuxième groupe industriel italien, l'un des premiers constructeurs au monde d'hélicoptères civils et l'un des principaux groupes internationaux du secteur aéronautique et spatial. Il est spécialisé dans l’armement, dans les hélicoptères, dans l'aéronautique, dans l'industrie spatiale ainsi que dans l'énergie. La société est installée dans plus de cent pays et notamment en Grande-Bretagne et aux États-Unis, où le groupe a racheté de nombreuses entreprises de défense. Il employait plus de 60 000 salariés fin 2024 et a réalisé cette année-là un chiffre d'affaires de plus de 17 milliards d'euros. La société a changé son nom en Leonardo S.p.A. le 1er janvier 2017. Le changement de nom (en référence au scientifique italien Léonard de Vinci ), fait partie d'un programme de restructuration porté par l'administrateur délégué Mauro Moretti, depuis le début de son mandat en 2014. Leonardo se classe en 2026 au 9e rang mondial pour la production d'armement. Le 30 juillet 2025, Leonardo annonce racheter la partie militaire du groupe italien Iveco.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Aerospace & Defense",
+  "siege": "Rome, Italy",
+  "effectif": 67313,
+  "site": "https://www.leonardo.com",
+  "dirigeant": "Mr. Lorenzo  Mariani (GM & CEO)",
+  "resume_en": "Leonardo S.p.a., an industrial and technological company, engages in the helicopters, defense electronics and security, cyber security and solutions, aircraft, aerostructures, and space sectors in Italy, the United Kingdom, rest of Europe, the United States of America, and internationally. It offers a range of helicopters for battlefield/personnel recovery, combat, maritime, training, VIP/executive transport, medical and rescue, energy, security, and utility services, as well as provides support and training services. The company also provides trainers, fighters, multi-mission transport, and multi-mission surveillance aircraft; command and controls, radars and sensors, optronics, communication systems, electronic warfare, avionics, defense system, and air traffic management; defense systems comprising turrets and canons, munitions, and torpedoes; and cyber security and resilience, critical communications, digitalization, and global monitoring solutions. In addition, it offers geoinformation, satellite communications, ground systems, navigation, and satellite operations; interplanetary probes and orbiting modules; and robotics and drilling, electro-optics, laser transmitters, atomic clocks, photovoltaic panels, power distributors and amplifiers, attitude sensors, and orbital micro propulsion.",
+  "capitalisation": 33062025216,
+  "chiffre_affaires": 21405999104,
+  "ebitda": 2729999872,
+  "resultat_net": 1256999936,
+  "marge_nette": 0.058720004,
+  "marge_operationnelle": 0.101560004,
+  "croissance_ca": 0.181,
+  "croissance_bpa": 0.809,
+  "roe": 0.13012,
+  "cours_ref": 57.32,
+  "objectif": 66.75263,
+  "recommandation": "buy",
+  "nb_analystes": 19,
+  "dette_fp": 0.3985,
+  "per": 26.054544,
+  "per_prev": 19.765585,
+  "rendement_div": 0.01119403,
+  "beta": 0.385,
+  "devise_comptes": "EUR"
+ }
+}

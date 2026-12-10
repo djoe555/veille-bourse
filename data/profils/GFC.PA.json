@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Gecina",
+  "url": "https://fr.wikipedia.org/wiki/Gecina",
+  "description_courte": "Société foncière",
+  "langue": "fr",
+  "resume": "Gecina est une société foncière qui détient, gère et développe un patrimoine immobilier situé en grande majorité à Paris et en petite couronne. C'est une société d'investissement immobilier cotée (SIIC) qui est cotée sur Euronext Paris.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Office",
+  "siege": "Paris, France",
+  "effectif": 437,
+  "site": "https://www.gecina.fr",
+  "dirigeant": "Mr. Benat  Ortega (Director General, CEO & Director)",
+  "resume_en": "Gecina is a leading operator that fully integrates all real estate expertise, owning, managing, and developing a unique prime portfolio valued at 17.4billion euros as at June 30, 2026. Strategically located in the most central areas of Paris and the Paris Region, Gecina's portfolio includes 1.2 million sq.m of office space and nearly 5,000 residential units. By combining long-term value creation with operational excellence, Gecina offers high-quality, sustainable living and working environments tailored to the evolving needs of urban users. As a committed operator, Gecina enhances its assets with high-value services and dynamic property and asset management, fostering vibrant communities. Gecina places user experience at the heart of its strategy. In line with its social responsibility commitments, the Fondation Gecina supports initiatives across four core pillars: disability inclusion, environmental protection, cultural heritage, and housing access. Gecina was incorporated in 10th February 1959 in France.",
+  "capitalisation": 4592185344,
+  "chiffre_affaires": 883710976,
+  "ebitda": 623523008,
+  "resultat_net": 162220992,
+  "marge_nette": 0.18357,
+  "marge_operationnelle": 0.6928,
+  "croissance_ca": 0.041,
+  "croissance_bpa": -0.99,
+  "roe": 0.01596,
+  "cours_ref": 62.05,
+  "objectif": 81.3875,
+  "recommandation": "buy",
+  "nb_analystes": 16,
+  "dette_fp": 0.69734,
+  "per": 28.59447,
+  "per_prev": 9.413724,
+  "rendement_div": 0.088638194,
+  "beta": 1.049,
+  "devise_comptes": "EUR"
+ }
+}

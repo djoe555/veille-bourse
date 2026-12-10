@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Spie",
+  "url": "https://fr.wikipedia.org/wiki/Spie",
+  "description_courte": "société française",
+  "langue": "fr",
+  "resume": "SPIE (Société parisienne pour l'industrie électrique) est une entreprise française spécialisée dans les domaines du génie électrique, mécanique et climatique, de l’énergie et des réseaux de communication. Son métier est la réalisation, l’assistance à l’exploitation et la maintenance d'équipements industriels.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Engineering & Construction",
+  "siege": "Cergy-Pontoise, France",
+  "effectif": 54673,
+  "site": "https://www.spie.com",
+  "dirigeant": "Mr. Markus  Holzke (CEO & Director)",
+  "resume_en": "SPIE SA provides multi-technical services in the areas of energy and communications in France, Germany, the Netherlands, and internationally. It operates through five segments: France, Germany, North-Western Europe, Central Europe, and Global Services Energy. The company provides design, ICT consultancy and engineering, installation, maintenance and maintenance durability, technical facility management, and managed services. It also offers E-Mobility, smart packing, barriers, smart FM 360, energy efficiency, modernization, maintid, fabloop, IoT and data management, control room, ergonomie, and cybersecurity products. SPIE SA was founded in 1900 and is headquartered in Cergy-Pontoise, France.",
+  "capitalisation": 8241755136,
+  "chiffre_affaires": 10666399744,
+  "ebitda": 849800000,
+  "resultat_net": 301700000,
+  "marge_nette": 0.02829,
+  "marge_operationnelle": 0.067140006,
+  "croissance_ca": 0.035,
+  "roe": 0.15096,
+  "cours_ref": 47.68,
+  "objectif": 57.30769,
+  "recommandation": "strong_buy",
+  "nb_analystes": 13,
+  "dette_fp": 1.7121600000000001,
+  "per": 26.786518,
+  "per_prev": 13.800889,
+  "rendement_div": 0.022802653,
+  "beta": 0.758,
+  "devise_comptes": "EUR"
+ }
+}

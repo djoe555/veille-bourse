@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Saipem 7000",
+  "url": "https://fr.wikipedia.org/wiki/Saipem_7000",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Le PCV Saipem 7000 (Pipelay Crane Vessel) est le troisième plus grand navire-grue semi-submersible au monde, après le SSCV Sleipnir et le SSCV Thialf de la société néerlandaise Heerema Marine Contractors. Il appartient au plus grand fournisseur de services offshore italien Saipem, ancienne filiale de la société énergétique Eni. Ce navire poseur de canalisations autopropulsé à positionnement dynamique qui a été construit entre 1985 et 1987 par le chantier naval italien Fincantieri de Monfalcone, navigue sous le pavillon de complaisance des Bahamas, enregistré au port de Nassau.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas Equipment & Services",
+  "siege": "Milan, Italy",
+  "effectif": 30000,
+  "site": "https://www.saipem.com",
+  "dirigeant": "Mr. Alessandro  Puliti (CEO, GM, COO & Director)",
+  "resume_en": "Saipem SpA provides energy and infrastructure solutions worldwide. It operates through Asset Based Services, Offshore Drilling, and Energy Carriers segments. The company offers development of subsea fields and pipelaying; installation and lifting of offshore structures; engages in engineering, implementation, installation, maintenance, modification, and decommissioning activities, as well as offshore engineering and construction, and wind activities. It is also involved in onshore engineering and construction, sustainable infrastructures, and robotics and industrialized solutions; and design and construction of infrastructure projects, such as railway lines in high speed/high capacity lines. In addition, the company provides procurement, project management, and construction services to oil and gas, civil and marine infrastructure, and environmental markets. The company was founded in 1957 and is headquartered in Milan, Italy.",
+  "chiffre_affaires": 15978999808,
+  "ebitda": 1018000000,
+  "resultat_net": 300000000,
+  "marge_nette": 0.01877,
+  "marge_operationnelle": 0.04243,
+  "croissance_ca": 0.091,
+  "roe": 0.118599996,
+  "cours_ref": 5.14,
+  "objectif": 5.33333,
+  "recommandation": "buy",
+  "nb_analystes": 18,
+  "dette_fp": 0.42651000000000006,
+  "per": 39.538464,
+  "per_prev": 16.313835,
+  "rendement_div": 0.0,
+  "beta": 1.57,
+  "devise_comptes": "EUR"
+ }
+}

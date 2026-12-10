@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Mercialys",
+  "url": "https://fr.wikipedia.org/wiki/Mercialys",
+  "description_courte": "société d'investissement immobilier cotée",
+  "langue": "fr",
+  "resume": "Mercialys est spécialisée dans la détention, la gestion et la transformation d’espaces commerciaux, pour son compte comme pour le compte de tiers.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Le 31 décembre 2023, la Société déclare disposer d’un patrimoine immobilier de 2,9 Mds€ droits inclus. Elle indique que son portefeuille de 2 038 baux représente une base locative annualisée de 175,5 M€. Mercialys est cotée en bourse depuis le 12 octobre 2005 sous le symbole MERY et bénéficie du régime des sociétés d’investissement immobilier cotées (« SIIC »). Membre du SBF 120 et du compartiment B d’Euronext Paris, elle déclare que le nombre de ses actions en circulation au 31 décembre 2023 s’établit à 93 886 501."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Retail",
+  "siege": "Paris, France",
+  "effectif": 179,
+  "site": "https://www.mercialys.com",
+  "dirigeant": "Mr. Vincent  Ravat (CEO & Director)",
+  "resume_en": "Mercialys SA is one of France's leading real estate companies. It specializes in the holding, management and transformation of retail spaces, anticipating consumer trends, on its own behalf and for third parties. At June 30, 2026, the Company had a real estate portfolio valued at Euro 3.1 billion including transfer taxes. Mercialys SA was established in August, 19, 1999 and was incorporated in France.",
+  "capitalisation": 946036224,
+  "chiffre_affaires": 184048992,
+  "ebitda": 120377000,
+  "resultat_net": 20917000,
+  "marge_nette": 0.113649994,
+  "marge_operationnelle": 0.45731997,
+  "croissance_ca": 0.039,
+  "croissance_bpa": -0.28,
+  "roe": 0.02169,
+  "cours_ref": 10.18,
+  "objectif": 12.14,
+  "recommandation": "none",
+  "nb_analystes": 5,
+  "dette_fp": 0.84887,
+  "per": 17.85965,
+  "per_prev": 7.8076463,
+  "rendement_div": 0.09727627,
+  "beta": 0.801,
+  "devise_comptes": "EUR"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Maurel & Prom",
+  "url": "https://fr.wikipedia.org/wiki/Maurel_%26_Prom",
+  "description_courte": "Un opérateur spécialisé dans l'exploration et la production d'hydrocarbures coté sur Euronext",
+  "langue": "fr",
+  "resume": "Maurel & Prom, anciennement Maurel et Prom, est une société pétrolière spécialisée dans l'extraction de pétrole et de gaz naturel, principalement au Gabon et en Tanzanie qui a débuté au 18 ième siècle dans le commerce des esclaves, notamment au Sénégal. Elle est cotée à la bourse de Paris. Historiquement, maison de commerce française d'origine bordelaise, au XIXe siècle l'une des plus prospères d'Afrique de l'Ouest, elle est depuis août 2016 la filiale du groupe pétrolier public indonésien Pertamina.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Après s'être désengagé du secteur maritime dans les années 1970, entre autres aux côtés de Denis frères, le groupe se développe dans les années 1980 dans l'agro-alimentaire (aviculture, pisciculture). Il est racheté à 76 % en 1995, par Électricité & Eaux de Madagascar (EEM), alors conduit par Jean-François Hénin. Le groupe s'oriente peu à peu vers le secteur pétrolier à la suite de plusieurs réorganisations. Maurel & Prom est devenu un opérateur pétrolier spécialisé dans l’exploration et la production d’hydrocarbures, coté sur Euronext (Paris). Plateforme de développement international du groupe pétrolier indonésien Pertamina depuis 2017, Maurel & Prom détient un portefeuille d’actifs à fort potentiel centré sur l’Afrique et l’Amérique Latine."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas E&P",
+  "siege": "Paris, France",
+  "effectif": 808,
+  "site": "https://www.maureletprom.fr",
+  "dirigeant": "Mr. Olivier Cleret de Langavant (Chief Executive Officer)",
+  "resume_en": "Etablissements Maurel & Prom S.A. engages in exploration and production of oil and gas, and hydrocarbons in Gabon, Tanzania, Angola, and Venezuela. The company operates through three segments: Oil production, Exploration, Gas Production, and Drilling. Etablissements Maurel & Prom S.A. was founded in 1831 and is headquartered in Paris, France. Etablissements Maurel & Prom S.A. operates as a subsidiary of PT Pertamina Internasional Eksplorasi dan Produksi.",
+  "capitalisation": 1295823104,
+  "chiffre_affaires": 655022976,
+  "ebitda": 318223008,
+  "resultat_net": 489763008,
+  "marge_nette": 0.7477,
+  "marge_operationnelle": 0.30271998,
+  "croissance_ca": 0.269,
+  "croissance_bpa": 0.75,
+  "roe": 0.35307997,
+  "cours_ref": 6.49,
+  "objectif": 9.961877,
+  "recommandation": "buy",
+  "nb_analystes": 4,
+  "dette_fp": 0.10618999999999999,
+  "per": 3.0758295,
+  "per_prev": 5.8614,
+  "rendement_div": 0.06819572,
+  "beta": 0.102,
+  "devise_comptes": "USD"
+ }
+}

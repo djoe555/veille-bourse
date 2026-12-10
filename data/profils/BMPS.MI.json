@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Monte dei Paschi di Siena",
+  "url": "https://fr.wikipedia.org/wiki/Monte_dei_Paschi_di_Siena",
+  "description_courte": "banque italienne",
+  "langue": "fr",
+  "resume": "Banca Monte dei Paschi di Siena S.p.A. ou MPS (Borsa Italiana : BMPS) est une banque italienne, la plus ancienne au monde encore en activité. Elle a été fondée comme mont de piété en 1472, à Sienne en Toscane (Italie), et a fonctionné sans interruption depuis cette date.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "Siena, Italy",
+  "effectif": 21769,
+  "site": "https://www.gruppomps.it",
+  "dirigeant": "Mr. Luigi  Lovaglio (CEO, GM & Director)",
+  "resume_en": "Banca Monte dei Paschi di Siena S.p.A., together with its subsidiaries, provides various banking products and services in Italy and internationally. It operates through four segments: Retail Banking, Wealth Management, Corporate Banking, and Large Corporate and Investment Banking. The company offers savings and deposit accounts, cards, advanced payment systems, insurance products, pensions, mortgages, and loans, as well as financial advisory, electronic payment, self-service customer operations, and consultancy services. It also provides asset management, financial planning, consultancy on non-financial services, and fiduciary and trust services; and credit intermediation, collaboration with trade associations, factoring offers, and third-party custody and storage services for dairy products. In addition, the company offers corporate and structured finance, medium and long-term credit, and specialized support, as well as leasing and bancassurance. It serves private customers, corporate and large group clients, and small and medium enterprises. The company was founded in 1472 and is headquartered in Siena, Italy.",
+  "capitalisation": 32845301760,
+  "chiffre_affaires": 4179118080,
+  "resultat_net": 3006231040,
+  "marge_nette": 0.71929,
+  "marge_operationnelle": 0.45573002,
+  "croissance_ca": 0.101,
+  "croissance_bpa": -0.496,
+  "roe": 0.07397,
+  "cours_ref": 10.81,
+  "objectif": 11.9,
+  "recommandation": "buy",
+  "nb_analystes": 6,
+  "per": 10.919192,
+  "per_prev": 11.911452,
+  "rendement_div": 0.07803992,
+  "beta": 0.843,
+  "devise_comptes": "EUR"
+ }
+}

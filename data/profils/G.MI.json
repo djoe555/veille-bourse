@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Generali",
+  "url": "https://fr.wikipedia.org/wiki/Generali",
+  "description_courte": "compagnie d'assurance italienne",
+  "langue": "fr",
+  "resume": "Assicurazioni Generali est une compagnie d'assurance italienne, fondée à Trieste en 1831. En 2022, c'est la plus grande compagnie d'assurance d'Italie et elle se classe parmi les plus grandes compagnies d'assurance du monde en termes de primes nettes et d'actifs. Les principaux concurrents de Generali au niveau international sont Axa, Allianz et Zurich Insurance Group. La société est cotée à la bourse de Milan et fait partie de l'indice FTSE MIB de Milan.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Generali s'enorgueillit d'une présence mondiale, opérant dans 50 pays à travers un réseau de plus de 400 sociétés. La structure organisationnelle actuelle de l'entreprise comprend cinq unités opérationnelles distinctes: Italie Allemagne, Autriche et Suisse France et activités mondiales International Gestion d'actifs et de patrimoine Le modèle d'entreprise de la société s'articule autour de trois piliers fondamentaux: assurance vie assurance dommages gestion des actifs Banca Generali est une filiale d'Assicurazioni Generali, qui en détient 50,17 %."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance - Diversified",
+  "siege": "Trieste, Italy",
+  "effectif": 88255,
+  "site": "https://www.generali.com",
+  "dirigeant": "Mr. Philippe Roger Donnet (MD, Group CEO & Director)",
+  "resume_en": "Assicurazioni Generali S.p.A. provides various insurance solutions under the Generali brand in the Americas, Italy, rest of Europe, Africa, the Middle East, Asia, and the Oceania. The company operates through Life, Property & Casualty, and Asset & Wealth Management segments. It offers savings, individual and family protection, and unit linked products, as well as motor third-party liability, home, property and casualty, accident, health, and commercial and industrial risks insurance products; and insurance plans for multinational companies. It also provides equity and fixed-income funds, and alternative products. The company was formerly known as Assicurazioni Generali Austro-Italiche and changed its name to Assicurazioni Generali S.p.A. in 1848. Assicurazioni Generali S.p.A. was founded in 1831 and is headquartered in Trieste, Italy.",
+  "capitalisation": 66885505024,
+  "chiffre_affaires": 59320000512,
+  "ebitda": 8077000192,
+  "resultat_net": 4526000128,
+  "marge_nette": 0.07684,
+  "marge_operationnelle": 0.12856,
+  "croissance_ca": 0.054,
+  "croissance_bpa": 0.171,
+  "roe": 0.1514,
+  "cours_ref": 44.58,
+  "objectif": 44.4625,
+  "recommandation": "hold",
+  "nb_analystes": 16,
+  "dette_fp": 1.1893,
+  "per": 15.111865,
+  "per_prev": 12.923762,
+  "rendement_div": 0.035870515,
+  "beta": 0.657,
+  "devise_comptes": "EUR"
+ }
+}

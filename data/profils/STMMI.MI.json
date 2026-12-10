@@ -1,0 +1,50 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "STMicroelectronics",
+  "url": "https://fr.wikipedia.org/wiki/STMicroelectronics",
+  "description_courte": "fabricant franco-italien de semi-conducteurs",
+  "langue": "fr",
+  "resume": "STMicroelectronics (souvent appelé simplement ST) est une multinationale italo-française de droit néerlandais qui conçoit, fabrique et commercialise des puces électroniques. Elle est l'un des tout premiers acteurs mondiaux du secteur économique de la production de semi-conducteurs. En septembre 2017, le groupe réintègre le CAC 40 après être sorti de l'indice quatre ans auparavant. Les deux premiers actionnaires de STMicroelectronics sont l’État Italien et Bpifrance (27,25 %), suivis du fonds de pension américain Capital Group Companies (4,25 %). Le groupe est coté en bourse en Europe et à New York. Son siège social est situé à Amsterdam aux Pays-Bas et son siège opérationnel est situé à Plan-les-Ouates, près de Genève, en Suisse.",
+  "activites": [
+   {
+    "titre": "Organisation de la société",
+    "texte": "La société est structurée autour de quatre pôles : Les groupes Produits Les forces de ventes, organisées en quatre régions : EMEA (Europe, Moyen-Orient, Afrique), Amérique, Chine et Asie du Sud, Japon et Corée. La société dispose ainsi de 80 bureaux de vente dans 35 pays. Les unités de fabrication des puces ou fab et les unités d'assemblage ou back-end (pour la mise en boîtier des puces) La Recherche & Développement centrale (R&D)."
+   },
+   {
+    "titre": "R&D et groupes Produits",
+    "texte": "Il existe trois groupes Produits, chaque groupe étant lui-même composé de plusieurs divisions. Ces 3 groupes sont : Produits automobiles et discrets (ADG) ; Produits analogiques, MEMS et capteurs (AMS)(a) ; Microcontrôleurs et circuits intégrés numériques (MDG). La R&D centrale s'occupe de la mise au point des nouveaux procédés de fabrication des semi-conducteurs et des méthodes de conception innovantes (design micro-électronique). Chaque division possède aussi sa propre R&D pour la conception, l'industrialisation de ses produits et la mise au point des applications, en s'appuyant sur la recherche plus en amont de la R&D centrale. Le groupe possède ainsi 16 unités de R&D avancée et 39 centres de conception et d’application."
+   },
+   {
+    "titre": "Implantations et histoire des sites",
+    "texte": "Par ordre d'importance, voici les principaux sites où ST est implanté et leur histoire :"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Semiconductors",
+  "siege": "Plan-les-Ouates, Switzerland",
+  "effectif": 49000,
+  "site": "https://www.st.com/content/st_com/en.html",
+  "dirigeant": "Mr. Jean-Marc  Chery (Chairman of the Managing Board, President & CEO)",
+  "resume_en": "STMicroelectronics N.V., together with its subsidiaries, designs, develops, manufactures, and sells semiconductor products in Europe, the Middle East, Africa, the Americas, and the Asia Pacific. The company operates through Analog products, MEMS and Sensors Group (AM&S); Power and Discrete products (P&D); Embedded Processing (EMP); and RF Products (D&RF) segments. It offers industrial application-specific integrated circuits (ASICs) and application-specific standard products (ASSPs); power management solutions; custom analog ICs, wireless charging solutions; galvanic isolated gate and LED drivers; converters, transistors, intelligent power switches, clocks and timers, comparators, and current-sense amplifiers; micro-electro-mechanical systems (MEMS) sensors, including accelerometers, gyroscopes, magnetic sensors, pressure, temperature, presence detection, biosensors, machine learning, and edge AI processing smart sensors, as well as thermal and piezoelectric actuators; and optical sensing solutions. The company also provides silicon MOSFETs, SiC MOSFETs, IGBTs, thyristors, rectifiers, and power modules and bipolar transistors; microcontrollers, and automotive microcontrollers and secured; radio frequency (RF) communications and ASICs; car infotainment products; ultra-wide band and radar systems; and Connected Security Products; and automotive driver assistance systems.",
+  "capitalisation": 33445787648,
+  "chiffre_affaires": 13669000192,
+  "ebitda": 3012999936,
+  "resultat_net": 520000000,
+  "marge_nette": 0.038039997,
+  "marge_operationnelle": 0.07916,
+  "croissance_ca": 0.179,
+  "croissance_bpa": 0.21,
+  "roe": 0.02952,
+  "cours_ref": 37.49,
+  "recommandation": "none",
+  "dette_fp": 0.18742999999999999,
+  "per": 74.98,
+  "per_prev": 26.401411,
+  "rendement_div": 0.009509972,
+  "beta": 1.554,
+  "devise_comptes": "USD"
+ }
+}

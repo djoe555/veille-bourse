@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Verallia",
+  "url": "https://fr.wikipedia.org/wiki/Verallia",
+  "description_courte": "entreprise française",
+  "langue": "fr",
+  "resume": "Verallia est une entreprise française spécialisée dans l'emballage pour les boissons et les produits alimentaires. À l'origine filiale du groupe français Saint-Gobain, Verallia est cotée sur le compartiment A du marché réglementé d'Euronext Paris. Possédant des usines en Europe et en Amérique latine, Verallia est cité comme le troisième producteur mondial d'emballage en verre alimentaire. En 2015, Saint-Gobain cède l'entreprise au fonds Apollo Global Management et à la Banque publique d'investissement.",
+  "activites": [
+   {
+    "titre": "L'activité verre creux chez Saint-Gobain (1918-2007)",
+    "texte": "Dès 1918, le groupe Saint-Gobain, déjà bien implanté dans la production de verre pour le bâtiment, rachète différentes verreries françaises (les établissements Claude Boucher à Cognac, les Verreries du Saumurois à Angers, les Verreries à Bouteilles du Nord). Profitant du développement de l'industrialisation de la production de verre creux (notamment grâce aux recherches de l'ingénieur français Claude Boucher) des années 1920-1930, Saint-Gobain devient un des principaux acteurs du verre creux en France. Son principal concurrent est, à cette époque, le groupe verrier Boussois-Souchon-Neuvesel (BSN). Après une période difficile pour Saint-Gobain, avec notamment la tentative d'OPA du concurrent BSN en 1968, la fusion du groupe avec la société lorraine sidérurgique Pont-à-Mousson lui permet de se relancer."
+   },
+   {
+    "titre": "Activités",
+    "texte": "Verallia est cité comme le troisième producteur mondial d'emballage en verre alimentaire. Le groupe dispose de 6 usines de décor intégrées (1 au Brésil, 2 en France, 1 en Pologne, 1 aux Îles Canaries et 1 au Royaume-Uni) pour proposer une gamme de techniques de décoration et de personnalisation à ses clients. Il opère aussi 35 sites de production verrière (4 en Allemagne, 1 en Argentine, 3 en Brésil, 1 en Chili, 5 en Espagne, 7 en France, 1 en Îles Canaries, 7 en Italie, 1 en Portugal, 2 en Royaume-Uni, 2 en Russie, 1 en Ukraine) dans lesquels il transforme le verre collecté en calcin, matière première utilisée dans les fours verriers."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Packaging & Containers",
+  "siege": "Courbevoie, France",
+  "effectif": 11000,
+  "site": "https://www.verallia.com",
+  "dirigeant": "Mr. Patrice  Lucas (CEO & Director)",
+  "resume_en": "Verallia Société Anonyme manufactures and sells glass packaging products for beverages and food products worldwide. It provides bottles for still and semi-sparkling wines, spirits, beers, soft drinks, and oils. The company also offers jars for baby food, dairy products, jams, honey, spreads, condiments, sauces, preserves, etc. Verallia Société Anonyme was founded in 1827 and is based in Courbevoie, France.",
+  "capitalisation": 2364638720,
+  "chiffre_affaires": 3307699968,
+  "ebitda": 685299968,
+  "resultat_net": 48400000,
+  "marge_nette": 0.014630001,
+  "marge_operationnelle": 0.11383,
+  "croissance_ca": -0.014,
+  "croissance_bpa": -0.631,
+  "roe": 0.053590003,
+  "cours_ref": 18.96,
+  "objectif": 20.84667,
+  "recommandation": "hold",
+  "nb_analystes": 9,
+  "dette_fp": 2.0958099999999997,
+  "per": 46.2439,
+  "per_prev": 11.67114,
+  "rendement_div": 0.052576233,
+  "beta": 0.692,
+  "devise_comptes": "EUR"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Mersen",
+  "url": "https://fr.wikipedia.org/wiki/Mersen",
+  "description_courte": "fabricant de matériaux",
+  "langue": "fr",
+  "resume": "Mersen, anciennement Carbone Lorraine, est un fabricant de matériaux avancés (spécialités graphite, équipements anticorrosion...) et de spécialités électriques (protection et contrôle électrique…). Il est coté à la Bourse de Paris depuis 1937.",
+  "activites": [
+   {
+    "titre": "Activités et marchés",
+    "texte": "Mersen vend ses produits et solutions sur de nombreux marchés comme les énergies renouvelables (solaire, éolien), les semi-conducteurs, les véhicules électriques, ou le transport ferroviaire. À cette fin, le groupe est structuré en deux pôles. Le premier pôle travaille sur les matériaux avancés, développe des équipements et technologies pour la résistance à très haute température, la protection contre la corrosion et la transmission de courant. L’autre pôle se focalise sur le marché de l’énergie électrique via la conversion de puissance et la protection des équipements et des personnes."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Electrical Equipment & Parts",
+  "siege": "Courbevoie, France",
+  "effectif": 7575,
+  "site": "https://www.mersen.com",
+  "dirigeant": "Mr. Salvador  Lamas (CEO & Group COO)",
+  "resume_en": "Mersen S.A. manufactures and sells electrical power products and advanced materials in France, North America, rest of Europe, the Asia-Pacific, and internationally. It operates through two segments, Electrical Power and Advanced Materials. The company offers fuses, fuse holders and systems, surge protection, accessories, power distribution blocks, IEC fuse switch disconnectors, low-voltage and high power switches, capacitors, cooling, power transfer for rail, isostatic and extruded graphite, bus bar, engineered panels, graphite bursting discs, and heat exchangers, as well as PTFE bellows, pipes, and fittings products and solutions. It also provides carbon brushes, brush-holders, carbon insulation, SSiC, process technologies, carbon/carbon composite, slip rings, DC protection for EV and batteries, corrosion resistant materials, brush gear assembly housing, signal and power transfer systems, dust collectors, industrial current collectors, and power stacks, as well as columns, reactors, and pressure vessels products and solutions. In addition, the company offers simulation tools, on-site maintenance, power stack design optimization, motor maintenance, wind services, electrical test lab, and knowledge center, as well as training for process industries and energy production solutions.",
+  "capitalisation": 939569792,
+  "chiffre_affaires": 1187500032,
+  "ebitda": 169700000,
+  "resultat_net": 15600000,
+  "marge_nette": 0.01314,
+  "marge_operationnelle": 0.089940004,
+  "croissance_ca": 0.002,
+  "croissance_bpa": 0.042,
+  "roe": 0.01766,
+  "cours_ref": 38.7,
+  "objectif": 51.0,
+  "recommandation": "strong_buy",
+  "nb_analystes": 5,
+  "dette_fp": 0.62816,
+  "per": 62.419357,
+  "per_prev": 11.095216,
+  "rendement_div": 0.022970904,
+  "beta": 1.624,
+  "devise_comptes": "EUR"
+ }
+}

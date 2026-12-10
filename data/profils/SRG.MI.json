@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Snam",
+  "url": "https://fr.wikipedia.org/wiki/Snam",
+  "description_courte": "entreprise énergétique italienne",
+  "langue": "fr",
+  "resume": "La Snam (Snam est l'acronyme de Società nazionale Metanodotti, Borsa Italiana : SRG) est la principale entreprise italienne de transport de gaz naturel, et l'unique opérateur de liquéfaction de gaz naturel liquide en Italie. Son siège social se trouve à San Donato Milanese, dans la province de Milan en Lombardie.",
+  "activites": [
+   {
+    "titre": "Filiales",
+    "texte": "En France, SNAM exploite le principal réseau de gazoducs et sites de stockage de gaz naturel dans le sud-ouest de la France, via sa filiale Teréga, ex TIGF."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Regulated Gas",
+  "siege": "Milan, Italy",
+  "effectif": 4094,
+  "site": "https://www.snam.it",
+  "dirigeant": "Mr. Agostino  Scornajenchi (CEO, GM & Director)",
+  "resume_en": "Snam S.p.A., together with its subsidiaries, engages in the operation of natural gas transport and storage infrastructure. It operates through Natural gas transportation; Natural gas storage; LNG regasification; and Market solutions segments. The company offers natural gas transportation and dispatching services; and owns and manages liquified natural gas (LNG) regasification plants. It also provides natural gas storage services through an integrated group of infrastructure comprising deposits, wells, gas treatment and compression plants, and the operational dispatching systems; and operates storage concessions located in Lombardy, Emilia-Romagna, and Abruzzo. In addition, the company offers energy efficiency solutions for companies, condominiums, tertiary, and public administration sectors; and invests, constructs, develops, and operates biogas and biomethane plants. Further, the company provides technical consulting services; and sells automotive compressed natural gas (CNG) compressors. It operates a natural gas transportation network of approximately 38,000 kilometers in Italy, Austria, the United Arab Emirates, France, Greece, and the United Kingdom. The company was formerly known as Snam Rete Gas S.p.A. and changed its name to Snam S.p.A. in January 2012. Snam S.p.A. was founded in 1941 and is headquartered in Milan, Italy.",
+  "capitalisation": 20521111552,
+  "chiffre_affaires": 4128999936,
+  "ebitda": 3124000000,
+  "resultat_net": 1160999936,
+  "marge_nette": 0.29062998,
+  "marge_operationnelle": 0.47711,
+  "croissance_ca": 0.082,
+  "roe": 0.1247,
+  "cours_ref": 6.114,
+  "objectif": 6.46421,
+  "recommandation": "hold",
+  "nb_analystes": 19,
+  "dette_fp": 2.15557,
+  "per": 17.982353,
+  "per_prev": 14.516358,
+  "rendement_div": 0.050360892,
+  "beta": 0.629,
+  "devise_comptes": "EUR"
+ }
+}

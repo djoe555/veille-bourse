@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "BPER Banca",
+  "url": "https://fr.wikipedia.org/wiki/BPER_Banca",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "BPER Banca, anciennement Banca Popolare dell'Emilia Romagna, est une banque italienne dont le siège est implanté à Modène.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "Modena, Italy",
+  "effectif": 21924,
+  "site": "https://www.bper.it",
+  "dirigeant": "Dr. Gianni Franco Giacomo Papa (CEO & Director)",
+  "resume_en": "BPER Banca SpA engages in the provision of banking products and services for individuals, and businesses and professionals in Italy and internationally. It offers current and saving accounts, loans, mortgages, insurance and social security, and digital banking and related services; cards; and investments and savings products and services. The company also provides financing and leasing, collection and payment, import and export, liquidity and investment management, digital, and other services. In addition, it offers wealth management services comprising portfolio management, consultancy, financial advice, and wealth advisory services; insurance investment products; and funds and SICAVs. The company was founded in 1867 and is headquartered in Modena, Italy.",
+  "capitalisation": 25355028480,
+  "chiffre_affaires": 6265802752,
+  "resultat_net": 2036429056,
+  "marge_nette": 0.32407,
+  "marge_operationnelle": 0.57265997,
+  "croissance_ca": 0.103,
+  "croissance_bpa": 0.018,
+  "roe": 0.11351,
+  "cours_ref": 12.248,
+  "objectif": 15.65833,
+  "recommandation": "buy",
+  "nb_analystes": 12,
+  "per": 10.74386,
+  "per_prev": 9.315485,
+  "rendement_div": 0.070614666,
+  "beta": 0.693,
+  "devise_comptes": "EUR"
+ }
+}

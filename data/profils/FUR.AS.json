@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Fugro",
+  "url": "https://fr.wikipedia.org/wiki/Fugro",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Fugro est une entreprise néerlandaise qui fait partie de l'indice AMX et NEXT 150 et qui fournit des services d'expertise et d'assistance géotechnique dans les domaines de l'exploration et de la production pétrolière et minière, du positionnement, et de la topographie.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas Equipment & Services",
+  "siege": "Nootdorp, Netherlands",
+  "effectif": 10000,
+  "site": "https://www.fugro.com",
+  "dirigeant": "Mr. Mark Rembold Frodo Heine (Chairman of Management Board & CEO)",
+  "resume_en": "Fugro N.V., together with its subsidiaries, provides geo-data services for the infrastructure, energy, and water industries in Europe, Africa, the Americas, the Asia Pacific, the Middle East, and India. It offers marine site characterization solutions, including geophysical survey and geotechnical investigation solutions, as well as geo-consulting solutions, such as ground modeling and geohazard risk assessment services; and real-time monitoring and forecasting of weather, currents, and environmental conditions. The company also provides marine asset integrity solutions comprising subscription-based signals; positioning and construction support solutions comprising surface & subsea positioning, survey, and ROV services for installation of offshore energy infrastructure; and inspection and monitoring solutions by acquiring and analyzing inspection data. In addition, it offers land site characterization and asset integrity solutions consisting of site screening and consulting; onshore and nearshore site investigations; and inspection and monitoring solutions for roads and power assets. Fugro N.V. was incorporated in 1962 and is headquartered in Nootdorp, the Netherlands.",
+  "capitalisation": 953022144,
+  "chiffre_affaires": 1863870976,
+  "ebitda": 210156992,
+  "resultat_net": -64256000,
+  "marge_nette": -0.03447,
+  "marge_operationnelle": 0.04443,
+  "croissance_ca": 0.017,
+  "roe": -0.04972,
+  "cours_ref": 8.56,
+  "objectif": 9.83333,
+  "recommandation": "none",
+  "nb_analystes": 6,
+  "dette_fp": 0.46204999999999996,
+  "per_prev": 11.567568,
+  "rendement_div": 0.017371165,
+  "beta": 0.75,
+  "devise_comptes": "EUR"
+ }
+}

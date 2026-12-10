@@ -1,0 +1,52 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Arkema",
+  "url": "https://fr.wikipedia.org/wiki/Arkema",
+  "description_courte": "groupe chimique français",
+  "langue": "fr",
+  "resume": "Arkema est un groupe chimique français, spécialisé dans la chimie de spécialité et les matériaux de performance. Son siège social est situé à La Défense, dans les Hauts-de-Seine en France. Le groupe emploie 20 700 personnes dans 55 pays. Son chiffre d'affaires s'est élevé à 9,1 milliards d'euros en 2025.",
+  "activites": [
+   {
+    "titre": "Activités actuelles",
+    "texte": "Depuis sa création en 2006, Arkema s'est progressivement recentrée sur la chimie de spécialité, via une trentaine d'acquisitions, notamment dans les polymères pour l'électronique et les adhésifs, afin d'être présent dans les composants de chaussures, de textile, de lunettes, de montres ou de pales d'éoliennes. Arkema est actuellement organisée autour des activités suivantes : Les matériaux avancés (qui représentent 37% de l'activité en 2025) Les adhésifs (30%) Les \"Coating solutions\" (solutions de revêtement) (17%) Les \"Primary materials\" (matériaux de base) (15%) Les trois premiers segments constituent les matériaux de spécialités, activité en croissance structurelle, et représentaient environ 85 % du chiffre d’affaires du groupe en 2025. Les matériaux avancés regroupent les activités suivantes : polymères de haute performance, spécialités fluorées et additifs de performance de niche."
+   },
+   {
+    "titre": "Anciennes activités",
+    "texte": "Jusqu'en 2012, Arkema était composé de trois pôles d'activité : la chimie industrielle ; les produits de performance ; les produits vinyliques. Arkema s'est ensuite organisé autour de trois segments qui représentent 80 % du chiffre d'affaires : les matériaux haute performance ; les spécialités industrielles ; les « Coating solutions », qui représentaient chacun un tiers du chiffre d'affaires de l'entreprise. Le pôle des matériaux haute performance a représenté 47 % du chiffre d’affaires d’Arkema en 2018. Il rassemblait les activités polyamides de spécialités et fluoropolymères, les spécialités chimiques de CECA et les additifs fonctionnels pour plastiques."
+   },
+   {
+    "titre": "Filiales",
+    "texte": "Les filiales du groupe Arkema incluent : Bostik, spécialisé dans les solutions de collage ; Coatex, qui produit des additifs rhéologiques pour formulations en phase aqueuse. Ses sites de production sont situés en France (Genay), aux Pays-Bas (Moerdijk), aux États-Unis (Chester, Caroline du Sud), en Corée (Kunsan), en Chine (Changshu) et au Brésil (Araçariguama). Les principales marques de cette filiale sont Rheosperse, Rheocoat, Coadis, Rheocarb, Ecodis, Rheosolve, Viscoatex et Coapur ; PIAM (PI Advanced Materials Co., Ltd.), détenu à 54.07%, leader mondial des films polyimides Sartomer est l’un des principaux producteurs d’acrylates de spécialités pour les systèmes de réticulation par rayons UV (photo-réticulation)."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Specialty Chemicals",
+  "siege": "Puteaux, France",
+  "effectif": 20700,
+  "site": "https://www.arkema.com",
+  "dirigeant": "Mr. Thierry  Le Henaff (Chairman & CEO)",
+  "resume_en": "Arkema S.A., together with its subsidiaries, manufactures and sells specialty materials in Europe, the United States, Canada, Mexico, China, Hong Kong, Taiwan, and internationally. It operates in three segments: Adhesive Solutions, Advanced Materials and Coating Solutions, and Intermediates. The company provides solutions for construction, renovation of buildings, and DIY; high performance adhesives for durable goods, and adhesive solutions for packaging and non-woven; and supplies technologies used in building activities for businesses and individuals, including sealants, tiles, flooring adhesives and waterproofing systems, and technologies used in automotive, textiles, glazing, flexible and rigid packaging, and hygiene markets. It also offers high performance polymers, such as specialty polyamides, PVDF, polyimides, fluorospecialties, and PEKK; and performance additives comprising interface agents combining specialty surfactants, molecular sieves, organic peroxides, thiochemicals, and hydrogen peroxide. In addition, the company provides lightweighting, new energies, access to water, bio-based products, and recycling solutions for automotive and transportation sectors, oil and gas, renewable energies, consumer goods, electronics, construction, coatings, animal nutrition and water treatment.",
+  "capitalisation": 4261388288,
+  "chiffre_affaires": 9078700032,
+  "ebitda": 1154300032,
+  "resultat_net": 59000000,
+  "marge_nette": 0.00914,
+  "marge_operationnelle": 0.045619998,
+  "croissance_ca": 0.081,
+  "croissance_bpa": 0.689,
+  "roe": 0.01169,
+  "cours_ref": 55.7,
+  "objectif": 63.21429,
+  "recommandation": "buy",
+  "nb_analystes": 14,
+  "dette_fp": 0.59217,
+  "per": 101.27273,
+  "per_prev": 11.4784775,
+  "rendement_div": 0.06315789,
+  "beta": 0.995,
+  "devise_comptes": "EUR"
+ }
+}

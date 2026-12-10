@@ -1,0 +1,52 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Bouygues",
+  "url": "https://fr.wikipedia.org/wiki/Bouygues",
+  "description_courte": "groupe industriel français",
+  "langue": "fr",
+  "resume": "Bouygues est un groupe de services diversifié français fondé en 1952 par Francis Bouygues puis dirigé par son fils, Martin Bouygues. Le groupe est structuré autour de quatre activités : la construction avec Bouygues Construction, Bouygues Immobilier, Colas, le multi-services techniques avec Equans, les télécoms avec Bouygues Telecom et les médias à travers le groupe TF1. En 2022, le chiffre d’affaires de Bouygues s’élève à 44,3 G€. Fin 2021, le groupe est implanté dans plus de 80 pays sur les cinq continents et emploie plus de 196 154 salariés dont 45 074 à l’étranger. Au sein du CAC 40, Bouygues a la particularité d'être la première société par son actionnariat salarié, avec 21,30 % du capital et 30,5 % des droits de vote détenus par des collaborateurs. Le 18 février 2021, Martin Bouygues annonce son retrait de la direction opérationnelle, au profit d'un groupe de trois hommes : Olivier Roussat à la direction générale, assisté de deux directeurs généraux délégués, Pascal Grangé et Edward Bouygues. Martin Bouygues reste tout de même président du groupe.",
+  "activites": [
+   {
+    "titre": "Métiers",
+    "texte": "Les activités du groupe sont historiquement liées au BTP et à l’immobilier. Un positionnement industriel renforcé dans les années 1980 avec le rachat de Colas (construction de routes) ou encore avec la participation en 2006 dans Alstom (énergie et transport). En parallèle, le groupe s’est diversifié dans les médias avec le rachat de TF1 et les télécoms avec l’obtention de la troisième licence de téléphonie mobile."
+   },
+   {
+    "titre": "Anciennes filiales",
+    "texte": "Services : SAUR (services aux collectivités et aux industriels), cédée en novembre 2004 à PAI partners. Construction d'installations pétrolières : Bouygues Offshore (Technologie, fourniture, construction et installations pétrolières), cédée en mai 2002 à Saipem, filiale de l'italien ENI."
+   },
+   {
+    "titre": "Implantation",
+    "texte": "En 2022, le groupe est présent dans près de 80 pays et compte 196 154 salariés et un chiffre d’affaires de 44,3 milliards d'euros."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Engineering & Construction",
+  "siege": "Paris, France",
+  "effectif": 196184,
+  "site": "https://www.bouygues.com",
+  "dirigeant": "Mr. Edward  Bouygues (Deputy CEO of Telecoms Development, CSR & Innovation)",
+  "resume_en": "Bouygues SA, together with its subsidiaries, operates in the construction, energies and services, telecom, and media sectors in France and internationally. It operates through Colas, Bouygues Construction, Bouygues Immobilier, Equans, Bouygues Telecom, TF1, and Other segments. The company engages in the construction and maintenance of roads; production, distribution, sale, and recycling of aggregates, emulsions, asphalt mixes, ready-mix concrete, and bitumen; design, construction, upgrade, and maintenance of rail networks; design, construction, refurbishment, and renovation of buildings, as well as property development and consulting; public works, which include civil engineering, bridges, nuclear power station, tunnels and underground structures, prestressing, and stay cable systems; and concession activities. It is also involved in property development of housing, offices, and hotels; urban operations; design, building, management, and decarbonization of electrical installations; mechanical and robotics; HVAC; cooling and fire protection; facility management solutions, including technical services for installations; and digital technology and ICT services. In addition, the company engages in the roll out, maintenance, and management of mobile and fixed networks; B2C and B2B services; production, editing, and broadcasting of televisual content; music production and live events; and creation and distribution of programmes for TV channels and digital platforms.",
+  "capitalisation": 17515124736,
+  "chiffre_affaires": 56682000384,
+  "ebitda": 4657999872,
+  "resultat_net": 769000000,
+  "marge_nette": 0.0135699995,
+  "marge_operationnelle": 0.04065,
+  "croissance_ca": 0.024,
+  "croissance_bpa": -0.962,
+  "roe": 0.06046,
+  "cours_ref": 45.45,
+  "objectif": 57.32222,
+  "recommandation": "buy",
+  "nb_analystes": 9,
+  "dette_fp": 1.03943,
+  "per": 22.725,
+  "per_prev": 11.716152,
+  "rendement_div": 0.04586154,
+  "beta": 0.623,
+  "devise_comptes": "EUR"
+ }
+}

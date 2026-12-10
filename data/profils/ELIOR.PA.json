@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Elior Group",
+  "url": "https://fr.wikipedia.org/wiki/Elior_Group",
+  "description_courte": "entreprise multinationale française spécialisée dans la restauration collective et les services",
+  "langue": "fr",
+  "resume": "Elior Group est une multinationale française spécialisée dans la restauration collective (Elior) et les services aux entreprises et aux collectivités (Derichebourg Multiservices). Ses activités sont présentes en France, en Espagne, au Royaume-Uni, au Portugal, aux États-Unis, en Italie, en Allemagne, au Luxembourg, au Canada, en Inde et en Chine.",
+  "activites": [
+   {
+    "titre": "Activités et filiales",
+    "texte": "À ce jour, Elior Group travaille sur deux activités majeures : Restauration collective, sous la marque Elior Services aux entreprises et aux collectivités, sous la marque DERICHEBOURG Multiservices Les activités de restauration sont organisées par pays : Elior France, Elior North America, Elior UK, Elior Italia, Elior India, Elior Portugal, Elior Asia et Serunion. Chaque entité opère différentes marques locales. Les activités de services sont organisées par Derichebourg Multiservices en fonction du secteur et du métier (propreté, aéronautique, intérim, etc.)"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Restaurants",
+  "siege": "Paris, France",
+  "effectif": 132400,
+  "site": "https://www.eliorgroup.com",
+  "dirigeant": "Mr. Daniel  Derichebourg (Chairman & CEO)",
+  "resume_en": "Elior Group SA provides contract catering and support services in France, Europe, North America, and India. The company offers contract catering services to business and industry, education, healthcare, and event planning sectors under the Elior brand. It also provides various services, including cleaning services, facility management, electrical and climate engineering, multi-technology maintenance, hosting and reception services, remote surveillance, energy efficiency, public lighting, green spaces, temporary employment agencies, and subcontracting under the DERICHEBOURG Multiservices and Elior Services brand names. The company was founded in 1991 and is headquartered in Paris, France.",
+  "capitalisation": 423753632,
+  "chiffre_affaires": 6134000128,
+  "ebitda": 314000000,
+  "resultat_net": 5000000,
+  "marge_nette": 0.00082,
+  "marge_operationnelle": 0.022820001,
+  "croissance_ca": 0.006,
+  "roe": 0.00476,
+  "cours_ref": 1.689,
+  "objectif": 2.05556,
+  "recommandation": "none",
+  "nb_analystes": 9,
+  "dette_fp": 1.5349899999999999,
+  "per": 84.450005,
+  "per_prev": 4.710509,
+  "rendement_div": 0.023584906,
+  "beta": 1.957,
+  "devise_comptes": "EUR"
+ }
+}

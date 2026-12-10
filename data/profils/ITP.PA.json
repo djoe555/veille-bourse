@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Interparfums",
+  "url": "https://fr.wikipedia.org/wiki/Interparfums",
+  "description_courte": "entreprise française qui fabrique et distribue des parfums",
+  "langue": "fr",
+  "resume": "Interparfums, Inc. est une entreprise américaine, située à New York (États-Unis), qui fabrique et qui distribue des parfums. Elle est dirigée par Jean Madar. Elle possède Interparfums SA (France) à hauteur de 72,36 %. Interparfums Inc. gère plus particulièrement les parfums de moyenne gamme. De son côté, Interparfums SA est une filiale située en France. Elle est dirigée par Philippe Bénacin et gère les parfums haut de gamme. D'autres filiales existent à travers le monde (Suisse, Espagne, Asie). Jean Madar et Philippe Bénacin sont entrés en 2024 dans le classement des milliardaires du magazine Forbes.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Interparfums est spécialisé dans la création, la fabrication et la commercialisation de parfums. Le chiffre d'affaires 2011, en progression de 30 %, est de 398 millions d'euros.Celui de l'année 2012, en progression de 12 %, est de 445,5 millions d'euros, mais devrait baisser en 2013 à la suite de la perte de la licence Burberry et malgré la signature d'un long contrat avec Karl Lagerfeld. Touché par la crise économique et sanitaire liée au Covid-19, Interparfums SA déplore pour le premier semestre 2020 un chiffre d'affaires en forte baisse de 41,3 % à 139,3 millions d'euros et un bénéfice net en chute de 67 % à 8,9 millions d'euros. L'annulation du dividende de 2019 a été décidée pour permettre à l'entreprise de se maintenir avec un niveau de trésorerie élevé."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Household & Personal Products",
+  "siege": "Paris, France",
+  "effectif": 393,
+  "site": "https://www.interparfums-finance.fr",
+  "dirigeant": "Mr. Philippe  Benacin (Co-Founder, Chairman & CEO)",
+  "resume_en": "Interparfums SA manufactures and sells perfumes and cosmetics in France, Western Europe, Eastern Europe, North America, South America, Asia, the Middle East, and Africa. It also engages in the purchase, manufacture, sale, import, and export of various fashion related products. The company offers its products primarily under the Boucheron, Coach, Jimmy Choo, Karl Lagerfeld, Kate Spade, Lacoste, Lanvin, Moncler, Montblanc, Rochas, Solférino, and Van Cleef & Arpels brands. The company was founded in 1982 and is headquartered in Paris, France. Interparfums SA operates as a subsidiary of Interparfums Inc.",
+  "capitalisation": 3182345216,
+  "chiffre_affaires": 866726976,
+  "ebitda": 153028000,
+  "resultat_net": 118926000,
+  "marge_nette": 0.13721,
+  "marge_operationnelle": 0.18315001,
+  "croissance_ca": -0.073,
+  "croissance_bpa": -0.106,
+  "roe": 0.17127001,
+  "cours_ref": 36.22,
+  "objectif": 35.47778,
+  "recommandation": "buy",
+  "nb_analystes": 9,
+  "dette_fp": 0.18024,
+  "per": 27.439394,
+  "per_prev": 25.094746,
+  "rendement_div": 0.02718869,
+  "beta": 0.946,
+  "devise_comptes": "EUR"
+ }
+}

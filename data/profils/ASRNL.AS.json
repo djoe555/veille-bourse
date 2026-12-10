@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "ASR Nederland",
+  "url": "https://en.wikipedia.org/wiki/ASR_Nederland",
+  "description_courte": "Dutch insurance company",
+  "langue": "en",
+  "resume": "ASR Nederland is a major Dutch insurance group based in Utrecht. The company was created in its current form in 2008 when the insurance business was split out of Fortis, after it was acquired by the Dutch government during the 2008 financial crisis. The Dutch government revived the old name that had been used prior to the acquisition by Fortis in 2000 for the newly structured company.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance - Diversified",
+  "siege": "Utrecht, Netherlands",
+  "effectif": 9542,
+  "site": "https://www.asrnl.com",
+  "dirigeant": "Ms. Ingrid. M. A. de Graaf-de Swart (CEO & Chairman of the Executive Board)",
+  "resume_en": "ASR Nederland N.V. provides insurance, pensions, and mortgages products and services for consumers, businesses, and employers in the Netherlands. The company operates through five segments: Non-Life, Life, Asset Management, Distribution and Services, and Holding and Other. It offers individual and group disability, as well as sickness leave; property and casualty, including motor, fire, liability, legal aid, travel and recreation, pet, and transport insurance; and health insurance, such as basic and supplementary health insurance. The company also provides pension products; Individual term life insurance; and funeral capital insurance. In addition, it is involved in the provision of asset management services, including investment property management, as well as managing of corporate bonds, government bonds, and equities; investment solutions; manages non-listed sector funds, which invest in retail and residential properties, offices, real estate on science parks, agricultural land, and renewable energy sources comprising wind, solar farms, and energy storage; and develops investment strategies. Further, the company operates in the residential mortgage markets under a.s.r. and Aegon brands; and specialised products for first-time buyers, customers who want to finance sustainable home modifications and senior citizens.",
+  "capitalisation": 16281174016,
+  "chiffre_affaires": 18592000000,
+  "ebitda": 7386999808,
+  "resultat_net": 1142000000,
+  "marge_nette": 0.06621,
+  "marge_operationnelle": 0.38898,
+  "croissance_ca": 0.177,
+  "croissance_bpa": 6.478,
+  "roe": 0.122250006,
+  "cours_ref": 80.78,
+  "objectif": 83.05429,
+  "recommandation": "buy",
+  "nb_analystes": 14,
+  "dette_fp": 2.1497800000000002,
+  "per": 15.777344,
+  "per_prev": 12.32682,
+  "rendement_div": 0.042912714,
+  "beta": 0.468,
+  "devise_comptes": "EUR"
+ }
+}

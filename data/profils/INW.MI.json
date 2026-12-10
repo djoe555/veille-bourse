@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-10",
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "Real Estate Services",
+  "siege": "Rome, Italy",
+  "effectif": 345,
+  "site": "https://www.inwit.it",
+  "dirigeant": "Dr. Diego  Galli (General Manager)",
+  "resume_en": "Infrastrutture Wireless Italiane S.p.A. operates in the electronic communications infrastructure sector in Italy. The company builds and manages digital and shared infrastructure elements, that hosts logic, the radio equipment of mobile, fixed wireless access (FWA), and IoT markets. Its infrastructure includes integrated ecosystem of tower infrastructure, such as towers, poles, masts, related technology systems, gateways, IoT sensors, fibre, and land; smart infrastructure comprising distributed antenna systems (DAS) antennas, small cells, and repeaters; and real estate infrastructure, including land and production of renewable energy. In addition, the company provides indoor and outdoor coverage services through small cells and distributed antenna system to operators and owners of public and private buildings multi-operator infrastructures, as well as in the tests technologies to support operators; and hosting and connectivity services. It serves mobile network operators; fixed wireless access operators; broadcasting service operators; utilities; and institutions, public bodies, and armed forces. Infrastrutture Wireless Italiane S.p.A. was incorporated in 2015 and is headquartered in Rome, Italy.",
+  "capitalisation": 6967228416,
+  "chiffre_affaires": 1070425984,
+  "ebitda": 758305984,
+  "resultat_net": 326934016,
+  "marge_nette": 0.30542,
+  "marge_operationnelle": 0.52279,
+  "croissance_ca": -0.009,
+  "croissance_bpa": -0.09,
+  "roe": 0.09556,
+  "cours_ref": 7.72,
+  "objectif": 7.74706,
+  "recommandation": "hold",
+  "nb_analystes": 17,
+  "dette_fp": 1.6808500000000002,
+  "per": 21.444443,
+  "per_prev": 21.941792,
+  "rendement_div": 0.073280424,
+  "beta": 0.821,
+  "devise_comptes": "EUR"
+ }
+}

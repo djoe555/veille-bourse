@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Exosens",
+  "url": "https://fr.wikipedia.org/wiki/Exosens",
+  "description_courte": "Entreprise française d'optique et d'électronique",
+  "langue": "fr",
+  "resume": "Exosens, anciennement connu sous le nom de Photonis Group, est une entreprise française basée à Mérignac qui a été fondée en 1937. La société développe et fabrique principalement des technologies dans le domaine de la détection, de la photo-détection et de l’imagerie. Elle propose des détecteurs et des solutions d’imagerie dont les tubes à ondes progressives, des caméras numériques, des détecteurs d’ions, d’électrons, de neutrons & gamma et des tubes intensificateurs de lumière qui sont utilisés dans les secteurs de la défense, du contrôle industriel, des sciences de la vie et du nucléaire. L'entreprise emploie plus de mille huit cent personnes, réparties sur 13 sites , situées à Brive-la-Gaillarde, Grenoble et Paris en France, à Roden aux Pays-Bas, à Sturbridge et Lancaster aux États-Unis, à Québec au Canada, à Bensheim en Allemagne, à Madrid en Espagne, à Louvain en Belgique, à Croydon au Royaume-Uni et à Rehovot en Israël.",
+  "activites": [
+   {
+    "titre": "Produits",
+    "texte": "Les produits comprennent des photomultiplicateurs, des identificateurs d'image, des multiplicateurs d'électrons, des détecteurs de rayonnement gamma et de neutrons, ainsi que de nombreux dispositifs et composants similaires. Photonis est leader mondial de la photo-détection."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Aerospace & Defense",
+  "siege": "Mérignac, France",
+  "effectif": 2000,
+  "site": "https://www.exosens.com",
+  "dirigeant": "Mr. Jerome  Cerisier (CEO & Director)",
+  "resume_en": "Exosens, together with its subsidiaries, develops, manufactures, and sells electro-optical technologies in France, Europe, North America, Asia, and internationally. It operates in two segments, Amplification and Detection and Imaging. The company offers image intensifier tubes; cameras, sensors, modules and cores, and imaging systems and solutions, including UV missile warning solution, atmospheric sounder, and spectroradiometer; and detection and imaging products for ions and electrons, photons, and neutrons, as well as micro pore optics and components, such as phosphor screens, resistive glass products, microchannel plates, and electron generator arrays. It also provides bare and energy compensated Geiger- Müller tubes; gamma and neutron detectors; mineral insulated extensions; and silicon photodiodes, as well as methane airborne detection solutions. The company sells its products under the Exosens, Photonis, Xenics, Telops, El-Mul, and Noxant brand names. It serves defense and surveillance, life sciences and environment, industrial control, and nuclear markets. The company was founded in 1937 and is headquartered in Mérignac, France.",
+  "capitalisation": 3346953216,
+  "chiffre_affaires": 501776000,
+  "ebitda": 104887000,
+  "resultat_net": 55918000,
+  "marge_nette": 0.06008,
+  "marge_operationnelle": 0.17395,
+  "croissance_ca": 0.153,
+  "croissance_bpa": -0.451,
+  "roe": 0.12703,
+  "cours_ref": 66.05,
+  "objectif": 71.25,
+  "recommandation": "buy",
+  "nb_analystes": 10,
+  "dette_fp": 0.59765,
+  "per": 153.60466,
+  "per_prev": 27.065016,
+  "rendement_div": 0.004587156,
+  "beta": 0.895,
+  "devise_comptes": "EUR"
+ }
+}

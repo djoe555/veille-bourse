@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Amplifon",
+  "url": "https://fr.wikipedia.org/wiki/Amplifon",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Amplifon est une entreprise italienne spécialisée dans l'appareillage auditif, cotée depuis 2001 à la bourse de Milan.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Elle couvre le secteur avec la production des appareils auditifs électroniques destinés aux personnes mais également est producteurs d'appareils pour les diagnostics médicaux relatifs à l'audition. Dans les centres auditifs de cette enseigne, les audioprothésistes et audioprothésistes pédiatriques proposent un vaste choix de solutions auditives comme des contours d’oreille, des intra-auriculaires, des mini-contours et des appareils auditifs à port prolongé 100 % invisibles. Sont également en vente des accessoires d’aide à la communication (téléphones amplifiés, casque d'écoute TV,...). Historiquement, c'est l'une des premières sociétés à s'engager dans le domaine de la correction de la presbyacousie, et aujourd'hui, le groupe est le leader mondial de l'appareillage auditif."
+   },
+   {
+    "titre": "Les différentes marques du groupe",
+    "texte": "Amplifon : marque originelle, née en Italie en 1950 et distribuée dans 14 pays, le haut de gamme, Beter Horen : marque hollandaise centenaire, rachetée en 2003, Miracle Ear : marque du réseau de franchisés aux États-Unis, rachetée en 1998, National Hearling Care : marque de haut de gamme en Australie, rachetée en 2010 avec son réseau de distribution, Bay Audiology : marque historique en Nouvelle-Zélande, rachetée en 2010, Maxtone : marque du premier réseau de distribution en Turquie, rachetée en 2012, Medtechnica Orthophone : leader de l'appareillage auditif en Israël, racheté en 2014, Dilworth Hearing : marque réputée en Nouvelle-Zélande pour son modèle \"médical\", rachetée en 2015"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Distribution",
+  "siege": "Milan, Italy",
+  "effectif": 11792,
+  "site": "https://www.amplifon.com",
+  "dirigeant": "Mr. Enrico  Vita (CEO, MD, GM & Executive Director)",
+  "resume_en": "Amplifon S.p.A. distributes hearing solutions and the fitting of customized products that helps people to rediscover various emotions of sound in Europe, the Middle East, Africa, the Americas, and the Asia Pacific. It operates Ampli-care, a platform to deliver audiological care experience; and Amplifon App to manage the device functions in real-time directly from smartphone. The company also offers Ampli-power and Ampli-mini hearing devices. Amplifon S.p.A. was founded in 1950 and is headquartered in Milan, Italy.",
+  "capitalisation": 4020739328,
+  "chiffre_affaires": 2412633088,
+  "ebitda": 342017984,
+  "resultat_net": 75354000,
+  "marge_nette": 0.031229999,
+  "marge_operationnelle": 0.10662,
+  "croissance_ca": 0.021,
+  "croissance_bpa": 0.002,
+  "roe": 0.06032,
+  "cours_ref": 12.27,
+  "objectif": 14.14706,
+  "recommandation": "buy",
+  "nb_analystes": 17,
+  "dette_fp": 1.16033,
+  "per": 39.580647,
+  "per_prev": 13.73528,
+  "rendement_div": 0.022933964,
+  "beta": 0.95,
+  "devise_comptes": "EUR"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "ID Logistics",
+  "url": "https://fr.wikipedia.org/wiki/ID_Logistics",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "ID Logistics est une société française qui propose des prestations dans la chaine logistique de ses clients, notamment dans la grande distribution. Elle est cotée à la Bourse de Paris depuis 2012.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Le groupe traite pour ses clients les étapes de leur chaîne logistique (entreposage, conditionnement, transport). En 2020, environ 60 % de son chiffre d'affaires est réalisé pour le commerce en ligne, la grande distribution alimentaire et les produits de soins, d'hygiène et de santé. En 2021, ID Logistics gère 7 millions de mètres carrés dans 350 entrepôts répartis dans 17 pays."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Integrated Freight & Logistics",
+  "siege": "Orgon, France",
+  "effectif": 34831,
+  "site": "https://www.id-logistics.com",
+  "dirigeant": "Mr. Eric  Hemar (Chairman & CEO)",
+  "resume_en": "ID Logistics Group SA provides contract logistics services in France and internationally. It offers warehousing and value-added, transport and flow organization, and supply chain optimization services. The company provides co-packing and site automation services. In addition, it provides turnkey project delivery and e-commerce solutions. The company serves customers in the FMCG, e-commerce, high-tech, cosmetics and fragrance, healthcare, fashion, industrial, and retail sectors. The company was incorporated in 2001 and is headquartered in Orgon, France.",
+  "capitalisation": 2617987072,
+  "chiffre_affaires": 4059908096,
+  "ebitda": 89618000,
+  "resultat_net": 67032000,
+  "marge_nette": 0.01651,
+  "marge_operationnelle": 0.042880002,
+  "croissance_ca": 0.183,
+  "croissance_bpa": 0.194,
+  "roe": 0.10487001,
+  "cours_ref": 402.5,
+  "objectif": 514.3333,
+  "recommandation": "none",
+  "nb_analystes": 6,
+  "dette_fp": 2.67102,
+  "per": 41.839916,
+  "per_prev": 27.927069,
+  "rendement_div": 0.0,
+  "beta": 0.985,
+  "devise_comptes": "EUR"
+ }
+}

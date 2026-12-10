@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Carmila",
+  "url": "https://fr.wikipedia.org/wiki/Carmila",
+  "description_courte": "société immobilière liée à Carrefour",
+  "langue": "fr",
+  "resume": "Carmila est une société d'investissement immobilier cotée (SIIC), cotée sur Euronext Paris et membre du CAC Mid 60, spécialisée dans les centres commerciaux avec un portefeuille évalué à 6,7 milliards d'euros en 2024. Créée en avril 2014 par Carrefour, 3e leader mondial de la grande distribution par son chiffre d'affaires, à la suite du rachat par celui-ci des centres commerciaux appartenant au groupe Klépierre et par l'apport de certains des centres commerciaux de Carrefour Property, Carmila se hisse à la 3e place des acteurs cotés en immobilier commercial en Europe et à la 1re place en nombre d'actifs.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Retail",
+  "siege": "Paris, France",
+  "effectif": 248,
+  "site": "https://www.carmila.com",
+  "dirigeant": "Ms. Marie  Cheval (Chairman & CEO)",
+  "resume_en": "Carmila S.A. is Europe's third-largest listed property company specializing in shopping centres, with a portfolio in France, Spain and Italy worth 6.8 billion euros at 30 June 2026. With over 620 million visits to its shopping centres per year, Carmila harnesses its expertise in property, retail and digital technology to transform its assets and create sustainable value for shareholders and partners. Carmila S.A. was established on March 6, 1991, and incorporated in France.",
+  "capitalisation": 2231042304,
+  "chiffre_affaires": 562366976,
+  "ebitda": 350659008,
+  "resultat_net": 294139008,
+  "marge_nette": 0.52304,
+  "marge_operationnelle": 0.61648,
+  "croissance_ca": -0.013,
+  "croissance_bpa": 0.92,
+  "roe": 0.08698,
+  "cours_ref": 16.1,
+  "objectif": 20.17143,
+  "recommandation": "strong_buy",
+  "nb_analystes": 7,
+  "dette_fp": 0.8159099999999999,
+  "per": 7.5943403,
+  "per_prev": 8.366505,
+  "rendement_div": 0.08323134,
+  "beta": 0.675,
+  "devise_comptes": "EUR"
+ }
+}

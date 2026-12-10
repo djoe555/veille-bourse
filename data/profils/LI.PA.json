@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Klépierre",
+  "url": "https://fr.wikipedia.org/wiki/Kl%C3%A9pierre",
+  "description_courte": "entreprise française du secteur de l'immobilier commercial",
+  "langue": "fr",
+  "resume": "Klépierre est une entreprise spécialisée dans les centres commerciaux, avec un portefeuille évalué à 19,9 milliards d’euros fin 2024. Elle a pour principaux actionnaires en 2024, Simon Property Group et APG, fonds de pension basé aux Pays-Bas. Klépierre est une Société d’investissement immobilier cotée (SIIC), cotée sur Euronext Paris et membre du CAC 40 ESG.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Retail",
+  "siege": "Paris, France",
+  "effectif": 1034,
+  "site": "https://www.klepierre.com",
+  "dirigeant": "Mr. Jean-Marc  Jestin (Chairman of the Executive Board)",
+  "resume_en": "Klépierre SA is the European leader in shopping malls, with exclusive focus on continental Europe. The Company's portfolio is valued at 21.8 billion euros on June 30, 2026, and comprises large shopping centers in more than 10 countries in Continental Europe which together host more than 720 million visitors per year. These distinctions underscore the Group's commitment to a proactive sustainable development policy and its global leadership in the fight against climate change. Klépierre SA was established and incorporated on November 2009 in France.",
+  "capitalisation": 11063758848,
+  "chiffre_affaires": 1749200000,
+  "ebitda": 1151200000,
+  "resultat_net": 1366499968,
+  "marge_nette": 0.78121,
+  "marge_operationnelle": 0.64812,
+  "croissance_ca": 0.007,
+  "croissance_bpa": 0.112,
+  "roe": 0.13672,
+  "cours_ref": 38.6,
+  "objectif": 38.27857,
+  "recommandation": "hold",
+  "nb_analystes": 14,
+  "dette_fp": 0.6899599999999999,
+  "per": 8.092243,
+  "per_prev": 13.25513,
+  "rendement_div": 0.04891864,
+  "beta": 0.831,
+  "devise_comptes": "EUR"
+ }
+}

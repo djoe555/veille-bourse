@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-10",
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance - Reinsurance",
+  "siege": "Bois-Colombes, France",
+  "effectif": 5190,
+  "site": "https://www.coface.com",
+  "dirigeant": "Mr. Xavier Pascal Durand (CEO & Chairman of Management Board)",
+  "resume_en": "COFACE SA, through its subsidiaries, provides trade credit insurance products and services for small and medium enterprises, mid-market companies, international corporations, international companies, financial institutions, and clients of distribution partners. It offers insurance products, including TradeLiner; EasyLiner, a range of contracts for small and medium enterprises; GlobaLiner, that offers multinationals services, and management and oversight tools; CofaNet, a central internet portal that enables policyholders to manage their contracts; Coface Dashboard, a tool providing client risk analyses and reports; CofaMove, a mobile app that includes the key features of CofaNet; CofaServe, an API offer; and AlyX, a credit risk management software, as well as Single Risk medium-term insurance for commercial and political risks. The company also provides business information, debt collection, factoring and surety bonds services. In addition, it offers contract surety bonds, customs and excise bonds, environmental surety bonds, legal bonds for temporary employment companies, and payment guarantees.",
+  "capitalisation": 2363680512,
+  "chiffre_affaires": 1820321024,
+  "ebitda": 331612000,
+  "resultat_net": 201200992,
+  "marge_nette": 0.110530004,
+  "marge_operationnelle": 0.18105,
+  "croissance_ca": -0.039,
+  "croissance_bpa": -0.085,
+  "roe": 0.09395,
+  "cours_ref": 15.81,
+  "objectif": 18.25,
+  "recommandation": "buy",
+  "nb_analystes": 4,
+  "dette_fp": 2.16536,
+  "per": 11.711111,
+  "per_prev": 10.2280445,
+  "rendement_div": 0.07822278,
+  "beta": 0.463,
+  "devise_comptes": "EUR"
+ }
+}

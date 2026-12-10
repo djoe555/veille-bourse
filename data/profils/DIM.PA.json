@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-10",
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Instruments & Supplies",
+  "siege": "Aubagne, France",
+  "effectif": 10483,
+  "site": "https://www.sartorius.com",
+  "dirigeant": "Dr. Rene  Faber (CEO & Director)",
+  "resume_en": "Sartorius Stedim Biotech S.A. engages in the production and sale of instruments and consumables for the biopharmaceutical industry worldwide. The company offers various products, such as cell lines; cell culture media; bioreactors; reagents; advanced therapies; and a range of products for separation, purification, and concentration processes, as well as products and systems for storage and transportation of intermediate and finished biological products. It also provides fluid management services; biolayer interferometry instruments; microbiology testing, sterility testing, and air monitoring instruments; pipette products; sensors and analyzers; screening instruments; biomolecule analysis tools; batch liquid chromatography systems; lab data and fleet management software; live cell imaging and analysis; surface plasmon resonance solutions; water purification systems; and weighing products. In addition, the company offers data analytics software; process automation platform and software; and transfection reagents and plasmid DNA solutions. The company has a collaboration with Bio Usawa Biotechnology, Ltd. focusing on developing and manufacturing monoclonal antibodies in Sub-Saharan Africa to tackle oncology, diabetes-induced eye diseases, infectious diseases, and autoimmune conditions. It serves manufacturers of medications, vaccines, food, and chemicals, as well as research and development laboratories.",
+  "capitalisation": 22478598144,
+  "chiffre_affaires": 3061400064,
+  "ebitda": 835500032,
+  "resultat_net": 323900000,
+  "marge_nette": 0.1058,
+  "marge_operationnelle": 0.19187,
+  "croissance_ca": 0.08,
+  "croissance_bpa": 0.485,
+  "roe": 0.07693,
+  "cours_ref": 231.0,
+  "objectif": 259.23077,
+  "recommandation": "buy",
+  "nb_analystes": 13,
+  "dette_fp": 0.52624,
+  "per": 68.141594,
+  "per_prev": 38.103786,
+  "rendement_div": 0.0,
+  "beta": 1.157,
+  "devise_comptes": "EUR"
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Valeo",
+  "url": "https://fr.wikipedia.org/wiki/Valeo",
+  "description_courte": "entreprise française d'équipements automobiles",
+  "langue": "fr",
+  "resume": "Valeo est un équipementier automobile français. Le groupe a réalisé en 2024 un chiffre d’affaires de 21,5 milliards d’euros. Valeo emploie 106 100 salariés dans 28 pays répartis sur 155 sites de production, 18 centres de recherche, 46 centres de développement et 19 plateformes de distribution. Valeo est membre de l'association européenne des équipementiers automobiles, le CLEPA. En 2018, comme en 2017 et 2016, Valeo se classe à la première place du palmarès des déposants de brevets en France selon l'INPI avec 2 145 demandes de brevets publiées en 2018.",
+  "activites": [
+   {
+    "titre": "Activité internationale et endettement",
+    "texte": "Chiffre d’affaires total de 17,3 milliards d’euros : Performance équilibrée entre l’activité première monte (+ 2 %) et le marché du remplacement (+ 18 %) ; Performance du chiffre d’affaires première monte supérieure de 6 points à celle du marché. Marge opérationnelle en 2021 de 699 millions d’euros, soit 4 % du chiffre d'affaires ; Résultat net part du Groupe en 2021 de 175 millions d’euros ; Génération de cash flow libre de 292 millions d’euros. → Endettement financier net de 3,104 millions d’euros en 2021."
+   },
+   {
+    "titre": "Trois grands pôles d’activités",
+    "texte": "Le Groupe se divise en trois grands pôles d’activités avec douze familles de produits, répartis comme suit : La division Brain : Commandes intérieures intuitives ; Aide à la conduite ; Véhicules connectés. La division Power : Électrification ; Automatisation des transmissions ; Moteur propre. Therm. habitacle ; Therm. du groupe motopropulseur ; Therm. compresseurs ; Therm. face avant ; Therm. véhicules commerciaux La division Light : Systèmes d'éclairage ; Systèmes d'essuyage. En outre, Valeo dispose d’une activité de deuxième monte : Valeo Service, qui fournit des pièces et accessoires de rechange pour les constructeurs et pour le marché indépendant du rechange. Un des axes de recherche et de développement des activités d'innovation de Valeo est la sécurité du conducteur et des éléments de son environnement ainsi que la réduction des émissions de CO2 et l’électrification des véhicules."
+   },
+   {
+    "titre": "Répartition du CA par pôle d'activités",
+    "texte": "En 2021, la répartition du chiffre d'affaires par pôle d'activité est la suivante : systèmes de visibilité (5 094 millions d'euros) : équipements d'éclairage et de signalisation (feux, projecteurs antibrouillards) et systèmes d'essuyage ; systèmes de propulsion (4 651 millions d'euros) : systèmes électriques (démarreurs, alternateurs) et systèmes de transmission ; équipements thermiques (3 926 millions d'euros) : équipements et modules destinés à l'habitacle (systèmes de chauffage et de climatisation, compresseurs) et au moteur (refroidisseurs, échangeurs d'huile) ; systèmes de confort et d'aide à la conduite (3 417 millions d'euros) : systèmes de commutation et de détection, équipements de sécurité (systèmes d'accès sans clef, antivols de direction) ; autres (0,7 %)."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Auto Parts",
+  "siege": "Paris, France",
+  "effectif": 86226,
+  "site": "https://www.valeo.com",
+  "dirigeant": "Mr. Christophe  Perillat-Piratoine (CEO & Director)",
+  "resume_en": "Valeo SE, a technology company, designs, produces, and sells products and systems for the automotive markets in France, other European countries, Africa, North America, South America, and Asia. It operates through three segments: Power, Brain, and Light. The Power segment offers automotive thermal systems, including electric vehicle (EV) cooling systems, which comprise XL plate liquid coolers, high performance chillers, electrically driven compressors, front end cooling modules, and air intake modules; EV range extension, which includes heat pump systems, flexheater, and ultra-thin HVAC; thermal management of EV battery systems comprising battery coolers and composite battery casing. This segment also develops thermal comfort solutions, such as smart cocoon demo car, Valeo odor free, air-conditioning loop, active grille shutter, and HVAC unit; and air quality systems, which include PM sensor, Cabin filt'air range, and two-vane rotary compressors, as well as UV air purifiers for public transport.",
+  "capitalisation": 2807834112,
+  "chiffre_affaires": 20621000704,
+  "ebitda": 2182000128,
+  "resultat_net": 201000000,
+  "marge_nette": 0.00975,
+  "marge_operationnelle": 0.05921,
+  "croissance_ca": -0.026,
+  "croissance_bpa": 0.012,
+  "roe": 0.06558,
+  "cours_ref": 11.575,
+  "objectif": 13.81429,
+  "recommandation": "buy",
+  "nb_analystes": 14,
+  "dette_fp": 1.6527500000000002,
+  "per": 14.115853,
+  "per_prev": 6.0426507,
+  "rendement_div": 0.03824424,
+  "beta": 1.339,
+  "devise_comptes": "EUR"
+ }
+}

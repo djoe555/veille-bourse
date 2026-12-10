@@ -1,0 +1,35 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Nanobiotix",
+  "url": "https://fr.wikipedia.org/wiki/Nanobiotix",
+  "description_courte": "société française de biotechnologie",
+  "langue": "fr",
+  "resume": "Nanobiotix, est une société de biotechnologie. Créée en 2003, elle a développé une méthode qui permet de focaliser les rayons X vers les tumeurs cancéreuses. Elle développe un produit dénommé NBTXR3 ou Hensify et le teste dans diverses régions du Monde pour un nombre croissant de cancers. Elle est cotée à la bourse de Paris. Elle fait son entrée au Nasdaq en décembre 2020 et parvient à lever près de 100 millions de dollars à cette occasion, afin de poursuivre son développement et notamment le lancement du premier essai de phase 3 de la molécule NBTXR3 aux États-Unis.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Biotechnology",
+  "siege": "Paris, France",
+  "effectif": 98,
+  "site": "https://www.nanobiotix.com",
+  "dirigeant": "Dr. Laurent  Levy Ph.D. (Co-Founder, President of the Executive Board & CEO)",
+  "resume_en": "Nanobiotix S.A. operates as a clinical-stage biotechnology that focuses on developing product candidates for the treatment of cancer and other unmet medical needs. Its lead product candidate is NBTXR3, a sterile aqueous suspension of crystalline hafnium oxide nanoparticles used for the treatment of soft tissue sarcoma, head and neck, liver, prostate, pancreatic, esophageal, rectal, and non-small cell lung cancer. The company has a partnership with Lian Oncology Limited to develop and commercialize NBTXR3 in China, South Korea, Singapore, and Thailand. Nanobiotix S.A. was incorporated in 2003 and is based in Paris, France.",
+  "capitalisation": 1390846976,
+  "chiffre_affaires": 11506000,
+  "ebitda": -29786000,
+  "resultat_net": -52866000,
+  "marge_nette": 0.0,
+  "marge_operationnelle": -2.57431,
+  "croissance_ca": -0.792,
+  "cours_ref": 27.3,
+  "objectif": 52.202,
+  "recommandation": "strong_buy",
+  "nb_analystes": 5,
+  "per_prev": "Infinity",
+  "rendement_div": 0.0,
+  "beta": 0.555,
+  "devise_comptes": "EUR"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Banco BPM",
+  "url": "https://fr.wikipedia.org/wiki/Banco_BPM",
+  "description_courte": "groupe bancaire italien",
+  "langue": "fr",
+  "resume": "Banco BPM est un groupe bancaire italien d'origine coopérative issu de la fusion au 1er janvier 2017 du Banco Popolare et de Banca Popolare di Milano. Il possède un double siège à Milan et à Vérone.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Le groupe est présent en Italie à la seule exception du Trentin-Haut-Adige. C'est le premier opérateur bancaire en Lombardie avec 15 % du marché. En 2017, le groupe possède environ une part de marché de 8,2 % nationalement avec 4 millions de clients, avec environ 2 300 agences et environ 23 000 employés."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "Verona, Italy",
+  "effectif": 18871,
+  "site": "https://www.bancobpm.it",
+  "dirigeant": "Mr. Giuseppe  Castagna (CEO & Director)",
+  "resume_en": "Banco BPM S.p.A. provides banking and financial products and services to individual, business, and corporate customers in Italy. The company operates through six segments: Commercial; Corporate and Investment Banking; Asset Management and Insurance; Other Partnerships; Finance; and Corporate Centre. It offers current account and digital services; safety deposit boxes; home, personal, property, and car and vehicle insurances; credit, telepass family, debit, payment, and prepaid cards; T3 Trading, web, and T3 mobile platforms; home and surrogacy mortgagees; long term car rental; personal loans, including salary-backed loan; calculate mortgage payments; mutual funds, insurance investment, saving, and certificate products; and supplementary pension securities comprising true life secure retirement and anima arts and crafts pension funds. The company also provides business current accounts; green and sustainable, ordinary financing, dedicated, subsidized, and condominium credit financing products; international payments and collections, trade and export finance, and digital international solutions; license plate, equipment, real estate, renewable energy, operating, and nautical leasing services; POS receipts; and RIBA, MAV and SDD collections.",
+  "capitalisation": 20556292096,
+  "chiffre_affaires": 5588335104,
+  "resultat_net": 1930087040,
+  "marge_nette": 0.34537998,
+  "marge_operationnelle": 0.46686,
+  "croissance_ca": 0.024,
+  "croissance_bpa": 0.003,
+  "roe": 0.1236,
+  "cours_ref": 13.655,
+  "objectif": 15.32143,
+  "recommandation": "hold",
+  "nb_analystes": 14,
+  "per": 10.585272,
+  "per_prev": 9.893852,
+  "rendement_div": 0.07498197,
+  "beta": 0.472,
+  "devise_comptes": "EUR"
+ }
+}

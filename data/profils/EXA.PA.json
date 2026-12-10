@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Exail Technologies",
+  "url": "https://fr.wikipedia.org/wiki/Exail_Technologies",
+  "description_courte": "groupe français Exail Technologie depuis 2022",
+  "langue": "fr",
+  "resume": "Exail Technologies, connue jusqu'en 2022 sous le nom de Groupe Gorgé, anciennement Finuchem, est une entreprise familiale de taille intermédiaire active dans la robotique civile et militaire (drones), la sécurité incendie et nucléaire, et l’impression 3D. La société est présente dans six pays, emploie 2 000 salariés dont 70 % de cadres, ingénieurs et techniciens spécialisés. Coté en bourse sur Euronext Paris, le groupe est détenu majoritairement par un actionnariat familial, la famille Gorgé (56 % du capital). En juillet 2026, Thales est en cours de rachat de la totalité des actions de cet actionnaire majoritaire.",
+  "activites": [
+   {
+    "titre": "Domaines d’activités",
+    "texte": "Le groupe est actif dans trois domaines liés à la sécurité et aux nouvelles technologies : les systèmes intelligents de sûreté (Exail) : systèmes destinés à agir en milieux hostiles et contraints pour l’Homme, pour des applications civiles et de défense (robotique mobile et solutions de simulation) ; la protection des installations à risques (Baumert, Seres Technologies, CLF Satrem) : portes de très haute sécurité venant équiper des bâtiments exploitant des matières radioactives (essentiellement des centrales nucléaires) et systèmes anti-incendie pour le secteur de l'industrie ; l'impression 3D (Prodways Group) : solutions d’impression 3D pour clients industriels."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Aerospace & Defense",
+  "siege": "Paris, France",
+  "effectif": 2332,
+  "site": "https://www.exail-technologies.com",
+  "dirigeant": "Mr. Raphael  Gorge (Chairman, MD & CEO)",
+  "resume_en": "Exail Technologies provides robotics, maritime, navigation, aerospace, and photonics technologies solutions in France, the rest of Europe, Africa, Americas, Oceania, and Asia. The company operates through the Navigation & Maritime Robotics and Advanced Technologies segments. It offers components, products, and systems. The company is also involved in the sale of navigation systems, positioning systems, and sonars; and the commercialization of drones and autonomous drone systems for maritime applications. In addition, it develops and sells photonic and quantum components, such as specialty optical fibers, optical modulators, quantum measurement instruments; and products using onboard communication equipment, simulators, and autonomous decision-making technologies. Exail Technologies was incorporated in 1988 and is headquartered in Paris, France.",
+  "capitalisation": 2197350656,
+  "chiffre_affaires": 532988000,
+  "ebitda": 57128000,
+  "resultat_net": 82361000,
+  "marge_nette": 0.15453,
+  "marge_operationnelle": 0.07367,
+  "croissance_ca": 0.247,
+  "roe": 0.31218,
+  "cours_ref": 129.5,
+  "objectif": 137.66667,
+  "recommandation": "none",
+  "nb_analystes": 6,
+  "dette_fp": 1.2079900000000001,
+  "per_prev": 32.924595,
+  "rendement_div": 0.0,
+  "beta": 1.126,
+  "devise_comptes": "EUR"
+ }
+}

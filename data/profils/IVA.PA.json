@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Inventiva",
+  "url": "https://fr.wikipedia.org/wiki/Inventiva",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Inventiva est une entreprise française biopharmaceutique dont le siège se situe à Daix. Elle développe deux candidats médicaments, lanifibranor et odiparcil, ainsi qu'un portefeuille de plusieurs programmes en stade préclinique. Elle est cotée à la bourse de Paris et au NASDAQ.",
+  "activites": [
+   {
+    "titre": "Produits en phase d'essais cliniques",
+    "texte": "Le Lanifibranor va entrer en phase III d'essais cliniques. Ce produit doit lutter contre la NASH (maladie du foie gras). l'Odiparcil, contre la mucopolysaccharidose (« MPS »). Une étude clinique de phase IIa avec 20 patients s'est terminée avec succès."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Biotechnology",
+  "siege": "Daix, France",
+  "effectif": 87,
+  "site": "https://inventivapharma.com",
+  "dirigeant": "Mr. Andrew  Obenshain (Chief Executive Officer)",
+  "resume_en": "Inventiva S.A., a clinical-stage biopharmaceutical company, focuses on the development of oral small molecule therapies for the treatment of metabolic dysfunction-associated steatohepatitis (MASH) and other diseases in France and internationally. It develops Lanifibranor, a novel peroxisome proliferator-activated receptor agonist that is in the NATiV3 Phase 3 clinical trial to treat adult patients with MASH; and Odiparcil for the treatment of patients with mucopolysaccharidoses. The company also develops TGF-ß, a pre-clinical program for the treatment of idiopathic pulmonary fibrosis. Inventiva S.A. was incorporated in 2011 and is headquartered in Daix, France.",
+  "capitalisation": 136288592,
+  "chiffre_affaires": 2456000,
+  "ebitda": -149059008,
+  "resultat_net": -247723008,
+  "marge_nette": 0.0,
+  "marge_operationnelle": -59.80945,
+  "croissance_ca": -0.767,
+  "roe": -9.89052,
+  "cours_ref": 0.57,
+  "objectif": 8.896,
+  "recommandation": "strong_buy",
+  "nb_analystes": 5,
+  "dette_fp": 2.35228,
+  "per_prev": -1.7715619,
+  "rendement_div": 0.0,
+  "beta": 0.943,
+  "devise_comptes": "EUR"
+ }
+}

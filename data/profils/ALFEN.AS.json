@@ -1,0 +1,30 @@
+{
+ "maj": "2026-12-10",
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Electrical Equipment & Parts",
+  "siege": "Almere, Netherlands",
+  "effectif": 909,
+  "site": "https://alfen.com",
+  "dirigeant": "Mr. Michael  Colijn (CEO & Member of the Management Board)",
+  "resume_en": "Alfen N.V., through its subsidiaries, designs, engineers, develops, produces, and services smart grid solutions, energy storage systems, and electric vehicle (EV) charging equipment in the Netherlands, Finland, and Belgium. The company offers in-house developed, produced, and an assembled range of secondary substations for grid operators; and microgrids and substations, as well as offerings to connect PV farms, EV fast-charging hubs, and industrial companies to the grid. It also provides smart and connected electric vehicle chargers for use at destinations, such as home, retail, workplace, and public locations; and stationary and mobile battery energy storage solutions for use in load balancing, peak shaving, grid frequency control, and energy trading. The company was founded in 1937 and is headquartered in Almere, the Netherlands.",
+  "capitalisation": 206393600,
+  "chiffre_affaires": 485576992,
+  "ebitda": 21095000,
+  "resultat_net": 660000,
+  "marge_nette": 0.0013600001,
+  "marge_operationnelle": 0.01653,
+  "croissance_ca": 0.236,
+  "roe": 0.00435,
+  "cours_ref": 9.49,
+  "objectif": 11.21667,
+  "recommandation": "hold",
+  "nb_analystes": 9,
+  "dette_fp": 0.29478000000000004,
+  "per": 316.33334,
+  "per_prev": 36.385246,
+  "rendement_div": 0.0,
+  "beta": 1.521,
+  "devise_comptes": "EUR"
+ }
+}

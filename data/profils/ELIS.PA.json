@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Elis (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Elis_(entreprise)",
+  "description_courte": "enterprise",
+  "langue": "fr",
+  "resume": "Elis est une entreprise française, fondée en 1969 et spécialisée dans le domaine du nettoyage et de l'hygiène.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Business Services",
+  "siege": "Saint-Cloud, France",
+  "effectif": 58445,
+  "site": "https://www.fr.elis.com/en",
+  "dirigeant": "Mr. Xavier  Martire (Chairman of the Management Board & CEO)",
+  "resume_en": "Elis SA provides flat linen, workwear, and hygiene and well-being solutions in France, Central Europe, Scandinavia, Eastern Europe, the United Kingdom, Ireland, Latin America, Southern Europe, and internationally. It offers accommodation, catering, and healthcare and social linens; workwear and personal protective equipment; beverage solutions, such as bottled water cooler, coffee bean machine, networked water cooler, and pod coffee machine; floor protection mats and mops; industrial wipers; and pest and rodent control, insect control, or disinfection services. The company provides washroom hygiene services, such as hand washing and drying, toilet hygiene and urinals, lavatories, and air fragrancing; and reusable cleanroom garments, footwear, goggles, and equipment solutions, as well as cleaning systems. In addition, it offers various solutions for collection and disposal of infectious waste. The company serves the catering, accommodation, healthcare and social welfare, industries, trade and retail, and services sectors, as well as public authorities and administration. The company was founded in 1883 and is headquartered in Saint-Cloud, France.",
+  "capitalisation": 5836487168,
+  "chiffre_affaires": 4910799872,
+  "ebitda": 1525699968,
+  "resultat_net": 377800000,
+  "marge_nette": 0.07693,
+  "marge_operationnelle": 0.1302,
+  "croissance_ca": 0.049,
+  "croissance_bpa": 0.075,
+  "roe": 0.10718001,
+  "cours_ref": 24.42,
+  "objectif": 30.05625,
+  "recommandation": "strong_buy",
+  "nb_analystes": 16,
+  "dette_fp": 1.38656,
+  "per": 15.960785,
+  "per_prev": 11.23151,
+  "rendement_div": 0.019401778,
+  "beta": 1.175,
+  "devise_comptes": "EUR"
+ }
+}

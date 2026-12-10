@@ -1,0 +1,41 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Genfit",
+  "url": "https://fr.wikipedia.org/wiki/Genfit",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Genfit est une société de biotechnologie française. Ses recherches et essais cliniques, dans les domaines des maladies cardio-vasculaires et des maladies du foie, notamment d'origine métabolique, n'ont pas permis, depuis 1999, la mise sur le marché d'un médicament. Genfit est également présente dans la mise au point de technologie de diagnostic médical. Elle est cotée à la bourse de Paris depuis 2006 et sur le NASDAQ depuis 2019.",
+  "activites": [
+   {
+    "titre": "Historique et activité",
+    "texte": "Genfit est créée le 15 septembre 1999 à Lille par Jean-François Mouney et Florence Séjourné avec le renfort des professeurs Bart Staels et Jean-Charles Fruchart. Genfit se développe grâce à des contrats de collaboration de recherche pluri-annuels avec des laboratoires pharmaceutiques et des institutions académiques. Dès le début, « 23 employés travaillent dans les locaux de l'institut Pasteur de Lille » en attendant la construction du siège social fin 2000. Les recherches portent sur le développement de médicaments contre les maladies cardio-vasculaires et l'obésité. En novembre 2005, la société est détenue par Sanofi-Aventis, UCB-Pharma, Merck et Servier (en 2002 ces laboratoires ont financé Genfit pour un total de 27 millions d'euros)."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Biotechnology",
+  "siege": "Loos, France",
+  "effectif": 180,
+  "site": "https://www.genfit.com",
+  "dirigeant": "Mr. Pascal  Caisey (Deputy CEO & COO)",
+  "resume_en": "Genfit S.A., together with its subsidiaries, engages in the research and development of medicines and diagnostic solutions in France and internationally. The company offers elafibranor for the treatment of primary biliary cholangitis; and NIS, a non-invasive diagnostic technology for the treatment of metabolic dysfunction-associated steatohepatitis. It also develops elafibranor, which is in Phase 3 clinical trial for the treatment of primary sclerosing cholangitis; GNS561, which is in Phase 1b clinical trial for the treatment of cholangiocarcinoma; and G1090N/NTZ, which is in Phase 1 clinical trial for the treatment of acute-on-chronic liver failure continuum. In addition, the company is involved in the development of drugs in preclinical stage, including SRT-015, CLM-022, and EViv for the treatment of acute-on-chronic liver failure continuum; VS-02-HE for the treatment of hepatic encephalopathy; and VS-01-HAC (UCD/OA) for the treatment of hyperammonemic crises, urea cycle disorder, and organic acidemias. It has strategic partnerships with Ipsen for the development and commercialization of elafibranor; and Labcorp for the development and commercialization of NASHnext, a blood-based molecular diagnostic test, as well as TS-01, a diagnostic tool for blood ammonia levels. The company was incorporated in 1999 and is headquartered in Loos, France.",
+  "capitalisation": 561133312,
+  "chiffre_affaires": 59489000,
+  "ebitda": -60488000,
+  "resultat_net": -102132000,
+  "marge_nette": -1.7168201,
+  "marge_operationnelle": -1.04813,
+  "croissance_ca": -0.32,
+  "roe": -51.89634,
+  "cours_ref": 11.2,
+  "objectif": 21.64,
+  "recommandation": "strong_buy",
+  "nb_analystes": 5,
+  "per_prev": 15.555554,
+  "rendement_div": 0.0,
+  "beta": 1.189,
+  "devise_comptes": "EUR"
+ }
+}

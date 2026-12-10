@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Ayvens",
+  "url": "https://fr.wikipedia.org/wiki/Ayvens",
+  "description_courte": "filiale du groupe Société générale spécialisée dans la location longue durée et la gestion de parc automobile",
+  "langue": "fr",
+  "resume": "Ayvens est une multinationale française de gestion de flotte et de location longue durée de véhicules, filiale de la Société générale. Elle est issue du rachat du Néerlandais LeasePlan par ALD Automotive en 2024. Elle est cotée à la bourse de Paris sous le code AYV (anciennement ALD).",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Rental & Leasing Services",
+  "siege": "Puteaux, France",
+  "effectif": 13000,
+  "site": "https://www.ayvens.com",
+  "dirigeant": "Mr. Philippe  de Rovira (CEO & Director)",
+  "resume_en": "Ayvens provides service leasing and vehicle fleet management services in the France, Rest of Europe, Latin America, Asia, and internationally. Its products and services include full-service leasing, fleet management, mobility solutions, consultancy services, car auctions, and sale or lease back for fleet managers and drivers. The company was formerly known as ALD S.A. and changed its name to Ayvens in May 2024. Ayvens was incorporated in 1998 and is headquartered in Puteaux, France. Ayvens operates as a subsidiary of Société Générale Société anonyme.",
+  "capitalisation": 7578664448,
+  "chiffre_affaires": 25023299584,
+  "ebitda": 3120049920,
+  "resultat_net": 915400000,
+  "marge_nette": 0.03941,
+  "marge_operationnelle": 0.122770004,
+  "croissance_ca": -0.024,
+  "croissance_bpa": -0.067,
+  "roe": 0.08773,
+  "cours_ref": 10.01,
+  "objectif": 11.52222,
+  "recommandation": "buy",
+  "nb_analystes": 9,
+  "dette_fp": 3.2367399999999997,
+  "per": 8.555556,
+  "per_prev": 7.43779,
+  "rendement_div": 0.058128078,
+  "beta": 0.797,
+  "devise_comptes": "EUR"
+ }
+}

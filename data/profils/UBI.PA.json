@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Ubisoft",
+  "url": "https://fr.wikipedia.org/wiki/Ubisoft",
+  "description_courte": "entreprise française de jeux vidéo",
+  "langue": "fr",
+  "resume": "Ubisoft (anciennement Ubi Soft Entertainment) est une entreprise française de développement, d'édition et de distribution de jeux vidéo. Elle est créée en mars 1986 par les cinq frères Guillemot. Ubisoft est détenteur de nombreuses franchises à succès telles que Rayman, Les Lapins crétins, Prince of Persia, Assassin's Creed, Far Cry, Watch Dogs, Just Dance, TrackMania et Tom Clancy's. La société s'est diversifiée en transposant ses franchises de jeux vidéo dans les domaines de la bande dessinée depuis 2009 avec Les Deux Royaumes et du cinéma et de la télévision depuis 2011 avec sa filiale Ubisoft Film & Television.",
+  "activites": [
+   {
+    "titre": "Sièges et filiales de distribution",
+    "texte": "Les bureaux parisien d'Ubisoft sont situés à Paris, Montreuil et plus récemment Saint-Mandé à proximité du Bois de Vincennes dans un bâtiment de 25000m² baptisé le Floresco développé par le groupe hôtelier et foncier Euroéquipements du milliardaire Olivier Pelat. Le Floresco accueille le siège d'Ubisoft Monde, Ubisoft Sud Europe, Ubisoft Films et télévision Paris et Ubisoft Mobile. Le siège social de la société Ubisoft Entertainment est situé à Carentoir dans le Morbihan en Bretagne depuis 2021. San Francisco (États-Unis) accueille le siège de la région Amérique du Nord, Centrale et du Sud (NCSA) depuis 1996. La structure compte 350 collaborateurs travaillant dans les domaines du marketing, de la vente, de la communication, de la création, de la finance."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Communication Services",
+  "industrie": "Electronic Gaming & Multimedia",
+  "siege": "Saint-Mandé, France",
+  "effectif": 15486,
+  "site": "https://www.ubisoft.com",
+  "dirigeant": "Mr. Yves  Guillemot (Co-Founder, Chairman, CEO, President & Chief Creative Officer)",
+  "resume_en": "Ubisoft Entertainment SA produces, publishes, distributes, and operates video games for consoles, PC, smartphones, and tablets in physical and digital formats in Europe, North America, and internationally. It designs and develops software, including scenarios, animation, gameplay, layouts, and game rules, as well as design tools and game engines. The company was incorporated in 1986 and is headquartered in Saint-Mandé, France.",
+  "capitalisation": 489657632,
+  "chiffre_affaires": 1411500032,
+  "ebitda": -1413100032,
+  "resultat_net": -1609699968,
+  "marge_nette": -1.14042,
+  "marge_operationnelle": -0.87736,
+  "croissance_ca": 0.024,
+  "roe": -1.1696,
+  "cours_ref": 3.522,
+  "objectif": 5.05417,
+  "recommandation": "hold",
+  "nb_analystes": 12,
+  "dette_fp": 1.53482,
+  "per_prev": -93.29802,
+  "rendement_div": 0.0,
+  "beta": -0.085,
+  "devise_comptes": "EUR"
+ }
+}

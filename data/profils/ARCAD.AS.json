@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Arcadis",
+  "url": "https://fr.wikipedia.org/wiki/Arcadis",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Arcadis est une société d'ingénierie, de conseil et de gestion de projets dont le siège social est à Amsterdam aux Pays-Bas. Elle emploie 36 000 personnes à travers le monde et a réalisé un chiffre d'affaires de 4 milliards d'euros en 2022. En France, 770 personnes travaillent chez Arcadis, générant un chiffre d'affaires annuel de 94 millions d'euros. Son activité repose sur 4 domaines de compétence : infrastructure, eau, environnement, bâtiment. Ses domaines d'intervention sont : assistance à maîtrise d'ouvrage, maîtrise d'œuvre, contrôle, assistance à entreprise et assistance aux gestionnaires. Arcadis se situe au 3e rang des ingénieries mondiales et n°1 en Europe. Cotée sur Euronext Amsterdam et le LSE ; elle fait partie des indices AMX et Next 150.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "L'activité de Arcadis est structurée en 4 secteurs : Infrastructure Eau Environnement Bâtiment"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Engineering & Construction",
+  "siege": "Amsterdam, Netherlands",
+  "effectif": 31361,
+  "site": "https://www.arcadis.com",
+  "dirigeant": "Ms. Heather L. Polinsky (Chair of the Executive Board & CEO)",
+  "resume_en": "Arcadis NV engages in the design, engineering, architecture, and consultancy solutions for natural and built assets in The Americas, Europe, the Middle East, and the Asia Pacific. The company operates through Places, Mobility, Resilience, and Intelligence segments. It provides architecture and urbanism services; and asset management services, such as asset management strategy and planning, asset management decision making and operational optimization, life cycle planning and asset management systems, asset information/condition assessment, risk and review, organization and people, and asset management/O&M. The company also provides business advisory services, including asset strategy and performance, business transformation and resiliency, investment and finance, operations and maintenance, and technology and information; contract solutions; cost and commercial management services; and design and engineering solutions for highways, railways, bridges, tunnels, power utilities, water utilities, ports and waterways, geotechnics, architecture, and structures, as well as building mechanical, electrical, and plumbing. In addition, it offers digital environmental health safety and sustainability, environmental restoration, and project management solutions.",
+  "capitalisation": 4202325760,
+  "chiffre_affaires": 4901000192,
+  "ebitda": 341000000,
+  "resultat_net": 204000000,
+  "marge_nette": 0.04162,
+  "marge_operationnelle": 0.0657,
+  "croissance_ca": 0.011,
+  "croissance_bpa": 0.009,
+  "roe": 0.19146,
+  "cours_ref": 48.94,
+  "objectif": 50.9375,
+  "recommandation": "buy",
+  "nb_analystes": 8,
+  "dette_fp": 1.25856,
+  "per": 21.004292,
+  "per_prev": 13.499573,
+  "rendement_div": 0.021315468,
+  "beta": 0.735,
+  "devise_comptes": "EUR"
+ }
+}

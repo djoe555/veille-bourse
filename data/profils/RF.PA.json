@@ -1,0 +1,45 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Eurazeo",
+  "url": "https://fr.wikipedia.org/wiki/Eurazeo",
+  "description_courte": "société d'investissement",
+  "langue": "fr",
+  "resume": "Eurazeo est une société d'investissement française créée en avril 2001, née de la fusion entre Azeo et Eurafrance. En 2026, l'entreprise gère 40 milliards d'euros d'actifs sous gestion dans un portefeuille de plus de 650 entreprises du segment des moyennes capitalisations.",
+  "activites": [
+   {
+    "titre": "Activité et structure",
+    "texte": "Le groupe Eurazeo est une entreprise de gestion d’actifs sur les marchés privés structurée autour de 3 expertises majeures : private equity, private debt et real assets. Eurazeo Capital : le pôle qui investit dans les entreprises valorisées à plus de 150/200 millions d’euros. Eurazeo PME : le pôle d’investissement pour les petites et moyennes entreprises, dont la valorisation est inférieure à 150/200 millions d’euros. En 2018, l’entité devient actionnaire majoritaire de Shark, fabricant d’accessoires de protection pour moto. Eurazeo PME a été actionnaire de Léon de Bruxelles. Eurazeo Growth : le pôle consacré à l’investissement pour la transformation des entreprises (croissance, internationalisation, etc.). Eurazeo Growth est issu de la fusion entre Idinvest Growth et Eurazeo Croissance."
+   },
+   {
+    "titre": "Services",
+    "texte": "Europcar : introduite en bourse en juin 2015 par Eurazeo, cette dernière se retire de son capital en 2021; Elis : introduite en bourse en 2015 par Eurazeo, cette dernière cède sa participation en 2019. Apcoa : en 2007, Eurazeo fait l’acquisition d’Apcoa, le leader européen des parkings; Grape Hospitality : en 2016, Eurazeo fait l’acquisition de 85 hôtels, pour en céder une partie en 2024; B&B Hotels : en 2016, Eurazeo cède B&B Hotels à Carlyle; Edenred : en 2013, Eurazeo cède 10,2 % des parts qu’il possédait dans Edenred; Apax Partners : Eurazeo rentre dans le capital en 2018 de l’entreprise spécialisée dans la sécurisation de sites sensibles, pour annoncer céder ses parts en 2022; Accor : Eurazeo est entré au capital d’AccorHotels en 2005. En 2016, le groupe et Eurazeo Patrimoine réalisent un investissement commun dans des hôtels en Europe."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Asset Management",
+  "siege": "Paris, France",
+  "effectif": 451,
+  "site": "https://www.eurazeo.com/en",
+  "dirigeant": "Mr. Christophe M. Baviere (CEO & Chairman of the Executive Board)",
+  "resume_en": "Eurazeo SE is a private equity and venture capital firm specializing in growth capital, series C, acquisitions, leveraged buyouts, and buy-ins of a private company, and investments in upper mid-market, mid-market and listed public companies, small- and mid-cap healthcare companies, equity in the small-mid and mid-large buyout segments. The firm seeks to invest in medium-sized or large companies, SMEs, high growth companies, and real estate management and investment activities. It does not have any restrictions regarding the sectors in which it invests but prefers to invest in smart cities, services, leisure and mobility, real estate, fintech, investment activities, distribution, industry, luxury, consumer goods, business services, consumer and retail brands, and health sectors. The firm seeks to invest in consumer brands with a focus on beauty, digital health, life science, tech, financial services, personal care, household care, juvenile products, apparel, wellness, accessories, home, jewellery, leisure, health, fitness, beverage, and food companies based in United States and Europe. It typically invests in companies with a differentiated concept and global growth potential. The firm identifies companies upstream, carefully selecting them primarily from sectors driven by digital transformation and focusing on changes in lifestyle and consumption (mobility, online buying, collaboration models, etc.",
+  "capitalisation": 3191377152,
+  "chiffre_affaires": 350871008,
+  "ebitda": -3174000,
+  "resultat_net": -101152000,
+  "marge_nette": -0.28829,
+  "marge_operationnelle": -0.017070001,
+  "roe": -0.01771,
+  "cours_ref": 50.7,
+  "objectif": 70.56667,
+  "recommandation": "none",
+  "nb_analystes": 6,
+  "dette_fp": 0.26332,
+  "per_prev": 5.768351,
+  "rendement_div": 0.057254903,
+  "beta": 1.157,
+  "devise_comptes": "EUR"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Gaztransport et Technigaz",
+  "url": "https://fr.wikipedia.org/wiki/Gaztransport_et_Technigaz",
+  "description_courte": "entreprise française d'ingénierie navale",
+  "langue": "fr",
+  "resume": "Gaztransport et Technigaz (également désignée par le sigle GTT) est une société française d'ingénierie navale dont le siège est situé à Saint-Rémy-lès-Chevreuse (Yvelines). Issue de la fusion des entreprises Technigaz et Gaztransport, GTT est en 2014 le leader mondial de la fabrication de systèmes de confinement à membrane cryogénique pour le stockage et le transport en mer de gaz naturel liquéfié. En 2012, la société occupe 95 % du marché de l'équipement en cuves de méthaniers, celui-ci étant en très forte croissance. GTT a développé plusieurs technologies qui permettent de maintenir le gaz naturel liquéfié (GNL) à une température de -163℃ afin qu'il reste liquide, entraînant ainsi un important gain de place et de masse pour les navires méthaniers. Ses principaux clients sont les chantiers navals asiatiques avec 88,8 % de ventes enregistrées en Corée du Sud (Hyundai Heavy Industries, Daewoo Shipbuilding & Marine Engineering et Samsung Heavy Industries) et 7,7 % en Chine (Hudong-Zhonghua (CSSC), Jiangnan shipyard, Dalian shipbuilding Industries Co. Ltd, China Merchant Heavy Industries Jiangsu (CMHI), YangZiJiang), puis 0,8 % en Russie, 0,8 % en Norvège (Vard) et 0,5 % en France (CMA-CGM) en 2020.",
+  "activites": [
+   {
+    "titre": "Activités commerciales",
+    "texte": "Ses sources de revenus en 2021 se répartissent comme suit : - perception de redevances (96,3 %) : revenus issus de la construction des méthaniers (89,1 % du CA 2020), des unités flottantes de stockage et de regazéification du GNL (6,3 %), des unités flottantes de production, de stockage et déchargement du GNL (1,1 %), des réservoirs terrestres de stockage du GNL (0,3 %), et autres (3,2 %) ; - ventes de services (3,7 %) : services d'ingénierie, de conseil, de formation, d'assistance à la maintenance et de réalisation d'études techniques."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas Equipment & Services",
+  "siege": "Saint-Rémy-lès-Chevreuse, France",
+  "effectif": 732,
+  "site": "https://www.gtt.fr",
+  "dirigeant": "Mr. Francois  Michel (Chief Executive Officer)",
+  "resume_en": "Gaztransport & Technigaz SA, a technology and engineering company, provides cryogenic membrane containment systems for the maritime transportation and storage of liquefied gases in South Korea, China, and internationally. It operates through the Core Business and Hydrogen segments. The. company offers onshore membrane storage tank solutions for the storage of LNG (Liquefied Natural Gas); LNG floating storage solution; solutions for the transportation and storage of other liquefied gases such as ethane, ethylene, propane, butane, and propylene; solutions for the offshore LNG industry, including floating storage and regasification units (FSRUs), floating storage and unloading units (FLNGs), and floating storage units (FSUs); and consultancy services, engineering studies, operational support, and maintenance and repairs of GTT membrane systems. It also sells decision-making support tools for ship-owners and operators, including data analysis and vessel performance optimization; designs and assembles electrolysers to produce green hydrogen from renewable energy; and adapts containment technology for LNG-fuelled vessels. It serves ship-owners, gas companies, terminal operators, and shipyards. Gaztransport & Technigaz SA was founded in 1963 and is headquartered in Saint-Rémy-lès-Chevreuse, France.",
+  "capitalisation": 7411863040,
+  "chiffre_affaires": 801699968,
+  "ebitda": 542300032,
+  "resultat_net": 444000000,
+  "marge_nette": 0.55382,
+  "marge_operationnelle": 0.70088995,
+  "croissance_ca": -0.004,
+  "croissance_bpa": 0.166,
+  "roe": 0.79594004,
+  "cours_ref": 200.0,
+  "objectif": 233.83333,
+  "recommandation": "none",
+  "nb_analystes": 12,
+  "dette_fp": 0.16626000000000002,
+  "per": 17.094017,
+  "per_prev": 16.3159,
+  "rendement_div": 0.045697328,
+  "beta": 0.416,
+  "devise_comptes": "EUR"
+ }
+}

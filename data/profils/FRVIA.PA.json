@@ -1,0 +1,46 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Forvia",
+  "url": "https://fr.wikipedia.org/wiki/Forvia",
+  "description_courte": "groupe français d'ingénierie et de production d'équipements automobiles",
+  "langue": "fr",
+  "resume": "Forvia (anciennement Faurecia jusqu'en 2022) est un groupe français d'ingénierie et de production d'équipements automobiles. L’entreprise développe, fabrique et commercialise des équipements destinés aux constructeurs automobiles : sièges, systèmes d’intérieur (planches de bord, panneaux de portes, éléments de décoration et modules acoustiques…), technologies de contrôle des émissions (échappements, réservoir à hydrogène, packs de batterie).",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "En 2013, Faurecia est le leader mondial de l’intérieur du véhicule et des technologies de contrôle des émissions. Au 31 décembre 2012, l'entreprise est présente dans 34 pays, via 320 sites et 30 centres de R&D, avec environ 94 000 salariés dont 5 500 ingénieurs et techniciens (61 000 en 2007, 58 000 en 2008, 62 000 en 2009, 75 000 en 2010). Le groupe s'est structuré autour de 4 activités : Faurecia Automotive Seating : mécanismes et structures de siège ; Faurecia Interiors : intérieur du véhicule ; Faurecia Clean Mobility (autrefois Faurecia Control des Émissions) : technologies de contrôle des émissions ; Faurecia Clarion Electronics (depuis le 01/04/2019) : électronique embarquée et systèmes d'aide à la conduite automobile (acronyme anglais ADAS) à basse vitesse."
+   },
+   {
+    "titre": "Implantations",
+    "texte": "Le siège social du groupe se trouve à Nanterre. Le groupe est présent dans 34 pays avec 320 sites et 30 centres majeurs de R&D. (chiffres 2013). En 2013, Faurecia est principalement présent en : Allemagne, Autriche, Belgique (Forest), Espagne, France, Italie, Luxembourg, Pays-Bas, Pologne, Portugal, République tchèque, Roumanie, Royaume-Uni, Russie, Slovaquie ; Argentine, Brésil, Uruguay ; États-Unis, Mexique, Canada ; Chine, Corée du Sud, Inde, Japon, Thaïlande, Turquie ; Afrique du Sud, Maroc, Tunisie."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Auto Parts",
+  "siege": "Nanterre, France",
+  "effectif": 103434,
+  "site": "https://www.forvia.com",
+  "dirigeant": "Dr. Martin  Fischer (CEO & Director)",
+  "resume_en": "Forvia SE, together with its subsidiaries, manufactures and sells automotive technology solutions in France, Germany, other European countries, other Europe, the Middle East, Africa, the Americas, Asia, and internationally. It operates through Seating, Interiors, Clean Mobility, Electronics, Lighting, and Lifecycle Solutions segments. The Seating segment designs and manufactures vehicle seats, seating frames, and adjustment mechanisms. The Interiors segment designs, manufactures, and assembles instrument panels, door panels, and modules. The Clean Mobility segment designs and manufactures exhaust systems, solutions for fuel cell electric vehicles, and aftertreatment solutions for commercial vehicles. The Electronics segment designs and manufactures display technologies, driver assistance systems, and cockpit electronics, including HELLA electronics and Clarion electronics. The Lighting segment designs and manufactures lighting technologies. The Lifecycle Solutions segment provides solutions extending the vehicle lifecycle, as well as workshop equipment and special original equipment. The company was formerly known as Faurecia S.E. and changed its name to Forvia SE in June 2023. Forvia SE was founded in 1914 and is headquartered in Nanterre, France.",
+  "capitalisation": 1727898880,
+  "chiffre_affaires": 20869599232,
+  "ebitda": 2059699968,
+  "resultat_net": -1270599936,
+  "marge_nette": -0.0872,
+  "marge_operationnelle": 0.05258,
+  "croissance_ca": -0.043,
+  "roe": -0.2566,
+  "cours_ref": 8.832,
+  "objectif": 14.06538,
+  "recommandation": "buy",
+  "nb_analystes": 13,
+  "dette_fp": 2.54917,
+  "per_prev": 3.83167,
+  "rendement_div": 0.0,
+  "beta": 1.581,
+  "devise_comptes": "EUR"
+ }
+}

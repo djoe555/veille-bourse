@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Veolia",
+  "url": "https://fr.wikipedia.org/wiki/Veolia",
+  "description_courte": "multinationale française spécialiste des domaines de l'environnement et de l’énergie",
+  "langue": "fr",
+  "resume": "Veolia (autrefois Veolia Environnement, Vivendi Environnement et précédemment Compagnie générale des eaux) est une multinationale française, leader mondial des services collectifs. Veolia vend, à des collectivités locales et entreprises, des services de gestion du cycle de l'eau, gestion et valorisation des déchets et gestion de l’énergie. En 2025, le groupe Veolia emploie de 215 000 salariés sur les cinq continents pour un chiffre d'affaires de 44,396 milliards d'euros et un résultat net de 1 643 millions d'euros. L'entreprise est cotée à la bourse de Paris sous l'indice VIE et l'a été à la bourse de New York jusqu'à son retrait volontaire en 2014. Estelle Brachlianoff est directrice générale depuis juillet 2022. Antoine Frérot est président. Fin 2020, Veolia reprend 29,9 % de son concurrent Suez, une fusion dont les termes sont signés en mai 2021.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Le groupe intervient dans les secteurs de l'eau, de l'énergie et des déchets. Il est présent sur les cinq continents et compte 215 000 salariés en 2026. En 2025, le groupe Veolia comptait 110 millions d'usagers pour ses services de fourniture d'eau potable et 97 millions pour l'assainissement. Il déclare avoir produit près de 45 térawattheures et valorisé 64 millions de tonnes de déchets. Son chiffre d'affaires consolidé est de 44,4 milliards d’euros pour un résultat net de 1 643 millions d’euros. La société est cotée à la bourse de Paris sous l'indice VIE, Fortune 500, SBF 120."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Waste Management",
+  "siege": "Aubervilliers, France",
+  "effectif": 203100,
+  "site": "https://www.veolia.com",
+  "dirigeant": "Ms. Estelle K. Brachlianoff (CEO & Director)",
+  "resume_en": "Veolia Environnement SA designs and provides water, waste, and energy management solutions. It operates through France and Hazardous Waste Europe; Europe; Americas, Asia Pacific, Africa Middle-East; Water Technologies; and Other segments. The company is involved in resource management; production, treatment, distribution, and delivery of drinking and industrial process water; customer relationship management; collection, treatment, and recycling of wastewater; provision of organic matter, salts, metals, complex molecules, and energy; design and construction of water treatment and network infrastructure; and sale of water treatment equipment, technologies, and facilities. It also provides waste collection, product and waste material recovery, and waste-to-energy processing, including sale of recycled products; material recovery of organic waste; dismantling and remediation; hazardous waste processing and treatment; urban cleaning; and industrial maintenance and cleaning services.",
+  "capitalisation": 26395854848,
+  "chiffre_affaires": 44541001728,
+  "ebitda": 5768999936,
+  "resultat_net": 1254000000,
+  "marge_nette": 0.027880002,
+  "marge_operationnelle": 0.07874,
+  "croissance_ca": 0.007,
+  "croissance_bpa": 0.056,
+  "roe": 0.13434,
+  "cours_ref": 36.06,
+  "objectif": 38.31667,
+  "recommandation": "buy",
+  "nb_analystes": 18,
+  "dette_fp": 2.5025899999999996,
+  "per": 20.843931,
+  "per_prev": 13.706024,
+  "rendement_div": 0.04120879,
+  "beta": 0.953,
+  "devise_comptes": "EUR"
+ }
+}

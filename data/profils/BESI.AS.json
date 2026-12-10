@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-10",
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Semiconductor Equipment & Materials",
+  "siege": "Duiven, Netherlands",
+  "effectif": 2001,
+  "site": "https://www.besi.com",
+  "dirigeant": "Mr. Richard W. Blickman (Chairman of Management Board, President & CEO)",
+  "resume_en": "BE Semiconductor Industries N.V. develops, manufactures, markets, sells, and services semiconductor assembly equipment for the semiconductor and electronics industries in the Netherlands, Switzerland, Austria, Singapore, Malaysia, and internationally. It operates through three segments: Die Attach, Packaging, and Plating. The company offers single chip, multi chip, multi module, flip chip, epoxy and soft solder die bonding systems, hybrid, TCB and embedded bridge die bonding, die lid attach, and fan out wafer level packaging systems; and conventional, ultra-thin and wafer level molding, trim and form, and singulation systems. It also provides tin, copper, precious metal and solar plating systems, and related process chemicals; and tooling, conversion kits, spare parts, and other services. The company sells its products under the Fico, Meco, Datacon, and Esec brands. It serves multinational chip manufacturers, foundries, assembly subcontractors and electronics, and industrial companies. BE Semiconductor Industries N.V. was incorporated in 1995 and is headquartered in Duiven, the Netherlands.",
+  "capitalisation": 10648088576,
+  "chiffre_affaires": 884499008,
+  "ebitda": 370708992,
+  "resultat_net": 290579008,
+  "marge_nette": 0.32852,
+  "marge_operationnelle": 0.40543,
+  "croissance_ca": 1.135,
+  "croissance_bpa": 3.149,
+  "roe": 0.56796,
+  "cours_ref": 134.7,
+  "objectif": 217.14285,
+  "recommandation": "buy",
+  "nb_analystes": 21,
+  "dette_fp": 0.53668,
+  "per": 37.107437,
+  "per_prev": 20.810963,
+  "rendement_div": 0.01169504,
+  "beta": 1.373,
+  "devise_comptes": "EUR"
+ }
+}

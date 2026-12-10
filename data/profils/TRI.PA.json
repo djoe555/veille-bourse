@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Trigano (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Trigano_(entreprise)",
+  "description_courte": "groupe d'entreprises français spécialisé dans la fabrication de véhicules et d'équipements de loisirs",
+  "langue": "fr",
+  "resume": "Trigano est un groupe d'entreprises français créé en 1935 par Edgard Trigano, spécialisé dans la conception, la fabrication et la commercialisation de véhicules et d'équipements de loisirs. Acteur du marché du camping-car en France et en Europe, l'entreprise commercialise également du matériel de camping, des remorques, des caravanes et des services liés.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "L’activité du groupe Trigano s’organise autour de deux familles de produits, dont principalement, 24 marques de camping-cars en 2018 :"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Recreational Vehicles",
+  "siege": "Paris, France",
+  "site": "https://trigano.com",
+  "dirigeant": "Mr. Michel  Freiche (GM, CEO & Member of the Management Board)",
+  "resume_en": "Trigano S.A., together with its subsidiaries, designs, manufactures, and distributes leisure vehicles and trailers in France, Germany, the United Kingdom, Benelux, Italy, Spain, Northern Europe, and internationally. The company offers tents, caravans, motorhomes and mobile homes; accessories and other services; and mobile homes, trailers, garden equipment, camping equipment, and campsites. Trigano S.A. was founded in 1935 and is based in Paris, France.",
+  "capitalisation": 2410421504,
+  "chiffre_affaires": 3800000000,
+  "ebitda": 435300000,
+  "resultat_net": 285600000,
+  "marge_nette": 0.07516,
+  "marge_operationnelle": 0.095290005,
+  "croissance_ca": 0.018,
+  "croissance_bpa": 0.244,
+  "roe": 0.13245,
+  "cours_ref": 128.2,
+  "objectif": 171.5,
+  "recommandation": "strong_buy",
+  "nb_analystes": 8,
+  "dette_fp": 0.06033,
+  "per": 9.712121,
+  "per_prev": 8.12785,
+  "rendement_div": 0.03504673,
+  "beta": 1.112,
+  "devise_comptes": "EUR"
+ }
+}

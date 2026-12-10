@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Teleperformance",
+  "url": "https://fr.wikipedia.org/wiki/Teleperformance",
+  "description_courte": "multinationale d'origine française",
+  "langue": "fr",
+  "resume": "TP, anciennement Teleperformance, est une multinationale d'origine française. Leader mondial des centres d'appels, elle se diversifie à partir de 2017, et ajoute à la gestion multicanal de la relation client des services de sous-traitance de fonctions de back-office et une activité de modération des médias sociaux. Le groupe emploie plus de 490 000 personnes et réalise un chiffre d'affaires de 8,2 milliards d'euros en 2023. Il est coté au CAC 40 entre juin 2020 et septembre 2025. TP est adhérent au Syndicat des professionnels des centres de contacts.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "En 2021, le groupe TP emploie près de 420 000 personnes dans 88 pays et a réalisé un chiffre d'affaires de 7,1 milliards d’euros. Le groupe TP compte 341 centres de contacts à travers 88 pays. Il est présent notamment aux États-Unis, au Canada, au Royaume-Uni, au Brésil, au Chili, en Inde, en Chine, en Égypte, en Australie, aux Philippines, au Mexique, en Colombie, au Costa Rica, en République dominicaine, en Norvège, en Suède, en Italie, au Portugal, en Grèce, aux Pays-Bas, au Maroc, à Madagascar, en Tunisie, en Russie, en Allemagne, au Pérou depuis août 2017 ... En 2023 à la suite du rachat de Majorel, Téléperformance est également en Côte d'Ivoire, au Sénégal, au Togo, au Ghana et en France."
+   },
+   {
+    "titre": "Violation des droits sociaux dans les filiales étrangères",
+    "texte": "Le 10 novembre 2022, le cours de bourse de Teleperformance plonge de 35,59 % à la suite de révélations du Time, selon lesquelles il serait visé par une enquête du ministère colombien du travail, pour des violations des droits syndicaux, des conditions de travail traumatisantes et des salaires trop bas. Les travailleurs auraient été tenus de voir des contenus d'une violence particulière et entravés dans leurs tentatives de syndicalisation."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Business Services",
+  "siege": "Paris, France",
+  "effectif": 446716,
+  "site": "https://www.tp.com",
+  "dirigeant": "Mr. Jorge  Amar (Chief Executive Officer & Director)",
+  "resume_en": "Teleperformance SE, together with its subsidiaries, operates as a digital business services company in France and internationally. The company operates in Core Services and Specialized Services segments. The company offers customer relationship, technical assistance, and customer acquisition services; business processes management, and back office and digital platform services; online interpretation, visa application management, health management, recruitment process outsourcing advisory and assistance, and accounts receivable credit management services. It also provides digital CX, trust and safety, artificial intelligence, real-time speech understanding, StoryfAI application, TP microservices, and video CX; back-office processing, integrated sales, finance and accounting, smartshoring, work-at-home, multilingual services, ad sales, and rebadging solutions; advanced analytics, business process optimization, business transformation consulting, and technology services; and claims management, collection services, interpretation and translation, recruitment process outsourcing, visa and consular services, and healthcare support. The company serves automotive, energy and utilities, media, government, technology, travel, hospitality, cargo, banking and financial services, healthcare, insurance, retail and e-commerce, telecom, and video games industries. The company was incorporated in 1910 and is based in Paris, France.",
+  "capitalisation": 3687948544,
+  "chiffre_affaires": 9976000512,
+  "ebitda": 1575299968,
+  "resultat_net": 464000000,
+  "marge_nette": 0.04651,
+  "marge_operationnelle": 0.11541,
+  "croissance_ca": -0.046,
+  "croissance_bpa": -0.116,
+  "roe": 0.11395001,
+  "cours_ref": 62.98,
+  "objectif": 73.14667,
+  "recommandation": "hold",
+  "nb_analystes": 15,
+  "dette_fp": 1.20367,
+  "per": 8.254259,
+  "per_prev": 4.6574917,
+  "rendement_div": 0.068306014,
+  "beta": 0.686,
+  "devise_comptes": "EUR"
+ }
+}

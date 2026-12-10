@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Eutelsat",
+  "url": "https://fr.wikipedia.org/wiki/Eutelsat",
+  "description_courte": "télécoms et télévision par satellite",
+  "langue": "fr",
+  "resume": "Eutelsat ou Eutelsat Group (coté en bourse sous le nom Eutelsat Communications S.A.) est un opérateur français de satellites dont le siège est situé à Issy-les-Moulineaux (Hauts-de-Seine). Avec des ressources en orbite sur 37 satellites en orbite haute et plus de 600 satellites en orbite basse, il fournit une couverture sur l'ensemble du continent européen, le Moyen-Orient, l'Afrique, l'Asie et sur de larges zones du continent américain. Il est le troisième opérateur de satellites au monde en termes de chiffre d'affaires, après SES SA (Luxembourg) et Intelsat (États-Unis). Créé en 1977 en tant qu'organisation intergouvernementale (OIG) dans le but d'améliorer le réseau téléphonique européen, son activité principale consiste aujourd'hui à gérer la transmission par satellite de chaînes de télévision et stations de radio. En 2001, Eutelsat est privatisée et devient une société anonyme de plein droit. L'organisation intergouvernementale EUTELSAT IGO est néanmoins maintenue afin de veiller à ce que la société anonyme respecte notamment les principes de base, définis dans la convention amendée d’EUTELSAT. Juridiquement, Eutelsat Communications S.A. sert de holding à ses filiales Eutelsat S.A. et Eutelsat OneWeb. La flotte des satellites d'Eutelsat assure la diffusion de près de 7 000 chaînes de télévision dont 1 500 en haute définition et 1 100 stations de radio.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "En 2008, Eutelsat est le troisième opérateur mondial de satellites avec 12,5 % du marché. Il fait un chiffre d'affaires important sur les nouveaux enjeux de l'économie numérique en étant spécialisé dans l'accès à haut débit à l'information. Ainsi, en 10 ans, le nombre de chaînes de télévision diffusées à travers ses satellites a été multiplié par 8. En plus des applications classiques pour les échanges de programmes au sein de l'Europe, les transferts de données numériques pour la radio, les chaînes de télévision et Internet, la distribution directe de télévision, les satellites peuvent être utilisés également pour servir de relais pour les transmissions de données d'observation d'objets volants à basse altitude, tels que les drones. Le drone Harfang de l'Armée de l'air française utilise les satellites Eutelsat, en orbite géostationnaire, pour de telles transmissions."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Communication Services",
+  "industrie": "Telecom Services",
+  "siege": "Issy-les-Moulineaux, France",
+  "effectif": 1726,
+  "site": "https://www.eutelsat.com",
+  "dirigeant": "Mr. Sunil Bharti Mittal (VP & Co-Chairman of the Board)",
+  "resume_en": "Eutelsat Communications S.A., together with its subsidiaries, operates telecommunication satellites. It operates geostationary satellites with a low Earth orbit constellation satellites. The company provides capacity for video, fixed and mobile connectivity, and government services. It also offers maritime and in-flight mobility services; and technical support services, as well as earth stations services to assist prospective users. The company provides its services under the Eutelsat brand directly or through distributors. It serves satellite-based video, business and broadband networks, and mobile services mainly to international telecommunications operators and broadcasters, corporate network integrators, companies, telecom operators, and government agencies in France, Italy, the United Kingdom, rest of Europe, the Americas, the Middle East, Africa, Asia, and internationally. Eutelsat Communications S.A. was founded in 1977 and is headquartered in Issy-les-Moulineaux, France.",
+  "capitalisation": 1988160384,
+  "chiffre_affaires": 1235900032,
+  "ebitda": 570499968,
+  "resultat_net": -457300000,
+  "marge_nette": -0.37001,
+  "marge_operationnelle": -0.053319998,
+  "croissance_ca": 0.011,
+  "roe": -0.14458999,
+  "cours_ref": 1.688,
+  "objectif": 1.75,
+  "recommandation": "hold",
+  "nb_analystes": 12,
+  "dette_fp": 0.85955,
+  "per_prev": -8.885145,
+  "rendement_div": 0.0,
+  "beta": 0.175,
+  "devise_comptes": "EUR"
+ }
+}

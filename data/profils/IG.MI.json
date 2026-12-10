@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Italgas",
+  "url": "https://en.wikipedia.org/wiki/Italgas",
+  "description_courte": "Italian natural gas company",
+  "langue": "en",
+  "resume": "Italgas S.p.A. is an Italian Network Tech Company operating in the gas distribution, water services, energy efficiency, and IT sectors. Following the acquisition of 2i Rete Gas, its main competitor, Italgas has become the largest gas distribution operator in Europe, managing a network of over 150,000 kilometers, with more than 12 million customers in Italy and in Greece, and approximately 6,500 employees. Through Nepta, the group's main company in the water sector, Italgas provides services, both directly and indirectly, to around 6.3 million people, primarily in the Italian regions of Lazio, Sicily, and Campania. It is listed on the Borsa Italiana and included in the FTSE MIB index.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Regulated Gas",
+  "siege": "Milan, Italy",
+  "effectif": 6234,
+  "site": "https://www.italgas.it",
+  "dirigeant": "Mr. Paolo  Gallo (CEO, GM & Director)",
+  "resume_en": "Italgas S.p.A., together with its subsidiaries, engages in the distribution of natural gas in Italy, Greece, and Other European Union countries. It operates through Gas distribution, Water Service, and Energy Efficiency segments. The company involved in metering activities and the transportation of gas to households, enterprises, etc. It also engages in collection, adduction, and distribution of water for civil use, drains, and the purification of wastewater. The company operated a distribution network of 156,655 kilometers and water distribution network of 6,300 kilometers. Italgas S.p.A. was founded in 1837 and is based in Milan, Italy.",
+  "capitalisation": 9414003712,
+  "chiffre_affaires": 3697486080,
+  "ebitda": 2046007040,
+  "resultat_net": 722520000,
+  "marge_nette": 0.19541,
+  "marge_operationnelle": 0.35126,
+  "croissance_ca": 1.916,
+  "roe": 0.18125999,
+  "cours_ref": 9.246,
+  "objectif": 10.48,
+  "recommandation": "buy",
+  "nb_analystes": 15,
+  "dette_fp": 2.7166699999999997,
+  "per": 13.597059,
+  "per_prev": 11.742294,
+  "rendement_div": 0.0,
+  "beta": 0.687,
+  "devise_comptes": "EUR"
+ }
+}

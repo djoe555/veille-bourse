@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Philips",
+  "url": "https://fr.wikipedia.org/wiki/Philips",
+  "description_courte": "entreprise",
+  "langue": "fr",
+  "resume": "Koninklijke Philips N.V., plus connu sous le nom de la société Philips, est une société néerlandaise d'électronique, basée à Amsterdam. Elle fait partie des plus grands groupes en matière d’équipement médical au monde. En 2016, la société, qui emploie 114 000 personnes dans plus de cent pays (chiffres 2016), réalise un chiffre d'affaires de 24,52 milliards d’euros.",
+  "activites": [
+   {
+    "titre": "Produits domestiques",
+    "texte": "Philips a intégré l’ensemble des produits à destination du grand public au sein d’une grande et même activité appelée Consumer Lifestyle (« Mode de vie du Consommateur »), renommé par la suite Philips Domestic Appliances. Cette entité intègre les catégories de produits suivantes : Soin du corps : rasoirs, tondeuses, épilation, coiffure, sèche-cheveux ; Café : machines à filtre, machines à dosettes, machines expresso ; Bien-être et santé : puériculture, hygiène bucco-dentaire, réveils simulateur d'aube, masseurs sensuels ; Petit électroménager : cuisine, soin du linge, aspirateurs ; Téléphones et produits pour ordinateur personnel ; Accessoires et périphériques : casques audio, chargeurs universels, accessoires pour ordinateurs portables, cartes son pour PC, stations d'accueil iPhone et iPod ; sous-traité en nom de marque : Image et son : télévision, home cinema, hi-fi, lecteurs DVD et Bl…"
+   },
+   {
+    "titre": "Implantation mondiale",
+    "texte": "CEO : Roy Jakobs, depuis 2022. Nombre d’employés : 116 000 en 2009. Présence dans plus de 60 pays."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Devices",
+  "siege": "Amsterdam, Netherlands",
+  "effectif": 63909,
+  "site": "https://www.philips.com",
+  "dirigeant": "Mr. Roy Willem Odilia Jakobs (President, CEO & Chairman of the Board of Management)",
+  "resume_en": "Koninklijke Philips N.V. operates as a health technology company in North America, the Greater China, and internationally. It operates through Diagnosis & Treatment, Connected Care, and Personal Health segments. The company provides diagnostic imaging solutions, includes ultrasound business unit, magnetic resonance imaging, computed tomography, and diagnostic x-ray; Image Guided Therapy, including image guided therapy systems and image guided therapy devices. It also offers monitoring, enterprise informatics, and sleep and respiratory care, as well as personal health. Koninklijke Philips N.V. has strategic alliance with WellSpan Health to advanced imaging and diagnostics technology products and platforms. The company was formerly known as Koninklijke Philips Electronics N.V. and changed its name to Koninklijke Philips N.V. in May 2013. Koninklijke Philips N.V. was founded in 1891 and is headquartered in Amsterdam, the Netherlands.",
+  "capitalisation": 25437517824,
+  "chiffre_affaires": 17756000256,
+  "ebitda": 2203000064,
+  "resultat_net": 955000000,
+  "marge_nette": 0.0539,
+  "marge_operationnelle": 0.08803,
+  "croissance_ca": 0.021,
+  "croissance_bpa": -0.854,
+  "roe": 0.08607,
+  "cours_ref": 26.02,
+  "objectif": 28.025,
+  "recommandation": "hold",
+  "nb_analystes": 20,
+  "dette_fp": 0.70109,
+  "per": 26.28283,
+  "per_prev": 14.935569,
+  "rendement_div": 0.0,
+  "beta": 0.762,
+  "devise_comptes": "EUR"
+ }
+}

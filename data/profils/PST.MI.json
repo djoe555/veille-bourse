@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Poste Italiane",
+  "url": "https://fr.wikipedia.org/wiki/Poste_Italiane",
+  "description_courte": "compagnie postale italienne",
+  "langue": "fr",
+  "resume": "Poste Italiane S.p.A. est une entreprise publique italienne constituée sous cette forme en 1998. Les activités de Poste Italiane concernent l'acheminement du courrier, des colis et paquets, la philatélie et les services financiers (BancoPosta).",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Integrated Freight & Logistics",
+  "siege": "Rome, Italy",
+  "effectif": 119500,
+  "site": "https://www.posteitaliane.it",
+  "dirigeant": "Dr. Matteo  Del Fante (CEO & Director)",
+  "resume_en": "Poste Italiane S.p.A. provides postal, logistics, and financial and insurance products and services in Italy. The company operates through four segments: Mail, Parcels and Distribution; PostePay Services; Financial Services; and Insurance Services. Its Mail, Parcels and Distribution segment engages in the mail, parcel, and logistics activities, as well as provision of welfare services. The PostePay Services segment provides payment management and e-money services through a network of LIS sales points, as well as mobile and fixed telephone services and electricity and gas sales services. Its Financial Services segment engages in the placement and distribution of financial and insurance products and services, such as current accounts, postal savings products, mutual funds, financing, insurance policies, and activities. The Insurance Services segment is involved in the investment, retirement, and protection businesses through the issuance of life and P&C insurance products. The company was founded in 1862 and is based in Rome, Italy.",
+  "capitalisation": 38317031424,
+  "chiffre_affaires": 14737999872,
+  "ebitda": 4345999872,
+  "resultat_net": 3996000000,
+  "marge_nette": 0.27114,
+  "marge_operationnelle": 0.24215999,
+  "croissance_ca": 0.067,
+  "croissance_bpa": 2.636,
+  "roe": 0.20391001,
+  "cours_ref": 24.03,
+  "objectif": 29.9875,
+  "recommandation": "buy",
+  "nb_analystes": 16,
+  "dette_fp": 4.52672,
+  "per": 7.0263157,
+  "per_prev": 12.275109,
+  "rendement_div": 0.052459016,
+  "beta": 0.772,
+  "devise_comptes": "EUR"
+ }
+}

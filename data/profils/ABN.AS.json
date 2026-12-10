@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "ABN AMRO",
+  "url": "https://fr.wikipedia.org/wiki/ABN_AMRO",
+  "description_courte": "banque néerlandaise",
+  "langue": "fr",
+  "resume": "ABN Amro est une banque commerciale et d'investissement néerlandaise qui fait partie de l'indice AEX jusqu'à son rachat le 10 octobre 2007 par un consortium composé des banques Fortis, RBS et Santander. Ce dernier constitue la plus grande acquisition jamais réalisée dans le secteur bancaire avec un montant de 70 milliards d'euros.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Diversified",
+  "siege": "Amsterdam, Netherlands",
+  "effectif": 23408,
+  "site": "https://www.abnamro.com",
+  "dirigeant": "Ms. Marguerite M.A.S Berard-Andrieu (CEO & Chairman of Executive Board)",
+  "resume_en": "ABN AMRO Bank N.V. provides various banking products and financial services to retail, private, and corporate banking clients in the Netherlands, rest of Europe, the United States, Asia, and internationally. It operates through three segments: Personal & Business Banking, Wealth Management, and Corporate Banking. The company offers fixed deposits; home improvement; mortgage products; investment products; and car, home travel, and legal expenses insurances. It also provides pension savings; asset-based solutions, including working capital solutions, equipment leases, equipment loans and vendor lease services, clearing services, equity brokerage services, payment and credit cards services; and internet and online banking. The company was incorporated in 2009 and is headquartered in Amsterdam, the Netherlands. ABN AMRO Bank N.V. operates as a subsidiary of Stichting Administratiekantoor Continuïteit Abn Amro Bank.",
+  "capitalisation": 31611359232,
+  "chiffre_affaires": 9464000512,
+  "resultat_net": 2628000000,
+  "marge_nette": 0.29818,
+  "marge_operationnelle": 0.41304,
+  "croissance_ca": 0.196,
+  "croissance_bpa": 0.615,
+  "roe": 0.104090005,
+  "cours_ref": 38.79,
+  "objectif": 47.18421,
+  "recommandation": "none",
+  "nb_analystes": 19,
+  "per": 12.121875,
+  "per_prev": 10.06338,
+  "rendement_div": 0.035231046,
+  "beta": 0.764,
+  "devise_comptes": "EUR"
+ }
+}

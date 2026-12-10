@@ -1,0 +1,50 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Soitec",
+  "url": "https://fr.wikipedia.org/wiki/Soitec",
+  "description_courte": "société française",
+  "langue": "fr",
+  "resume": "Soitec est une entreprise industrielle française qui conçoit et produit des matériaux semi-conducteurs. L'entreprise emploie environ 2 000 personnes dans le monde et possède des sites industriels à Bernin près de Grenoble en France, à Singapour, (ce dernier étant en cours d’agrandissement), un petit site de production à Hasselt en Belgique pour un substrat spécifique non-silicium, le nitrure de gallium (GaN), ainsi que des centres de R&D et des bureaux commerciaux en France, Arizona, Californie, Chine, Corée, au Japon et à Taïwan.",
+  "activites": [
+   {
+    "titre": "Produits",
+    "texte": "Ces matériaux sont utilisés pour la fabrication des puces qui équipent les smartphones, les tablettes, les ordinateurs, les serveurs informatiques ou les centres de données. On les retrouve aussi dans les composants électroniques présents dans les automobiles, les objets connectés (internet des objets), les équipements industriels et médicaux. Les composants SOI sont en outre indispensables à la dissuasion nucléaire française. Le produit phare de Soitec est le silicium sur isolant (SOI). Les matériaux produits par Soitec se présentent sous la forme de substrats (aussi appelés \"wafers\") : il s'agit de plaques (disques ultrafins) de 200 et 300 mm de diamètre et d'une épaisseur de moins d'1 mm, sur lesquels sont gravés puis découpés les circuits de composants électroniques."
+   },
+   {
+    "titre": "Activités civiles",
+    "texte": "Historiquement, Soitec a promu le SOI (silicon on insulator ou silicium sur isolant) pour la fabrication de puces électroniques destinées aux ordinateurs, consoles de jeux, serveurs informatiques, mais aussi à l’industrie automobile. Sur le marché de l’électronique grand public, Soitec fabrique des matériaux destinés aux composants de radiofréquence, aux processeurs multimédia ou encore à l'électronique de puissance. Sur le marché des wearable, Soitec commercialise des matériaux permettant de réduire la consommation d'énergie des puces, d'augmenter leur vitesse de traitement des informations et de répondre au besoin de haut débit. Dans le domaine de l'énergie solaire, Soitec a fabriqué et fourni des systèmes photovoltaïques à concentration (CPV) de 2009 à 2015. Soitec a annoncé l'arrêt de cette activité en janvier 2015 à la suite de l'arrêt d'importants projets de centrales."
+   },
+   {
+    "titre": "Activités militaires",
+    "texte": "Les composants de Soitec sont utilisés pour la défense nucléaire française. La technologie SOI est en effet développée depuis 1974 par le CEA-Leti en partenariat avec la Direction des applications militaires du CEA (CEA-DAM) pour répondre aux besoins de défense, en particulier de dissuasion nucléaire. C'est pourquoi Soitec est considérée comme indispensable à la dissuasion nucléaire française."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Semiconductor Equipment & Materials",
+  "siege": "Bernin, France",
+  "effectif": 2000,
+  "site": "https://www.soitec.com",
+  "dirigeant": "Mr. Laurent  Remont (CEO & Director)",
+  "resume_en": "Soitec SA develops and manufactures semiconductor materials in Asia, Europe, and the United States. The company offers CONNECT Radio Frequency Silicon-on-Insulator for smartphone front-end modules; CONNECT FD SOI for AI applications; CONNECT Piezoelectric-on-Insulator RF filters for smartphones; photonics and optical sensing solution for the integration of silicon optical components in data centers; and CONNECT RF gallium nitride which increases the frequency system efficiency and power density of next generation sub 6GHz and mmWave-band cellular 5G infrastructures and mobile devices. It also provides Power-SOI products for the automotive and industrial power electronic devices; Auto Smartsic for cost optimization of electric vehicles and industrial applications; and Photonics SOI that integrates photonic components on a silicon-on-insulator (SOI) substrate to enhance optical communication capabilities, as well as AUTO FD-SOI for automotive radar and processors. In addition, the company offers Imager-SOI, a compact solution for high-resolution 3D images and small form factor; PD -SOI offers complex computation capabilities and functionalities in cloud computing and network equipment; FD-SOI technology which provides the optimal balance between digital performance, mixed signal/RF compatibility, and power consumption and cost; and MEMS-SOI, an insulating oxide layer, and a supporting handle layer.",
+  "capitalisation": 3818996480,
+  "chiffre_affaires": 678273024,
+  "ebitda": 104973000,
+  "resultat_net": -199880992,
+  "marge_nette": -0.2917,
+  "marge_operationnelle": 0.01713,
+  "croissance_ca": 0.373,
+  "roe": -0.14393,
+  "cours_ref": 106.7,
+  "objectif": 165.15788,
+  "recommandation": "buy",
+  "nb_analystes": 19,
+  "dette_fp": 0.84163,
+  "per_prev": 25.341047,
+  "rendement_div": 0.0,
+  "beta": 1.81,
+  "devise_comptes": "EUR"
+ }
+}

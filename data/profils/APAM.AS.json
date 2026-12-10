@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Aperam",
+  "url": "https://fr.wikipedia.org/wiki/Aperam",
+  "description_courte": "société produisant et commercialisant de l’acier inoxydable, de l’acier électrique et des aciers spéciaux",
+  "langue": "fr",
+  "resume": "Aperam est un acteur mondial de l’acier inoxydable, de l’acier électrique, des aciers spéciaux et du recyclage, avec des clients dans plus de 40 pays. L’entreprise est organisée autour de quatre principaux segments opérationnels : Stainless & Electrical Steel, Services & Solutions, Alloys & Specialties et Recycling & Renewables.",
+  "activites": [
+   {
+    "titre": "Implantation",
+    "texte": "Les principales usines européennes d'Aperam sont situées en Belgique (Châtelet et Genk) et en France (Gueugnon, Isbergues, Pont-de-Roide-Vermondans et Imphy). L'usine brésilienne, située à Timóteo dans l'État de Minas Gerais, utilise du charbon de bois produit à partir de forêts d'eucalyptus gérées par le groupe. Les installations européennes utilisent des fours électriques et recyclent des ferrailles d'inox. Les installations brésiliennes d'Aperam correspondent principalement à Acesita, qui a été privatisée par le gouvernement brésilien en 1992, achetée par Usinor en 1998, et est devenue une filiale en propriété exclusive d'ArcelorMittal en 2007. En France, le groupe restructure progressivement ses usines afin de concentrer ses activités au plus près de ses deux aciéries, situées en Belgique."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Steel",
+  "siege": "Luxembourg, Luxembourg",
+  "effectif": 13000,
+  "site": "https://www.aperam.com",
+  "dirigeant": "Mr. Geert  Verbeeck (CEO of Electrical Steel Europe & Chief Technology and Information Officer)",
+  "resume_en": "Aperam S.A., together with its subsidiaries, produces and sells stainless steel and alloy products worldwide. The company operates through four segments: Stainless & Electrical Steel; Services & Solutions; Alloys & Specialties; and Recycling & Renewables. The company offers a range of stainless steel, flat stainless and electrical steel, and special carbon products. It also produces specialty grades alloys and specialties. In addition, the company engages in tubes business, as well as provision of value added and customized steel solutions. Further, it collects, trades, processes, and recycles stainless steel scrap and high-performance alloys. The company serves aerospace, automotive, construction, medical, and oil and gas industries. It distributes its products through a network of steel service centers, transformation facilities, and sales offices. The company was incorporated in 2010 and is headquartered in Luxembourg, Luxembourg.",
+  "capitalisation": 2307246848,
+  "chiffre_affaires": 6131999744,
+  "ebitda": 222000000,
+  "resultat_net": 155000000,
+  "marge_nette": 0.02528,
+  "marge_operationnelle": 0.00995,
+  "croissance_ca": 0.071,
+  "roe": 0.04794,
+  "cours_ref": 31.84,
+  "objectif": 45.01917,
+  "recommandation": "buy",
+  "nb_analystes": 12,
+  "dette_fp": 0.38951,
+  "per": 14.878504,
+  "per_prev": 9.173334,
+  "rendement_div": 0.0,
+  "beta": 1.788,
+  "devise_comptes": "EUR"
+ }
+}

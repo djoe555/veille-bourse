@@ -1,0 +1,41 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "MedinCell",
+  "url": "https://fr.wikipedia.org/wiki/MedinCell",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "MedinCell est une société pharmaceutique spécialisée dans les technologies d'administration des médicaments par injection sous-cutanée. Elle est cotée à la bourse de Paris.",
+  "activites": [
+   {
+    "titre": "Produits en développement avancé",
+    "texte": "Trois produits sont en cours de tests cliniques : mdc-IRM, baptisé Uzedy, à base de rispéridone, pour le traitement de la schizophrénie, a été approuvé le 28 avril 2023. Il est commercialisé par Teva aux États-Unis ; ce produit concurrence Invega de Janssen, dont l'injection est douloureuse. mdc-CWM, pour le traitement des douleurs orthopédiques post-opératoires, est en phase III aux États-Unis, sponsorisé par Artheritis Innovation Corporation (AIC) ; mdc-TJK, utilisant l'olanzapine pour le traitement de la schizophrénie, est en phase III menée par Teva ; mdc-WWM, contraceptif injectable agissant pendant 6 mois, développé en phase I avec une aide de la fondation Bill-et-Melinda-Gates ; un traitement contre la malaria avec l'aide de Unitaid."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Biotechnology",
+  "siege": "Jacou, France",
+  "effectif": 141,
+  "site": "https://www.medincell.com",
+  "dirigeant": "Mr. Christophe  Douat (CEO & Director)",
+  "resume_en": "MedinCell S.A. engages in the research and development of biodegradable polymer-based processes for the controlled and prolonged delivery of active pharmaceutical ingredients into the human body and animals in France. The company offers UZEDY, a subcutaneous risperidone for the treatment of schizophrenia. It also develops mdc-TJK, a subcutaneous injection, which is in NDA stage for the treatment of schizophrenia; and mdc-CWM, a sustained-release formulation of celecoxib, which is in Phase III clinical trial for the treatment and reduction of post-operative pain and inflammation. In addition, the company engages in the development of products in preclinical stage, including mdc-WWM for contraception; mdc-STM for the treatment of malaria; and mdc-AbbVie-1. It has strategic collaborations with TEVA, AIC, ABBVIE, Unitaid, and Gates Foundation. The company was incorporated in 2003 and is headquartered in Jacou, France.",
+  "capitalisation": 1023670336,
+  "chiffre_affaires": 24277000,
+  "ebitda": -20038000,
+  "resultat_net": -31287000,
+  "marge_nette": -1.28875,
+  "marge_operationnelle": -0.85443,
+  "croissance_ca": -0.446,
+  "cours_ref": 28.46,
+  "objectif": 36.17778,
+  "recommandation": "strong_buy",
+  "nb_analystes": 9,
+  "dette_fp": 23.47095,
+  "per_prev": 406.5714,
+  "rendement_div": 0.0,
+  "beta": 0.865,
+  "devise_comptes": "EUR"
+ }
+}

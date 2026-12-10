@@ -1,0 +1,52 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Bolloré",
+  "url": "https://fr.wikipedia.org/wiki/Bollor%C3%A9",
+  "description_courte": "groupe français international de transport et de logistique",
+  "langue": "fr",
+  "resume": "Le groupe Bolloré est une multinationale française spécialisée dans la logistique pétrolière, la communication, le divertissement et l'industrie. En 1822, Nicolas Le Marié fonde les papeteries d'Odet. Son neveu Jean-René Bolloré lui succède en 1861 et substitue son nom à l'entreprise. Son siège social est situé dans la commune d'Ergué-Gabéric, près de Quimper, en Bretagne. Elle est dirigée par Cyrille Bolloré, fils de Vincent Bolloré. À l'origine spécialisé dans l'industrie des papiers fins et des films plastiques, son activité historique, le groupe s'est par la suite diversifié dans le transport et la logistique, puis dans l'énergie et l'automobile avec la batterie lithium-métal-polymère (LMP), ainsi que dans la publicité, les médias et la communication à partir des années 2000. En 2004, il figure parmi les deux cents premiers groupes industriels européens et les cinquante premiers français. En 2009, le groupe cède OCB, l'une de ses activités historiques dans le papier à cigarettes. En 2021, il réalise plus de 16 milliards d'euros de chiffre d'affaires et il emploie 73 000 personnes dans le monde. En 2024, il se désengage des secteurs du transport et de la logistique en cédant sa filiale Bolloré Transport & Logistics aux armateurs suisse et français MSC et CMA CGM. Le groupe Bolloré organise ensuite la scission du conglomérat Vivendi, qu'il contrôle.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Bolloré développe ses activités dans le transport, la logistique, la distribution d'énergie, les films plastiques, les batteries et supercapacités, les véhicules électriques, la communication et les médias. Le groupe gère aussi un portefeuille de participations et des actifs agricoles (plantations)."
+   },
+   {
+    "titre": "Controverses liées aux activités agricoles",
+    "texte": "Un reportage de Benoît Collombat, diffusé le 29 mars 2009 et intitulé Cameroun, l'empire noir de Vincent Bolloré, lance une controverse sur certaines activités africaines du groupe, qui soutient la fondation de Chantal Biya, épouse du président de la République du Cameroun Paul Biya, ainsi qu'une radio tenue par un prêtre proche du pouvoir. Cette controverse est relayée, notamment, par les sites Mediapart et Rue89. Elle aboutit à un procès en diffamation contre France Inter gagné par Vincent Bolloré le 6 mai 2010, le tribunal estimant cependant que l'analyse proposée par Benoît Collombat est « critique, sinon polémique », mais qu'il s'agit « d'éléments s'intégrant dans un libre débat d'opinion »."
+   },
+   {
+    "titre": "Activité de lobbying auprès des institutions de l'Union européenne",
+    "texte": "Bolloré - Blue solutions est inscrite depuis 2017 au registre de transparence des représentants d'intérêts auprès de la Commission européenne. Il déclare en 2017 pour cette activité des dépenses annuelles d'un montant de 200 000 euros."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Communication Services",
+  "industrie": "Entertainment",
+  "siege": "Puteaux, France",
+  "effectif": 2931,
+  "site": "https://www.bollore.com",
+  "dirigeant": "Mr. Cyrille M. C. Bollore (Chairman & CEO)",
+  "resume_en": "Bolloré SE engages in the transportation and logistics, communications, and industry businesses in France, rest of Europe, the Americas, the Asia-Pacific, and Africa. The company operates through Bolloré Energy, Communications, and Industry segments. It is involved in distribution and warehousing of oil products, as well as domestic fuel oil and transport and other diesel. The company also engages in the publishing and distribution of pay and free TV and production; sale and distribution of cinema films and TV series; design and release of downloadable video games on mobile devices and consoles; ticketing and venue services; communications consulting and advertising agencies; magazine sales; sales of goods and circulation of publications; travel retail sales; and sales of licenses and subscription services. In addition, it is involved in production and sale of electric batteries and their applications; and electric vehicles, and electricity storage and solutions and films. The company was founded in 1822 and is based in Puteaux, France. Bolloré SE operates as a subsidiary of Compagnie de l'Odet.",
+  "capitalisation": 10868243456,
+  "chiffre_affaires": 3022700032,
+  "ebitda": -81300000,
+  "resultat_net": 235000000,
+  "marge_nette": 0.0794,
+  "marge_operationnelle": -0.06263,
+  "croissance_ca": 0.063,
+  "croissance_bpa": -0.447,
+  "roe": 0.010249999,
+  "cours_ref": 3.868,
+  "objectif": 4.1375,
+  "recommandation": "none",
+  "nb_analystes": 4,
+  "dette_fp": 0.00655,
+  "per": 42.977776,
+  "per_prev": 29.882572,
+  "rendement_div": 0.015424164,
+  "beta": 0.554,
+  "devise_comptes": "EUR"
+ }
+}

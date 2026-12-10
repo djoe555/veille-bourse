@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Viridien",
+  "url": "https://fr.wikipedia.org/wiki/Viridien",
+  "description_courte": "enterprise",
+  "langue": "fr",
+  "resume": "Viridien (VIRI), anciennement CGG et Compagnie Générale de Géophysique-Veritas, est une entreprise multinationale basée à Massy (France), spécialisée dans l'exploration du sous-sol et les énergies fossiles, les technologies numériques comme le calcul haute performance (HPC) et le cloud, le traitement et la gestion de données géoscientifiques, et dont les domaines d'activité sont liés aux ressources naturelles, à la transition énergétique et aux infrastructures.",
+  "activites": [
+   {
+    "titre": "Organisation",
+    "texte": "Viridien est organisé en deux segments pour son information financière : Les données, le numérique et la transition énergétique La détection et la surveillance"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas Equipment & Services",
+  "siege": "Massy, France",
+  "effectif": 3000,
+  "site": "https://www.viridiengroup.com",
+  "dirigeant": "Mr. Henning  Berg (CEO & Director)",
+  "resume_en": "Viridien Société anonyme provides earth science, data science, sensing, and monitoring data, products, services, and solutions in North America, Latin America, the Central and South Americas, Europe, Africa, the Middle East, and the Asia Pacific. It operates through two segments, Data, Digital & Energy Transition (DDE); and Sensing & Monitoring (SMO). The DDE segment engages in the geoscience business, which includes the processing and imaging of geophysical data, reservoir characterization, geophysical consulting and software services, geological data library, and data management solutions; earth data business, which comprises the development and management of a seismic and geological data library; and the development, licensing, marketing, and sale of seismic data processing software under the Geovation brand. This segment also offers geoscience and petroleum engineering consulting services. Its SMO segment engages in the design, engineering, and manufacturing of seismic equipment for land and marine seismic data acquisition, including seismic recording equipment, software, and seismic sources, as well as sensing and monitoring equipment and solutions. This segment is also involved in business equipment activities, such as land, marine, ocean bottom, borehole and beyond the core infrastructure monitoring solution and defense under the Sercel, Metrolog, GRC, DeRegt, and Geocomp brands, and provides customer support services, including training and technical assistance.",
+  "capitalisation": 787647232,
+  "chiffre_affaires": 1084099968,
+  "ebitda": 464300000,
+  "resultat_net": 3900000,
+  "marge_nette": 0.0049799997,
+  "marge_operationnelle": 0.11327,
+  "croissance_ca": -0.115,
+  "roe": 0.00426,
+  "cours_ref": 109.1,
+  "objectif": 146.08751,
+  "recommandation": "none",
+  "nb_analystes": 6,
+  "dette_fp": 0.91702,
+  "per": 242.44444,
+  "per_prev": 9.0084715,
+  "rendement_div": 0.0,
+  "beta": 0.101,
+  "devise_comptes": "USD"
+ }
+}

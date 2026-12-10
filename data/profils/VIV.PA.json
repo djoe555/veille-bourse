@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Vivendi",
+  "url": "https://fr.wikipedia.org/wiki/Vivendi",
+  "description_courte": "groupe français spécialisé dans les contenus, les médias, et la communication",
+  "langue": "fr",
+  "resume": "Vivendi est un groupe français spécialisé dans la production de contenus et le divertissement. Il succède à la Compagnie générale des eaux fondée par Napoléon III en 1853. À l'origine spécialisé dans les services aux collectivités territoriales (eau, transport et environnement) sous le nom de Compagnie générale des eaux (parfois abrégé en « Générale des eaux » ou en CGE), le groupe s'est peu à peu renforcé, à la fin des années 1990, dans les nouvelles technologies sous la présidence de Jean-Marie Messier. Après avoir connu d'importantes difficultés entre 2002 et 2004, le groupe est rebaptisé Vivendi Universal en 2000 puis Vivendi en 2006, il s'est redressé et a repris les opérations de croissance externe pour renforcer ses positions. En 2024, Vivendi se scinde en quatre entités indépendantes cotées : Louis Hachette Group (édition et distribution), Canal+ (médias et télécommunications), Havas (communication) et Vivendi (divertissement et autres participations). Le groupe déclarait subir une décote de conglomérat « très élevée », de près de 45 % selon la banque Barclays.",
+  "activites": [
+   {
+    "titre": "Un groupe de services plus que centenaire",
+    "texte": "La Compagnie générale des eaux avait comme ancêtre la Compagnie des eaux de Paris des frères Périer, fondée en 1778, qui fut au cœur des grandes spéculations de la fin du règne de Louis XVI. Elle naît plus tard du décret impérial de l'empereur des Français Napoléon III, le 14 décembre 1853, la ville de Lyon s'engageant à acheter de l'eau (10 000 m3) à des conditions fixées par avance (17 francs le m³), non révisables sur 20 ans. C'est la première concession d'eau de l'histoire. À Paris, la Compagnie n'obtient pas la concession, le préfet Haussmann préférant créer un service municipal de production et de distribution de l'eau. Mais la Compagnie générale des eaux ayant racheté les compagnies des eaux de Montmartre et des Batignolles, l'extension du périmètre de Paris, en 1859, conduit l'année suivante à un accord avec la municipalité (régime dit de la « régie intéressée »)."
+   },
+   {
+    "titre": "Activités du groupe Vivendi",
+    "texte": "Vivendi est aujourd’hui un groupe recentré sur la production et la distribution de médias et de contenus, ainsi que sur la communication, notamment numérique (télévision, édition, communication, jeux vidéo)."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Communication Services",
+  "industrie": "Electronic Gaming & Multimedia",
+  "siege": "Paris, France",
+  "effectif": 2500,
+  "site": "https://www.vivendi.com",
+  "dirigeant": "Mr. Arnaud N. P. M. G. Roy de Puyfontaine E.S.C.P., M.B.A. (Chairman of Management Board & CEO)",
+  "resume_en": "Vivendi SE operates in the content, media, and entertainment industries in Europe, North America, Asia Pacific, Latin America, the Middle East, and Africa. The company creates and publishes video games for various digital devices, including mobile, PC, and consoles; and engages in the recorded music, music publishing, music-based merchandise, and audio-visual content businesses. It also provides online sports betting services; and media and education content in the Spanish and Spanish speaking markets, as well as creates, develops, sells, produces, and distributes content. In addition, the company is involved in publishing, media, and travel retail; commercial television broadcasting; and television, audiovisual production, and internet activities. The company was founded in 1853 and is headquartered in Paris, France.",
+  "capitalisation": 1614597120,
+  "chiffre_affaires": 302000000,
+  "ebitda": -63000000,
+  "resultat_net": 16000000,
+  "marge_nette": 0.0596,
+  "marge_operationnelle": -0.33444,
+  "croissance_ca": -0.034,
+  "croissance_bpa": -0.066,
+  "roe": 0.00339,
+  "cours_ref": 1.619,
+  "objectif": 2.025,
+  "recommandation": "none",
+  "nb_analystes": 6,
+  "dette_fp": 0.38974,
+  "per": 80.95,
+  "per_prev": 15.77204,
+  "rendement_div": 0.024479805,
+  "beta": 1.046,
+  "devise_comptes": "EUR"
+ }
+}

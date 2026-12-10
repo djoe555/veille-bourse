@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Worldline",
+  "url": "https://fr.wikipedia.org/wiki/Worldline",
+  "description_courte": "entreprise française en service de paiement éléctronique",
+  "langue": "fr",
+  "resume": "Worldline est une société de technologie financière française, comptant parmi les leaders mondiaux des services de paiement. Fondée en 1972, le groupe est le 4e acteur mondial des paiements, avec 13 400 employés et une présence dans plus de 40 pays. Worldline opère notamment des services de paiement pour les commerçants, les entreprises et les institutions financières. Ces services couvrent l’ensemble de la chaîne de valeur des paiements : traitement des émissions, acceptation des paiements, acquisition commerçants et traitement des acquisitions en France et en Europe. Les activités du groupe intègrent également des services de billetterie électronique et des services numériques dans l’environnement industriel. En 2024, le chiffre d’affaires de Worldline s’élève à 4,63 milliards d’euros. Un temps coté au CAC 40, le groupe voit son cours chuter de 93 % en deux ans en raison d'une perte de rentabilité et d'un scandale lié à sa gouvernance des clients dits à haut risque de réputation, en contradiction avec ses obligations réglementaires.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Infrastructure",
+  "siege": "Puteaux, France",
+  "effectif": 14528,
+  "site": "https://worldline.com",
+  "dirigeant": "Mr. Pierre-Antoine  Vacheron (Chief Executive Officer)",
+  "resume_en": "Worldline SA, together with its subsidiaries, provides payment and transaction services in Europe and internationally. The company operates in two segments, Merchant Services and Financial Services. It offers merchant solutions, including in-store, online, omnichannel, cross-border payments, and payments for platforms; and merchant products, such as in-store and online payment gateways, merchant acquiring, tap on mobile, scan and pay, payment terminals, and account-to-account payments. The company also provides financial institutions solutions comprising issuing, acquiring, account payments, open and digital banking, ATM management, authentication and security, and digital currency. It serves retail and marketplaces, digital goods and services, self-service, petrol and energy, financial institutions, travel and hospitality, mobility, public sector, and manufacturing industries. The company was formerly known as Atos Worldline SAS and changed its name to Worldline SA in April 2014. Worldline SA was founded in 1973 and is headquartered in Puteaux, France.",
+  "capitalisation": 562580224,
+  "chiffre_affaires": 3956300032,
+  "ebitda": 272100000,
+  "resultat_net": -988400000,
+  "marge_nette": -0.25218,
+  "marge_operationnelle": 0.01026,
+  "croissance_ca": -0.037,
+  "roe": -0.21247,
+  "cours_ref": 9.947,
+  "objectif": 11.58824,
+  "recommandation": "hold",
+  "nb_analystes": 17,
+  "dette_fp": 0.6677500000000001,
+  "per_prev": 2.64377,
+  "rendement_div": 0.0,
+  "beta": 1.885,
+  "devise_comptes": "EUR"
+ }
+}

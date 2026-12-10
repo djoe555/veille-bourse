@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Valneva",
+  "url": "https://fr.wikipedia.org/wiki/Valneva",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Valneva est une société franco-autrichienne spécialisée dans le développement, la production et la commercialisation de vaccins contre des maladies infectieuses.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Biotechnology",
+  "siege": "Saint-Herblain, France",
+  "effectif": 674,
+  "site": "https://valneva.com",
+  "dirigeant": "Mr. Thomas  Lingelbach (President, CEO & Director)",
+  "resume_en": "Valneva SE, a specialty vaccine company, develops, manufactures, and commercializes prophylactic vaccines for infectious diseases with unmet needs. It offers IXIARO, an inactivated Vero cell culture-derived Japanese encephalitis vaccine indicated for active immunization against Japanese encephalitis; DUKORAL, an oral vaccine for the prevention of diarrhea caused by Vibrio cholera or heat-labile toxin producing enterotoxigenic Escherichia coli bacterium; and IXCHIQ/ VLA1553, a single-dose, live-attenuated vaccine for the prevention of disease caused by chikungunya virus. The company also develops VLA15, a vaccine candidate against Borrelia, the bacterium that causes Lyme disease; S4V2, a tetravalent bioconjugate vaccine candidate against shigellosis, a diarrheal infection caused by Shigella bacteria; VLA1601, a vaccine candidate targeting the Zika virus, a mosquito-borne viral disease; VLA1554, a vaccine candidate targeting human metapneumovirus; VLA84, a vaccine candidate targeting the prevention of primary symptomatic clostridium difficile infection; PF-07307405, a vaccine candidate to prevent Lyme disease cases in individuals aged five years and older and VLA2112, a vaccine candidate to treat patients with epstein-barr virus. It sells its products in the United States, Canada, Germany, Austria, Nordics, the United Kingdom, France, rest of Europe, and internationally. Valneva SE was founded in 1998 and is based in Saint-Herblain, France.",
+  "capitalisation": 435493984,
+  "chiffre_affaires": 131665000,
+  "ebitda": -80978752,
+  "resultat_net": -134604992,
+  "marge_nette": -1.02233,
+  "marge_operationnelle": -0.71698,
+  "croissance_ca": -0.383,
+  "roe": -1.27533,
+  "cours_ref": 2.289,
+  "objectif": 6.17857,
+  "recommandation": "buy",
+  "nb_analystes": 7,
+  "dette_fp": 3.46717,
+  "per_prev": 15.466216,
+  "rendement_div": 0.0,
+  "beta": 1.42,
+  "devise_comptes": "EUR"
+ }
+}

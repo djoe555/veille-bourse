@@ -1,0 +1,46 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Edenred",
+  "url": "https://fr.wikipedia.org/wiki/Edenred",
+  "description_courte": "groupe français offrant des solutions transactionnelles au service des entreprises, des salariés et des commerçants",
+  "langue": "fr",
+  "resume": "Edenred SE est un groupe basé en France commercialisant des systèmes de paiement à usages spécifiques au service des entreprises, des salariés et des commerçants. Anciennement connu sous le nom d'Accor Services, l'entreprise a été créée en juin 2010 lors de la scission du groupe AccorHotels entre ses activités d'hôtellerie et de services prépayés. Le groupe est présent dans 44 pays et emploie 12 000 salariés. En 2019, l'entreprise est condamnée à une lourde amende pour « entente » par l'Autorité de la concurrence. Dirigée par Bertrand Dumazy, Edenred est entrée au CAC 40 ESG en septembre 2022, puis au CAC 40 de juin 2023 à décembre 2025.",
+  "activites": [
+   {
+    "titre": "Accor Services",
+    "texte": "Sur le modèle du titre-restaurant Luncheon Voucher, qui existait depuis 1954 au Royaume-Uni, Jacques Borel lance en France en 1962 le titre Ticket Restaurant. Une ordonnance gouvernementale de 1967 officialise le titre-repas comme un avantage social. À partir de 1976, Ticket Restaurant et sa déclinaison Ticket Alimentación se développent dans plusieurs pays d'Europe et en Amérique latine, principalement au Brésil et au Mexique. Filiale du groupe Accor à partir de 1983, l'entité Ticket Restaurant devient Accor Services en 1998. Dans les années 2000, la société lance des programmes de motivation comme Kadéos en Europe et en Asie, et des cartes carburants en Amérique latine, avec le développement de Ticket Car."
+   },
+   {
+    "titre": "Activité",
+    "texte": "Les activités du groupe sont structurées en trois domaines : Avantages aux salariés (Ticket Restaurant, Ticket Alimentación, Ticket Compliments, Ticket Kadéos, CESU, Ticket Mobilité Plateformes d’engagement des salariés…), Solutions de mobilité (Cartes multi-énergie, solution de péage, maintenance, parking…) Solutions complémentaires : Paiement inter-entreprises, Motivation et récompenses et Programmes sociaux publics. Le groupe Edenred, dont l’ambition est de créer une « super plateforme de services » continue de renforcer son portefeuille avec l’acquisition de nombreuses solutions, intégrant les avantages aux salariés et les solutions de mobilités."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Credit Services",
+  "siege": "Issy-les-Moulineaux, France",
+  "effectif": 12102,
+  "site": "https://www.edenred.com",
+  "dirigeant": "Mr. Bertrand  Dumazy C.A. (Chairman & CEO)",
+  "resume_en": "Edenred SE operates as a digital platform for services and payments for companies, employees, and merchants worldwide. It offers employee benefit solutions, including Ticket Restaurant, a solution that allows employees to take time out for lunch at a partner merchant; Ticket Alimentación, which allows users to pay for groceries in stores and supermarkets; Edenred Regalo, a gift voucher; Ticket CESU, a human services solution; Edenred City, a solution that enables the purchase of staples, such as food and fuel; Welfare Edenred, which employees can use to pay for various services, including access to sports facilities and solutions for their children's educational needs; Edenred Eco, a solution that encourages the purchase of environmentally friendly products in Belgium; and Kadéos Culture in France and Ticket Cultura in Brazil for cultural goods and services, as well as mobility solutions through Edenred Mobility. The company also offers mobility solutions comprising Ticket Car for employees to pay for fuel and other business travel expenses; Empresarial, which enables companies to control spending to reimburse expense claims; Cintelink, a smart cloud platform for service stations and commercial fleets; UTA Edenred, a fuel card; Ticket Fleet Pro for truck fleet management; Edenred Finance that provides refund services to European transportation companies; The Right Fuel Card, a fuel card manager; and Spirii, a platform for recharging electric vehicles.",
+  "capitalisation": 5552116224,
+  "chiffre_affaires": 2753999872,
+  "ebitda": 1072000000,
+  "resultat_net": 500000000,
+  "marge_nette": 0.18155001,
+  "marge_operationnelle": 0.2963,
+  "croissance_ca": 0.015,
+  "croissance_bpa": -0.063,
+  "cours_ref": 24.34,
+  "objectif": 30.50667,
+  "recommandation": "buy",
+  "nb_analystes": 15,
+  "per": 11.931373,
+  "per_prev": 10.215474,
+  "rendement_div": 0.053200003,
+  "beta": 0.629,
+  "devise_comptes": "EUR"
+ }
+}

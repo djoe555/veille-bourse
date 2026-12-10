@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Vicat (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Vicat_(entreprise)",
+  "description_courte": "fabricant français de matériaux de construction",
+  "langue": "fr",
+  "resume": "La Société des Ciments Vicat est une entreprise cimentière fondée par Joseph Vicat, fils de Louis Vicat, en 1853 à Vif (près de Grenoble, dans le département de l'Isère), aujourd'hui cotée en bourse, mais dont le capital est toujours contrôlé par la famille Merceron-Vicat. La société Vicat a toujours eu une importante activité de recherche et, maîtrisant les processus de fabrication, elle s'est spécialisée dans les travaux importants avec des ciments de haute technicité comme le Double Artificiel Vicat élaboré en 1857. Son activité s'est développée en France par intégration verticale puis à l'étranger par acquisitions et, plus récemment, par construction d'usines greenfield. Elle est aujourd'hui présente dans 12 pays : en France (numéro trois du marché derrière Lafarge et Ciments Calcia/Italcementi), en Suisse (numéro deux du marché), aux États-Unis, en Turquie, en Italie, en Égypte, au Sénégal, au Mali, en Mauritanie, au Kazakhstan, en Inde et depuis 2018 au Brésil. Le groupe Vicat a fabriqué, en 2007, quatorze millions de tonnes de ciment. Son activité d'incinération de déchets permet d'éviter des mises en décharge de déchets.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Building Materials",
+  "siege": "L'Isle-d'Abeau, France",
+  "effectif": 10428,
+  "site": "https://www.vicat.com",
+  "dirigeant": "Mr. Guy  Sidos (Chairman of the Board & CEO)",
+  "resume_en": "Vicat S.A., together with its subsidiaries, engages in the production and sale of cement, ready-mixed concrete, and aggregates for construction industry. The company offers artificial cements, natural cements, and hydraulic road binders for use in housing, bridges, tunnels, and situations where the concrete is subject to aggressive environments. It also provides a range of aggregates, including alluvium or rock, and river or crusher gravel and sand; ready-mixed concretes comprising decorative, self-leveling, self-consolidating, road, architectural, and civil-engineering concretes; and premixed mortars and finishing products, such as adhesives, surfacing compounds, and premixed mortars for floors and tiling, walls, thermal insulation, and masonry and building structures. In addition, the company is involved in high-speed rail lines, motorway bridges, nuclear power plants, and airports construction works; and manufacture of large and medium-sized kraft bags and paper products. It operates in France, Switzerland, Italy, the United States, Brazil, India, Kazakhstan, Turkey, Egypt, Senegal, Mali, and Mauritania. The company was incorporated in 1853 and is headquartered in L'Isle-d'Abeau, France.",
+  "capitalisation": 2943211264,
+  "chiffre_affaires": 4005736960,
+  "ebitda": 708129984,
+  "resultat_net": 289724000,
+  "marge_nette": 0.07233,
+  "marge_operationnelle": 0.113929994,
+  "croissance_ca": 0.08,
+  "croissance_bpa": 0.149,
+  "roe": 0.101619996,
+  "cours_ref": 66.1,
+  "objectif": 85.83333,
+  "recommandation": "buy",
+  "nb_analystes": 6,
+  "dette_fp": 0.5506300000000001,
+  "per": 10.232198,
+  "per_prev": 9.417524,
+  "rendement_div": 0.029985009,
+  "beta": 0.7,
+  "devise_comptes": "EUR"
+ }
+}

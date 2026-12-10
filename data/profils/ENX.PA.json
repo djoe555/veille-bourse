@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Euronext",
+  "url": "https://fr.wikipedia.org/wiki/Euronext",
+  "description_courte": "société européenne de services financiers",
+  "langue": "fr",
+  "resume": "Euronext est la principale place boursière de la zone euro avec plus de 1 900 émetteurs représentant une capitalisation boursière totale de 6 400 milliards d’euros, dont 50 valeurs phares composant l’indice de référence Euro Stoxx 50 et une clientèle nationale et internationale. Euronext gère des marchés au comptant et dérivés réglementés et transparents. Son offre recouvre des produits tels que les actions, les ETF (exchange traded funds), les warrants et certificats, les obligations, les dérivés sur actions, les dérivés sur matières premières et les indices. Euronext offre également des services à des tiers. Euronext opère le marché réglementé de Paris, Amsterdam, Bruxelles, Lisbonne, Oslo, Dublin, Athènes et Milan, ainsi que des marchés dédiés aux PME et ETI tels qu'Euronext Growth et Euronext Access. Au Portugal, en Italie, au Danemark et en Norvège, l'opérateur de marché offre également des services de compensation et de règlement/livraison. Depuis le 20 juin 2014, Euronext est une société cotée sur ses propres marchés à Paris, Amsterdam et Bruxelles. La société est membre de l'indice CAC 40 depuis le 22 septembre 2025. Il s'agit de l'aboutissement de plusieurs étapes complexes initiées par l'offre d'acquisition par ICE et permettant de repositionner Euronext au cœur du financement des économies européennes.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Financial Data & Stock Exchanges",
+  "siege": "Amsterdam, Netherlands",
+  "effectif": 3056,
+  "site": "https://www.euronext.com",
+  "dirigeant": "Mr. Stéphane  Boujnah (Chairman of the Managing Board & Group CEO)",
+  "resume_en": "Euronext N.V., together with its subsidiaries, operates securities and derivatives exchanges in the Netherlands, France, Italy, Belgium, Portugal, Ireland, the United States, Norway, Denmark, and internationally. The company offers a range of exchange and corporate services, including security listings, cash and derivatives trading, and market data dissemination. It also provides listing venues and cash equities trading venues; and various marketplaces comprising multilateral trading facilities for investors, broker-dealers, and other market participants to meet directly to buy and sell cash equities, fixed income securities, and exchange traded products. In addition, the company offers options contracts based on the blue-chip equities listed on Euronext; commodity derivatives, such as milling wheat futures contracts; and post-trade services, as well as distributes and sells real-time, historic, and reference data to data vendors, and financial institutions and individual investors. Further, it provides listing; cash, derivatives, fixed income, foreign exchange, and power trading; investor; advances data; clearing; custody and settlement; NTI; and other services. Additionally, it offers technology solutions and services to exchanges, venue operators, and financial institutions; colocation and network services; and software and services licensed by third parties. The company was formerly known as Euronext Group N.V. and changed its name to Euronext N.V. in May 2014.",
+  "chiffre_affaires": 2073927936,
+  "ebitda": 1240946048,
+  "resultat_net": 750763008,
+  "marge_nette": 0.36200002,
+  "marge_operationnelle": 0.54833,
+  "croissance_ca": 0.249,
+  "croissance_bpa": 0.301,
+  "roe": 0.17177,
+  "cours_ref": 176.0,
+  "objectif": 182.22221,
+  "recommandation": "buy",
+  "nb_analystes": 18,
+  "dette_fp": 0.60139,
+  "per": 23.913044,
+  "per_prev": 18.850607,
+  "rendement_div": 0.0,
+  "beta": 0.819,
+  "devise_comptes": "EUR"
+ }
+}

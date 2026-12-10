@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Tenaris",
+  "url": "https://fr.wikipedia.org/wiki/Tenaris",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Tenaris (Borsa Italiana : TEN) est une entreprise sidérurgique italienne. Elle produit des tubes d'aciers sans soudures et notamment des ensembles spéciaux pour l'exploration et l'extraction de pétrole et de gaz à toutes profondeurs et à travers tous terrains. C'est le premier fabricant au monde de ce type de produits avec 8,9 millions de tonnes de tubes fabriqués en 2023. La société multinationale est cotée au New York Stock Exchange à New York, au FTSE MIB de Milan, à la Bolsa de Buenos Aires et à la Bolsa Méxicana de Valores de Mexico.",
+  "activites": [
+   {
+    "titre": "L'activité durant le COVID-19",
+    "texte": "La Lombardie a été la zone la plus touchée d'Italie par la pandémie de COVID-19 entre janvier 2019 et janvier 2020. Les hôpitaux italiens avaient un besoin urgent de 5 000 bouteilles d'oxygène. Une équipe de 30 ouvriers de Dalmine a défié le virus et malgré l'état d'urgence et le confinement strict imposé par les autorités italiennes, a voulu obtenir une dérogation, se relayant en 3x8 pour les fabriquer en un temps record. Toute l'équipe a été décorée de l'Ordre du Mérite de la République Italienne pour leur acte héroïque."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas Equipment & Services",
+  "siege": "Luxembourg, Luxembourg",
+  "effectif": 24875,
+  "site": "https://www.tenaris.com",
+  "dirigeant": "Mr. Gabriel  Podskubka (Chief Executive Officer)",
+  "resume_en": "Tenaris S.A., together with its subsidiaries, manufactures and supplies steel pipe products and related services for the energy industry and other industrial applications in North America, South America, Europe, the Middle East and Africa, and the Asia Pacific. It provides steel casings to sustain the walls of oil and gas wells during and after drilling; steel tubing for conducting crude oil and natural gas to the surface after drilling has been completed; steel line pipes to transport crude oil and natural gas from wells to refineries, storage tanks, and loading and distribution centers; and mechanical and structural pipes for the transportation of other forms of gas and liquids under high pressure. The company also offers cold-drawn pipes for use in boilers, superheaters, condensers, heat exchangers, automobile production, and other industrial applications; premium joints and couplings for use in high temperature or high pressure environments under the TenarisHydril brand name; coiled tubing is used for oil and gas drilling and well workovers and for subsea pipelines; sucker rods used in oil extraction activities, tubes used for plumbing and construction applications, and oilfield / hydraulic fracturing services; pipe coating services; and automotive components.",
+  "capitalisation": 28037695488,
+  "chiffre_affaires": 12164566016,
+  "ebitda": 2742546944,
+  "resultat_net": 1975810048,
+  "marge_nette": 0.16242,
+  "marge_operationnelle": 0.18205,
+  "croissance_ca": 0.042,
+  "croissance_bpa": 0.186,
+  "roe": 0.118590005,
+  "cours_ref": 27.77,
+  "objectif": 30.963917,
+  "recommandation": "buy",
+  "nb_analystes": 15,
+  "dette_fp": 0.02834,
+  "per": 16.529762,
+  "per_prev": 12.936218,
+  "rendement_div": 0.042348757,
+  "beta": 0.436,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Moncler",
+  "url": "https://fr.wikipedia.org/wiki/Moncler",
+  "description_courte": "entreprise italienne du prêt-à-porter",
+  "langue": "fr",
+  "resume": "Moncler S.p.A. (pour Monestier-de-Clermont) est une maison de luxe italienne d'origine française fondée en 1952 à Monestier-de-Clermont (Isère), spécialisée dans le prêt-à-porter haut de gamme pour l’extérieur, avec son siège installé à Milan. Son identité visuelle distinctive repose sur des symboles emblématiques tels qu’un coq, le monogramme « M », un écusson en feutre, des skis croisés, ainsi qu’une mascotte en forme de canard dessiné. Elle est fondée en 1952 à Monestier-de-Clermont, commune du Trièves, près de Grenoble, par René Ramillon, artisan français spécialisé dans l’équipement de montagne, et André Vincent. Son sponsoring à l'Équipe de France de ski dans les années 1970 permet de développer la doudoune telle qu'elle est connue aujourd'hui. Passant du vêtement technique au vêtement de ville, Moncler rencontre le succès dans les années 1980, pour finalement être en difficulté entre les années 1990 à 2000. En 2003, Moncler devient italienne après le rachat par Remo Ruffini qui entreprend la transformation vers une marque de mode haut de gamme.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Le « Groupe Moncler » mais en fait le Groupe italien Industries S.p.A. dont le siège est à Milan, possède également une division « sportswear », composée des marques Marina Yachting fondée en 1972, Henry Cotton’s fondée en 1978, Coast Weber & Ahaus fondée en 1999, et 18CRR81 Cerruti sous licence depuis 1992. De nos jours, Moncler est à la fois un produit technique de montagne, mais surtout un produit de mode et de luxe avec en complément d'autres produits que des vêtements d'hiver, comme des polos, des pull-overs, des chaussures, ou des sacs. Pourtant, les doudounes représentent toujours, pour 2012, 85 % du chiffre d'affaires."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Apparel Manufacturing",
+  "siege": "Milan, Italy",
+  "effectif": 8032,
+  "site": "https://www.monclergroup.com",
+  "dirigeant": "Mr. Bartolomeo  Rongone (CEO & Director)",
+  "resume_en": "Moncler S.p.A., together with its subsidiaries, engages in the production and distribution of garments, children's clothing, footwear, eyewear and other related accessories under the Moncler and Stone Island brands. It also provides leather goods; bags, backpacks, and accessories; and glasses. The company operates through directly operated stores, e-concessions, multi-brand sales outlets, shop-in-shops in luxury department stores, airport locations, and online luxury multi-brand retailers. It also sells its products through moncler.com, an online store. It operates in Italy, rest of Europe, Asia, the Middle East, Africa, and the United States. Moncler S.p.A. was founded in 1952 and is headquartered in Milan, Italy.",
+  "capitalisation": 10115297280,
+  "chiffre_affaires": 3196375040,
+  "ebitda": 910204992,
+  "resultat_net": 637921984,
+  "marge_nette": 0.19958,
+  "marge_operationnelle": 0.28986,
+  "croissance_ca": 0.052,
+  "croissance_bpa": 0.071,
+  "roe": 0.18122,
+  "cours_ref": 37.19,
+  "objectif": 54.588,
+  "recommandation": "buy",
+  "nb_analystes": 25,
+  "dette_fp": 0.33880000000000005,
+  "per": 15.893163,
+  "per_prev": 14.982555,
+  "rendement_div": 0.036842104,
+  "beta": 1.11,
+  "devise_comptes": "EUR"
+ }
+}

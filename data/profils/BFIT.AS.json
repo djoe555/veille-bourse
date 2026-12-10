@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Basic-Fit",
+  "url": "https://fr.wikipedia.org/wiki/Basic-Fit",
+  "description_courte": "chaîne de salles de sport",
+  "langue": "fr",
+  "resume": "Basic-Fit est une chaîne de salles de fitness néerlandaise, fondée en 1984 aux Pays-Bas. Elle est devenue leader des salles de sport en Europe en 2019 et en compte 1 653 en janvier 2026. L'entreprise est cotée en bourse sur Euronext et son siège social français se trouve à Wasquehal.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Leisure",
+  "siege": "Hoofddorp, Netherlands",
+  "effectif": 7906,
+  "site": "https://corporate.basic-fit.com",
+  "dirigeant": "Mr. René M. Moos (Founder, Chairman of the Management Board & CEO)",
+  "resume_en": "Basic-Fit N.V. operates and franchises fitness clubs under the Basic-Fit brand in the Netherlands, Belgium, Luxembourg, France, Spain, Germany, Austria, Switzerland, Slovenia, Romania, Croatia, and the Czech Republic. It also engages in the online sale of home tools and other fitness-related products through its webshop and in-house NXT Level nutrition brand through online and other distribution channels, including wholesale outlets, supermarkets, and chemists. The company was formerly known as Miktom Topco B.V and changed its name to Basic-Fit N.V. in July 2016. Basic-Fit N.V. was founded in 1984 and is headquartered in Hoofddorp, the Netherlands.",
+  "capitalisation": 2133368192,
+  "chiffre_affaires": 1543500032,
+  "ebitda": 433300000,
+  "resultat_net": 45500000,
+  "marge_nette": 0.02948,
+  "marge_operationnelle": 0.12154,
+  "croissance_ca": 0.182,
+  "roe": 0.10945,
+  "cours_ref": 32.9,
+  "objectif": 43.0,
+  "recommandation": "strong_buy",
+  "nb_analystes": 10,
+  "dette_fp": 6.90245,
+  "per": 47.000004,
+  "per_prev": 14.799222,
+  "rendement_div": 0.0,
+  "beta": 0.865,
+  "devise_comptes": "EUR"
+ }
+}

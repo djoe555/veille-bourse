@@ -1,0 +1,41 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "FinecoBank",
+  "url": "https://en.wikipedia.org/wiki/FinecoBank",
+  "description_courte": "Italian bank",
+  "langue": "en",
+  "resume": "FinecoBank S.p.A., known as FinecoBank or just Fineco is an Italian bank that specializes in online brokerage. Launched in 1999 with its Fineco Online service for retail traders, Fineco became a listed company in 2014 and has been independent from UniCredit banking group since 2019. FinecoBank is a constituent of FTSE MIB (since 2016), the blue chip index of the Borsa Italiana. Since 2015 it has over a million customers in Italy, where its role has been compared to that of Schwab in USA. FinecoBank has been designated in 2021 as a Significant Institution under the criteria of European Banking Supervision, and as a consequence is directly supervised by the European Central Bank.",
+  "activites": [
+   {
+    "titre": "Business activities",
+    "texte": "Fineco operates as a multichannel bank, combining banking, financial intermediation and investment services through digital channels and a network of financial advisers. Its activities are organised into three areas: banking, brokerage and investing. In the banking area, the bank offers different types of current accounts, payment services, debit, credit and prepaid cards, as well as credit products including mortgages, personal loans and overdraft facilities. Its services are distributed mainly through online and mobile platforms, integrated with customer support services and its network of financial advisers. The brokerage area includes the execution of client orders and access to financial markets. It provides trading in instruments including stocks, bonds, exchange-traded funds (ETFs), certificates, futures, options and contracts for difference (CFDs)."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "Reggio Emilia, Italy",
+  "effectif": 1529,
+  "site": "https://about.finecobank.com",
+  "dirigeant": "Mr. Alessandro  Foti (CEO, GM & Executive Director)",
+  "resume_en": "FinecoBank Banca Fineco S.p.A. provides banking, credit, trading and investment services in Italy. It offers banking services, including current account services, payment services, mortgages, overdrafts, and personal loans, as well as debit, credit, and prepaid cards; and brokerage services comprising order execution services on behalf of customers with direct access to global equity markets, as well as trading of CFDs, futures, options, bonds, ETFs, and certificates. The company also provides asset management services, such as placement and distribution services of various products, including UCITS and SICAV units, and insurance and pension products, as well as investment advisory services. In addition, it operates financial shops. The company serves through a network of personal financial advisors, and online and mobile channels. FinecoBank Banca Fineco S.p.A. was founded in 1999 and is headquartered in Reggio Emilia, Italy.",
+  "capitalisation": 12976685056,
+  "chiffre_affaires": 1427513984,
+  "resultat_net": 695028992,
+  "marge_nette": 0.48688,
+  "marge_operationnelle": 0.72347,
+  "croissance_ca": 0.145,
+  "roe": 0.27969998,
+  "cours_ref": 21.21,
+  "objectif": 27.37812,
+  "recommandation": "strong_buy",
+  "nb_analystes": 16,
+  "per": 18.76991,
+  "per_prev": 16.453085,
+  "rendement_div": 0.0,
+  "beta": 0.702,
+  "devise_comptes": "EUR"
+ }
+}

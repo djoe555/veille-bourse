@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Scor",
+  "url": "https://fr.wikipedia.org/wiki/Scor",
+  "description_courte": "entreprise de réassurance",
+  "langue": "fr",
+  "resume": "Scor SE est un groupe français de réassurance basé à Paris. C'est l'un des principaux réassureurs mondiaux. Les actions de Scor sont cotées sur Euronext Paris.",
+  "activites": [
+   {
+    "titre": "Activités et Business Units",
+    "texte": "Les domaines d’activité de Scor sont : Réassurance non-vie et vie : Scor Global P&C et Scor Global Life Assurance de Spécialités : Scor Business Solutions, The Channel Syndicate et MGA’S Gestion d’actifs : Scor Global Investments est créé en 2008. Fin 2019, le total des placements atteint 28,9 milliards d’euros dont 20,6 milliards d’euros d’actifs totaux. Scor Investment Partners entre dans le domaine de l’ILS grâce à l’acquisition de Coriolis Capital."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance - Reinsurance",
+  "siege": "Paris, France",
+  "effectif": 3610,
+  "site": "https://www.scor.com",
+  "dirigeant": "Mr. Thierry  Leger (CEO & Director)",
+  "resume_en": "SCOR SE, together with its subsidiaries, provides life and non-life reinsurance products in Europe, the Middle East, Africa, the Americas, Latin America, and the Asia Pacific. It operates in two segments, SCOR P&C and SCOR L&H. The SCOR P&C segment offers reinsurance products in the areas of property, motors, casualty treaties, credit and surety, decennial insurance, aviation, marine and energy, engineering, cyber agricultural risks, and binders and facilities; It also provides business solutions including corporate risk insurance, as well as specialist lines, such as Political and Credit risk and Environmental Liability; and binders and facilities. The SCOR L&H segment provides life reinsurance products, such as protection for mortality, morbidity, behavioral risks, disability, long-term care, critical illness, medical, and personal accident. This segment also provides financial solutions that combine traditional life reinsurance with financial components and provide liquidity, balance sheet, solvency, and income improvements to clients; and longevity solutions that include products covering the risk of negative deviation from expected results due to the insured or annuitant living longer than assumed in the pricing of insurance covers provided by insurers or pension funds. The company is involved in the asset management business. SCOR SE was incorporated in 1956 and is headquartered in Paris, France.",
+  "capitalisation": 6675003904,
+  "chiffre_affaires": 15509999616,
+  "ebitda": 1336999936,
+  "resultat_net": 812000000,
+  "marge_nette": 0.05235,
+  "marge_operationnelle": 0.08253,
+  "croissance_ca": -0.008,
+  "croissance_bpa": -0.058,
+  "roe": 0.12767,
+  "cours_ref": 37.36,
+  "objectif": 38.27,
+  "recommandation": "buy",
+  "nb_analystes": 14,
+  "dette_fp": 0.51186,
+  "per": 8.265487,
+  "per_prev": 8.1087475,
+  "rendement_div": 0.0,
+  "beta": 0.461,
+  "devise_comptes": "EUR"
+ }
+}

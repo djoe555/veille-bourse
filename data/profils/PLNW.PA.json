@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Planisware",
+  "url": "https://fr.wikipedia.org/wiki/Planisware",
+  "description_courte": "société française spécialisée dans l’édition de logiciels en tant que service",
+  "langue": "fr",
+  "resume": "Planisware est une société française spécialisée dans l’édition de logiciels en tant que service. Elle édite des solutions logicielles de gestion de portefeuille de projets, conçues pour soutenir le développement de produits, l'ingénierie et les processus projets informatiques.",
+  "activites": [
+   {
+    "titre": "Produits et logiciels",
+    "texte": "Planisware offre deux logiciels de gestion de portefeuille de projets, destinés à accompagner le développement de produits, l'ingénierie, ainsi que les produits logiciels : Planisware Enterprise, pour les grandes entreprises, et Planisware Orchestra, pour les petites ou moyennes entreprises."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Application",
+  "siege": "Châtillon, France",
+  "effectif": 708,
+  "site": "https://planisware.com",
+  "dirigeant": "Mr. Loic  Sautour (CEO & Director)",
+  "resume_en": "Planisware SAS operates as a business-to-business software-as-a-service provider in Europe, North America, the Asia-Pacific, and internationally. It offers Planisware Enterprise, an integrated solution that brings together budgets, forecasts, schedules, resources, and actuals; Planisware Orchestra, a turnkey cloud solution to quickly streamline project decision-making, foster collaboration and ensure best practice across organization; artificial intelligence platform; integrations and APIs; and platform and cloud services. It also provides strategic portfolio management, leverages AI to create a clear view of objectives and roadmaps, align investments with strategic themes, and keep workstreams focused as strategy evolves; essential PMO, a turnkey cloud PPM platform that PMOs can deploy to support various project types and teams across the organization; project controls and engineering, a solution that unifies contracts, schedules, documents, and costs to help deliver complex engineering and construction projects on time and on budget with better collaboration, accurate forecasts, and real-time responsiveness; and professional services automation, a solution that generating services with an end-to-end platform. The company serves its products to life sciences and chemicals, manufacturing and engineering, technology, media and telecom, automotive, fast-moving consumer goods, aerospace and defense, and energy and utilities, as well as government and defense sectors.",
+  "capitalisation": 1695341184,
+  "chiffre_affaires": 208379008,
+  "ebitda": 64901000,
+  "resultat_net": 56936000,
+  "marge_nette": 0.27323,
+  "marge_operationnelle": 0.30901,
+  "croissance_ca": 0.108,
+  "croissance_bpa": 0.326,
+  "roe": 0.28064,
+  "cours_ref": 24.5,
+  "objectif": 27.8,
+  "recommandation": "buy",
+  "nb_analystes": 10,
+  "dette_fp": 0.08672,
+  "per": 30.246914,
+  "per_prev": 24.941463,
+  "rendement_div": 0.014428858,
+  "beta": 1.029,
+  "devise_comptes": "EUR"
+ }
+}

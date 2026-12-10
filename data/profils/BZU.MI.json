@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-10",
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Building Materials",
+  "siege": "Casale Monferrato, Italy",
+  "effectif": 8669,
+  "site": "https://www.buzzi.com",
+  "dirigeant": "Mr. Pietro  Buzzi (CEO & Executive Director)",
+  "resume_en": "Buzzi S.p.A., together with its subsidiaries, manufactures, distributes, and sells cement, ready-mix concrete, and natural aggregates. It has operations primarily in Italy, United States of America, Germany, Luxembourg, Netherlands, United Arab Emirates, Poland, Czech Republic and Slovakia, Brazil, Russia, Algeria, Slovenia, and Mexico. The company was formerly known as Buzzi Unicem S.p.A. and changed its name to Buzzi S.p.A. in May 2023. The company was founded in 1872 and is headquartered in Casale Monferrato, Italy.",
+  "capitalisation": 7627877888,
+  "chiffre_affaires": 4529731072,
+  "ebitda": 1153592064,
+  "resultat_net": 859011008,
+  "marge_nette": 0.18964,
+  "marge_operationnelle": 0.18658,
+  "croissance_ca": 0.001,
+  "croissance_bpa": -0.153,
+  "roe": 0.12303001,
+  "cours_ref": 43.57,
+  "objectif": 47.85294,
+  "recommandation": "buy",
+  "nb_analystes": 17,
+  "dette_fp": 0.06827,
+  "per": 9.115063,
+  "per_prev": 9.079353,
+  "rendement_div": 0.01565295,
+  "beta": 0.95,
+  "devise_comptes": "EUR"
+ }
+}

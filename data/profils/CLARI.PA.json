@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Clariane",
+  "url": "https://fr.wikipedia.org/wiki/Clariane",
+  "description_courte": "entreprise française du secteur de la santé",
+  "langue": "fr",
+  "resume": "Clariane, connu sous le nom de groupe Korian jusqu'en 2023, est un groupe européen spécialisé dans les services de santé, les soins de longue durée et l’aide à domicile. Coté à la Bourse de Paris (SBF 120), il est présent dans six pays européens. Le groupe a adopté en juin 2023 la qualité d'entreprise à mission. L'entreprise gère des maisons de retraite médicalisées (Ehpad) principalement sous la marque Korian, des cliniques de soins et de réadaptation (SSR) principalement sous la marque Inicea, et des résidences de soins et d’hospitalisation à domicile. Depuis le milieu des années 2010, Korian fait l'objet de critiques récurrentes, elle est notamment accusée de maltraitance des personnes âgées et d'offrir de mauvaises conditions de travail à ses salariés. Son siège se trouve à Paris. Le groupe est leader européen du secteur depuis le placement d'Orpea en procédure de sauvegarde accélérée. Fin 2024, Clariane emploie 63 000 collaborateurs et structure ses activités autour de trois pôles dans le champ de la dépendance et des services de santé. Le groupe exploite un réseau de 666 maisons de retraite médicalisées (EHPAD) dans six pays européens sous différentes marques, ainsi que 277 établissements de santé spécialisés (SSR, santé mentale, soins à domicile) et 373 maisons en habitat partagé pour seniors.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Clariane emploie 63 000 collaborateurs et structure ses activités autour de trois pôles principaux dans le champ de la prise en charge de la dépendance et des services de santé : Maisons de retraite médicalisées (Ehpad) : Clariane exploite des établissements d’hébergement pour personnes âgées dépendantes (EHPAD), proposant un accompagnement médicalisé à des personnes en perte d’autonomie. Au 31 décembre 2024, le groupe en exploite 666 en Europe, sous différentes marques dans six pays : Korian (France, Allemagne, Belgique, Italie, Pays-Bas) et Seniors Residencias (Espagne). Les prestations incluent des séjours permanents, temporaires, et des unités destinées à l’accueil de jour ou aux troubles cognitifs."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Care Facilities",
+  "siege": "Paris, France",
+  "effectif": 70685,
+  "site": "https://www.clariane.com",
+  "dirigeant": "Madam Sophie  Boissard (CEO & Director)",
+  "resume_en": "Clariane SE provides care homes, healthcare facilities and services, and shared living solutions in France, Germany, Benelux, Italy, Spain, and the United Kingdom. It operates long-term care and short stay nursing homes. The company also provides inpatient and outpatient services, full-time hospitalization, day hospitalization, and outpatient care, and operates post-acute and rehabilitation care clinics, mental healthcare clinics, and medicine-surgery-obstetrics facilities. In addition, it offers medicalized nursing homes and alternative living solutions, such as shared houses, assisted living, and domiciliary care, as well as outpatient consultations and diagnostics, and social care services. The company was formerly known as Korian and changed its name to Clariane SE in June 2023. Clariane SE was founded in 2001 and is headquartered in Paris, France.",
+  "capitalisation": 1654237312,
+  "chiffre_affaires": 5353822208,
+  "ebitda": 640305024,
+  "resultat_net": 12566000,
+  "marge_nette": 0.00235,
+  "marge_operationnelle": 0.093839996,
+  "croissance_ca": 0.016,
+  "roe": 0.00672,
+  "cours_ref": 4.63,
+  "objectif": 4.6,
+  "recommandation": "buy",
+  "nb_analystes": 3,
+  "dette_fp": 2.1312,
+  "per": 154.33334,
+  "per_prev": 16.696718,
+  "rendement_div": 0.0,
+  "beta": 0.646,
+  "devise_comptes": "EUR"
+ }
+}

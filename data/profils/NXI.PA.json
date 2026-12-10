@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Nexity",
+  "url": "https://fr.wikipedia.org/wiki/Nexity",
+  "description_courte": "société immobilière française",
+  "langue": "fr",
+  "resume": "Nexity est une société immobilière française créée en 2000 et introduite en Bourse en 2004, l'entreprise est présente essentiellement en France. D'après Le Figaro, Nexity était le leader français de la promotion immobilière en 2021. Depuis le 1er janvier 2023, Véronique Bédague exerce les fonctions de présidente-directrice générale de Nexity. Alain Dinin, fondateur du groupe, en est le président d’honneur.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "Real Estate - Development",
+  "siege": "Saint-Ouen, France",
+  "effectif": 3113,
+  "site": "https://www.nexity.fr",
+  "dirigeant": "Ms. Veronique  Bedague-Hamilius (CEO & Chairwoman)",
+  "resume_en": "Nexity SA, together with its subsidiaries, operates as a real estate company in Europe and internationally. It operates through Planning and Development, Services, and Other Activities divisions. The company develops new homes and building plots, as well as office buildings, business parks, logistics platforms, shops, and hotels. It also provides property management and serviced properties for student residences and coworking spaces; and markets real estate products. In addition, the company is involved in the provision investment activities. It serves individuals, businesses, and local authorities. Nexity SA was founded in 1995 and is based in Saint-Ouen, France.",
+  "capitalisation": 270923072,
+  "chiffre_affaires": 2583107072,
+  "ebitda": 88270000,
+  "resultat_net": -175288992,
+  "marge_nette": -0.06786,
+  "marge_operationnelle": 0.00979,
+  "croissance_ca": -0.183,
+  "roe": -0.1004,
+  "cours_ref": 4.892,
+  "objectif": 7.12,
+  "recommandation": "buy",
+  "nb_analystes": 5,
+  "dette_fp": 1.16437,
+  "per_prev": 122.30001,
+  "rendement_div": 0.0,
+  "beta": 0.773,
+  "devise_comptes": "EUR"
+ }
+}

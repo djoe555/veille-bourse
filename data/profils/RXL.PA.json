@@ -1,0 +1,52 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Rexel",
+  "url": "https://fr.wikipedia.org/wiki/Rexel",
+  "description_courte": "groupe français, spécialisé dans la distribution de matériel électrique, de chauffage, d'éclairage et de plomberie",
+  "langue": "fr",
+  "resume": "Rexel est un groupe français fondé en 1967, actif dans la distribution de matériel électrique, de chauffage, d'éclairage et de plomberie mais aussi dans les énergies renouvelables et les produits et services d'efficacité énergétique, l'habitat connecté, et les services comme la location d'outillage portatif ou des suites logicielles à destination des professionnels. Le groupe dispose de 1 950 points de vente dans 19 pays et emploie 27 000 salariés. Rexel est coté à la Bourse de Paris/Euronext.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Rexel fournit le matériel pour l’installation et l’utilisation de l’électricité, principalement dans les bâtiments résidentiels, tertiaires et industriels. Le groupe est également positionné sur les projets d'infrastructures industrielles (mines, centrales hydroélectriques, gaz naturel, etc.). Les produits commercialisés par Rexel concernent notamment des circuits électriques moyenne tension dans un bâtiment : les compteurs sécurisés (disjoncteur général), les porteurs de courant, les fixations et protections, ainsi que les équipements qui permettent de protéger les circuits et de connecter et contrôler les appareils. Par ailleurs, le groupe vend des équipements pour les circuits basse tension et la gestion technique du bâtiment (domotique et immotique). L’entreprise commercialise aussi des appareils électriques."
+   },
+   {
+    "titre": "Métiers",
+    "texte": "L’entreprise exerce son activité de distribution à travers des enseignes généralistes et spécialisées. Dans le cadre de son activité de distribution, Rexel propose différentes formes de service, conseil et vente, logistique."
+   },
+   {
+    "titre": "Marques",
+    "texte": "Le groupe Rexel possède un réseau commercial de plusieurs marques, dont Rexel, Platt, ElektroMaterial ou encore Gigamedia. Rexel, la principale, est présente, entre autres, dans les pays suivants : Allemagne, Arabie Saoudite, Australie, Autriche, Belgique, Canada, Chine, Émirats arabes unis, Espagne, États-Unis, Finlande, France, Inde, Irlande, Italie, Luxembourg, Nouvelle-Zélande, Pays-Bas, Portugal, Royaume-Uni, Suède."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Electronics & Computer Distribution",
+  "siege": "Paris, France",
+  "effectif": 26395,
+  "site": "https://www.rexel.com",
+  "dirigeant": "Mr. Guillaume Jean Philippe Texier (CEO & Director)",
+  "resume_en": "Rexel S.A., together with its subsidiaries, engages in the distribution of low voltage electrical products for the residential, commercial, and industrial markets in France, rest of Europe, North America, and the Asia-Pacific. The company offers electrical supplies and solutions including industrial control, automation and specialty products. It also offers a range of digital channels: automated logistics, webshops, mobile apps, online tools for product configuration, and electronic data interchanges. The company was founded in 1967 and is headquartered in Paris, France.",
+  "capitalisation": 10406308864,
+  "chiffre_affaires": 19628199936,
+  "ebitda": 1217699968,
+  "resultat_net": 668800000,
+  "marge_nette": 0.03407,
+  "marge_operationnelle": 0.058179997,
+  "croissance_ca": 0.022,
+  "croissance_bpa": 0.309,
+  "roe": 0.12609,
+  "cours_ref": 33.76,
+  "objectif": 40.98462,
+  "recommandation": "buy",
+  "nb_analystes": 13,
+  "dette_fp": 1.06997,
+  "per": 14.938052,
+  "per_prev": 11.023961,
+  "rendement_div": 0.035231944,
+  "beta": 0.98,
+  "devise_comptes": "EUR"
+ }
+}

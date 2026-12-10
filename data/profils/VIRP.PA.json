@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Virbac",
+  "url": "https://fr.wikipedia.org/wiki/Virbac",
+  "description_courte": "entreprise française de santé animale",
+  "langue": "fr",
+  "resume": "Virbac (acronyme de virologie et bactériologie) est une entreprise française de santé animale fondée en 1968 à Carros, près de Nice, par le docteur vétérinaire Pierre-Richard Dick. Depuis son décès en 1992, sa fille cadette, Marie-Hélène Dick-Madelpuech, également vétérinaire, préside le conseil d’administration. La société est le 6e groupe pharmaceutique vétérinaire mondial avec un chiffre d’affaires de 1 465 millions d’euros en 2025. L’entreprise est une société anonyme à conseil d'administration et direction générale. Elle est cotée à la Bourse de Paris depuis 1985. Ce laboratoire pharmaceutique dispose d’une gamme de vaccins et de médicaments permettant la prévention et le traitement des principales pathologies des animaux de compagnie et d’élevage. La société est cotée en bourse Euronext Paris - Compartiment A et fait partie des indices de référence : SBF 120 et éligible SRD, PEA et PEA-PME.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "L’entreprise compte 6 400 salariés en étant présente dans 100 pays avec 36 filiales commerciales. Elle réalise près de 90% de son chiffre d’affaires hors de France. Elle dispose également de 10 centres de recherche et développement localisés aux États-Unis, au Mexique, au Chili, en Uruguay, en France, à Taïwan, au Vietnam, en Inde, en Australie et au Japon. Sa gamme de produits vise à couvrir les principales pathologies des animaux de compagnie et des animaux de production : antiparasitaires internes et externes (colliers et pipettes), antibiotiques, vaccins, tests diagnostic, nutrition chien et chat, dermatologie, hygiène dentaire, reproduction, aquaculture, anesthésie, gériatrie et identification électronique (animaux de compagnie, équidés, NAC…)."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Drug Manufacturers - General",
+  "siege": "Carros, France",
+  "effectif": 6442,
+  "site": "https://corporate.virbac.com",
+  "dirigeant": "Mr. Habib  Ramdani (Executive VP, Deputy CEO & CFO)",
+  "resume_en": "Virbac SA manufactures and sells a range of products and services for companion and farm animals in Europe, North America, Latin America, East Asia, India, Africa, the Middle East, the United States, Brazil, and the Pacific. The company offers Vikaly, a cat food designed for the management of feline chronic kidney disease; Prevexto that contains imidacloprid and flumethrin, providing long-lasting parasite protection collar for dogs and cats at risk of fleas, ticks, lice, and sandflies; Zenidog/Zenifel offers a fogger, spray, and non-electric pheromone gel diffuser to soothe and reduce stress-related behaviors in dogs; Suigen Entero 3 is an inactivated vaccine aimed at preventing neonatal diarrhea in piglets caused by colibacillosis, clostridium, and rotavirus; Ursolyx soft chews formulated with ursolic acid that support muscle strength and mobility in dogs and cats; Zenifel a fogger and spray designed to reduce behaviors due to stress or undesirable behaviors in cats; Suigen PCV2 is a vaccine for porcine circovirus type 2; and Suigen Donoban is a multivalent vaccine used for the prevention of respiratory diseases in swine. It also provides a range of vaccines, antibiotics, parasiticides, and anti-inflammatory drugs, as well as dermatology, dental, specialty, diagnosis, immunology, nutrition, petfood, and pharmaceutical products. In addition, the company serves veterinarians, farmers, and pet owners. Virbac SA was founded in 1968 and is headquartered in Carros, France.",
+  "capitalisation": 3088628480,
+  "chiffre_affaires": 1494352000,
+  "ebitda": 291886016,
+  "resultat_net": 155852000,
+  "marge_nette": 0.10429,
+  "marge_operationnelle": 0.15845,
+  "croissance_ca": 0.04,
+  "croissance_bpa": 0.059,
+  "roe": 0.13615,
+  "cours_ref": 368.5,
+  "objectif": 414.42856,
+  "recommandation": "strong_buy",
+  "nb_analystes": 7,
+  "dette_fp": 0.29710000000000003,
+  "per": 19.66382,
+  "per_prev": 15.732736,
+  "rendement_div": 0.0038770055,
+  "beta": 0.734,
+  "devise_comptes": "EUR"
+ }
+}

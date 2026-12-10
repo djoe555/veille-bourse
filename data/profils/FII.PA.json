@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Lisi (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Lisi_(entreprise)",
+  "description_courte": "entreprise française de fabrication de fixation et de composants d'assemblage",
+  "langue": "fr",
+  "resume": "LISI (LInk Solutions for Industry) est une entreprise française spécialisée dans la fabrication de fixation et de composants d'assemblage pour les industries automobile et aérospatiale. Lisi est cotée à la Bourse de Paris.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Le groupe LISI est considéré comme le 3e plus gros sous-traitant français en 2015 par le magazine l’Usine Nouvelle. En 2018, il est constitué de 48 sites répartis dans 13 pays, sur 3 continents et emploie plus de 12 000 personnes. Ses activités se divisent en deux branches : LISI Aerospace dans le domaine de l'aéronautique, LISI Automotive dans le domaine de l'automobile."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Aerospace & Defense",
+  "siege": "Belfort, France",
+  "effectif": 9455,
+  "site": "https://www.lisi-group.com",
+  "dirigeant": "Mr. Emmanuel  Viellard BA, CPA (CEO, Member of Executive Board & Director)",
+  "resume_en": "Lisi S.A. designs and produces assembly and component solutions for the aerospace, automotive, and medical sectors in France and internationally. The company operates through three segments: LISI Aerospace and LISI Automotive. It offers OPTIBLIND, high pressure hydraulic fitting, latch, RIB fitting, TYX, and O-ring products; and manufactures fastener and structural assembly components for aircraft manufacturers. The company also provides cable channel, guide rods and electric parking brakes, sealing screws, and standard automotive clop; and metal and plastic assembly solutions, and safety mechanical components for automotive manufacturers and suppliers. The company was formerly known as GFI Industries and changed its name to Lisi S.A. in 2002. Lisi S.A. was founded in 1777 and is headquartered in Belfort, France.",
+  "capitalisation": 3127027456,
+  "chiffre_affaires": 1846279936,
+  "ebitda": 245192992,
+  "resultat_net": 94004000,
+  "marge_nette": 0.088640004,
+  "marge_operationnelle": 0.0979,
+  "croissance_ca": 0.044,
+  "croissance_bpa": 0.602,
+  "roe": 0.08713,
+  "cours_ref": 68.4,
+  "objectif": 76.14286,
+  "recommandation": "strong_buy",
+  "nb_analystes": 7,
+  "dette_fp": 0.44769,
+  "per": 36.190475,
+  "per_prev": 18.938345,
+  "rendement_div": 0.0067349924,
+  "beta": 1.061,
+  "devise_comptes": "EUR"
+ }
+}

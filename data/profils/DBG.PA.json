@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Derichebourg",
+  "url": "https://fr.wikipedia.org/wiki/Derichebourg",
+  "description_courte": "opérateur de services aux entreprises et à l'environnement",
+  "langue": "fr",
+  "resume": "Derichebourg est une multinationale française du secteur des services aux entreprises et à l'environnement. Présent dans 13 pays sur trois continents, le groupe compte, en 2022, 42 908 employés. Derichebourg est coté à la bourse de Paris au SBF 120.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Waste Management",
+  "siege": "Paris, France",
+  "site": "https://www.derichebourg.com",
+  "dirigeant": "Mr. Abderrahmane  El Aoufir (CEO & Director)",
+  "resume_en": "Derichebourg SA provides environmental services to businesses, and local and municipal authorities. The company engages in the collection, management and reuse of end-of-life capital and consumer goods, production, and industrial waste; and waste collection, urban cleaning, waste collection center management, water management. It is also involved in the production and distribution of drinking water; collection and treatment of wastewater; consumer management; and treatment of xenobiotics, as well as collection and recovery of residential waste. The company was founded in 1956 and is based in Paris, France.",
+  "capitalisation": 1284177536,
+  "chiffre_affaires": 4172499968,
+  "ebitda": 338400000,
+  "resultat_net": 148100000,
+  "marge_nette": 0.03549,
+  "marge_operationnelle": 0.05819,
+  "croissance_ca": 0.429,
+  "roe": 0.12571,
+  "cours_ref": 8.115,
+  "objectif": 9.86,
+  "recommandation": "buy",
+  "nb_analystes": 5,
+  "dette_fp": 1.01539,
+  "per": 8.725806,
+  "per_prev": 6.5611277,
+  "rendement_div": 0.03192142,
+  "beta": 1.825,
+  "devise_comptes": "EUR"
+ }
+}

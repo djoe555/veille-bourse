@@ -1,0 +1,41 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "SES (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/SES_(entreprise)",
+  "description_courte": "fournisseur de services de télécommunications luxembourgeois",
+  "langue": "fr",
+  "resume": "SES SA est le premier fournisseur de services de télécommunication par satellite au monde avec plus de 2 milliards d'euros de chiffre d'affaires. La société, basée à Betzdorf au Luxembourg, est créée en 1985 sous le nom de Société Européenne des Satellites (SES). Le premier satellite, ASTRA 1A est lancé en décembre 1988. SES dispose d’une flotte de plus de 70 satellites en orbite géostationnaire et 700 en orbite terrestre moyenne qui couvrent la totalité du globe. Ces satellites diffusent près de 8 500 chaînes TV et radio (janvier 2021) (dont plus de 3000 en Haute ou Très Haute Définition) à plus de 361 millions de foyers dans le monde ; ils proposent par ailleurs des services de communication par satellite pour entreprises, opérateurs de télécommunication et agences gouvernementales. SES est coté au Luxembourg Stock Exchange et à Euronext Paris sous le code SESG, elle est une composante des indices boursiers LuxX, CAC Next 20 et Euronext 100. SES SA se classait en 2026 au 100e rang mondial pour la production d'armement.",
+  "activites": [
+   {
+    "titre": "Diversification des métiers",
+    "texte": "En 2008, SES s’engage aux côtés de Eutelsat dans une entreprise commune, Solaris Mobile, qui commercialise des services pour la réception mobile par satellite en Europe sur la bande de fréquence S. En 2009, SES devient actionnaire de O3b Networks, un projet de constellation satellitaire destiné à servir les régions du monde en développement, et prend une participation dans YahLive, une coopération avec l'opérateur Yahsat basé dans les Émirats arabes unis. SES Americom et SES New Skies deviennent SES World Skies. En novembre, la société lance un bouquet de chaînes télévisées allemandes par satellite nommé HD+. En septembre 2011, SES fait disparaître les marques commerciales SES Astra et SES World Skies. En février 2012, SES met en orbite le nouveau satellite amiral SES-4."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Communication Services",
+  "industrie": "Broadcasting",
+  "siege": "Betzdorf, Luxembourg",
+  "effectif": 3830,
+  "site": "https://www.ses.com",
+  "dirigeant": "Mr. Adel B. Al-Saleh (Chief Executive Officer)",
+  "resume_en": "SES S.A. provides satellite-based data transmission capacity and ancillary services worldwide. The company offers content connectivity solutions, including network spanning satellite and ground infrastructure to create, deliver, and manage video and data solutions. It also provides data connectivity services through its fleet of geostationary earth orbit and medium earth orbit satellites, and ground infrastructures to the aviation, media and broadcast, cloud, cruise, energy, government, maritime, and telco and mobile network operator industries. In addition, the company provides linear video aggregation and distribution to direct-to-home, direct-to-cable, and internet protocol TV homes; channel management solutions comprising playout; and capacity, live feeds and redundancy features for sports and events organizations. It serves broadcasters, platform operators, and content owners. It has a strategic partnership with CANAL+ to provide video and pay TV services in Europe and Africa. The company was formerly known as SES Global SA and changed its name to SES S.A. in December 2006. SES S.A. was founded in 1985 and is headquartered in Betzdorf, Luxembourg with an additional manufacturing facility in Kockelscheuer, Luxembourg.",
+  "capitalisation": 1877376512,
+  "chiffre_affaires": 3356000000,
+  "ebitda": 1258000000,
+  "resultat_net": -233000000,
+  "marge_nette": -0.066149995,
+  "marge_operationnelle": 0.0733,
+  "croissance_ca": -0.005,
+  "cours_ref": 4.612,
+  "objectif": 7.51818,
+  "recommandation": "buy",
+  "nb_analystes": 11,
+  "dette_fp": 2.62963,
+  "per_prev": -31.350689,
+  "rendement_div": 0.10893246,
+  "beta": 0.916,
+  "devise_comptes": "EUR"
+ }
+}

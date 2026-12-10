@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "OPmobility",
+  "url": "https://fr.wikipedia.org/wiki/OPmobility",
+  "description_courte": "groupe industriel français",
+  "langue": "fr",
+  "resume": "OPmobility (anciennement connu sous le nom Plastic Omnium, jusqu'au 27 mars 2024) est un groupe industriel français, créé en 1946 par Pierre Burelle et contrôlé par la famille de ce dernier (Éliane Lemarié, Jean Burelle, Laurent Burelle, président-directeur général du groupe de 2001 à 2019). En 2023, le groupe réalise un chiffre d'affaires de 11,4 milliards d'euros et compte 40 300 salariés dans le monde, répartis dans 152 usines et 40 centres de recherche et développement. Plastic Omnium est coté à la Bourse de Paris. Plastic Omnium est membre de la Plateforme automobile et de l'association européenne des équipementiers automobiles, le CLEPA. Plastic Omnium est par ailleurs membre du Conseil de l'hydrogène.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Le groupe Plastic Omnium est organisé autour de deux métiers (qui réalisent 94 % du chiffre d'affaires) : les pièces et modules de carrosserie pour les constructeurs automobiles, en plastique ou en composite : réservoirs pour carburants fossiles, pare-chocs, ailes, modules blocs avant et arrière, poutres d’absorption des chocs et hayons. , D'autre part, Clean Energy Systems (auparavant Inergy Automotive Systems jusqu’au rachat par Plastic Omnium de la part détenue par Solvay dans cette société commune en 2010) conçoit, développe et fabrique des systèmes de carburant et de dépollution."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Auto Parts",
+  "siege": "Levallois-Perret, France",
+  "effectif": 28258,
+  "site": "https://www.opmobility.com",
+  "dirigeant": "Ms. Félicie  Burelle (CEO & Director)",
+  "resume_en": "OPmobility SE designs and produces intelligent exterior systems, customized complex modules, lighting systems, energy storage systems, and electrification solutions for all mobility players in Europe, North America, China, rest of Asia, South America, the Middle East, and Africa. It operates through three segments: Exterior & Lighting, Modules, and Powertrain. The company develops complex exterior systems, including smart bumpers and tailgates, function integration, protection, as well as provides design and customization; and automotive lighting systems, such as headlights and signaling lighting, projection solutions, interior lighting, body lighting, front lighting and light signaling, and lighting electronics. It also provides module design, development, and assembly services. In addition, the company offers energy storage and emission reduction systems, such as various types of gasoline, diesel, and hybrid and plug in hybrid powertrains; designs and manufactures battery systems, electronics, and power electronics components for electric mobility of trucks, buses, trains, and construction machinery; and designs and manufactures hydrogen solutions, including high pressure fuel tanks, and fuel cell stacks and integrated systems. Further, it is involved in the provision of bumpers, body panels, tailgates, headlights, taillights, light panels, expanded front and rear lighting devices, cockpit, and center console; and development, assembly, and logistics of front end modules.",
+  "capitalisation": 1362267136,
+  "chiffre_affaires": 10085999616,
+  "ebitda": 626000000,
+  "resultat_net": 197000000,
+  "marge_nette": 0.01953,
+  "marge_operationnelle": 0.040549997,
+  "croissance_ca": -0.024,
+  "croissance_bpa": 0.127,
+  "roe": 0.09278,
+  "cours_ref": 9.54,
+  "objectif": 12.95,
+  "recommandation": "buy",
+  "nb_analystes": 8,
+  "dette_fp": 1.01216,
+  "per": 6.9130435,
+  "per_prev": 6.343465,
+  "rendement_div": 0.0505937,
+  "beta": 1.153,
+  "devise_comptes": "EUR"
+ }
+}

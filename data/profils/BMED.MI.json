@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Banca Mediolanum",
+  "url": "https://fr.wikipedia.org/wiki/Banca_Mediolanum",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Banca Mediolanum SpA est un conglomérat italien de banque dont le siège est à Basiglio dans la ville métropolitaine de Milan . La société a été fondée en 1997 et est principalement active dans les secteurs de la banque de détail, des assurances et de la gestion d'actifs.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "Basiglio, Italy",
+  "effectif": 4100,
+  "site": "https://bancamediolanum.it",
+  "dirigeant": "Mr. Massimo Antonio Doris (CEO & Director)",
+  "resume_en": "Banca Mediolanum S.p.A. engages in the provision of various banking products and services in Italy. It offers current accounts; deposits products; and mortgage and personal loans. The company also provides credit cards, debit cards, and prepaid cards; investment products, such as mutual funds, unit linked policies, investment strategies, trading services, asset management services, social security, and bond issues and certificates; and insurance policies, including health and personal, life, serious illness, and autonomy protection, as well as protection assistance, and home and family protection. In addition, it offers SelfyCare Pet for reimbursement of veterinary expenses; SelfyCare Travel for assistance and coverage for risks arising during trips; and SelfyCare LifeProject for a specific life project. Banca Mediolanum S.p.A. founded in 1982 and is headquartered in Basiglio, Italy.",
+  "capitalisation": 15602593792,
+  "chiffre_affaires": 2567862016,
+  "resultat_net": 1355207936,
+  "marge_nette": 0.52776,
+  "marge_operationnelle": 0.64179003,
+  "croissance_ca": 0.106,
+  "croissance_bpa": 0.163,
+  "roe": 0.29125,
+  "cours_ref": 21.06,
+  "objectif": 26.225,
+  "recommandation": "buy",
+  "nb_analystes": 12,
+  "per": 11.765363,
+  "per_prev": 12.920245,
+  "rendement_div": 0.030274803,
+  "beta": 0.789,
+  "devise_comptes": "EUR"
+ }
+}

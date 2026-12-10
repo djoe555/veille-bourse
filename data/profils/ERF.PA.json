@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Eurofins Scientific",
+  "url": "https://fr.wikipedia.org/wiki/Eurofins_Scientific",
+  "description_courte": "groupe français de laboratoires",
+  "langue": "fr",
+  "resume": "Eurofins Scientific SE est un groupe français de laboratoires d'analyses spécialisé dans l'agroalimentaire, la pharmacie, l'environnement et la biologie médicale, créé à Nantes en 1987. Son siège social est situé au Luxembourg.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Eurofins Scientific effectue des analyses pour les particuliers, entreprises privées et les organismes publics des secteurs de la pharmacie, de l'alimentation, des analyses de biologie médicales, de l'environnement et des tests produits non-alimentaires : un réseau de plus de 900 laboratoires répartis à travers 1 000 compagnies indépendantes et 62 pays en Europe, Océanie, Amérique du Nord et du Sud ainsi que dans la région Asie-Pacifique; un effectif d’environ 62 000 personnes (en 2023). Le site historique de Nantes, spécialisé dans les bioanalyses agroalimentaires (analyses compositionnelles des liquides, analyses nutritionnelles, recherche des contaminants, détection des OGM, microbiologie alimentaire, etc.) possède 11 500 m2 de surface de laboratoire et emploie 450 personnes."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Diagnostics & Research",
+  "siege": "Luxembourg, Luxembourg",
+  "effectif": 65000,
+  "site": "https://www.eurofins.com",
+  "dirigeant": "Dr. Gilles G. Martin Ph.D. (Chairman of the Board & CEO)",
+  "resume_en": "Eurofins Scientific SE, together with its subsidiaries, provides various analytical testing and laboratory services worldwide. It provides services, such as agroscience, including biological assessment, consumer and human, environmental safety, product chemistry, regulatory consultancy, and seed services; agro testing; assurance, including sustainability, audit, certification, quality inspection, QA-QC programme, and food and dietary supplement labelling services; biopharma, and clinical diagnostics. The company also offers consumer product testing, which include sustainability, testing, certifications and approvals, expert services and regulatory, inspections, audits, consumer research and sensory evaluation, and training courses; cosmetics and personal care; and electrical and electronics laboratories services. In addition, it provides environment testing, including maritime, water, air, soil, building material, pollution, waste, fuel/oil, microplastics, and radioactivity testing; and food and feed testing that include allergen, audit and certification, authenticity, carbohydrates, consulting, dioxins and POPs, food irradiation, GMO, heavy metal, melamine, microbiology, molecular biology, mycotoxin, nutritional analyses, organic contaminants, pesticide, veterinary drug, vitamin, and residual DNA testing.",
+  "capitalisation": 15431240704,
+  "chiffre_affaires": 7385500160,
+  "ebitda": 1537100032,
+  "resultat_net": 469900000,
+  "marge_nette": 0.07171,
+  "marge_operationnelle": 0.14083,
+  "croissance_ca": 0.025,
+  "croissance_bpa": 0.284,
+  "roe": 0.11328,
+  "cours_ref": 90.24,
+  "objectif": 76.88571,
+  "recommandation": "hold",
+  "nb_analystes": 14,
+  "dette_fp": 0.96122,
+  "per": 31.333332,
+  "per_prev": 18.93372,
+  "rendement_div": 0.007795583,
+  "beta": 0.865,
+  "devise_comptes": "EUR"
+ }
+}

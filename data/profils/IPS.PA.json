@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Ipsos",
+  "url": "https://fr.wikipedia.org/wiki/Ipsos",
+  "description_courte": "entreprise de sondages française et société internationale de marketing d’opinion",
+  "langue": "fr",
+  "resume": "Ipsos bva ([ip.sos]) est une entreprise de sondages française créée en 1975 par Didier Truchot et implantée dans 90 pays.",
+  "activites": [
+   {
+    "titre": "Métiers",
+    "texte": "Ipsos s'est construite autour d'un positionnement de multi-spécialiste : Études sur les médias et l'expression des marques (Ipsos Connect) Recherche marketing (Ipsos Marketing) Études pour le management de la relation clients / employés (Ipsos Loyalty) Opinion et recherche sociale, recueil et traitement des données sur mobile, internet, face à face (Operations)."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Consulting Services",
+  "siege": "Paris, France",
+  "effectif": 20000,
+  "site": "https://ipsos.com",
+  "dirigeant": "Ms. Kelly  Beaver (CEO & Director)",
+  "resume_en": "Ipsos SA, through its subsidiaries, provides survey-based research services for companies and institutions in Europe, the Middle East, Africa, the Americas, and the Asia-Pacific. The company offers services in the information production and analysis chain, including data collection, data processing and integration, data analysis, information delivery and presentation, and information activation. It also provides audience measurement, automotive and mobility development, brand health tracking, channel performance, corporate reputation, creative excellence, customer experience, healthcare, innovation, Ipsos MMA, Ipsos UU, market strategy and understanding, observer, public affairs, social intelligence analytics, and other specialist services, as well as research methodologies, such as device agnosticism, programmatic sampling, and digital face-to-face interview. In addition, the company offers online and mobile integrated services and device agnostic solutions that include online surveys adapted to laptops, smartphones, and tablets; and qualitative research services, as well as operates Ipsos.Digital, a do-it-yourself platform. Further, it provides artificial intelligence and data science solutions that develops and provides analytical tools based on data science, machine learning, big analytics, and modelling; and behavioral science and neuroscience solutions, as well as operates Ipsos Knowledge Centre for teams and clients.",
+  "capitalisation": 1420644864,
+  "chiffre_affaires": 2539755008,
+  "ebitda": 316060992,
+  "resultat_net": 174258000,
+  "marge_nette": 0.06861,
+  "marge_operationnelle": 0.11902001,
+  "croissance_ca": 0.013,
+  "croissance_bpa": -0.22,
+  "roe": 0.119040005,
+  "cours_ref": 34.66,
+  "objectif": 51.0,
+  "recommandation": "none",
+  "nb_analystes": 7,
+  "dette_fp": 0.41753999999999997,
+  "per": 8.600495,
+  "per_prev": 6.2131953,
+  "rendement_div": 0.055928413,
+  "beta": 0.655,
+  "devise_comptes": "EUR"
+ }
+}

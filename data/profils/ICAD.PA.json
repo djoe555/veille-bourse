@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Icade",
+  "url": "https://fr.wikipedia.org/wiki/Icade",
+  "description_courte": "Promoteur et foncière",
+  "langue": "fr",
+  "resume": "Icade est un groupe immobilier français, filiale de la Caisse des dépôts et consignations, créé en 1954 sous le nom de Société Centrale Immobilière de la Caisse des dépôts et consignations (SCIC) par François Bloch-Lainé, afin de faire face aux besoins de logements en France. La dénomination actuelle, Icade, a été conçue pour être l'acronyme de : Immobilière de la Caisse des Dépôts. Icade a des activités de foncière et de promotion. L’entreprise intervient dans différents secteurs : bureaux, parcs d'affaires, logements, et équipements publics. Au 30 juin 2025, Icade détient un patrimoine immobilier de 6,2 milliards d'euros. Ce patrimoine est composé de bureaux et de parcs d'affaires en Ile-de-France et dans les grandes métropoles régionales.",
+  "activites": [
+   {
+    "titre": "Implantations",
+    "texte": "Auparavant à Boulogne-Billancourt, le siège social d’Icade est situé de 2007 à l'été 2017 dans le 19e arrondissement de Paris, dans l'immeuble Millénaire 1. Puis, de 2017 à fin 2024, la société occupe l'immeuble Open à Issy-les-Moulineaux, ancien siège de Coca-Cola France. Depuis janvier 2025, le nouveau siège social est situé dans la tour Hyfive, en plein quartier d'affaires de La Défense. Icade dispose également de 21 implantations régionales."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Diversified",
+  "siege": "Puteaux, France",
+  "effectif": 954,
+  "site": "https://www.icade.fr",
+  "dirigeant": "Mr. Nicolas  Joly (Chief Executive Officer)",
+  "resume_en": "Icade is a real estate player that strives to make cities more pleasant places to live for everyone. Icade combines expertise in property investment (portfolio worth 5.6bn euros as of 06/30/2026  100% + Group share of joint ventures) and property development (2025 economic revenue of 1.1bn euros), supporting clients, elected officials and partners throughout France in building the city of tomorrow. Icade was incorporated in 1954, France.",
+  "capitalisation": 1086573440,
+  "chiffre_affaires": 1318200064,
+  "ebitda": 256600000,
+  "resultat_net": -187200000,
+  "marge_nette": -0.14201,
+  "marge_operationnelle": 0.18365999,
+  "croissance_ca": -0.03,
+  "roe": -0.05244,
+  "cours_ref": 14.33,
+  "objectif": 17.58,
+  "recommandation": "underperform",
+  "nb_analystes": 10,
+  "dette_fp": 1.12106,
+  "per_prev": 5.182565,
+  "rendement_div": 0.13250518,
+  "beta": 0.912,
+  "devise_comptes": "EUR"
+ }
+}

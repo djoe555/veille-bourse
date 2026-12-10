@@ -1,0 +1,46 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Eramet",
+  "url": "https://fr.wikipedia.org/wiki/Eramet",
+  "description_courte": "entreprise minière et métallurgique française spécialisée notamment dans l’exploitation de mines de nickel",
+  "langue": "fr",
+  "resume": "Eramet, anciennement Eramet-SLN de 1985 à 1992, est une entreprise minière et métallurgique française répartie sur 17 sites miniers et industriels dans 15 pays. Eramet est un des principaux producteurs mondiaux de : métaux d’alliages, notamment le nickel et le manganèse, utilisés pour améliorer les propriétés des aciers ; alliages et aciers spéciaux à hautes performances utilisés par des industries telles que l’aéronautique, la production d’énergie et les outillages.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Le groupe est organisé autour de quatre branches d'activité (en anglais : Business units) et de plusieurs filiales :"
+   },
+   {
+    "titre": "Implantation mondiale",
+    "texte": "Les 17 sites du groupe Eramet sont répartis sur les cinq continents de la manière suivante : 5 en Europe, dont 3 en France 5 en Afrique 2 en Asie 2 en Océanie 1 en Amérique du Nord 1 en Amérique du Sud"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Other Industrial Metals & Mining",
+  "siege": "Paris, France",
+  "effectif": 8561,
+  "site": "https://www.eramet.com",
+  "dirigeant": "Ms. Christel  Bories (CEO, President & Chairwoman)",
+  "resume_en": "ERAMET S.A. produces and sells manganese and nickel metals in Asia, Europe, North America, and internationally. It extracts and processes manganese and nickel ores; extracts and develops mineral sands; and mines and processes lithium deposits. The company also offers manganese alloys, including silicomanganese, low-carbon silicomanganese, and manganese dioxide, as well as medium, low, and high carbon ferromanganese; manganese ores; ferronickel, nickel pig iron, briquettes, nickel salts, nickel ferroalloys, ferronickel slag, and other nickel products; and mineral sands, ilmenite, rutile, and leucoxene, such as zircon and titanium dioxide, and abrasives. In addition, it operates Moanda mine in Gabon; nickel mines in New Caledonia and Indonesia; and mineral sand mine in Senegal. The company was incorporated in 1880 and is headquartered in Paris, France.",
+  "capitalisation": 1045926528,
+  "chiffre_affaires": 3006000128,
+  "ebitda": 191000000,
+  "resultat_net": -520000000,
+  "marge_nette": -0.17299,
+  "marge_operationnelle": -0.02861,
+  "croissance_ca": 0.157,
+  "roe": -0.38728002,
+  "cours_ref": 16.56,
+  "objectif": 29.80303,
+  "recommandation": "buy",
+  "nb_analystes": 6,
+  "dette_fp": 2.15549,
+  "per_prev": 15.409382,
+  "rendement_div": 0.0,
+  "beta": 1.12,
+  "devise_comptes": "EUR"
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Mediobanca",
+  "url": "https://fr.wikipedia.org/wiki/Mediobanca",
+  "description_courte": "banque d’investissement italienne",
+  "langue": "fr",
+  "resume": "Mediobanca est une banque d'investissement italienne fondée en 1946 à l'initiative de Raffaele Mattioli (à l'époque directeur général de la Banca Commerciale Italiana) et d'Enrico Cuccia pour faciliter la reconstruction de l'industrie italienne après la Seconde Guerre mondiale. Cuccia a dirigé Mediobanca de 1946 à 1982. Aujourd'hui, c'est un groupe bancaire international avec des bureaux situés à Milan, Londres, Madrid, Luxembourg, New York et Paris. Aujourd’hui, le Groupe Mediobanca est un groupe bancaire diversifié composé de quatre divisions d'activité : Gestion du Patrimoine, Banque d'Affaires et d'Investissement, Finance à la Consommation et Assurance. Le secteur de la Gestion du Patrimoine, dont le lancement en 2016 a redéfini la stratégie du groupe, a enregistré les taux de croissance les plus élevés au deuxième semestre 2023 et devrait devenir dans le 2026 la première activité en termes de revenus de commissions et la deuxième en termes de revenus. Par la mise en œuvre du Plan Stratégique à l'horizon 2026 \" One Brand One Culture \", Mediobanca se positionnera en tant que \"gestionnaire de patrimoine\" en s'appuyant sur les synergies internes du Groupe et sur l'activité traditionnelle de banque d'investissement pour servir cette nouvelle proposition de valeur.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "Milan, Italy",
+  "effectif": 5436,
+  "site": "https://www.mediobanca.com",
+  "dirigeant": "Mr. Alessandro Melzi D'Eril (GM, CEO & Executive Director)",
+  "resume_en": "Mediobanca Banca di Credito Finanziario S.p.A., together with its subsidiaries, provides various banking products and services in Italy, Other European countries, the United States, Asia, and internationally. It operates through Wealth Management, Consumer Finance, Corporate and Investment Banking, Insurance - Principal Investing, and Holding Functions segments. The Wealth Management segment offers portfolio management, asset management, and management services to private banking and premier customers. Its Consumer Finance segment provides a range of consumer credit products, including personal and special-purpose loans, salary-or pension-backed finances, and credit cards, as well as Pagolight, a buy-now-pay-later solution. The Corporate and Investment Banking segment offers lending, capital market, advisory, and trading services; and specialty finance services, such as factoring and credit management services. Its Insurance - Principal Investing segment engages in equity investment and holding activities. The Holding Functions segment is involved in treasury, and asset and liability management operations. The company was founded in 1946 and is headquartered in Milan, Italy. Mediobanca Banca di Credito Finanziario S.p.A. operates as a subsidiary of Banca Monte dei Paschi di Siena S.p.A.",
+  "capitalisation": 21027274752,
+  "chiffre_affaires": 2759792128,
+  "resultat_net": 1153075968,
+  "marge_nette": 0.41781,
+  "marge_operationnelle": 0.59855,
+  "croissance_ca": 0.148,
+  "croissance_bpa": 0.302,
+  "cours_ref": 26.06,
+  "objectif": 26.4,
+  "recommandation": "hold",
+  "nb_analystes": 3,
+  "per": 16.186335,
+  "per_prev": 13.788506,
+  "rendement_div": 0.0,
+  "beta": 0.736,
+  "devise_comptes": "EUR"
+ }
+}

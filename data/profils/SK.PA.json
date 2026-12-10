@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "SEB",
+  "url": "https://fr.wikipedia.org/wiki/SEB",
+  "description_courte": "marque française à l’origine du nom du groupe SEB",
+  "langue": "fr",
+  "resume": "SEB, acronyme de « Société d’Emboutissage de Bourgogne », est une marque française à l’origine du nom du groupe SEB, le leader mondial du petit équipement domestique.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Furnishings, Fixtures & Appliances",
+  "siege": "Ecully, France",
+  "effectif": 32000,
+  "site": "https://www.groupeseb.com",
+  "dirigeant": "Mr. Loic  Moutault (Chief Executive Officer)",
+  "resume_en": "SEB SA designs, manufactures, and markets small domestic equipment in Western Europe, rest of Europe, the Middle East, Africa, North and South America, China, and rest of Asia. It operates through Consumer Business and Professional Business segments. The company provides flagship products, such as cookeo, rice cooker IH spherical, optiGrill, garment steamer, thermal-spot titanium pro fumeless wok, and crep maker billig products. It also offers electrical cooking, food preparation, and beverage preparation products, such as deep fryers, rice and pressure cookers, informal meal appliances, waffle makers, grills, toasters, multicookers, filter and pod coffee makers, espresso machines, kettles, home beer-taps, soymilk makers, blenders, cooking food processors, kitchen and juice machines, mixers, beaters, countertop ovens, and induction hobs. In addition, the company provides linen, home and personal care products that include irons and steam generators, garment steamers, canister vacuum cleaners with or without dust bag, steam and upright vacuum cleaners, vacuum weepers, fans, heaters, air treatment and hair care appliances, depilators, and bathroom scales. Further, it offers frying pans, saucepans pots, bakeware, food storage containers, carafes, flasks, thermo mugs, cutlery, and kitchen utensils. Additionally, the company designs, produces, and markets crepe and waffle makers, planchas, and grills for professionals and consumers.",
+  "capitalisation": 2872609536,
+  "chiffre_affaires": 8165100032,
+  "ebitda": 745299968,
+  "resultat_net": 119700000,
+  "marge_nette": 0.01466,
+  "marge_operationnelle": 0.07305,
+  "croissance_ca": -0.001,
+  "roe": 0.049239997,
+  "cours_ref": 52.35,
+  "objectif": 72.04545,
+  "recommandation": "none",
+  "nb_analystes": 11,
+  "dette_fp": 1.05544,
+  "per": 24.01376,
+  "per_prev": 7.123418,
+  "rendement_div": 0.052434456,
+  "beta": 1.24,
+  "devise_comptes": "EUR"
+ }
+}

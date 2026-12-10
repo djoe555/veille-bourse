@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "KPN",
+  "url": "https://fr.wikipedia.org/wiki/KPN",
+  "description_courte": "opérateur de télécommunications néerlandais",
+  "langue": "fr",
+  "resume": "KPN, diminutif de Koninklijke Posterijen, Telegrafie en Telefonie Nederland (Royal KPN en anglais), est un opérateur de télécommunications néerlandais (fixe, mobile, Internet et données). La compagnie (Naamloze Vennootschap) est issue de sa séparation des activités postales de TPG Post, activité aujourd'hui contrôlée par le groupe TNT NV. Elle est membre de l'indice Euronext 100. Elle détient plusieurs filiales de téléphonie mobile en Europe, dont KPN et Hi aux Pays-Bas, Simyo (opérateur de réseau mobile virtuel) aux Pays-Bas, en Allemagne, en Belgique et en Espagne, et Ortel Mobile (opérateur de réseau mobile virtuel) aux Pays-Bas, en Allemagne et en Belgique.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Communication Services",
+  "industrie": "Telecom Services",
+  "siege": "Rotterdam, Netherlands",
+  "effectif": 9162,
+  "site": "https://www.kpn.com",
+  "dirigeant": "Mr. Joost F. E. Farwerck (Chairman of Management Board & CEO)",
+  "resume_en": "Koninklijke KPN N.V. provides telecommunications and information technology (IT) services in the Netherlands. The company operates through Consumer, Business, Wholesale and Network, and Operations & IT segments. It offers fixed and mobile telephony, fixed and mobile broadband internet, and TV to retail and business consumers; infrastructure and network-related IT solutions to business customers; and wholesale network services to third parties. The company also provides network-related ICT solutions, such as security, internet of things, cloud, connectivity, and smart combinations; interconnect traffic, visitor roaming, digital products, and NL-ix interconnect exchange services; and sale of handsets and peripheral equipment, as well as software licenses. It offers its products and services under the KPN, XS4ALL, Simyo, KPN Security, KPN Health, Solcon, Inspark, and KPN Partner Network, KPN IoT, and youfone brands. The company was formerly known as Koninklijke PTT Nederland NV and changed its name to Koninklijke KPN N.V. in June 1998. Koninklijke KPN N.V. was founded in 1881 and is headquartered in Rotterdam, the Netherlands.",
+  "capitalisation": 16831206400,
+  "chiffre_affaires": 5879000064,
+  "ebitda": 2408999936,
+  "resultat_net": 841000000,
+  "marge_nette": 0.15241,
+  "marge_operationnelle": 0.24664,
+  "croissance_ca": 0.03,
+  "croissance_bpa": 0.0,
+  "roe": 0.27262,
+  "cours_ref": 4.462,
+  "objectif": 4.544,
+  "recommandation": "buy",
+  "nb_analystes": 20,
+  "dette_fp": 2.22834,
+  "per": 20.281818,
+  "per_prev": 16.614536,
+  "rendement_div": 0.04274084,
+  "beta": 0.259,
+  "devise_comptes": "EUR"
+ }
+}

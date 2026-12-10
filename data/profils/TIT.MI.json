@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Telecom Italia France",
+  "url": "https://fr.wikipedia.org/wiki/Telecom_Italia_France",
+  "description_courte": "société française de télécommunications",
+  "langue": "fr",
+  "resume": "Telecom Italia France S.A.S. (SIREN 431-253-673) était la filiale française du groupe italien Telecom Italia S.p.A. Elle gèrait la marque Alice en France ainsi que les actifs de Liberty Surf Group (issus de la fusion et partenariats avec de nombreuses sociétés dont Intercall France, Cable & Wireless France, Tiscali Accès, etc.). La société a été absorbée par Free et radiée le 6 février 2006.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Communication Services",
+  "industrie": "Telecom Services",
+  "siege": "Rome, Italy",
+  "effectif": 26082,
+  "site": "https://www.gruppotim.it/en.html",
+  "dirigeant": "Mr. Pietro  Labriola (CEO, GM & Executive Director)",
+  "resume_en": "Telecom Italia S.p.A., together with its subsidiaries, engages in the fixed and mobile telecommunications services and products for individuals, households, and supports small and medium-sized enterprises in Italy and internationally. It operates through Domestic, Brazil, and Other Operations segments. The company offers telephone and internet services, as well as products managed and developed in landline and mobile for individuals and families; voice, data, and internet services and products; and information and communications technology solutions for top, public sector and large account customers. It also provides connectivity services; mobile phone services and fiber optic data transmission using IP technology and residential broadband services; and internet of things services. Telecom Italia S.p.A. was incorporated in 1908 and is headquartered in Rome, Italy.",
+  "capitalisation": 11848125440,
+  "chiffre_affaires": 14279999488,
+  "ebitda": 3808000000,
+  "resultat_net": 248000000,
+  "marge_nette": 0.01408,
+  "marge_operationnelle": 0.096990004,
+  "croissance_ca": 0.068,
+  "roe": 0.03545,
+  "cours_ref": 5.554,
+  "objectif": 6.77,
+  "recommandation": "buy",
+  "nb_analystes": 11,
+  "dette_fp": 1.02707,
+  "per": 39.67143,
+  "per_prev": 19.497297,
+  "rendement_div": 0.0,
+  "beta": 1.054,
+  "devise_comptes": "EUR"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "DSM-Firmenich",
+  "url": "https://en.wikipedia.org/wiki/DSM-Firmenich",
+  "description_courte": "Dutch multinational chemical company",
+  "langue": "en",
+  "resume": "DSM-Firmenich AG (stylised as dsm-firmenich) is a Swiss-Dutch multinational chemical company. It was formed on 9 May 2023 through the merger of the Dutch company Koninklijke DSM and the Swiss company Firmenich. The company is listed on Euronext Amsterdam and is a constituent of the AEX index.",
+  "activites": [
+   {
+    "titre": "Activities",
+    "texte": "The company has over 300 locations in more than sixty countries. Corporate activities are divided into three business units: Perfumery & Beauty; Health, Nutrition, and Care; and Taste, Texture & Health."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Specialty Chemicals",
+  "siege": "Kaiseraugst, Switzerland",
+  "effectif": 20786,
+  "site": "https://www.dsm-firmenich.com",
+  "dirigeant": "Ms. Jane  Sinclair (Advisor to the CEO)",
+  "resume_en": "DSM-Firmenich AG provides nutrition, health, and beauty solutions in Switzerland, the Netherlands, rest of Europe, the Middle East and Africa, North America, Latin America, China, and rest of Asia. The company operates through Perfumery & Beauty; Taste, Texture & Health; and Health, Nutrition & Care segments. The Perfumery & Beauty creates scents using natural, synthetic, and biotech ingredients. The Taste, Texture & Health segment provides food and beverages solutions, including flavors, natural extracts, and sugar reduction; and food enzymes, hydrocolloids, cultures, natural colorants, nutritional ingredients, and plant-based proteins. The Health, Nutrition & Care segment provides solutions for the early life nutrition, dietary supplement, pharmaceutical, medical nutrition, biomedical materials, and nutrition improvement markets. This segment also offers vitamins, nutritional lipids, minerals, carotenoids, botanical nutraceuticals, digestive enzymes, postbiotics, probiotics and prebiotics, and active pharmaceutical ingredients; biomedical solutions; and premix, market-ready, and personalized nutrition solutions, as well as expert services in regulatory affairs and nutrition. DSM-Firmenich AG was founded in 1902 and is based in Kaiseraugst, Switzerland.",
+  "capitalisation": 28492521472,
+  "chiffre_affaires": 9054999552,
+  "ebitda": 1432000000,
+  "resultat_net": 324000000,
+  "marge_nette": -0.15229,
+  "marge_operationnelle": 0.06803,
+  "croissance_ca": 0.005,
+  "croissance_bpa": -0.562,
+  "roe": 0.01874,
+  "cours_ref": 116.6,
+  "objectif": 105.23158,
+  "recommandation": "buy",
+  "nb_analystes": 19,
+  "dette_fp": 0.37638,
+  "per_prev": 27.585554,
+  "rendement_div": 0.0213858,
+  "beta": 0.486,
+  "devise_comptes": "EUR"
+ }
+}

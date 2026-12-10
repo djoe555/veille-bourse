@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Eiffage",
+  "url": "https://fr.wikipedia.org/wiki/Eiffage",
+  "description_courte": "groupe de construction et de concessions français",
+  "langue": "fr",
+  "resume": "Eiffage est un groupe de construction et de concessions français, fondé en 1993 par la fusion de Fougerolle et de SAE. Le groupe exerce aujourd'hui dans de nombreux domaines des travaux publics : construction, infrastructures, concessions et énergie. Il s'agit du troisième groupe de constructions et de concessions français, derrière Vinci et Bouygues, et du quatrième groupe européen. En 2024, Eiffage réalise un chiffre d’affaires de 23,4 milliards d’euros, enregistrant une croissance de 7,3 %. Le groupe compte 84 400 employés, dont 24 054 en Europe hors France.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Eiffage exerce ses activités à travers les métiers de la construction et de l’immobilier, du génie civil, du métal et de la route, de l’énergie et des concessions, par le biais de ses entreprises rachetées (Clemessy, Forézienne d'Entreprises, etc.) et ses filières (Eiffage Thermie, Eiffage Immobilier, etc.). Le groupe Eiffage couvre l'intégralité des corps de métiers des Travaux Publics : Énergie, Réseau Routiers, Démolition, Terrassement, Construction, Immobilier, Désamiantage, etc. Le groupe a notamment racheté au groupe chinois Casil fin 2019 ses 49,9 % de parts de l’aéroport de Toulouse-Blagnac pour une somme d’environ 500 millions d’euros, le groupe chinois réalisant ainsi une plus-value d’environ 200 millions d’euros par rapport à son acquisition initiale qui était de 309 millions d’euros."
+   },
+   {
+    "titre": "Implantations",
+    "texte": "En dehors de ses activités d'exportation, Eiffage est également implanté de façon permanente dans plusieurs pays en Europe (Benelux, Allemagne, Pologne, Espagne…), en Afrique (Sénégal, Mali, Angola, Maroc, Mauritanie…) et sur le continent américain (Canada, Colombie…)."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Engineering & Construction",
+  "siege": "Vélizy-Villacoublay, France",
+  "effectif": 87000,
+  "site": "https://www.eiffage.com",
+  "dirigeant": "Mr. Benoit  de Ruffray (Chairman & CEO)",
+  "resume_en": "Eiffage SA, together with its subsidiaries, engages in the construction and concessions businesses in France, Germany, Europe, and internationally. It operates through five segments: Construction, Infrastructure, Energy Systems, Concessions, and Holding. The company constructs and renovates housing, offices, retail, hospitality, and public facilities; develops properties; and offers urban planning and regeneration. It also engages in the construction and maintenance of roads, motorways, ports, and airports, as well as industrial and commercial projects; civil engineering of transport infrastructure, water and waste treatment plants, energy production and transmission equipment, and hydraulic structures; and turnkey metal construction. In addition, the company designs, builds, implements, integrates, operates, and maintains systems and equipment related to electrical, industrial, climate control, and energy engineering. Further, it is involved in the construction and management of works under concession contracts and public-private partnerships; development and production of hydroelectric and photovoltaic energy; and management of equity investments and services. The company was founded in 1844 and is headquartered in Vélizy-Villacoublay, France.",
+  "capitalisation": 10760472576,
+  "chiffre_affaires": 26260000768,
+  "ebitda": 3876999936,
+  "resultat_net": 1059000000,
+  "marge_nette": 0.04033,
+  "marge_operationnelle": 0.099350005,
+  "croissance_ca": 0.011,
+  "croissance_bpa": 0.096,
+  "roe": 0.17677,
+  "cours_ref": 110.75,
+  "objectif": 149.38889,
+  "recommandation": "buy",
+  "nb_analystes": 18,
+  "dette_fp": 1.72292,
+  "per": 9.959533,
+  "per_prev": 9.372606,
+  "rendement_div": 0.042704627,
+  "beta": 0.676,
+  "devise_comptes": "EUR"
+ }
+}

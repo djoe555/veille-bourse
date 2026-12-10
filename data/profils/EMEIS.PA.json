@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Emeis",
+  "url": "https://fr.wikipedia.org/wiki/Emeis",
+  "description_courte": "groupe économique dans le domaine de la santé, notamment des maisons de retraite, connu sous le nom d'Orpea jusqu'en 2024",
+  "langue": "fr",
+  "resume": "Emeis (graphié « emeis »), anciennement nommé Orpea, est un groupe français fondé en 1989. L'entreprise couvre cinq métiers liés aux soins à la personne avec les cliniques psychiatriques, les cliniques de soins médicaux et de réadaptation, les maisons de retraite, les services et soins à domicile et les résidences services. Le groupe est introduit en bourse en 2002 et connaît une croissance rapide. Emeis compte, à fin 2024, au total 1 051 établissements (maisons de retraites, cliniques, résidences services...) opérant un total de 94 455 lits toutes activités confondues, contre 1 031 établissements pour 93 470 lits à fin 2023, dans plus de 20 pays, principalement en Europe, mais aussi en Chine. Après des révélations en 2022 sur des actes de violences graves contre des personnes vulnérables, le groupe fait face à plusieurs procédures pénales. Des méthodes de gestion brutales et les maltraitances induites ont été mises en cause. La direction d'Orpea est également accusée d'avoir détourné des fonds publics censés bénéficier aux personnes âgées. Le groupe, apprécié par les financiers pour sa belle rentabilité, chute en bourse et doit entreprendre une restructuration financière. Sous le contrôle de nouveaux actionnaires menés par la Caisse des dépôts et consignations, Orpéa est placé sous procédure de sauvegarde en mars 2023.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Maisons de retraite médicalisées ou EHPAD privés, résidences services seniors ; Cliniques de soins de suite et de réadaptation, cliniques psychiatriques, sous l'enseigne Clinea ; Services à la personne sous forme d'aide à domicile à travers les réseaux d'agences Domidom et Adhp Services."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Care Facilities",
+  "siege": "Puteaux, France",
+  "effectif": 84600,
+  "site": "https://www.emeis.com",
+  "dirigeant": "Mr. Laurent  Guillot (CEO, MD of France & Director)",
+  "resume_en": "emeis Société anonyme operates nursing homes, assisted-living facilities, post-acute and rehabilitation hospitals, retirement homes, and psychiatric hospitals. Its services include concierge, housekeeping, ironing, internet connection, TV, telephone, free shuttles, catering and event organization, logistics support, DIY and gardening assistance, IT support, beauty and relaxation treatments, furniture on rent, fitness and wellness areas, and medical visits. The company's post-acute and rehabilitation hospitals offer services for geriatrics, musculoskeletal, nervous system, cardiovascular, hematology, and oncology conditions, as well as patients in a persistent vegetative state or in a minimally conscious state. Its psychiatric hospitals provide services for patients with mood disorders, anxiety disorders, obsessive-compulsive disorders, addictions, eating disorders, sleep disorders, personality disorders, schizophrenic disorders, autism spectrum disorders, psychotraumatic disorders, neurodegenerative diseases, perinatal psychiatry, and burn-out. It serves patients in France, Germany, Belgium, Luxembourg, the Netherlands, Spain, Italy, Portugal, Latin America, Austria, Croatia, Slovenia, Switzerland, the United Kingdom, Ireland, Poland, the United Arab Emirates, and China. The company was founded in 1989 and is headquartered in Puteaux, France.",
+  "capitalisation": 1763780480,
+  "chiffre_affaires": 5998497792,
+  "ebitda": 570004992,
+  "resultat_net": -196038000,
+  "marge_nette": -0.03356,
+  "marge_operationnelle": 0.04303,
+  "croissance_ca": 0.035,
+  "roe": -0.106429994,
+  "cours_ref": 10.96,
+  "objectif": 15.3,
+  "recommandation": "buy",
+  "nb_analystes": 5,
+  "dette_fp": 3.80545,
+  "per_prev": 54.8,
+  "rendement_div": 0.0,
+  "beta": 0.606,
+  "devise_comptes": "EUR"
+ }
+}

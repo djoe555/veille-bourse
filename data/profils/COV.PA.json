@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Covivio",
+  "url": "https://fr.wikipedia.org/wiki/Covivio",
+  "description_courte": "société anonyme",
+  "langue": "fr",
+  "resume": "Covivio (ex-Batibail et Foncière des Régions) est une entreprise française de gestion foncière créée en 1998.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "==== Bureaux et coworking ==== Les bureaux constituent 50 % de son patrimoine total à mi-2024. Covivio propose également une offre de coworking, Wellio. En Italie, la foncière concentre ses investissements sur le marché milanais, notamment en vue des Jeux olympiques d'hiver de 2026. Pour financer la transition énergétique de ses locaux, elle s'appuie sur des investisseurs via le mécanisme des émissions obligataires et transforme ses bureaux obsolètes en logements. ==== Résidentiel ==== Dès ses débuts, la foncière possède des logements sociaux et ouvriers en Lorraine. Par le biais d'une autre filiale, elle détient et gère 4 000 logements repris, en 2002, au Commissariat à l'énergie atomique. Désormais, la foncière concentre son activité résidentielle - via Covivio Immobilien - dans les principales villes en Allemagne (Berlin, Dresde, Hambourg, Düsseldorf)."
+   },
+   {
+    "titre": "Implantations",
+    "texte": "Covivio est un groupe européen principalement implanté en France, Allemagne, Italie et possédant des actifs en Europe."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Diversified",
+  "siege": "Paris, France",
+  "effectif": 979,
+  "site": "https://www.covivio.eu/en",
+  "dirigeant": "Mr. Christophe  Kullmann (CEO & Director)",
+  "resume_en": "Covivio is drawing on its history of partnership, its property expertise and its European culture, Covivio is shaping today's user experience and designing the city of tomorrow. As a leading property player operating primarily at European level, Covivio builds close relationships with end users, understands their aspirations, combines working, travelling and living, and collaborates in creating vibrant spaces. As a leading European operator with 24.2 Bn euro in assets under management, Covivio supports businesses, hotel brands and local authorities in addressing their challenges relating to attractiveness, transformation and responsible performance. Building well-being and lasting connections is Covivio's raison d'être, which defines its role as a responsible property operator towards all its stakeholders: clients, shareholders and financial partners, internal teams, local authorities and future generations. Furthermore, its dynamic approach to property opens up exciting project opportunities and career paths for its teams. Covivio was incorporated in 1963 and is incorporated in France.",
+  "capitalisation": 4903798272,
+  "chiffre_affaires": 1171600000,
+  "ebitda": 993500032,
+  "resultat_net": 655100032,
+  "marge_nette": 0.55915,
+  "marge_operationnelle": 0.73438,
+  "croissance_ca": 0.045,
+  "croissance_bpa": -0.25,
+  "roe": 0.08525,
+  "cours_ref": 44.32,
+  "objectif": 54.8,
+  "recommandation": "buy",
+  "nb_analystes": 9,
+  "dette_fp": 0.8305899999999999,
+  "per": 7.524618,
+  "per_prev": 8.834035,
+  "rendement_div": 0.08514986,
+  "beta": 1.132,
+  "devise_comptes": "EUR"
+ }
+}

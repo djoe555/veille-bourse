@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Prysmian",
+  "url": "https://fr.wikipedia.org/wiki/Prysmian",
+  "description_courte": "entreprise italienne spécialisée dans la production de câbles d'énergie et de télécommunications.",
+  "langue": "fr",
+  "resume": "Prysmian S.p.A. est une entreprise italienne dont le siège social est implanté à Milan. Elle est spécialisée dans la production de câbles d'énergie et de télécommunications. Prysmian est issue de l'ex-société Pirelli Cavi, premier constructeur mondial de câbles. Elle peut fournir des prestations clé en main allant de la conception des réseaux jusqu'à la maintenance en passant par leur réalisation et fourniture des composants. Prysmian a été constituée en 2005, avec l'intervention du groupe Goldman Sachs, qui a racheté les activités de la société Pirelli Cavi, filiale du groupe Pirelli et en a assuré la diffusion dans le public. Actuellement, 80 % du capital est détenu par un très large public international, seuls 20 % sont détenus par des investisseurs institutionnels.",
+  "activites": [
+   {
+    "titre": "Filiale de Pirelli",
+    "texte": "En 1879, quelques années à peine après la création de la société Pirelli, la division Pirelli Cavi e sistemi est créée. En 1886, est construite, tout près du port de La Spezia de la première usine Pirelli spécialisée dans la production de câbles sous-marins. Cette même année, Pirelli installe une liaison télégraphique qui traverse la Mer Rouge. En 1902, est créée une filiale en Espagne avec la construction d'une usine de fabrication de câbles Pirelli. En 1914, est créée une filiale en Grande-Bretagne avec la construction d'un site de production, ce sera le cas en Argentine en 1917 et au Brésil en 1929. En 1925, est créée une filiale aux États-Unis à la suite du contrat de fourniture et pose de la première liaison télégraphique sous-marine transatlantique longue de 5,150 km, entre l'Italie et l'Amérique."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Electrical Equipment & Parts",
+  "siege": "Milan, Italy",
+  "effectif": 34703,
+  "site": "https://www.prysmian.com",
+  "dirigeant": "Mr. Massimo  Battaini (Group CEO, GM & Executive Director)",
+  "resume_en": "Prysmian S.p.A., together with its subsidiaries, produces, distributes, and sells power and telecom cables and systems, and related accessories under the Prysmian, Draka, and General Cable brands worldwide. It operates through four segments: Transmission, Power Grid, Electrification, and Digital Solutions. The company offers high voltage direct current (HVDC), network component high voltage, submarine power, submarine telecom, offshore specialties, and EOSS high voltage units. It also provides power distribution, overhead lines, high voltage alternate current (HVAC), network component medium voltage/low voltage, EOSS medium voltage/low voltage units. In addition, it offers electrification products; and fiber optics, optical cables, connectivity components and accessories, optical ground wire cables, and copper cables. Further, it manufactures and sells thermoplastic and metal enclosures. Prysmian S.p.A. was founded in 1879 and is headquartered in Milan, Italy.",
+  "capitalisation": 30696775680,
+  "chiffre_affaires": 22347999232,
+  "ebitda": 2052999936,
+  "resultat_net": 1176999936,
+  "marge_nette": 0.05495,
+  "marge_operationnelle": 0.067389995,
+  "roe": 0.1682,
+  "cours_ref": 102.55,
+  "objectif": 150.4762,
+  "recommandation": "buy",
+  "nb_analystes": 21,
+  "dette_fp": 0.67051,
+  "per": 25.50995,
+  "per_prev": 15.733426,
+  "rendement_div": 0.008801956,
+  "beta": 0.942,
+  "devise_comptes": "EUR"
+ }
+}

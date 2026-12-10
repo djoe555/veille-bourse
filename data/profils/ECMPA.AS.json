@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-10",
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Retail",
+  "siege": "Amsterdam, Netherlands",
+  "effectif": 98,
+  "site": "https://www.eurocommercialproperties.com",
+  "dirigeant": "Mr. Evert Jan van Garderen A.C.A. (CEO & Member of Management Board)",
+  "resume_en": "Eurocommercial Properties N.V. is a Euronext-quoted property investment company and one of Europe's shopping centre specialists. Eurocommercial currently owns and operates 25 shopping centres in Belgium, France, Italy, and Sweden with total assets of 4.2 billion euros. Eurocommercial Properties N.V. was incorporated in Netherlands and founded in 1991.",
+  "capitalisation": 1650594176,
+  "chiffre_affaires": 293822016,
+  "ebitda": 199808992,
+  "resultat_net": 183583008,
+  "marge_nette": 0.62481,
+  "marge_operationnelle": 0.67777,
+  "croissance_ca": 0.029,
+  "croissance_bpa": 0.698,
+  "roe": 0.08537,
+  "cours_ref": 27.4,
+  "objectif": 30.71111,
+  "recommandation": "strong_buy",
+  "nb_analystes": 9,
+  "dette_fp": 0.76156,
+  "per": 8.228229,
+  "per_prev": 10.688678,
+  "rendement_div": 0.06727605,
+  "beta": 0.668,
+  "devise_comptes": "EUR"
+ }
+}

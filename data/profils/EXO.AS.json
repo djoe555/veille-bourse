@@ -1,0 +1,35 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Exor",
+  "url": "https://fr.wikipedia.org/wiki/Exor",
+  "description_courte": "société d'investissement fondée en 1927 et contrôlée par la famille Agnelli",
+  "langue": "fr",
+  "resume": "Exor N.V. (anciennement IFI pour Istituto Finanziario Industriale) est une société d'investissement fondée en 1927 et contrôlée par la famille Agnelli. En 2023, elle a figuré comme le 317e plus grand groupe au monde selon la liste Fortune Global 500, avec une valeur nette d'environ 44 milliards de dollars (2023) et avec une valeur nette d'actif d'environ (Net Asset Value) 33 milliards de dollars. Elle possède une histoire d'investissements de plus d'un siècle, comprenant actuellement des constructeurs automobiles et de camions tels que Stellantis, Ferrari et Iveco, ainsi qu'une entreprise agricole et de construction, CNH Industrial. Exor détient également des participations dans le club de football Juventus, le journal international The Economist et la société médiatique italienne GEDI Gruppo Editoriale. En mai 2023, Exor a lancé sa société de gestion de placements, Lingotto.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Asset Management",
+  "siege": "Amsterdam, Netherlands",
+  "effectif": 20,
+  "site": "https://www.exor.com",
+  "dirigeant": "Mr. John Jacob Philip Elkann (CEO & Executive Director)",
+  "resume_en": "Exor N.V. engages in the automotive, agriculture and construction, sports car, commercial vehicle, health technology, football and powertrain businesses in the Netherlands and internationally. The company designs, engineers, produces, and sells luxury performance sports cars under the Ferrari brand. It also provides automotive vehicles and mobility solutions under the Abarth, Alfa Romeo, Chrysler, Citroen, Dodge, DS, Fiat, Fiat Professional, Jeep, Lancia, Maserati, Mopar, Opel, Peugeot, Ram, and Vauxhall brands; diagnostic imaging, ultrasound, image-guided therapy, monitoring and enterprise informatic, and personal health equipment under Philips brand; agricultural and construction equipment and services; heavy, medium, and light-duty trucks; powertrain technologies; mass-transit and premium buses and coaches; defense and civil protection equipment; heavy-duty quarry and construction vehicles; and firefighting vehicles and equipment, as well as financing services. In addition, the company offers men's footwear, leather goods, beauty, and accessories; equipment for the building and repairing of oil and gas wells; clean energy solutions; data, insights and analytics, expert, and workflow solutions; information through newspapers and magazines to conferences and electronic services and publishes The Economist; and apparel, furniture, homeware, and jewelry products.",
+  "capitalisation": 23333390336,
+  "chiffre_affaires": -4032999936,
+  "resultat_net": -4291000064,
+  "marge_nette": 0.0,
+  "marge_operationnelle": 1.01959,
+  "roe": -0.12553,
+  "cours_ref": 73.75,
+  "objectif": 103.28571,
+  "recommandation": "strong_buy",
+  "nb_analystes": 7,
+  "dette_fp": 0.11531000000000001,
+  "per_prev": 61.840717,
+  "rendement_div": 0.0065464266,
+  "beta": 0.477,
+  "devise_comptes": "EUR"
+ }
+}

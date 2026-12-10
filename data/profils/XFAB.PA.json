@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "X-Fab",
+  "url": "https://fr.wikipedia.org/wiki/X-Fab",
+  "description_courte": "entreprise de fabrication de semi-conducteurs",
+  "langue": "fr",
+  "resume": "X-FAB Silicon Foundries est un groupe belge fabricant de semi-conducteurs présent en France, en Allemagne, aux États-Unis et en Malaisie. En avril 2017, le groupe s'introduit à la bourse de Paris.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Semiconductors",
+  "siege": "Tessenderlo, Belgium",
+  "effectif": 4000,
+  "site": "https://www.xfab.com",
+  "dirigeant": "Mr. Damien  Macq (CEO & Director)",
+  "resume_en": "X-FAB Silicon Foundries SE develops, produces, and sells analog/mixed-signal IC, micro-electro-mechanical systems, and silicon photonics products for automotive, medical, industrial, communication, and consumer sectors in the Europe, the United States, Asia, and internationally. The company offers silicon carbide and gallium nitride; avalanche photodiodes and single-photon avalanche diodes; gas and flow, image, inertial, pressure, photodiodes, and temperature sensors. It also provides wafer fabrication, design support and IP libraries, customer-specific technologies development; non-recurring engineering and technology; outsourcing and fab transfers services. X-FAB Silicon Foundries SE was founded in 1992 and is based in Tessenderlo, Belgium.",
+  "capitalisation": 598294208,
+  "chiffre_affaires": 812088000,
+  "ebitda": 141331008,
+  "resultat_net": -14994000,
+  "marge_nette": -0.01846,
+  "marge_operationnelle": 0.02094,
+  "croissance_ca": -0.149,
+  "roe": -0.014359999,
+  "cours_ref": 4.58,
+  "objectif": 7.769995,
+  "recommandation": "none",
+  "nb_analystes": 7,
+  "dette_fp": 0.49329,
+  "per_prev": 23.689058,
+  "rendement_div": 0.0,
+  "beta": 1.526,
+  "devise_comptes": "USD"
+ }
+}

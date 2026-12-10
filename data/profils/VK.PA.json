@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Vallourec",
+  "url": "https://fr.wikipedia.org/wiki/Vallourec",
+  "description_courte": "fabricant de tubes en acier sans soudures et de solutions tubulaires spécifiques destinés principalement aux marchés du pétrole et gaz, mais aussi au secteur de l’industrie",
+  "langue": "fr",
+  "resume": "Vallourec est une entreprise métallurgique française fabricant des tubes en acier sans soudure et d'autres produits tubulaires spécifiques, destinés principalement aux marchés du pétrole et du gaz, mais historiquement aussi à d'autres industries (mécanique, automobile et construction). Société implantée mondialement, le groupe Vallourec est coté à la Bourse de Paris.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Vallourec est fournisseur de tubes sans soudure pour les industries du pétrole et du gaz, pour les nouvelles énergies, de la pétrochimie, de la mécanique et de la construction automobile. Le groupe est spécialisé dans les applications complexes adaptées à des conditions extrêmes. Vallourec contribue à la décarbonation de l'industrie en développant des produits pour capter et stocker le CO2."
+   },
+   {
+    "titre": "Implantation internationale",
+    "texte": "Vallourec est présent dans plus de vingt pays et dispose de cinquante sites de production. Depuis une quinzaine d’années, Vallourec a accru sa présence industrielle en Asie (Chine et Indonésie), au Brésil et au Moyen-Orient au détriment de l'Europe par l’augmentation de la part locale de la production."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Steel",
+  "siege": "Meudon, France",
+  "effectif": 13000,
+  "site": "https://www.vallourec.com",
+  "dirigeant": "Mr. Philippe  Guillemot (Group Chairman & CEO)",
+  "resume_en": "Vallourec S.A., through its subsidiaries, provides tubular solutions for the oil and gas, industry, and new energies markets in North America, South America, France, the Middle East, Indonesia, and East Asia. It operates through Tubes and Mine & Forests segments. The company offers seamless tubes for refineries, petrochemical facilities, onshore liquefied natural gas (LNG) facilities, and floating LNG facilities, as well as for floating production, storage, and offloading units; VAM connections; rigid subsea line pipes, onshore rigid line pipes, and pipe coating solutions; and carbon steel and steel alloy tubes, hollow bars, and connections. It also provides assistance in lowering tubes, inspecting connections, and supervising assembly; inventory management; engineering; training; on-site services; preparation for drilling operations; and integrated solutions for the subsea pipelines comprising analysis, coating, insulation, bending, logistics, and project management with digital support solutions. In addition, the company offers tubular products for the geothermal; carbon capture, utilization, and storage; and hydrogen industries.",
+  "capitalisation": 4245593088,
+  "chiffre_affaires": 4047195136,
+  "ebitda": 816832768,
+  "resultat_net": 314712800,
+  "marge_nette": 0.07776,
+  "marge_operationnelle": 0.14793,
+  "croissance_ca": -0.076,
+  "croissance_bpa": -0.585,
+  "roe": 0.12693,
+  "cours_ref": 16.0,
+  "objectif": 23.57727,
+  "recommandation": "strong_buy",
+  "nb_analystes": 11,
+  "dette_fp": 0.39505,
+  "per": 14.285714,
+  "per_prev": 10.003751,
+  "rendement_div": 0.0,
+  "beta": 0.549,
+  "devise_comptes": "USD"
+ }
+}

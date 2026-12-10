@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Banca Generali",
+  "url": "https://en.wikipedia.org/wiki/Banca_Generali",
+  "description_courte": "Italian bank",
+  "langue": "en",
+  "resume": "Banca Generali S.p.A. is an Italian bank focused on private banking and wealth management for high-net-worth individuals. The bank is a component of FTSE MIB index, representing the blue-chip of Borsa Italiana. The majority of its shares are owned by the Italian Insurance Group, Assicurazioni Generali. Banca Generali has been awarded the \"Best Private Bank in Italy Award\" from the FT's Group magazines for the years 2012, 2015, 2017, 2018 and 2019. In September 2018, Banca Generali inaugurated new operating offices in Citylife. In April 2025, Mediobanca bid 6.3 billion euro ($7.17 billion) to buy Banca Generali.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "Milan, Italy",
+  "effectif": 1366,
+  "site": "https://www.bancagenerali.com",
+  "dirigeant": "Mr. Gian Maria Mossa (GM, CEO & Executive Director)",
+  "resume_en": "Banca Generali S.p.A. distributes financial products and services for high net worth, affluent and private customers through financial advisors in Italy. The company operates through Private Banking CGU (PB CGU) and Senior Partner CGU (SP CGU) segments. It offers banking accounts and services comprising current and deposit accounts, other bespoke banking, and payment services; custody and administration services for the financial instruments; advisory services on the purchase and sale of instruments on the primary and secondary markets; asset management services, such as mutual investment funds, in-house products, and portfolio management solutions; distributes insurance products; and insurance investments. The company also provides wealth advisory services, including corporate advisory, which supports companies' growth and extraordinary finance transactions; real estate advisory, focused on the valuation and management of real estate; art and passion Advisory, dedicated to works of art and collectibles; and family protection and planning, which provides advice on wealth protection, transfer, and generational continuity for family and business assets. The company was founded in 1997 and is headquartered in Milan, Italy. Banca Generali S.p.A. is a subsidiary of Assicurazioni Generali S.p.A.",
+  "capitalisation": 6388629504,
+  "chiffre_affaires": 1157303040,
+  "resultat_net": 515344992,
+  "marge_nette": 0.44529998,
+  "marge_operationnelle": 0.61487,
+  "croissance_ca": 0.087,
+  "croissance_bpa": -0.079,
+  "roe": 0.33675998,
+  "cours_ref": 56.0,
+  "objectif": 70.9,
+  "recommandation": "buy",
+  "nb_analystes": 7,
+  "per": 12.307692,
+  "per_prev": 14.336,
+  "rendement_div": 0.050877195,
+  "beta": 0.684,
+  "devise_comptes": "EUR"
+ }
+}

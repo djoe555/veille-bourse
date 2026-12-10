@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Corbion (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Corbion_(entreprise)",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Corbion, anciennement CSM (du néerlandais Centrale Suiker Maatschappij, « Société Centrale du Sucre » en français), est une entreprise néerlandaise de l'agro-alimentaire qui fait partie de l'indice AMX. Tournée à l'origine vers l’industrie du sucre de betterave, elle est devenue par la suite le plus grand fournisseur de produits de boulangerie et d'ingrédients du monde. De plus, elle domine le marché dans l'acide lactique et ses dérivés.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Specialty Chemicals",
+  "siege": "Amsterdam, Netherlands",
+  "effectif": 2363,
+  "site": "https://www.corbion.com",
+  "dirigeant": "Mr. Olivier  Rigaud (Chairman of the Management Board & CEO)",
+  "resume_en": "Corbion N.V. provides lactic acid and derivatives, food preservation solutions, functional ingredient systems, and algae-derived nutritional ingredients in the Netherlands, the United States, Asia, rest of Americas, the rest of Europe, the Middle East, and Africa. It operates in two segments, Functional Ingredients & Solutions, and Health & Nutrition. The company offers antioxidants, fermentation and preservation ingredients, flavors, fortification, functional blends, and lactic acid lactates and derivatives; AlgaPrime DHA, an omega-3 sourcing product; AlgaVia which develops foods and beverages with reduced saturated fat content; CALFEED, a dry lactic acid source to boost feed intake for swine or poultry; LAFEED that helps feed intake and digestive health; LAFEED Powder that acts as a preservative and acidulate; PURAC DW, provides an acidifier, preservative, and antimicrobial in teat-dip applications for animals; PURAC Pet food; PURASOLV; and PURASOLV EL. It also provides PURASORB polymers for medical and pharmaceutical industries; PURASOLV solvents; PURALACT B3 for resin and coating performance; personal care products, such as ESTERLAC Emulsifiers and Surfactants, GLUCONAL ZN, PURAC BF/P41, PURAC HiPure 90, PURAC UltraPure, PURACAL PP/USP, PURAMEX ZN, PURASAL MOISTXS, PURASAL NH/COS, PURASAL S/HQ60, and PURASOLV EL; and GLUCONAL, PURAC PF, PURACAL, PURAMEX, and PURASAL S/PF.",
+  "capitalisation": 1512784640,
+  "chiffre_affaires": 1252899968,
+  "ebitda": 169700000,
+  "resultat_net": 62200000,
+  "marge_nette": 0.049640004,
+  "marge_operationnelle": 0.07997,
+  "croissance_ca": -0.022,
+  "croissance_bpa": -0.292,
+  "roe": 0.083950005,
+  "cours_ref": 26.24,
+  "objectif": 28.3,
+  "recommandation": "buy",
+  "nb_analystes": 7,
+  "dette_fp": 0.6849299999999999,
+  "per": 24.754719,
+  "per_prev": 15.1603565,
+  "rendement_div": 0.024242423,
+  "beta": 0.872,
+  "devise_comptes": "EUR"
+ }
+}

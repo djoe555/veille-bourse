@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Bureau Veritas",
+  "url": "https://fr.wikipedia.org/wiki/Bureau_Veritas",
+  "description_courte": "société d’inspection, d’audit, de tests",
+  "langue": "fr",
+  "resume": "Bureau Veritas est une entreprise française spécialisée dans les essais, l’inspection, l'audit, et la certification fondée en 1828. Elle est active dans le bâtiment, les infrastructures, l’agroalimentaire, les matières premières, la marine, la navigation, l'industrie et les biens courants. Implantée dans 140 pays, elle s'appuie sur un réseau de 1 500 agences et laboratoires et emploie 84 000 personnes. Le groupe Bureau Veritas est coté à la bourse de Paris et a généré un chiffre d’affaires de 5,65 milliards d’euros en 2022. Hinda Gharbi est Directrice Générale du groupe depuis juin 2023. Son plus important actionnaire est le fonds Wendel de la famille Wendel. Le siège de l'entreprise est situé au sein de la Tour Alto dans quartier d'affaires de La Défense à Courbevoie.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Consulting Services",
+  "siege": "Neuilly-sur-Seine, France",
+  "effectif": 78849,
+  "site": "https://group.bureauveritas.com",
+  "dirigeant": "Ms. Hinda  Gharbi M.Sc. (Chief Executive Officer)",
+  "resume_en": "Bureau Veritas SA provides laboratory testing, inspection, and certification services. It operates through six segments: Marine & Offshore; Agri-Food & Commodities; Industry; Buildings & Infrastructure; Certification; and Consumer Products services. The company engages in inspecting, analyzing, auditing, and certifying the products, assets, and management systems of its clients in relation to regulatory or self-imposed standards, as well as issues compliance reports. It also provides technical services, including asset integrity management for marine and offshore; post accident expertise, risk assessment for the offshore industry, marine accident investigations, pre- and post salvage advice, and refloating of vessels; inspection, audit, certification, and testing services for oil and petrochemicals, metals and minerals, and agri commodities; technical control, code compliance, independent technical assistance, quality assurance/quality control, construction management, and project management assistance; laboratory and on-site testing services for manufacturing and process industries; inspection services for products, services, assets, and installations, as well as various services designed to control quality, verify quantity, and meet regulatory requirements; and certification services for management systems, products, and people.",
+  "capitalisation": 14413324288,
+  "chiffre_affaires": 6748100096,
+  "ebitda": 1224600064,
+  "resultat_net": 503600000,
+  "marge_nette": 0.07463,
+  "marge_operationnelle": 0.15601,
+  "croissance_ca": 0.02,
+  "croissance_bpa": -0.25,
+  "roe": 0.32926998,
+  "cours_ref": 32.6,
+  "objectif": 34.49471,
+  "recommandation": "buy",
+  "nb_analystes": 17,
+  "dette_fp": 1.78527,
+  "per": 28.849556,
+  "per_prev": 20.134892,
+  "rendement_div": 0.028246854,
+  "beta": 0.696,
+  "devise_comptes": "EUR"
+ }
+}

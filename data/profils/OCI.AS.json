@@ -1,0 +1,35 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "OCI NV",
+  "url": "https://fr.wikipedia.org/wiki/OCI_NV",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "OCI (anciennement Orascom Construction Industries) est un producteur international d'engrais néerlandais, il se classe parmi les plus gros producteurs internationaux d’engrais à base d’azote. La société est cotée à la Bourse d'Amsterdam, Euronext.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Agricultural Inputs",
+  "siege": "Amsterdam, Netherlands",
+  "effectif": 761,
+  "site": "https://oci-global.com",
+  "dirigeant": "Mr. Robert Jan van de Kraats R.A. (Executive Director)",
+  "resume_en": "As of November 25, 2026, OCI N.V. was acquired by Orascom Construction PLC. OCI N.V. produces and distributes hydrogen-based and natural gas-based products to agricultural, transportation, and industrial customers in Europe, the Americas, the Middle East, Africa, Asia, and Oceania. It operates through Methanol US, Methanol Europe, and Nitrogen Europe segments. The company offers anhydrous ammonia, granular urea, urea ammonium nitrate solution, calcium ammonium nitrate, ammonium sulphate, ammonium nitrate + sulphur, renewable and lower carbon ammonia, nitric acid, melamine, carbon dioxide, and diesel exhaust fluid, as well as other nitrogen products. It also provides storage and shipment services for ammonia at the port of Rotterdam. The company was incorporated in 2013 and is headquartered in Amsterdam, the Netherlands.",
+  "chiffre_affaires": 1086000000,
+  "ebitda": -58250000,
+  "resultat_net": -343800000,
+  "marge_nette": -0.14586,
+  "marge_operationnelle": -0.13158,
+  "croissance_bpa": -0.998,
+  "roe": -0.22346,
+  "cours_ref": 4.142,
+  "objectif": 4.2861114,
+  "recommandation": "hold",
+  "nb_analystes": 3,
+  "per_prev": 186.12823,
+  "rendement_div": 0.0,
+  "beta": 0.407,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Hera (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Hera_(entreprise)",
+  "description_courte": "société italienne multiservices basée à Bologne",
+  "langue": "fr",
+  "resume": "Hera S.p.A. (acronyme de Holding Energia Risorse Ambiente), communément appelée Gruppo Hera, est une entreprise publique italienne de gestion de l'eau, de production d'électricité et de transport de gaz. Fondée en 2002, elle figure parmi les plus grandes entreprises italiennes en termes de chiffre d'affaires. Le groupe, contrôlé par un pacte d'actionnaires entre des entités publiques détenant la majorité du capital, a son siège à Bologne et est coté à l'indice FTSE MIB de la Bourse de Milan.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Diversified",
+  "siege": "Bologna, Italy",
+  "effectif": 10051,
+  "site": "https://www.gruppohera.it",
+  "dirigeant": "Mr. Orazio  Iacono (CEO, Renewable Energies ad interim & Director)",
+  "resume_en": "Hera S.p.A., a multi-utility company, engages in the waste management, water services, and energy businesses in Italy. It is involved in the sale and distribution of methane and natural gas, as well as in the district heating and heating management business; generation, distribution, and sale of electricity; aqueduct, purification, and sewage services related to water cycle; waste collection, treatment, recycling, and disposal services; and provision of public lighting, telecommunications, and other services. The company's water services include activities related to water collection, drinking water treatment, and distribution for civil and industrial applications, as well as sewerage and sewage treatment activities. It also offers environmental services comprising sweeping, waste collection, transport, and recovery and disposal, and technical call center services. The company serves residential and business customers, as well as consumer associations. Hera S.p.A. was founded in 2002 and is based in Bologna, Italy.",
+  "capitalisation": 5287050752,
+  "chiffre_affaires": 13831400448,
+  "ebitda": 1327000064,
+  "resultat_net": 474200000,
+  "marge_nette": 0.03428,
+  "marge_operationnelle": 0.05208,
+  "croissance_ca": 0.441,
+  "croissance_bpa": 0.058,
+  "roe": 0.12113,
+  "cours_ref": 3.684,
+  "objectif": 4.5,
+  "recommandation": "buy",
+  "nb_analystes": 5,
+  "dette_fp": 1.3352600000000001,
+  "per": 11.512501,
+  "per_prev": 11.24096,
+  "rendement_div": 0.042941492,
+  "beta": 0.808,
+  "devise_comptes": "EUR"
+ }
+}

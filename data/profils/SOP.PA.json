@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Sopra Steria",
+  "url": "https://fr.wikipedia.org/wiki/Sopra_Steria",
+  "description_courte": "société de services en ingénierie informatique",
+  "langue": "fr",
+  "resume": "Sopra Steria est une entreprise de services du numérique (ESN) française et une société de conseil en transformation numérique des entreprises et des organisations. Sopra Steria est le fruit de la fusion en janvier 2015 des deux entreprises françaises de services numériques Sopra et Steria, créées respectivement en 1968 et 1969. En 2020, le groupe compte 55 000 salariés répartis dans 30 pays dont 21 000 en France, et réalise un chiffre d'affaires de 5,8 milliards d'euros en 2023.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "L'activité de conseil est récente à l'échelle de l'histoire du groupe. En 2000, Sopra acquiert Orga Consultants, société disposant de 200 collaborateurs et spécialisée dans le conseil en stratégie, en management et en organisation. En 2005, Steria acquiert l'entreprise allemande, Mummert Consulting. À partir de 2006, les activités de conseil sont regroupées sous la marque Sopra Group Business Consulting. À la suite de la fusion avec Steria en 2015, la marque devient Sopra Steria Consulting. En 2016, deux acquisitions ont été réalisées dans le conseil, LASCE Associates en France et Solid Group en Norvège. En 2020, le groupe lance sa nouvelle marque de conseil, Sopra Steria Next. Sopra Steria Next est la marque de conseil en transformation numérique du Groupe Sopra Steria. En 2024, Sopra Steria Next regroupe 4000 consultants dans 30 bureaux en Europe."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Information Technology Services",
+  "siege": "Paris, France",
+  "effectif": 51929,
+  "site": "https://www.soprasteria.com",
+  "dirigeant": "Mr. Pierre  Pasquier (Founder & Chairman)",
+  "resume_en": "Sopra Steria Group SA provides consulting, digital, and software development services in France and internationally. The company offers digital transformation consulting services; artificial intelligence; technology services in the field of artificial intelligence, blockchain, cloud, data, internet of things, digital interactions, emerging technologies, 5G design center, industrial metaverse, and intelligent process automation; systems integration comprising smart application modernization and product lifecycle management; infrastructure management services, including consulting, cloud, end-user support, digital workplace, and legacy services; and cybersecurity services. It also provides software solution, such as HR solutions and innovations, and property management solutions; and information warfare solutions. In addition, the company offers business process services, such as creation or on-boarding, and operation of multi-function shared services; and operation of finance and administration, and human resource functions, as well as operation of specialized industry-specific business processes comprising operating and executing services in police control rooms, managing compliance in financial services, and managing customer services for large utilities. It serves aerospace, defense and security, energy and utilities, financial services, insurance and social, government, retail, telecommunication, media and entertainment, space, and transport industries.",
+  "capitalisation": 3700825344,
+  "chiffre_affaires": 5763200000,
+  "ebitda": 556700032,
+  "resultat_net": 301100000,
+  "marge_nette": 0.052249998,
+  "marge_operationnelle": 0.08705,
+  "croissance_ca": 0.041,
+  "croissance_bpa": 0.053,
+  "roe": 0.14576,
+  "cours_ref": 191.6,
+  "objectif": 223.0,
+  "recommandation": "buy",
+  "nb_analystes": 9,
+  "dette_fp": 0.65109,
+  "per": 12.09596,
+  "per_prev": 9.531266,
+  "rendement_div": 0.027207393,
+  "beta": 0.887,
+  "devise_comptes": "EUR"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Nexi",
+  "url": "https://fr.wikipedia.org/wiki/Nexi",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Nexi est une entreprise italienne spécialisée dans les paiements électroniques, dont le siège est à Milan. La société est cotée à la Bourse de Milan depuis le 16 avril 2019, avec le code NEXI, et fait partie de l'indice FTSE MIB.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Développement de solutions et de services de paiement à destination des commerçants. Gestion de cartes de paiement et des paiements en ligne. Développement de solutions et de services bancaires numériques."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Infrastructure",
+  "siege": "Milan, Italy",
+  "effectif": 9595,
+  "site": "https://www.nexigroup.com",
+  "dirigeant": "Mr. Bernardo  Mingrone (CEO, Group GM & Director)",
+  "resume_en": "Nexi S.p.A. provides electronic money and payment services to banks, small and medium-sized enterprises, large international corporations, institutions, and public administrations in Italy, Nordics and Baltics, Germany, Austria, Switzerland, Poland, Southeast Europe, and internationally. The company offers payment processing and acceptance services; configuration, activation, and maintenance of Point of Sales terminals; fraud prevention services; and dispute management services, as well as customer support and value-added services. It also provides various issuing services, such as issue, supply, and management of private and corporate payment cards; payment tracking and the production of monthly statements, data analysis and price-setting support services, customer service, and dispute management, as well as communication and customer development services; installation and management of Automated Teller Machines; clearing services; and digital banking services for the management of current accounts and payments. In addition, the company offers applications for invoice management and storage, prepaid card reloading, bill payments, and postal payments. The company was founded in 1939 and is based in Milan, Italy.",
+  "capitalisation": 4874585088,
+  "chiffre_affaires": 6321999872,
+  "ebitda": 1219000064,
+  "resultat_net": -3364000000,
+  "marge_nette": -0.5299,
+  "marge_operationnelle": 0.12939,
+  "croissance_ca": 0.016,
+  "croissance_bpa": 0.303,
+  "roe": -0.3861,
+  "cours_ref": 4.149,
+  "objectif": 4.31235,
+  "recommandation": "hold",
+  "nb_analystes": 17,
+  "dette_fp": 0.86669,
+  "per_prev": 6.2803693,
+  "rendement_div": 0.070109844,
+  "beta": 1.054,
+  "devise_comptes": "EUR"
+ }
+}

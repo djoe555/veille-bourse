@@ -1,0 +1,47 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Avio",
+  "url": "https://en.wikipedia.org/wiki/Avio",
+  "description_courte": "Italian Aerospace Company",
+  "langue": "en",
+  "resume": "Avio S.p.A. is an Italian company operating in the aerospace sector with its head office in Colleferro near Rome, Italy. Created by a merger in 2003, and with roots tracing back to 1908, it is present in Italy and abroad with different commercial offices and 10 production sites. Avio operates in: solid-propellant motors for space and tactical propulsion electronic/electrical control and automation systems Avio is Prime Contractor for the new European launcher Vega and sub-contractor for the Ariane program, both financed by the European Space Agency (ESA). The company is active in the field of technological research. It carries out projects in collaboration with 14 Italian and 10 foreign universities and research centres, which are aimed at the continuous improvement of product and process technologies. It also undertakes the research of solutions in order to reduce the environmental impact of aircraft engines, in conformity with the objectives of consumption and emissions reduction dictated, within the European area, by the ACARE body. Avio has 5 sites in Italy, France and French Guiana, and employs around 1200 people, about 30% of whom work in research and development. Avio is listed on the Milan stock exchange in the Star segment: in 2018 it had revenues of 388.7 million euros.",
+  "activites": [
+   {
+    "titre": "Aviation activities",
+    "texte": "Fiat took on the role of Italian prime contractor for the NATO F-104G aircraft. With the name change of the Fiat Aviazione to Fiat Avio in 1989, the company collaborated on the design and manufacture of propulsion systems for, among the others, the Panavia Tornado and Harrier in the military sector, and Boeing and Airbus in the commercial one. In 1997, the acquisition of the controlling stake in Alfa Romeo Avio from Finmeccanica was key to a national strategic project aimed at reducing the excessive fragmentation of the Italian companies and at increasing competitiveness through more systematic synergies."
+   },
+   {
+    "titre": "Production and activities",
+    "texte": "The company currently operates in Italy and abroad at its headquarters in Colleferro (Rome), and has other branches in Campania (Airola in the province of Benevento), Piedmont (Rivalta in the province of Turin) and France (Metropolitan and French Guiana) with a total of about 1000 employees. Main sectors of activities are: design, development and production of space launchers (Vega C in production and Vega E in development; formerly Vega); solid and liquid propellant propulsion systems for the Ariane 5 and Ariane 6 programmes; solid propellant propulsion systems for tactical missiles (Aster 30, Aspide, Marte and Camm-ER); liquid propellant propulsion systems for satellites; research and development."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Aerospace & Defense",
+  "siege": "Colleferro, Italy",
+  "effectif": 1643,
+  "site": "https://www.avio.com",
+  "dirigeant": "Dr. Giulio  Ranzo Ph.D. (CEO, GM & Director)",
+  "resume_en": "Avio S.p.A. designs, develops, produces, and integrates space launchers in Italy and internationally. The company involved in the design, development, and production of solid and liquid propulsion systems for launchers; design, development, and production of solid propulsion systems for tactical missiles; development, integration, and supply of complete light space launchers; research and development of new environmentally friendly propulsion systems and attitude control engines for satellites; liquid propulsion systems for satellites; and ground infrastructure for launcher preparation and launch. Avio S.p.A. was founded in 1984 and is headquartered in Colleferro, Italy.",
+  "capitalisation": 1973638656,
+  "chiffre_affaires": 600571200,
+  "ebitda": 23395468,
+  "resultat_net": 20720224,
+  "marge_nette": 0.0345,
+  "marge_operationnelle": 0.01613,
+  "croissance_ca": 0.065,
+  "roe": 0.04054,
+  "cours_ref": 40.33,
+  "objectif": 42.28571,
+  "recommandation": "none",
+  "nb_analystes": 7,
+  "dette_fp": 0.013720000000000001,
+  "per": 84.020836,
+  "per_prev": 127.56603,
+  "rendement_div": 0.0036606481,
+  "beta": 0.776,
+  "devise_comptes": "EUR"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Stellantis",
+  "url": "https://fr.wikipedia.org/wiki/Stellantis",
+  "description_courte": "groupe automobile multinational franco-italo-américain",
+  "langue": "fr",
+  "resume": "Stellantis est un groupe automobile multinational italo-américano-français, de droit néerlandais, fondé le 16 janvier 2021 à la suite de la fusion des groupes Fiat Chrysler Automobiles (FCA) et PSA. Le siège social est installé à Hoofddorp, aux Pays-Bas. Stellantis exploite et commercialise quinze marques automobiles, dix issues du groupe italo-américain Fiat Chrysler Automobiles (FCA) (Abarth, Alfa Romeo, Chrysler, Dodge, Fiat Automobiles, Fiat Professional, Jeep, Lancia, Maserati et Ram) et cinq issues du groupe français Groupe PSA (Citroën, DS Automobiles, Opel, Peugeot et Vauxhall). Elle détient également de nombreuses marques de services (dont Stellantis Finance & Services, Free2Move et Leasys), équipementiers (dont Mopar) et des participations dans diverses coentreprises. Les premiers actionnaires de Stellantis sont la famille Agnelli via leur holding Exor et la famille Peugeot via leur holding Peugeot 1810.",
+  "activites": [
+   {
+    "titre": "Marques",
+    "texte": "Le groupe exploite quinze marques de constructeurs automobiles, trois marques de services de mobilité ainsi que différentes marques d'équipementiers et préparateurs."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Auto Manufacturers",
+  "siege": "Hoofddorp, Netherlands",
+  "effectif": 258668,
+  "site": "https://www.stellantis.com",
+  "dirigeant": "Mr. Antonio  Filosa (CEO & Executive Director)",
+  "resume_en": "Stellantis N.V. engages in the designing, engineering, manufacturing, distribution, and sale of automobiles and light commercial vehicles, engines, transmission systems, and mobility services worldwide. It provides luxury and premium vehicles; sport utility vehicles; and parts and accessories. The company also provides contract services; retail and dealer financing services; and vehicle leasing and rental services, as well as engages in after-market parts and service businesses and data businesses. It offers its products under the Abarth, Alfa Romeo, Chrysler, Citroën, DS Automobiles, Dodge, Fiat, Jeep, Maserati, Ram Trucks, Opel, Lancia, Vauxhall, Peugeot, Free2move, Share Now, Leasys, and Comau brand names through distributors and dealers. The company has a strategic collaboration with Microsoft Corporation for the development of AI initiatives across sales, customer care, and operations. The company operates in North America, France, Brazil, Italy, Germany, the United Kingdom, Turkiye, Spain, Argentina, Belgium, Austria, the Netherlands, Portugal, Poland, Algeria, Morocco, Japan, China, and internationally. Stellantis N.V. was founded in 1899 and is based in Hoofddorp, the Netherlands.",
+  "capitalisation": 8687647744,
+  "chiffre_affaires": 161266008064,
+  "ebitda": 2588999936,
+  "resultat_net": -15528999936,
+  "marge_nette": -0.09549,
+  "marge_operationnelle": -0.00775,
+  "croissance_ca": 0.011,
+  "roe": -0.26479998,
+  "cours_ref": 2.991,
+  "objectif": 4.66,
+  "recommandation": "hold",
+  "nb_analystes": 20,
+  "dette_fp": 0.90765,
+  "per_prev": 3.4001,
+  "rendement_div": 0.0,
+  "beta": 1.034,
+  "devise_comptes": "EUR"
+ }
+}

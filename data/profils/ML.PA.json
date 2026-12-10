@@ -1,0 +1,35 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Michelin",
+  "url": "https://fr.wikipedia.org/wiki/Michelin",
+  "description_courte": "multinationale française fabriquant des pneumatiques",
+  "langue": "fr",
+  "resume": "Michelin est une entreprise française, leader mondial de fabrication de pneumatiques. L'entreprise est créé en 1889 par les frères André et Édouard Michelin à Clermont-Ferrand (Puy-de-Dôme), où elle possède encore son siège social. Ses produits sont destinés à tous types de véhicules : automobiles, camions, deux-roues, avions, engins de génie civil et agricoles. C'est une entreprise multinationale cotée au CAC 40 qui est implantée industriellement dans 26 pays et emploie 125 400 personnes. La société mère, la Compagnie générale des établissements Michelin, est une société en commandite par actions (SCA). La Compagnie financière Michelin (CFM), une société holding, opère comme financeur des activités industrielles de Michelin. C'est un élément important dans l'organisation du groupe puisqu'elle détient directement ou indirectement toutes les sociétés industrielles, commerciales et de recherche situées hors de France et 60 % du capital de la Manufacture française des pneumatiques Michelin. Parmi ses nombreuses innovations, on peut citer le pneu démontable, le pneu ferroviaire (« pneurail »), la carcasse radiale qui équipe tous les pneus contemporains, le PAX System permettant le roulage à plat, le pneu dit « vert », qui réduit la consommation de carburant par une moindre résistance au roulement, et, depuis 2015, le pneu polyvalent été/hiver.",
+  "activites": [
+   {
+    "titre": "Pneumatiques et autres activités",
+    "texte": "L'activité mondiale, en 2015 (% en ventes nettes) est de : Vente et distribution de pneumatiques (86 %) avec : Pneus de voitures de tourisme, de sport et camionnettes (57 %). Pneus poids-lourds (29 %). Autres pneumatiques et l'activité de Michelin Travel Partner : guide gastronomique, cartes géographiques (ViaMichelin) (14 %) Pneus pour deux roues (vélos, mobylettes, scooters, motos). Pneus pour matériels de génie civil, engins agricoles, avions, engins spatiaux. Produits et services d'aide à la mobilité. L'entreprise assure aussi la distribution de pneumatiques par ses réseaux Euromaster en Europe, Tire plus en Asie, et TCI aux États-Unis. Michelin détient aussi des records de production des plus gros pneumatiques du monde. Au début des années 1970, Michelin met au point un pneu géant pour l’équipement des Dumper Caterpillar, le 50,5R51 de près de 4 m de diamètre et pesant 4 tonnes."
+   },
+   {
+    "titre": "Activités abandonnées",
+    "texte": "Au milieu du XIXe siècle, apparaît la maîtrise du caoutchouc, notamment par la vulcanisation. C'est ce procédé qui permet à Michelin de déposer, en 1930, un brevet pour un pneu avec chambre à air incorporée, éliminant ainsi le besoin d'une chambre à air. Au cours des années 1930, dans le domaine ferroviaire, Michelin produit des autorails sur pneumatiques, connus sous le nom de micheline. Depuis ce nom a été repris - par antonomase - pour les autorails qui circulent en France. Au bord des routes françaises, on trouve encore des panneaux Michelin en lave émaillée sur un support en béton armé, produits entre 1910 et 1971."
+   },
+   {
+    "titre": "Filiales détenues (principales marques et réseaux)",
+    "texte": "ViaMichelin – services de cartographie, itinéraires et guides touristiques numériques. ATS Euromaster – réseau de centres de services pneumatiques au Royaume-Uni, filiale de Euromaster détenue par Michelin. Euromaster – enseigne de réparation automobile et entretien de pneus en Europe (notamment France), filiale directe. Camso – fabricant canadien de pneus et chenilles hors route acquis en 2018 (cédé en décembre 2024). Multistrada Arah Sarana – fabricant indonésien de pneus (Achilles Radial, Corsa), acquis en 2019. Flex Composite Group (FCG) – acquis en 2023, spécialisé dans les tissus et films de haute technologie pour la marine, l’automobile sportive et électrique, le sport et la construction."
+   }
+  ]
+ },
+ "yahoo": {
+  "capitalisation": 0,
+  "cours_ref": 31.92,
+  "objectif": 33.52143,
+  "recommandation": "buy",
+  "nb_analystes": 14,
+  "per": 3.1171875,
+  "per_prev": 9.172414,
+  "rendement_div": 0.13706975,
+  "devise_comptes": "EUR"
+ }
+}

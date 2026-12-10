@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Nexans",
+  "url": "https://fr.wikipedia.org/wiki/Nexans",
+  "description_courte": "acteur mondial de l'industrie de la ligne de transmission par câble avec siège social à Paris, France",
+  "langue": "fr",
+  "resume": "Nexans, anciennement les Câbles de Lyon puis Alcatel Câble, est une multinationale française de l'industrie de la ligne de transmission par câble. Son siège social est à Paris. Le groupe s'est historiquement concentré sur plusieurs secteurs, mais à la suite d'une réorganisation et de la cession de plusieurs unités commerciales, il se concentre désormais sur les réseaux de transmission, avec une spécialisation particulière dans les câbles sous-marins.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Electrical Equipment & Parts",
+  "siege": "Courbevoie, France",
+  "effectif": 25700,
+  "site": "https://www.nexans.com",
+  "dirigeant": "Mr. Jean-Christophe  Juillard (Senior Corporate VP & Deputy CEO)",
+  "resume_en": "Nexans S.A. manufactures and sells cables in France, Canada, Norway, Italy, and internationally. It operates through PWR-Grid & Connect, PWR-Transmission, and Other segments. The company provides cables for the energy distribution networks, as well as equipment cables for buildings. It also offers design, engineering, financing, asset management, and systems management solutions for offshore wind farms, subsea interconnections, onshore high voltage, and subsea data transmissions; and smart solutions for the oil and gas sector. In addition, the company offers wire rods and electrical wires; and engages in winding wire production operations. The company was formerly known as Atalec and changed its name to Nexans S.A. in October 2000. The company was incorporated in 1994 and is headquartered in Courbevoie, France.",
+  "capitalisation": 4513740288,
+  "chiffre_affaires": 8568999936,
+  "ebitda": 745000000,
+  "resultat_net": 193000000,
+  "marge_nette": 0.00969,
+  "marge_operationnelle": 0.0587,
+  "croissance_ca": 0.191,
+  "croissance_bpa": -0.723,
+  "roe": 0.098400004,
+  "cours_ref": 103.6,
+  "objectif": 165.75,
+  "recommandation": "strong_buy",
+  "nb_analystes": 12,
+  "dette_fp": 1.15785,
+  "per_prev": 11.081458,
+  "rendement_div": 0.029411767,
+  "beta": 0.926,
+  "devise_comptes": "EUR"
+ }
+}

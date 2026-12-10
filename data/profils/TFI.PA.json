@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "TF1",
+  "url": "https://fr.wikipedia.org/wiki/TF1",
+  "description_courte": "chaîne de télévision française",
+  "langue": "fr",
+  "resume": "Télévision française 1, plus connue sous son sigle TF1 et couramment appelée « La Une », est la première et plus ancienne chaîne de télévision généraliste nationale française. Initialement nommée RDF Télévision française le 1er octobre 1944, appartenant au service public jusqu'au 15 avril 1987, elle est créée sous la dénomination TF1, le 6 janvier 1975, pour succéder à la première chaîne de l'ORTF. De statut public, elle est privatisée le 16 avril 1987 et est concédée par l'État au groupe TF1, lui-même contrôlé par le groupe industriel Bouygues. Son président est Rodolphe Belmer, nommé à sa tête depuis le 13 février 2023. TF1 est la première chaîne de France et même d'Europe en termes d'audience. Pourtant, elle a progressivement vu sa part d'audience divisée par plus de deux en quarante ans, notamment à cause de la multiplication des chaînes concurrentes et des services télévisuels via IPTV. Depuis sa privatisation, TF1 est la cible de critiques portant sur la nature et le contenu de ses programmes, son traitement de l'actualité ou encore son positionnement politique souvent perçu comme orienté à droite. « La Une » est diffusée sur la TNT (sauf en France d’outre-mer), le satellite, le câble, la télévision IP et le Web. TF1 est également disponible dans certains pays limitrophes. La chaîne a été membre de l'Union européenne de radio-télévision depuis sa création jusqu'en 2022.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Communication Services",
+  "industrie": "Broadcasting",
+  "siege": "Boulogne-Billancourt, France",
+  "effectif": 3036,
+  "site": "https://www.groupe-tf1.fr",
+  "dirigeant": "Mr. Rodolphe  Belmer (CEO & Chairman of the Board)",
+  "resume_en": "TF1 SA operates as a media and entertainment company, primarily engages in television broadcasting, content creation, and distribution of audiovisual rights in France, Continental Europe, and internationally. The company operates through two segments, Media and Studio TF1. The Media segment includes TV channels and content creation activities, the TF1+ free streaming platform, and produces and acquires audiovisual rights for TV channels in line with French broadcasting industry regulations. This segment engages in the sale of advertising space through individually negotiated space-buying deals and programmatic ad sale auctions; and making content and services. The Studio TF1 segment produces, acquires, develops, and distributes audiovisual rights, such as films, drama, TV movies, cartoons, documentaries, unscripted shows, etc. TF1 SA was incorporated in 1982 and is based in Boulogne-Billancourt, France.",
+  "capitalisation": 1385410304,
+  "chiffre_affaires": 2152900096,
+  "ebitda": 164100000,
+  "resultat_net": 101500000,
+  "marge_nette": 0.04715,
+  "marge_operationnelle": 0.07673,
+  "croissance_ca": -0.07,
+  "croissance_bpa": -0.534,
+  "roe": 0.05432,
+  "cours_ref": 6.58,
+  "objectif": 6.78,
+  "recommandation": "none",
+  "nb_analystes": 5,
+  "dette_fp": 0.09957,
+  "per": 13.708333,
+  "per_prev": 14.825496,
+  "rendement_div": 0.09737249,
+  "beta": 0.688,
+  "devise_comptes": "EUR"
+ }
+}

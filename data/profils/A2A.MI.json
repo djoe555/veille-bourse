@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "A2A",
+  "url": "https://fr.wikipedia.org/wiki/A2A",
+  "description_courte": "compagnie énergétique italienne",
+  "langue": "fr",
+  "resume": "A2A S.p.A. est le premier opérateur italien dans le secteur du chauffage urbain, dans lequel il exploite 24 réseaux, pour une production de chaleur de 1,5 TWh. C'est également le troisième intervenant en Italie dans la production et la distribution d'électricité. Né de la fusion entre les régies italiennes indépendantes AEM de Milan et ASM de Brescia en 2007, A2A a enregistré un chiffre d'affaires de 10,1 milliards d'euros en 2007, avec une marge opérationnelle de 1,936 milliard. A2A est dirigé depuis 2014 par Luca Valerio Camerano.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Diversified",
+  "siege": "Milan, Italy",
+  "effectif": 14959,
+  "site": "https://www.gruppoa2a.it/it/home",
+  "dirigeant": "Mr. Renato  Mazzoncini (CEO, MD & Executive Director)",
+  "resume_en": "A2A S.p.A. engages in the production, sale, and distribution of gas and electricity, and district heating in Italy and internationally. It generates electricity through hydroelectric, thermoelectric, photovoltaic, and wind plants; and sells and distributes gas. The company also engages in the production and sale of heat produced through district heating networks; waste management activities, including collection and street sweeping, treatment, disposal, and recovery of materials and energy; and the construction and management of integrated waste disposal plants and systems. In addition, it offers integrated water cycle management services; and technical consultancy services relating to energy efficiency certificates. Further, the company is involved in the management of public lighting systems and street lights, and water purification and sewer activities, as well as offers garbage collection, street sweeping, video surveillance, energy efficiency, and electric mobility services. A2A S.p.A. is headquartered in Milan, Italy.",
+  "capitalisation": 6781970432,
+  "chiffre_affaires": 17592000512,
+  "ebitda": 2087000064,
+  "resultat_net": 655000000,
+  "marge_nette": 0.03718,
+  "marge_operationnelle": 0.0644,
+  "roe": 0.107480004,
+  "cours_ref": 2.17,
+  "objectif": 2.6625,
+  "recommandation": "buy",
+  "nb_analystes": 8,
+  "dette_fp": 1.1856,
+  "per": 9.863637,
+  "per_prev": 10.600362,
+  "rendement_div": 0.0,
+  "beta": 0.795,
+  "devise_comptes": "EUR"
+ }
+}

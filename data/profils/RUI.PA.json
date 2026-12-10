@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Rubis (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Rubis_(entreprise)",
+  "description_courte": "entreprise française de logistique de produits pétroliers et chimiques",
+  "langue": "fr",
+  "resume": "Rubis est une entreprise française spécialisée dans le stockage de produits liquides industriels à travers sa filiale Rubis Terminal, dans la distribution de produits pétroliers (GPL, fiouls, etc.) à travers sa filiale Rubis Énergie, et dans des activités d’infrastructure, de transport, d’approvisionnement et de services via son pôle « Rubis Support et Services ». Rubis comprend près de 3 600 collaborateurs présents dans plus de 20 centres de profit.",
+  "activites": [
+   {
+    "titre": "Rubis Support et Services",
+    "texte": "La branche « Rubis Support et Services » comprend l’ensemble des activités d’infrastructure, de transport, d’approvisionnement et de services qui viennent en support au développement des activités aval de distribution et de marketing. La Société anonyme de la raffinerie des Antilles (SARA) et les activités d’approvisionnement dans les Caraïbes font partie de ce pôle."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas Refining & Marketing",
+  "siege": "Paris, France",
+  "effectif": 4256,
+  "site": "https://www.rubis.fr",
+  "dirigeant": "Mr. Jean-Christian  Bergeron (CEO of Rubis Energie, Managing Partner & Chairman of the Management Board)",
+  "resume_en": "Rubis, together with its subsidiaries, engages in the energy distribution business in Europe, Africa, and the Caribbean. The company operates through Energy Distribution and Renewable Electricity Production segments. It retails and distributes aviation and marine fuel, heating oils, lubricants, liquefied gases, and bitumen; and provides trading, supply, refining, logistics, and shipping activities. The company also engages in the operation of service stations that provide charging stations, convenience stores, catering, and car washing services; and production of photovoltaic electricity, which includes large ground-based facilities, parking canopies, and rooftop installations. It serves distributors, companies, and industrialists; and the transport, hotel, poultry farming, and construction sectors. Rubis was incorporated in 1954 and is headquartered in Paris, France.",
+  "capitalisation": 3805572608,
+  "chiffre_affaires": 7327397888,
+  "ebitda": 669601024,
+  "resultat_net": 336799008,
+  "marge_nette": 0.04596,
+  "marge_operationnelle": 0.0736,
+  "croissance_ca": 0.242,
+  "croissance_bpa": 0.171,
+  "roe": 0.11999,
+  "cours_ref": 36.82,
+  "objectif": 42.58571,
+  "recommandation": "none",
+  "nb_analystes": 7,
+  "dette_fp": 0.8203,
+  "per": 11.32923,
+  "per_prev": 10.640942,
+  "rendement_div": 0.055915717,
+  "beta": 0.831,
+  "devise_comptes": "EUR"
+ }
+}

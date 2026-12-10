@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Vusion",
+  "url": "https://fr.wikipedia.org/wiki/Vusion",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Vusion (anciennement VusionGroup) est une entreprise internationale cotée en bourse au SBF 120 spécialisée dans les solutions IoT et de données pour le commerce physique.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Application",
+  "siege": "Nanterre, France",
+  "effectif": 1200,
+  "site": "https://vusion.com",
+  "dirigeant": "Mr. Thierry  Gadou (Group Chairman, CEO & MD)",
+  "resume_en": "Vusion S.A. engages in the provision of digitalization solutions for commerce in France, rest of Europe, the Middle East, Africa, Asia, and the Americas. The company offers computer vision and artificial intelligence (AI) platform, which provides inventory management with automatic monitoring and alerts; retail intelligence software; in-store digital retail media platform for digital campaigns; and IoT cloud platform that tracks, monitors, and manages retail IoT devices. It also provides electronic shelf labels; industrial IoT, an inventory management solution; VusionLive, which connects in-store operations with data-augmented intelligence; and EdgeSense, a shelf-edge rail that integrates centralized communication, precise indoor location, and direct connectivity to bluetooth-enabled devices. In addition, the company offers Vusion Connect that connects devices, data streams, and enterprise system into one cloud system, enabling real-time collaboration between stores, associates, and headquarters; Vusion Intelligence that transforms retail data into real-time insights, predictions, and automated actions; Vusion Retail IoT, which turns the physical store into a living intelligent network; and store operational excellence, local e-commerce, data driven commerce, and retail media and shopper experience solutions. The company was formerly known as VusionGroup S.A. and changed its name to Vusion S.A. in January 2026. Vusion S.A.",
+  "capitalisation": 2342002944,
+  "chiffre_affaires": 1677686016,
+  "ebitda": 203178000,
+  "resultat_net": 284871008,
+  "marge_nette": 0.1698,
+  "marge_operationnelle": 0.100150004,
+  "croissance_ca": 0.335,
+  "roe": 0.7671,
+  "cours_ref": 139.1,
+  "objectif": 216.42857,
+  "recommandation": "strong_buy",
+  "nb_analystes": 7,
+  "dette_fp": 0.09753,
+  "per": 8.781566,
+  "per_prev": 12.372319,
+  "rendement_div": 0.0064011374,
+  "beta": 0.637,
+  "devise_comptes": "EUR"
+ }
+}

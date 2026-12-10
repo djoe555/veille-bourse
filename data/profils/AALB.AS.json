@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Aalberts",
+  "url": "https://fr.wikipedia.org/wiki/Aalberts",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Aalberts (anciennement Aalberts Industries) est une entreprise néerlandaise qui fait partie des indices AMX et Next 150. Aux côtés d'une activité industrielle diversifiée, elle assure le contrôle de flux de fluides (eau, énergies).",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Industrial Machinery",
+  "siege": "Utrecht, Netherlands",
+  "effectif": 13000,
+  "site": "https://www.aalberts.com",
+  "dirigeant": "Mr. Stephane  Simonetta (CEO & Member of the Management Board)",
+  "resume_en": "Aalberts N.V., together with its subsidiaries, offers mission-critical technologies for building, industry, and semicon markets in Europe, the United States, the Asia Pacific, the Middle East, and Africa. The company operates through Building, Industry, and Semicon segments. It offers hydronic flow control systems for heating and cooling to enhance energy efficiency; integrated piping systems to distribute and control liquids and gas; advanced mechatronics specializing in vibration isolation, ultra precision frames, and high purity fluid systems; and surface technologies for surface treatments, heat treatments, polymer coatings, brazing, additive manufacturing, and post processing. It sells its products under the BROEN, Henco, ISIFLO, MIFA, and Metalis brands. The company was formerly known as Aalberts Industries N.V. and changed its name to Aalberts N.V. in April 2019. Aalberts N.V. was founded in 1975 and is headquartered in Utrecht, the Netherlands.",
+  "capitalisation": 4323481088,
+  "chiffre_affaires": 3094200064,
+  "ebitda": 513500000,
+  "resultat_net": 150400000,
+  "marge_nette": 0.04861,
+  "marge_operationnelle": 0.109139994,
+  "croissance_ca": 0.002,
+  "croissance_bpa": 0.028,
+  "roe": 0.06217,
+  "cours_ref": 40.8,
+  "objectif": 49.875,
+  "recommandation": "none",
+  "nb_analystes": 10,
+  "dette_fp": 0.51233,
+  "per": 29.352518,
+  "per_prev": 12.00671,
+  "rendement_div": 0.027697494,
+  "beta": 1.403,
+  "devise_comptes": "EUR"
+ }
+}

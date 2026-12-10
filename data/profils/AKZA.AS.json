@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "AkzoNobel",
+  "url": "https://fr.wikipedia.org/wiki/AkzoNobel",
+  "description_courte": "entreprise multinationale néerlandaise",
+  "langue": "fr",
+  "resume": "AkzoNobel est une entreprise spécialisée dans les peintures et les produits chimiques, d'origine néerlandaise dont le siège se trouve à Amsterdam. Son titre fait partie d'Euronext 100. Pour l'année 2013, le chiffre d'affaires consolidé a atteint 16,4 milliards d'euros. L'entreprise compte plus de 49 560 employés dans plus de 80 pays.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "AkzoNobel est devenu le premier producteur mondial de peintures. La division Peintures est formée de cinq unités : Car Refinishes (CR) pour l'industrie automobile ; Decorative Coatings Europe (DCE) and International (DCI) - des peintures décoratives ; Industrial Finishes (IF) - des peintures pour les applications industrielles ; Powder Coatings (POW) - des revêtements en poudre ; Marine and Protective Coatings (MPC) - de la peinture protectrice, entre autres pour la marine. Les marques les plus connues sont, entre autres, Flexa, Sikkens, Trimétal, International et Interpon. Ces produits ont été appliqués, par exemple, sur le London Eye à Londres, La Scala de Milan et le pont de l'Øresund entre le Danemark et la Suède."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Specialty Chemicals",
+  "siege": "Amsterdam, Netherlands",
+  "effectif": 29900,
+  "site": "https://www.akzonobel.com",
+  "dirigeant": "Mr. Gregoire  Poux-Guillaume (CEO & Chairman of the Management Board)",
+  "resume_en": "Akzo Nobel N.V. produces and sells paints and coatings worldwide. It operates through Decorative Paints and Performance Coatings segments. The company offers decorative paints, including paints, enamels, varnishes, and surface preparation products; and a range of mixing machines, color concepts and advice, and training for applicators. It also provides performance coatings that produces engineered coatings designed to deliver functional properties, such as corrosion and fouling control, anti-scratch performance, and fire protection to protect and enhance ships, cars, aircraft, yachts, and architectural components, consumer goods, and oil and gas facilities. The company offers its products under the AkzoNobel, Alabastine, Alba, Andercol, Apla, Armstead Trade, Astral, Astral Batiment, AwlGrip, Brikol, Bruguer, Cetabever, Cetol, Chemcraft, Colourland Paints, CONSOLAN, Coral, Cromadex, Cuprinol, Dulux, Dynacoat, Flexa, Glitsa, Grip-Gard, Hammerite, Herbol, Inca, Innenweis, Interlux, International, Interpon, Lesonal, Levis, Luxol, Mactra, Marshall, Mauvilac, Maxilite, Modern Classikk, Molto, Nordsjo, Oxirite, Pintuco, Pinotex, Polycell, Polyfilla, Procolor, Protecto, Relest, Resicoat, Sadolin, Salcomix, Savana, Sea Hawk, Sikkens, Sparlack, Taubmans, Titanlux, Trimetal, U-Tech, Vivechrom, VPowdertech, Wanda, Xyladecor, and Xylazel brands.",
+  "capitalisation": 11329540096,
+  "chiffre_affaires": 9884999680,
+  "ebitda": 1032000000,
+  "resultat_net": 654000000,
+  "marge_nette": 0.065960005,
+  "marge_operationnelle": 0.07628,
+  "croissance_ca": -0.004,
+  "roe": 0.14863,
+  "cours_ref": 66.1,
+  "objectif": 66.9375,
+  "recommandation": "buy",
+  "nb_analystes": 16,
+  "dette_fp": 1.29548,
+  "per": 17.440634,
+  "per_prev": 15.621455,
+  "rendement_div": 0.023019431,
+  "beta": 1.117,
+  "devise_comptes": "EUR"
+ }
+}

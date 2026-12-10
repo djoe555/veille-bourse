@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Aegon",
+  "url": "https://fr.wikipedia.org/wiki/Aegon",
+  "description_courte": "assureur néerlandais",
+  "langue": "fr",
+  "resume": "AEGON (Euronext : AGN, NYSE : AEG) est une société d'assurance néerlandaise. Présente notamment aux Pays-Bas, aux États-Unis et au Royaume-Uni, elle emploie 23 000 personnes et revendique près de 30 millions de clients dans une vingtaine de pays (2021). Elle est par ailleurs l'un des principaux actionnaires du groupe ING (6,3 %).",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance - Diversified",
+  "siege": "Schiphol, Netherlands",
+  "effectif": 12100,
+  "site": "https://www.aegon.com",
+  "dirigeant": "Mr. Eilard  Friese (CEO, Chairman of Management Board & Executive Director)",
+  "resume_en": "Aegon Ltd. provides insurance services in the Americas, the Netherlands, the United Kingdom, and internationally. It offers retirement plans, mutual funds, and unit-linked products; and annuities, life, and health insurance. The company provides its products under the Transamerica and World Financial Group brands. Aegon Ltd. was founded in 1844 and is based in Schiphol, the Netherlands.",
+  "capitalisation": 11425615872,
+  "chiffre_affaires": 11680000000,
+  "resultat_net": 970000000,
+  "marge_nette": 0.086219996,
+  "marge_operationnelle": 0.043070003,
+  "croissance_ca": -0.082,
+  "croissance_bpa": 0.079,
+  "roe": 0.110690005,
+  "cours_ref": 7.844,
+  "objectif": 8.23357,
+  "recommandation": "buy",
+  "nb_analystes": 14,
+  "dette_fp": 0.42673,
+  "per": 13.294915,
+  "per_prev": 8.010621,
+  "rendement_div": 0.05221283,
+  "beta": 0.59,
+  "devise_comptes": "EUR"
+ }
+}

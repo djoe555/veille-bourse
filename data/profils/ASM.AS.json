@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "ASM International",
+  "url": "https://fr.wikipedia.org/wiki/ASM_International",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "ASM est une entreprise néerlandaise fabricant de machines de production de semi-conducteurs. Elle est cotée en bourse sur Euronext et fait partie de l'indice AMX.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Semiconductor Equipment & Materials",
+  "siege": "Almere, Netherlands",
+  "effectif": 4489,
+  "site": "https://www.asm.com",
+  "dirigeant": "Dr. Hichem  M'Saad (CEO & Chairman of the Management Board)",
+  "resume_en": "ASM International NV, together with its subsidiaries, engages in the research, development, manufacturing, marketing, and servicing of equipment and materials used to produce semiconductor devices in the United States, Europe, and Asia. The company offers equipment used in wafer processing, which encompasses the fabrication steps in which silicon wafers are layered with semiconductor devices. It also provides wafer-processing deposition systems for surface modification, atomic layer deposition (ALD), such as plasma enhanced ALD (PEALD); epitaxy (Epi); plasma enhanced chemical vapor deposition (PECVD); and vertical furnace systems, including low pressure chemical vapor deposition (LPCVD), diffusion, oxidation, and cure. In addition, the company provides silicon carbide epitaxy (SiC Epi) tools for power and wafer applications; chemical mechanical polishing equipment for compound semiconductors and More-than-Moore manufacturing; and spare parts and support services. It sells its products to semiconductor manufacturers. The company was formerly known as Advanced Semiconductor Materials International NV. ASM International NV was incorporated in 1968 and is headquartered in Almere, the Netherlands.",
+  "capitalisation": 29618270208,
+  "chiffre_affaires": 3723399936,
+  "ebitda": 1291900032,
+  "resultat_net": 998000000,
+  "marge_nette": 0.26803,
+  "marge_operationnelle": 0.31238002,
+  "croissance_ca": 0.449,
+  "croissance_bpa": -0.198,
+  "roe": 0.23452999,
+  "cours_ref": 607.2,
+  "objectif": 1140.7,
+  "recommandation": "buy",
+  "nb_analystes": 20,
+  "dette_fp": 0.02009,
+  "per": 29.896605,
+  "per_prev": 17.537449,
+  "rendement_div": 0.005313931,
+  "beta": 1.565,
+  "devise_comptes": "EUR"
+ }
+}

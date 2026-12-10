@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Atos",
+  "url": "https://fr.wikipedia.org/wiki/Atos",
+  "description_courte": "entreprise française d’ingénierie",
+  "langue": "fr",
+  "resume": "Atos Group, ou simplement Atos, est une entreprise de services du numérique (ESN) française, créée en 1997. Elle fait partie des dix plus grandes ESN au niveau mondial, qui produit un chiffre d'affaires annuel de plus de 7 milliards d'euros en 2025 et compte 54 000 employés répartis dans 54 pays. Le groupe, acteur européen du cloud et de la cybersécurité (via sa filiale Eviden), a été au CAC 40 durant quatre ans de mars 2017 à septembre 2021.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Atos Group regroupe les marques Atos et Eviden. Les activités d’Atos reposent sur six lignes d’activités de services : Applications digitales : conception, développement, modernisation et gestion d’applications pour les entreprises. Cloud et infrastructure : services liés aux infrastructures informatiques et aux environnements cloud, notamment hybrides et multi-cloud. Cybersécurité : activités de conseil, d’audit, de conformité, de détection et de réponse aux incidents, ainsi que de gestion des identités et de sécurité des systèmes industriels. Data et IA : services liés à la gestion et à la valorisation des données, au développement de solutions d’intelligence artificielle et à l’exploitation de modèles d’IA."
+   },
+   {
+    "titre": "Marques et implantation",
+    "texte": "Le groupe exerce ses activités sous les marques Atos, Bull, Canopy, Unify et Atos Syntel. La société emploie environ 110 000 personnes dans 73 pays, principalement aux États-Unis, en France, en Allemagne, au Royaume-Uni et en Inde. En 2010, elle réalise 17 % de son chiffre d'affaires aux États-Unis, 17% en Allemagne, 13 % au Royaume-Uni & Irlande ainsi qu'en France, et environ 8 % au Benelux et en Scandinavie."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Information Technology Services",
+  "siege": "Bezons, France",
+  "effectif": 54476,
+  "site": "https://www.atosgroup.com",
+  "dirigeant": "Mr. Philippe  Salle (Chairman & CEO)",
+  "resume_en": "Atos Group provides digital transformation solutions and services in France and internationally. It offers cloud and infrastructure services, such as sovereign cloud, multi cloud, private cloud and edge services, modern infrastructure, modern mainframe, and managed edge services, and cloud and modern infrastructure advisory; digital business platforms; digital workplace comprising accessibility services, platforms, intelligent care center, intelligent collaboration, digital workplace advisory, and sustainability. The company also provides integration and value added resell, technology consulting, customized, and maintenance and support services. In addition, it offers advanced computing, cloud solutions, digital security, generative artificial intelligence (AI), security solutions, smart platforms, and transformation acceleration solutions. Further, the company provides decarbonization, cybersecurity products and services, mission-critical systems, advanced computing, and AI and automation services. Additionally, the company provides digital applications such as application services, digital assurance, industry 360 & plm services, intelligent automation, internet of things, and low code solutions; and smart platforms. It serves public sector and defense, manufacturing, financial services and insurance, telecom, media and technology, energy and utilities, retail, transportation and logistics, and healthcare and life science industries.",
+  "capitalisation": 441613856,
+  "chiffre_affaires": 7391000064,
+  "ebitda": 468000000,
+  "resultat_net": -1211000064,
+  "marge_nette": -0.16385001,
+  "marge_operationnelle": 0.03382,
+  "croissance_ca": -0.152,
+  "cours_ref": 22.36,
+  "objectif": 31.46,
+  "recommandation": "hold",
+  "nb_analystes": 5,
+  "per_prev": 4.362927,
+  "rendement_div": 0.0,
+  "beta": 1.595,
+  "devise_comptes": "EUR"
+ }
+}

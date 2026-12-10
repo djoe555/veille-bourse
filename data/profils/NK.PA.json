@@ -1,0 +1,50 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Imerys",
+  "url": "https://fr.wikipedia.org/wiki/Imerys",
+  "description_courte": "entreprise française spécialisée dans l'extraction et la transformation de minéraux",
+  "langue": "fr",
+  "resume": "Imerys S.A. est une société française multinationale spécialisée dans la production et la transformation des minéraux industriels. Le siège se situe à Paris et la société fait partie de l’index CAC Mid 60 et est cotée sur Euronext à Paris (compartiment A). Son origine remonte à 1880. Imerys est présente dans 39 pays avec près de 126 implantations industrielles et emploie 13 700 employés. Elle opère dans l'extraction et la transformation de minéraux. Elle domine le marché mondial des spécialités minérales pour l'industrie, pour des clients dans les secteurs des biens de consommation, de l’industrie et de la construction. Le Groupe Bruxelles Lambert est le premier actionnaire d’Imerys. Le groupe est régulièrement mis en cause ou condamné à cause de la pollution et des maladies que ses activités génèrent.",
+  "activites": [
+   {
+    "titre": "Acquisitions et filiales",
+    "texte": "La stratégie de croissance d’Imerys s’articule autour de multiples acquisitions, en intégrant des acteurs industriels locaux au sein de sa structure de groupe centrée sur les minéraux industriels. En 1980, Imétal intègre la Société Mokta El Hadid, devenue la Compagnie française de Mokta (CFM). En 1985, la société fait son premier investissement important dans les minéraux et les céramiques lorsqu’elle acquiert Damrec en France et commence à pivoter de la métallurgie non-ferreuse vers les minéraux industriels."
+   },
+   {
+    "titre": "Implantation",
+    "texte": "Le siège d’Imerys est localisé à Paris. Imerys est présent dans plus de 40 pays et compte 230 sites industriels. Le groupe a des opérations dans les Amériques, l’Europe et Moyen-Orient Afrique (EMEA) et l’Asie-Pacifique (APAC). Le siège pour les opérations en Amérique du Nord se situe à Roswell, Géorgie. D’autres bureaux importants sont localisés à Kephissia, Athènes, Grèce, Shanghai, Chine et Nagpur, Inde. En France, les sites d'opération sont situés à: Salin-de-Giraud (commune d'Arles, Bouches-du-Rhône) : usine Solvay rachetée en 2015 (usine de soude fondée en 1895). Carbonate de calcium précipité ; Le Teil (Ardèche) ; Dunkerque (Nord) ; Vaulx-Milieu (Isère) ; Talc : Carrière de Trimouns (Ariège) ; Diatomites : Gisement de Foufouilloux (Cantal); Andalousite : mine à ciel ouvert de Guerphalès à Glomel (Cotes d'Armor)."
+   },
+   {
+    "titre": "Activité de travail d'influence auprès des institutions de l'Union européenne",
+    "texte": "Imerys est inscrit depuis 2016 au registre de transparence des représentants d'intérêt auprès de la Commission européenne. L'entreprise déclare en 2015 pour cette activité des dépenses d'un montant compris entre 100 000 et 200 000 euros."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Specialty Chemicals",
+  "siege": "Paris, France",
+  "effectif": 12300,
+  "site": "https://www.imerys.com",
+  "dirigeant": "Mr. Alessandro  Dazza (Chief Executive Officer)",
+  "resume_en": "Imerys S.A. engages in the supply of specialty minerals for various industries across Europe, the Middle East, Africa, Asia Pacific, and America. The company offers performance minerals, such as additives for plastics, paints and coatings, filtration and life sciences, ceramics, and building products; specialty minerals used as processing aids for extreme work conditions, including refractory, foundry, abrasives, and building chemistry; and graphite and carbon minerals for energy transition and mobile energy markets. It also provides minerals, such as andalusite, ball clay, bentonite, calcium carbonate, carbon black, chamotte, diatomite, feldspar, fused alumina, graphite, halloysite, kaolin, lithium, mica, moler, mullite, perlite, quartz, talc, zeolite, zirconia, and wollastonite. The company serves various markets, such as abrasives, advanced ceramics, animal care, batteries and fuel cells, building materials, ceramics, component manufacturing, cosmetics and personal care, crop production, food and beverage, health, pharmaceuticals and biotechnology, home care, infrastructure and utilities, investment casting, pulp and packaging, and rubber markets. The company was incorporated in 1880 and is headquartered in Paris, France. Imerys S.A. is a subsidiary of Belgian Securities BV.",
+  "capitalisation": 2132373376,
+  "chiffre_affaires": 3424699904,
+  "ebitda": 466524992,
+  "resultat_net": -426800000,
+  "marge_nette": -0.12462,
+  "marge_operationnelle": 0.06687,
+  "croissance_ca": 0.069,
+  "cours_ref": 25.14,
+  "objectif": 26.33333,
+  "recommandation": "buy",
+  "nb_analystes": 6,
+  "dette_fp": 0.8759399999999999,
+  "per": 17.219177,
+  "per_prev": 12.798451,
+  "rendement_div": 0.0,
+  "beta": 0.731,
+  "devise_comptes": "EUR"
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Bic (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Bic_(entreprise)",
+  "description_courte": "entreprise française",
+  "langue": "fr",
+  "resume": "BIC est un groupe français fondé le 25 octobre 1945 par Marcel Bich. Connu pour ses stylos, il commercialise également d'autres articles de papeterie, des rasoirs, des briquets, ainsi que du matériel sportif. Contrôlé par son premier actionnaire, la famille Bich (45,4 %), son siège se situe à Clichy.",
+  "activites": [
+   {
+    "titre": "1945-1960 : genèse de la marque",
+    "texte": "Le 25 octobre 1945, la société PPA (Porte-plume, Porte-mines et Accessoires) débute en France ; Marcel Bich, ancien directeur d’une fabrique d’encre, en est le président directeur général et Édouard Buffard le directeur de la production. L’entreprise s’installe dans une usine à Clichy et fabrique des pièces détachées de stylos plumes et porte-mines. L’entreprise rachète en 1949 le brevet du stylo à bille inventé par le Hongrois (puis Argentin pour fuir les lois nazies de son pays de naissance) László Biró, en 1938, et lance en 1950, le stylo à bille Bic Cristal, développé notamment par Marcel Bich, d'où son nom, stylo qui a été vendu à plus de cent milliards d’exemplaires depuis. En 2021 encore, il s'agit du stylo le plus vendu dans le monde."
+   },
+   {
+    "titre": "Organisation et production",
+    "texte": "BIC fabrique et commercialise principalement des articles de papeterie, des briquets, des rasoirs et du matériel de sport avec sa filiale BIC Sport (kayak, surf, planche à voile). L’entreprise est également diversifiée dans les objets promotionnels marqués avec sa filiale APP. BIC a vendu cent milliards de stylos entre 1950 et 2005. Une approximation répandue par la marque fut de dire que ces ventes représentent une quantité d'encre suffisante pour tracer une ligne jusqu’à Pluton, et en revenir, plus de vingt fois."
+   },
+   {
+    "titre": "Marques du groupe",
+    "texte": "BIC, Tipp-Ex, Conté, Criterium, Sergent-Major, Sheaffer, Stypen, Velleda (feutres effaçables)."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Household & Personal Products",
+  "siege": "Clichy, France",
+  "effectif": 11000,
+  "site": "https://corporate.bic.com/en-us",
+  "dirigeant": "Mr. Rob  Versloot (CEO & Director)",
+  "resume_en": "Société BIC SA manufactures and sells stationery, lighter, shaver, and other products worldwide. It offers ballpoint, gel ink, erasable ink, writing felt-tip, learning to write, and fountain pens; mechanical and graphite pencils; proofreaders, glues, erasers, compasses, scissors, pencil sharpeners, notebooks and diaries, and other accessories; and refills. The company also provides coloring markers, colored pencils, kits and boxes, paint markers, highlighters and whiteboards permanent, and dry-erase markers. In addition, it offers rechargeable and non-rechargeable razors for men and women; multi-purpose utility lighters, and mini and maxi lighters; and classic, permanent, and temporary tattoo markers. Further, the company provides batteries and shaving preps; and advertising and promotional products. Additionally, it is involved in the provision of delivery services; production of industrial equipment; manufacture and sale of blades; and manufacture and distribution of consumer products, as well as insurance activities.",
+  "capitalisation": 2563483136,
+  "chiffre_affaires": 2052898944,
+  "ebitda": 357702016,
+  "resultat_net": 117905000,
+  "marge_nette": 0.05743,
+  "marge_operationnelle": 0.13394,
+  "croissance_ca": -0.035,
+  "croissance_bpa": 0.43,
+  "roe": 0.06943,
+  "cours_ref": 63.6,
+  "objectif": 69.96667,
+  "recommandation": "none",
+  "nb_analystes": 6,
+  "dette_fp": 0.19419,
+  "per": 22.00692,
+  "per_prev": 12.5987,
+  "rendement_div": 0.036866363,
+  "beta": -0.082,
+  "devise_comptes": "EUR"
+ }
+}
