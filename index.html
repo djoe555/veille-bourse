@@ -705,9 +705,9 @@ function rendreProfil(t, p) {
   const desc = w && w.description_courte ? w.description_courte.charAt(0).toUpperCase() + w.description_courte.slice(1) : "";
   const qui = w ? `<div class="carte"><h2>🏢 Qui est ${esc(t.nom)} ?</h2>
       ${desc ? `<div class="pill v-n" style="margin-bottom:8px;display:inline-block">${esc(desc)}</div>` : ""}
-      <p class="texte">${esc(w.resume)}</p>
+      <p class="texte"${w.langue === "en" ? ' lang="en"' : ""}>${esc(w.resume)}</p>
       ${(w.activites || []).map(a => `<details class="det"><summary>${esc(a.titre)}</summary><p class="texte">${esc(a.texte)}</p></details>`).join("")}
-      <div class="sub" style="margin-top:8px">Source : <a href="${esc(w.url)}" target="_blank" rel="noopener">Wikipédia — ${esc(w.titre)}</a></div></div>` : "";
+      <div class="sub" style="margin-top:8px">Source : <a href="${esc(w.url)}" target="_blank" rel="noopener">Wikipédia${w.langue === "en" ? " (en anglais, pas d'article en français)" : ""} — ${esc(w.titre)}</a></div></div>` : "";
   const yres = y.resume_en ? `<div class="carte"><h2>${w ? "📄 Description officielle" : `🏢 Qui est ${esc(t.nom)} ?`}</h2>
       <p class="texte" lang="en">${esc(y.resume_en)}</p><div class="sub">Source : Yahoo Finance (texte de l'entreprise, en anglais)</div></div>` : "";
   const identite = `<div class="carte"><h2>🪪 Carte d'identité</h2>

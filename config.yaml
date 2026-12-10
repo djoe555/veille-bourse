@@ -50,9 +50,9 @@ titres:
   - { nom: LafargeHolcim Maroc,          code: LHM , isin: MA0000012320, secteur: Matériaux & mines,             marche: MA, devise: MAD }
   - { nom: Ciments du Maroc,             code: CMA , isin: MA0000010506, secteur: Matériaux & mines,             marche: MA, devise: MAD }
   - { nom: Managem,                      code: MNG , isin: MA0000011058, secteur: Matériaux & mines,             marche: MA, devise: MAD }
-  - { nom: TAQA Morocco,                 code: TQM , isin: MA0000012205, secteur: Électricité & renouvelables,   marche: MA, devise: MAD }
+  - { nom: TAQA Morocco,                 code: TQM , isin: MA0000012205, secteur: Électricité & renouvelables,   marche: MA, devise: MAD, wiki: "-" }
   - { nom: Afriquia Gaz,                 code: GAZ , isin: MA0000010951, secteur: Pétrole & gaz,                 marche: MA, devise: MAD }
-  - { nom: TotalEnergies Marketing Maroc, code: TMA , isin: MA0000012262, secteur: Pétrole & gaz,                marche: MA, devise: MAD, alias: "TotalEnergies Maroc" }
+  - { nom: TotalEnergies Marketing Maroc, code: TMA , isin: MA0000012262, secteur: Pétrole & gaz,                marche: MA, devise: MAD, alias: "TotalEnergies Maroc", wiki: "-" }
   - { nom: Cosumar,                      code: CSR , isin: MA0000012247, secteur: Luxe & consommation,           marche: MA, devise: MAD }
   - { nom: Label'Vie,                    code: LBV , isin: MA0000011801, secteur: Luxe & consommation,           marche: MA, devise: MAD, alias: "LabelVie, Label Vie" }
   - { nom: Marsa Maroc,                  code: MSA , isin: MA0000012312, secteur: "Industrie, défense & transport", marche: MA, devise: MAD }
@@ -68,13 +68,13 @@ titres:
   - { nom: "Crédit du Maroc", code: CDM, secteur: Banques & assurance, marche: MA, devise: MAD }
   - { nom: "BMCI", code: BCI, secteur: Banques & assurance, marche: MA, devise: MAD, alias: "Banque Marocaine pour le Commerce et l'Industrie" }
   - { nom: "CFG Bank", code: CFG, secteur: Banques & assurance, marche: MA, devise: MAD }
-  - { nom: "SanlamAllianz Maroc", code: SAH, secteur: Banques & assurance, marche: MA, devise: MAD, alias: "Sanlam Maroc, SanlamAllianz, Saham Assurance" }
+  - { nom: "SanlamAllianz Maroc", code: SAH, secteur: Banques & assurance, marche: MA, devise: MAD, alias: "Sanlam Maroc, SanlamAllianz, Saham Assurance", wiki: "-" }
   - { nom: "AtlantaSanad", code: ATL, secteur: Banques & assurance, marche: MA, devise: MAD, alias: "Atlanta Sanad" }
   - { nom: "Cash Plus", code: CAP, secteur: Banques & assurance, marche: MA, devise: MAD }
   - { nom: "Eqdom", code: EQD, secteur: Banques & assurance, marche: MA, devise: MAD }
   - { nom: "Salafin", code: SLF, secteur: Banques & assurance, marche: MA, devise: MAD }
   - { nom: "Maghrebail", code: MAB, secteur: Banques & assurance, marche: MA, devise: MAD }
-  - { nom: "Maroc Leasing", code: MLE, secteur: Banques & assurance, marche: MA, devise: MAD }
+  - { nom: "Maroc Leasing", code: MLE, secteur: Banques & assurance, marche: MA, devise: MAD, wiki: "-" }
   - { nom: "AFMA", code: AFM, secteur: Banques & assurance, marche: MA, devise: MAD }
   - { nom: "Agma", code: AGM, secteur: Banques & assurance, marche: MA, devise: MAD }
   # Immobilier & BTP

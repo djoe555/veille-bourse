@@ -26,7 +26,7 @@ import requests
 log = logging.getLogger("veille_bourse.profils")
 
 UA = {"User-Agent": "VeilleBourse/1.0 (outil personnel; https://github.com/djoe555/veille-bourse)"}
-WIKI_API = "https://fr.wikipedia.org/w/api.php"
+WIKI_API = "https://{lang}.wikipedia.org/w/api.php"
 TV_SCAN_MA = "https://scanner.tradingview.com/morocco/scan"
 TV_CHAMPS = ["market_cap_basic", "total_revenue", "net_income", "number_of_employees", "price_earnings_ttm",
              "dividend_yield_recent", "return_on_equity", "debt_to_equity", "price_book_fq", "gross_margin",
@@ -42,17 +42,23 @@ SECTIONS_ACTIVITE = re.compile(r"activit|métier|produit|marque|filiale|organisa
                                re.I)
 
 
+VIDES = {"sa", "se", "nv", "ag", "plc", "inc", "corp", "corporation", "group", "groupe", "holding", "co", "ltd",
+         "the", "maroc", "morocco", "marocaine", "du", "de", "des", "la", "le", "les", "d", "l", "et", "au", "en",
+         "societe", "compagnie", "company", "entreprise", "sca", "s", "a"}
+
+
 def _norm(s: str) -> str:
     s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
-    s = re.sub(r"\b(sa|s\.a\.|se|nv|ag|plc|inc|corp|corporation|group|groupe|holding|co|ltd|the)\b", " ", s)
-    return re.sub(r"[^a-z0-9]+", " ", s).strip()
+    s = re.sub(r"\([^)]*\)", " ", s)  # « Colorado (entreprise) » -> « colorado »
+    return " ".join(m for m in re.sub(r"[^a-z0-9]+", " ", s).split() if m not in VIDES)
 
 
 def _proche(nom: str, titre_page: str) -> bool:
+    """Les mots distinctifs du nom doivent se retrouver dans le titre de la page (les mots vides sont ignorés)."""
     a, b = set(_norm(nom).split()), set(_norm(titre_page).split())
     if not a or not b:
         return False
-    return len(a & b) / len(a) >= 0.5 or _norm(titre_page) in _norm(nom) or _norm(nom) in _norm(titre_page)
+    return len(a & b) / len(a) >= 0.6 and len(a & b) / len(b) >= 0.4
 
 
 def _couper(texte: str, n: int) -> str:
@@ -67,21 +73,36 @@ def _couper(texte: str, n: int) -> str:
 # --------------------------------------------------------------------------------------
 # Wikipédia
 # --------------------------------------------------------------------------------------
-def _wiki(params: dict[str, Any]) -> dict[str, Any]:
-    r = requests.get(WIKI_API, params={**params, "format": "json", "formatversion": 2}, headers=UA, timeout=25)
+def _wiki(params: dict[str, Any], lang: str = "fr") -> dict[str, Any]:
+    r = requests.get(WIKI_API.format(lang=lang), params={**params, "format": "json", "formatversion": 2}, headers=UA, timeout=25)
     r.raise_for_status()
     return r.json()
 
 
+MOTS_EN = ("company", "bank", "group", "corporation", "manufacturer", "producer", "operator", "insurer", "holding",
+           "conglomerate", "firm", "provider", "retailer", "developer", "airline", "laboratory", "brewer", "insurance")
+
+
 def wikipedia(t: Any) -> dict[str, Any] | None:
-    """Trouve l'article de l'entreprise et renvoie résumé + activités (texte brut)."""
+    """Article Wikipédia de l'entreprise (français d'abord, anglais en secours) : résumé + activités."""
+    if (getattr(t, "wiki", "") or "") == "-":
+        return None
+    w = _wikipedia(t, "fr")
+    if w is None and not getattr(t, "wiki", ""):
+        w = _wikipedia(t, "en")
+    return w
+
+
+def _wikipedia(t: Any, lang: str) -> dict[str, Any] | None:
     nom = re.sub(r"\s*\(.*?\)", "", t.nom).strip()
+    mots = MOTS_ENTREPRISE if lang == "fr" else MOTS_EN
     candidats: list[str] = []
     if getattr(t, "wiki", ""):
         candidats.append(t.wiki)
     else:
-        for q in (f"{nom} {'Maroc' if t.marche == 'MA' else 'entreprise'}", f'"{nom}"'):
-            res = _wiki({"action": "query", "list": "search", "srsearch": q, "srlimit": 6, "srnamespace": 0})
+        pays = {"fr": "Maroc", "en": "Morocco"}[lang] if t.marche == "MA" else {"fr": "entreprise", "en": "company"}[lang]
+        for q in (f"{nom} {pays}", f'"{nom}"'):
+            res = _wiki({"action": "query", "list": "search", "srsearch": q, "srlimit": 6, "srnamespace": 0}, lang)
             for p in res.get("query", {}).get("search", []):
                 if p["title"] not in candidats and _proche(nom, p["title"]):
                     candidats.append(p["title"])
@@ -91,7 +112,7 @@ def wikipedia(t: Any) -> dict[str, Any] | None:
         candidats.sort(key=rang)
     for titre in candidats[:4]:
         d = _wiki({"action": "query", "prop": "extracts|description|info", "titles": titre, "redirects": 1,
-                   "explaintext": 1, "exsectionformat": "wiki", "inprop": "url"})
+                   "explaintext": 1, "exsectionformat": "wiki", "inprop": "url"}, lang)
         pages = d.get("query", {}).get("pages", [])
         if not pages or pages[0].get("missing"):
             continue
@@ -99,19 +120,19 @@ def wikipedia(t: Any) -> dict[str, Any] | None:
         texte = p.get("extract") or ""
         desc = (p.get("description") or "").lower()
         intro = texte.split("\n==", 1)[0]
-        if "homonymie" in desc or "peut désigner" in intro[:300]:
+        if "homonymie" in desc or "disambiguation" in desc or "peut désigner" in intro[:300] or "may refer to" in intro[:300]:
             continue
         premiere_phrase = intro.split(". ")[0].lower()
-        if not any(m in desc or m in premiere_phrase for m in MOTS_ENTREPRISE):
+        if not getattr(t, "wiki", "") and not any(m in desc or m in premiere_phrase for m in mots):
             continue
         # sections « Activités », « Métiers »… (niveau 2 ou 3)
         activites = []
         for m in re.finditer(r"\n(={2,3})\s*([^=\n]+?)\s*\1\n(.*?)(?=\n={2,3}[^=]|\Z)", texte, re.S):
-            if SECTIONS_ACTIVITE.search(m.group(2)) and len(m.group(3).strip()) > 80:
+            if (SECTIONS_ACTIVITE.search(m.group(2)) or (lang == "en" and re.search(r"operation|business|product|subsidiar|segment", m.group(2), re.I))) and len(m.group(3).strip()) > 80:
                 activites.append({"titre": m.group(2).strip(), "texte": _couper(m.group(3), 900)})
             if len(activites) >= 3:
                 break
-        return {"titre": p.get("title"), "url": p.get("fullurl"), "description_courte": p.get("description"),
+        return {"titre": p.get("title"), "url": p.get("fullurl"), "description_courte": p.get("description"), "langue": lang,
                 "resume": _couper(intro, 1400), "activites": activites}
     return None
 
