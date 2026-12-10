@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "TSMC",
+  "url": "https://en.wikipedia.org/wiki/TSMC",
+  "description_courte": "Taiwanese semiconductor foundry company",
+  "langue": "en",
+  "resume": "Taiwan Semiconductor Manufacturing Company Limited (Chinese: 台灣積體電路製造股份有限公司; Taiwan Semiconductor or TSMC, stylised in all lowercase) is a Taiwanese multinational semiconductor contract manufacturing and design company. Headquartered in Hsinchu Science Park, it was the world's largest non-US company by market capitalisation as of June 30, 2026. It holds a commanding majority in the semiconductor foundry market, accounting for approximately 70% of the global market share. As the leading dedicated contract chipmaker, it serves as the main supplier for Nvidia, Apple, Broadcom, and Qualcomm. The company has grown rapidly due to the artificial intelligence (AI) boom and its importance in the creation of advanced chips needed for AI. Its role as a supply chain bottleneck raises concerns that a disruption could cause another worldwide chip shortage. Although the government of Taiwan is the largest individual shareholder, the majority of TSMC is owned by foreign investors. In 2026, the company was ranked 31st in the Forbes Global 2000. Taiwan's exports of integrated circuits amounted to $184 billion in 2022, nearly 25 percent of Taiwan's GDP. TSMC constitutes about 30 percent of the Taiwan Stock Exchange's main index. TSMC was established in 1987 as a joint venture between Taiwan’s government, the Industrial Technology Research Institute (ITRI), and private investors.",
+  "activites": [
+   {
+    "titre": "Business trends",
+    "texte": "The key trends for TSMC are (as of the financial year ending 31 December): TSMC and the rest of the foundry industry are exposed to the cyclical industrial dynamics of the semiconductor industry. TSMC must ensure its production capacity to meet strong customer demand during upturns; however, during downturns, it must contend with excess capacity because of weak demand and the high fixed costs associated with its manufacturing facilities. As a result, the company's financial results tend to fluctuate with a cycle time of a few years. This is more apparent in earnings than revenues because of the general trend of revenue and capacity growth. TSMC's business has generally also been seasonal, with a peak in Q3 and a low in Q1."
+   },
+   {
+    "titre": "Production capabilities",
+    "texte": "On 300 mm wafers, TSMC has silicon lithography on node sizes: 0.13 μm (130 nm, options: general-purpose (G), low-power (LP), high-performance low-voltage (LV)) 90 nm (based upon 80GC from Q4/2006) 65 nm (options: general-purpose (GP), low-power (LP), ultra-low power (ULP, LPG)) 55 nm (options: general-purpose (GP), low-power (LP)) 40 nm (options: general-purpose (GP), low-power (LP), ultra-low power (ULP)) 28 nm (options: high-performance (HP), high-performance mobile (HPM), high-performance computing (HPC), high-performance low-power (HPL), low-power (LP), high-performance computing Plus (HPC+), ultra-low power (ULP) with HKMG) 22 nm (options: ultra-low power (ULP), ultra-low leakage (ULL)) 20 nm 16 nm (options: FinFET (FF), FinFET Plus (FF+), FinFET Compact (FFC)) 12 nm (options: FinFET Compact (FFC), FinFET Nvidia (FFN)), enhanced version of 16 nm process 10 nm (options: FinFET (FF))…"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Semiconductors",
+  "siege": "Hsinchu City, Taiwan",
+  "effectif": 76907,
+  "site": "https://www.tsmc.com",
+  "dirigeant": "Dr. C. C.  Wei Ph.D. (Chairman & CEO)",
+  "resume_en": "Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiaries, manufactures, packages, tests, and sells integrated circuits and other semiconductor devices in Taiwan, China, Europe, the Middle East, Africa, Japan, the United States, and internationally. It provides various wafer fabrication processes, such as processes to manufacture complementary metal- oxide-semiconductor (CMOS) logic, mixed-signal, radio frequency, embedded memory, bipolar CMOS mixed-signal, and others. The company also involved in providing customer and engineering support services; manufacturing of masks; investment in technology start-up companies; research, designing, developing, manufacturing, packaging, testing, and sale of color filters; and investment activities. Its products are used in high performance computing, smartphones, Internet of things, automotive, and digital consumer electronics. Taiwan Semiconductor Manufacturing Company Limited was incorporated in 1987 and is headquartered in Hsinchu City, Taiwan.",
+  "capitalisation": 1696443400192,
+  "chiffre_affaires": 4944817553408,
+  "ebitda": 3600238510080,
+  "resultat_net": 2527571476480,
+  "marge_nette": 0.51116,
+  "marge_operationnelle": 0.57961,
+  "croissance_ca": 0.509,
+  "roe": 0.4186,
+  "dette_fp": 0.15188000000000001,
+  "per": 20.967306,
+  "per_prev": 13.969077,
+  "rendement_div": 0.08226342,
+  "beta": 1.236,
+  "devise_comptes": "TWD"
+ }
+}

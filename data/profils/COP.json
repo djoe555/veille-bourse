@@ -1,0 +1,34 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "ConocoPhillips",
+  "url": "https://fr.wikipedia.org/wiki/ConocoPhillips",
+  "description_courte": "entreprise pétrogazière américaine",
+  "langue": "fr",
+  "resume": "ConocoPhillips est une multinationale américaine spécialisée dans l'extraction, le transport et la transformation du pétrole. Son siège est à Houston (Texas). C'est une des six « supermajors », les plus grosses entreprises du secteur à l'échelle mondiale, et fait partie des vingt entreprises les plus émettrices de CO2 depuis 1965.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas E&P",
+  "siege": "Houston, United States",
+  "effectif": 9600,
+  "site": "https://www.conocophillips.com",
+  "dirigeant": "Mr. Andrew M. O'Brien (President, CEO & Director)",
+  "resume_en": "ConocoPhillips explores for, produces, transports, and markets crude oil, bitumen, natural gas, liquefied natural gas (LNG), and natural gas liquids. It operates in five segments: Alaska; Lower 48; Canada; Europe, Middle East and North Africa; and Asia Pacific. The company's portfolio includes unconventional plays in North America; conventional assets in North America, Europe, Asia, and Australia; global LNG developments; oil sands assets in Canada; and an inventory of global exploration prospects. It serves in the United States, Canada, China, Equatorial Guinea, Libya, Malaysia, Norway, Singapore, the United Kingdom, and internationally. ConocoPhillips was founded in 1917 and is headquartered in Houston, Texas.",
+  "capitalisation": 161376927744,
+  "chiffre_affaires": 68965998592,
+  "ebitda": 29834000384,
+  "resultat_net": 11521000448,
+  "marge_nette": 0.16758,
+  "marge_operationnelle": 0.25877002,
+  "croissance_ca": 0.293,
+  "roe": 0.17656,
+  "dette_fp": 0.3525,
+  "per": 14.307129,
+  "per_prev": 11.994904,
+  "rendement_div": 0.024684103,
+  "beta": 0.2,
+  "devise_comptes": "USD"
+ }
+}

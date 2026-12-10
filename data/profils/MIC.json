@@ -1,0 +1,26 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Microdata Corporation",
+  "url": "https://en.wikipedia.org/wiki/Microdata_Corporation",
+  "description_courte": "Minicomputer company in America",
+  "langue": "en",
+  "resume": "Microdata Corporation was an American minicomputer company which created the Reality product line featuring the Pick operating system. In its history, Microdata was taken over by its international distributor CMC Leasings (December 1969), which in turn was taken over in 1983 by McDonnell Douglas Corporation (March 1983), that division was spun off as McDonnell Douglas Information Systems (1993) which became part of Northgate Information Solutions (April 2000). which was acquired by NEC in 2018 and rebranded to NEC Software Solutions UK in 2021. The company was initially formed as a hardware company. Independently, TRW, in fulfillment of a mid-1960s US government contract to build software to track inventory, developed a database system named Generalized Information Retrieval Language System (GIRLS). As a public domain item, a developer named Richard Pick was free to use it as the basis of a subsequent work, which eventually became the Pick operating system. The initial version was designed to work on hardware produced by Microdata, which introduced the combination under the name Reality in 1974. Since the software part of Reality was based on public domain work, Pick considered himself free to develop versions for other systems. A lawsuit followed: the ruling was that both Microdata and Pick could each consider themselves owners of the software.",
+  "activites": []
+ },
+ "tradingview": {
+  "capitalisation": 1265039961,
+  "chiffre_affaires": 979405496.9200001,
+  "resultat_net": 69547790.96,
+  "per": 15.815473540061666,
+  "roe_pct": 44.4602678301472,
+  "dette_fp": 1.8954292948032099,
+  "pbr": 6.850839928441931,
+  "marge_brute_pct": 10.3435343244944,
+  "marge_nette_pct": 6.05492174994105,
+  "bpa": 47.6116,
+  "secteur_en": "Technology Services",
+  "industrie_en": "Information Technology Services",
+  "actions": 1680000
+ }
+}

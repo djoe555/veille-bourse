@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Cameco",
+  "url": "https://fr.wikipedia.org/wiki/Cameco",
+  "description_courte": "producteur canadienne d'uranium",
+  "langue": "fr",
+  "resume": "Cameco (TSX : CCO) est une entreprise canadienne qui fait partie de l'indice S&P/TSX 60. C'est l'un des plus grands producteurs d'uranium au monde, produisant 16 % de l'uranium mondial, et disposant de près de 200 000 tonnes de réserves.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Cameco dispose de mines d'uranium au Canada, aux États-Unis et au Kazakhstan. Cameco produit et commercialise également les réacteurs nécessaires à la transformation de l'uranium en électricité."
+   },
+   {
+    "titre": "Autres activités",
+    "texte": "En 2006, Cameco détenait également 52 % de Centerra Gold, une entreprise d'exploitation de mines d'or."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Uranium",
+  "siege": "Saskatoon, Canada",
+  "site": "https://www.cameco.com",
+  "dirigeant": "Mr. Timothy S. Gitzel (CEO & Director)",
+  "resume_en": "Cameco Corporation provides uranium for the generation of electricity in the Americas, Europe, and Asia. It operates in three segments: Uranium, Fuel Services, and Westinghouse. The Uranium segment engages in the exploration for, mining, milling, purchase, and sale of uranium concentrate. Its Fuel Services segment is involved in the refining, conversion, and fabrication of uranium concentrate, as well as purchase and sale of conversion services. The Westinghouse segment operates as a nuclear reactor technology original equipment manufacturer and a provider of products and services to commercial utilities and government agencies. It also provides outage and maintenance, engineering support, instrumentation and controls equipment, and plant modification services, as well as components and parts to nuclear reactors. The company sells its uranium and fuel products and services to nuclear utilities. Cameco Corporation was incorporated in 1987 and is headquartered in Saskatoon, Canada.",
+  "capitalisation": 27871932416,
+  "chiffre_affaires": 3479130880,
+  "ebitda": 778331008,
+  "resultat_net": 397752000,
+  "marge_nette": 0.11432999,
+  "marge_operationnelle": 0.12888,
+  "croissance_ca": 0.007,
+  "roe": 0.056760002,
+  "dette_fp": 0.13949,
+  "per": 96.96211,
+  "per_prev": 38.237404,
+  "rendement_div": 0.0036413288,
+  "beta": 1.171,
+  "devise_comptes": "CAD"
+ }
+}

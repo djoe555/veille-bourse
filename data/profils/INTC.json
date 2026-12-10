@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Intel",
+  "url": "https://fr.wikipedia.org/wiki/Intel",
+  "description_courte": "entreprise d’électronique américaine",
+  "langue": "fr",
+  "resume": "Intel Corporation est une entreprise américaine fondée en 1968 par Gordon Moore, Robert Noyce et Andrew Grove. Elle est le second fabricant mondial de semi-conducteurs après Samsung si on se fonde sur le chiffre d'affaires. Elle fabrique des microprocesseurs — c'est d'ailleurs elle qui a créé le premier microprocesseur x86 —, des cartes mères, des mémoires flash et des processeurs graphiques notamment. Intel est cotée au Nasdaq sous le sigle INTC. Sa capitalisation boursière s'élève à 226,96 milliards de dollars (en date de février 2019) (104 milliards en février 2025) avec pour principal concurrent Advanced Micro Devices (AMD). À compter de mars 2025, l'entreprise est dirigée par Lip-Bu Tan, jusqu'alors PDG de l'entreprise américaine Cadence Design Systems.",
+  "activites": [
+   {
+    "titre": "Historique des microprocesseurs x86 produits",
+    "texte": "La marque Pentium est utilisée depuis 1993 (chose ironique, les Pentium étaient le haut de gamme de Intel dans les années 90 alors qu'aujourd'hui c'est devenu l'entrée de gamme). La marque Celeron est utilisée depuis 1998 pour les microprocesseurs d'entrée de gamme. La marque Xeon est utilisée depuis 1998 pour les microprocesseurs destinés aux serveurs et stations de travail. Le 3 janvier 2006, Intel met un terme à la marque Pentium, apparue en 1993, pour laisser place au Core. Lequel sera décliné en Solo pour les processeurs simple cœur et Duo pour les puces double cœurs. La marque Pentium a été reprise avec les Pentium E (Conroe), sortis le 3 juin 2007. En mars 2006, Intel annonce la sortie début 2007 d'un processeur quadri-cœurs : le Glovertown. Le 27 juillet 2006, Intel lance ses nouveaux processeurs basés sur la nouvelle Intel Core Architecture : les Core 2 Duo."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Semiconductors",
+  "siege": "Santa Clara, United States",
+  "effectif": 81100,
+  "site": "https://www.intel.com",
+  "dirigeant": "Mr. Lip-Bu  Tan (CEO & Director)",
+  "resume_en": "Intel Corporation designs, develops, manufactures, markets, sells, and services computing and related end products and services in the United States, Ireland, Israel, and internationally. It operates through three segments: CCG, DCAI, and Intel Foundry. The company offers client computing group products, including client and commercial CPUs, discrete client GPUs, edge computing, and connectivity products; data center and AI products, such as server CPUs, discrete GPUs, and networking products; and semiconductors comprising wafer fabrication, substrates, and other related products and services. It also provides driving assistance and self-driving solutions; and develops and manufactures multi-beam mask writing tools. The company sells its products through sales organizations, distributors, resellers, retailers, and OEM partners. It serves original equipment manufacturers, original design manufacturers, cloud service providers, and other manufacturers and service providers. Intel Corporation has a strategic collaboration with Infosys Limited to develop a multi-layer AI fabric that unifies infrastructure, models, data, applications, and workflows into a composable and agent-ready ecosystem; has a a collaboration with Altera to develop real-time sensor bridge reference solution for Edge and Physical AI industries including healthcare, aerospace and defense, and robotics application. The company was incorporated in 1968 and is headquartered in Santa Clara, California.",
+  "capitalisation": 289906655232,
+  "chiffre_affaires": 59891998720,
+  "ebitda": 19135000576,
+  "resultat_net": -12032000000,
+  "marge_nette": -0.20089,
+  "marge_operationnelle": 0.10317001,
+  "croissance_ca": 0.209,
+  "roe": -0.0962,
+  "dette_fp": 0.38108,
+  "per_prev": 30.501204,
+  "rendement_div": 0.0,
+  "beta": 2.437,
+  "devise_comptes": "USD"
+ }
+}

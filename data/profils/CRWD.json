@@ -1,0 +1,34 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "CrowdStrike",
+  "url": "https://fr.wikipedia.org/wiki/CrowdStrike",
+  "description_courte": "entreprise américaine de cybersécurité",
+  "langue": "fr",
+  "resume": "CrowdStrike est une entreprise américaine de cybersécurité fondée en 2011 et basée à Austin, au Texas. L’entreprise fournit des outils de réponses numériques aux attaques informatiques, sécurise le cloud et les données de ses clients. L’entreprise est intervenue dans le cadre des enquêtes sur les attaques concernant le studio Sony Pictures Entertainment en 2014, le Comité national démocrate de 2015 et les fuites de courriels de ce dernier congrès. Elle est impliquée dans la panne informatique mondiale de juillet 2024.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Infrastructure",
+  "siege": "Austin, United States",
+  "effectif": 12092,
+  "site": "https://www.crowdstrike.com",
+  "dirigeant": "Mr. George R. Kurtz (Co-Founder, President, CEO & Director)",
+  "resume_en": "CrowdStrike Holdings, Inc. provides cybersecurity solutions in the United States and internationally. Its unified platform provides cloud-delivered protection of endpoints, cloud workloads, identity, and data through a software as a service (SaaS) subscription-based model. The company offers corporate endpoint and cloud workload security, managed security, security and vulnerability management, IT operations management, identity protection, threat intelligence, data protection, SaaS security posture management, and AI powered workflow automation, and securing generative AI workload services, as well as security orchestration, automation, and response; and security information and event management, and log management services. It primarily sells subscriptions to its Falcon platform and cloud modules. The company has a strategic alliance with Cognizant Technology Solutions Corporation to help enterprises secure artificial intelligence across its lifecycle, from the AI agents and models to the foundational infrastructure that supports the entire AI ecosystem and with Snowflake to bring AI-native security and enterprise data at scale. Additionally, it has a partnership with Fortanix Inc. to combine its Falcon platform with Fortanix Confidential AI to provide an integrated solution for end-to-end AI security. The company was incorporated in 2011 and is headquartered in Austin, Texas.",
+  "capitalisation": 244885209088,
+  "chiffre_affaires": 5745319936,
+  "ebitda": 191855008,
+  "resultat_net": 96627000,
+  "marge_nette": 0.01682,
+  "marge_operationnelle": -0.012560001,
+  "croissance_ca": 0.283,
+  "roe": 0.02327,
+  "dette_fp": 0.13834,
+  "per": 1980.1251,
+  "per_prev": 143.20282,
+  "rendement_div": 0.0,
+  "beta": 1.168,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Chevron (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Chevron_(entreprise)",
+  "description_courte": "compagnie pétrolière américaine",
+  "langue": "fr",
+  "resume": "Chevron Corporation est la deuxième compagnie pétrolière des États-Unis derrière ExxonMobil, et une des plus grandes au niveau mondial avec BP, Shell, TotalEnergies, Sinopec et PetroChina. Basée en Californie, elle est présente dans plus de 180 pays et œuvre dans chaque aspect de l'industrie du pétrole et du gaz : exploration et production ; raffinage, vente et transport ; fabrication et ventes de produits chimiques ainsi que la production d'électricité. Cotée au New York Stock Exchange, elle fait partie de l'indice Dow Jones depuis le 19 février 2008. En 2010, elle affichait un chiffre d'affaires de 196,337 milliards de dollars US, la classant au 10e rang des plus grandes entreprises mondiales classées en fonction de leur chiffre d'affaires. Une étude publiée en 2019 par des chercheurs de l'institut américain Climate Accountability Institute — qui fait autorité mondialement quant au rôle des grands producteurs d'hydrocarbures dans le réchauffement climatique, selon The Guardian — indique que Chevron est la deuxième entreprise mondiale la plus émettrice de gaz à effet de serre depuis 1965, avec 43,35 milliards de tonnes d'équivalent CO2.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Chevron Corporation emploie approximativement 62 000 personnes dans le monde et avait approximativement 12 milliards de barils de réserves prouvées au 31 décembre 2003. La production quotidienne en 2003 était de 2,5 millions de barils par jour. La compagnie a un réseau mondial de vente dans 84 pays avec approximativement 24 000 stations services, y compris celles des filiales. Chevron possède aussi des intérêts dans treize producteurs d’électricité aux États-Unis, en Asie, et en Europe."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas Integrated",
+  "siege": "Houston, United States",
+  "effectif": 43039,
+  "site": "https://www.chevron.com",
+  "dirigeant": "Mr. Michael K. Wirth (Chairman & CEO)",
+  "resume_en": "Chevron Corporation, through its subsidiaries, engages in the integrated energy and chemicals operations. It operates through Upstream and Downstream segments. The Upstream segment engages in the exploration for, development, production, and transportation of crude oil and natural gas; processing, liquefaction, transportation, and regasification of liquefied natural gas; transportation of crude oil through pipelines; transportation, storage, and marketing of natural gas; carbon capture and storage; and operation of a gas-to-liquids plant. The Downstream segment refines crude oil into petroleum products; markets crude oil, refined products, and lubricants; manufactures and markets renewable fuels; transports crude oil and refined products through pipeline, marine vessel, motor equipment, and rail car; and manufactures and markets commodity petrochemicals, plastics for industrial uses, and fuel and lubricant additives. The company operates in North America, South America, Europe, Africa, Asia, and Australia. The company was formerly known as ChevronTexaco Corporation and changed its name to Chevron Corporation in May 2005. Chevron Corporation was founded in 1879 and is headquartered in Houston, Texas.",
+  "capitalisation": 413021863936,
+  "chiffre_affaires": 227179003904,
+  "ebitda": 58090999808,
+  "resultat_net": 26976000000,
+  "marge_nette": 0.11873999,
+  "marge_operationnelle": 0.15043999,
+  "croissance_ca": 0.348,
+  "roe": 0.13853,
+  "dette_fp": 0.16768999999999998,
+  "per": 15.541116,
+  "per_prev": 12.830787,
+  "rendement_div": 0.03319678,
+  "beta": 0.486,
+  "devise_comptes": "USD"
+ }
+}

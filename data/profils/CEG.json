@@ -1,0 +1,34 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Constellation Energy",
+  "url": "https://fr.wikipedia.org/wiki/Constellation_Energy",
+  "description_courte": "entreprise américaine de production et de distribution d'énergie",
+  "langue": "fr",
+  "resume": "Constellation Energy est une entreprise américaine de production et de distribution d'énergie basée à Baltimore (Maryland, États-Unis) et listée dans le Fortune 500.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Independent Power Producers",
+  "siege": "Baltimore, United States",
+  "effectif": 15291,
+  "site": "https://www.constellationenergy.com",
+  "dirigeant": "Mr. Joseph  Dominguez (President, CEO & Chairman)",
+  "resume_en": "Constellation Energy Corporation produces and sells energy products and services in the United States. The company operates through five segments: Mid-Atlantic, Midwest, New York, ERCOT, and Other Power Regions. It offers electricity, natural gas, energy-related products, and sustainable solutions. The company has approximately 31,676 megawatts of generating capacity consisting of nuclear, wind, solar, natural gas, and hydroelectric assets. It serves distribution utilities, municipalities, cooperatives, and commercial, industrial, public sector, and residential customers. The company was incorporated in 2021 and is headquartered in Baltimore, Maryland.",
+  "capitalisation": 83352313856,
+  "chiffre_affaires": 34250000384,
+  "ebitda": 9477000192,
+  "resultat_net": 4369999872,
+  "marge_nette": 0.12759,
+  "marge_operationnelle": 0.17944999,
+  "croissance_ca": 0.454,
+  "roe": 0.18344,
+  "dette_fp": 0.70786,
+  "per": 19.05627,
+  "per_prev": 17.689816,
+  "rendement_div": 0.006879333,
+  "beta": 1.154,
+  "devise_comptes": "USD"
+ }
+}

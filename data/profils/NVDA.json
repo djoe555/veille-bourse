@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Nvidia",
+  "url": "https://fr.wikipedia.org/wiki/Nvidia",
+  "description_courte": "fabricant américain de cartes graphiques/accélérateurs d'IA",
+  "langue": "fr",
+  "resume": "Nvidia Corporation est une société multinationale américaine de technologie basée à Santa Clara et immatriculée dans l'État du Delaware. Éditeur de logiciels et entreprise sans usine, Nvidia conçoit des processeurs graphiques (GPU), des interfaces de programmation d'applications (API) pour la science des données et le calcul intensif, ainsi que des systèmes sur une puce (SoC) pour les marchés de l'informatique mobile et de l'automobile. Elle conçoit ses circuits intégrés dans ses centres de recherches, mais sous-traite leur production à d'autres sociétés de semi-conducteurs. À l'origine axée sur les GPU pour le jeu vidéo, Nvidia a élargi leur utilisation sur d'autres marchés, y compris l'intelligence artificielle (IA), les centres de données et les supercalculateurs. Les gammes de produits de la société comprennent les GPU GeForce pour les charges de travail de jeu et de création, et les GPU professionnels pour l'informatique de pointe, la recherche scientifique et les applications industrielles. Ses principaux concurrents sont AMD (anciennement ATI), Intel et Qualcomm. Nvidia est toutefois un acteur dominant dans le secteur du jeu vidéo ainsi que le matériel utilisé pour des projets d'intelligence artificielle. Le boom de l'intelligence artificielle des années 2020 fait connaître à Nvidia une croissance financière exceptionnelle.",
+  "activites": [
+   {
+    "titre": "Produits",
+    "texte": "Nvidia produit principalement des processeurs graphiques, utilisées majoritairement dans les PC, mais de plus en plus, ses processeurs haute performance sont utilisés dans des machines de calcul professionnelles : NV1 - le premier produit de Nvidia ; NV2 - Annulée - Utilise les mêmes technologies que la NV1 ; RIVA 128, RIVA 128ZX - support de DirectX 5 ; RIVA TNT, RIVA TNT 2 - support de DirectX 6 - succès qui propulse Nvidia en tête de marché ; les GeForce, depuis 1999 ce sont les cartes graphiques pour joueurs de Nvidia, représentées en 2025 par les Nvidia GeForce 50 Series ; Quadro, des cartes pour professionnels ; Crownir, des cartes pour serveurs ; Tesla, des cartes sans sortie vidéo, uniquement dédiées au calcul, qui utilisent CUDA ; les Titan, des cartes graphiques dont les performances sont proches des GeForce GTX, mais qui sont destinées au montage vidéo et aux tâches qui demand…"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Semiconductors",
+  "siege": "Santa Clara, United States",
+  "effectif": 42000,
+  "site": "https://www.nvidia.com",
+  "dirigeant": "Mr. Jen-Hsun  Huang (Co-Founder, President, CEO & Director)",
+  "resume_en": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and Graphics segments. The Compute & Networking segment provides data center accelerated computing and networking platforms and artificial intelligence solutions and software, and automotive platforms and autonomous and electric vehicle solutions, including software. The Graphics segment offers GeForce GPUs for gaming and PCs; Quadro/NVIDIA RTX GPUs for enterprise workstation graphics. The company's products are used in gaming, professional visualization, data center, and automotive markets. It sells its products to original equipment manufacturers, original device manufacturers, system integrators and distributors, independent software vendors, cloud service providers, add-in board manufacturers, distributors, automotive manufacturers and tier-1 automotive suppliers, and other ecosystem participants. It has a collaboration with Cisco to develop Ultra-Dense Small Form Factor Pluggable (USFP), a high-density optical module pluggable transceiver. It has a collaboration with ChipAgents to develop Build-A-Chip-Bench, a benchmark for AI agents carrying chip design tasks and The Company has a strategic alliance with MediaTek to build the next generations of AI computing platforms. NVIDIA Corporation was incorporated in 1993 and is headquartered in Santa Clara, California.",
+  "capitalisation": 3064616452096,
+  "chiffre_affaires": 361808003072,
+  "ebitda": 243280003072,
+  "resultat_net": 226256994304,
+  "marge_nette": 0.62535,
+  "marge_operationnelle": 0.66082,
+  "croissance_ca": 1.032,
+  "roe": 1.17364,
+  "dette_fp": 0.14306,
+  "per": 13.331407,
+  "per_prev": 7.621117,
+  "rendement_div": 0.003915073,
+  "beta": 2.318,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Talen Energy",
+  "url": "https://fr.wikipedia.org/wiki/Talen_Energy",
+  "description_courte": "entreprise américaine de production d'énergie",
+  "langue": "fr",
+  "resume": "Talen Energy, est une entreprise américaine présente dans la production d'énergie.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Independent Power Producers",
+  "siege": "Houston, United States",
+  "effectif": 1880,
+  "site": "https://www.talenenergy.com",
+  "dirigeant": "Mr. Mark Allen McFarland (CEO & Director)",
+  "resume_en": "Talen Energy Corporation, an independent power producer and infrastructure company, produces and sells electricity, capacity, and ancillary services into wholesale power markets in the United States. The company's plants generate power using a variety of fuels, such as nuclear, fossil, oil, natural gas, and coal power plants. It owns and operates approximately 13.1 GW of power infrastructure. Talen Energy Corporation was incorporated in 2014 and is headquartered in Houston, Texas.",
+  "capitalisation": 15932515328,
+  "chiffre_affaires": 4480999936,
+  "ebitda": 674000000,
+  "resultat_net": -254000000,
+  "marge_nette": -0.05668,
+  "marge_operationnelle": 0.03325,
+  "croissance_ca": 0.961,
+  "roe": -0.16535999,
+  "dette_fp": 5.96943,
+  "per_prev": 11.380361,
+  "rendement_div": 0.0,
+  "beta": 1.493,
+  "devise_comptes": "USD"
+ }
+}

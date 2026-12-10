@@ -1,0 +1,47 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "AMD",
+  "url": "https://en.wikipedia.org/wiki/AMD",
+  "description_courte": "American multinational semiconductor company",
+  "langue": "en",
+  "resume": "Advanced Micro Devices, Inc. (AMD) is an American multinational semiconductor company headquartered in Santa Clara, California. It develops central processing units (CPUs), graphics processing units (GPUs), field-programmable gate arrays (FPGAs), system-on-chips (SoCs), and high-performance computer components. AMD serves a wide range of business and consumer markets, including personal computers (PCs), gaming, data centers, and embedded systems. AMD's main products include microprocessors, embedded processors, and graphics processors for servers, workstations, PCs, and embedded system applications, as well as chipsets for motherboards. The company has also expanded into new markets, such as data centers, gaming, and high-performance computing. AMD's processors are used in a wide range of computing devices, including PCs, servers, laptops, and gaming consoles. Initially manufacturing its own processors, the company outsourced its manufacturing after GlobalFoundries was spun off in 2009. Through its Xilinx acquisition in 2022, AMD offers field-programmable gate array (FPGA) products. AMD was founded in 1969 by Jerry Sanders and a group of his fellow Fairchild Semiconductor colleagues. The company's early products were primarily memory chips and other computer components.",
+  "activites": [
+   {
+    "titre": "Graphics products and GPUs",
+    "texte": "==== ATI prior to AMD acquisition ==== Lee Ka Lau, Francis Lau, Benny Lau, and Kwok Yuen Ho founded ATI in 1985 as Array Technology Incorporated, renamed later Array Technologies Incorporated and finally ATI Technologies. Working primarily in the OEM field, ATI produced integrated graphics cards for PC manufacturers such as IBM and Commodore. By 1987, ATI had grown into an independent graphics-card retailer, introducing EGA Wonder and VGA Wonder card product lines that year. In the early nineties, they released products able to process graphics without the CPU: in May 1991, the Mach8, in 1992 the Mach32, which offered improved memory bandwidth and GUI acceleration. ATI Technologies went public in 1993, with shares listed on NASDAQ and on the Toronto Stock Exchange."
+   },
+   {
+    "titre": "Semi-custom and game console products",
+    "texte": "In 2012, AMD's then CEO Rory Read began a program to offer semi-custom designs. Rather than AMD simply designing and offering a single product, potential customers could work with AMD to design a custom chip based on AMD's intellectual property. Customers pay a non-recurring engineering fee for design and development, and a purchase price for the resulting semi-custom products. In particular, AMD noted its unique position of offering both x86 and graphics intellectual property. These semi-custom designs would have design wins as the APUs in the PlayStation 4 and Xbox One and the subsequent PlayStation 4 Pro, Xbox One S, Xbox One X, Xbox Series X/S, and PlayStation 5. Financially, these semi-custom products would represent a majority of the company's revenue in 2016."
+   },
+   {
+    "titre": "Current product lines",
+    "texte": "==== CPU and APU products ==== AMD's portfolio of CPUs and APUs as of 2020 Athlon – brand of entry level CPUs (Excavator) and APUs (Ryzen) A-series – Excavator-class consumer desktop and laptop APUs G-series – Excavator- and Jaguar-class low-power embedded APUs Ryzen – brand of consumer CPUs and APUs Ryzen Threadripper – brand of prosumer/professional CPUs R-series – Excavator class high-performance embedded APUs Epyc – brand of server CPUs Opteron – brand of microserver APUs ==== Graphics products ==== AMD's portfolio of dedicated graphics processors as of 2017 Radeon – brand for consumer line of graphics cards; the brand name originated with ATI. Mobility Radeon offers power-optimized versions of Radeon graphics chips for use in laptops. Radeon Pro – Workstation graphics card brand. Successor to the FirePro brand."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Semiconductors",
+  "siege": "Santa Clara, United States",
+  "effectif": 31000,
+  "site": "https://www.amd.com",
+  "dirigeant": "Dr. Lisa T. Su Ph.D. (Chair & CEO)",
+  "resume_en": "Advanced Micro Devices, Inc. operates as a semiconductor company internationally. It operates in three segments: Data Center, Client and Gaming, and Embedded. The company offers artificial intelligence (AI) accelerators, microprocessors, and graphics processing units (GPUs) as standalone devices or as incorporated into accelerated processing units, chipsets, and data center and professional GPUs; and embedded processors and semi-custom system-on-chip (SoC) products, microprocessor and SoC development services and technology, data processing units, field programmable gate arrays (FPGA), system on modules, AI network interface cards, and adaptive SoC products. It provides processors under the AMD Ryzen, AMD Ryzen AI, AMD Ryzen PRO, AMD Ryzen Threadripper, AMD Ryzen Threadripper PRO, AMD Athlon, and AMD PRO A-Series brands; graphics under the AMD Radeon graphics and AMD Embedded Radeon graphics; professional graphics under the AMD Radeon Pro graphics brand; and AI and general-purpose compute infrastructure for hyperscale providers.",
+  "capitalisation": 693249048576,
+  "chiffre_affaires": 45435998208,
+  "ebitda": 11143000064,
+  "resultat_net": 7725000192,
+  "marge_nette": 0.16769,
+  "marge_operationnelle": 0.17820999,
+  "croissance_ca": 0.447,
+  "roe": 0.1196,
+  "dette_fp": 0.13469,
+  "per": 89.50107,
+  "per_prev": 23.790834,
+  "rendement_div": 0.0,
+  "beta": 2.573,
+  "devise_comptes": "USD"
+ }
+}

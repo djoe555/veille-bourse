@@ -1,0 +1,25 @@
+{
+ "maj": "2026-12-10",
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Capital Markets",
+  "siege": "New York, United States",
+  "effectif": 47500,
+  "site": "https://www.goldmansachs.com",
+  "dirigeant": "Mr. David M. Solomon (Chairman & CEO)",
+  "resume_en": "The Goldman Sachs Group, Inc., a financial institution, provides a range of financial services for corporations, financial institutions, governments, and individuals in the Americas, Europe, the Middle East, Africa, and Asia. It operates through three segments: Global Banking & Markets, Asset & Wealth Management, and Platform Solutions. The Global Banking & Markets segment provides financial advisory services, including strategic advisory assignments related to mergers and acquisitions, divestitures, corporate defense activities, restructurings, and spin-offs; equity and debt underwriting of public offerings and private placements; relationship lending and acquisition financing; secured lending through structured credit and asset-backed lending, such as warehouse, residential and commercial mortgage, corporate, consumer, auto, and student loans; financing through securities purchased under agreements to resell; and commodity financing through structured transactions. This segment also offers client execution activities for cash and derivative instruments; credit and interest rate products; and provision of mortgages, currencies, commodities, and equities related products.",
+  "capitalisation": 231206289408,
+  "chiffre_affaires": 71036002304,
+  "resultat_net": 21241999360,
+  "marge_nette": 0.31208,
+  "marge_operationnelle": 0.39498,
+  "croissance_ca": 0.233,
+  "roe": 0.17712,
+  "dette_fp": 7.5601400000000005,
+  "per": 11.525377,
+  "per_prev": 10.781419,
+  "rendement_div": 0.022053147,
+  "beta": 1.285,
+  "devise_comptes": "USD"
+ }
+}

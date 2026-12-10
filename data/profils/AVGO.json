@@ -1,0 +1,32 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Broadcom",
+  "url": "https://fr.wikipedia.org/wiki/Broadcom",
+  "description_courte": "entreprise américaine",
+  "langue": "fr",
+  "resume": "Broadcom Corporation est une entreprise américaine de l'industrie de l'électronique spécialisée dans les équipements de télécommunication. Le groupe produit notamment des routeurs, des amplificateurs de puissance, des filtres radiofréquence, des encodeurs, des optocoupleurs et des émetteurs-récepteurs à fibre optique. L'entreprise est cotée en bourse au NASDAQ et son siège se trouve à San José en Californie. Elle est dirigée par Hock Tan, un ingénieur chinois du MIT, d'origine malaisienne et au passeport américain.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Semiconductors",
+  "siege": "Palo Alto, United States",
+  "site": "https://www.broadcom.com",
+  "dirigeant": "Mr. Hock Eng Tan (President, CEO & Executive Director)",
+  "resume_en": "Broadcom Inc. designs, develops, and supplies various semiconductor devices and infrastructure software solutions internationally. The company operates in two segments: Semiconductor Solutions and Infrastructure Software. The company offers networking connectivity, such as custom silicon solutions, ethernet switching & routing, ethernet NIC controllers, physical layer devices, and fiber optic components; wireless device connectivity, including RF semiconductor devices, connectivity solutions, custom touch controllers, and inductive charging ASICS; servers and storage system solutions, such as PCIE switches, SAS & raid products, fibre channel products, and HDD & SSD solutions; broadband solutions, includes set-top box, and broadband access; and industrial. The company also offers a private cloud software portfolio, including the VMware Cloud Foundation, Edge, vSphere foundation, telco cloud platform, private AI, live recovery, application networking and security, application development and data services; mainframe software, such as AIOPS & automation, database & data management, DEVX & DEVOPS, cybersecurity & compliance management, beyond code programs, foundational & open mainframe solutions; cybersecurity, such as endpoint, network, information, application security, and identity & access management; enterprise software; and fc san management.",
+  "capitalisation": 1556704657408,
+  "chiffre_affaires": 106530996224,
+  "ebitda": 63879999488,
+  "resultat_net": 45466001408,
+  "marge_nette": 0.42679,
+  "marge_operationnelle": 0.51743,
+  "croissance_ca": 0.967,
+  "roe": 0.46925,
+  "dette_fp": 0.5086999999999999,
+  "per": 41.383884,
+  "per_prev": 16.909845,
+  "rendement_div": 0.008218225,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Centrus Energy",
+  "url": "https://en.wikipedia.org/wiki/Centrus_Energy",
+  "description_courte": "American nuclear fuel supply company",
+  "langue": "en",
+  "resume": "Centrus Energy Corp. (formerly USEC Inc.) is an American company that supplies nuclear fuel for use in nuclear power plants and works to develop and deploy centrifuge technology to produce enriched uranium for commercial and government uses, including for national security. In 2019, Centrus began work under a contract with the U.S. Department of Energy to build a cascade of 16 centrifuges in Piketon, Ohio to demonstrate production of high-assay, low-enriched uranium, or HALEU. HALEU is required for many next generation reactor designs, including nine of the ten reactor designs selected under the Energy Department's Advanced Reactor Demonstration Program. In June 2021, the U.S. Nuclear Regulatory Commission approved a license amendment request for Centrus to enrich uranium up to a uranium-235 concentration of 20 percent, making it the first U.S. facility licensed for HALEU production. This is higher than the 5 percent level found in low-enriched uranium that is used in existing light-water reactors.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Uranium",
+  "siege": "Bethesda, United States",
+  "effectif": 467,
+  "site": "https://www.centrusenergy.com",
+  "dirigeant": "Mr. Amir V. Vexler (President, CEO & Director)",
+  "resume_en": "Centrus Energy Corp. supplies nuclear fuel components for the nuclear power industry in the United States, Japan, the Netherlands, and internationally. The company operates through two segments: Low-Enriched Uranium (LEU) and Technical Solutions. The LEU segment sells separative work units (SWU) components of LEU; natural uranium hexafluoride, uranium concentrates, and uranium conversion; and enriched uranium products to utilities that operate nuclear power plants. The Technical Solutions segment offers technical, manufacturing, engineering, and operations services to public and private sector customers. It also operates as a equipment manufacturing and engineering firm focused primarily on the energy sector. Additionally, it manufactures and ships centrifuges to Oak Ridge to support a major expansion of its uranium enrichment capacity in Ohio. The company was formerly known as USEC Inc. and changed its name to Centrus Energy Corp. in September 2014. Centrus Energy Corp. was incorporated in 1998 and is headquartered in Bethesda, Maryland.",
+  "capitalisation": 1603909248,
+  "chiffre_affaires": 454500000,
+  "ebitda": -2800000,
+  "resultat_net": 76200000,
+  "marge_nette": 0.16766001,
+  "marge_operationnelle": -0.02772,
+  "croissance_ca": -0.259,
+  "roe": 0.1038,
+  "dette_fp": 1.06669,
+  "per": 22.353449,
+  "per_prev": 17.58606,
+  "rendement_div": 0.0,
+  "beta": 1.45,
+  "devise_comptes": "USD"
+ }
+}

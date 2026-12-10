@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "NextEra Energy",
+  "url": "https://fr.wikipedia.org/wiki/NextEra_Energy",
+  "description_courte": "entreprise énergétique américaine",
+  "langue": "fr",
+  "resume": "NextEra Energy, est une entreprise américaine présente dans l'énergie. Sa principale filiale est NextEra Energy Resources, est le nouveau nom de Florida Power & Light, acquis en 2009",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "NextEra Energy opère dans 27 états aux États-Unis ainsi que dans quatre provinces canadiennes et emploie 14 300 personnes pour une production électrique totale de 45 GW. En 2015, la production électrique se répartissait entre le nucléaire (27 %), le gaz naturel (27 %), l'éolien (42 %), le solaire (3 %) et le pétrole (1 %). L'entreprise revendique être le premier producteur d'énergie éolienne aux États-Unis avec une production de 13 852 MW. Le principal marché de NextEra Energy se situe en Floride, où sa filiale NextEra Energy Resources compte 4,9 millions de clients."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Regulated Electric",
+  "siege": "Juno Beach, United States",
+  "effectif": 17400,
+  "site": "https://www.nexteraenergy.com",
+  "dirigeant": "Mr. John W. Ketchum J.D. (President, CEO & Chairman)",
+  "resume_en": "NextEra Energy, Inc., through its subsidiaries, generates, stores, transmits, distributes, and sells electric power to retail and wholesale customers in North America. It operates through Florida Power & Light Company (FPL) and NEER segments. The company generates electricity from wind, solar, nuclear, natural gas, and other clean energy assets. It also invests in generation, storage, transmission, and distribution facilities; owns, develops, constructs, manages, and operates generation facilities, including renewables, nuclear and natural gas, and battery storage facilities in the wholesale energy market in the United States and Canada, as well as electric and gas transmission assets, and natural gas pipelines; provides full energy and capacity requirement services; markets and trades in energy-related commodities; and participates in the production of natural gas, natural gas liquids, and oil. As of December 31, 2025, the company had approximately 35,963 megawatts of net generating capacity; approximately 93,000 circuit miles of transmission and distribution lines; and 932 substations. It serves approximately 12 million people through approximately 6 million customer accounts on the east and lower west coasts of Florida. The company was formerly known as FPL Group, Inc. and changed its name to NextEra Energy, Inc. in 2010. NextEra Energy, Inc. was founded in 1925 and is headquartered in Juno Beach, Florida.",
+  "capitalisation": 173489160192,
+  "chiffre_affaires": 28824999936,
+  "ebitda": 13400999936,
+  "resultat_net": 11637000192,
+  "marge_nette": 0.40370998,
+  "marge_operationnelle": 0.30025998,
+  "croissance_ca": 0.016,
+  "roe": 0.14064,
+  "dette_fp": 1.53254,
+  "per": 14.904504,
+  "per_prev": 18.930708,
+  "rendement_div": 0.0286892,
+  "beta": 0.588,
+  "devise_comptes": "USD"
+ }
+}

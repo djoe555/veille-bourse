@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "NuScale Power",
+  "url": "https://en.wikipedia.org/wiki/NuScale_Power",
+  "description_courte": "American nuclear technology company",
+  "langue": "en",
+  "resume": "NuScale Power Corporation is a publicly traded American company that markets its proposed designs for small modular reactors (SMRs). It is headquartered in Tigard, Oregon. NuScale designed two models, based on the concept of light-water reactors (LWRs), that were certified by the US Nuclear Regulatory Commission (NRC). The 50 MWe NuScale US600 was in January 2023 the first SMR design certified by the NRC. The 77 MWe model NuScale US460 was approved in May 2025. A series of modules can be integrated into a larger power plant. The company had an agreement to build reactors in Idaho by 2030, but it was canceled in 2023 due to the estimated cost having increased from $3.6 billion to $9.3 billion for the original VOYGR power plant. As of 2025, the company has a number of contracts under negotiation around the world, including one in Tennessee.",
+  "activites": [
+   {
+    "titre": "Operations",
+    "texte": "NuScale has offices in Tigard, Oregon; Corvallis, Oregon; Charlotte, North Carolina; and Rockville, Maryland. Its headquarters are in Tigard, while its factory is in Corvallis. It maintains a test facility at Oregon State University and in Italy."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Industrial Machinery",
+  "siege": "Corvallis, United States",
+  "effectif": 428,
+  "site": "https://www.nuscalepower.com",
+  "dirigeant": "Mr. John Lawrence Hopkins (President, CEO & Director)",
+  "resume_en": "NuScale Power Corporation provides small modular reactor technology solutions. It offers NuScale Power Module (NPM), a light water nuclear reactor that can generate 77 megawatts of electricity (MWe). The company also provides design and nuclear regulatory licensing basis information to construct and operate the power plant; and licensing, design, development, construction, operation, and maintenance of the power plant. In addition, it offers regulatory licensing support services; start-up testing and commissioning support; accredited training programs to support initial and ongoing power plant operations; management of all aspects of the U.S. Nuclear Regulatory Commission required inspections, tests, analysis, and acceptance criteria process; NuScale Power Module mechanical handling; initial and ongoing fuel bundle loading and movement; design engineering management during commercial operation; operations and maintenance program management; procurement and spare parts management; nuclear fuel management, including reload analysis; and outage planning and execution support services. The company has a strategic partnership with Ebara Elliott Energy for the development, demonstration, and testing of industrial scale compressors using power modules. NuScale Power Corporation was founded in 2007 and is headquartered in Corvallis, Oregon.",
+  "capitalisation": 1189416192,
+  "chiffre_affaires": 2729000,
+  "ebitda": 249578000,
+  "resultat_net": -186036000,
+  "marge_nette": 0.0,
+  "marge_operationnelle": 90.9945,
+  "croissance_ca": -0.966,
+  "roe": -0.17122999,
+  "dette_fp": 0.00336,
+  "per_prev": -4.2823353,
+  "rendement_div": 0.0,
+  "beta": 2.521,
+  "devise_comptes": "USD"
+ }
+}

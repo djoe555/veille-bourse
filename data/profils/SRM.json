@@ -1,0 +1,26 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "SRM firmware",
+  "url": "https://en.wikipedia.org/wiki/SRM_firmware",
+  "description_courte": "Boot firmware for DEC Alpha-based computers",
+  "langue": "en",
+  "resume": "The SRM firmware (also called the SRM console) is the boot firmware written by Digital Equipment Corporation (DEC) for computer systems based on the DEC Alpha microprocessor. SRM are the initials of (Alpha) System Reference Manual, the publication detailing the Alpha AXP architecture and which specified various features of the SRM firmware. The SRM console was initially designed to boot DEC's OSF/1 AXP (later called Digital UNIX and finally Tru64 UNIX) and OpenVMS operating systems, although various other operating systems (such as Linux, NetBSD, OpenBSD, and FreeBSD, for example) were also written to boot from the SRM console. The third proprietary operating system published for the Alpha AXP architecture – Microsoft Windows NT – did not boot from SRM; instead, Windows booted from the ARC (multi platform \"Advanced RISC Computing\") boot firmware. (ARC is also known as AlphaBIOS.) On many Alpha computer systems – for example, the Digital Personal Workstation – both SRM and ARC could be loaded onto the EEPROM which held the boot firmware. However, on some smaller systems (or large systems which were never intended to boot Windows), only one of the two boot firmware variants could fit onto the EEPROM at one time.",
+  "activites": []
+ },
+ "tradingview": {
+  "capitalisation": 140127995,
+  "chiffre_affaires": 393652383.84000003,
+  "resultat_net": 12066216.42,
+  "per": 49.490053751091104,
+  "roe_pct": 1.66203319316604,
+  "dette_fp": 0.6357456114758601,
+  "pbr": 0.815154557484864,
+  "marge_brute_pct": -0.326618076068259,
+  "marge_nette_pct": 0.763880087282909,
+  "bpa": 8.7068,
+  "secteur_en": "Distribution Services",
+  "industrie_en": "Wholesale Distributors",
+  "actions": 320000
+ }
+}

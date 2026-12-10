@@ -1,0 +1,24 @@
+{
+ "maj": "2026-12-10",
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Diversified",
+  "siege": "New York, United States",
+  "effectif": 322964,
+  "site": "https://www.jpmorganchase.com",
+  "dirigeant": "Mr. James  Dimon (Chairman & CEO)",
+  "resume_en": "JPMorgan Chase & Co. operates as a bank and financial holding company in the United States, rest of North America, Europe, the Middle East, Africa, the Asia Pacific, Latin America, and the Caribbean. It operates in three segments: Consumer & Community Banking, Commercial & Investment Bank, and Asset & Wealth Management. The company offers deposit, investment and lending products, and cash management; mortgage origination and servicing activities; residential mortgages and home equity loans; and credit cards, payment solutions, travel services, merchant offers, lifestyle benefits, auto loans, and leases to consumers and small businesses through bank branches, ATMs, and digital and telephone banking. It also provides investment banking, market-making, financing, custody, and securities products and services; corporate strategy and structure advisory, equity and debt market capital-raising, and loan origination and syndication services; cash and derivative instruments, risk management solutions, prime brokerage, clearing, and research; and fund services, liquidity and trading services, and data solutions products for large corporations, financial institutions, merchants, start-ups, small and midsized companies, local governments, municipalities, nonprofits, and commercial real estate clients.",
+  "capitalisation": 812191645696,
+  "chiffre_affaires": 190732992512,
+  "resultat_net": 64526999552,
+  "marge_nette": 0.34592,
+  "marge_operationnelle": 0.44787997,
+  "croissance_ca": 0.102,
+  "roe": 0.18013,
+  "per": 12.78061,
+  "per_prev": 11.915578,
+  "rendement_div": 0.019668043,
+  "beta": 1.026,
+  "devise_comptes": "USD"
+ }
+}

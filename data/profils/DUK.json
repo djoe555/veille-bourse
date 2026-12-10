@@ -1,0 +1,26 @@
+{
+ "maj": "2026-12-10",
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Regulated Electric",
+  "siege": "Charlotte, United States",
+  "effectif": 26441,
+  "site": "https://www.duke-energy.com",
+  "dirigeant": "Mr. Harry K. Sideris (President, CEO & Director)",
+  "resume_en": "Duke Energy Corporation, through its subsidiaries, operates as an energy company in the United States. The company operates through two segments: Electric Utilities and Infrastructure (EU&I); and Gas Utilities and Infrastructure (GU&I). The EU&I segment generates, transmits, distributes, and sells electricity to customers in the Southeast and Midwest regions. It generates electricity through coal, hydroelectric, natural gas, oil, renewables, and nuclear fuel. This segment also engages in the wholesale of electricity to municipalities, electric cooperative utilities, and other load-serving entities. The GU&I segment distributes natural gas to customers in the residential, commercial, industrial, and power generation natural gas sectors; and invests in pipeline transmission projects, renewable natural gas projects, and natural gas storage facilities. The company was formerly known as Duke Energy Holding Corp. and changed its name to Duke Energy Corporation in April 2006. Duke Energy Corporation was founded in 1904 and is headquartered in Charlotte, North Carolina.",
+  "capitalisation": 100590166016,
+  "chiffre_affaires": 33365000192,
+  "ebitda": 16759000064,
+  "resultat_net": 5312000000,
+  "marge_nette": 0.16158001,
+  "marge_operationnelle": 0.27775,
+  "croissance_ca": 0.066,
+  "roe": 0.10099,
+  "dette_fp": 1.62977,
+  "per": 18.916422,
+  "per_prev": 17.977655,
+  "rendement_div": 0.03297889,
+  "beta": 0.296,
+  "devise_comptes": "USD"
+ }
+}

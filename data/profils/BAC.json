@@ -1,0 +1,24 @@
+{
+ "maj": "2026-12-10",
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Diversified",
+  "siege": "Charlotte, United States",
+  "effectif": 210000,
+  "site": "https://www.bankofamerica.com",
+  "dirigeant": "Mr. Brian Thomas Moynihan (Chairman & CEO)",
+  "resume_en": "Bank of America Corporation, through its subsidiaries, provides various financial products and services for individual consumers, small and middle-market businesses, institutional investors, large corporations, and governments worldwide. It operates through four segments: Consumer Banking, Global Wealth & Investment Management (GWIM), Global Banking, and Global Markets. The Consumer Banking segment offers traditional and money market savings accounts, certificates of deposit and IRAs, checking accounts, and investment accounts and products; credit and debit cards; residential mortgages and home equity loans; and direct and indirect loans. The GWIM segment provides investment management, brokerage, banking, and trust and retirement products and services; wealth management solutions; and customized solutions, including specialty asset management services. The Global Banking segment offers lending products and services, including commercial loans, leases, commitment facilities, trade finance, and commercial real estate and asset-based lending; treasury solutions, and underwriting and advisory services. The Global Markets segment provides market-making, financing, securities clearing, settlement, and custody services; securities and derivative products; and risk management products using interest rate, equity, credit, currency and commodity derivatives, foreign exchange, fixed-income, and mortgage-related products.",
+  "capitalisation": 314546028544,
+  "chiffre_affaires": 114874998784,
+  "resultat_net": 30762999808,
+  "marge_nette": 0.28064,
+  "marge_operationnelle": 0.35306,
+  "croissance_ca": 0.034,
+  "roe": 0.1073,
+  "per": 10.905502,
+  "per_prev": 8.813788,
+  "rendement_div": 0.024978466,
+  "beta": 1.187,
+  "devise_comptes": "USD"
+ }
+}

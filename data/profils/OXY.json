@@ -1,0 +1,34 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Occidental Petroleum",
+  "url": "https://fr.wikipedia.org/wiki/Occidental_Petroleum",
+  "description_courte": "entreprise pétrogazière américaine",
+  "langue": "fr",
+  "resume": "Occidental Petroleum Corporation est une entreprise pétrolière et gazière américaine opérant aux États-Unis, au Moyen-Orient, en Afrique du Nord et en Amérique du Sud.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas E&P",
+  "siege": "Houston, United States",
+  "effectif": 10412,
+  "site": "https://www.oxy.com",
+  "dirigeant": "Mr. Richard A. Jackson (CEO, President & Director)",
+  "resume_en": "Occidental Petroleum Corporation, together with its subsidiaries, engages in the acquisition, exploration, and development of oil and gas properties in the United States and internationally. It operates through Oil and Gas and Midstream and Marketing. The Oil and Gas segment explores for, develops, and produces oil and condensate, natural gas liquids (NGLs), and natural gas. This segment also optimizes its transportation and storage capacity and invests in entities. The Midstream and Marketing segment purchases, markets, gathers, processes, transports and stores oil, condensate, NGLs, natural gas, carbon dioxide, and power. Occidental Petroleum Corporation was founded in 1920 and is headquartered in Houston, Texas.",
+  "capitalisation": 53526863872,
+  "chiffre_affaires": 24974000128,
+  "ebitda": 14704000000,
+  "resultat_net": 4525000192,
+  "marge_nette": 0.32953998,
+  "marge_operationnelle": 0.29314,
+  "croissance_ca": 0.19,
+  "roe": 0.13181,
+  "dette_fp": 0.28803,
+  "per": 11.922606,
+  "per_prev": 10.139499,
+  "rendement_div": 0.019216556,
+  "beta": 0.201,
+  "devise_comptes": "USD"
+ }
+}

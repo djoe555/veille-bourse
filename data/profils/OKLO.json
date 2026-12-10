@@ -1,0 +1,32 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Oklo Inc.",
+  "url": "https://en.wikipedia.org/wiki/Oklo_Inc.",
+  "description_courte": "American nuclear technology company",
+  "langue": "en",
+  "resume": "Oklo Inc. is a publicly traded American nuclear power company based in Santa Clara, California. The company develops a small modular nuclear reactor, the Aurora Powerhouse, and intends to sell both electricity and radioisotopes produced by their Aurora reactors. The company's name is derived from Oklo, a region in the country of Gabon, Africa, where self-sustaining nuclear fission reactions occurred approximately 1.7 billion years ago. Founded in 2013 by Jacob and Caroline DeWitte, Oklo Inc. focuses on fast-fission power plants. OpenAI co-founder Sam Altman served as Chairman of the Board of Directors, but stepped down in April 2025 to \"avoid a conflict of interest ahead of talks between his company and the nuclear start-up on an energy supply agreement.\"",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Independent Power Producers",
+  "siege": "Santa Clara, United States",
+  "effectif": 215,
+  "site": "https://www.oklo.com",
+  "dirigeant": "Mr. Jacob  Dewitte (Co-Founder, CEO & Chairman)",
+  "resume_en": "Oklo Inc. develops fission power plants to provide energy at scale to customers in the United States. The company offers Aurora Powerhouse, which is designed to produce between 15 and up to 75 megawatts of electricity. It is also commercializing nuclear fuel recycling and fuel fabrication technology that can convert used nuclear fuel into usable fuel for its reactors. The company was formerly known as AltC Acquisition Corp. and changed its name to Oklo Inc. in May 2024. Oklo Inc. was founded in 2013 and is headquartered in Santa Clara, California.",
+  "capitalisation": 3685114880,
+  "chiffre_affaires": 3071000,
+  "ebitda": -262375008,
+  "resultat_net": -164792992,
+  "marge_nette": 0.0,
+  "marge_operationnelle": -85.870735,
+  "roe": -0.0679,
+  "dette_fp": 0.00121,
+  "per_prev": -16.219841,
+  "rendement_div": 0.0,
+  "beta": 1.363,
+  "devise_comptes": "USD"
+ }
+}

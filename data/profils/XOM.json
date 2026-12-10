@@ -1,0 +1,47 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "ExxonMobil",
+  "url": "https://fr.wikipedia.org/wiki/ExxonMobil",
+  "description_courte": "société pétrolière américaine",
+  "langue": "fr",
+  "resume": "Exxon Mobil Corporation (NYSE : XOM) (en version courte ExxonMobil) est une société pétrolière et gazière américaine, dirigée par Darren Woods depuis 2017 et dont le siège social est situé à Spring, dans la banlieue nord de Houston (Texas). Avec un chiffre d'affaires de 286 milliards de dollars en 2021, pour un bénéfice de 23 milliards, elle fait partie des entreprises ayant les plus importants bénéfices au monde. Jusqu'en 2018, ExxonMobil est dans les dix premières entreprises mondiales en matière de capitalisation boursière. ExxonMobil était déjà en 1975, derrière IBM, une des premières valorisations boursières du monde. Elle représente environ 2 % de la capitalisation du NYSE. Elle est en concurrence avec Shell dont les fonds propres et le chiffre d'affaires sont plus importants. ExxonMobil n'en reste pas moins l'une des plus grosses « supermajors » pétrolières dont les champs pétroliers et gaziers abritent l'équivalent de près de 22,4 milliards de barils, ce qui constitue les réserves prouvées les plus importantes pour une entreprise privée. Elle est la première société privée en matière de réserves, mais bon nombre de compagnies publiques ont des réserves plus importantes comme en Arabie saoudite, en Iran, en Irak, au Koweït, au Nigeria et au Venezuela.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Elle possède 45 raffineries dans 25 pays qui ont une capacité de distillation de 6,3 millions de barils de pétrole par jour. Elle dispose en outre de 42 000 stations-service dans plus de cent pays sous les marques Exxon, Esso et Mobil. ExxonMobil est aussi un producteur majeur de produits pétrochimiques. En 2006, la compagnie a consacré 80 millions de dollars (soit deux millièmes de ses profits) à des œuvres philanthropiques aux États-Unis. La plus grande raffinerie d'ExxonMobil est située à Singapour. Aux États-Unis, la raffinerie la plus importante détenue par le groupe est située à Baytown (Texas). Elle est suivie par les raffineries de Bâton-Rouge (Louisiane) et Beaumont (Texas)."
+   },
+   {
+    "titre": "Contre l'attribution du réchauffement climatique aux activités humaines",
+    "texte": "Exxon a jusqu'ici réussi, en finançant un nombre important de chercheurs pour qu'ils défendent la thèse d'un réchauffement naturel du climat, à limiter les mesures restreignant les usages des énergies fossiles, ainsi que le développement des biocarburants, dans lesquels Exxon n'a pas actuellement d'intérêts. Ces actions ne visent pas à nier qu'il y ait un changement climatique, mais à contester le credo concernant son attribution aux émissions excessives de CO2 dues à la combustion d'énergies fossiles (pétrole, gaz naturel, charbon, etc.). À ce titre, Exxon apparaît dans un groupe de pression désigné, par ses détracteurs, sous le nom de « Carbon Club »."
+   },
+   {
+    "titre": "Activité de lobbying",
+    "texte": "==== Auprès des institutions de l'Union européenne ==== Exxon Mobil est représenté par le cabinet spécialisé Burson Cohn & Wolfe Sprl auprès de la Commission européenne. Il déclare en 2015 percevoir de l'entreprise pour cette activité des honoraires d'un montant compris entre 300 000 et 400 000 euros. ==== Aux États-Unis ==== Selon le Center for Responsive Politics, les dépenses de lobbying d'Exxon Mobil aux États-Unis s'élèvent en 2015 à 11 980 000 dollars."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas Integrated",
+  "siege": "Spring, United States",
+  "effectif": 57900,
+  "site": "https://corporate.exxonmobil.com",
+  "dirigeant": "Mr. Darren W. Woods (Chairman of the Board & CEO)",
+  "resume_en": "ExxonMobil Holdings Corporation engages in the exploration and production of crude oil and natural gas in the United States, Canada, and internationally. The company operates through Upstream, Energy Products, Chemical Products, and Specialty Products segments. Its Upstream segment explores for and produces crude oil and natural gas. The Energy Products segment offers fuels, aromatics, and catalysts, as well as licensing services. Its Chemical Products segment manufactures and sells olefins, polyolefins, and intermediates. The Specialty Products segment offers finished lubricants, basestocks, waxes, synthetics, elastomers, and resins. It is also involved in the manufacture, trade, transport, and sale of crude oil, natural gas, petroleum products, petrochemicals, and other specialty products; and pursuit of lower-emission and business opportunities, including carbon capture and storage, hydrogen, lower-emission fuels, Proxxima resin systems, carbon materials, low-carbon data center, and lithium. In addition, the company offers aviation fuel. It sells its products under the Exxon, Esso, and Mobil brands. The company was formerly known as Exxon Mobil Corporation and changed its name to ExxonMobil Holdings Corporation in July 2026. ExxonMobil Holdings Corporation was founded in 1870 and is headquartered in Spring, Texas.",
+  "capitalisation": 660120141824,
+  "chiffre_affaires": 388231987200,
+  "ebitda": 77964001280,
+  "resultat_net": 40621998080,
+  "marge_nette": 0.10463,
+  "marge_operationnelle": 0.12875,
+  "croissance_ca": 0.326,
+  "roe": 0.15528,
+  "dette_fp": 0.12568,
+  "per": 16.597435,
+  "per_prev": 13.0673275,
+  "rendement_div": 0.025228094,
+  "beta": 0.193,
+  "devise_comptes": "USD"
+ }
+}

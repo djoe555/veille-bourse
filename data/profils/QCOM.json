@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Qualcomm",
+  "url": "https://fr.wikipedia.org/wiki/Qualcomm",
+  "description_courte": "producteur américain de semi-conducteurs",
+  "langue": "fr",
+  "resume": "Qualcomm est une entreprise américaine active dans le domaine de la technologie mobile. Elle est spécialisée dans la conception et la mise en place de solutions de télécommunications. Elle est devenue l'une des toutes premières entreprises mondiales dans son domaine, la conception et la commercialisation de processeurs pour téléphones portables. Qualcomm est une entreprise sans usine (fabless) et est également connue pour avoir développé la technique d'accès multiple par répartition en code (CDMA).",
+  "activites": [
+   {
+    "titre": "Métiers",
+    "texte": "Qualcomm conçoit, développe et commercialise des composants nécessaires à la réalisation de solutions de télécommunications. Ces composants sont pour l'essentiel des circuits intégrés et des logiciels embarqués. Qualcomm est spécialisé dans les systèmes sur une puce (System on a Chip ou SoC) centrés sur des CPU d'architecture ARM, dont le Snapdragon, ainsi que des prototypes de machines destinés aux constructeurs de terminaux de téléphonie mobile (smartphones), smartbooks et clients légers. Outre la technique d'accès multiple par répartition en code (CDMA), ils sont compatibles avec les techniques W-CDMA, LTE ou LTE Advanced, et plus généralement avec toutes les principales normes de la téléphonie mobile de troisième et quatrième générations, dites 3G et 4G. Le système RB5, une plateforme destinée au développement de la robotique lancée en juin 2020, est quant à lui compatible 5G."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Semiconductors",
+  "siege": "San Diego, United States",
+  "effectif": 57000,
+  "site": "https://www.qualcomm.com",
+  "dirigeant": "Mr. Cristiano Renno Amon (CEO, President & Director)",
+  "resume_en": "QUALCOMM Incorporated engages in the development and commercialization of foundational technologies for the wireless industry in China, the United States, South Korea, and internationally. It operates through three segments: Qualcomm CDMA Technologies (QCT); Qualcomm Technology Licensing (QTL); and Qualcomm Strategic Initiatives (QSI). The QCT segment develops and supplies integrated circuits and system software with connectivity and computing technologies for use in mobile devices; automotive systems for connectivity, digital cockpit, and ADAS/AD; and IoT, including personal AI and compute devices and industrial, networking, and robotics products. The QTL segment grants licenses or provides rights to use portions of its intellectual property portfolio, which include various patent rights useful in the manufacture and sale of wireless products comprising products implementing LTE, and/or OFDMA-based 5G products and derivatives; and grants licenses to use cellular standard-essential patents, including 3G, 4G and 5G for cellular devices. The QSI segment invests in early-stage companies in various industries, including AI, automotive, consumer, enterprise, IoT, and data center, as well as non-marketable and marketable equity securities, and convertible debt instruments.",
+  "capitalisation": 165504925696,
+  "chiffre_affaires": 43120001024,
+  "ebitda": 10620000256,
+  "resultat_net": 13628000256,
+  "marge_nette": 0.31605,
+  "marge_operationnelle": 0.20849001,
+  "croissance_ca": -0.084,
+  "roe": 0.52814996,
+  "dette_fp": 0.52604,
+  "per": 11.852682,
+  "per_prev": 12.737966,
+  "rendement_div": 0.022488661,
+  "beta": 1.728,
+  "devise_comptes": "USD"
+ }
+}

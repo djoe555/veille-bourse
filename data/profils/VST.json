@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Vistra (services company)",
+  "url": "https://en.wikipedia.org/wiki/Vistra_(services_company)",
+  "description_courte": "Market research organizations",
+  "langue": "en",
+  "resume": "Vistra is a provider of essential business services headquartered in Singapore, providing payroll & HR, tax & accounting, legal entity management, regulatory compliance, and SPV and fund management services. Vistra were merged with Tricor, by BPEA EQT, in 2023 and rebranded the following year.",
+  "activites": [
+   {
+    "titre": "Client solutions and services",
+    "texte": "Vistra provides corporate and fund administration services, including global payroll, human resources advisory, tax and accounting, corporate secretarial, legal entity management, regulatory compliance, and fund administration. In June 2025, Vistra acquired multi-country payroll platform iiPay. The company also operates Vistra Fund Solutions, which manages administration services for alternative and traditional funds, as well as special purpose vehicles (SPVs). In March 2025, the company launched its Global Expansion Platform (GEP), an online portal designed for global entity management, business incorporation, and account opening, integrated with an AI-driven compliance advisory tool named Geni."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Independent Power Producers",
+  "siege": "Irving, United States",
+  "effectif": 6390,
+  "site": "https://vistracorp.com",
+  "dirigeant": "Mr. James A. Burke CPA (President, CEO & Director)",
+  "resume_en": "Vistra Corp., together with its subsidiaries, operates as an integrated retail electricity and power generation company in the United States. The company operates through five segments: Retail, Texas, East, West, and Asset Closure. The company retails electricity and natural gas to residential, commercial, and industrial customers across states in the United States and the District of Columbia. It is also involved in electricity generation, wholesale energy purchases and sales, commodity risk management, fuel procurement, and fuel logistics management activities. In addition, the company engages in decommissioning and reclamation of retired generation facilities, including mines, and battery removal and remediation activities. It serves approximately 5 million customers with a generation capacity of approximately 44,000 megawatts with a portfolio of natural gas, nuclear, coal, solar, and battery energy storage facilities. The company was formerly known as Vistra Energy Corp. and changed its name to Vistra Corp. in July 2020. Vistra Corp. was founded in 1882 and is based in Irving, Texas.",
+  "capitalisation": 45482278912,
+  "chiffre_affaires": 20587999232,
+  "ebitda": 7863000064,
+  "resultat_net": 2515000064,
+  "marge_nette": 0.13148,
+  "marge_operationnelle": 0.22999,
+  "croissance_ca": 0.277,
+  "roe": 0.46328998,
+  "dette_fp": 3.3681,
+  "per": 17.313953,
+  "per_prev": 13.490821,
+  "rendement_div": 0.0066695856,
+  "beta": 1.399,
+  "devise_comptes": "USD"
+ }
+}
