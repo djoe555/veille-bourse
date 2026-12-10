@@ -162,6 +162,11 @@ svg text{fill:var(--sub);font-size:10px}
 .texte{font-size:15px;line-height:1.5;margin:6px 0}
 details.det{border-top:1px solid var(--line);padding:8px 0}
 details.det summary{font-weight:600;cursor:pointer}
+.h3{font-size:14px;margin:8px 0 4px;font-weight:600}
+.ga-bulle{background:var(--grey-bg);border-radius:10px;padding:8px 10px;margin-top:6px;font-size:13px;line-height:1.45}
+.ga-l{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 6px}
+.ga-l i,.pastille{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:2px;align-self:center}
+.ga-l>span:first-of-type{font-weight:600;min-width:34px}
 .sim-grille{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
 .sim-grille label{display:flex;flex-direction:column;gap:3px;font-size:12px;color:var(--sub)}
 .sim-grille input,.sim-grille select{padding:8px;border-radius:10px;border:1px solid var(--line);background:var(--card);font-size:16px;color:var(--txt);width:100%;min-width:0}
@@ -529,6 +534,170 @@ function aide(cle) {
 }
 
 let plage = "1A";
+/* ---------- Comparaison des années N, N-1, N-2 (même jour de semaine / même date) ---------- */
+const COUL_ANNEES = ["var(--acc)", "#f4a261", "#2ec4b6"];   // N, N-1, N-2 (couleurs claires)
+const JOUR = 864e5;
+let echelleAnnees = "base";   // "base" (base 100 au 1er janvier) | "cours"
+const GA = {};                // données des graphiques pour l'interaction
+
+function serieDates(t) {
+  const t0 = Date.parse(t.h.t0 + "T00:00:00Z");
+  return {ms: t.h.d.map(d => t0 + d * JOUR), c: t.h.c};
+}
+function avant(S, ms) {   // dernier cours connu à cette date ou avant (5 jours max de décalage)
+  let lo = 0, hi = S.ms.length - 1, r = -1;
+  while (lo <= hi) { const m = (lo + hi) >> 1; if (S.ms[m] <= ms) { r = m; lo = m + 1; } else hi = m - 1; }
+  return r >= 0 && ms - S.ms[r] <= 5 * JOUR ? r : -1;
+}
+function decaler(ms, k, mode) {   // date de l'année N  ->  date comparable de l'année N-k
+  if (mode === "jour") return ms - 364 * k * JOUR;
+  const d = new Date(ms); d.setUTCFullYear(d.getUTCFullYear() - k); return d.getTime();
+}
+const jourFr = ms => new Date(ms).toLocaleDateString("fr-FR", {weekday: "short", day: "numeric", month: "short", year: "numeric", timeZone: "UTC"});
+
+function donneesAnnees(t, mode) {
+  const S = serieDates(t), dern = S.ms[S.ms.length - 1], N = new Date(dern).getUTCFullYear();
+  const debut = Date.UTC(N, 0, 1);
+  const pv = t.prevision || {};
+  const prevs = ["1 semaine", "1 mois", "3 mois"].filter(h => pv[h]).map(h => ({h, ms: Date.parse(pv[h].date_cible + "T00:00:00Z"), med: pv[h].prix_median, lo: pv[h].prix_bas_80, hi: pv[h].prix_haut_80}));
+  const fin = Math.max(Date.UTC(N, 11, 31), ...prevs.map(p => p.ms));
+  const annees = [0, 1, 2].map(k => {
+    const a = decaler(debut, k, mode), b = decaler(fin, k, mode), pts = [];
+    for (let i = 0; i < S.ms.length; i++) {
+      if (S.ms[i] < a || S.ms[i] > b) continue;
+      // abscisse = date correspondante dans l'année N
+      const x = mode === "jour" ? S.ms[i] + 364 * k * JOUR : (() => { const d = new Date(S.ms[i]); d.setUTCFullYear(d.getUTCFullYear() + k); return d.getTime(); })();
+      pts.push({x, reel: S.ms[i], v: S.c[i]});
+    }
+    const iBase = avant(S, a - JOUR) >= 0 ? avant(S, a - JOUR) : (pts.length ? -2 : -1);   // clôture de la veille du 1er janvier
+    const base = iBase >= 0 ? S.c[iBase] : pts.length ? pts[0].v : null;
+    return {k, annee: N - k, pts, base};
+  }).filter(a => a.pts.length > 20);
+  // scénario saisonnier : l'année N suit le profil moyen de N-1 et N-2 à partir d'aujourd'hui
+  const scen = [];
+  const passees = annees.filter(a => a.k > 0);
+  if (passees.length) {
+    const ref = passees.map(a => { const i = avant(S, decaler(dern, a.k, mode)); return i >= 0 ? S.c[i] : null; });
+    for (let x = dern + JOUR; x <= fin; x += JOUR) {
+      const dj = new Date(x).getUTCDay(); if (dj === 0 || dj === 6) continue;
+      const r = passees.map((a, j) => { const i = avant(S, decaler(x, a.k, mode)); return i >= 0 && ref[j] ? S.c[i] / ref[j] : null; }).filter(v => v != null);
+      if (r.length) scen.push({x, v: S.c[S.c.length - 1] * r.reduce((s, v) => s + v, 0) / r.length});
+    }
+  }
+  return {S, N, debut, fin, dern, annees, prevs, scen, mode};
+}
+
+function graphAnnees(t, mode) {
+  if (!t.h || t.h.c.length < 300) return "";
+  const D = donneesAnnees(t, mode);
+  if (D.annees.length < 2) return '<div class="sub">Historique trop court pour comparer les années.</div>';
+  const base0 = D.annees[0].base;
+  const val = (v, a) => echelleAnnees === "base" ? v / a.base * 100 : v;
+  const valN = v => echelleAnnees === "base" ? v / base0 * 100 : v;
+  const W = 340, H = 210, G = 6, Dr = 46, Hh = 10, B = 20;
+  let ys = D.annees.flatMap(a => a.pts.map(p => val(p.v, a)));
+  D.prevs.forEach(p => ys.push(valN(p.lo), valN(p.hi))); D.scen.forEach(p => ys.push(valN(p.v)));
+  let mn = Math.min(...ys), mx = Math.max(...ys); const mg = (mx - mn) * 0.06 || 1; mn -= mg; mx += mg;
+  const x = ms => G + (ms - D.debut) / (D.fin - D.debut) * (W - G - Dr), y = v => Hh + (mx - v) / (mx - mn) * (H - Hh - B);
+  const poly = l => l.map(p => `${x(p[0]).toFixed(1)},${y(p[1]).toFixed(1)}`).join(" ");
+  const courbes = D.annees.slice().reverse().map(a => `<polyline points="${poly(a.pts.map(p => [p.x, val(p.v, a)]))}" fill="none" stroke="${COUL_ANNEES[a.k]}" stroke-width="${a.k ? 1.4 : 2}" opacity="${a.k ? .85 : 1}" stroke-linejoin="round"/>`).join("");
+  const nDer = D.annees[0].pts[D.annees[0].pts.length - 1];
+  let prev = "";
+  if (D.prevs.length) {
+    const dep = [nDer.x, valN(nDer.v)];
+    prev = `<polygon points="${poly([dep, ...D.prevs.map(p => [p.ms, valN(p.hi)])])} ${poly([...D.prevs.map(p => [p.ms, valN(p.lo)]).reverse(), dep])}" fill="#8b5cf6" opacity=".13"/>
+      <polyline points="${poly([dep, ...D.prevs.map(p => [p.ms, valN(p.med)])])}" fill="none" stroke="#8b5cf6" stroke-width="1.5" stroke-dasharray="4 3"/>`;
+  }
+  const scen = D.scen.length ? `<polyline points="${poly([[nDer.x, valN(nDer.v)], ...D.scen.map(p => [p.x, valN(p.v)])])}" fill="none" stroke="var(--sub)" stroke-width="1.2" stroke-dasharray="1.5 3"/>` : "";
+  const mois = Array.from({length: 12}, (_, m) => Date.UTC(D.N, m, 1)).concat(D.fin > Date.UTC(D.N, 11, 31) ? [Date.UTC(D.N + 1, 0, 1), Date.UTC(D.N + 1, 1, 1), Date.UTC(D.N + 1, 2, 1)].filter(ms => ms < D.fin) : []);
+  const grille = mois.map(ms => `<line x1="${x(ms).toFixed(1)}" x2="${x(ms).toFixed(1)}" y1="${Hh}" y2="${H - B}" stroke="var(--line)" stroke-width=".6"/>
+    <text x="${(x(ms) + 2).toFixed(1)}" y="${H - 6}" style="font-size:8.5px">${"JFMAMJJASOND"[new Date(ms).getUTCMonth()]}</text>`).join("");
+  const niv = [0, .5, 1].map(f => mn + mg + f * (mx - mn - 2 * mg)).map(v => `<text x="${W - Dr + 4}" y="${(y(v) + 3).toFixed(1)}" style="font-size:9px">${echelleAnnees === "base" ? N0.format(v) : N2.format(v)}</text>`).join("");
+  const ref100 = echelleAnnees === "base" ? `<line x1="${G}" x2="${W - Dr}" y1="${y(100).toFixed(1)}" y2="${y(100).toFixed(1)}" stroke="var(--sub)" stroke-width=".6" stroke-dasharray="2 3"/>` : "";
+  const auj = `<line x1="${x(D.dern).toFixed(1)}" x2="${x(D.dern).toFixed(1)}" y1="${Hh}" y2="${H - B}" stroke="var(--acc)" stroke-width=".8" stroke-dasharray="2 2"/>`;
+  GA[mode] = {D, x, y, val, valN, W, t};
+  return `<svg class="g-annees" data-mode="${mode}" viewBox="0 0 ${W} ${H}" width="100%" style="display:block;touch-action:pan-y">
+      ${grille}${ref100}${auj}${scen}${prev}${courbes}
+      <line class="ga-v" y1="${Hh}" y2="${H - B}" stroke="var(--txt)" stroke-width=".8" style="display:none"/>
+      ${D.annees.map(a => `<circle class="ga-p${a.k}" r="3.2" fill="${COUL_ANNEES[a.k]}" stroke="var(--card)" stroke-width="1.2" style="display:none"/>`).join("")}
+      ${niv}
+    </svg>
+    <div class="legende">${D.annees.map(a => `<span><i style="background:${COUL_ANNEES[a.k]}"></i>${a.annee}${a.k ? "" : " (N)"}</span>`).join("")}
+      ${D.prevs.length ? '<span><i style="background:#8b5cf6"></i>Prévision IA</span>' : ""}${D.scen.length ? '<span><i style="background:var(--sub)"></i>Scénario saisonnier</span>' : ""}</div>
+    <div class="ga-bulle" id="ga-bulle-${mode}">${bulleAnnees(mode, D.dern)}</div>`;
+}
+
+function bulleAnnees(mode, ms) {
+  const g = GA[mode]; if (!g) return "";
+  const {D, t} = g;
+  const lignes = D.annees.map(a => {
+    // point de l'année N-k le plus proche (au plus tard) de l'abscisse visée
+    let p = null; for (const q of a.pts) { if (q.x <= ms) p = q; else break; }
+    if (!p) return {a, txt: `<span class="sub">—</span>`};
+    const ytd = (p.v / a.base - 1) * 100;
+    return {a, p, ytd, txt: `<b>${prix(p.v, t)}</b> <span class="sub">${jourFr(p.reel)}</span> <span class="${varCls(ytd)}">${pct(ytd)} depuis janv.</span>`};
+  });
+  const ecart = (i, j) => lignes[i] && lignes[j] && lignes[i].p && lignes[j].p ? `<span class="${varCls(lignes[i].p.v / lignes[j].p.v - 1)}">${pct((lignes[i].p.v / lignes[j].p.v - 1) * 100)}</span>` : "—";
+  const prevTxt = ms > D.dern ? (() => { const p = D.prevs.find(q => Math.abs(q.ms - ms) < 4 * JOUR); const s = D.scen.find(q => Math.abs(q.x - ms) < 2 * JOUR); return (p ? `<div>🤖 IA (${p.h}) : <b>${prix(p.med, t)}</b> <span class="sub">entre ${prix(p.lo, t)} et ${prix(p.hi, t)}</span></div>` : "") + (s ? `<div>〰️ Scénario saisonnier : <b>${prix(s.v, t)}</b></div>` : ""); })() : "";
+  return `<div class="b-date">${ms > D.dern ? "Après aujourd'hui · " : ""}${mode === "jour" ? "même jour de semaine" : "même date"}</div>
+    ${lignes.map(l => `<div class="ga-l"><i style="background:${COUL_ANNEES[l.a.k]}"></i><span>${l.a.annee}</span>${l.txt}</div>`).join("")}
+    ${prevTxt}
+    <div class="sub" style="margin-top:3px;white-space:normal">Écart de cours ${D.annees[0].annee} vs ${D.annees[1].annee} : ${ecart(0, 1)}${D.annees[2] ? ` · ${D.annees[1].annee} vs ${D.annees[2].annee} : ${ecart(1, 2)}` : ""}</div>`;
+}
+
+function brancherAnnees(t) {
+  document.querySelectorAll(".g-annees").forEach(svg => {
+    const mode = svg.dataset.mode, g = GA[mode];
+    const bouger = cx => {
+      const r = svg.getBoundingClientRect(), vx = (cx - r.left) / r.width * g.W;
+      const ms = g.D.debut + (vx - 6) / (g.W - 6 - 46) * (g.D.fin - g.D.debut);
+      const v = svg.querySelector(".ga-v"); v.style.display = ""; v.setAttribute("x1", g.x(ms)); v.setAttribute("x2", g.x(ms));
+      g.D.annees.forEach(a => {
+        let p = null; for (const q of a.pts) { if (q.x <= ms) p = q; else break; }
+        const c = svg.querySelector(".ga-p" + a.k);
+        if (p && ms - p.x < 6 * JOUR) { c.style.display = ""; c.setAttribute("cx", g.x(p.x)); c.setAttribute("cy", g.y(g.val(p.v, a))); } else c.style.display = "none";
+      });
+      $("#ga-bulle-" + mode).innerHTML = bulleAnnees(mode, ms);
+    };
+    svg.addEventListener("pointerdown", e => { svg.setPointerCapture(e.pointerId); bouger(e.clientX); });
+    svg.addEventListener("pointermove", e => { if (e.buttons || e.pointerType === "mouse") bouger(e.clientX); });
+  });
+  document.querySelectorAll("[data-echelle]").forEach(b => b.addEventListener("click", () => {
+    echelleAnnees = b.dataset.echelle;
+    $("#zone-annees").innerHTML = contenuAnnees(t);
+    brancherAnnees(t);
+  }));
+}
+
+function tableauAnnees(t) {
+  const g = GA.jour; if (!g) return "";
+  const {D, S} = {D: g.D, S: g.D.S};
+  const lignes = D.annees.map(a => {
+    const iAuj = avant(S, decaler(D.dern, a.k, "jour")), iFin = avant(S, decaler(Date.UTC(D.N, 11, 31), a.k, "date"));
+    const ytd = iAuj >= 0 ? (S.c[iAuj] / a.base - 1) * 100 : null;
+    const reste = a.k && iAuj >= 0 && iFin >= 0 ? (S.c[iFin] / S.c[iAuj] - 1) * 100 : null;
+    const annee = a.k && iFin >= 0 ? (S.c[iFin] / a.base - 1) * 100 : null;
+    return `<tr><td style="text-align:left;white-space:nowrap"><i class="pastille" style="background:${COUL_ANNEES[a.k]}"></i>${a.annee}</td><td class="${varCls(ytd)}">${pct(ytd)}</td><td class="${varCls(reste)}">${a.k ? pct(reste) : "?"}</td><td class="${varCls(annee)}">${a.k ? pct(annee) : "—"}</td></tr>`;
+  }).join("");
+  return `<table style="margin-top:8px;font-size:13px"><tr><th style="text-align:left">Année</th><th>Du 1er janv. à aujourd'hui*</th><th>D'aujourd'hui* au 31 déc.</th><th>Année entière</th></tr>${lignes}</table>
+    <div class="sub" style="white-space:normal">* « aujourd'hui » = même jour de semaine, 52 et 104 semaines plus tôt pour les années passées. La colonne du milieu montre ce qui s'est passé historiquement à cette période de l'année.</div>`;
+}
+
+function contenuAnnees(t) {
+  const g1 = graphAnnees(t, "jour"), g2 = graphAnnees(t, "date");
+  return `<div class="plages" style="margin-bottom:6px"><button data-echelle="base" class="${echelleAnnees === "base" ? "on" : ""}">Base 100 au 1er janv.</button><button data-echelle="cours" class="${echelleAnnees === "cours" ? "on" : ""}">Cours</button></div>
+    <h3 class="h3">📅 Même jour de la semaine <span class="sub">(ex. lundi 1er ↔ lundi 2 de l'an passé)</span></h3>${g1}
+    <h3 class="h3" style="margin-top:14px">🗓️ Même date <span class="sub">(le 1er ↔ le 1er)</span></h3>${g2}
+    ${tableauAnnees(t)}`;
+}
+
+function carteAnnees(t) {
+  if (!t.h || t.h.c.length < 300) return "";
+  return `<div class="carte"><h2>📆 Comparaison des années ${aide("Comparaison des années (N, N-1, N-2)")}
+    <div class="sub" style="white-space:normal;margin-bottom:6px">Glisse le doigt sur un graphique pour comparer jour par jour.</div>
+    <div id="zone-annees">${contenuAnnees(t)}</div></div>`;
+}
+
 /* ---------- Fiche entreprise : en-tête fixe + sous-pages ---------- */
 const SOUS_PAGES = [["apercu", "Aperçu"], ["profil", "Profil"], ["analyse", "Analyse"], ["ia", "IA & Trading"], ["actus", "Actualités"], ["carnet", "Carnet d'ordres"]];
 const PCACHE = {};
@@ -613,6 +782,7 @@ function rendreSous(t, sous) {
       ${ind("Marge nette", pct(f.marge_nette_pct, false))}
       ${f.objectif ? ind("Objectif des analystes", prix(f.objectif, t) + " (" + pct(f.potentiel_pct) + ")" + (f.recommandation ? " · " + esc(f.recommandation) : "")) : ""}</div>` : "";
   return `${carteDecision(t)}
+    ${carteAnnees(t)}
     <div class="carte"><h2>Plus bas et plus hauts ${aide("Plus bas 3 mois / 6 mois / 1 an / 2 ans")}
       <table><tr><th>Période</th><th>Plus bas</th><th>Date</th><th>Écart</th><th>Plus haut</th></tr>${lignesPer}</table>${partiel}
     </div>
@@ -669,6 +839,7 @@ function brancherSous(t, sous) {
     }));
   }
   if (sous === "ia") brancherSimulateur(t);
+  if (sous === "analyse" && $("#zone-annees")) brancherAnnees(t);
   if (sous === "profil") chargerProfil(t);
   document.querySelectorAll(".ind .h").forEach(b => b.addEventListener("click", () => b.parentElement.classList.toggle("ouvert")));
   document.querySelectorAll("[data-aide]").forEach(b => b.addEventListener("click", () => b.parentElement.nextElementSibling.classList.toggle("ouvert")));

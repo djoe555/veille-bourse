@@ -1140,6 +1140,15 @@ GLOSSAIRE: list[tuple[str, str]] = [
      "un même secteur ; 3) Black-Litterman part de cette répartition et l'ajuste avec les prévisions de l'IA, "
      "d'autant plus que l'IA a prouvé sa fiabilité sur le marché du titre. Les montants tiennent compte du "
      "change (euro, dollar, dirham) et du régime des marchés."),
+    ("Comparaison des années (N, N-1, N-2)",
+     "Superpose l'année en cours (N) et les deux précédentes pour voir si le titre a des habitudes saisonnières. "
+     "Deux façons d'aligner les jours : « même jour de la semaine » compare le lundi 1er décembre 2026 au lundi "
+     "2 décembre 2025 (52 semaines avant), ce qui respecte les jours de bourse et les effets de semaine ; « même "
+     "date » compare le 1er au 1er. En « Base 100 », chaque année démarre à 100 au 1er janvier : on compare les "
+     "parcours, pas les niveaux de prix. En violet, la prévision de l'IA ; en pointillé gris, le « scénario "
+     "saisonnier » : ce que deviendrait le cours d'ici la fin de l'année s'il refaisait le même chemin que l'an "
+     "passé et l'année d'avant (moyenne des deux). Ce n'est pas une prévision : une saison ne se répète jamais à "
+     "l'identique."),
     ("Chiffres clés de l'entreprise",
      "Capitalisation boursière : ce que vaut toute l'entreprise en bourse (cours × nombre d'actions). Chiffre "
      "d'affaires : total des ventes sur 12 mois. Résultat net : ce qu'il reste comme bénéfice après toutes les "
