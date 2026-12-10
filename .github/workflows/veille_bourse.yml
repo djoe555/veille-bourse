@@ -42,7 +42,7 @@ jobs:
   veille:
     if: github.event.schedule != '17 9-14 * * 1-5'
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 75
     environment:
       name: github-pages
       url: ${{ steps.deploiement.outputs.page_url }}
