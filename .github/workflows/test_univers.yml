@@ -1,0 +1,31 @@
+name: Test univers (temporaire)
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: |
+          python - <<'PY'
+          import logging, pandas as pd
+          from pathlib import Path
+          logging.basicConfig(level=logging.INFO, format="%(message)s")
+          import univers, veille_bourse as v
+          c = v.charger_config(Path("config.yaml"))
+          deja = {t.ticker for t in c.titres if t.ticker}
+          df = univers.construire_univers(Path("/tmp/univers.csv"), deja)
+          print(df.groupby(["marche","pays"]).size().to_string())
+          print(df["secteur"].value_counts().to_string())
+          print(df.sample(25, random_state=1).to_string())
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: univers
+          path: /tmp/univers.csv
