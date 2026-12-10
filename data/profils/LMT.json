@@ -1,0 +1,34 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Lockheed Martin",
+  "url": "https://fr.wikipedia.org/wiki/Lockheed_Martin",
+  "description_courte": "constructeur aéronautique",
+  "langue": "fr",
+  "resume": "Lockheed Martin est une entreprise américaine et mondiale de défense et de sécurité. Comme ses principaux concurrents, elle conçoit et réalise différents systèmes d'armes de haute technologie tels que des avions de chasse et des missiles. En 2008, 84 % des ventes de l'entreprise ont été faites à l'État américain, et le reste principalement à d'autres États. En 2010, sur les 45,8 milliards de dollars de chiffre d'affaires, 17,3 milliards proviennent de contrats signés avec l'administration américaine (10,9 milliards dans la défense, 6,6 milliards dans le civil). Lockheed Martin est né en 1995, par la fusion entre Lockheed et Martin Marietta. Les deux entreprises étaient à l'origine des groupes aéronautiques. Aujourd'hui, Lockheed Martin reste entre autres connue pour ses avions de combat, le F-16, le F-22 et le F-35. Ils représentent environ 20 % du chiffre d'affaires en 2008. Lockheed Martin se classait en 2026 au premier rang mondial pour la production d'armement.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Aerospace & Defense",
+  "siege": "Bethesda, United States",
+  "effectif": 123000,
+  "site": "https://www.lockheedmartin.com",
+  "dirigeant": "Mr. James D. Taiclet Jr. (Chairman, President & CEO)",
+  "resume_en": "Lockheed Martin Corporation, an aerospace and defense company, engages in the research, design, development, manufacture, integration, and sustainment of technology systems, products, and services in the United States, Europe, Asia, the Middle East, and internationally. The company operates through four segments: Aeronautics; Missiles and Fire Control (MFC); Rotary and Mission Systems (RMS); and Space. The Aeronautics segment offers combat and air mobility aircraft, unmanned air vehicles, and related technologies. The MFC segment provides air and missile defense systems; tactical missiles and precision strike weapon systems; logistics; fire control systems; mission operations support, readiness, engineering support, and integration services; and ground vehicles. The RMS segment offers military and commercial helicopters, surface ships, sea- and land-based missile defense systems, radar and laser systems, sea- and air-based mission and combat systems, command and control mission solutions, cyber solutions, simulation and training solutions, and services and support for surface ships. The Space segment provides satellites; space transportation systems; strategic, advanced strike, and defensive systems; and classified systems and services in support of national security systems.",
+  "capitalisation": 143306620928,
+  "chiffre_affaires": 79116001280,
+  "ebitda": 9857999872,
+  "resultat_net": 6512999936,
+  "marge_nette": 0.082320005,
+  "marge_operationnelle": 0.108260006,
+  "croissance_ca": 0.113,
+  "roe": 0.8019,
+  "dette_fp": 2.03697,
+  "per": 22.069103,
+  "per_prev": 18.610548,
+  "rendement_div": 0.022193275,
+  "beta": 0.099,
+  "devise_comptes": "USD"
+ }
+}

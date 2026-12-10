@@ -1,0 +1,32 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "McDonald's",
+  "url": "https://fr.wikipedia.org/wiki/McDonald%27s",
+  "description_courte": "chaîne de restauration rapide",
+  "langue": "fr",
+  "resume": "McDonald's Corporation (prononcé : /məkˈdɑnəldz ˌkɔɹpəˈɹeɪʃən/) est une multinationale américaine de la restauration rapide dont le siège se situe à Chicago. Elle est fondée par Ray Kroc en 1955 après le rachat des droits d'une chaîne de restaurants exploitée par Richard et Maurice McDonald. Aujourd'hui, McDonald's est le plus important groupe de restauration rapide, devant Restaurant Brands International (Burger King) ou Yum! Brands (KFC, Pizza Hut). En 2022, son chiffre d'affaires dépasse les 23 milliards de dollars et la chaîne compte 40 200 restaurants dans plus de 100 pays différents. McDonald's vend principalement des burgers de bœuf, poulet et poisson ainsi que des frites, des menus pour le petit-déjeuner, des sodas, des laits frappés et des desserts. La société a élargi l'offre avec des salades, wraps et fruits. La grande majorité des restaurants sont exploités par un réseau commercial ou des franchisés, seule une petite partie étant exploitée par l'entreprise elle-même. Les revenus de la société proviennent de la location des terrains, des redevances et des honoraires versés par les réseaux commerciaux, ainsi que des ventes dans les restaurants exploités par la compagnie.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Restaurants",
+  "siege": "Chicago, United States",
+  "effectif": 150000,
+  "site": "https://www.mcdonalds.com",
+  "dirigeant": "Mr. Christopher J. Kempczinski (Chairman President, & CEO)",
+  "resume_en": "McDonald's Corporation owns, operates, and franchises restaurants under the McDonald's brand in the United States and internationally. It offers food and beverages, including hamburgers and cheeseburgers, various chicken sandwiches, fries, shakes, frozen desserts, sundaes, soft serve cones, cookies, pies, soft drinks, coffee, and other beverages; and full or limited breakfast, as well as sells various other products during limited-time promotions. The company owns and operates franchised restaurants under various structures, including conventional franchise, developmental license, or affiliate. McDonald's Corporation was founded in 1940 and is based in Chicago, Illinois.",
+  "capitalisation": 199264206848,
+  "chiffre_affaires": 27782000640,
+  "ebitda": 15075000320,
+  "resultat_net": 8995000320,
+  "marge_nette": 0.32377,
+  "marge_operationnelle": 0.46077,
+  "croissance_ca": 0.011,
+  "per": 22.424938,
+  "per_prev": 20.695145,
+  "rendement_div": 0.026354942,
+  "beta": 0.399,
+  "devise_comptes": "USD"
+ }
+}

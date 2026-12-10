@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Merck & Co.",
+  "url": "https://fr.wikipedia.org/wiki/Merck_%26_Co.",
+  "description_courte": "laboratoire pharmaceutique américain",
+  "langue": "fr",
+  "resume": "Merck & Co. Inc. ou Merck Sharp and Dohme (MSD) est un laboratoire pharmaceutique américain. Société employant 68 000 personnes dans le monde, elle est l'une des cinq plus grandes sociétés pharmaceutiques mondiales. Ancienne filiale américaine du groupe Merck KGaA, elle est autonome depuis 1917, et n’a plus aucun lien avec son ancien groupe.",
+  "activites": [
+   {
+    "titre": "Principaux produits",
+    "texte": "Gardasil, un vaccin contre les HPV 6, 11, 16 et 18. Ezetrol (ézétimibe), premier inhibiteur de l'absorption intestinale du cholestérol (avec Schering Plough) prescrit dans le traitement de l'hypercholestérolémie en association avec une statine. Isentress, premier inhibiteur de l'intégrase du VIH. RotaTeq, vaccin contre le rotavirus. Vioxx, prescrit dans le traitement de l'arthrose. Zocor (simvastatine), première statine, prescrit dans le traitement de l'hypercholestérolémie. Singulair (montélukast), inhibiteur des leucotriènes, prescrit contre l'asthme."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Drug Manufacturers - General",
+  "siege": "Rahway, United States",
+  "effectif": 73000,
+  "site": "https://www.merck.com",
+  "dirigeant": "Mr. Robert M. Davis J.D. (Chairman, President & CEO)",
+  "resume_en": "Merck & Co., Inc. operates as a healthcare company worldwide. It offers human health pharmaceutical for various areas under the Keytruda, Keytruda Qlex, Welireg, Gardasil, ProQuad, M-M-R II, Varivax, Vaxneuvance, Capvaxive, RotaTeq, Pneumovax 23, Bridion, Prevymis, Dificid, Zerbaxa, Winrevair, Adempas/ Verquvo, Ohtuvayre, Lagevrio, Isentress/Isentress HD, Delstrigo, Pifeltro, Belsomra, Januvia, and Janumet brands. The company also provides veterinary pharmaceuticals, vaccines and health management solutions and services, such as livestock products under the Nuflor, Bovilis/Vista, Bovilis Cryptium, Banamine, Estrumate, Matrix, Resflor, Zuprevo, Revalor, Safe-Guard, M+Pac, Porcilis, Circumvent, Nobilis/Innovax, Paracox and Coccivac, Exzolt, Slice, Imvixa, Clynav, Aquavac/Norvax, Aquaflor, Flexolt brands; Allflex Livestock Intelligence solutions; and companion animal products under the Bravecto One-Month, Bravecto Injectable/Quantum, Bravecto TriUNO, Bravecto Plus, Sentinel Spectrum, Sentinel Flavor Tabs, Numelvi, Optimmune, Nobivac NXT, GilvetMab, Otomax, Mometamax, Mometamax Ultra, Posatex, Caninsulin/Vetsulin, Panacur, Safeguard, Regumate, Prestige, Scalibor/Exspot, Sure Petcare, and Home Again brands.",
+  "capitalisation": 344641372160,
+  "chiffre_affaires": 67377999872,
+  "ebitda": 29492000768,
+  "resultat_net": 2452999936,
+  "marge_nette": 0.03641,
+  "marge_operationnelle": 0.35161,
+  "croissance_ca": 0.047,
+  "roe": 0.05057,
+  "dette_fp": 1.19928,
+  "per": 139.8,
+  "per_prev": 15.594029,
+  "rendement_div": 0.023676977,
+  "beta": 0.14,
+  "devise_comptes": "USD"
+ }
+}

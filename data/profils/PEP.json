@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "PepsiCo",
+  "url": "https://fr.wikipedia.org/wiki/PepsiCo",
+  "description_courte": "firme transnationale américaine",
+  "langue": "fr",
+  "resume": "Pepsico, anciennement Pepsi-Cola Company, est une multinationale américaine spécialisée dans le secteur agroalimentaire. PepsiCo est en 2023 la deuxième entreprise agroalimentaire mondiale, après Nestlé, et la première entreprise agroalimentaire d'Amérique du Nord par son chiffre d'affaires. Le groupe commercialise des boissons (Pepsi, 7 Up, KAS, Mirinda, Gatorade, Mountain Dew), des jus (Tropicana, détenu à 39 %), du thé (Lipton Tea), de l'eau en bouteille (Aquafina) et des snacks (Lay's, Doritos, Cheetos, Quaker Oats). Il possède également le fabricant de machines à eau gazeuse Soda Stream. Le groupe est coté en bourse au NASDAQ. Son siège est à Purchase dans l’État de New York.",
+  "activites": [
+   {
+    "titre": "Organisation",
+    "texte": "PepsiCo se divise en quatre parties, dont deux concernent des activités spécifiques au continent américain : PepsiCo Americas Foods (snacks) et PepsiCo Americas Beverages (boissons). PepsiCo Asia, Middle East & Africa et PepsiCo Europe, quant à elles, regroupent les activités du groupe sans différenciation. PepsiCo est présent dans 200 pays et gère 200 marques différentes."
+   },
+   {
+    "titre": "Marques",
+    "texte": "PepsiCo possède certaines marques aux États-Unis qu'il ne possède pas à l'international, et inversement. Par exemple, 7 Up n'appartient pas à PepsiCo aux États-Unis. En revanche, dans les autres pays, c'est une filiale à part entière. Pepsi ; 7 Up : en dehors des États-Unis ; Mirinda ; Rockstar ; Benenuts : Bugles ou 3D, Fritelle et Twinuts ; Frito-Lay : Cheetos, Doritos, Fritos, Hostess, Lay's (Ruffles), Miss Vickie's, Smartfood, Stacy's, Tostitos ; Fruit'vita ; Kas ; Lipton Ice tea : marque appartenant au groupe Unilever mais dont Pepsico assure la commercialisation ; Mountain Dew ; Quaker : Gatorade ; Tropicana : Alvalle, Looza."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Beverages - Non-Alcoholic",
+  "siege": "Purchase, United States",
+  "effectif": 306000,
+  "site": "https://www.pepsico.com",
+  "dirigeant": "Mr. Ramon Luis Laguarta (Chairman & CEO)",
+  "resume_en": "PepsiCo, Inc. engages in the manufacture, marketing, distribution, and sale of various beverages and convenient foods worldwide. The company operates through six segments: PepsiCo Foods North America; PepsiCo Beverages North America; International Beverages Franchise; Europe, Middle East and Africa; Latin America Foods; and Asia Pacific Foods. It offers cereals, chips, dips, granola bars, oatmeal, pasta, rice, and syrups and mixes; refrigerated dips and spreads; beverage concentrates, fountain syrups, and finished goods; and ready-to-drink tea and coffee products. The company also provides SodaStream sparkling water makers and related products, as well as various dairy products under the Agusha, Chudo, and Domik v Derevne brands. It serves wholesale and other distributors, foodservice customers, grocery stores, drug stores, convenience stores, discount/dollar stores, mass merchandisers, membership stores, hard discounters, e-commerce retailers and authorized independent bottlers, and others through a network of direct-store-delivery, customer warehouse, and distributor networks, as well as directly to consumers through e-commerce platforms and retailers. PepsiCo, Inc. was founded in 1898 and is based in Purchase, New York.",
+  "capitalisation": 181626142720,
+  "chiffre_affaires": 98241003520,
+  "ebitda": 19171000320,
+  "resultat_net": 10896000000,
+  "marge_nette": 0.11091,
+  "marge_operationnelle": 0.16046,
+  "croissance_ca": 0.056,
+  "roe": 0.52187,
+  "dette_fp": 2.30716,
+  "per": 16.849558,
+  "per_prev": 15.5132065,
+  "rendement_div": 0.042539936,
+  "beta": 0.305,
+  "devise_comptes": "USD"
+ }
+}

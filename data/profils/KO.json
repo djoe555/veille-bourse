@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Coca-Cola",
+  "url": "https://fr.wikipedia.org/wiki/Coca-Cola",
+  "description_courte": "marque de soda du groupe Coca-Cola",
+  "langue": "fr",
+  "resume": "Coca-Cola, parfois abrégé Coca ou Cola dans les pays francophones ou Coke en Amérique du Nord et dans certains pays européens et africains, est une marque américaine de soda de type cola fabriquée par The Coca-Cola Company. Cette marque a été déposée en 1886. Ce nom provient de deux ingrédients utilisés pour sa composition originelle : la feuille de coca et la noix de kola.",
+  "activites": [
+   {
+    "titre": "Description du produit",
+    "texte": "La formule du Coca-Cola actuelle n'est pas communiquée par la firme au nom du secret industriel. Celle de Pemberton, ayant fait l'objet d'un brevet, est en revanche maintenant dans le domaine public, bien qu'interdite de fabrication compte tenu de ses ingrédients. La firme, depuis sa création, entretient un certain mystère sur sa recette. Le document repose depuis 2011 dans le musée de l'entreprise, World of Coca-Cola, situé à Atlanta."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Beverages - Non-Alcoholic",
+  "siege": "Atlanta, United States",
+  "effectif": 65900,
+  "site": "https://www.coca-colacompany.com",
+  "dirigeant": "Mr. Henrique  Braun (CEO & Director)",
+  "resume_en": "The Coca-Cola Company, a beverage company, manufactures and sells various nonalcoholic beverages in the United States and internationally. The company provides Trademark Coca-Cola, sparkling soft drinks and flavors; water, sports, coffee, and tea; juice, value-added dairy, and plant-based beverages; and emerging beverages. It also offers beverage concentrates and syrups, as well as fountain syrups to fountain retailers comprising restaurants and convenience stores. The company sells its products under the Coca-Cola, Diet Coke/Coca-Cola Light, Coca-Cola Zero Sugar, caffeine free Diet Coke, Cherry Coke, Fanta, Sprite, Simply, Fanta Orange, Fanta Zero Orange, Fanta Zero Sugar, Fanta Apple, Sprite Zero Sugar, Simply Orange, Simply Apple, Simply Grapefruit, Fresca, Schweppes, Thums Up, Aquarius, Ayataka, BODYARMOR, Ciel, Costa, Crystal, Dasani, Fuze Tea, Georgia, glacéau smartwater, glacéau vitaminwater, Gold Peak, I LOHAS, Powerade, Topo Chico, Core Power, Del Valle, fairlife, innocent, Maaza, Minute Maid, Minute Maid Pulpy, Santa Clara, and dogadan brands. It operates through a network of independent bottling partners, distributors, wholesalers, and retailers, as well as through bottling and distribution operators. The Coca-Cola Company was founded in 1886 and is headquartered in Atlanta, Georgia.",
+  "capitalisation": 406164111360,
+  "chiffre_affaires": 51053998080,
+  "ebitda": 17443999744,
+  "resultat_net": 14629000192,
+  "marge_nette": 0.28654,
+  "marge_operationnelle": 0.32172,
+  "croissance_ca": 0.074,
+  "roe": 0.40592998,
+  "dette_fp": 1.07449,
+  "per": 27.687683,
+  "per_prev": 26.718908,
+  "rendement_div": 0.021856785,
+  "beta": 0.262,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Mastercard",
+  "url": "https://fr.wikipedia.org/wiki/Mastercard",
+  "description_courte": "société de carte de crédit américaine",
+  "langue": "fr",
+  "resume": "Mastercard Incorporated (NYSE : MA) est une entreprise américaine de système de paiement/retrait dont le siège est à Purchase, New York. Jusqu'en 2006, c'était une société coopérative détenue par plus de 25 000 institutions financières. Depuis, elle est une société cotée en Bourse.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Credit Services",
+  "siege": "Purchase, United States",
+  "effectif": 39800,
+  "site": "https://www.mastercard.com",
+  "dirigeant": "Mr. Michael  Miebach (CEO, President & Director)",
+  "resume_en": "Mastercard Incorporated, a technology company, provides transaction processing and other payment-related products and services in the United States and internationally. The company offers products and services for account holders, merchants, financial institutions, digital partners, businesses, governments, and other organizations, such as programs that enable issuers to provide consumers with credits to defer payments; payment products and solutions that allow its customers to access funds in deposit and other accounts; prepaid programs services; consumer bill payment services; and commercial credit, debit, and prepaid payment products and solutions. It also provides solutions that enable businesses or governments to make payments to businesses, including Virtual Card Number, which is generated dynamically from an existing account and leverages the credit limit of the funding account; and a platform to optimize supplier payment enablement campaigns for financial institutions. In addition, the company offers Mastercard Move, which partners with digital messaging and payment platforms to enable consumers to send money directly within applications to other consumers; and partners with central banks, fintechs, and financial institutions, as well as enables various cross-border payment flows.",
+  "capitalisation": 579236331520,
+  "chiffre_affaires": 36288000000,
+  "ebitda": 23029000192,
+  "resultat_net": 16958000128,
+  "marge_nette": 0.46732,
+  "marge_operationnelle": 0.60069,
+  "croissance_ca": 0.14,
+  "roe": 2.31366,
+  "dette_fp": 3.5516300000000003,
+  "per": 34.792778,
+  "per_prev": 28.707373,
+  "rendement_div": 0.0051426035,
+  "beta": 0.752,
+  "devise_comptes": "USD"
+ }
+}

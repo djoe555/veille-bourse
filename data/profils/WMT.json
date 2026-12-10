@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Walmart",
+  "url": "https://fr.wikipedia.org/wiki/Walmart",
+  "description_courte": "entreprise américaine de grande distribution",
+  "langue": "fr",
+  "resume": "Walmart Inc. est une multinationale américaine spécialisée dans la grande distribution, fondée par Sam Walton. Lancée en 1962, l'entreprise s'est développée en Arkansas, avant de dominer le marché américain et commencer à s'internationaliser en 1991. Aujourd'hui, Walmart est le 1er groupe mondial de la grande distribution. En 2026, son chiffre d'affaires dépasse les 700 milliards de dollars, ce qui en fait la deuxième entreprise mondiale en chiffre d'affaires, juste derrière Amazon. Avec 2,1 millions de salariés travaillant dans 11 000 magasins, Walmart est le premier employeur privé au monde. Le groupe tire 80 % de son chiffre d'affaires des États-Unis. À l'étranger, ses premiers marchés sont le Mexique (2 634), l'Amérique centrale (855 magasins), la Chine (434 magasins) et le Canada (408 magasins). Certaines de ses tentatives de développement, notamment au Japon ou en Allemagne, ont échoué, parfois pour des raisons culturelles. Utilisé comme symbole du capitalisme américain et de ses dérives supposées, le groupe est critiqué aux États-Unis et à l'étranger pour son impact sur le petit commerce, ainsi que pour la pression extrême qu'il exerce sur les fournisseurs. Walmart est coté à la Bourse de New York. Son siège est situé à Bentonville, en Arkansas.",
+  "activites": [
+   {
+    "titre": "Organisation de l'entreprise",
+    "texte": "L'entreprise est axée sur trois réseaux principaux de distribution : Wal-Mart Stores, Division U.S. Sam's Club, et Wal-Mart International. L'entreprise fonctionne avec neuf tailles de magasins différentes : supercenters, food and drugs, general merchandise stores, bodegas (petits commerçants), cash and carry stores, membership warehouse clubs, apparel stores, soft discount stores et restaurants."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Discount Stores",
+  "siege": "Bentonville, United States",
+  "effectif": 2100000,
+  "site": "https://www.stock.walmart.com",
+  "dirigeant": "Mr. John R. Furner (President, CEO & Director)",
+  "resume_en": "Walmart Inc. engages in the operation of retail and wholesale stores and clubs, ecommerce websites, and mobile applications worldwide. The company operates through three segments: Walmart U.S., Walmart International, and Sam's Club U.S. It operates supercenters, supermarkets, warehouse clubs, cash and carry stores, and discount stores under Walmart and Walmart Neighborhood Market brands; membership-only warehouse clubs; and ecommerce websites, such as walmart.com.mx, walmart.ca, flipkart.com, PhonePe and other sites. It offers grocery items, including dry grocery, snacks, dairy, meat, produce, deli and bakery, frozen foods, alcoholic and nonalcoholic beverages, as well as consumables, such as health and beauty aids, pet supplies, household chemicals, paper goods, and baby products; and fuel and other categories. In addition, it is involved in the provision of health and wellness products covering pharmacy, optical and hearing services, over-the-counter drugs, and protein and nutrition products; and home, hardlines, and seasonal items, including home improvement, outdoor living, gardening, furniture, apparel, jewelry, tools and power equipment, housewares, toys, and mattresses. Further, the company offers consumer electronics and accessories, software, video games, office supplies, appliances, and third-party gift cards.",
+  "capitalisation": 985097240576,
+  "chiffre_affaires": 745178988544,
+  "ebitda": 45858000896,
+  "resultat_net": 20878000128,
+  "marge_nette": 0.02802,
+  "marge_operationnelle": 0.04073,
+  "croissance_ca": 0.052,
+  "roe": 0.20552999,
+  "dette_fp": 0.77307,
+  "per": 45.074276,
+  "per_prev": 38.53576,
+  "rendement_div": 0.0076453807,
+  "beta": 0.508,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Caterpillar",
+  "url": "https://fr.wikipedia.org/wiki/Caterpillar",
+  "description_courte": "entreprise américaine",
+  "langue": "fr",
+  "resume": "Caterpillar Inc est un groupe industriel américain, fabriquant des machines dans les domaines de la construction, des mines et de l'énergie. Ce manufacturier fabrique des bulldozers (bouteurs), des chargeurs sur pneus, des pelles mécaniques hydrauliques, des tombereaux, des décapeuses (scrapers), des moteurs Diesel ainsi que des groupes électrogènes. La marque est aussi connue par ses produits dérivés, notamment des chaussures, des sacs, des vêtements et des smartphones tout-terrain, fabriqués pour Caterpillar par d'autres entreprises.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Farm & Heavy Construction Machinery",
+  "siege": "Irving, United States",
+  "effectif": 118000,
+  "site": "https://www.caterpillar.com",
+  "dirigeant": "Mr. Joseph E. Creed CPA (Chairman & CEO)",
+  "resume_en": "Caterpillar Inc. provides construction and mining equipment, off-highway diesel and natural gas engines, industrial gas turbines, and diesel-electric locomotives in the United States and internationally. The Construction Industries segment offers asphalt pavers, cold planers, compactors, forestry machines, material handlers, motor graders, pipelayers, road reclaimers, telehandlers, track-type tractors, and track and wheel excavators; backhoe, compact track, skid steer, track-type, and wheel loaders; and related parts and work tools. Its Resource Industries segment provides electric rope and hydraulic shovels, draglines, rotary drills, hard rock vehicles, mining trucks, wheel loaders, off-highway and articulated trucks, wide-body trucks, wheel tractor scrapers and dozers, and landfill and soil compactors; machinery components, and wear and maintenance components; and technology products and services for fleet management, equipment management analytics, autonomous machine capabilities, safety services, and mining performance solutions. The Energy & Transportation segment offers reciprocating engine powered generator sets; reciprocating engines, drivetrain, and integrated systems and solutions; centrifugal gas compressors and related services; and diesel-electric locomotive components, and other rail-related products.",
+  "capitalisation": 243472138240,
+  "chiffre_affaires": 77772996608,
+  "ebitda": 16949999616,
+  "resultat_net": 11831000064,
+  "marge_nette": 0.15212,
+  "marge_operationnelle": 0.18761,
+  "croissance_ca": 0.173,
+  "roe": 0.56135,
+  "dette_fp": 2.10413,
+  "per": 20.464231,
+  "per_prev": 16.541883,
+  "rendement_div": 0.01092421,
+  "beta": 1.654,
+  "devise_comptes": "USD"
+ }
+}

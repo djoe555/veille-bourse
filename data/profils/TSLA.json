@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Tesla (automobile)",
+  "url": "https://fr.wikipedia.org/wiki/Tesla_(automobile)",
+  "description_courte": "constructeur de véhicules électriques, de batteries et de panneaux photovoltaïques",
+  "langue": "fr",
+  "resume": "Tesla Inc. est un constructeur automobile de voitures électriques fondé en 2003 à San Carlos, en Californie, par Martin Eberhard et Marc Tarpenning. Entré au capital en 2004, Elon Musk, son actuel dirigeant, en a fait un constructeur automobile connu du grand public par un marketing de large envergure. La marque se fait connaître notamment par ses promesses de proposer des véhicules se déplaçant en pilotage automatique, bien que les véhicules Tesla ne proposent qu’une assistance à la conduite. L'entreprise s'est diversifiée dans les solutions énergétiques sous la forme notamment de batteries stationnaires, appelées « powerwall » pour le secteur résidentiel et « powerpack » pour le secteur industriel. En 2016, la fusion avec l'entreprise SolarCity ajoute à son portefeuille de produits les panneaux et tuiles photovoltaïques. En 2021, Tesla devient le constructeur automobile le plus valorisé du monde occidental et sa capitalisation boursière dépasse 1 000 milliards de dollars. Au quatrième trimestre 2023, Tesla perd sa place de premier constructeur de voitures électriques, dépassé par le fabricant chinois BYD.",
+  "activites": [
+   {
+    "titre": "Services",
+    "texte": "Tesla perçoit des revenus de services de la part des clients après l'achat initial du véhicule ; ces revenus atteignent près de 500 millions de dollars au deuxième trimestre 2020. Plusieurs services sont prévus à l'avenir : le réseau Tesla, l'Autopilot sous forme d'abonnement et le paiement pour activer une borne Wi-Fi dans la voiture."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Auto Manufacturers",
+  "siege": "Austin, United States",
+  "effectif": 134785,
+  "site": "https://www.tesla.com",
+  "dirigeant": "Mr. Elon R. Musk (Co-Founder, Technoking of Tesla, CEO & Director)",
+  "resume_en": "Tesla, Inc. designs, develops, manufactures, leases, and sells electric vehicles, and energy generation and storage systems in the United States, China, and internationally. The company operates in two segments, Automotive; and Energy Generation and Storage. The company offers electric vehicles, as well as sells automotive regulatory credits; and non-warranty maintenance services and collision, automotive insurance services, as well as part sales and retail merchandise sale. It also provides sedans and sport utility vehicles through direct and used vehicle sales, a network of Tesla Superchargers, and in-app upgrades; purchase financing and leasing services; services for electric vehicles through its company-owned service locations and Tesla mobile service technicians; and vehicle limited warranties and extended service plans. In addition, the company engages in the design, manufacture, installation, sale, and leasing of solar energy generation and energy storage products, and related services to residential, commercial, and industrial customers and utilities through its website, stores, and galleries, as well as through a network of channel partners.",
+  "capitalisation": 1373306748928,
+  "chiffre_affaires": 103569997824,
+  "ebitda": 10227999744,
+  "resultat_net": 3220000000,
+  "marge_nette": 0.031070001,
+  "marge_operationnelle": 0.03403,
+  "croissance_ca": -0.002,
+  "roe": 0.03844,
+  "dette_fp": 0.18295000000000003,
+  "per": 386.03333,
+  "per_prev": 160.47649,
+  "rendement_div": 0.0,
+  "beta": 1.713,
+  "devise_comptes": "USD"
+ }
+}

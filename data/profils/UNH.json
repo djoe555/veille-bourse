@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "UnitedHealth",
+  "url": "https://fr.wikipedia.org/wiki/UnitedHealth",
+  "description_courte": "société américaine d'assurance et de soins de santé à but lucratif",
+  "langue": "fr",
+  "resume": "UnitedHealth Group Inc. est une compagnie d'assurance américaine à but lucratif spécialisée dans la santé fondée en 1977 par Richard T. Burke. En 2018, elle est la plus importante entreprise au monde dans le domaine de la santé, avec un chiffre d'affaires dépassant 226,2 milliards de dollars et près de 115 millions de clients. Le groupe United Health est coté en bourse et actif presque exclusivement aux États-Unis. Son siège est basé à Minnetonka, dans le Minnesota.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Assurance santé. Prestations de gestion de régimes d'assurance médicaments, gestion administrative (remboursements, traitement des réclamations des patients). Prestations de services informatiques."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Healthcare Plans",
+  "siege": "Eden Prairie, United States",
+  "effectif": 390000,
+  "site": "https://www.unitedhealthgroup.com",
+  "dirigeant": "Mr. Stephen J. Hemsley (CEO & Non-Independent Non-Executive Chairman)",
+  "resume_en": "UnitedHealth Group Incorporated operates as a health care company in the United States and internationally. It operates through four segments: Optum Health, Optum Insight, Optum Rx; and UnitedHealthcare. The Optum Health segment provides care delivery, care management, wellness and consumer engagement, and health financial services with patients, consumers, care delivery systems, providers, employers, payers, and public-sector entities. The Optum Insight segment offers software and information products, advisory consulting arrangements, and managed services outsourcing contracts to hospital systems, physicians, health plans, public entities, life sciences companies and other organizations. The Optum Rx segment provides pharmacy care services and programs, including retail network contracting, home delivery, specialty and community health pharmacy services, infusion, and purchasing and clinical capabilities, as well as develops programs in the areas of step therapy, formulary management, drug adherence, and disease and drug therapy management. The UnitedHealthcare segment offers consumer-oriented health benefit plans and services for national employers, public sector employers, mid-sized employers, small businesses, and individuals; Medicaid plans, including Temporary Assistance to Needy Families; Children's Health Insurance Programs; Dual SNPs; Long-Term Services and Supports; Aged, Blind and Disabled; and other federal, state, and community health care programs.",
+  "capitalisation": 313581043712,
+  "chiffre_affaires": 450059010048,
+  "ebitda": 28903000064,
+  "resultat_net": 15884000256,
+  "marge_nette": 0.03529,
+  "marge_operationnelle": 0.058530003,
+  "croissance_ca": -0.004,
+  "roe": 0.15773,
+  "dette_fp": 0.70426,
+  "per": 20.0786,
+  "per_prev": 14.91847,
+  "rendement_div": 0.025189059,
+  "beta": 0.557,
+  "devise_comptes": "USD"
+ }
+}

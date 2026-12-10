@@ -1,0 +1,34 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Northrop Grumman",
+  "url": "https://fr.wikipedia.org/wiki/Northrop_Grumman",
+  "description_courte": "constructeur aéronautique américain",
+  "langue": "fr",
+  "resume": "Northrop Grumman Corporation est un conglomérat américain né de la fusion entre Northrop et Grumman en 1994 dont les activités tournent autour des secteurs de l'aéronautique et de la défense : aéronautique, espace, électronique, etc. Son siège social est situé à Los Angeles. Elle emploie plus de 97 000 salariés en 2021 et est en 2026 la quatrième entreprise d'armement dans le monde.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Aerospace & Defense",
+  "siege": "Falls Church, United States",
+  "effectif": 95000,
+  "site": "https://www.northropgrumman.com",
+  "dirigeant": "Ms. Kathy J. Warden (Chair, CEO & President)",
+  "resume_en": "Northrop Grumman Corporation operates as an aerospace and defense technology company in the United States, Asia/Pacific, Europe, and internationally. It operates through four segments: Aeronautics Systems, Defense Systems, Mission Systems and Space Systems. The Aeronautics Systems segment designs, develops, produces, integrates, sustains, and modernizes aircraft systems. This segment also offers unmanned autonomous aircraft systems, including high-altitude long-endurance strategic, surveillance and reconnaissance systems; and strategic long-range strike aircraft, tactical fighter and air dominance aircraft, and airborne battle management and command and control systems. Its Defense Systems segment designs, develops, integrates, and produces strategic deterrent systems, tactical weapons, and missile defense solutions; and provides sustainment, modernization, and training services for manned and unmanned aircraft and electronics systems. This segment also offers strategic missiles; integrated all-domain command and control systems; precision strike weapons; tactical solid rocket motors, and high-speed air-breathing and hypersonic systems; high-performance gun systems, ammunition, precision munitions, and advanced fuzes; and sustainment, operation, and modernization.",
+  "capitalisation": 81297121280,
+  "chiffre_affaires": 43591000064,
+  "ebitda": 7312999936,
+  "resultat_net": 4520000000,
+  "marge_nette": 0.103690006,
+  "marge_operationnelle": 0.1328,
+  "croissance_ca": 0.067,
+  "roe": 0.26073998,
+  "dette_fp": 0.9312699999999999,
+  "per": 18.063604,
+  "per_prev": 19.112902,
+  "rendement_div": 0.01670949,
+  "beta": -0.131,
+  "devise_comptes": "USD"
+ }
+}

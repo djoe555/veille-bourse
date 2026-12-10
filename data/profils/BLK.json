@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "BlackRock",
+  "url": "https://fr.wikipedia.org/wiki/BlackRock",
+  "description_courte": "société américaine de gestion d'actifs",
+  "langue": "fr",
+  "resume": "BlackRock est une société multinationale américaine spécialisée dans la gestion d'actifs, dont le siège social est situé à New York. Fondée en 1988, elle est devenue le plus important gestionnaire d'actifs au monde, avec près de 12 000 milliards de dollars d'encours au 31 décembre 2024. BlackRock fournit des solutions d’investissement, de conseil et de gestion des risques de financement. Les activités sont concentrées aux États-Unis, où un peu plus de la moitié du chiffre d'affaires est réalisé. BlackRock a réalisé une forte croissance des actifs sous gestion depuis 2005. Fin 2024, la société emploie 20 000 collaborateurs présents dans 89 bureaux à travers 38 pays pour une clientèle répartie dans plus d'une centaine de pays. BlackRock est cotée à la Bourse de New York depuis 1999. Le principal actionnaire de BlackRock a longtemps été PNC Financial Services avec une participation de 21 % à la fin de l'année 2017. En mai 2020, PNC vend la quasi-totalité de sa participation pour 14,4 milliards de dollars américains. La banque transfère 500 000 actions BlackRock à la Fondation PNC.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "BlackRock est une société de gestion d'actifs cotée en bourse, avec des activités diversifiées. Au 31 décembre 2019, la valeur des actifs gérés par la société s’élève à 7 429 milliards de dollars. BlackRock n'est pas un fonds de pension, ni un fonds spéculatif. Elle collecte de l’argent auprès d’investisseurs institutionnels pour l’investir sur les marchés financiers, en leur nom. La société sert un large éventail de clients institutionnels, tels que des compagnies d’assurances et des banques. En 2019, les actifs de BlackRock détenus par des particuliers représentent 10 % de la valeur des actifs à long terme gérés par BlackRock, contre 57 % pour les clients institutionnels et 33 % pour les fonds indiciels cotés en bourse iShares."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Asset Management",
+  "siege": "New York, United States",
+  "effectif": 26000,
+  "site": "https://www.blackrock.com",
+  "dirigeant": "Mr. Laurence Douglas Fink (Founder, CEO & Chairman)",
+  "resume_en": "BlackRock, Inc. is a publicly owned investment manager. The firm primarily provides its services to institutional, intermediary, and individual investors including corporate, public, union, and industry pension plans, insurance companies, third-party mutual funds, endowments, public institutions, governments, foundations, charities, sovereign wealth funds, corporations, official institutions, and banks. It also provides global risk management and advisory services. The firm manages separate client-focused equity, fixed income, and balanced portfolios. It also launches and manages open-end and closed-end mutual funds, offshore funds, unit trusts, and alternative investment vehicles including structured funds. The firm launches equity, fixed income, balanced, and real estate mutual funds. It also launches equity, fixed income, balanced, currency, commodity, and multi-asset exchange traded funds. The firm also launches and manages hedge funds. It invests in the public equity, fixed income, real estate, currency, commodity, and alternative markets across the globe. The firm primarily invests in growth and value stocks of small-cap, mid-cap, SMID-cap, large-cap, and multi-cap companies. It also invests in dividend-paying equity securities.",
+  "capitalisation": 170904256512,
+  "chiffre_affaires": 28541999104,
+  "ebitda": 12001999872,
+  "resultat_net": 6912000000,
+  "marge_nette": 0.24216999,
+  "marge_operationnelle": 0.36725,
+  "croissance_ca": 0.191,
+  "roe": 0.11607,
+  "dette_fp": 0.2211,
+  "per": 25.101496,
+  "per_prev": 17.088017,
+  "rendement_div": 0.01965757,
+  "beta": 1.361,
+  "devise_comptes": "USD"
+ }
+}

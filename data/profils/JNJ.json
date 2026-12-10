@@ -1,0 +1,47 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Johnson & Johnson",
+  "url": "https://fr.wikipedia.org/wiki/Johnson_%26_Johnson",
+  "description_courte": "fabricant multinational américain de produits pharmaceutiques et de dispositifs médicaux",
+  "langue": "fr",
+  "resume": "Johnson & Johnson est une entreprise pharmaceutique américaine fondée en 1886. Elle produit du matériel pharmaceutique et médical, et fournit également des services connexes aux consommateurs ainsi qu'aux professionnels de santé. Le siège social de la société est établi à New Brunswick, dans l’État du New Jersey. L’entreprise, qui possède 250 filiales, est présente dans 60 pays à travers le monde. Ses produits sont commercialisés dans plus de 175 pays. Le capital boursier de cette entreprise entre dans la composition du Dow Jones et cette société est recensée dans le « Fortune 500 ». Johnson & Johnson possède de nombreuses marques de médicaments et de fournitures de premier secours. Ses principaux concurrents sont Abbvie, GlaxoSmithKline, Pfizer et Procter & Gamble.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Produits pharmaceutiques : médicaments destinés au traitement des maladies cardio-vasculaires, oncologiques, gastro-intestinales, immunitaires, neurologiques, dermatologiques. Produits et équipements médicaux : systèmes de diagnostic, produits orthopédiques et gynécologiques, matériel chirurgical, etc. destinés aux professionnels de la santé. Produits de grande consommation, produits ophtalmologiques, nutritionnels, de soins de la personne, d'hygiène féminine, de soins pour bébés."
+   },
+   {
+    "titre": "Filiales",
+    "texte": "Johnson & Johnson est un groupe très diversifié et possède au moins 250 filiales que l'on regroupe sous le nom de Johnson & Johnson Family of Compagnies."
+   },
+   {
+    "titre": "Marques",
+    "texte": "Bien que connue essentiellement en Amérique du Nord, cette diversité de marques et de produits entre dans la stratégie internationale de la firme, qui se définit comme étant « dans le monde, le fabricant fournissant aussi bien la gamme de produits la plus complète et la plus large en matière de soins médicaux que les services s'y rapportant, afin de satisfaire les marchés des consommateurs, de la pharmaceutique et des professionnels »."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Drug Manufacturers - General",
+  "siege": "New Brunswick, United States",
+  "effectif": 138200,
+  "site": "https://www.jnj.com",
+  "dirigeant": "Mr. Joaquin  Duato (CEO & Chairman)",
+  "resume_en": "Johnson & Johnson, together with its subsidiaries, engages in the research and development, manufacture, and sale of a range of products in the healthcare field worldwide. It operates in two segments, Innovative Medicine and MedTech. The Innovative Medicine segment offers products for various therapeutic areas, such as oncology, immunology, neuroscience, pulmonary hypertension, infectious diseases, and cardiovascular and metabolism distributed through retailers, wholesalers, distributors, hospitals, and healthcare professionals for prescription use. The MedTech segment provides a portfolio of products used in the surgery, orthopedic, cardiovascular, and vision fields distributed through wholesalers, hospitals and retailers, and used in the professional fields by physicians, nurses, hospitals, eye care professionals and clinics. This segment also offers products and enabling technologies that support joint reconstruction, trauma, spine, sports related injuries, and others, as well as open, laparoscopic, and robotic surgical procedures; instrumentation, energy devices, stapling systems, wound closure, biosurgery products, and digital and robotic technologies; breast aesthetics and reconstruction; contact lenses under the ACUVUE brand; intraocular lenses for cataract surgery, and other products used in cataract and refractive procedures under the TECNIS brand. The company was founded in 1886 and is based in New Brunswick, New Jersey.",
+  "capitalisation": 626574753792,
+  "chiffre_affaires": 99334995968,
+  "ebitda": 34502000640,
+  "resultat_net": 16094999552,
+  "marge_nette": 0.16203,
+  "marge_operationnelle": 0.26588,
+  "croissance_ca": 0.059,
+  "roe": 0.20018,
+  "dette_fp": 0.54767,
+  "per": 39.67683,
+  "per_prev": 23.053316,
+  "rendement_div": 0.019806439,
+  "beta": 0.204,
+  "devise_comptes": "USD"
+ }
+}

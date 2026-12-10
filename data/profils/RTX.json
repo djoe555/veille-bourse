@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "RTX Corporation",
+  "url": "https://fr.wikipedia.org/wiki/RTX_Corporation",
+  "description_courte": "producteur américain d'armement",
+  "langue": "fr",
+  "resume": "RTX Corporation, anciennement Raytheon Technologies Corporation, est une entreprise américaine qui développe et fabrique des produits dans le domaine de l'aérospatial et de la défense. En 2026, elle se classe au second rang mondial pour la production d'armement.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "La nouvelle entreprise est l'une des plus importantes au monde quant au chiffre d'affaires dans le secteur de l'aérospatiale et de la défense. En 2020, le groupe se classe au 2e rang mondial parmi les industries de défense et de sécurité, ses revenus dans ce domaine s'élèvent à 42 milliards de dollars américains, ce qui représente 65 % de l'ensemble de son chiffre d'affaires."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Aerospace & Defense",
+  "siege": "Arlington, United States",
+  "effectif": 180000,
+  "site": "https://www.rtx.com",
+  "dirigeant": "Mr. Christopher T. Calio J.D. (Chairman & CEO)",
+  "resume_en": "RTX Corporation, an aerospace and defense company, provides systems and services for commercial, military, and government customers worldwide. It operates through three segments: Collins Aerospace (Collins), Pratt & Whitney, and Raytheon. The Collins segment offers aerospace and defense products, and aftermarket services for civil and military aircraft manufacturers and commercial airlines, as well as regional, business, and general aviation, defense, and commercial space operations. This segment designs, manufactures, and supplies electric power generation and management and distribution, environmental control, flight control, air data and aircraft sensing, engine control, and engine nacelle systems, as well as engine components; cabin interiors, including seating, oxygen, food and beverage preparation, storage and galley, lavatory, and wastewater management systems; connected aviation solutions and services; and systems solutions for connected battlespace, test and training range systems, crew escape systems, and simulation and training. It also provides spare parts, overhaul and repair, engineering and technical support, training and fleet management solutions, and asset and information management services.",
+  "capitalisation": 275663716352,
+  "chiffre_affaires": 95986999296,
+  "ebitda": 16960000000,
+  "resultat_net": 8402999808,
+  "marge_nette": 0.08754,
+  "marge_operationnelle": 0.13109,
+  "croissance_ca": 0.111,
+  "roe": 0.1285,
+  "dette_fp": 0.5475800000000001,
+  "per": 33.16234,
+  "per_prev": 25.24584,
+  "rendement_div": 0.013714619,
+  "beta": 0.286,
+  "devise_comptes": "USD"
+ }
+}

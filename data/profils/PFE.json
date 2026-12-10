@@ -1,0 +1,34 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Pfizer",
+  "url": "https://fr.wikipedia.org/wiki/Pfizer",
+  "description_courte": "entreprise pharmaceutique américaine",
+  "langue": "fr",
+  "resume": "Pfizer est une entreprise pharmaceutique américaine fondée en 1849. Présent dans plus de 150 pays, le groupe Pfizer était en 2013 le leader mondial de son secteur avec un chiffre d'affaires de 63,63 milliards de dollars US en 2024, une capitalisation boursière de 287 milliards de dollars en 2022 et des effectifs de 81 800 employés dans le monde, dont 3 000 en France. Pfizer est aussi connu pour ses fusions avec des sociétés concurrentes : Warner-Lambert en 2000, Pharmacia en 2003 et Wyeth en 2009.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Drug Manufacturers - General",
+  "siege": "New York, United States",
+  "effectif": 75000,
+  "site": "https://www.pfizer.com",
+  "dirigeant": "Dr. Albert  Bourla D.V.M., Ph.D. (Chairman of the Board & CEO)",
+  "resume_en": "Pfizer Inc. discovers, develops, manufactures, markets, distributes, and sells biopharmaceutical products in the United States and internationally. It operates in three segments: Biopharma, PC1, and Pfizer Ignite. The company offers internal medicine products, including cardiovascular metabolic diseases products under the Eliquis brand; migraine products under the Nurtec ODT/Vydura and Zavzpret brand; vaccines under the Prevnar family, Abrysvo, Nimenrix, FSME/IMMUN-TicoVac, and Trumenba brands; and Paxlovid for the treatment of COVID-19. It also provides inflammation and immunology products, such as Xeljanz, Enbrel, Cibinqo, Litfulo, Eucrisa, and Velsipity; rare disease products for therapeutic areas comprising amyloidosis, hemophilia, and endocrine diseases under the Vyndaqel family, Genotropin, BeneFIX, Xyntha, Somavert, Ngenla, and Hympavzi brands; and anti-infective and immunoglobulin medicines under the Zavicefta, Octagam, and Panzyga brands. In addition, the company offers oncology products comprising ADCs, small molecules, bispecific, and other immunotherapies for the treatment of cancers, including breast cancer, genitourinary cancer, and hematologic malignancies, as well as melanoma, gastrointestinal, gynecological, and lung cancer under the Ibrance, Xtandi, Padcev, Adcetris, Inlyta, Lorbrena, Bosulif, Tukysa, Braftovi, Mektovi, Orgovyx, Elrexfio, Tivdak, and Talzenna brands.",
+  "capitalisation": 160792870912,
+  "chiffre_affaires": 63623999488,
+  "ebitda": 24937000960,
+  "resultat_net": 4038000128,
+  "marge_nette": 0.06339,
+  "marge_operationnelle": 0.29066,
+  "croissance_ca": -0.004,
+  "roe": 0.04468,
+  "dette_fp": 0.71006,
+  "per": 40.884056,
+  "per_prev": 9.555521,
+  "rendement_div": 0.07578428,
+  "beta": 0.312,
+  "devise_comptes": "USD"
+ }
+}

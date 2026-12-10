@@ -1,0 +1,34 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Berkshire Hathaway",
+  "url": "https://fr.wikipedia.org/wiki/Berkshire_Hathaway",
+  "description_courte": "entreprise américaine",
+  "langue": "fr",
+  "resume": "Berkshire Hathaway (prononcé : /ˈbɝkʃɚ ˈhæθəweɪ/) est un conglomérat et une société d'investissement basé à Omaha dans le Nebraska aux États-Unis. Depuis janvier 2026, le directeur général de la société est Greg Abel. L'ancien président du conseil d'administration était Warren Buffett, décédé le premier décembre 2026. Selon le Forbes Global 2000, elle est classée en 2022 première entreprise mondiale parmi celles qui ont recours à un appel public à l'épargne. Les actions ordinaires de la société sont cotées à la bourse de New York sous les symboles BRK.A et BRK.B. L'assemblée annuelle des actionnaires de Berkshire Hathaway se déroule au CenturyLink Center Omaha, à Omaha ; elle a réuni près de 37 000 personnes au cours de l'assemblée en 2016.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance - Diversified",
+  "siege": "Omaha, United States",
+  "effectif": 387800,
+  "site": "https://www.berkshirehathaway.com",
+  "dirigeant": "Mr. Gregory Edward Abel (CEO, President & Director)",
+  "resume_en": "Berkshire Hathaway Inc., together with its subsidiaries, engages in the insurance, freight rail transportation, and utility businesses. The company provides property, casualty, life, accident, and health insurance and reinsurance; operates railroad systems in North America; generates, transmits, stores, and distributes electricity from natural gas, coal, wind, solar, hydroelectric, nuclear, and geothermal sources; operates natural gas distribution and storage facilities, interstate pipelines, liquefied natural gas facilities, and compressor and meter stations; and holds interest in coal mining assets. It manufactures boxed chocolates and other confectionery products; specialty chemicals, metal cutting tools, and components for aerospace and power generation applications; prefabricated and site-built residential homes, flooring products; insulation, roofing, and engineered products; building and engineered components; paints and coatings; and bricks and masonry products, as well as offers manufactured and site-built home construction, and related lending and financial services. In addition, the company provides recreational vehicles, apparel, footwear, toys, jewelry, custom picture framing products, alkaline batteries, logistics services, and professional aviation training and shared aircraft ownership programs; castings, forgings, fasteners/fastener systems, aerostructures, and precision components; and cobalt, nickel, and titanium alloys.",
+  "capitalisation": 1198760001536,
+  "chiffre_affaires": 395362009088,
+  "ebitda": 119417004032,
+  "resultat_net": 77084000256,
+  "marge_nette": 0.19497,
+  "marge_operationnelle": 0.26602,
+  "croissance_ca": 0.112,
+  "roe": 0.10574,
+  "dette_fp": 0.17126999999999998,
+  "per": 15.9527855,
+  "per_prev": 24.72978,
+  "rendement_div": 0.0,
+  "beta": 0.549,
+  "devise_comptes": "USD"
+ }
+}

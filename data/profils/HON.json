@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Honeywell",
+  "url": "https://fr.wikipedia.org/wiki/Honeywell",
+  "description_courte": "entreprise américaine",
+  "langue": "fr",
+  "resume": "Honeywell International Inc. est une société américaine fondée en 1906. Active à l'origine uniquement en régulation de chauffage, elle intervient aujourd'hui principalement dans le nucléaire (usine Honeywell de transformation de l'uranium), l'aérospatiale, l'automatisation du bâtiment (régulation, supervision technique, contrôle d'accès et sécurité), et la défense (avioniques militaires, etc.). Honeywell est depuis quelques années également un important fournisseur pour l'industrie automobile, notamment depuis le rachat des turbocompresseurs Garrett incluant le site de Thaon-les-Vosges pour la France. En tant qu'équipementier automobile, Honeywell est membre de l'association européenne CLEPA qui fédère les équipementiers automobiles. Honeywell se classait en 2026 au 23e rang mondial pour la production d'armement.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Honeywell profite d'un long savoir-faire industriel très divers, qu'il s'agisse de la gestion des énergies, de l'électronique ou encore des appareils embarqués. À titre d'exemple, leur pied dans l'aérospatiale passe aussi bien par l'électronique embarquée que la gestion de l'air, ou encore la fourniture de boites noires. Honeywell se classait en 2023 au 23e rang mondial pour la production d'armement. Parmi ces produits notables ont peut citer des produits aussi divers que le Prestone ou encore le Honeywell 316, miniordinateur 16 bits construit en 1969."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Conglomerates",
+  "siege": "Charlotte, United States",
+  "effectif": 101000,
+  "site": "https://www.honeywell.com",
+  "dirigeant": "Mr. Vimal M. Kapur (Chairman & CEO)",
+  "resume_en": "Honeywell International Inc. engages in the industrial automation, building automation, and energy and sustainability solutions businesses in the United States, Europe, and internationally. The Industrial Automation segment provides automation control and instrumentation products and services; smart energy products; sensing technologies, including custom-engineered sensors and related services; gas detection technologies and personal protective equipment; and system design automation equipment, as well as software and analytics for manufacturing, distribution, and fulfillment operations. The Building Automation segment provides software applications for building control and optimization; sensors, switches, control systems, and instruments for energy management; access control; video surveillance; fire products; and installation, maintenance, and system upgrade services. The Energy and Sustainability Solutions segment, through its UOP business, delivers licensed process technology, equipment, engineering, catalysts, adsorbents, and services for refining, petrochemicals, low-carbon energy, gas and LNG, and industrial solutions, as well as connectivity, data integration, and software solutions. The company also offers Forge Cognition, a self-contained agentic AI and simulation platform for facility operations. The company was formerly known as AlliedSignal, Inc. Honeywell International Inc. was founded in 1885 and is headquartered in Charlotte, North Carolina.",
+  "capitalisation": 72779833344,
+  "chiffre_affaires": 37743001600,
+  "ebitda": 9018000384,
+  "resultat_net": 8986000384,
+  "marge_nette": 0.18684,
+  "marge_operationnelle": 0.20263,
+  "croissance_ca": 0.013,
+  "roe": 0.44387,
+  "dette_fp": 0.76101,
+  "per": 11.297045,
+  "per_prev": 23.222704,
+  "rendement_div": 0.033244286,
+  "beta": 0.849,
+  "devise_comptes": "USD"
+ }
+}

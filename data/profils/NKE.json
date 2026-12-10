@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Nike",
+  "url": "https://fr.wikipedia.org/wiki/Nike",
+  "description_courte": "équipementier sportif américain",
+  "langue": "fr",
+  "resume": "Nike (prononcé : /najk/ en français ; prononciation originale : /ˈnaɪ.kiː/ en anglais, comme la déesse de la victoire) est une société américaine créée en 1968 par Philip Knight et Bill Bowerman. Basée à Beaverton dans l'Oregon, elle est spécialisée dans la fabrication d'articles de sport (chaussures, vêtements et matériel de sport). Le nom Nike est inspiré de la déesse grecque de la victoire Niké (Nικη), déesse ailée capable de se déplacer à grande vitesse, dont la représentation la plus connue, une statue exposée au Louvre ( Paris ), est la Victoire de Samothrace. La marque a assuré sa notoriété par un logo simple et rapidement reconnaissable : le Swoosh, une virgule posée à l'envers et à l'horizontale ; il a été créé par Carolyn Davidson en 1971 comme une représentation stylisée de l'aile de la déesse. En 2005, Nike réalise 55 % de ses ventes à l'étranger. L'entreprise est actuellement le plus grand équipementier sportif dans le monde avec un chiffre d'affaires de 32,4 milliards de dollars, devant Adidas qui fut le leader incontesté pendant 50 ans. Les plus grands concurrents de Nike sont Adidas (chiffre d'affaires de 19 milliards de dollars et numéro 2 mondial en 2013) et Puma (4,2 milliards en 2013). En septembre 2014, Nike devient le 1er équipementier mondial pour le football devant Adidas.",
+  "activites": [
+   {
+    "titre": "Activité de lobbying",
+    "texte": "En février 2017, la marque lance une campagne publicitaire qui vise clairement la politique du président des États-Unis Donald Trump."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Footwear & Accessories",
+  "siege": "Beaverton, United States",
+  "effectif": 73000,
+  "site": "https://www.nike.com",
+  "dirigeant": "Mr. Elliott J. Hill (CEO, President & Director)",
+  "resume_en": "NIKE, Inc., together with its subsidiaries, designs, develops, markets, and sells athletic footwear, apparel, equipment, accessories, and services for men, women, and kids in North America, Europe, the Middle East, Africa, Greater China, the Asia Pacific, and Latin America. The company offers its products under the NIKE, Jordan, Converse, Jumpman, Chuck Taylor, All Star, One Star, Star Chevron, and Jack Purcell trademarks. It also provides a line of performance equipment and accessories, including bags, socks, sport balls, eyewear, timepieces, digital devices, bats, gloves, protective equipment, and other equipment for sports activities; and sports apparel, as well as sells products to wholesale customers and directly to consumers through NIKE Direct operations; distributes and licenses casual sneakers, apparel, and accessories; and markets apparel with licensed college and professional team and league logos. In addition, the company offers consumer services and experiences, including sport focused events and activations; fitness and activity apps; sport, fitness, and wellness content; and digital services and features in retail stores. It sells its products to footwear stores; sporting goods stores; athletic specialty stores; department stores; skate, tennis, and golf shops; and other wholesale accounts through NIKE-owned retail stores, independent distributors, licensees, sales representatives, and digital platforms.",
+  "capitalisation": 50879254528,
+  "chiffre_affaires": 45890998272,
+  "ebitda": 4893000192,
+  "resultat_net": 3092999936,
+  "marge_nette": 0.0674,
+  "marge_operationnelle": 0.09028,
+  "croissance_ca": -0.043,
+  "roe": 0.21563,
+  "dette_fp": 0.73095,
+  "per": 16.468752,
+  "per_prev": 25.001642,
+  "rendement_div": 0.046524823,
+  "beta": 1.031,
+  "devise_comptes": "USD"
+ }
+}

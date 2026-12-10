@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Procter & Gamble",
+  "url": "https://fr.wikipedia.org/wiki/Procter_%26_Gamble",
+  "description_courte": "multinationale américaine spécialisée dans les biens de consommation courante",
+  "langue": "fr",
+  "resume": "Procter & Gamble est une multinationale américaine spécialisée dans les produits de nettoyage, d'hygiène et de pharmacie. Elle est cotée à la bourse de New York. Le groupe contrôle des marques de rasoirs (Gillette, Braun), de couches (Pampers), de nettoyants (Mr. Propre, Ariel, Swiffer, Tide), de produits d'hygiène féminine (Always), de dentifrice (Crest, Oral-B), de shampoings (Pantene, Head & Shoulders), de désodorisants (Febreze) et de médicaments (Vicks). Son siège est situé à Cincinnati dans l'Ohio.",
+  "activites": [
+   {
+    "titre": "Marques",
+    "texte": "Actonel, médicaments pour lutter contre l'ostéoporose Always, hygiène féminine Ambi Pur, désodorisants (intégrée à Febreze) Ariel, lessive Blend-a-med, dentifrice Bold, détergents Bonux, lessive Bounty, essuie-tout Braun, issue du rachat de Gillette, rasoirs électriques, le petit électroménager ayant été revendu à De'Longhi en 2012 Charmin, papier hygiénique Crest, dentifrice Dash, lessive Dawn, liquide vaisselle Downy (États-Unis)/Lenor (Europe), assouplissant Fairy / Dreft (dans certains pays d'Europe), nettoyant vaisselle Febreze, désodorisants Gain, produits d'entretien Gama, lessive Gillette, rasoirs et produits cosmétiques Gillette Venus, déclinaison de la marque Gillette pour les femmes Head & Shoulders, shampooing. Herbal Essence, shampooing. Jolly, produits dépilatoires. Mr. Propre, produits d'entretien."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Household & Personal Products",
+  "siege": "Cincinnati, United States",
+  "effectif": 104000,
+  "site": "https://www.pginvestor.com",
+  "dirigeant": "Mr. Shailesh G. Jejurikar (CEO, President & Chairman)",
+  "resume_en": "The Procter & Gamble Company provides branded consumer packaged goods worldwide. It operates through five segments: Beauty; Grooming; Health Care; Fabric & Home Care; and Baby, Feminine & Family Care. The company offers conditioners, shampoos, styling aids, and treatments under the Head & Shoulders, Herbal Essences, Pantene, and Rejoice brands; antiperspirants, deodorants, and personal cleansing products under the Native, Old Spice, Safeguard, and Secret brands; and facial moisturizers, cleaners, and treatments under the Olay and SK-II brands. It also provides blades, razors, shave products, appliances, and other grooming products under the Braun, Gillette, and Venus brands. In addition, the company offers toothbrushes, toothpastes, and other oral care products under the Crest and Oral-B brands; and gastrointestinal, pain relief, rapid diagnostics, respiratory, vitamins/minerals/supplements, and other personal health care products under the Metamucil, Neurobion, Pepto-Bismol, and Vicks brands. Further, it provides fabric enhancers, and laundry additives and detergents under the Ariel, Downy, Gain, and Tide brands; and air and dish care, P&G professional, and surface care under the Cascade, Dawn, Fairy, Febreze, Mr. Clean, and Swiffer brands.",
+  "capitalisation": 403120422912,
+  "chiffre_affaires": 87921999872,
+  "ebitda": 25088000000,
+  "resultat_net": 15736000512,
+  "marge_nette": 0.18229,
+  "marge_operationnelle": 0.24885,
+  "croissance_ca": 0.04,
+  "roe": 0.29609,
+  "dette_fp": 0.70343,
+  "per": 26.27266,
+  "per_prev": 23.371834,
+  "rendement_div": 0.024307482,
+  "beta": 0.334,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Costco",
+  "url": "https://fr.wikipedia.org/wiki/Costco",
+  "description_courte": "enterprise",
+  "langue": "fr",
+  "resume": "Costco Wholesale Corporation ou Costco est une entreprise américaine de grande distribution fonctionnant sur le principe de libre-service de gros avec adhésion. En 2023, le groupe détient 587 magasins dans différents pays. Il réalise près de 90 % de son chiffre d'affaires aux États-Unis, au Canada et au Mexique. Aux États-Unis, c'est le troisième groupe de grande distribution, derrière Amazon et Walmart. Il est coté à la bourse de New York. Son siège est situé à Issaquah dans l'État de Washington.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Discount Stores",
+  "siege": "Issaquah, United States",
+  "effectif": 355000,
+  "site": "https://www.costco.com",
+  "dirigeant": "Mr. Ron M. Vachris (President, CEO & Director)",
+  "resume_en": "Costco Wholesale Corporation, together with its subsidiaries, engages in the operation of membership warehouses in the United States, Puerto Rico, Canada, Mexico, Japan, the United Kingdom, Korea, Australia, Taiwan, China, Spain, France, Sweden, Iceland, and New Zealand. It offers merchandise, including sundries, dry groceries, candies, coolers, freezers, liquor, and tobacco; non-food merchandise comprising consumer electronics, appliances, small electrics, health and beauty aids, hardware, lawn and garden, sporting goods, tires, toys and seasonal, automotive, stamps, tickets, apparel, furniture, domestics, housewares, special order kiosks, and jewelry; and fresh food, such as meat, produce, deli, and bakery products. The company is also involved in warehouse ancillary operations, which include gasoline, pharmacies, food courts, optical, hearing aids, and tire installation centers. In addition, it engages in e-commerce, business centers, travel, and other businesses. Further, the company operates e-commerce sites; and offers branded and private-label products in various categories. The company was formerly known as Costco Companies, Inc. and changed its name to Costco Wholesale Corporation in August 1999. Costco Wholesale Corporation was founded in 1976 and is based in Issaquah, Washington.",
+  "capitalisation": 475116666880,
+  "chiffre_affaires": 303154003968,
+  "ebitda": 14184999936,
+  "resultat_net": 9226000384,
+  "marge_nette": 0.03043,
+  "marge_operationnelle": 0.03797,
+  "croissance_ca": 0.111,
+  "roe": 0.28402,
+  "dette_fp": 0.28436,
+  "per": 51.64668,
+  "per_prev": 42.78882,
+  "rendement_div": 0.0051236995,
+  "beta": 0.823,
+  "devise_comptes": "USD"
+ }
+}

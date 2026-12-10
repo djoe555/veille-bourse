@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Morgan Stanley",
+  "url": "https://fr.wikipedia.org/wiki/Morgan_Stanley",
+  "description_courte": "banque américaine",
+  "langue": "fr",
+  "resume": "Morgan Stanley (NYSE : MS) est une banque américaine dont le siège social est le Morgan Stanley Building situé dans le quartier de Midtown dans l'arrondissement de Manhattan à New York. Implantée dans 42 pays, elle dispose d'un réseau de 1 300 bureaux employant 60 000 collaborateurs. L'entreprise fait état d'un total de 7 000 milliards de dollars d'actifs gérés pour le compte de clients en 2024, disposant de plus de 600 branches aux États-Unis, ce qui en fait l'un des plus grands acteurs de la gestion de fortune. Aujourd'hui, la banque exerce ses activités dans trois grands domaines : la banque privée, la banque d'investissement et la gestion d'actifs. En 2020, le PDG de Morgan Stanley, James Gorman, est devenu le dirigeant de banque le mieux payé d'Amérique, après une augmentation de 22 % lors d'une année record pour l'entreprise (33 millions de dollars pour 2020).",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Banque de financement et d'investissement. Gestion de patrimoine. Gestion d'actifs et de fonds d'investissement."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Capital Markets",
+  "siege": "New York, United States",
+  "effectif": 84000,
+  "site": "https://www.morganstanley.com",
+  "dirigeant": "Mr. Edward N. Pick (CEO & Chairman of the Board)",
+  "resume_en": "Morgan Stanley, a financial holding company, provides various financial products and services to corporations, governments, financial institutions, and individuals in the Americas, Asia, Europe, the Middle East, and Africa. It operates through Institutional Securities, Wealth Management, and Investment Management segments. The company offers capital raising and financial advisory services, including services related to the underwriting of debt, equity securities, and other products, as well as advice on mergers and acquisitions, restructurings, and project finance. It also provides equity and fixed income products comprising sales, financing, prime brokerage, and market-making services; Asia wealth management; business-related investments services; originating corporate and commercial real estate loans, secured lending facilities, and extending securities-based and other financing; and research activities. In addition, the company offers financial advisor-led brokerage, investment advisory, custody, cash management, and administrative services; self-directed brokerage services; financial and wealth planning services; stock plan administration; securities-based lending, residential real estate loans, and other lending products; banking; and retirement plan services.",
+  "capitalisation": 254916820992,
+  "chiffre_affaires": 79794003968,
+  "resultat_net": 19847999488,
+  "marge_nette": 0.25634,
+  "marge_operationnelle": 0.40196,
+  "croissance_ca": 0.108,
+  "roe": 0.18035,
+  "dette_fp": 4.89762,
+  "per": 12.933386,
+  "per_prev": 11.958393,
+  "rendement_div": 0.02597364,
+  "beta": 1.231,
+  "devise_comptes": "USD"
+ }
+}

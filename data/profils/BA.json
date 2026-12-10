@@ -1,0 +1,33 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Boeing",
+  "url": "https://fr.wikipedia.org/wiki/Boeing",
+  "description_courte": "constructeur aéronautique et aérospatial états-unien",
+  "langue": "fr",
+  "resume": "The Boeing Company ou Boeing est un constructeur aéronautique et aérospatial américain fondé en 1916 par William Boeing et George Conrad Westervelt. Son siège social est situé à Arlington en Virginie et sa plus grande usine à Everett, près de Seattle dans l'État de Washington. Cet avionneur s'est spécialisé dans la conception d'avions civils et privés, depuis 1997 au sein de sa division Boeing Commercial Airplanes, mais également dans l'aéronautique militaire, les hélicoptères ainsi que dans les satellites et les lanceurs avec sa division Boeing Defense, Space & Security. The Boeing Company se classe en 2026 au sixième rang mondial pour la production d'armement. Boeing se livre à une guerre commerciale dans l'aéronautique avec son principal concurrent, le géant européen Airbus Commercial Aircraft. Boeing connaît depuis 2019 de graves défaillances industrielles, d'abord de 2019 et 2020 avec le 737 Max, interdit de vol à la suite de deux accidents n'ayant laissé aucun survivant. Cela provoque notamment l'arrêt de sa production, des pertes évaluées à plusieurs milliards de dollars pour l'entreprise et une chute importante de ses ventes au profit de son rival européen. Les défaillances continuent en 2024, quand un avion de Boeing perd une porte en vol. Le 12 juin 2025, un Boeing 787 Dreamliner de la compagnie Air India s'écrase à Ahmedabad, faisant 247 morts.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Aerospace & Defense",
+  "siege": "Arlington, United States",
+  "effectif": 182000,
+  "site": "https://www.boeing.com",
+  "dirigeant": "Mr. Robert K. Ortberg (President, CEO & Director)",
+  "resume_en": "The Boeing Company, together with its subsidiaries, designs, develops, manufactures, sells, services, and supports commercial jetliners, military aircraft, satellites, missile defense, human space flight and launch systems, and services worldwide. The company operates through three segments: Commercial Airplanes; Defense, Space & Security; and Global Services. The Commercial Airplanes segment develops, produces, and markets commercial jet aircraft for passenger and cargo requirements. The Defense, Space & Security segment engages in the research, development, production, and modification of manned and unmanned military aircraft and weapons systems; strategic defense and intelligence systems, which include strategic missile and defense systems, command, control, communications, computers, intelligence, surveillance and reconnaissance, cyber and information solutions, and intelligence systems; and satellite systems, such as government and commercial satellites, and space exploration. The Global Services segment offers products and services, including supply chain and logistics management, engineering, maintenance and modifications, upgrades and conversions, spare parts, pilot and maintenance training systems and services, technical and maintenance documents, and data analytics and digital services to commercial and defense customers. The Boeing Company was incorporated in 1916 and is based in Arlington, Virginia.",
+  "capitalisation": 124787089408,
+  "chiffre_affaires": 94913003520,
+  "ebitda": 2012000000,
+  "resultat_net": 7310000128,
+  "marge_nette": 0.08066,
+  "marge_operationnelle": -0.0029199999,
+  "croissance_ca": 0.039,
+  "dette_fp": 7.38525,
+  "per": 16.403124,
+  "per_prev": 76.08643,
+  "rendement_div": 0.0,
+  "beta": 1.315,
+  "devise_comptes": "USD"
+ }
+}

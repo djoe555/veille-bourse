@@ -1,0 +1,34 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Visa (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Visa_(entreprise)",
+  "description_courte": "multinationale américaine de services financiers",
+  "langue": "fr",
+  "resume": "Visa Inc. est une société américaine indépendante cotée en Bourse (NYSE : V). Elle gère l'un des plus grands réseaux de paiement électronique au monde. Elle compte environ 21 500 employés et cadres, selon le rapport annuel fiscal valable pour l'année 2021, déposé le 18 novembre 2021 et transmis à la Securities and Exchange Commission à Washington, organisme fédéral de régulation bancaire et boursière. Le principal concurrent de Visa est le groupe Mastercard. En 2013, 500 millions de cartes Visa étaient en circulation en Europe. Fin 2017, le nombre total de titulaires de cartes Visa est d'environ 3 milliards, qui se répartissent dans quasiment tous les pays. Les cartes Visa sont disponibles dans plus de 175 monnaies. Elles sont acceptées par plus de 56 millions de commerçants en 2020, selon un rapport de la société NILSON. Fin 2018, la totalité du nombre de détenteurs de cartes VISA est égal à de 3,3 milliards et disponibles dans environ 180 monnaies, réparties dans tous les pays faisant partie de l'ONU. Le rapport annuel fiscal daté du 14 novembre 2019 et déposé auprès de la S.E.C. à Washington fait état de 3,4 milliards de cartes, acceptées dans 200 pays et territoires. Le rapport annuel fiscal 2021 signale une augmentation à 3,7 milliards de détenteurs de cartes dans le monde.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Credit Services",
+  "siege": "San Francisco, United States",
+  "effectif": 34800,
+  "site": "https://corporate.visa.com",
+  "dirigeant": "Mr. Ryan M. McInerney (CEO & Director)",
+  "resume_en": "Visa Inc. operates as a payments technology company in the United States and internationally. It operates VisaNet, a transaction processing network that enables authorization, clearing, and settlement of payment transactions. The company also offers credit, debit, and prepaid card products; tap to pay, tokenization, and click to pay services; Visa Direct, a platform which facilitates money movement, enabling clients to collect, hold, convert, and send funds across its network; and issuing solutions, such as airport lounge access, dining reservations, shopping experiences, event tickets, and seller offers. In addition, it provides acceptance solutions, an omnichannel payment integration with e-commerce platforms; risk detection and prevention solutions; and advisory and other services comprising consulting practice, proprietary analytics models, data scientists and economists, marketing services, and managed services. The company provides its services under the Visa, Visa Electron, V PAY, Interlink, and PLUS brands. It serves consumers, sellers, financial institutions, and government entities. Visa Inc. was founded in 1958 and is headquartered in San Francisco, California.",
+  "capitalisation": 803051536384,
+  "chiffre_affaires": 45902999552,
+  "ebitda": 31840000000,
+  "resultat_net": 23311998976,
+  "marge_nette": 0.51203996,
+  "marge_operationnelle": 0.66306996,
+  "croissance_ca": 0.132,
+  "roe": 0.63507,
+  "dette_fp": 0.63568,
+  "per": 34.963676,
+  "per_prev": 25.13083,
+  "rendement_div": 0.0063449466,
+  "beta": 0.768,
+  "devise_comptes": "USD"
+ }
+}
