@@ -36,7 +36,7 @@ jobs:
           git add data
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Carnet d'ordres $(date -u +'%Y-%m-%d %H:%M')"
-          git pull --rebase --autostash
+          git pull --rebase --autostash -X theirs || { git rebase --abort; git pull --no-rebase -X ours --no-edit; }
           git push
 
   veille:
@@ -65,13 +65,14 @@ jobs:
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
         run: python veille_bourse.py --site _site
       - name: Sauvegarder la base
+        continue-on-error: true   # l'appli est publiée même si l'enregistrement échoue
         run: |
           git config user.name "veille-bourse-bot"
           git config user.email "veille-bourse-bot@users.noreply.github.com"
           git add data
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Analyse du $(date -u +'%Y-%m-%d')"
-          git pull --rebase --autostash
+          git pull --rebase --autostash -X theirs || { git rebase --abort; git pull --no-rebase -X ours --no-edit; }
           git push
       - uses: actions/upload-pages-artifact@v3
         with:
