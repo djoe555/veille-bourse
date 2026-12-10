@@ -82,6 +82,7 @@ class Titre:
     dividende: float | None = None  # rendement en %
     recherche: str | None = None  # nom à chercher dans les actualités (si différent du nom affiché)
     alias: str | None = None  # autres noms possibles dans les titres d'articles, séparés par des virgules
+    wiki: str | None = None  # titre exact de l'article Wikipédia (si la recherche automatique se trompe)
 
     def __post_init__(self) -> None:
         if not self.source:
@@ -1139,6 +1140,14 @@ GLOSSAIRE: list[tuple[str, str]] = [
      "un même secteur ; 3) Black-Litterman part de cette répartition et l'ajuste avec les prévisions de l'IA, "
      "d'autant plus que l'IA a prouvé sa fiabilité sur le marché du titre. Les montants tiennent compte du "
      "change (euro, dollar, dirham) et du régime des marchés."),
+    ("Chiffres clés de l'entreprise",
+     "Capitalisation boursière : ce que vaut toute l'entreprise en bourse (cours × nombre d'actions). Chiffre "
+     "d'affaires : total des ventes sur 12 mois. Résultat net : ce qu'il reste comme bénéfice après toutes les "
+     "charges et impôts. Marge nette : part du chiffre d'affaires qui devient du bénéfice (10 % = 10 DH gagnés pour "
+     "100 DH vendus). ROE : bénéfice rapporté à l'argent des actionnaires (au-dessus de 15 % = très rentable). "
+     "Dette / fonds propres : au-dessus de 1, l'entreprise doit plus que ce qu'elle possède en propre (à surveiller, "
+     "sauf pour les banques dont c'est le métier). Bêta : 1 = bouge comme le marché, 1,5 = 50 % plus fort, 0,5 = "
+     "deux fois moins."),
     ("Actualités",
      "Les articles des 60 derniers jours qui citent l'entreprise dans leur titre, <b>uniquement de sources de presse "
      "économique reconnues</b> (Médias24, L'Economiste, Boursenews, Le360, Les Echos, Reuters, Bloomberg…) ; "
@@ -2434,6 +2443,7 @@ def resultat_vers_dict(r: Resultat) -> dict[str, Any]:
     t0 = h.index[0] if len(h) else None
     return _propre({
         "id": r.titre.identifiant, "nom": r.titre.nom, "type": r.titre.type, "marche": r.titre.marche,
+        "code": r.titre.code, "ticker": r.titre.ticker, "isin": r.titre.isin,
         "secteur": r.titre.secteur, "devise": r.titre.devise, "symbole": SYMBOLES.get(r.titre.devise, r.titre.devise),
         "source": r.titre.source, "cours": r.cours, "date": r.date_cours,
         "periodes": r.periodes, "ind": r.ind, "fond": r.fond, "score": r.score, "verdict": r.verdict,
@@ -2731,6 +2741,7 @@ def main() -> int:
                     help="relève seulement le carnet d'ordres des actions marocaines (pendant la séance)")
     ap.add_argument("--duckdb", help="construit un fichier DuckDB à partir de la base, ex. veille.duckdb")
     ap.add_argument("--sans-ml", action="store_true", help="désactive les prévisions XGBoost")
+    ap.add_argument("--sans-profils", action="store_true", help="ne met pas à jour les profils d'entreprise")
     ap.add_argument("-v", "--verbose", action="store_true")
     args = ap.parse_args()
     logging.basicConfig(level=logging.DEBUG if args.verbose else logging.INFO,
@@ -2767,8 +2778,21 @@ def main() -> int:
         except Exception as e:  # noqa: BLE001
             log.warning("Interprétation impossible pour %s : %s", r.titre.nom, e)
     html = generer_html(resultats, erreurs, config.marge_pct, config.app_url)
+    if base is not None and not args.demo and not args.sans_profils:
+        try:
+            import profils
+
+            profils.mettre_a_jour_profils(config.titres, base)
+        except Exception as e:  # noqa: BLE001 — jamais bloquant
+            log.warning("Profils d'entreprise non mis à jour : %s", e)
     if args.site:
         ecrire_site(Path(args.site), resultats, erreurs, config.marge_pct, args.demo)
+        try:
+            import profils
+
+            log.info("Profils copiés dans l'appli : %d", profils.ecrire_profils_site(Path(args.site), base, resultats))
+        except Exception as e:  # noqa: BLE001
+            log.warning("Profils non copiés : %s", e)
     texte = generer_texte(resultats, erreurs)
 
     nb_alertes = sum(r.en_alerte for r in resultats)

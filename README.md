@@ -267,3 +267,20 @@ Quand une famille n'est pas disponible (ETF, actions marocaines), le score est r
 - Les tickers ont été choisis avec soin mais pas vérifiés en direct. Un ticker invalide apparaît en bas de l'onglet *Tous* (« non analysés ») ; il suffit de le corriger dans `config.yaml`.
 - Données Yahoo Finance pouvant avoir un léger retard ou des erreurs ponctuelles.
 - **Ce n'est pas un conseil en investissement.** Un plus bas peut être suivi d'une nouvelle baisse.
+
+## Profils d'entreprise (onglet « Profil » de chaque fiche)
+
+`profils.py` récupère pour chaque titre :
+- **Wikipédia (français)** : le résumé et les sections « Activités », « Filiales », « Produits »…
+- **Yahoo Finance** (Europe, USA, ETF) : l'identité (secteur, industrie, siège, effectif, dirigeant, site web) et les chiffres clés (capitalisation, chiffre d'affaires, résultat, marges, ROE, dette, PER, dividende, bêta). Pour les ETF : gestionnaire, encours et frais.
+- **TradingView** (Maroc) : capitalisation, chiffre d'affaires, résultat net, PER, dividende, ROE, cours/valeur comptable.
+
+Les profils sont gardés 30 jours dans `data/profils/` et rafraîchis par lots de 80. Si Wikipédia se trompe d'article, ajoute `wiki: "Titre exact de l'article"` au titre dans `config.yaml`.
+
+## Organisation de l'appli
+
+- **Accueil** : marchés du jour (variation moyenne et régime), mon portefeuille, alertes, opportunités, avis de l'IA, plus fortes hausses et baisses, actualités à fort impact.
+- **Alertes** et **Marchés** : listes avec recherche, filtres et tris. La position dans la liste est retrouvée au retour d'une fiche.
+- **Fiche d'un titre** : un en-tête fixe (nom, cours, variation) et six sous-pages : Aperçu, Profil, Analyse, IA & Trading, Actualités, Carnet d'ordres (Maroc).
+- **Portefeuille** : optimisation et régimes.
+- **Guide** : explications et fiabilité du modèle.

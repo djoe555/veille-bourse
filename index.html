@@ -130,6 +130,38 @@ svg text{fill:var(--sub);font-size:10px}
 .clair .phrase{font-size:17px;font-weight:650;line-height:1.35;margin:2px 0 10px}
 .avis-grille{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .avis{border-radius:12px;padding:10px}
+.fiche-nav{position:sticky;top:var(--hh,60px);z-index:4;background:var(--bg);margin:-12px -12px 12px;padding:8px 12px 0;border-bottom:1px solid var(--line)}
+.fiche-l1{display:flex;align-items:center;gap:8px}
+.fiche-l1 .retour{padding:0 6px 0 0;font-size:30px;line-height:1}
+.fiche-nom{flex:1;min-width:0;display:flex;flex-direction:column}
+.fiche-nom b{font-size:17px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fiche-prix{display:flex;flex-direction:column;align-items:flex-end;font-variant-numeric:tabular-nums;font-size:14px}
+.fiche-prix span{font-size:13px;font-weight:600}
+.sous-onglets{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin-top:8px}
+.sous-onglets::-webkit-scrollbar{display:none}
+.sous-onglets button{flex:none;border:0;background:none;padding:8px 10px 9px;font-size:14px;color:var(--sub);border-bottom:2.5px solid transparent}
+.sous-onglets button.on{color:var(--acc);border-bottom-color:var(--acc);font-weight:600}
+.nb{display:inline-block;min-width:18px;padding:0 5px;border-radius:9px;background:var(--grey-bg);color:var(--sub);font-size:11px;font-weight:600;text-align:center}
+.tuiles{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}
+.tuile{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;background:var(--card);border:0;border-radius:12px;padding:12px;color:var(--txt);font-size:14px}
+.tuile .i{font-size:20px}
+.tuile .sub{white-space:normal}
+.tuiles-m{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.tuile-m{background:var(--grey-bg);border-radius:10px;padding:8px;text-align:center;font-variant-numeric:tabular-nums}
+.tuile-m b{font-size:17px;display:block;margin:2px 0}
+.regime{margin-top:4px;font-size:11px;font-weight:600;border-radius:8px;padding:2px 0}
+.r-calme{background:var(--green-bg);color:var(--green)}.r-nerveux{background:var(--yel-bg);color:var(--yel)}.r-crise{background:var(--red-bg);color:var(--red)}
+.bloc{padding:12px 0 4px}
+.bloc-t{display:flex;justify-content:space-between;align-items:center;padding:0 12px 4px}
+.bloc-t h2{margin:0}
+.bloc-t .mini{margin:0}
+.mini-row{padding:9px 12px}
+.mini-row:last-child{border-bottom:0}
+.actu-mini{display:flex;gap:8px;padding:9px 12px;border-top:1px solid var(--line);color:var(--txt);text-decoration:none;font-size:14px;line-height:1.35}
+.actu-mini .sub{display:inline}
+.texte{font-size:15px;line-height:1.5;margin:6px 0}
+details.det{border-top:1px solid var(--line);padding:8px 0}
+details.det summary{font-weight:600;cursor:pointer}
 .sim-grille{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
 .sim-grille label{display:flex;flex-direction:column;gap:3px;font-size:12px;color:var(--sub)}
 .sim-grille input,.sim-grille select{padding:8px;border-radius:10px;border:1px solid var(--line);background:var(--card);font-size:16px;color:var(--txt);width:100%;min-width:0}
@@ -170,8 +202,9 @@ dl{margin:0}dt{font-weight:600;margin-top:14px}dt:first-child{margin-top:0}dd{ma
 </header>
 <main id="vue"></main>
 <nav class="tabs">
+  <button data-onglet="accueil"><span class="i">🏠</span><span>Accueil</span></button>
   <button data-onglet="alertes"><span class="i">🔔</span><span>Alertes <span class="badge" id="nb-alertes" hidden></span></span></button>
-  <button data-onglet="tous"><span class="i">📋</span><span>Tous</span></button>
+  <button data-onglet="tous"><span class="i">🔎</span><span>Marchés</span></button>
   <button data-onglet="pf"><span class="i">💼</span><span>Portefeuille</span></button>
   <button data-onglet="guide"><span class="i">📘</span><span>Guide</span></button>
 </nav>
@@ -189,7 +222,7 @@ const MARCHES = {MA: "Maroc", EU: "Europe", US: "USA"};
 const PER_COURTES = {"3 mois": "3M", "6 mois": "6M", "1 an": "1A", "2 ans": "2A"};
 
 let DATA = null;
-const etat = {onglet: "alertes", q: "", marche: "tout", secteur: "", tri: "score"};
+const etat = {onglet: "accueil", q: "", marche: "tout", secteur: "", tri: "score"};
 try { Object.assign(etat, JSON.parse(localStorage.getItem("vb-filtres") || "{}")); } catch (e) {}
 const sauver = () => { try { localStorage.setItem("vb-filtres", JSON.stringify(etat)); } catch (e) {} };
 
@@ -496,10 +529,77 @@ function aide(cle) {
 }
 
 let plage = "1A";
-function vueDetail(id) {
+/* ---------- Fiche entreprise : en-tête fixe + sous-pages ---------- */
+const SOUS_PAGES = [["apercu", "Aperçu"], ["profil", "Profil"], ["analyse", "Analyse"], ["ia", "IA & Trading"], ["actus", "Actualités"], ["carnet", "Carnet d'ordres"]];
+const PCACHE = {};
+
+function sousPagesDe(t) {
+  return SOUS_PAGES.filter(([k]) => k !== "carnet" || (t.carnet && t.marche === "MA"))
+    .map(([k, l]) => k === "actus" && (t.actualites || []).length ? [k, `${l} <span class="nb">${t.actualites.length}</span>`] : [k, l]);
+}
+
+function vueDetail(id, sous) {
   const t = DATA.titres.find(x => x.id === id);
   if (!t) { $("#vue").innerHTML = '<div class="vide">Titre introuvable.</div>'; return; }
+  const pages = sousPagesDe(t);
+  if (!pages.some(([k]) => k === sous)) sous = "apercu";
+  const v = var1j(t);
+  $("#vue").innerHTML = `
+    <div class="fiche-nav">
+      <div class="fiche-l1">
+        <button class="retour" id="retour" aria-label="Retour">‹</button>
+        <div class="fiche-nom"><b>${esc(t.nom)}</b><span class="sub">${esc(t.code || t.ticker || t.id)} · ${MARCHES[t.marche] || t.marche}</span></div>
+        <div class="fiche-prix"><b>${prix(t.cours, t)}</b>${v ? `<span class="${varCls(v.pct)}">${pct(v.pct)}</span>` : ""}</div>
+      </div>
+      <div class="sous-onglets">${pages.map(([k, l]) => `<button data-sous="${k}" class="${k === sous ? "on" : ""}">${l}</button>`).join("")}</div>
+    </div>
+    <div id="sous-vue">${rendreSous(t, sous)}</div>`;
+  $("#retour").addEventListener("click", () => history.length > 1 ? history.back() : (location.hash = ""));
+  document.querySelectorAll("[data-sous]").forEach(b => b.addEventListener("click", () => {
+    history.replaceState(null, "", "#/t/" + encodeURIComponent(t.id) + "/" + b.dataset.sous);
+    document.querySelectorAll("[data-sous]").forEach(x => x.classList.toggle("on", x === b));
+    b.scrollIntoView({inline: "center", block: "nearest", behavior: "smooth"});
+    $("#sous-vue").innerHTML = rendreSous(t, b.dataset.sous);
+    brancherSous(t, b.dataset.sous);
+    window.scrollTo(0, 0);
+  }));
+  const actif = document.querySelector(".sous-onglets .on");
+  if (actif) actif.scrollIntoView({inline: "center", block: "nearest"});
+  brancherSous(t, sous);
+  window.scrollTo(0, 0);
+}
+
+function carteEntete(t) {
+  const v = var1j(t);
+  return `<div class="carte">
+      <div class="ligne" style="margin-top:0"><span class="gros-prix">${prix(t.cours, t)}</span>${v ? `<span class="var-gros ${varCls(v.pct)}">${absTxt(v.abs, t)} (${pct(v.pct)})</span>` : ""}</div>
+      <div class="sub">cours du ${dateFr(t.date)}${v ? ` · vs clôture du ${dateFr(v.date_ref)}` : ""} · ${t.type === "etf" ? "ETF" : esc(t.secteur)}</div>
+      <div class="ligne">
+        <span class="pill ${classeVerdict(t.verdict)}">${esc(t.verdict)}</span>
+        <span class="pill ${classeVerdict(t.verdict)}">Score ${num(t.score)}/10</span>
+        ${t.prioritaire ? '<span class="pill prio">Alerte prioritaire</span>' : t.alerte ? '<span class="pill v-r">Alerte</span>' : ""}
+        <button class="mini" id="bt-pf" style="margin-left:auto">${pfIds().includes(t.id) ? "✓ Portefeuille" : "＋ Portefeuille"}</button>
+      </div>
+      ${t.drapeaux.length ? `<div class="alarme">⚠️ <b>Signaux d'alarme :</b> ${t.drapeaux.map(esc).join(" ; ")}</div>` : ""}
+    </div>`;
+}
+
+function rendreSous(t, sous) {
   const i = t.ind, f = t.fond || {};
+  if (sous === "apercu") return `${carteEntete(t)}
+    <div class="carte">
+      <div class="plages">${["3M", "6M", "1A", "2A", "3A", "4A", "5A"].map(p => `<button data-plage="${p}" class="${p === plage ? "on" : ""}">${p}</button>`).join("")}</div>
+      <div id="graph">${graphique(t, plage)}</div>
+    </div>
+    ${carteClair(t)}
+    ${carteVariations(t)}
+    ${raccourcis(t)}`;
+  if (sous === "profil") return `<div id="profil-zone"><div class="vide">Chargement du profil…</div></div>`;
+  if (sous === "ia") return `${cartePrevision(t) || '<div class="carte"><div class="sub">Pas de prévision IA pour ce titre (historique trop court).</div></div>'}${carteSimulateur(t)}
+    <p class="note">Probabilités et simulations, pas des certitudes.</p>`;
+  if (sous === "actus") return carteActualites(t) || '<div class="vide">Aucune actualité récente trouvée pour ce titre.</div>';
+  if (sous === "carnet") return carteCarnet(t);
+  // analyse
   const lignesPer = DATA.periodes.map(p => {
     const v = t.periodes[p];
     return `<tr><td>${p}${v.complet ? "" : " *"}</td><td>${prix(v.min, t)}</td><td>${dateFr(v.date_min)}</td><td class="${v.touche ? "ko" : ""}">${pct(v.ecart_pct)}</td><td>${prix(v.max, t)}</td></tr>`;
@@ -511,39 +611,11 @@ function vueDetail(id) {
       ${ind("Dette / fonds propres", num(f.dette_fp, N2))}
       ${ind("Croissance CA / bénéfices", pct(f.croissance_ca_pct) + " / " + pct(f.croissance_bpa_pct))}
       ${ind("Marge nette", pct(f.marge_nette_pct, false))}
-      ${f.objectif ? ind("Objectif des analystes", prix(f.objectif, t) + " (" + pct(f.potentiel_pct) + ")" + (f.recommandation ? " · " + esc(f.recommandation) : "")) : ""}</div>`
-    : `<div class="carte"><h2>Fondamentaux</h2><div class="sub" style="white-space:normal">${t.type === "etf" ? "Non applicable à un ETF : le score repose sur les indicateurs de prix." : "Non disponibles pour ce titre : le score repose sur les indicateurs de prix."}</div></div>`;
-
-  $("#vue").innerHTML = `
-    <button class="retour" id="retour">‹ Retour</button>
-    <div class="carte">
-      <p class="titre-detail">${esc(t.nom)}</p>
-      <div class="ligne" style="margin-top:0"><div class="sub">${esc(t.id)} · ${t.type === "etf" ? "ETF" : esc(t.secteur)} · ${MARCHES[t.marche] || t.marche}</div>
-        <button class="mini" id="bt-pf">${pfIds().includes(t.id) ? "✓ Dans le portefeuille" : "＋ Portefeuille"}</button></div>
-      <div class="ligne"><span class="gros-prix">${prix(t.cours, t)}</span>${var1j(t) ? `<span class="var-gros ${varCls(var1j(t).pct)}">${absTxt(var1j(t).abs, t)} (${pct(var1j(t).pct)})</span>` : ""}</div>
-      <div class="sub">cours du ${dateFr(t.date)}${var1j(t) ? ` · vs clôture du ${dateFr(var1j(t).date_ref)}` : ""}</div>
-      <div class="ligne">
-        <span class="pill ${classeVerdict(t.verdict)}">${esc(t.verdict)}</span>
-        <span class="pill ${classeVerdict(t.verdict)}">Score ${num(t.score)}/10</span>
-        ${t.prioritaire ? '<span class="pill prio">Alerte prioritaire</span>' : t.alerte ? '<span class="pill v-r">Alerte</span>' : ""}
-      </div>
-      ${t.drapeaux.length ? `<div class="alarme">⚠️ <b>Signaux d'alarme :</b> ${t.drapeaux.map(esc).join(" ; ")}</div>` : ""}
-    </div>
-    ${carteVariations(t)}
-    ${carteClair(t)}
-    ${carteDecision(t)}
-    ${cartePrevision(t)}
-    ${carteSimulateur(t)}
-    ${carteActualites(t)}
-    ${carteCarnet(t)}
-    <div class="carte">
-      <div class="plages">${["3M", "6M", "1A", "2A", "3A", "4A", "5A"].map(p => `<button data-plage="${p}" class="${p === plage ? "on" : ""}">${p}</button>`).join("")}</div>
-      <div id="graph">${graphique(t, plage)}</div>
-    </div>
+      ${f.objectif ? ind("Objectif des analystes", prix(f.objectif, t) + " (" + pct(f.potentiel_pct) + ")" + (f.recommandation ? " · " + esc(f.recommandation) : "")) : ""}</div>` : "";
+  return `${carteDecision(t)}
     <div class="carte"><h2>Plus bas et plus hauts ${aide("Plus bas 3 mois / 6 mois / 1 an / 2 ans")}
       <table><tr><th>Période</th><th>Plus bas</th><th>Date</th><th>Écart</th><th>Plus haut</th></tr>${lignesPer}</table>${partiel}
     </div>
-    <div class="carte"><h2>Lecture rapide</h2><ul class="l">${t.lectures.map(l => `<li>${esc(l)}</li>`).join("")}</ul></div>
     <div class="carte"><h2>Indicateurs techniques</h2><div class="sub" style="margin:-4px 0 4px">Touche une ligne pour lire l'explication</div>
       ${ind("Baisse depuis le plus haut 1 an", pct(i.baisse_depuis_haut_pct))}
       ${ind("MM50 / MM200", prix(i.mm50, t) + " / " + prix(i.mm200, t), "MM50 / MM200 (moyennes mobiles)")}
@@ -551,16 +623,42 @@ function vueDetail(id) {
       ${ind("Bollinger %B", num(i.pct_b, N2))}
       ${ind("Volume relatif", i.volume_relatif == null ? "—" : num(i.volume_relatif) + "×")}
       ${ind("Volatilité annualisée", pct(i.volatilite_pct, false))}
+      ${t.vol ? ind("Volatilité prévue (GARCH) / normale", pct(t.vol.vol_prevue_pct, false) + " / " + pct(t.vol.vol_long_terme_pct, false), "Simulateur de trade (GARCH, Monte-Carlo, Kelly)") : ""}
       ${ind("Perf. 3 mois titre / marché", pct(i.perf_3m_pct) + " / " + pct(i.perf_indice_3m_pct), "Performance relative vs marché (3 mois)")}
     </div>
     ${fondHtml}
+    <div class="carte"><h2>Lecture rapide</h2><ul class="l">${t.lectures.map(l => `<li>${esc(l)}</li>`).join("")}</ul></div>
     <div class="carte"><h2>Détail du score ${aide("Score /10")}
       <ul class="l">${t.criteres.map(c => `<li>${esc(c)}</li>`).join("") || "<li>Aucun critère favorable.</li>"}</ul>
     </div>
-    <div class="carte"><h2>Que veut dire le verdict ? ${aide("Verdict")}<div class="sub" style="white-space:normal">Touche le « i » pour l'explication.</div></div>
-    <p class="note">Aide à l'analyse fondée sur des données publiques, pas un conseil en investissement.<br>Un plus bas peut être suivi d'une nouvelle baisse.</p>`;
-  window.scrollTo(0, 0);
-  $("#retour").addEventListener("click", () => history.length > 1 ? history.back() : (location.hash = ""));
+    <p class="note">Aide à l'analyse fondée sur des données publiques, pas un conseil en investissement.</p>`;
+}
+
+function raccourcis(t) {   // aperçu : renvois vers les sous-pages
+  const pv = t.prevision && t.prevision["1 mois"];
+  const d = t.interpretation && t.interpretation.achat;
+  const items = [
+    d && ["analyse", "🧭", "Décision", `${niveauIcone(d.niveau)} ${esc(d.avis)}`],
+    pv && ["ia", "🤖", "IA à 1 mois", `${N0.format(pv.proba_hausse * 100)} % de hausse ${pv.fiable ? "✅" : "⚠️"}`],
+    ["profil", "🏢", "L'entreprise", "Activités, chiffres clés"],
+    (t.actualites || []).length && ["actus", "📰", "Actualités", `${t.actualites.length} article(s)${t.sentiment ? " · " + esc(t.sentiment.etiquette) : ""}`],
+  ].filter(Boolean);
+  return `<div class="tuiles">${items.map(([k, ic, ti, tx]) => `<button class="tuile" data-aller="${k}"><span class="i">${ic}</span><b>${ti}</b><span class="sub">${tx}</span></button>`).join("")}</div>`;
+}
+
+function brancherSous(t, sous) {
+  const bp = $("#bt-pf");
+  if (bp) bp.addEventListener("click", () => { bp.textContent = pfBasculer(t.id) ? "✓ Portefeuille" : "＋ Portefeuille"; });
+  document.querySelectorAll("[data-aller]").forEach(b => b.addEventListener("click", () => { const x = document.querySelector(`[data-sous="${b.dataset.aller}"]`); if (x) x.click(); }));
+  if ($("#graph")) {
+    const dessiner = () => { $("#graph").innerHTML = graphique(t, plage); brancherGraph(dessiner); };
+    brancherGraph(dessiner);
+    document.querySelectorAll("[data-plage]").forEach(b => b.addEventListener("click", () => {
+      plage = b.dataset.plage;
+      document.querySelectorAll("[data-plage]").forEach(x => x.classList.toggle("on", x === b));
+      dessiner();
+    }));
+  }
   if ($("#graph-carnet")) {
     brancherSvgCarnet();
     document.querySelectorAll("[data-plage-c]").forEach(b => b.addEventListener("click", () => {
@@ -570,18 +668,126 @@ function vueDetail(id) {
       brancherSvgCarnet();
     }));
   }
-  brancherSimulateur(t);
-  $("#bt-pf").addEventListener("click", () => { $("#bt-pf").textContent = pfBasculer(t.id) ? "✓ Dans le portefeuille" : "＋ Portefeuille"; });
-  const dessiner = () => { $("#graph").innerHTML = graphique(t, plage); brancherGraph(dessiner); };
-  brancherGraph(dessiner);
-  document.querySelectorAll("[data-plage]").forEach(b => b.addEventListener("click", () => {
-    plage = b.dataset.plage;
-    document.querySelectorAll("[data-plage]").forEach(x => x.classList.toggle("on", x === b));
-    dessiner();
-  }));
+  if (sous === "ia") brancherSimulateur(t);
+  if (sous === "profil") chargerProfil(t);
   document.querySelectorAll(".ind .h").forEach(b => b.addEventListener("click", () => b.parentElement.classList.toggle("ouvert")));
   document.querySelectorAll("[data-aide]").forEach(b => b.addEventListener("click", () => b.parentElement.nextElementSibling.classList.toggle("ouvert")));
   document.querySelectorAll("[data-aide-direct]").forEach(b => b.addEventListener("click", () => b.nextElementSibling.classList.toggle("ouvert")));
+}
+
+/* ---------- Profil de l'entreprise ---------- */
+const DEVISE_SYM = {MAD: "DH", EUR: "€", USD: "$", GBP: "£", CHF: "CHF", DKK: "DKK", SEK: "SEK", NOK: "NOK"};
+function gros(v, dev) {
+  if (v == null || !isFinite(v)) return "—";
+  const s = DEVISE_SYM[dev] || dev || "", a = Math.abs(v);
+  const [d, u] = a >= 1e12 ? [1e12, "000 Md"] : a >= 1e9 ? [1e9, "Md"] : a >= 1e6 ? [1e6, "M"] : [1, ""];
+  return (d === 1e12 ? N1.format(v / 1e9 / 1000) + " 000 Md" : N1.format(v / d) + (u ? " " + u : "")) + " " + s;
+}
+const pctF = v => v == null ? "—" : pct(v * 100, false);   // fraction -> %
+function ligneP(label, val, cle) { return val == null || val === "—" ? "" : ind(label, val, cle); }
+
+async function chargerProfil(t) {
+  const zone = $("#profil-zone");
+  let p = PCACHE[t.id];
+  if (p === undefined) {
+    try { const r = await fetch("profils/" + encodeURIComponent(t.id) + ".json", {cache: "no-cache"}); p = r.ok ? await r.json() : null; }
+    catch (e) { p = null; }
+    PCACHE[t.id] = p;
+  }
+  if (!$("#profil-zone")) return;   // l'utilisateur a changé de page entre-temps
+  zone.innerHTML = rendreProfil(t, p || {});
+  zone.querySelectorAll(".ind .h").forEach(b => b.addEventListener("click", () => b.parentElement.classList.toggle("ouvert")));
+}
+
+function rendreProfil(t, p) {
+  const w = p.wikipedia, y = p.yahoo || {}, tv = p.tradingview || {};
+  const devC = y.devise_comptes || t.devise;
+  const desc = w && w.description_courte ? w.description_courte.charAt(0).toUpperCase() + w.description_courte.slice(1) : "";
+  const qui = w ? `<div class="carte"><h2>🏢 Qui est ${esc(t.nom)} ?</h2>
+      ${desc ? `<div class="pill v-n" style="margin-bottom:8px;display:inline-block">${esc(desc)}</div>` : ""}
+      <p class="texte">${esc(w.resume)}</p>
+      ${(w.activites || []).map(a => `<details class="det"><summary>${esc(a.titre)}</summary><p class="texte">${esc(a.texte)}</p></details>`).join("")}
+      <div class="sub" style="margin-top:8px">Source : <a href="${esc(w.url)}" target="_blank" rel="noopener">Wikipédia — ${esc(w.titre)}</a></div></div>` : "";
+  const yres = y.resume_en ? `<div class="carte"><h2>${w ? "📄 Description officielle" : `🏢 Qui est ${esc(t.nom)} ?`}</h2>
+      <p class="texte" lang="en">${esc(y.resume_en)}</p><div class="sub">Source : Yahoo Finance (texte de l'entreprise, en anglais)</div></div>` : "";
+  const identite = `<div class="carte"><h2>🪪 Carte d'identité</h2>
+      ${ligneP("Secteur", esc(t.type === "etf" ? "ETF — " + t.secteur : t.secteur))}
+      ${ligneP("Activité précise", y.industrie ? esc(y.industrie) : tv.industrie_en ? esc(tv.industrie_en) : null)}
+      ${ligneP("Place de cotation", {MA: "Bourse de Casablanca", EU: "Europe", US: "États-Unis"}[t.marche] + " · " + esc(t.devise))}
+      ${ligneP("Code / ticker", esc([t.code, t.ticker].filter(Boolean).join(" · ") || t.id))}
+      ${ligneP("ISIN", t.isin ? esc(t.isin) : null)}
+      ${ligneP("Siège", y.siege ? esc(y.siege) : null)}
+      ${ligneP("Salariés", (y.effectif || tv.effectif) ? N0.format(y.effectif || tv.effectif) : null)}
+      ${ligneP("Dirigeant", y.dirigeant ? esc(y.dirigeant) : null)}
+      ${y.site ? ind("Site web", `<a href="${esc(y.site)}" target="_blank" rel="noopener">${esc(y.site.replace(/^https?:\/\//, ""))}</a>`) : ""}
+      ${t.type === "etf" ? `${ligneP("Gestionnaire", y.gestionnaire ? esc(y.gestionnaire) : null)}${ligneP("Catégorie", y.categorie ? esc(y.categorie) : null)}${ligneP("Encours", y.encours ? gros(y.encours, t.devise) : null)}${ligneP("Frais annuels", y.frais != null ? N2.format(y.frais) + " %" : null)}` : ""}
+    </div>`;
+  const cap = y.capitalisation || tv.capitalisation, ca = y.chiffre_affaires || tv.chiffre_affaires, rn = y.resultat_net ?? tv.resultat_net;
+  const chiffres = t.type === "etf" || !(cap || ca || y.per || tv.per) ? "" : `<div class="carte"><h2>📊 Chiffres clés ${aide("Chiffres clés de l'entreprise")}
+      ${ligneP("Capitalisation boursière", cap ? gros(cap, t.devise) : null)}
+      ${ligneP("Chiffre d'affaires (12 mois)", ca ? gros(ca, devC) : null)}
+      ${ligneP("Résultat net (12 mois)", rn != null ? gros(rn, devC) : null)}
+      ${ligneP("Marge nette", y.marge_nette != null ? pctF(y.marge_nette) : tv.marge_nette_pct != null ? pct(tv.marge_nette_pct, false) : null, "Marge nette")}
+      ${ligneP("Marge opérationnelle", y.marge_operationnelle != null ? pctF(y.marge_operationnelle) : null)}
+      ${ligneP("Croissance du chiffre d'affaires", y.croissance_ca != null ? pct(y.croissance_ca * 100) : null)}
+      ${ligneP("Rentabilité des capitaux (ROE)", y.roe != null ? pctF(y.roe) : tv.roe_pct != null ? pct(tv.roe_pct, false) : null)}
+      ${ligneP("Dette / fonds propres", y.dette_fp != null ? N2.format(y.dette_fp) : tv.dette_fp != null ? N2.format(tv.dette_fp) : null)}
+      ${ligneP("PER", (y.per || tv.per) ? N1.format(y.per || tv.per) : null, "PER (Price Earning Ratio)")}
+      ${ligneP("Cours / valeur comptable", tv.pbr ? N2.format(tv.pbr) : null)}
+      ${ligneP("Rendement du dividende", y.rendement_div != null ? pctF(y.rendement_div) : tv.rendement_div_pct != null ? pct(tv.rendement_div_pct, false) : null)}
+      ${ligneP("Bêta (sensibilité au marché)", y.beta != null ? N2.format(y.beta) : null)}
+      <div class="sub" style="margin-top:6px">Sources : ${[y.capitalisation && "Yahoo Finance", tv.capitalisation && "TradingView"].filter(Boolean).join(", ") || "—"}${p.maj ? " · mis à jour le " + dateFr(p.maj) : ""}</div></div>`;
+  const vide = !w && !y.resume_en ? `<div class="carte"><div class="sub" style="white-space:normal">La description détaillée de cette entreprise n'est pas encore disponible : les profils sont récupérés progressivement (environ 80 par mise à jour, toutes les 2 heures). Réessaie un peu plus tard.</div></div>` : "";
+  return qui + yres + vide + identite + chiffres;
+}
+
+/* ---------- Accueil : tableau de bord ---------- */
+function mini(t, droite) {
+  const v = var1j(t);
+  return `<button class="row mini-row" data-id="${esc(t.id)}"><div class="l"><div class="nom">${esc(t.nom)}</div><div class="sub">${MARCHES[t.marche] || ""} · ${t.type === "etf" ? "ETF" : esc(t.secteur)}</div></div>
+    <div class="r"><div class="prix">${prix(t.cours, t)}</div>${droite || (v ? `<div class="var-j ${varCls(v.pct)}">${pct(v.pct)}</div>` : "")}</div></button>`;
+}
+function bloc(titre, contenu, lien) {
+  return contenu ? `<div class="carte bloc"><div class="bloc-t"><h2>${titre}</h2>${lien ? `<button class="mini" data-onglet-aller="${lien[0]}">${lien[1]}</button>` : ""}</div>${contenu}</div>` : "";
+}
+
+function vueAccueil() {
+  const T = DATA.titres.filter(t => var1j(t));
+  const parMarche = ["MA", "EU", "US"].map(m => {
+    const l = T.filter(t => t.marche === m && t.type !== "etf");
+    if (!l.length) return "";
+    const h = l.filter(t => var1j(t).pct > 0).length, b = l.filter(t => var1j(t).pct < 0).length;
+    const moy = l.reduce((s, t) => s + var1j(t).pct, 0) / l.length;
+    const r = regimeDe(m);
+    return `<div class="tuile-m"><div class="sub">${{MA: "🇲🇦 Maroc", EU: "🇪🇺 Europe", US: "🇺🇸 USA"}[m]}</div>
+      <b class="${varCls(moy)}">${pct(moy)}</b><div class="sub">${h} ↑ · ${b} ↓</div>
+      ${r ? `<div class="regime r-${r.etat}">${r.etat}</div>` : ""}</div>`;
+  }).join("");
+  const tri = (l, f) => l.slice().sort(f);
+  const hausses = tri(T, (a, b) => var1j(b).pct - var1j(a).pct).slice(0, 5);
+  const baisses = tri(T, (a, b) => var1j(a).pct - var1j(b).pct).slice(0, 5);
+  const prio = DATA.titres.filter(t => t.alerte).sort((a, b) => (b.prioritaire - a.prioritaire) || (b.score - a.score)).slice(0, 5);
+  const opp = DATA.titres.filter(t => t.interpretation && t.interpretation.achat.niveau === "g").sort((a, b) => b.score - a.score).slice(0, 5);
+  const ia = DATA.titres.filter(t => t.prevision && t.prevision["1 mois"] && t.prevision["1 mois"].fiable)
+    .sort((a, b) => b.prevision["1 mois"].proba_hausse - a.prevision["1 mois"].proba_hausse).slice(0, 5);
+  const actus = DATA.titres.flatMap(t => (t.actualites || []).filter(a => a.impact === "fort").map(a => ({...a, t})))
+    .sort((a, b) => (b.date || "").localeCompare(a.date || "")).slice(0, 6);
+  const mesTitres = pfIds().map(id => DATA.titres.find(t => t.id === id)).filter(Boolean);
+  const nbA = DATA.titres.filter(t => t.alerte).length;
+  $("#vue").innerHTML = `${DATA.demo ? '<div class="bandeau">Données fictives de démonstration.</div>' : ""}
+    <div class="carte"><h2>Les marchés aujourd'hui</h2><div class="tuiles-m">${parMarche}</div>
+      <div class="sub" style="margin-top:6px;white-space:normal">Variation moyenne du jour des actions suivies · régime détecté par le modèle de Markov caché</div></div>
+    ${bloc("📌 Mon portefeuille", mesTitres.map(t => mini(t)).join(""), ["pf", "Optimiser"])}
+    ${bloc(`🔔 Alertes plus bas <span class="nb">${nbA}</span>`, prio.map(t => mini(t, `<div class="sub">${t.prioritaire ? "‼️ " : ""}${pct(t.periodes["1 an"].ecart_pct)} vs bas 1 an</div>`)).join(""), ["alertes", "Tout voir"])}
+    ${bloc("🟢 Opportunités du moment", opp.map(t => mini(t, `<div class="sub">score <b>${num(t.score)}</b>/10</div>`)).join(""), ["tous", "Tous les titres"])}
+    ${bloc("🤖 L'IA voit à la hausse (1 mois)", ia.map(t => mini(t, `<div class="sub ok">${N0.format(t.prevision["1 mois"].proba_hausse * 100)} % ↑</div>`)).join(""))}
+    ${bloc("🚀 Plus fortes hausses du jour", hausses.map(t => mini(t)).join(""))}
+    ${bloc("📉 Plus fortes baisses du jour", baisses.map(t => mini(t)).join(""))}
+    ${bloc("📰 Actualités à fort impact", actus.map(a => `<a class="actu-mini" href="${esc(a.lien)}" target="_blank" rel="noopener"><span class="${a.ton > 0 ? "ok" : a.ton < 0 ? "ko" : ""}">${a.ton > 0 ? "▲" : a.ton < 0 ? "▼" : "•"}</span>
+        <span><b>${esc(a.t.nom)}</b> · ${esc(a.titre)}<span class="sub"> — ${esc(a.source || "")} · ${dateFr(a.date)}</span></span></a>`).join(""))}
+    <p class="note">Aide à l'analyse, pas un conseil en investissement.</p>`;
+  document.querySelectorAll(".row").forEach(b => b.addEventListener("click", () => { location.hash = "#/t/" + encodeURIComponent(b.dataset.id); }));
+  document.querySelectorAll("[data-onglet-aller]").forEach(b => b.addEventListener("click", () => allerOnglet(b.dataset.ongletAller)));
 }
 
 
@@ -1169,7 +1375,7 @@ function vuePortefeuille() {
         <label>Méthode<select id="p-methode"><option value="bl" ${cfg.methode === "bl" ? "selected" : ""}>Black-Litterman + IA</option><option value="hrp" ${cfg.methode === "hrp" ? "selected" : ""}>HRP (risque seul)</option><option value="egal" ${cfg.methode === "egal" ? "selected" : ""}>Parts égales</option></select></label>
       </div></div>`;
   if (titres.length < 2) {
-    $("#vue").innerHTML = entete + `<div class="vide">Choisis au moins 2 titres : ouvre une fiche (onglet Tous) et touche « ＋ Portefeuille ».</div>`;
+    $("#vue").innerHTML = entete + `<div class="vide">Choisis au moins 2 titres : ouvre une fiche (onglet Marchés) et touche « ＋ Portefeuille ».</div>`;
     return brancherPf();
   }
   const {R, derniers} = seriesAlignees(titres, cfg.base);
@@ -1280,6 +1486,9 @@ function carteFiabiliteModele() {
 function vueGuide() {
   $("#vue").innerHTML = `<div class="carte"><h2>Comment lire l'appli</h2>
     <ul class="l">
+      <li><b>Accueil</b> : le résumé du jour — marchés, ton portefeuille, alertes, opportunités, avis de l'IA, plus fortes variations, actualités importantes.</li>
+      <li><b>Marchés</b> : tous les titres, avec recherche, filtres et tris.</li>
+      <li><b>Fiche d'un titre</b> : sous-pages Aperçu (graphique, en clair), Profil (ce que fait l'entreprise, chiffres clés), Analyse (décision, indicateurs), IA & Trading (prévision, simulateur), Actualités, Carnet d'ordres (Maroc).</li>
       <li><b>Alertes</b> : les titres dont le cours est proche (marge ${N1.format(DATA.marge_pct)} %) d'un plus bas sur 3 mois, 6 mois, 1 an ou 2 ans.</li>
       <li>Les 4 points sous le prix = plus bas <b>3M · 6M · 1A · 2A</b>. Rouge = atteint.</li>
       <li>‼️ = alerte prioritaire : proche du plus bas sur toutes les périodes.</li>
@@ -1295,24 +1504,33 @@ function vueGuide() {
 }
 
 /* ---------- Navigation ---------- */
+const DEFILEMENT = {};
+let vueActuelle = "";
 function route() {
   if (!DATA) return;
-  const m = location.hash.match(/^#\/t\/(.+)$/);
+  if (vueActuelle && !vueActuelle.startsWith("t:")) DEFILEMENT[vueActuelle] = window.scrollY;
+  const m = location.hash.match(/^#\/t\/([^/]+)(?:\/(\w+))?$/);
   document.querySelectorAll("nav.tabs button").forEach(b => b.classList.toggle("on", !m && b.dataset.onglet === etat.onglet));
-  if (m) return vueDetail(decodeURIComponent(m[1]));
-  if (etat.onglet === "guide") return vueGuide();
-  if (etat.onglet === "pf") return vuePortefeuille();
-  vueListe(etat.onglet === "alertes");
+  if (m) { vueActuelle = "t:" + m[1]; return vueDetail(decodeURIComponent(m[1]), m[2]); }
+  vueActuelle = etat.onglet;
+  if (etat.onglet === "guide") vueGuide();
+  else if (etat.onglet === "pf") vuePortefeuille();
+  else if (etat.onglet === "accueil") vueAccueil();
+  else vueListe(etat.onglet === "alertes");
+  window.scrollTo(0, DEFILEMENT[etat.onglet] || 0);   // on retrouve sa place en revenant d'une fiche
 }
-document.querySelectorAll("nav.tabs button").forEach(b => b.addEventListener("click", () => {
-  etat.onglet = b.dataset.onglet; sauver();
+function allerOnglet(o) {
+  if (vueActuelle && !vueActuelle.startsWith("t:")) DEFILEMENT[vueActuelle] = window.scrollY;
+  etat.onglet = o; sauver(); DEFILEMENT[o] = 0; vueActuelle = "";
   if (location.hash) location.hash = ""; else route();
-  window.scrollTo(0, 0);
-}));
+}
+document.querySelectorAll("nav.tabs button").forEach(b => b.addEventListener("click", () => allerOnglet(b.dataset.onglet)));
 window.addEventListener("hashchange", route);
 $("#rafraichir").addEventListener("click", charger);
 document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") charger(); });
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+const majHH = () => document.documentElement.style.setProperty("--hh", document.querySelector("header").offsetHeight + "px");
+window.addEventListener("resize", majHH); majHH();
 charger();
 </script>
 </body>
