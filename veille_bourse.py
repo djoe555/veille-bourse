@@ -710,6 +710,7 @@ class Resultat:
     sentiment: dict[str, Any] | None = None
     impact_actus: dict[str, Any] | None = None
     prevision: dict[str, Any] | None = None
+    quant: dict[str, Any] | None = None
 
     @property
     def periodes_touchees(self) -> list[str]:
@@ -1115,6 +1116,29 @@ GLOSSAIRE: list[tuple[str, str]] = [
      "qu'il n'a jamais vue pendant son apprentissage (voir « Fiabilité du modèle »). En bourse, 53-56 % de bonnes "
      "directions est déjà un très bon résultat : personne ne prédit le marché à 80 %. Son avis n'entre dans "
      "l'aide à la décision que s'il a battu le hasard sur ce marché."),
+    ("Simulateur de trade (GARCH, Monte-Carlo, Kelly)",
+     "Le simulateur fabrique 5 000 évolutions possibles du cours, jour après jour. La volatilité est modélisée par un "
+     "GJR-GARCH à lois de Student : l'agitation d'un titre varie dans le temps, monte plus fort après une baisse "
+     "(effet de levier) et les gros chocs sont plus fréquents qu'une loi normale ne le prévoit. Chaque jour simulé "
+     "rejoue un vrai mouvement passé du titre, remis à l'échelle de la volatilité du moment (simulation historique "
+     "filtrée). On regarde ensuite, scénario par scénario, si le cours touche d'abord ton objectif, ton stop ou "
+     "aucun des deux avant l'échéance (méthode de la « triple barrière »). La taille de position combine le critère "
+     "de Kelly (la mise qui maximise la croissance du capital à long terme, prise à moitié par prudence) et la CVaR "
+     "(perte moyenne dans les 5 % pires scénarios), plafonnée par la perte maximale que tu acceptes. Elle est "
+     "réduite si le marché est nerveux ou en crise."),
+    ("Régimes de marché (modèle de Markov caché)",
+     "Un marché alterne entre des phases calmes, nerveuses et de crise, qu'on ne voit pas directement. Un modèle de "
+     "Markov caché à 3 états, estimé sur 10 ans de l'indice de chaque marché (algorithme de Baum-Welch), devine "
+     "dans quelle phase on est, avec une probabilité, sans jamais utiliser le futur. Il estime aussi combien de "
+     "temps dure chaque phase et la probabilité de basculer en crise. En crise, l'appli réduit les tailles de "
+     "position et conseille de garder des liquidités."),
+    ("Portefeuille optimisé (HRP, Black-Litterman)",
+     "Pour répartir ton argent entre plusieurs titres : 1) les liens entre titres sont estimés par la covariance de "
+     "Ledoit-Wolf, plus fiable que la covariance brute ; 2) la Hierarchical Risk Parity (López de Prado, 2016) "
+     "regroupe les titres qui se ressemblent et partage le risque entre les groupes, ce qui évite de tout miser sur "
+     "un même secteur ; 3) Black-Litterman part de cette répartition et l'ajuste avec les prévisions de l'IA, "
+     "d'autant plus que l'IA a prouvé sa fiabilité sur le marché du titre. Les montants tiennent compte du "
+     "change (euro, dollar, dirham) et du régime des marchés."),
     ("Actualités",
      "Les articles des 60 derniers jours qui citent l'entreprise dans leur titre, <b>uniquement de sources de presse "
      "économique reconnues</b> (Médias24, L'Economiste, Boursenews, Le360, Les Echos, Reuters, Bloomberg…) ; "
@@ -2421,6 +2445,8 @@ def resultat_vers_dict(r: Resultat) -> dict[str, Any]:
         "proba": r.proba, "decision": r.decision, "carnet": r.carnet, "actualites": r.actualites[:15],
         "sentiment": r.sentiment, "impact_actus": r.impact_actus,
         "interpretation": r.interpretation, "prevision": r.prevision,
+        "vol": ({k: r.quant.get(k) for k in ("vol_prevue_pct", "vol_long_terme_pct", "demi_vie_jours", "modele",
+                                               "persistance", "gamma", "nu")} if r.quant else None),
     })
 
 
@@ -2458,7 +2484,15 @@ def ecrire_site(dossier: Path, resultats: list[Resultat], erreurs: list[tuple[Ti
         "erreurs": [{"nom": t.nom, "id": t.identifiant, "message": m} for t, m in erreurs],
         "glossaire": [{"titre": a, "texte": b} for a, b in GLOSSAIRE],
         "modele": _resume_modele(ML_METRIQUES),
+        "regimes": (QUANT_GLOBAL or {}).get("regimes"),
+        "changes": (QUANT_GLOBAL or {}).get("changes"),
     }
+    try:
+        import quant
+
+        quant.ecrire_quant(dossier, resultats)
+    except Exception as e:  # noqa: BLE001
+        log.warning("Fichiers quant non écrits : %s", e)
     (dossier / "data.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")),
                                        encoding="utf-8")
     log.info("Appli écrite dans %s (%d titres)", dossier, len(resultats))
@@ -2565,6 +2599,7 @@ def enrichir_fond(r: Resultat) -> None:
 
 
 ML_METRIQUES: dict[str, Any] | None = None
+QUANT_GLOBAL: dict[str, Any] | None = None
 
 
 def executer(config: Config, demo: bool, base: Path | None = None, avec_ml: bool = True
@@ -2671,6 +2706,14 @@ def executer(config: Config, demo: bool, base: Path | None = None, avec_ml: bool
                                                  avec_externe=not demo)
         except Exception as e:  # noqa: BLE001 — le modèle est un plus, jamais bloquant
             log.warning("Prévisions XGBoost indisponibles : %s", e)
+    global QUANT_GLOBAL
+    try:
+        import quant
+
+        QUANT_GLOBAL = quant.executer_quant(resultats, avec_externe=not demo,
+                                            cache=config.dossier / "modeles" / "garch.json")
+    except Exception as e:  # noqa: BLE001 — jamais bloquant
+        log.warning("Calculs quantitatifs (GARCH, régimes) indisponibles : %s", e)
     for r in resultats:
         r.decision = decision(r)
     return resultats, erreurs

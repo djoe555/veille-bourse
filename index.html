@@ -130,6 +130,9 @@ svg text{fill:var(--sub);font-size:10px}
 .clair .phrase{font-size:17px;font-weight:650;line-height:1.35;margin:2px 0 10px}
 .avis-grille{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .avis{border-radius:12px;padding:10px}
+.sim-grille{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.sim-grille label{display:flex;flex-direction:column;gap:3px;font-size:12px;color:var(--sub)}
+.sim-grille input,.sim-grille select{padding:8px;border-radius:10px;border:1px solid var(--line);background:var(--card);font-size:16px;color:var(--txt);width:100%;min-width:0}
 .a-qui{font-size:12px;opacity:.85}
 .a-avis{font-size:15px;font-weight:700;margin:3px 0 4px}
 .a-txt{font-size:12.5px;line-height:1.4;color:var(--txt);opacity:.9}
@@ -169,6 +172,7 @@ dl{margin:0}dt{font-weight:600;margin-top:14px}dt:first-child{margin-top:0}dd{ma
 <nav class="tabs">
   <button data-onglet="alertes"><span class="i">🔔</span><span>Alertes <span class="badge" id="nb-alertes" hidden></span></span></button>
   <button data-onglet="tous"><span class="i">📋</span><span>Tous</span></button>
+  <button data-onglet="pf"><span class="i">💼</span><span>Portefeuille</span></button>
   <button data-onglet="guide"><span class="i">📘</span><span>Guide</span></button>
 </nav>
 <script>
@@ -514,7 +518,8 @@ function vueDetail(id) {
     <button class="retour" id="retour">‹ Retour</button>
     <div class="carte">
       <p class="titre-detail">${esc(t.nom)}</p>
-      <div class="sub">${esc(t.id)} · ${t.type === "etf" ? "ETF" : esc(t.secteur)} · ${MARCHES[t.marche] || t.marche}</div>
+      <div class="ligne" style="margin-top:0"><div class="sub">${esc(t.id)} · ${t.type === "etf" ? "ETF" : esc(t.secteur)} · ${MARCHES[t.marche] || t.marche}</div>
+        <button class="mini" id="bt-pf">${pfIds().includes(t.id) ? "✓ Dans le portefeuille" : "＋ Portefeuille"}</button></div>
       <div class="ligne"><span class="gros-prix">${prix(t.cours, t)}</span>${var1j(t) ? `<span class="var-gros ${varCls(var1j(t).pct)}">${absTxt(var1j(t).abs, t)} (${pct(var1j(t).pct)})</span>` : ""}</div>
       <div class="sub">cours du ${dateFr(t.date)}${var1j(t) ? ` · vs clôture du ${dateFr(var1j(t).date_ref)}` : ""}</div>
       <div class="ligne">
@@ -528,6 +533,7 @@ function vueDetail(id) {
     ${carteClair(t)}
     ${carteDecision(t)}
     ${cartePrevision(t)}
+    ${carteSimulateur(t)}
     ${carteActualites(t)}
     ${carteCarnet(t)}
     <div class="carte">
@@ -564,6 +570,8 @@ function vueDetail(id) {
       brancherSvgCarnet();
     }));
   }
+  brancherSimulateur(t);
+  $("#bt-pf").addEventListener("click", () => { $("#bt-pf").textContent = pfBasculer(t.id) ? "✓ Dans le portefeuille" : "＋ Portefeuille"; });
   const dessiner = () => { $("#graph").innerHTML = graphique(t, plage); brancherGraph(dessiner); };
   brancherGraph(dessiner);
   document.querySelectorAll("[data-plage]").forEach(b => b.addEventListener("click", () => {
@@ -798,6 +806,425 @@ function carteActualites(t) {
     <ul class="actus">${items}</ul></div>`;
 }
 
+/* ---------- Simulateur de trade : GJR-GARCH-t + simulation historique filtrée ---------- */
+const FRAIS_DEFAUT = {MA: 0.77, EU: 0.30, US: 0.35};   // % par ordre (achat ou vente), à adapter à ta banque
+const HORIZONS_SIM = {"1 semaine": 5, "1 mois": 21, "3 mois": 63, "6 mois": 126};
+const QCACHE = {};
+let SIM = null;
+
+function alea(graine) {  // générateur reproductible (mulberry32)
+  let a = graine >>> 0;
+  return () => { a = (a + 0x6D2B79F5) >>> 0; let t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+}
+function lireLS(cle, defaut) { try { const v = JSON.parse(localStorage.getItem(cle)); return v ?? defaut; } catch (e) { return defaut; } }
+function ecrireLS(cle, v) { try { localStorage.setItem(cle, JSON.stringify(v)); } catch (e) {} }
+function quantile(trie, p) { const i = (trie.length - 1) * p, b = Math.floor(i); return trie[b] + (trie[Math.min(b + 1, trie.length - 1)] - trie[b]) * (i - b); }
+function regimeDe(marche) { return DATA.regimes && DATA.regimes[marche] ? DATA.regimes[marche] : null; }
+
+/** Monte-Carlo : N trajectoires de H séances. Renvoie les issues de la triple barrière et les prix à l'échéance. */
+function simuler(q, P0, stop, cible, H, N = 5000) {
+  const rnd = alea(12345), z = q.z, nz = z.length;
+  const lim = q.limite_jour ? Math.log(1 + q.limite_jour) : Infinity, limB = q.limite_jour ? Math.log(1 - q.limite_jour) : -Infinity;
+  const sortie = new Float64Array(N), finaux = new Float64Array(N), jours = new Uint16Array(N), issue = new Uint8Array(N);
+  for (let n = 0; n < N; n++) {
+    let s2 = q.s2, lp = 0, P = P0, fini = 0;
+    for (let h = 1; h <= H; h++) {
+      const e = Math.sqrt(s2) * z[Math.floor(rnd() * nz)];
+      let r = q.mu + e;
+      if (r > lim) r = lim; else if (r < limB) r = limB;   // seuils ±10 % à Casablanca
+      lp += r; P = P0 * Math.exp(lp);
+      s2 = q.omega + (q.alpha + (e < 0 ? q.gamma : 0)) * e * e + q.beta * s2;
+      if (!fini) {
+        if (stop && P <= stop) { fini = 1; issue[n] = 2; sortie[n] = stop; jours[n] = h; }
+        else if (cible && P >= cible) { fini = 1; issue[n] = 1; sortie[n] = cible; jours[n] = h; }
+      }
+    }
+    finaux[n] = P;
+    if (!fini) { issue[n] = 3; sortie[n] = P; jours[n] = H; }
+  }
+  return {sortie, finaux, jours, issue, N};
+}
+
+/** Kelly : fraction f de la mise qui maximise E[log(1 + f·R)] (long uniquement, sans levier). */
+function kelly(R) {
+  let meilleur = 0, val = 0;
+  for (let f = 0.01; f <= 1.0001; f += 0.01) {
+    let s = 0;
+    for (let i = 0; i < R.length; i++) { const x = 1 + f * R[i]; if (x <= 0) { s = -Infinity; break; } s += Math.log(x); }
+    s /= R.length;
+    if (s > val) { val = s; meilleur = f; }
+  }
+  return {f: meilleur, croissance: val};
+}
+
+function carteSimulateur(t) {
+  if (!t.vol) return "";
+  return `<div class="carte" id="carte-sim"><h2>🎲 Simulateur de trade ${aide("Simulateur de trade (GARCH, Monte-Carlo, Kelly)")}
+    <div class="sub" style="white-space:normal">Teste un achat avant de le faire : 5 000 scénarios d'évolution du cours, calculés avec la volatilité propre au titre (actuellement ${N1.format(t.vol.vol_prevue_pct)} % par an, normale ${N1.format(t.vol.vol_long_terme_pct)} %).</div>
+    <div id="sim-zone"><button class="mini" id="sim-ouvrir" style="margin:10px 0 0">Ouvrir le simulateur</button></div></div>`;
+}
+
+function formSim(t, q) {
+  const reg = regimeDe(t.marche);
+  const cfg = lireLS("vb-sim-" + t.devise, {budget: t.marche === "MA" ? 20000 : 2000, risque: 2, frais: FRAIS_DEFAUT[t.marche] || 0.3, horizon: "1 mois"});
+  const H = HORIZONS_SIM[cfg.horizon] || 21, sh = Math.sqrt(q.s2 * H);
+  const arr = v => Number(v.toPrecision(4));
+  return `<div class="sim-grille">
+      <label>Prix d'achat<input id="s-entree" type="number" step="any" inputmode="decimal" value="${arr(t.cours)}"></label>
+      <label>Horizon<select id="s-h">${Object.keys(HORIZONS_SIM).map(h => `<option ${h === cfg.horizon ? "selected" : ""}>${h}</option>`).join("")}</select></label>
+      <label>Stop (vente si baisse)<input id="s-stop" type="number" step="any" inputmode="decimal" value="${arr(t.cours * Math.exp(-1 * sh))}"></label>
+      <label>Objectif (vente si hausse)<input id="s-cible" type="number" step="any" inputmode="decimal" value="${arr(t.cours * Math.exp(1.5 * sh))}"></label>
+      <label>Budget disponible (${t.symbole})<input id="s-budget" type="number" step="any" inputmode="decimal" value="${cfg.budget}"></label>
+      <label>Perte max acceptée (% du budget)<input id="s-risque" type="number" step="0.5" inputmode="decimal" value="${cfg.risque}"></label>
+      <label>Frais par ordre (%)<input id="s-frais" type="number" step="0.01" inputmode="decimal" value="${cfg.frais}"></label>
+      <label>&nbsp;<button class="mini" id="s-defaut" style="margin:0">Stop / objectif conseillés</button></label>
+    </div>
+    ${reg ? `<div class="sub" style="white-space:normal;margin-top:6px">Régime du marché ${MARCHES[t.marche]} : <b>${reg.etat}</b> — la taille conseillée en tient compte.</div>` : ""}
+    <div id="sim-res"></div>`;
+}
+
+function calculerSim(t, q) {
+  const v = id => parseFloat(($("#" + id).value || "").replace(",", "."));
+  const entree = v("s-entree"), stop = v("s-stop"), cible = v("s-cible"), budget = v("s-budget"), risque = v("s-risque") / 100, frais = v("s-frais") / 100;
+  const hNom = $("#s-h").value, H = HORIZONS_SIM[hNom];
+  ecrireLS("vb-sim-" + t.devise, {budget, risque: risque * 100, frais: frais * 100, horizon: hNom});
+  const zone = $("#sim-res");
+  if (!(entree > 0) || !(stop > 0 && stop < entree) || !(cible > entree)) {
+    zone.innerHTML = '<div class="alarme">Le stop doit être sous le prix d\'achat et l\'objectif au-dessus.</div>'; return;
+  }
+  const s = simuler(q, entree, stop, cible, H);
+  const R = new Float64Array(s.N);
+  let nC = 0, nS = 0, nT = 0, jm = 0;
+  for (let i = 0; i < s.N; i++) {
+    R[i] = (s.sortie[i] * (1 - frais)) / (entree * (1 + frais)) - 1;   // rendement net de frais
+    if (s.issue[i] === 1) nC++; else if (s.issue[i] === 2) nS++; else nT++;
+    jm += s.jours[i];
+  }
+  const trie = Float64Array.from(R).sort();
+  const moy = R.reduce((a, b) => a + b, 0) / s.N;
+  const var95 = -quantile(trie, 0.05);
+  const queue = trie.slice(0, Math.max(1, Math.floor(s.N * 0.05)));
+  const cvar95 = -queue.reduce((a, b) => a + b, 0) / queue.length;
+  const gainMoyen = (() => { const g = Array.from(R).filter(x => x > 0); return g.length ? g.reduce((a, b) => a + b, 0) / g.length : 0; })();
+  const perteMoyenne = (() => { const g = Array.from(R).filter(x => x <= 0); return g.length ? g.reduce((a, b) => a + b, 0) / g.length : 0; })();
+  const k = kelly(R);
+  const reg = regimeDe(t.marche);
+  const facteurRegime = !reg ? 1 : 1 - 0.5 * reg.probas[2] - 0.25 * reg.probas[1];
+  const fKelly = k.f / 2 * facteurRegime;                          // demi-Kelly, réduit si marché agité
+  const montantKelly = fKelly * budget;
+  const montantRisque = cvar95 > 0 ? risque * budget / cvar95 : budget; // perte des 5 % pires cas ≤ perte max
+  const montant = Math.max(0, Math.min(montantKelly, montantRisque, budget));
+  const qte = Math.floor(montant / (entree * (1 + frais)));
+  const engage = qte * entree * (1 + frais);
+  const pc = x => N0.format(x * 100) + " %";
+  const ratio = (cible - entree) / (entree - stop);
+  const verdict = moy <= 0 || k.f === 0
+    ? ["v-r", "🔴 Trade défavorable", `Sur 5 000 scénarios, ce trade perd en moyenne ${pct(moy * 100)} après frais. Les mathématiques conseillent de ne pas le prendre tel quel : rapproche l'objectif, éloigne le stop, ou attends un meilleur prix.`]
+    : nC / s.N > nS / s.N
+      ? ["v-g", "🟢 Trade favorable", `L'objectif est atteint dans ${pc(nC / s.N)} des scénarios contre ${pc(nS / s.N)} pour le stop. Espérance après frais : ${pct(moy * 100)} par trade.`]
+      : ["v-y", "🟡 Trade jouable mais risqué", `Le stop est touché plus souvent (${pc(nS / s.N)}) que l'objectif (${pc(nC / s.N)}), mais les gains sont plus gros que les pertes : espérance ${pct(moy * 100)} après frais. Taille réduite conseillée.`];
+  const pv = t.prevision && (t.prevision[hNom] || t.prevision["1 mois"]);
+  zone.innerHTML = `
+    <div class="avis ${verdict[0]}" style="margin-top:10px"><b>${verdict[1]}</b><div class="a-txt">${verdict[2]}</div></div>
+    <div class="resume-carnet" style="grid-template-columns:repeat(3,1fr)">
+      <div><div class="sub">🎯 Objectif d'abord</div><b class="ok">${pc(nC / s.N)}</b></div>
+      <div><div class="sub">🛑 Stop d'abord</div><b class="ko">${pc(nS / s.N)}</b></div>
+      <div><div class="sub">⏳ Ni l'un ni l'autre</div><b>${pc(nT / s.N)}</b></div>
+    </div>
+    ${histoSim(s.finaux, entree, stop, cible, t)}
+    <table style="margin-top:6px">
+      <tr><td style="text-align:left">Gain / risque prévu</td><td><b>${N1.format(ratio)} pour 1</b></td></tr>
+      <tr><td style="text-align:left">Espérance après frais</td><td class="${varCls(moy)}"><b>${pct(moy * 100)}</b></td></tr>
+      <tr><td style="text-align:left">Gain moyen quand ça gagne / perte moyenne quand ça perd</td><td><span class="ok">${pct(gainMoyen * 100)}</span> / <span class="ko">${pct(perteMoyenne * 100)}</span></td></tr>
+      <tr><td style="text-align:left">Durée moyenne du trade</td><td>${N0.format(jm / s.N)} séances</td></tr>
+      <tr><td style="text-align:left">Perte dans les 5 % pires cas (CVaR 95 %)</td><td class="ko">${pct(-cvar95 * 100)}</td></tr>
+      ${pv ? `<tr><td style="text-align:left">Pour comparer : l'IA XGBoost (${esc(Object.keys(t.prevision).find(h => t.prevision[h] === pv))})</td><td>${N0.format(pv.proba_hausse * 100)} % de hausse ${pv.fiable ? "✅" : "⚠️"}</td></tr>` : ""}
+    </table>
+    <div class="carte" style="background:var(--grey-bg);margin:10px 0 0">
+      <h2 style="margin-bottom:4px">📐 Combien acheter ?</h2>
+      ${qte > 0 ? `<div style="font-size:20px;font-weight:700">${N0.format(qte)} action${qte > 1 ? "s" : ""} <span class="sub">≈ ${N0.format(engage)} ${t.symbole} (${N0.format(engage / budget * 100)} % du budget)</span></div>` : `<div style="font-size:17px;font-weight:700">0 action — ne pas investir</div>`}
+      <ul class="l" style="margin-top:6px">
+        <li><b>Kelly</b> : la mise qui fait croître ton capital le plus vite à long terme serait ${pc(k.f)} du budget ; on en prend la moitié (« demi-Kelly », la pratique des pros, beaucoup moins de montagnes russes)${facteurRegime < 0.99 ? `, réduite de ${N0.format((1 - facteurRegime) * 100)} % car le marché est ${reg.etat}` : ""} → ${N0.format(montantKelly)} ${t.symbole}.</li>
+        <li><b>Contrôle du risque</b> : pour que les 5 % pires scénarios ne te coûtent pas plus de ${N1.format(risque * 100)} % du budget (${N0.format(risque * budget)} ${t.symbole}), la position doit rester sous ${N0.format(montantRisque)} ${t.symbole}.</li>
+        <li>On retient le plus prudent des deux.</li>
+      </ul>
+    </div>
+    <div class="note">Simulation : modèle ${esc(q.modele)} estimé sur ${q.n} séances, chocs tirés parmi les ${q.z.length} vrais mouvements récents du titre${q.limite_jour ? ", seuils ±10 % de Casablanca respectés" : ""}. Les ordres stop peuvent être exécutés plus bas en cas de trou de cotation. Ce n'est pas une garantie.</div>`;
+}
+
+function histoSim(finaux, entree, stop, cible, t) {
+  const trie = Float64Array.from(finaux).sort();
+  const lo = Math.min(quantile(trie, 0.01), stop * 0.98), hi = Math.max(quantile(trie, 0.99), cible * 1.02);
+  const nb = 36, pas = (hi - lo) / nb, cnt = new Array(nb).fill(0);
+  for (const p of finaux) { const i = Math.floor((p - lo) / pas); if (i >= 0 && i < nb) cnt[i]++; }
+  const W = 340, H = 150, M = 22, mx = Math.max(...cnt);
+  const x = p => 6 + (p - lo) / (hi - lo) * (W - 12);
+  const bar = cnt.map((c, i) => {
+    const p = lo + (i + 0.5) * pas, col = p <= stop ? "var(--red)" : p >= cible ? "var(--green)" : "#c2703d";
+    return `<rect x="${(x(lo + i * pas) + 0.5).toFixed(1)}" y="${(H - 16 - c / mx * (H - M - 16)).toFixed(1)}" width="${(pas / (hi - lo) * (W - 12) - 1).toFixed(1)}" height="${(c / mx * (H - M - 16)).toFixed(1)}" fill="${col}" opacity=".85"/>`;
+  }).join("");
+  const ligneV = (p, txt, col) => `<line x1="${x(p).toFixed(1)}" x2="${x(p).toFixed(1)}" y1="${M - 2}" y2="${H - 16}" stroke="${col}" stroke-dasharray="3 3"/>
+    <text x="${x(p).toFixed(1)}" y="9" text-anchor="middle" style="fill:${col};font-weight:600">${txt}</text><text x="${x(p).toFixed(1)}" y="19" text-anchor="middle" style="fill:${col}">${N2.format(p)}</text>`;
+  const graduations = [0.25, 0.5, 0.75].map(f => lo + f * (hi - lo)).map(p => `<text x="${x(p).toFixed(1)}" y="${H - 3}" text-anchor="middle">${N0.format(p)}</text>`).join("");
+  return `<div class="sub" style="margin-top:8px;white-space:normal">Où pourrait être le cours à l'échéance (sans stop ni objectif) :</div>
+    <svg viewBox="0 0 ${W} ${H}" width="100%" style="display:block">${bar}${ligneV(stop, "Stop", "var(--red)")}${ligneV(entree, "Achat", "var(--txt)")}${ligneV(cible, "Objectif", "var(--green)")}${graduations}</svg>`;
+}
+
+async function brancherSimulateur(t) {
+  const b = $("#sim-ouvrir");
+  if (!b) return;
+  b.addEventListener("click", async () => {
+    b.textContent = "Chargement…";
+    try {
+      const q = QCACHE[t.id] || (QCACHE[t.id] = await (await fetch("quant/" + encodeURIComponent(t.id) + ".json", {cache: "no-cache"})).json());
+      $("#sim-zone").innerHTML = formSim(t, q);
+      const relancer = () => calculerSim(t, q);
+      document.querySelectorAll("#sim-zone input, #sim-zone select").forEach(el => el.addEventListener("change", relancer));
+      $("#s-h").addEventListener("change", () => conseiller(t, q, relancer));
+      $("#s-defaut").addEventListener("click", () => conseiller(t, q, relancer));
+      relancer();
+    } catch (e) { b.textContent = "Simulateur indisponible pour ce titre"; }
+  });
+}
+function conseiller(t, q, relancer) {
+  const entree = parseFloat($("#s-entree").value.replace(",", ".")) || t.cours;
+  const sh = Math.sqrt(q.s2 * HORIZONS_SIM[$("#s-h").value]);
+  const arr = v => Number(v.toPrecision(4));
+  $("#s-stop").value = arr(entree * Math.exp(-1 * sh));
+  $("#s-cible").value = arr(entree * Math.exp(1.5 * sh));
+  relancer();
+}
+
+/* ---------- Portefeuille : Ledoit-Wolf, HRP (López de Prado), Black-Litterman avec les avis de l'IA ---------- */
+const PF_JOURS = 504;   // 2 ans de séances pour les risques
+function pfIds() { return lireLS("vb-pf", []); }
+function pfBasculer(id) { const l = pfIds(), i = l.indexOf(id); if (i >= 0) l.splice(i, 1); else l.push(id); ecrireLS("vb-pf", l); return i < 0; }
+
+// --- algèbre linéaire minimale (N ≤ 40) ---
+const matVec = (M, v) => M.map(l => l.reduce((s, x, j) => s + x * v[j], 0));
+const dot = (a, b) => a.reduce((s, x, i) => s + x * b[i], 0);
+function inverse(M) {
+  const n = M.length, A = M.map((l, i) => [...l, ...Array.from({length: n}, (_, j) => +(i === j))]);
+  for (let c = 0; c < n; c++) {
+    let p = c; for (let r = c + 1; r < n; r++) if (Math.abs(A[r][c]) > Math.abs(A[p][c])) p = r;
+    [A[c], A[p]] = [A[p], A[c]];
+    const d = A[c][c] || 1e-12;
+    for (let j = 0; j < 2 * n; j++) A[c][j] /= d;
+    for (let r = 0; r < n; r++) if (r !== c) { const f = A[r][c]; if (f) for (let j = 0; j < 2 * n; j++) A[r][j] -= f * A[c][j]; }
+  }
+  return A.map(l => l.slice(n));
+}
+
+/** Cours en devise de référence, alignés par date ; renvoie la matrice des rendements log quotidiens. */
+function seriesAlignees(titres, base) {
+  const fx = DATA.changes;
+  const fxA = {};  // date -> {eurusd, eurmad}
+  if (fx) { const t0 = Date.parse(fx.t0 + "T00:00:00Z"); fx.d.forEach((d, i) => { fxA[new Date(t0 + d * 864e5).toISOString().slice(0, 10)] = [fx.eurusd[i], fx.eurmad[i]]; }); }
+  const cartes = titres.map(t => { const m = new Map(), t0 = Date.parse(t.h.t0 + "T00:00:00Z"); t.h.d.forEach((d, i) => m.set(new Date(t0 + d * 864e5).toISOString().slice(0, 10), t.h.c[i])); return m; });
+  const toutes = [...new Set(cartes.flatMap(m => [...m.keys()]))].sort().slice(-Math.round(PF_JOURS * 1.25));
+  const conv = (p, dev, f) => {   // devise du titre -> devise de référence
+    if (!f) return p;
+    const enEur = dev === "USD" ? p / f[0] : dev === "MAD" ? p / f[1] : p;
+    return base === "MAD" ? enEur * f[1] : enEur;
+  };
+  const der = titres.map(() => null); let fxDer = null;
+  const lignes = [];
+  for (const d of toutes) {
+    if (fxA[d]) fxDer = fxA[d];
+    const l = titres.map((t, j) => { const v = cartes[j].get(d); if (v != null) der[j] = v; return der[j] == null ? null : conv(der[j], t.devise, fx ? fxDer : null); });
+    if (l.every(v => v != null && v > 0)) lignes.push(l);
+  }
+  const R = [];
+  for (let i = 1; i < lignes.length; i++) R.push(lignes[i].map((v, j) => Math.log(v / lignes[i - 1][j])));
+  return {R: R.slice(-PF_JOURS), derniers: lignes[lignes.length - 1]};
+}
+
+/** Covariance de Ledoit-Wolf (2004), cible = identité × variance moyenne ; renvoie aussi l'intensité du rétrécissement. */
+function ledoitWolf(R) {
+  const T = R.length, N = R[0].length, m = Array(N).fill(0);
+  R.forEach(l => l.forEach((v, j) => m[j] += v / T));
+  const X = R.map(l => l.map((v, j) => v - m[j]));
+  const S = Array.from({length: N}, () => Array(N).fill(0));
+  X.forEach(x => { for (let i = 0; i < N; i++) for (let j = i; j < N; j++) S[i][j] += x[i] * x[j] / T; });
+  for (let i = 0; i < N; i++) for (let j = 0; j < i; j++) S[i][j] = S[j][i];
+  const mu = S.reduce((s, l, i) => s + l[i], 0) / N;
+  let d2 = 0; for (let i = 0; i < N; i++) for (let j = 0; j < N; j++) d2 += (S[i][j] - (i === j ? mu : 0)) ** 2;
+  let b2 = 0; const S2 = d2 + 0;  // somme ||x xᵀ - S||² = Σ(||x||⁴ - 2 xᵀSx + ||S||²)
+  let normS = 0; for (let i = 0; i < N; i++) for (let j = 0; j < N; j++) normS += S[i][j] ** 2;
+  X.forEach(x => { const n2 = dot(x, x); b2 += n2 * n2 - 2 * dot(x, matVec(S, x)) + normS; });
+  b2 = Math.min(b2 / (T * T), S2);
+  const delta = S2 > 0 ? b2 / S2 : 1;
+  return {cov: S.map((l, i) => l.map((v, j) => delta * (i === j ? mu : 0) + (1 - delta) * v)), delta, moy: m};
+}
+
+/** Hierarchical Risk Parity : regroupement par corrélation (liaison simple), puis bissection récursive. */
+function hrp(cov) {
+  const N = cov.length, sd = cov.map((l, i) => Math.sqrt(l[i]));
+  const dist = cov.map((l, i) => l.map((v, j) => Math.sqrt(Math.max(0, (1 - v / (sd[i] * sd[j])) / 2))));
+  let grappes = Array.from({length: N}, (_, i) => [i]);
+  const dg = (a, b) => Math.min(...a.flatMap(i => b.map(j => dist[i][j])));
+  while (grappes.length > 1) {   // liaison simple : on fusionne les deux grappes les plus proches, l'ordre suit l'arbre
+    let bi = 0, bj = 1, bd = Infinity;
+    for (let i = 0; i < grappes.length; i++) for (let j = i + 1; j < grappes.length; j++) { const d = dg(grappes[i], grappes[j]); if (d < bd) { bd = d; bi = i; bj = j; } }
+    const f = [...grappes[bi], ...grappes[bj]];
+    grappes = grappes.filter((_, k) => k !== bi && k !== bj); grappes.push(f);
+  }
+  const ordre = grappes[0], w = Array(N).fill(1);
+  const varGrappe = idx => { const iv = idx.map(i => 1 / cov[i][i]), s = iv.reduce((a, b) => a + b, 0), ww = iv.map(v => v / s); let v = 0; idx.forEach((i, a) => idx.forEach((j, b) => v += ww[a] * ww[b] * cov[i][j])); return v; };
+  const pile = [ordre];
+  while (pile.length) {
+    const g = pile.pop(); if (g.length < 2) continue;
+    const g1 = g.slice(0, g.length >> 1), g2 = g.slice(g.length >> 1);
+    const v1 = varGrappe(g1), v2 = varGrappe(g2), a = 1 - v1 / (v1 + v2);
+    g1.forEach(i => w[i] *= a); g2.forEach(i => w[i] *= 1 - a);
+    pile.push(g1, g2);
+  }
+  return {w, ordre};
+}
+
+/** Projection sur {w ≥ 0, w ≤ plafond, Σw = 1} (bissection sur le multiplicateur). */
+function projeter(v, cap) {
+  let lo = Math.min(...v) - 1, hi = Math.max(...v) + 1;
+  for (let k = 0; k < 100; k++) { const t = (lo + hi) / 2, s = v.reduce((a, x) => a + Math.min(cap, Math.max(0, x - t)), 0); if (s > 1) lo = t; else hi = t; }
+  return v.map(x => Math.min(cap, Math.max(0, x - (lo + hi) / 2)));
+}
+
+/** Black-Litterman (He & Litterman 1999) : a priori = HRP, avis = prévisions XGBoost pondérées par leur fiabilité mesurée. */
+function blackLitterman(titres, cov, wPrior, cap) {
+  const N = titres.length, delta = 2.5, tau = 0.05;
+  const S = cov.map(l => l.map(v => v * 252));          // annualisé
+  const pi = matVec(S, wPrior).map(v => v * delta);     // rendements d'équilibre implicites
+  const avis = [];
+  titres.forEach((t, i) => {
+    const p = t.prevision && (t.prevision["1 mois"] || t.prevision["3 mois"]);
+    if (!p) return;
+    const h = t.prevision["1 mois"] ? 21 : 63;
+    const M = DATA.modele && DATA.modele.horizons && DATA.modele.horizons[t.prevision["1 mois"] ? "1 mois" : "3 mois"];
+    const auc = M ? ((M.par_marche && M.par_marche[t.marche]) || M).auc || 0.5 : 0.5;
+    const c = p.fiable ? Math.min(0.8, Math.max(0.1, (auc - 0.5) / 0.15)) : 0.05;   // confiance ∈ ]0,1[
+    avis.push({i, q: Math.log(p.prix_median / t.cours) * 252 / h, c});
+  });
+  const tS = S.map(l => l.map(v => v * tau));
+  let mu = pi;
+  if (avis.length) {
+    const A = inverse(tS), b = matVec(A, pi);
+    avis.forEach(a => { const om = tS[a.i][a.i] * (1 - a.c) / a.c; A[a.i][a.i] += 1 / om; b[a.i] += a.q / om; });
+    mu = matVec(inverse(A), b);
+  }
+  // portefeuille moyenne-variance long uniquement : max μᵀw − δ/2 wᵀΣw (gradient projeté)
+  let w = projeter(wPrior.slice(), cap);
+  const L = Math.max(...S.map((l, i) => l.reduce((s, v) => s + Math.abs(v), 0))) * delta;
+  for (let k = 0; k < 3000; k++) { const g = matVec(S, w).map((v, i) => mu[i] - delta * v); w = projeter(w.map((v, i) => v + g[i] / L), cap); }
+  // robustesse : moitié optimisation, moitié HRP (l'optimisation seule surréagit aux erreurs d'estimation)
+  w = projeter(w.map((v, i) => 0.5 * v + 0.5 * wPrior[i]), cap);
+  return {w, mu, pi, nAvis: avis.length};
+}
+
+function statsPf(w, R, cov) {
+  const T = R.length, r = R.map(l => dot(l, w));
+  const v = dot(w, matVec(cov, w)), vol = Math.sqrt(v * 252);
+  const rc = w.map((x, i) => x * matVec(cov, w)[i] / v);
+  const tr = r.slice().sort((a, b) => a - b), n5 = Math.max(1, Math.floor(T * 0.05));
+  const cvar1j = -tr.slice(0, n5).reduce((a, b) => a + b, 0) / n5;
+  let cum = 0, pic = 0, dd = 0; r.forEach(x => { cum += x; pic = Math.max(pic, cum); dd = Math.min(dd, cum - pic); });
+  const r21 = []; for (let i = 21; i <= T; i++) { let s = 0; for (let k = i - 21; k < i; k++) s += r[k]; r21.push(s); }
+  const t21 = r21.sort((a, b) => a - b), n21 = Math.max(1, Math.floor(t21.length * 0.05));
+  const cvar1m = -t21.slice(0, n21).reduce((a, b) => a + b, 0) / n21;
+  const dr = dot(w, cov.map((l, i) => Math.sqrt(l[i]))) / Math.sqrt(v);
+  return {vol, rc, cvar1j, cvar1m, dd: Math.expm1(dd), perf: Math.expm1(cum), dr};
+}
+
+function carteRegimes() {
+  const R = DATA.regimes;
+  if (!R || !Object.keys(R).length) return "";
+  const couleurs = {calme: "v-g", nerveux: "v-y", crise: "v-r"}, icones = {calme: "🟢", nerveux: "🟡", crise: "🔴"};
+  const blocs = Object.entries(R).map(([m, x]) => {
+    const e = x.etats.find(s => s.etat === x.etat) || {};
+    const h = x.histo, W = 320, Hh = 40;
+    const n = h.crise.length, X = i => (i / (n - 1) * W).toFixed(1);
+    const aire = vals => `0,${Hh} ` + vals.map((v, i) => `${X(i)},${(Hh - v * Hh).toFixed(1)}`).join(" ") + ` ${W},${Hh}`;
+    const cumul = h.crise.map((c, i) => c + h.nerveux[i]);
+    return `<div class="avis ${couleurs[x.etat]}" style="margin-bottom:8px">
+      <div class="a-avis">${icones[x.etat]} ${MARCHES[m] || m} : marché <b>${x.etat}</b> <span class="sub">(${N0.format(Math.max(...x.probas) * 100)} % de certitude)</span></div>
+      <div class="a-txt">Agitation typique de ce régime : ${N0.format(e.vol_annuelle_pct)} % par an ; il dure en moyenne ${N0.format(e.duree_moyenne_jours)} séances.
+      ${e.rendement_mois_suivant_pct != null ? `Historiquement, le mois qui suit ce régime : ${pct(e.rendement_mois_suivant_pct)} en moyenne, baisse dans ${N0.format(e.proba_baisse_mois_suivant_pct)} % des cas.` : ""}
+      Probabilité d'être en crise dans 1 mois : ${N0.format(x.probas_dans_1_mois[2] * 100)} %.</div>
+      <svg viewBox="0 0 ${W} ${Hh}" width="100%" height="${Hh}" preserveAspectRatio="none" style="display:block;margin-top:6px">
+        <polygon points="${aire(cumul)}" fill="var(--yel)" opacity=".45"/><polygon points="${aire(h.crise)}" fill="var(--red)" opacity=".8"/></svg>
+      <div class="sub" style="white-space:normal">2 dernières années : part « crise » (rouge) et « nerveux » (orange) ; le reste = calme</div></div>`;
+  }).join("");
+  return `<div class="carte"><h2>🌡️ Régime des marchés ${aide("Régimes de marché (modèle de Markov caché)")}${blocs}</div>`;
+}
+
+function vuePortefeuille() {
+  const ids = pfIds(), titres = ids.map(id => DATA.titres.find(t => t.id === id)).filter(t => t && t.h && t.h.c.length > 120);
+  const cfg = lireLS("vb-pf-cfg", {montant: 10000, base: "EUR", cap: 25, methode: "bl"});
+  const entete = `${carteRegimes()}
+    <div class="carte"><h2>💼 Mon portefeuille optimisé ${aide("Portefeuille optimisé (HRP, Black-Litterman)")}
+      <div class="sub" style="white-space:normal">Ajoute des titres avec le bouton « ＋ Portefeuille » de leur fiche. ${titres.length} titre(s) sélectionné(s).</div>
+      <div class="sim-grille" style="margin-top:8px">
+        <label>Montant à investir<input id="p-montant" type="number" inputmode="decimal" value="${cfg.montant}"></label>
+        <label>Devise<select id="p-base"><option ${cfg.base === "EUR" ? "selected" : ""}>EUR</option><option ${cfg.base === "MAD" ? "selected" : ""}>MAD</option></select></label>
+        <label>Maximum par titre (%)<input id="p-cap" type="number" inputmode="decimal" value="${cfg.cap}"></label>
+        <label>Méthode<select id="p-methode"><option value="bl" ${cfg.methode === "bl" ? "selected" : ""}>Black-Litterman + IA</option><option value="hrp" ${cfg.methode === "hrp" ? "selected" : ""}>HRP (risque seul)</option><option value="egal" ${cfg.methode === "egal" ? "selected" : ""}>Parts égales</option></select></label>
+      </div></div>`;
+  if (titres.length < 2) {
+    $("#vue").innerHTML = entete + `<div class="vide">Choisis au moins 2 titres : ouvre une fiche (onglet Tous) et touche « ＋ Portefeuille ».</div>`;
+    return brancherPf();
+  }
+  const {R, derniers} = seriesAlignees(titres, cfg.base);
+  if (R.length < 120) { $("#vue").innerHTML = entete + '<div class="vide">Pas assez d\'historique commun entre ces titres.</div>'; return brancherPf(); }
+  const lw = ledoitWolf(R), cov = lw.cov, N = titres.length;
+  const cap = Math.max(cfg.cap / 100, 1 / N + 1e-9);
+  const H = hrp(cov), wH = projeter(H.w, cap);
+  const bl = blackLitterman(titres, cov, wH, cap);
+  const wE = Array(N).fill(1 / N);
+  const w = cfg.methode === "hrp" ? wH : cfg.methode === "egal" ? wE : bl.w;
+  const st = statsPf(w, R, cov), stE = statsPf(wE, R, cov);
+  const muAn = dot(w, bl.mu);
+  const exposition = (() => { let e = 0; titres.forEach((t, i) => { const r = regimeDe(t.marche); e += w[i] * (r ? 1 - 0.5 * r.probas[2] - 0.25 * r.probas[1] : 1); }); return e; })();
+  const sym = cfg.base === "MAD" ? "DH" : "€";
+  const lignes = H.ordre.map(i => {
+    const t = titres[i], montant = cfg.montant * w[i] * exposition, prixBase = derniers[i];
+    const qte = Math.floor(montant / prixBase);
+    return `<tr><td style="text-align:left;white-space:normal"><a href="#/t/${encodeURIComponent(t.id)}" style="color:inherit">${esc(t.nom)}</a><div class="sub">${MARCHES[t.marche]} · attendu <span class="${varCls(bl.mu[i])}">${pct(bl.mu[i] * 100)}/an</span></div></td>
+      <td style="white-space:nowrap"><b>${N1.format(w[i] * 100)} %</b><div class="sub">risque ${N0.format(st.rc[i] * 100)} %</div></td>
+      <td style="white-space:nowrap"><b>${N0.format(qte)}</b><div class="sub">${N0.format(qte * prixBase)} ${sym}</div></td></tr>`;
+  }).join("");
+  $("#vue").innerHTML = entete + `
+    <div class="carte"><h2>📊 Résultat</h2>
+      <div class="resume-carnet">
+        <div><div class="sub">Rendement attendu</div><b class="${varCls(muAn)}">${pct(muAn * 100)}/an</b></div>
+        <div><div class="sub">Agitation (volatilité)</div><b>${N1.format(st.vol * 100)} %/an</b><div class="sub">parts égales : ${N1.format(stE.vol * 100)} %</div></div>
+        <div><div class="sub">Pire mois (5 % des cas)</div><b class="ko">${pct(-st.cvar1m * 100)}</b><div class="sub">≈ ${N0.format(st.cvar1m * cfg.montant)} ${sym}</div></div>
+      </div>
+      <div class="resume-carnet">
+        <div><div class="sub">Pire chute sur 2 ans</div><b class="ko">${pct(st.dd * 100)}</b></div>
+        <div><div class="sub">Diversification</div><b>${N2.format(st.dr)}</b><div class="sub">1 = aucune</div></div>
+        <div><div class="sub">À investir maintenant</div><b>${N0.format(exposition * 100)} %</b><div class="sub">selon les régimes</div></div>
+      </div>
+      <div style="overflow-x:auto"><table style="font-size:12.5px"><tr><th style="text-align:left">Titre</th><th>Poids</th><th>Quantité</th></tr>${lignes}</table></div>
+      <ul class="l" style="margin-top:8px">
+        <li><b>Risque</b> (sous le poids) : part de chaque titre dans les variations du portefeuille ; aucun ne doit dominer. « Attendu » = rendement estimé par Black-Litterman.</li>
+        <li>Covariance de Ledoit-Wolf : estimation des liens entre titres « rétrécie » de ${N0.format(lw.delta * 100)} % vers une cible stable, pour éviter les faux signaux d'un historique court.</li>
+        <li>Black-Litterman : ${bl.nAvis} avis de l'IA intégrés, chacun pesé selon la fiabilité réellement mesurée du modèle sur son marché ; le résultat est mélangé à parts égales avec HRP pour rester robuste.</li>
+        <li>${exposition < 0.995 ? `Les régimes de marché conseillent de garder ${N0.format((1 - exposition) * 100)} % en liquidités pour l'instant.` : "Aucun marché en crise : investissement complet possible."}</li>
+      </ul>
+      <div class="note">Calcul sur ${R.length} séances communes, en ${cfg.base}, avec le risque de change. Rendements attendus = estimations, pas des promesses.</div>
+      <button class="mini" id="p-vider" style="margin-top:8px">Vider la sélection</button>
+    </div>`;
+  brancherPf();
+}
+function brancherPf() {
+  const maj = () => {
+    ecrireLS("vb-pf-cfg", {montant: parseFloat($("#p-montant").value) || 0, base: $("#p-base").value, cap: parseFloat($("#p-cap").value) || 25, methode: $("#p-methode").value});
+    vuePortefeuille();
+  };
+  document.querySelectorAll("#p-montant,#p-base,#p-cap,#p-methode").forEach(el => el.addEventListener("change", maj));
+  const v = $("#p-vider"); if (v) v.addEventListener("click", () => { ecrireLS("vb-pf", []); vuePortefeuille(); });
+  document.querySelectorAll("[data-aide]").forEach(b => b.addEventListener("click", () => b.parentElement.nextElementSibling.classList.toggle("ouvert")));
+}
+
 /* ---------- Prévision XGBoost ---------- */
 function cartePrevision(t) {
   const pv = t.prevision;
@@ -862,6 +1289,7 @@ function vueGuide() {
       <li>En <b style="color:#8b5cf6">violet</b> sur les graphiques : la prévision de l'IA (XGBoost) à 1 semaine, 1 mois et 3 mois, avec sa zone de confiance.</li>
     </ul></div>
     ${carteFiabiliteModele()}
+    ${carteRegimes()}
     <div class="carte"><h2>Les indicateurs expliqués</h2><dl>${DATA.glossaire.map(g => `<dt>${esc(g.titre)}</dt><dd>${g.texte}</dd>`).join("")}</dl></div>
     <p class="note">Sources : Yahoo Finance, TradingView et Bourse de Casablanca, Google Actualités (sources reconnues), GDELT (presse mondiale). Données pouvant comporter des retards ou des erreurs.<br>Outil d'aide à l'analyse, pas un conseil en investissement.</p>`;
 }
@@ -873,6 +1301,7 @@ function route() {
   document.querySelectorAll("nav.tabs button").forEach(b => b.classList.toggle("on", !m && b.dataset.onglet === etat.onglet));
   if (m) return vueDetail(decodeURIComponent(m[1]));
   if (etat.onglet === "guide") return vueGuide();
+  if (etat.onglet === "pf") return vuePortefeuille();
   vueListe(etat.onglet === "alertes");
 }
 document.querySelectorAll("nav.tabs button").forEach(b => b.addEventListener("click", () => {

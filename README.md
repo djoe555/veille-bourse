@@ -13,6 +13,7 @@ Du lundi au vendredi, **toutes les 2 heures de 8h à minuit (heure du Maroc)**, 
 | Fichier | Rôle |
 |---|---|
 | `veille_bourse.py` | Le programme (données, indicateurs, score, e-mail, export pour l'appli) |
+| `quant.py` | GJR-GARCH-t, régimes de marché (HMM), taux de change |
 | `modele_ml.py` | Prévision par intelligence artificielle (XGBoost) : variables, données externes, entraînement, validation, explications |
 | `config.yaml` | Les 236 titres, l'adresse e-mail, la marge d'alerte, l'adresse de l'appli |
 | `app/` | L'appli web installable sur iPhone (`index.html`, icônes, manifest, mode hors ligne) |
@@ -204,6 +205,45 @@ SELECT p.date, p.nom, p.cours, p.prix_median, c.cloture AS cours_reel, p.prix_ba
 FROM previsions p JOIN cours c ON c.id = p.id AND c.date = p.date_cible
 WHERE p.horizon = '1 mois' ORDER BY p.date DESC;
 ```
+
+## Outils de trading quantitatif
+
+Ces outils sont dans `quant.py` pour la partie Python. Les calculs interactifs tournent dans l'appli.
+
+### Simulateur de trade (fiche de chaque titre)
+
+- **Volatilité** : un GJR-GARCH(1,1) à loi de Student est estimé chaque jour, en parallèle, par maximum de vraisemblance sur environ 6 ans de séances. Il capte 3 choses :
+  - la volatilité qui varie dans le temps ;
+  - l'effet de levier (une baisse agite plus qu'une hausse) ;
+  - les queues épaisses (les gros chocs sont plus fréquents qu'avec une loi normale).
+- **Simulation** : 5 000 trajectoires en simulation historique filtrée. Chaque séance simulée rejoue un des 750 vrais chocs récents du titre, remis à l'échelle de la volatilité prévue. Pour Casablanca, les seuils de ±10 % par séance sont respectés.
+- **Triple barrière** : on calcule la probabilité de toucher l'objectif d'abord, le stop d'abord, ou aucun des deux avant l'échéance. On en tire l'espérance après frais, le gain et la perte moyens, la durée et la CVaR 95 %.
+- **Taille de position** : on retient la plus prudente de deux limites :
+  - le demi-Kelly (maximum de E[log(1 + f·R)] sur les scénarios), réduit selon le régime de marché ;
+  - la contrainte de CVaR (la perte des 5 % pires cas reste sous la perte maximale acceptée).
+
+### Régimes de marché (onglet Portefeuille et Guide)
+
+Un modèle de Markov caché gaussien à 3 états (calme, nerveux, crise) est estimé par Baum-Welch sur 10 ans de l'indice équipondéré de chaque marché. Les probabilités sont filtrées, sans regarder le futur. Pour chaque régime, l'appli affiche :
+- la durée moyenne ;
+- la probabilité de crise dans 1 mois ;
+- le comportement historique du marché le mois suivant.
+
+### Portefeuille optimisé (onglet Portefeuille)
+
+1. Les cours sont convertis dans la devise choisie (EUR ou MAD) avec les taux EUR/USD et EUR/MAD.
+2. La covariance est estimée par Ledoit-Wolf.
+3. La Hierarchical Risk Parity (López de Prado) répartit le risque entre groupes de titres qui se ressemblent.
+4. Black-Litterman prend la répartition HRP comme point de départ et l'ajuste avec les avis XGBoost, chacun avec une confiance tirée de l'AUC mesurée sur son marché.
+5. Une optimisation moyenne-variance (long uniquement, plafond par titre) est ensuite mélangée à 50/50 avec HRP, pour plus de robustesse.
+
+L'appli affiche :
+- les contributions au risque ;
+- la CVaR sur 1 mois ;
+- la pire chute sur 2 ans ;
+- le ratio de diversification ;
+- le nombre d'actions à acheter ;
+- la part à garder en liquidités selon les régimes.
 
 ## Score sur 10
 
