@@ -1,0 +1,33 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Rheinmetall",
+  "url": "https://fr.wikipedia.org/wiki/Rheinmetall",
+  "description_courte": "conglomérat industriel allemand",
+  "resume": "Rheinmetall AG est un conglomérat industriel allemand spécialisé dans l’armement et l’équipement automobile, dont le siège social et la direction générale se trouvent à Düsseldorf. L'exercice 2025 (resp. 2018) a enregistré un chiffre d'affaires de 9,94 (resp. 6,148) milliards d'euros pour un effectif de 32 251 employés (resp. 22,899). Cette entreprise est comptabilisée dans l'indice boursier MDAX. Rheinmetall se classait en 2026 au 15e rang mondial pour la production d'armement.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Aerospace & Defense",
+  "siege": "Düsseldorf, Germany",
+  "effectif": 30845,
+  "site": "https://www.rheinmetall.com",
+  "dirigeant": "Mr. Armin Theodor Papperger (Chairman of the Executive Board & CEO)",
+  "resume_en": "Rheinmetall AG provides mobility and security technologies in Germany, Rest of Europe, North, Middle, and South America, Asia and the Near East, and internationally. The company operates through the Vehicle Systems, Weapon and Ammunition, and Electronic Solutions segments. Its Vehicle Systems segment offers combat, logistics, support, and special vehicles, including armored tracked vehicles, CBRN protection systems, artillery, turret systems, and wheeled logistics and tactical vehicles. The Weapon and Ammunition segment provides firepower and protection solutions, such as weapons and ammunition, protection systems, propellants, and international projects and services. Its Electronic Solutions segment offers a chain of systems network, such as sensors, networking platforms, automated connected effectors for soldiers, cyberspace protection solutions, and training and simulation solutions. The company's products include air defense, soldier, and fire control systems; radar technology; and command, control and reconnaissance systems, as well as simulations for the army, air force, navy, and civil applications. It also engages in the aftermarket activities. The company was formerly known as Rheinmetall Berlin AG and changed its name to Rheinmetall AG in 1996. Rheinmetall AG was founded in 1889 and is headquartered in Düsseldorf, Germany.",
+  "capitalisation": 37987803136,
+  "chiffre_affaires": 12254000128,
+  "ebitda": 2500000000,
+  "resultat_net": 1350000000,
+  "marge_nette": 0.07018,
+  "marge_operationnelle": 0.16941,
+  "croissance_ca": 0.364,
+  "roe": 0.26709,
+  "dette_fp": 0.57465,
+  "per": 28.224688,
+  "per_prev": 17.549156,
+  "rendement_div": 0.014564337,
+  "beta": 0.549,
+  "devise_comptes": "EUR"
+ }
+}

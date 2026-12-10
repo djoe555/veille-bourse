@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Shell (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Shell_(entreprise)",
+  "description_courte": "compagnie pétrolière anglo-néerlandaise",
+  "resume": "Shell (également appelée Royal Dutch Petroleum, Royal Dutch / Shell, Royal Dutch Shell, Koninklijke Nederlandse Shell N.V, ou encore Shell Oil en Amérique du Nord) est une compagnie pétrolière britannique, l'une des plus importantes sociétés multinationales. En 2019, Shell est classé au 5e rang des entreprises mondiales avec un chiffre d’affaires de 396,5 milliards de dollars US, et second groupe pétrolier au monde. Cette même année, son résultat net a été de 23,3 milliards de dollars US. Shell est l'une des principales entreprises émettrices de gaz à effet de serre dans le secteur des hydrocarbures. L'entreprise est impliquée dans la controverse sur le réchauffement climatique planétaire. La compagnie est active dans le lobbying pour bloquer des mesures de lutte contre le réchauffement climatique, mais aussi financer le discours climatodénialiste.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Le groupe intervient dans tous les aspects de la filière énergétique : prospection de gisements, extraction de pétrole et de gaz naturel, raffinage, pétrochimie, vente (B2B et détail), le tout dans environ soixante-dix pays. Ces activités traditionnelles représentent, avec 3,1 millions de barils « équivalents-pétrole » extraits chaque jour en 2014, l'activité principale du groupe. En 2014, ses réserves prouvées permettent environ 13,0 années d'exploitation. Dans la partie aval (downstream) au niveau mondial, le groupe dispose pour la transformation des produits bruts de vingt-quatre raffineries ou usines chimiques ; et les points de vente constituent un réseau de 44 000 stations-service. Dans ses stations-service, Shell fournit du gazole, de l'essence et du GPL. Le groupe a cédé sa branche dédiée aux énergies renouvelables, essentiellement énergie solaire et éolienne, en 2009."
+   },
+   {
+    "titre": "Financement d'organisations climatodénialistes",
+    "texte": "En 2024, The Guardian et le site d'information DeSmog révèlent que l'entreprise Shell a financé, via la Shell USA Company Foundation, des organisations et lobbies politiques conservateurs américains niant le changement climatique ou remettant en cause son origine anthropique, à l'encontre du consensus scientifique en la matière. Les fonds alloués l'ont été alors même que la fondation affirme « ne soutenir aucune organisation ». Entre 2013 et 2022, environ un demi-million de dollars ont été attribués par Shell à 21 organisations conservatrices, anti-LGBT et anti-avortement aux États-Unis. Parmi ces organisations figurent l'Institut Heartland, l'Alliance Defending Freedom, organisation chrétienne ultraconservatrice, ou l'American Family Association, association fondamentaliste chrétienne et anti-LGBT."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas Integrated",
+  "siege": "London, United Kingdom",
+  "effectif": 84000,
+  "site": "https://www.shell.com",
+  "dirigeant": "Mr. Wael  Sawan (CEO & Director)",
+  "resume_en": "Shell plc operates as an energy and petrochemical company in Europe, Asia, Oceania, Africa, the United States, and other parts of the Americas. It operates through the following segments: Integrated Gas, Upstream, Marketing, Chemicals and Products, and Renewables and Energy Solutions. The company explores for and extracts natural gas to produce liquefied natural gas or convert it into gas-to-liquids (GTL) fuels and other products; explores for and extracts crude oil, natural gas, and natural gas liquids; and operates marketing and transportation of oil, gas, and liquids, supported by the infrastructure required to deliver them to market or to process them within Shell's chemical manufacturing plants and refineries. It is also involved in marketing, which includes mobility, lubricants, and sectors focused on decarbonization; operates a retail network, including electric vehicle charging, convenience retail, and the wholesale commercial fuels business for transport and industry; sells products for road transport and machinery in manufacturing, mining, power generation, agriculture, and construction; and provides low-carbon energy solutions, such as biofuels, to a broad range of commercial customers, including those in the aviation, marine, and agriculture sectors.",
+  "capitalisation": 255063425024,
+  "chiffre_affaires": 321294991360,
+  "ebitda": 67562999808,
+  "resultat_net": 32707000320,
+  "marge_nette": 0.1018,
+  "marge_operationnelle": 0.1525,
+  "croissance_ca": 0.362,
+  "roe": 0.17432,
+  "dette_fp": 0.38130000000000003,
+  "per": 9.191296,
+  "per_prev": 8.901452,
+  "rendement_div": 0.033682372,
+  "beta": -0.209,
+  "devise_comptes": "USD"
+ }
+}

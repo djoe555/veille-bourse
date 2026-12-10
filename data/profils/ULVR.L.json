@@ -1,0 +1,46 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Unilever",
+  "url": "https://fr.wikipedia.org/wiki/Unilever",
+  "description_courte": "société britannique qui produit des biens de consommation",
+  "resume": "Unilever (/ˈjuːniˌliːvə/) est une multinationale anglo-néerlandaise, dont le siège social est situé à Londres et à Rotterdam. Le groupe est présent dans l'alimentation et l’hygiène et contrôle de nombreuses marques connues. Unilever est en 2010, par son volume de ventes, le quatrième acteur mondial du marché de l'agroalimentaire, derrière Nestlé, PepsiCo et Coca-Cola Company. En 2022, la société emploie 127 000 salariés pour un chiffre d'affaires de 60,1 milliards d'euros.",
+  "activites": [
+   {
+    "titre": "Marques du groupe",
+    "texte": "Unilever possède en 2008 plus de 400 marques dans le monde, dont 13 ont un chiffre d’affaires s’élevant à plus d’un milliard d’euros et 8 à plus d'un demi-milliard d'euros. Ensemble, les 20 marques principales d’Unilever représentent environ 70 % des ventes au niveau mondial. Quelques marques Unilever : Alimentaire : Amora, Oswald Nahrungsmittel GmbH (société alimentaire suisse pour la filiale d'Unilever depuis 2000), Becel, Calvé, Planta, Knorr, Planta Fin, Hellmann's and Best Foods, Fruit D'Or, Maille, Rama, Chirat, Maïzena, Lätta. Beauté: Dove, Vaseline Soins de la personne : Axe, Brut, Elida Gibbs, Monsavon, Rexona, Fissan, Signal, Timotei, Williams, Duschdas, Love Beauty and Planet, Fluocaril, Parogencyl. Entretien de la maison : Buhler, Cajoline, Enka, Cif, Domestos, Comfort, Omo, Skip, Persil, Coral, Sun, Glorix."
+   },
+   {
+    "titre": "Activité",
+    "texte": "Les produits Unilever sont regroupés en quatre grandes catégories : alimentaire, beauté, soin de la personne et entretien de la maison."
+   },
+   {
+    "titre": "Pressions sur une journaliste refusant de promouvoir des produits blanchissants",
+    "texte": "Unilever aurait effectué des pressions sur Kinita Shenoy, éditrice en chef du Cosmopolitan sri-lankais, puis fait licencier celle-ci, après son refus de promouvoir des produits de blanchiment de la peau."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Household & Personal Products",
+  "siege": "London, United Kingdom",
+  "effectif": 93731,
+  "site": "https://www.unilever.com",
+  "dirigeant": "Mr. Fernando  Fernandez (CEO & Director)",
+  "resume_en": "Unilever PLC operates as a fast-moving consumer goods company in the Asia Pacific, Africa, the Americas, and Europe. It operates through four segments: Beauty & Wellbeing, Personal Care, Home Care, and Foods. The Beauty & Wellbeing segment offers hair care, such as shampoo, conditioner, and styling; face, hand, and body moisturizer skin care products; and Prestige Beauty and Wellbeing products. The Personal Care segment provides soap and shower skin cleansing products; and deodorant and oral care, including toothpaste, toothbrush, and mouthwash products. The Home Care segment offers washing powders and liquids, and rinse conditioner fabric care products; and a range of home and hygiene cleaning products. The Foods segment provides cooking aids and mini meals comprising soups, bouillons, and seasonings, as well as mayonnaise and ketchup condiments; and Unilever food solutions. The company provides its products under the AXE, Clear, Cif, Closeup, Comfort, Dermalogica, Domestos, Dove, Dove Men+Care, Hellmann's, Horlicks, Knorr, LUX, Lifebuoy, Liquid I.V., Nexxus, Nutrafol, OMO, Pond's, Paula's Choice, Pepsodent, Radiant, Rexona, Sunlight, Sunsilk, Surf, TRESemmé, and Vaseline brand names. Unilever PLC was founded in 1860 and is headquartered in London, the United Kingdom.",
+  "capitalisation": 108637405184,
+  "chiffre_affaires": 50619998208,
+  "ebitda": 10876000256,
+  "resultat_net": 5598000128,
+  "marge_nette": 0.18319,
+  "marge_operationnelle": 0.20030001,
+  "croissance_ca": 0.005,
+  "roe": 0.31869,
+  "dette_fp": 1.7539699999999998,
+  "per": 13.821918,
+  "per_prev": 17.227657,
+  "rendement_div": 0.00037140606,
+  "beta": 0.45,
+  "devise_comptes": "EUR"
+ }
+}

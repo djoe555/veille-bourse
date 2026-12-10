@@ -1,0 +1,32 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Allianz",
+  "url": "https://fr.wikipedia.org/wiki/Allianz",
+  "description_courte": "groupe d'assurances européen",
+  "resume": "Allianz SE, (prononcé : /aliˈants/, ) est un groupe d'assurances allemand créé en 1890 à Berlin. Il est le troisième assureur et le huitième gestionnaire d'actifs au monde. Le groupe est diversifié entre l'assurance-dommage et l'assurance-vie, et est actif en Allemagne, en Suisse, en France et en Italie. Le groupe utilise également son réseau d'agents d'assurance pour vendre des produits bancaires. En février 2007, Allianz acquiert 100 % du capital d'AGF. Le groupe est l'ancien propriétaire de la Dresdner Bank en Allemagne, cédée à Commerzbank en septembre 2008 pour 9,8 MM €.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance - Diversified",
+  "siege": "Munich, Germany",
+  "effectif": 138378,
+  "site": "https://www.allianz.com",
+  "dirigeant": "Mr. Oliver  Bate (Chairman of the Management Board & CEO)",
+  "resume_en": "Allianz SE, together with its subsidiaries, provides property-casualty insurance, life/health insurance, and asset management products and services worldwide. The company's Property-Casualty segment offers various insurance products, including motor liability, accident, fire and property, general liability, credit, and travel, and assistance services to private and corporate customers. Its Life/Health segment provides a range of life and health insurance products on an individual and a group basis, such as annuities, endowment and term insurance, and unit-linked and investment-oriented products, as well as private and supplemental health, and long-term care insurance products. The company's Asset Management segment offers institutional and retail asset management products and services to third-party investors comprising equity and fixed income funds, cash, and multi-assets; and alternative investment products that include real estate, infrastructure debt/equity, real assets, liquid alternatives, and solutions business. In addition, it provides banking services for retail clients; and digital investment services. Allianz SE was founded in 1890 and is headquartered in Munich, Germany.",
+  "capitalisation": 172934938624,
+  "chiffre_affaires": 119581999104,
+  "ebitda": 19975249920,
+  "resultat_net": 11571999744,
+  "marge_nette": 0.098120004,
+  "marge_operationnelle": 0.16047001,
+  "croissance_ca": 0.082,
+  "roe": 0.19393998,
+  "per": 15.13089,
+  "per_prev": 13.9035635,
+  "rendement_div": 0.0,
+  "beta": 0.645,
+  "devise_comptes": "EUR"
+ }
+}

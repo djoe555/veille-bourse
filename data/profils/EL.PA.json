@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "EssilorLuxottica",
+  "url": "https://fr.wikipedia.org/wiki/EssilorLuxottica",
+  "description_courte": "multinationale franco-italienne de lunetterie et d'équipements optiques",
+  "resume": "EssilorLuxottica est une multinationale franco-italienne fondée le 1er octobre 2018 par la fusion du français Essilor et de l'italien Luxottica. C'est le groupe leader dans la conception, la production et la commercialisation de verres ophtalmiques (Varilux, Crizal, etc), d'équipements optiques, de lunettes de vue et de lunettes de soleil (Ray-Ban, Oakley, Persol, etc). L'entreprise réalise un chiffre d'affaires de près de 20 milliards d'euros pour près de 1,5 milliard d'euros de bénéfices en 2021. La société est cotée sur le marché Euronext Paris. Avec une capitalisation boursière de 66 milliards d'euros au 25 mai 2022, c'est la 9e capitalisation du CAC 40 et la 20e de Euro Stoxx 50. Son siège est basé à Charenton-le-Pont près de Paris et à Milan.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "EssilorLuxottica réunit les activités d'Essilor, Luxottica et GrandVision. Essilor est organisé autour de trois activités : verres correcteurs ; verres solaires et lunettes prémontées ; instruments et équipements. Les principales marques d'Essilor sont Varilux, Crizal, Transitions, Eyezen et Xperio. Luxottica fabrique et distribue des montures de lunettes de vue et de lunettes de soleil."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Instruments & Supplies",
+  "siege": "Paris, France",
+  "effectif": 213909,
+  "site": "https://www.essilorluxottica.com",
+  "dirigeant": "Mr. Francesco  Milleri (Non-Independent Chairman & CEO)",
+  "resume_en": "EssilorLuxottica Société anonyme designs, manufactures, and distributes ophthalmic lenses, frames, sunglasses, and instruments and equipment in North America, the Middle East, Africa, Europe, Latin America, and the Asia-Pacific. It offers lens, eyewear, contact lenses, reading glasses under Essilor, Varilux, Crizal, Eyezen, Stellest, Xperio, Transitions, Ray-Ban, Oakley, Barberini, KODAK Lens, Nikon, Shamir Optical, eyexpert, iWear, Humanware, Optifog, Persol, Oliver Peoples, Vogue Eyewear, Arnette, Alain Mikli, Costa, Bliz, Native Eyewear and Bolon, and Foster Grant brands. The company also provides vision assessment, eye pathology diagnosis and treatment, finishing equipment, fitting parameter measurement, small tools, and consumables. In addition, it offers SPECTRALIS, a multimodal imaging platform for diagnosis and treatment; RetinAI; Espansione Group; Cellview Imaging; ANTERION, a multidisciplinary all-in-one anterior segment imaging solution for measurements; apparel, footwear and accessories; and high-tech equipment for optical surfacing, polishing, measuring, coating, and finishing, as well as consumables, tools, and services under the Satisloh brand. Further, the company designs, develops, markets, and maintains diagnostics, refraction, lens edging and mounting instruments for opticians and prescription laboratories, and measurement; and optometry instruments for eyecare professionals, schools, occupational medicine centers, military, and other institutions.",
+  "capitalisation": 78130208768,
+  "chiffre_affaires": 29284999168,
+  "ebitda": 5853000192,
+  "resultat_net": 2494000128,
+  "marge_nette": 0.085159995,
+  "marge_operationnelle": 0.12815,
+  "croissance_ca": 0.057,
+  "roe": 0.06723,
+  "dette_fp": 0.38359000000000004,
+  "per": 31.859814,
+  "per_prev": 21.630518,
+  "rendement_div": 0.023068052,
+  "beta": 0.563,
+  "devise_comptes": "EUR"
+ }
+}

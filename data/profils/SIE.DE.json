@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Siemens",
+  "url": "https://fr.wikipedia.org/wiki/Siemens",
+  "description_courte": "multinationale allemande",
+  "resume": "Siemens AG (prononcé en allemand /ˈziːmɛns/) est un conglomérat allemand spécialisé dans les secteurs de l'énergie, de la santé, de l'industrie et du bâtiment. Il a été fondé en 1847 par Werner von Siemens. Le groupe, dont le siège est à Munich, est le premier employeur privé d'Allemagne et la plus grande société d'ingénierie (en termes d'effectifs) en Europe.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Après restructuration, Siemens regroupe à ce jour plus de dix divisions : Smart Infrastructures : Solutions intelligentes du bâtiment comportant : La sécurité incendie (détection, action), la sûreté (contrôle d'accès, vidéo-surveillance), les performances énergétiques, l'automatisation du bâtiment (gestion d'énergie et confort), HVAC (chauffage, ventilation, air conditionné) Energy Management : Produits, systèmes, solutions et services pour le transport et la distribution d’électricité (basse, moyenne et haute tension, réseaux intelligents) Healthineers (activité gérée de façon distincte) : Imagerie médicale, radiothérapie (scanner IRM, échographie, radiologie, radiologie digitale, médecine nucléaire, distribution d'images (PACS), coronarographies, radiologie interventionnelle) Diagnostics de laboratoire (automates d'analyses médicales et réactifs pour analyses de biologie médicale) Prot…"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Industrial Machinery",
+  "siege": "Munich, Germany",
+  "effectif": 304004,
+  "site": "https://www.siemens.com",
+  "dirigeant": "Dr. Roland  Busch Dipl.Phys. (President, CEO & Chairman of Management Board)",
+  "resume_en": "Siemens Aktiengesellschaft, a technology company, focuses in the areas of automation and digitalization across the world. The company operates through Digital Industries, Smart Infrastructure, Mobility, Siemens Healthineers, and Siemens Financial Services (SFS) segments. The Digital Industries segment provides automation systems and software for factories, numerical control systems, servo motors, drives and inverters, and integrated automation systems for machine tools and production machines; process control systems, machine-to-machine communication products, sensors and radio frequency identification systems; production and product lifecycle management software, and simulation and testing of mechatronic system. The Smart Infrastructure segment offers products, systems, solutions, services, and software to support transition from fossil and renewable energy sources; sustainable buildings and infrastructures; and buildings, electrification, and electrical products. The Mobility segment provides rail passenger and freight transportation, such as metro systems, trams and light rail, as well as trains and passenger coaches; locomotives, solutions for automated transportation; products and solutions for rail automation and electrification; maintenance and digital services; and digital and cloud-based solutions, and related services.",
+  "capitalisation": 203128274944,
+  "chiffre_affaires": 83371999232,
+  "ebitda": 13525000192,
+  "resultat_net": 8414000128,
+  "marge_nette": 0.10181,
+  "marge_operationnelle": 0.13178,
+  "croissance_ca": 0.105,
+  "roe": 0.12983,
+  "dette_fp": 0.61777,
+  "per": 24.588343,
+  "per_prev": 19.918692,
+  "rendement_div": 0.020595396,
+  "beta": 1.339,
+  "devise_comptes": "EUR"
+ }
+}

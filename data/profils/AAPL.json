@@ -1,0 +1,46 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Apple",
+  "url": "https://fr.wikipedia.org/wiki/Apple",
+  "description_courte": "entreprise informatique américaine",
+  "resume": "Apple Inc. [ˈæpəl] (litt. « pomme » en anglais) (anciennement Apple Computer, Inc.) est une entreprise multinationale américaine qui crée et commercialise des produits électroniques grand public, des ordinateurs personnels et des logiciels. La firme fait partie des géants du Web, appelés GAFAM (avec Google, Facebook, Amazon et Microsoft). Parmi les produits les plus connus de l'entreprise se trouvent les MacBook (ordinateur personnel), l'iPod (baladeur numérique), l'iPhone (smartphone) et l'iPad (tablette tactile), l'Apple Watch (smartwatch), le lecteur multimédia iTunes, le service de streaming Apple Music ou des logiciels à destination des professionnels tels que Final Cut Pro, Logic Pro ou encore FileMaker Pro, à travers sa filiale Claris. En 2025, l'entreprise emploie 166 000 employés et exploite 532 Apple Stores répartis dans 25 pays et une boutique en ligne où sont vendus les appareils et logiciels d'Apple, mais aussi de tiers. Son chiffre d'affaires en 2025 atteint 416 milliards de dollars pour un bénéfice net de 112 milliards de dollars. Apple est créée le 1er avril 1976 à Los Altos (Californie) par Steve Jobs, Steve Wozniak et Ronald Wayne, puis constituée sous forme de société le 3 janvier 1977 à l'origine sous le nom d'Apple Computer. Cependant, pour ses 30 ans et pour refléter la diversification de ses produits, le mot « Computer » est retiré le 9 janvier 2007.",
+  "activites": [
+   {
+    "titre": "Services",
+    "texte": "Si Apple est avant tout une entreprise qui crée des produits, lors de la keynote spéciale service du 25 mars 2019, la société annonce son intention de diversification dans les services. Six nouveaux services sont alors annoncés, Apple Arcade, l'Apple Card, Apple News+, Apple TV+, Apple TV Channels, et la Connexion avec Apple, ils viendront rejoindre iCloud, Podcasts, Game Center, Apple News, Apple Music, Shazam (racheté en 2017), Livres, Plans, Apple Pay, et Siri, l'assistant vocal de la marque. En 2020, à la suite de la WWDC 20, Apple annonce, entre autres, l'arrivée du futur du service Traduire et de CarKey. Le 15 septembre 2020, Apple présente Apple One, un service d'abonnement regroupant, à un tarif plus avantageux, plusieurs services payants. iCloud iCloud est le service de stockage en ligne d'Apple incluant 5 Go offerts, extensibles contre un paiement mensuel."
+   },
+   {
+    "titre": "Services de communications",
+    "texte": "iMessage iMessage est un service de messagerie instantanée disponible sur macOS, iOS, WatchOS et iPadOS. FaceTime FaceTime est un service d'appel audio et vidéo disponible sur macOS, iOS et iPadOS. Traduire L'application Traduire d'Apple est un service de traduction arrivé avec iOS 14 en fin 2020. Il permet la traduction orale et écrite dans une autre langue. Avec l'introduction d'iPadOS 15⁣⁣, il arrive sur les iPad."
+   },
+   {
+    "titre": "Services audio",
+    "texte": "Apple Music Apple Music est un système de musique à la demande annoncé lors de la WWDC 2015. Il concurrence d'autres plateformes de streaming musical comme Spotify ou Deezer. En 2020, il est le second service de musique le plus utilisé avec plus de 60 millions d'utilisateurs dans le monde, et plus de 90 millions de morceaux disponibles en streaming. Podcast Podcast est une application gratuite, disponible depuis tous les appareils Apple (Apple Watch compris) qui permet d'écouter des milliers de podcasts gratuitement, de les télécharger, et d'en voir la version vidéo (si celle-ci est publiée sur la plateforme). En juillet 2019, Bloomberg annonce qu'Apple va produire ses propres podcasts. La nouvelle fait chuter de près de 3 % le cours boursier de Spotify, plateforme suédoise de streaming musical et principal concurrent d'Apple sur le terrain des podcasts."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Consumer Electronics",
+  "siege": "Cupertino, United States",
+  "effectif": 167000,
+  "site": "https://www.apple.com",
+  "dirigeant": "Mr. John  Ternus (CEO & Director)",
+  "resume_en": "Apple Inc. designs, manufactures, and markets smartphones, personal computers, tablets, wearables, and accessories. The company offers iPhone, a line of smartphones; Mac, a line of personal computers; iPad, a line of multi-purpose tablets; and wearables, home, and accessories, including Apple Watch, AirPods, Beats products, Apple Vision Pro, Apple TV 4K, HomePod, and Apple HomeView, as well as Apple branded and third-party accessories. It also provides advertising services comprising third-party licensing arrangements and own advertising platforms; AppleCare and cloud services; and payment services, including Apple Card and Apple Pay. In addition, the company operates App Store that allow customers to discover and download applications and digital content, such as books, music, video, games, and podcasts. Further, it provides digital content through subscription-based services, including Apple Arcade, a game service; Apple Fitness+, a personalized fitness service; Apple Music, which offers users a curated listening experience; Apple News+, a news and magazine service; and Apple TV, which offers original content and live sports. The company sells its products and resells third-party products through its retail and online stores, and direct sales force; its services through its various service platforms; and third-party cellular network carriers and other resellers. It serves consumer, small and mid-sized business, education, enterprise, and government markets.",
+  "capitalisation": 5004011241472,
+  "chiffre_affaires": 478833999872,
+  "ebitda": 171486003200,
+  "resultat_net": 132175003648,
+  "marge_nette": 0.27604,
+  "marge_operationnelle": 0.33009997,
+  "croissance_ca": 0.117,
+  "roe": 1.42257,
+  "dette_fp": 0.84286,
+  "per": 38.55991,
+  "per_prev": 32.568047,
+  "rendement_div": 0.0030090555,
+  "beta": 1.071,
+  "devise_comptes": "USD"
+ }
+}

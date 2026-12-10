@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Enel",
+  "url": "https://fr.wikipedia.org/wiki/Enel",
+  "description_courte": "entreprise énergétique italienne",
+  "resume": "Enel (acronyme de l'italien : Ente nazionale per l'energia elettrica) était, jusqu'à sa privatisation en 1999, la société nationale italienne d'électricité ; elle reste le principal producteur d'énergie électrique du pays et en Europe. Elle est également devenue un groupe italien multiservice (électricité, eau, gaz), tout en étant un des poids lourds de la production électrique à l'échelle mondiale, avec 283,1 TWh d'électricité et 7,8 milliards de mètres cubes de gaz vendus en 2014. Enel est le plus important producteur d'énergie géothermique au monde avec plus de cent ans d'expérience et trente-deux centrales en service en Italie et vingt dans le monde. L'entreprise dispose également des plus importantes centrales photovoltaïques en service en Italie. La première réalisation remonte à 1993 à Serre Persano d'une capacité de 3,3 MW, et va exploiter d'ici à 2008 sa nouvelle unité à Montalto di Castro de 6 MW.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Enel est la principale compagnie d'électricité en Italie. Enel produit et distribue de l'électricité principalement en Europe, Amérique du Nord et Amérique latine. Enel a environ 42 000 Mégawatt de capacité productive et 30 millions de clients dans le secteur de l'électricité. Enel c'est aussi le second distributeur de gaz naturel en Italie derrière ENI, avec plus de 2 millions de clients et une part de marché de 12 %. Dans son plan stratégique 2019-2021 présenté le 20 novembre 2018, Enel prévoit qu'en 2021, 62 % de l'énergie qu'il produira sera à zéro émission de carbone, contre 48 % en 2018 ; il entend augmenter de 11 600 MW ses capacités de production d'électricité à partir de sources renouvelables tout en retirant 7 000 MW de capacités thermiques ; 42 % de ses investissements bruts concerneront les énergies renouvelables et 40 % les réseaux."
+   },
+   {
+    "titre": "Organisation",
+    "texte": "Le groupe est organisé en secteurs et filiales. Réseau de transport haute tension Terna (sortie du groupe Enel en 2005) secteur production : Generazione ed Energy Management : Enel Produzione SpA ; Enel Green Power SpA ; Conphoebus SpA ; Elettroambiente SpA ; Enel Trade SpA ; B&F Logistics SpA ; Gruppo Electra de Viesgo ; Distribution d'électricité Enel Distribuzione SpA (propriétaire et gestionnaire du réseau basse tension); Enel Energia SpA; Distribution et vente de gaz naturel Enel Gas Services Enel.si Téléphonie Wind Telecomunicazioni SpA (vendue à Naguib Sawiris en 2005)"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Diversified",
+  "siege": "Rome, Italy",
+  "effectif": 62274,
+  "site": "https://www.enel.com",
+  "dirigeant": "Mr. Flavio  Cattaneo (CEO, GM & Executive Director)",
+  "resume_en": "Enel SpA operates as an integrated operator in the electricity and gas industries worldwide. The company operates through the Thermal Generation and Trading, Enel Green Power, Enel Grids, and End-User Markets segments. It operates renewable, nuclear, wind, hydroelectric, thermal, solar, and geothermal power plants. The company also generates, distributes, transmits, and sells electricity. In addition, it provides solutions and technologies for the electrification of cities, such as smart cities and street lighting; for businesses, including energy efficiency and demand response; and for individuals, including energy efficiency solutions for houses and apartment buildings. Further, the company engages in the sale of energy commodities. The company was founded in 1962 and is headquartered in Rome, Italy.",
+  "capitalisation": 99087589376,
+  "chiffre_affaires": 84713996288,
+  "ebitda": 21115000832,
+  "resultat_net": 4392999936,
+  "marge_nette": 0.054569997,
+  "marge_operationnelle": 0.17729001,
+  "croissance_ca": 0.276,
+  "roe": 0.12385,
+  "dette_fp": 1.5381200000000002,
+  "per": 22.7,
+  "per_prev": 13.000299,
+  "rendement_div": 0.050278775,
+  "beta": 0.814,
+  "devise_comptes": "EUR"
+ }
+}

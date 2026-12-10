@@ -1,0 +1,46 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "TotalEnergies",
+  "url": "https://fr.wikipedia.org/wiki/TotalEnergies",
+  "description_courte": "compagnie multinationale française de production et de fourniture d'hydrocarbures",
+  "resume": "TotalEnergies SE , ancienne Compagnie française des pétroles (CFP), puis Total, est une multinationale française de production et de fourniture d’hydrocarbures et d’autres sources d’énergies : pétrole et biocarburants, gaz naturel et gaz verts, énergies renouvelables et électricité. Ses activités couvrent l'ensemble de la chaîne de production, de l'extraction du pétrole brut et du gaz naturel, aux activités de raffinage, de pétrochimie, de distribution commerciale, de production d'électricité, jusqu'au transport et stockage de dioxyde de carbone. Fondée en 1924 sous la présidence d'Ernest Mercier sous le nom de « Compagnie française des pétroles », son premier directeur fut Louis Tronchère. Son siège social se situe depuis les années 1980 dans le quartier d'affaires de La Défense. TotalEnergies est fréquemment mise en cause pour les émissions de gaz à effet de serre de ses activités pétrolières et gazières, responsables du changement climatique. L'entreprise débourse plusieurs dizaines de millions d'euros chaque année, d'une part en lobbying pour contrer les politiques climatiques, d'autre part en communication en faveur de ses investissements dans les énergies renouvelables.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Producteur de pétrole et de gaz, raffineur, distributeur et pétrochimiste, intervenant aussi dans l'énergie solaire. Bien qu'affichant une activité issue d'une production diversifiée d'énergie, les énergies fossiles représentent 92% de sa production d'énergie et près de 80% de ses investissements. En 2025, sur les 18 milliards d'euros de bénéfices, le résultat opérationnel net ajusté hors holding se répartit de la manière suivante : 45% pour l'exploration-production ; 22% pour le gaz naturel liquéfié ; 13% pour le raffinage-chimie ; 12% pour l'électricité ; 7% pour le marketing & services."
+   },
+   {
+    "titre": "Marketing et services",
+    "texte": "Cette branche est chargée du développement des activités de distribution de produits pétroliers (carburant, lubrifiants, fluides spéciaux, GPL, fioul, bitumes, graisses lubrifiantes, additifs et carburants spéciaux, etc.), et des services aux particuliers et aux professionnels dans les secteurs de la mobilité, de l’habitat et de l’industrie. Total annonce un réseau mondial de 16 461 stations-service en 2016 et environ 4 millions de clients par jour. En Europe de l’Ouest, Total dispose d’un réseau de plus de 8 300 stations-service (hors AS24, poids lourds), réparties entre la France, la Belgique, les Pays-Bas, le Luxembourg, l’Allemagne, et l’Italie. En 2011, les stations services discount Elf sont remplacées par le réseau Total Access de stations à bas prix. Fin 2013, on compte 600 stations Total Access, ce qui représente près d’un tiers du réseau Total."
+   },
+   {
+    "titre": "TotalEnergies Global Services",
+    "texte": "Cette branche regroupe plusieurs fonctions support de TotalEnergies qui sont globalisées : informatique, comptabilité, formation, achats, administration des ressources humaines, services immobiliers et généraux."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas Integrated",
+  "siege": "Courbevoie, France",
+  "effectif": 94847,
+  "site": "https://totalenergies.com",
+  "dirigeant": "Mr. Patrick  Pouyanne (Chairman & CEO)",
+  "resume_en": "TotalEnergies SE, an integrated energy company, produces and markets oil and biofuels, natural gas, biogas and low-carbon hydrogen, renewables, and electricity in France, the United States, Europe, Africa, and internationally. It operates through Exploration & Production, Integrated LNG, Integrated Power, Refining & Chemicals, and Marketing & Services segments. The Exploration & Production segment engages in the activities of exploration and production of oil and natural gas, as well as carbon storage. The Integrated LNG segment is involved in the upstream and midstream LNG activities, as well as biogas and synthetic methane activities, as well as gas trading. The Integrated Power segment engages in the generation, storage, electricity trading, and B2B-B2C distribution of gas and electricity. The Refining & Chemicals segment is involved in the industrial hub activities comprising the activities of refining, petrochemicals and specialty chemicals. This segment also includes the activities of oil supply, trading and marine shipping, as well as hydrogen activities. The Marketing & Services segment engages in the marketing activities in the field of petroleum products, as well as corresponding supply and logistics activities. The company was formerly known as TOTAL SE and changed its name to TotalEnergies SE in June 2021. TotalEnergies SE was incorporated in 1924 and is headquartered in Courbevoie, France.",
+  "capitalisation": 174353694720,
+  "chiffre_affaires": 214396993536,
+  "ebitda": 48614998016,
+  "resultat_net": 22417000448,
+  "marge_nette": 0.10456,
+  "marge_operationnelle": 0.16996,
+  "croissance_ca": 0.411,
+  "roe": 0.17828,
+  "dette_fp": 0.46122,
+  "per": 9.25406,
+  "per_prev": 7.597194,
+  "rendement_div": 0.050265793,
+  "beta": 0.069,
+  "devise_comptes": "USD"
+ }
+}

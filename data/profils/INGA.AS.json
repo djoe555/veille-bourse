@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Groupe ING",
+  "url": "https://fr.wikipedia.org/wiki/Groupe_ING",
+  "description_courte": "entreprise multinationale de services financiers",
+  "resume": "Le groupe ING (en néerlandais : ING Groep) est une institution financière internationale de bancassurance d’origine néerlandaise, constituée en 1991 de la fusion entre la compagnie d’assurance Nationale Nederlanden et la banque à réseau NMB Postbank. ING est historiquement l'abréviation de Internationale Nederlanden Groep (littéralement « Groupe des Pays-Bas Internationaux »). Elle connaît une croissance externe très rapide, devenant fin 2007 la deuxième banque de détail mondiale après Mitsubishi UFJ Financial Group avec plus de 338 milliards d'euros en épargne. Lourdement affectée par la crise financière de 2008, l'action d'ING perd 68,7 % en un an avant que celle-ci ne soit en partie nationalisée par le gouvernement néerlandais de Jan Peter Balkenende, qui recapitalise le groupe avec plus de 10 milliards d’euros. Elle est en 2013 la 6e entreprise dans le secteur bancaire.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "ING est le premier groupe de services financiers du Benelux. Les revenus par activité se répartissent comme suit : En outre, le groupe développe une activité de gestion d'actifs (404,5 MdsEUR d'actifs gérés pour compte de tiers). La répartition géographique des revenus est la suivante : Pays-Bas (21,8 %), Belgique (7,3 %), Europe (8 %), Amérique du Nord (40 %), Asie (17,9 %), Amérique du Sud (3,7 %), Australie (1,2 %) et autres (0,1 %)."
+   },
+   {
+    "titre": "Activités bancaires",
+    "texte": "ING a également ouvert des services de banque en ligne (indépendamment de ses services de banque de réseau ou d'investissement) dans les pays suivants, la marque « ING Direct » ayant été remplacée par « ING » de 2017 à 2019 : D'autres filiales locales ING Direct ont été revendues depuis 2008 : Canada : Tangerine Royaume-Uni : Barclays Direct États-Unis : Capital One 360"
+   },
+   {
+    "titre": "Arrêt de l'activité",
+    "texte": "En décembre 2021, le groupe ING annonce l'arrêt de son activité dans la banque de détail en France, avec la suppression de 430 emplois et la vente future du catalogue client. ING entame dès lors la fermeture unilatérale de comptes inactifs ou non rentables. La Société Générale et le Crédit Mutuel s'alignent pour la reprise de la clientèle de la banque de détail d'ING France, les activités à destination des entreprises n'étant quant à elles pas affectées par la vente à venir. La Société Générale, par le biais de sa filiale de banque en ligne Boursorama, l'emporte finalement."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Diversified",
+  "siege": "Amsterdam, Netherlands",
+  "effectif": 60000,
+  "site": "https://www.ing.com",
+  "dirigeant": "Mr. Steven J. A. van Rijswijk (CEO and Chairman of the Executive Board & Management Board Banking)",
+  "resume_en": "ING Groep N.V. provides various banking products and services in the Netherlands, Belgium, Germany, rest of Europe, and internationally. The company operates through five segments: Retail Netherlands, Retail Belgium, Retail Germany, Retail Other, and Wholesale Banking. It accepts current and savings accounts; and time deposits. The company also offers business lending products; SME loans; consumer lending products, such as residential mortgage loans and other consumer lending loans; and mortgages. In addition, it provides working capital solutions; debt and equity market solutions; various loans; payments; and cash management, trade and corporate finance, and treasury services, as well as savings, investment, insurance, and digital banking services. The company serves individual customers, corporate clients, and financial institutions. ING Groep N.V. was founded in 1762 and is headquartered in Amsterdam, the Netherlands.",
+  "capitalisation": 77909655552,
+  "chiffre_affaires": 25465999360,
+  "resultat_net": 8760000512,
+  "marge_nette": 0.34398997,
+  "marge_operationnelle": 0.52025,
+  "croissance_ca": 0.045,
+  "roe": 0.17757,
+  "per": 11.786325,
+  "per_prev": 9.243247,
+  "rendement_div": 0.053347692,
+  "beta": 0.906,
+  "devise_comptes": "EUR"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Deutsche Bank",
+  "url": "https://fr.wikipedia.org/wiki/Deutsche_Bank",
+  "description_courte": "société allemande de services bancaires et financiers mondiaux",
+  "resume": "Deutsche Bank AG (en allemand : [ˈdɔʏ̯t͡ʃə baŋk], littéralement en français : Banque allemande AG) est la plus importante banque allemande. Elle est fondée en 1870 et basée aujourd'hui à Francfort-sur-le-Main. Elle est 8e en Europe par sa capitalisation en 2011. Banque universelle, ses filiales sont présentes dans plus de 75 pays, les plus importantes étant à Londres, New York et Singapour. Contrairement à ce que son nom, Banque allemande AG, pourrait laisser penser, il s'agit d'une banque à capitaux privés (société par actions ou société anonyme) ; la banque centrale allemande est la Deutsche Bundesbank, en français la « Banque fédérale d'Allemagne ».",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "Frankfurt am Main, Germany",
+  "effectif": 89868,
+  "site": "https://www.db.com",
+  "dirigeant": "Mr. Christian  Sewing (CEO & Chairman of Management Board)",
+  "resume_en": "Deutsche Bank Aktiengesellschaft, a stock corporation, provides corporate and investment banking, private clients, and asset management products and services in Germany, the United Kingdom, the rest of Europe, the Americas, the Asia-Pacific, the Middle East, and Africa. It operates through Corporate Bank, Investment Bank, Private Bank, and Asset Management segments. The Corporate Bank segment offers cash management services, such as integrated payments and FX solutions; trade finance and lending offerings, including documentary and guarantee business, and structured trade finance and lending; and depository receipts, corporate trust, document custody, and securities services. The Investment Bank segment provides financing solutions in industries and asset classes; institutional sales, trading, and structuring in foreign exchange, rates, emerging markets, and credit trading; liquidity, market making services, and specialized risk management solutions for fixed income and currencies products; and advisory and financial products and services. This segment is also involved in the mergers and acquisitions business; and capital markets businesses in debt and equity. The Private Bank segment offers a range of payment and account services, and credit and deposit products, as well as investment advice, and postal and parcel services; and planning, managing and investing wealth, financing personal and business interests, and servicing institutional and corporate needs.",
+  "capitalisation": 55069061120,
+  "chiffre_affaires": 30676000768,
+  "resultat_net": 6125000192,
+  "marge_nette": 0.22669001,
+  "marge_operationnelle": 0.32276002,
+  "croissance_ca": 0.028,
+  "roe": 0.08979,
+  "per": 8.907352,
+  "per_prev": 7.638064,
+  "rendement_div": 0.032446463,
+  "beta": 1.033,
+  "devise_comptes": "EUR"
+ }
+}

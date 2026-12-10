@@ -1,0 +1,46 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Danone",
+  "url": "https://fr.wikipedia.org/wiki/Danone",
+  "description_courte": "groupe industriel multinational fondé en France",
+  "resume": "Danone est une multinationale alimentaire française dont le siège social est à Paris. L’entreprise est cotée sur Euronext à la Bourse de Paris, où elle est incluse dans l’indice boursier CAC 40. En 2020, elle devient la première société cotée à adopter le statut de société à mission, introduit par la loi Pacte de 2019. Elle est issue de la fusion, en 1973 entre d'une part, le groupe français Gervais Danone, lui-même constitué par la fusion en 1967 de l'entreprise Danone, fondée par Isaac Carasso en 1919 à Barcelone, en Espagne et de Gervais et d'autre part, le groupe français Boussois-Souchon-Neuvesel (connu sous le sigle BSN), issu de la fusion en 1966 de l'entreprise de glaces Boussois et de la verrerie Souchon-Neuvesel. En 1994, il a été décidé de donner au groupe ainsi formé en 1973, le nom de sa marque de produits frais : Danone. La firme dirigée par Antoine Riboud était alors le numéro un français de l'agro-alimentaire et le troisième groupe européen dans ce secteur. Au fil des années, l'entreprise se décline autour de trois pôles : produits laitiers frais et d'origine végétale, eaux en bouteille et nutrition spécialisée (nutrition médicale et nutrition infantile). Présente sur plus de 120 marchés en 2025, ses ventes se sont élevées à 27,283 milliards d'Euros, faisant d'elle la 10e entreprise agroalimentaire du monde.",
+  "activites": [
+   {
+    "titre": "Poursuite de l'internationalisation autour des produits laitiers, de l'eau et de la nutrition infantile (2007-2019)",
+    "texte": "En 2007, Danone se recentre à nouveau et se sépare de son activité biscuits, qui comprenait notamment les marques Tuc, Belin et LU, et la vend à Kraft (devenu Mondelēz International). Le 7 juillet marque la fin de la coopération entre Eden et Danone autour de l'entreprise Château d'eau. Après avoir cédé l'ensemble des actifs de LU, le groupe lance une OPA sur le Néerlandais Numico le 8 juillet. Danone acquiert ainsi l'un des leaders mondiaux de l'alimentation infantile et de la nutrition médicale. L'opération se boucle pour 12,3 milliards d'euros. Le 29 octobre, le conseil d'administration de Danone approuve la vente de sa branche Biscuits et produits céréaliers à Kraft Foods pour 6,3 milliards d'euros. Depuis, l'entreprise s'organise autour de quatre activités : les produits laitiers frais, les eaux, la nutrition infantile et la nutrition médicale."
+   },
+   {
+    "titre": "Réorganisation interne et crise de gouvernance (2020-2021)",
+    "texte": "En novembre 2020, la direction annonce, dans le cadre de son plan Local First, la suppression de 1500 à 2000 postes dont près 500 en France, afin d'augmenter sa rentabilité et faire un milliard d’euros d’économie d’ici 2023. Cela provoque de vives critiques car le groupe annonce également être alors largement bénéficiaire et vient de donner 1,4 milliard d'euros à ses actionnaires. Fin janvier 2021, l'arrivée du fonds d'investissement Bluebell Capital en tant qu'actionnaire de Danone remet en cause la présence d'Emmanuel Faber à la tête de Danone. Dans une lettre envoyée à l'ensemble des actionnaires en novembre 2020, Bluebell Capital déplore la performance boursière « décevante » et estime que sous la présidence d'Emmanuel Faber, « le bon équilibre entre la création de valeur pour l’actionnaire et les questions de durabilité » n'a pas été respecté."
+   },
+   {
+    "titre": "Stratégie Renew et recentrage du portefeuille de marques sur la santé (depuis 2021)",
+    "texte": "En septembre 2021, Antoine de Saint-Affrique est officiellement nommé Directeur général de Danone. Cette nomination suit de quelques mois celle de Gilles Schnepp en qualité de Président du conseil d'administration. Cette évolution de la gouvernance intervient dans un contexte de performance jugée insuffisante par une partie des actionnaires et des marchés financiers. En mars 2022, de Saint-Affrique présente son plan Renew Danone, qu'il souhaite permettre à l'entreprise de renouer avec une croissance rentable et durable. Ce plan repose notamment sur une gestion plus active du portefeuille d’activités, un renforcement de la discipline financière et un recentrage sur des catégories identifiées comme prioritaires, en particulier la nutrition spécialisée, la santé et certaines protéines à valeur ajoutée."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Packaged Foods",
+  "siege": "Paris, France",
+  "effectif": 88670,
+  "site": "https://www.danone.com",
+  "dirigeant": "Mr. Antoine Bernard de Saint-Affrique (CEO & Non-Independent Director)",
+  "resume_en": "Danone S.A. operates in the food and beverage industry in Europe, Ukraine, North America, China, North Asia, the Oceania, Latin America, rest of Asia, Africa, Turkey, the Middle East, and the Commonwealth of Independent States. The company operates through Essential Dairy & Plant-Based, Specialized Nutrition, and Waters segments. It produces and distributes yogurts, dairy products, coffee creations and drinks, beverages, plant-based products, ice creams, frozen desserts, and cheese products. The company also provides specialized nutrition, including formulas and complementary feeding for babies and young children; and special medical purposes food for children and adults. In addition, it offers tube feeding products and oral nutritional supplements. Further, the company provides mineral waters from natural sources, waters infused with natural fruit extracts, fruit juices, and vitamins.",
+  "capitalisation": 43180163072,
+  "chiffre_affaires": 27481999360,
+  "ebitda": 4511000064,
+  "resultat_net": 1944999936,
+  "marge_nette": 0.07132,
+  "marge_operationnelle": 0.13503,
+  "croissance_ca": 0.014,
+  "roe": 0.121929996,
+  "dette_fp": 0.98519,
+  "per": 22.198675,
+  "per_prev": 15.964338,
+  "rendement_div": 0.03292362,
+  "beta": 0.145,
+  "devise_comptes": "EUR"
+ }
+}

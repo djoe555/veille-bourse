@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Sanofi",
+  "url": "https://fr.wikipedia.org/wiki/Sanofi",
+  "description_courte": "entreprise pharmaceutique française",
+  "resume": "Sanofi est une entreprise transnationale française dont les activités incluent la pharmacie (notamment des médicaments de prescription dans les domaines du diabète, des maladies rares, de la sclérose en plaques et de l'oncologie et des produits de santé grand public) et la fabrication de vaccins. Dans le secteur de la santé, Sanofi occupe le troisième rang mondial en termes de chiffre d'affaires (34,46 milliards d'euros en 2018), mais seulement le onzième pour la capitalisation boursière (138.160 milliards de dollars en 2025). Sanofi réalise 72,6 % de son chiffre d'affaires hors d'Europe et emploie plus de 100 000 personnes dans une centaine de pays (dont 25 400 en France). Très rentable, elle a distribué 3,773 milliards d'euros de dividendes à ses actionnaires en 2018 sur un résultat net de 6,82 milliards d'euros. Troisième capitalisation boursière de la Bourse de Paris (99 milliards d'euros, fin 2018, derrière TotalEnergies et le groupe LVMH), elle est détenue à hauteur de 9,48 % par L'Oréal. Première entreprise française en matière de recherche et développement, Sanofi a investi 5,894 milliards d'euros dans ce domaine en 2018 (17,1 % du CA).",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Sanofi possède plusieurs laboratoires commercialisant des médicaments sous leur propre nom de marque, comme Sanofi Pasteur pour les vaccins, et compte plusieurs filiales principales : Sanofi Pasteur dans les vaccins ; Genzyme dans les biotechnologies ; Sanofi R&D, dans la recherche et le développement ; Opella, dans l'automédication (dont le Doliprane) et les médicaments en vente libre, détenu à 48,2 % ; Chattem, filiale d'Opella, dans l'automédication et les médicaments en vente libre aux États-Unis."
+   },
+   {
+    "titre": "Activité de lobbying",
+    "texte": "==== Auprès des institutions de l'Union européenne ==== Sanofi est inscrit depuis 2009 au registre de transparence des représentants d'intérêts auprès de la Commission européenne. Il déclare pour cette activité en 2017 des dépenses d'un montant compris entre 1 000 000 et 1 250 000 euros, et indique que Sanofi a perçu sur le même exercice 412 423 euros de subventions des institutions de l'Union européenne. ==== Aux États-Unis ==== Selon le Center for Responsive Politics, les dépenses de lobbying de Sanofi aux États-Unis s'élèvent en 2017 à 4 790 000 dollars et en 2019 à 5 117 000 dollars. Sanofi est l'entreprise française à avoir dépensé le plus d'argent (843 844 dollars déclarés) pour soutenir des candidats au Congrès et au Sénat lors des élections de novembre 2020. Ces sommes ont majoritairement profité à des candidats du Parti républicain."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Drug Manufacturers - General",
+  "siege": "Paris, France",
+  "effectif": 74846,
+  "site": "https://www.sanofi.com",
+  "dirigeant": "Ms. Belen  Garijo Lopez M.D. (CEO & Director)",
+  "resume_en": "Sanofi engages in the research, development, manufacture, and marketing of therapeutic solutions in Finland and Germany. It provides immunology and inflammation, rare diseases neurology, oncology, and other vaccines. It also offers poliomyelitis, pertussis, and haemophilus influenzae type b (Hib) pediatric vaccines; respiratory syncytial virus protection; hexavalent combination vaccines that includes hepatitis A, typhoid, yellow fever, and rabies vaccines; and Fluzone, a flu vaccine. It has a collaboration and license agreement with Exscientia to develop small-molecule for oncology and immunology; ABL Bio, Inc. to develop ABL301 for treatment of alpha-synucleinopathies; and Innate Pharma SA for cell engager program targeting B7-H3. Further, it has a collaboration agreements with Atomwise to use ATOMNET platform and Insilico Medicine to use Pharma.AI, a medicine's AI platform; Kymera Therapeutics, Inc. to develop and commercialize protein degrader therapies targeting IRAK4 in patients with immune-inflammatory diseases; Nurix Therapeutics, Inc. to develop protein degradation therapies; Denali Therapeutics Inc. to treat systemic inflammatory diseases, such as ulcerative colitis; and Adagene Inc. for development of antibody-based therapies. Additionally, it has a collaboration with Scribe Therapeutics Inc.",
+  "capitalisation": 116819001344,
+  "chiffre_affaires": 50981998592,
+  "ebitda": 14773000192,
+  "resultat_net": 4139000064,
+  "marge_nette": 0.081949994,
+  "marge_operationnelle": 0.22275999,
+  "croissance_ca": 0.157,
+  "roe": 0.057150003,
+  "dette_fp": 0.27094999999999997,
+  "per": 28.121387,
+  "per_prev": 10.38945,
+  "rendement_div": 0.0,
+  "beta": 0.175,
+  "devise_comptes": "EUR"
+ }
+}

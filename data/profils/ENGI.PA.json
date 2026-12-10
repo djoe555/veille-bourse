@@ -1,0 +1,46 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Engie",
+  "url": "https://fr.wikipedia.org/wiki/Engie",
+  "description_courte": "entreprise française du secteur de l'énergie",
+  "resume": "Engie est un groupe industriel énergétique français. Son principal actionnaire est l'État français, qui détenait, fin 2025, un peu moins d'un quart de son capital. Le groupe naît le 22 juillet 2008 d'une fusion entre Gaz de France (GDF) et Suez. En avril 2015, le groupe annonce le changement de son nom commercial, « GDF Suez » devenant « Engie », dénomination sociale du groupe à partir du 29 juillet 2015. En 2016, le groupe s'engage dans une profonde mutation visant la transition énergétique et le numérique. Sa stratégie industrielle évolue, marquée par les changements de gouvernance. En 2021, Engie compte 101 000 salariés. En 2022, le groupe a réalisé un chiffre d'affaires de 93,9 milliards d'euros, en hausse de 62,2 %. Coté à Bruxelles, Luxembourg et Paris, le groupe est présent dans les indices boursiers CAC 40, BEL20 et Euronext 100.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Engie est présent sur trois grandes activités : l'électricité, le gaz et les services à l'énergie."
+   },
+   {
+    "titre": "Services à l'énergie",
+    "texte": "Engie conçoit et met en œuvre des solutions d’efficacité énergétique et environnementale. Dans ce domaine, le groupe est présent dans quarante pays et compte 90 000 employés. En 2017, Engie est le premier fournisseur de services d’efficacité énergétique dans le monde ; il opère plus de 250 réseaux de chaleur et de froid dans le monde. Les services à l’énergie incluent les prestations suivantes : conception : études de faisabilité, ingénierie de base, gestion de projets, assistance à maîtrise d’ouvrage, démantèlement ; installations et maintenance : solutions d’installation électrique, climatisation et réfrigération, systèmes d’information et de communication, maintenance industrielle ; services énergétiques : amélioration de la performance énergétique des bâtiments ; production, exploitation et distribution d’énergies locales et renouvelables (cogénération, utilités industrielles, réseau…"
+   },
+   {
+    "titre": "Effectifs et implantation",
+    "texte": "Effectifs : 90 000 collaborateurs Implantation internationale : 30 pays sur les 5 continents."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Diversified",
+  "siege": "La Garenne-Colombes, France",
+  "effectif": 84786,
+  "site": "https://www.engie.com",
+  "dirigeant": "Ms. Catherine Margaret MacGregor (CEO & Director)",
+  "resume_en": "Engie SA engages in renewables and decentralized and low-carbon energy networks in France, Europe, North America, Asia, the Middle East, Oceania, South America, Africa, and internationally. The Renewables & Flex Power segment comprises renewable energy generation activities, including financing, construction, operation, and maintenance of renewable energy, such as hydroelectric, onshore wind, photovoltaic solar, biomass, offshore wind, geothermal, and battery storage. It also offers flexible thermal generation and electricity, pumping, and battery storage facilities; solutions for decarbonizing industry with low-carbon hydrogen; and operation of desalination plants. The Networks segment comprises the gas and power infrastructure activities, including the management and development of gas and electricity transportation networks and natural gas distribution networks in and outside of Europe, natural gas underground storage, and regasification infrastructure. The Local Energy Infrastructures provides the construction and management of decentralized energy networks, including heating and cooling networks, distributed power generation plants, distributed solar power parks, low-carbon mobility, low-carbon cities and public lighting, energy efficiency, technical maintenance, and sustainable development consulting.",
+  "capitalisation": 66487709696,
+  "chiffre_affaires": 70584999936,
+  "ebitda": 13463000064,
+  "resultat_net": 4064999936,
+  "marge_nette": 0.05989,
+  "marge_operationnelle": 0.12692,
+  "croissance_ca": -0.036,
+  "roe": 0.12218001,
+  "dette_fp": 1.4377000000000002,
+  "per": 16.055214,
+  "per_prev": 12.105429,
+  "rendement_div": 0.051467787,
+  "beta": 0.541,
+  "devise_comptes": "EUR"
+ }
+}

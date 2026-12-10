@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "ASML",
+  "url": "https://fr.wikipedia.org/wiki/ASML",
+  "description_courte": "entreprise néerlandaise fabriquant des machines de photolithographie pour les semi-conducteurs",
+  "resume": "ASML (acronyme d'Advanced Semiconductor Materials Lithography) est l'un des leaders mondiaux de la fabrication de machines de photolithographie pour l'industrie des semi-conducteurs. ASML est créé en 1984 et basée à Veldhoven aux Pays-Bas. L'entreprise est cotée sur Euronext et sur le Nasdaq. Elle fait partie de l'indice Euronext 100.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "L'activité d'ASML est la production de machines de photolithographie pour l'industrie des semi-conducteurs. La photolithographie consiste à graver les circuits intégrés sur des galettes de silicium qui constituent la matière première des industriels des semi-conducteurs. La photolithographie est une étape cruciale, la plus risquée et la plus coûteuse dans le procédé industriel de fabrication des semi-conducteurs. Les semi-conducteurs sont depuis les années 1960 toujours plus petits et meilleur marché, offrant des performances toujours plus grandes : ils intègrent toujours plus de fonctions, sont constamment plus rapides et ont une consommation d'énergie de plus en plus faible. La finesse de la gravure est un élément clé : en 2012, ASML estime qu'une finesse inférieure à 20 nm sera atteinte dans les prochaines années."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Semiconductor Equipment & Materials",
+  "siege": "Veldhoven, Netherlands",
+  "effectif": 44681,
+  "site": "https://www.asml.com",
+  "dirigeant": "Mr. Christophe D. Fouquet (President, CEO and Chair of the Board of Management)",
+  "resume_en": "ASML Holding N.V. provides lithography solutions for the development, production, marketing, sales, upgrading, and servicing of advanced semiconductor equipment systems. The company offers lithography, metrology, and inspection systems. It also provides extreme ultraviolet lithography systems; and deep ultraviolet lithography systems comprising immersion and dry lithography systems solutions to manufacture various range of semiconductor nodes and technologies. In addition, the company offers metrology and inspection systems, including YieldStar optical metrology systems, a diffraction-based wafer metrology platform to assess the quality of patterns on the wafers; and HMI electron beam solutions to locate and analyze individual chip defects. Further, it provides computational lithography solutions, and lithography systems and control software solutions; and refurbishes and upgrades lithography systems, as well as offers customer support and related services. Additionally, the company offers hardware, software, and services to chipmakers to produce the patterns of integrated circuits. It operates in Japan, South Korea, Singapore, Taiwan, China, rest of Asia, the Netherlands, rest of Europe, the Middle East, Africa, and the United States. The company was formerly known as ASM Lithography Holding N.V. and changed its name to ASML Holding N.V. in 2001. ASML Holding N.V. was founded in 1984 and is headquartered in Veldhoven, the Netherlands.",
+  "capitalisation": 456720023552,
+  "chiffre_affaires": 39473500160,
+  "ebitda": 16181000192,
+  "resultat_net": 13474299904,
+  "marge_nette": 0.34135,
+  "marge_operationnelle": 0.38551998,
+  "croissance_ca": 0.552,
+  "roe": 0.65636003,
+  "dette_fp": 0.08897000000000001,
+  "per": 33.876503,
+  "per_prev": 20.796186,
+  "rendement_div": 0.00625,
+  "beta": 1.367,
+  "devise_comptes": "EUR"
+ }
+}

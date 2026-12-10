@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Fortum",
+  "url": "https://fr.wikipedia.org/wiki/Fortum",
+  "description_courte": "entreprise finlandaise du secteur de l'énergie",
+  "resume": "Fortum est l’un des principaux producteurs nordiques d’énergie. L’entreprise basée à Espoo, en Finlande, produit, distribue et vend de l’électricité dans 14 pays d’Europe du Nord, le pourtour de la Baltique et la Russie Occidentale. L’énergie hydraulique (41 %) et nucléaire (31,5 % pour l'Europe et la Russie) sont les deux principaux types d’énergie produits et gérés par Fortum. Fortum est cotée sur à la bourse NASDAQ OMX Helsinki, et est actuellement le seul énergéticien nordique enregistré au Dow Jones Sustainability Index (DJSI).",
+  "activites": [
+   {
+    "titre": "Filiales",
+    "texte": "Les filiales de Fortum sont: Fortum Power and Heat Fortum Waste Solutions OAO Fortum Uniper Fortum Markets AB, Fortum Service AB, Fortum Service Öst AB, Fortum Värme, Fortum Distribution, Fortum Generation, Barry Energy."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Renewable",
+  "siege": "Espoo, Finland",
+  "effectif": 4654,
+  "site": "https://www.fortum.com",
+  "dirigeant": "Mr. Markus Heikki-Erdem Rauramo (President & CEO)",
+  "resume_en": "Fortum Oyj, together with its subsidiaries, engages in the generation and sale of electricity and heat to private and business customers in Finland, Sweden, Norway, Poland, and internationally. It operates through Generation, Consumer Solutions, and Other Operations segments. The Generation segment offers low-carbon hydro, nuclear, onshore wind, and solar power generation; district heating and cooling; and decarbonization services. The Consumer Solutions segment offers invoicing and customer services; electricity and related value-added products; and digital services for consumers, including small- and medium-sized enterprises. It is also involved in the electricity and gas retail business; power trading and energy supply services; industrial site development; and battery recycling activities. The company was formerly known as IVO-Neste Yhtymä Oyj and changed its name to Fortum Oyj in June 1998. The company has strategic partnership with Google for nuclear power purchase agreement. Fortum Oyj was incorporated in 1998 and is headquartered in Espoo, Finland.",
+  "capitalisation": 20412766208,
+  "chiffre_affaires": 5672999936,
+  "ebitda": 1284999936,
+  "resultat_net": 806000000,
+  "marge_nette": 0.14208001,
+  "marge_operationnelle": 0.17257,
+  "croissance_ca": 0.199,
+  "roe": 0.099709995,
+  "dette_fp": 0.52576,
+  "per": 25.277779,
+  "per_prev": 19.74295,
+  "rendement_div": 0.03299153,
+  "beta": 0.058,
+  "devise_comptes": "EUR"
+ }
+}

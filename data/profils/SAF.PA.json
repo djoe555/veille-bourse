@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Safran (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Safran_(entreprise)",
+  "description_courte": "groupe industriel et technologique français",
+  "resume": "Safran est un groupe industriel et technologique français, présent au niveau international dans les domaines de l’aéronautique, de l'espace et de la défense. Il est créé en 2005 lors de la fusion entre Snecma et Sagem. Depuis septembre 2011, il est coté au CAC 40. Ses métiers sont la conception et la production de moteurs d’avions, d’hélicoptères et de fusées, d’équipements aéronautiques et de défense. Après l’absorption de Zodiac Aerospace en 2018, le groupe compte plus de 100 000 employés en 2025. Safran se classe en 2026 au 28e rang mondial pour la production d'armement et au quatrième rang des entreprises d'armement françaises.",
+  "activites": [
+   {
+    "titre": "Métiers et sociétés du groupe",
+    "texte": "En 2019, une nouvelle organisation regroupe les sociétés en trois secteurs d'activités :"
+   },
+   {
+    "titre": "Autres filiales",
+    "texte": "Safran Ceramics est spécialisée dans les matériaux composites thermostructuraux et céramiques. Safran Engineering Services, filiale de Safran Electrical & Power, propose des services d’ingénierie à valeur ajoutée, avec expertise et gestion de projet dans différents domaines : systèmes électriques, aérostructures, mécanique, logiciels, ingénierie système. Safran Tech est chargé de l'organisation de la R&T (recherche et technologie) du groupe. Safran Martin-Baker France, filiale de Safran et de Martin-Baker construit les sièges éjectables des avions militaires français. Safran Aero Composite, coentreprise avec Albany International, spécialisé dans la fabrication des aubes en composites, implantée à Rochester, Commercy et Mexico."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Aerospace & Defense",
+  "siege": "Paris, France",
+  "effectif": 103710,
+  "site": "https://www.safran-group.com",
+  "dirigeant": "Mr. Olivier  Andries (CEO & Director)",
+  "resume_en": "Safran SA, together with its subsidiaries, engages in the aerospace and defense businesses in France, rest of Europe, the Americas, the Asia-Pacific, Africa, and the Middle East. The company operates through three segments: Aerospace Propulsion; Aircraft Equipment, Defense and Aerosystems; and Aircraft Interiors. The Aerospace Propulsion segment designs, develops, produces, and markets propulsion and mechanical power transmission systems for commercial aircraft, military transport, training and combat aircraft, civil and military helicopters, and drones; and offers maintenance, repair, and overhaul (MRO) services, as well as sells spare parts. The Aircraft Equipment, Defense and Aerosystems segment provides landing gears and brakes; nacelles and reversers; avionics, such as flight controls and onboard information systems; security systems, including evacuation slides and oxygen masks; onboard computers and fuel systems; electrical power management systems and related engineering services; optronic equipment and sights, navigation equipment and sensors, infantry, and drones; MRO services; and sells spare parts.",
+  "capitalisation": 131011543040,
+  "chiffre_affaires": 33568999424,
+  "ebitda": 6124000256,
+  "resultat_net": 3881999872,
+  "marge_nette": 0.11564,
+  "marge_operationnelle": 0.13935,
+  "croissance_ca": 0.16,
+  "roe": 0.2749,
+  "dette_fp": 0.33744999999999997,
+  "per": 32.860107,
+  "per_prev": 25.292265,
+  "rendement_div": 0.010567823,
+  "beta": 0.893,
+  "devise_comptes": "EUR"
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "BP (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/BP_(entreprise)",
+  "description_courte": "compagnie britannique du secteur pétrolier",
+  "resume": "La société BP est une compagnie britannique de recherche, d'extraction, de raffinage et de vente de pétrole fondée en 1909, anciennement nommée Anglo-Persian Oil Company (APOC-1909), puis Anglo-Iranian Oil Company (AIOC-1935), puis British Petroleum Company (BP-1954), puis BPAmoco (2001), avant d'être renommée BP (2002). Après ses fusions avec Amoco, Atlantic Richfield (Arco) et Burmah Castrol, elle devient la plus grande société du Royaume-Uni et la troisième compagnie pétrolière mondiale. La division BP de Londres est évaluée à environ cinquante milliards de dollars (environ trente-neuf milliards d'euros). Internationalement, BP est présente dans plus de cent pays et emploie environ 79 700 personnes en 2010. Depuis 2010, l'image de l'entreprise a souffert de la mauvaise publicité due à l'explosion de l'une de ses plates-formes pétrolières, Deepwater Horizon qui coûta la vie à 11 personnes le 20 avril 2010. Elle est considérée comme l'une des plus importantes catastrophes écologiques liées à l'exploitation du pétrole de l'Histoire, et qui lui a valu une amende record de 4,5 milliards de dollars (janvier 2013). Néanmoins, la même année, malgré une perte de bénéfices, elle affichait un chiffre d'affaires de 308,928 milliards de dollars américains, la classant au 4e rang des plus grandes entreprises mondiales selon leur chiffre d'affaires.",
+  "activites": [
+   {
+    "titre": "Activité de lobbying",
+    "texte": "Selon un rapport de l'ONG britannique InfluenceMap paru en 2019, BP a dépensé 53 millions de dollars par an en lobbying, depuis 2015, pour contrer les politiques de lutte contre le réchauffement climatique."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas Integrated",
+  "siege": "London, United Kingdom",
+  "effectif": 93700,
+  "site": "https://www.bp.com",
+  "dirigeant": "Ms. Marguerite Eileen O'Neill B.Sc., M.Sc. (CEO & Director)",
+  "resume_en": "BP p.l.c., an integrated energy company, engages in the oil and gas business worldwide. The company operates through Gas & Low Carbon Energy, Oil Production & Operations, and Customers & Products segments. It engages in the production of natural gas, marketing, and trading activities, as well as solar, wind, and hydrogen businesses. The company also offers aviation fuel products and services, such as jet fuel; aviation gasoline; UL91 aviation fuel; and sustainable aviation fuel. In addition, it engages in the convenience and retail fuel; EV charging; Castrol lubricants and fluids; B2B; midstream; crude oil production; refining and oil trading; and bioenergy businesses. The company was founded in 1908 and is headquartered in London, the United Kingdom.",
+  "capitalisation": 88104828928,
+  "chiffre_affaires": 235135991808,
+  "ebitda": 47097999360,
+  "resultat_net": 8961000448,
+  "marge_nette": 0.03839,
+  "marge_operationnelle": 0.13411,
+  "croissance_ca": 0.414,
+  "roe": 0.13424,
+  "dette_fp": 0.87465,
+  "per": 21.926924,
+  "per_prev": 7.791075,
+  "rendement_div": 0.0005913043,
+  "beta": -0.214,
+  "devise_comptes": "USD"
+ }
+}

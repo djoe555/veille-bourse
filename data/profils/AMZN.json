@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Amazon",
+  "url": "https://fr.wikipedia.org/wiki/Amazon",
+  "description_courte": "entreprise américaine spécialisée dans la vente en ligne",
+  "resume": "Amazon [ˈæməˌzɑːn] (NASDAQ : AMZN), officiellement Amazon.com, Inc., est une multinationale américaine basée à Seattle, dans l'État de Washington. Fondée par Jeff Bezos en juillet 1994, l'entreprise a été introduite en Bourse au NASDAQ en mai 1997. L'activité initiale de la société Amazon concernait la vente à distance de livres, avant que la société ne se diversifie dans la vente en ligne de produits culturels et marchands, profitant de l'explosion d'Internet. Progressivement, le groupe se lance dans d'autres domaines comme l'informatique, les télécommunications, la grande distribution, la production cinématographique, les objets connectés, les cliniques de santé, ou l'industrie militaire. Son traitement des travailleurs, ses pratiques fiscales, et son impact négatif sur les petits commerçants suscitent des controverses. Amazon est depuis 2026 la première entreprise mondiale en termes de chiffre d'affaires. C'est l'un des géants du Web, regroupés sous l'acronyme GAFAM (avec Google, Apple, Facebook et Microsoft). Amazon tire près des deux tiers de son chiffre d'affaires total de l'Amérique du Nord. Aux États-Unis, il est le deuxième plus gros employeur et représente près de 40 % du commerce sur Internet.",
+  "activites": [
+   {
+    "titre": "Activités de lobbying",
+    "texte": "Amazon est (ou a été, il l'était au moins en 2007-2008) l'un des financeurs du réseau de Think tank libertariens européen Stockholm Network, qui s'oppose à l'État-providence et promeut une doctrine économique de marché mondialisé, libre et dérégulé. ==== Aux États-Unis ==== Selon le Center for Responsive Politics, les dépenses de lobbying d'Amazon aux États-Unis s'élèvent, en 2017, à 13 millions de dollars. Ces dépenses connaissent une augmentation nette depuis 2011. ==== Auprès des institutions de l'Union européenne ==== Amazon Europe est inscrit, depuis 2015, au registre de transparence des représentants d'intérêts auprès de la Commission européenne. Il déclare, en 2017, pour cette activité des dépenses annuelles d'un montant compris entre 1 750 000 et 2 000 000 euros. En février 2024, les quatorze lobbyistes d'Amazon se voient privés de leur accréditation au Parlement européen."
+   },
+   {
+    "titre": "Destruction massive de produits invendus",
+    "texte": "En 2018, Amazon aurait détruit 3,2 millions de produits neufs en France, selon les estimations d’élus CGT. La cause de cette « destruction massive » serait la politique de stockage qui se résume, pour les vendeurs, à une alternative : récupérer la marchandise invendue ou la détruire. Or, les coûts de rapatriement de la marchandise dissuadent les vendeurs de le réaliser, préférant pour un faible coût la faire détruire par Amazon. Un reportage du journaliste Guillaume Cahour sur ce sujet est diffusé, en janvier 2019, dans l'émission Capital. Le journaliste s'est fait embaucher au sein d'un site d'Amazon France. Le reportage cite l'exemple de Chalon-sur-Saône où plus de 293 000 produits ont été jetés neufs ou presque, en l'espace de neuf mois."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Internet Retail",
+  "siege": "Seattle, United States",
+  "effectif": 1638000,
+  "site": "https://www.amazon.com",
+  "dirigeant": "Mr. Andrew R. Jassy (President, CEO & Director)",
+  "resume_en": "Amazon.com, Inc. engages in the retail sale of consumer products, advertising, and subscriptions service through online and physical stores in North America and internationally. The company operates through three segments: North America, International, and Amazon Web Services (AWS). It also manufactures and sells electronic devices, including Kindle, fire tablets, fire TVs, echo, ring, blink, and eero; and develops and produces media content. In addition, the company offers programs that enable sellers to sell their products in its stores; and programs that allow authors, independent publishers, musicians, filmmakers, Twitch streamers, skill and app developers, and others to publish and sell content. Further, it provides compute, storage, Artificial intelligence, database, analytics, machine learning, and other services, as well as advertising services through programs, such as sponsored ads, display, and video advertising. Additionally, the company offers Amazon Prime, a membership program. The company's products offered through its stores include merchandise and content purchased for resale and products offered by third-party sellers. It serves consumers, sellers, developers, enterprises, content creators, advertisers, and employees. The company was incorporated in 1994 and is headquartered in Seattle, Washington.",
+  "capitalisation": 2724802592768,
+  "chiffre_affaires": 797455024128,
+  "ebitda": 183719002112,
+  "resultat_net": 134779002880,
+  "marge_nette": 0.16900998,
+  "marge_operationnelle": 0.13087,
+  "croissance_ca": 0.121,
+  "roe": 0.27416,
+  "dette_fp": 0.49681,
+  "per": 20.046938,
+  "per_prev": 23.052048,
+  "rendement_div": 0.0,
+  "beta": 1.46,
+  "devise_comptes": "USD"
+ }
+}

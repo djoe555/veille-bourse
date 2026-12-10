@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "BASF",
+  "url": "https://fr.wikipedia.org/wiki/BASF",
+  "description_courte": "groupe chimique allemand",
+  "resume": "BASF SE est un groupe chimique allemand et le plus grand groupe chimique au monde. Frédéric Engelhorn a fondé BASF dont l'abréviation signifiait à l'origine Badische Anilin- & Soda-Fabrik (« Fabrique d'aniline et de soude de Bade »). Le siège social de l'entreprise créée en 1865 se situe à Ludwigshafen près du Rhin en Allemagne. Sur une surface de plus de 10 km2, près de 34 000 personnes travaillent au développement, aux essais, à la fabrication et à la commercialisation de plusieurs milliers de produits. L'entreprise BASF est fondée le 6 avril 1865, comptant trente employés sous la direction de Frédéric Engelhorn (1821-1902) et produisant de l'aniline, de la soude, des colorants dérivés du goudron. Le groupe commence à prendre une envergure internationale à partir des années 1900, les effectifs passant de 7 000 à 24 000 en l'espace de vingt ans. BASF est connue pour avoir été la première à réussir à synthétiser les colorants alizarine, indigo et indanthrène. De plus, elle parvient à créer du caoutchouc synthétique et réussit à générer, à partir d'azote et de charbon, de l'ammoniac. BASF fabrique aussi des engrais et des produits pharmaceutiques. BASF comprend plus de 170 filiales et co-entreprises et opère sur plus de 380 sites de production, aussi bien en Europe, Asie, Amérique du Nord, Amérique du Sud et Afrique.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Au XXIe siècle, les activités du groupe sont très variées : produits pour l'agriculture, colorants, matières plastiques, produits pharmaceutiques, biotechnologie, pétrochimie de base, engrais, peintures, gaz et pétrole, produits pour la construction, etc. Son usine de Ludwigshafen couvre 1 000 hectares et le groupe compte plus de 109 000 employés à travers le monde (au 31 décembre 2010) (répartis comme suit : 69 809 en Europe (32 910 à Ludwigshafen), 16 487 en Amérique du Nord, 15 965 en Asie-Pacifique et 6 879 dans le reste du monde)."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Chemicals",
+  "siege": "Ludwigshafen am Rhein, Germany",
+  "effectif": 93032,
+  "site": "https://www.basf.com",
+  "dirigeant": "Dr. Markus  Kamieth (CEO & Chairman of the Board of Executive Directors)",
+  "resume_en": "BASF SE operates as a chemical company worldwide. It operates through six segments: Chemicals, Materials, Industrial Solutions, Surface Technologies, Nutrition & Care, and Agricultural Solutions. The Chemicals segment provides petrochemicals and intermediates. The Materials segment offers advanced materials and their precursors for applications and systems comprising isocyanates, polyamides, and inorganic basic products, as well as specialties for the plastics and plastics processing industries. The Industrial Solutions segment develops and markets ingredients and additives for industrial applications, such as polymer dispersions, resins, additives, chemical and refining catalysts, electronic materials, and antioxidants for automotive, petrochemical and petroleum processing, plastics and electronics, construction, electronics, paper coatings, and energy and resources industries. The Surface Technologies segment provides catalysts, battery materials, automotive OEM and refinish coatings, surface treatment, and precious and base metal services for the automotive and chemical industries. The Nutrition & Care segment offers ingredients for consumer applications in the areas of nutrition, home, and personal care applications; and serves the food and feed producers, pharmaceutical, cosmetics, detergents, and cleaner industries, as well as the consumer goods sector.",
+  "capitalisation": 44755701760,
+  "chiffre_affaires": 63617998848,
+  "ebitda": 6256999936,
+  "resultat_net": 2106000000,
+  "marge_nette": 0.090959996,
+  "marge_operationnelle": 0.0378,
+  "croissance_ca": 0.142,
+  "roe": 0.060939997,
+  "dette_fp": 0.59925,
+  "per": 22.295155,
+  "per_prev": 15.918749,
+  "rendement_div": 0.043144774,
+  "beta": 0.76,
+  "devise_comptes": "EUR"
+ }
+}

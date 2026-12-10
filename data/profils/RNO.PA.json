@@ -1,0 +1,46 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Renault Group",
+  "url": "https://fr.wikipedia.org/wiki/Renault_Group",
+  "description_courte": "groupe automobile français",
+  "resume": "Renault Group (/ʁə.no/) est un constructeur automobile français. Renault Group possède des usines et filiales à travers le monde entier et commercialise aujourd'hui ses véhicules sous les marques Renault (Renault étant une marque du Renault Group), Alpine, Dacia et Mobilize. Fondée par les frères Louis, Marcel et Fernand Renault le 25 février 1899, l'entreprise joue un rôle majeur lors de la Première Guerre mondiale (activités d'armement, production de moteurs d'avion, du char Renault FT) ainsi que dans les premières inventions en automobiles, comme la première boîte de vitesses en prise directe. Elle se distingue ensuite rapidement par ses innovations, en profitant de l'engouement pour la voiture des « années folles » et produit alors des véhicules « haut de gamme ». L'entreprise est nationalisée à la fin de la Seconde Guerre mondiale, accusée de collaboration avec l'occupant allemand. « Vitrine sociale » du pays, elle est privatisée durant les années 1990. Elle utilise la course automobile pour assurer la promotion de ses produits et se diversifie dans de nombreux secteurs.",
+  "activites": [
+   {
+    "titre": "Organisation de Renault Group",
+    "texte": "Les quatre principales marques du groupe sont Renault, Dacia, Alpine et Mobilize. Renault, en tant que constructeur automobile, est au même titre que les autres marques une entité à l'intérieur de Renault Group."
+   },
+   {
+    "titre": "Activités de recherches",
+    "texte": "Renault mène des projets de recherche en interne et au travers de contrats de recherche menés en partenariat avec des organismes (laboratoires, établissements…) publics ou privés. Ces principaux axes de recherche sont : Le design : Renault DeZir, Renault Twizy Le confort (acoustique, qualité de l'air, ergonomie, vision) La sécurité (prévention, correction, protection) Les nouveaux moyens de propulsion Le recyclage La diminution des émissions de CO2 La voiture électrique avec la Renault ZOE la conduite autonome. Dans ce cadre, Renault Group a signé le Pacte PME, le 1er décembre 2004, au travers de GIE Regienov pour faciliter ses collaborations avec le monde des PME Innovantes. En 2014, Renault et Nissan annoncent le rapprochement de leurs unités de R&D."
+   },
+   {
+    "titre": "Activité de lobbying auprès des institutions de l'Union européenne",
+    "texte": "Renault est inscrit depuis 2008 au registre de transparence des représentants d'intérêts auprès de la Commission européenne. L'entreprise déclare en 2015 pour cette activité des dépenses d'un montant compris entre 300 000 et 400 000 euros, et indique avoir perçu sur la même période des subventions de la part des institutions de l'Union européenne à hauteur de 3 597 000 euros."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Auto Manufacturers",
+  "siege": "Boulogne-Billancourt, France",
+  "effectif": 100000,
+  "site": "https://www.renaultgroup.com",
+  "dirigeant": "Mr. Francois  Provost (Grp CPO,MD of APO,SVP of Intl.Dev.,Partn., Chair of APAC,CEO & Chair of Renault s.a.s, CEO & Dir.)",
+  "resume_en": "Renault SA engages in the design, manufacture, sale, repair, maintenance, and leasing of motor vehicles in Europe, Eurasia, Africa, the Middle East, the Asia Pacific, and the Americas. The company operates through Automotive, Sales Financing, and Mobility Services segments. The Automotive segment produces, sells, and distributes passenger cars and light commercial vehicles. The Sale Financing segment is involved in the sales financing, rental, maintenance, and service contracts under the Mobilize Financial Services trade name. The Mobility Services segment provides mobility and energy solutions for electric vehicle users under the Mobilize Beyond Automotive brand. It offers used vehicles and spare parts; and engages in the business-to-business powertrain activities, and research and advanced engineering activities. The company also engages in the design and production of parts and equipment used for manufacturing and operation of vehicles. It serves commercial, light commercial and passenger vehicles, tractors, farm machinery and construction equipment under the Renault, Dacia, and Alpine brands. The company was founded in 1898 and is based in Boulogne-Billancourt, France.",
+  "capitalisation": 7494771200,
+  "chiffre_affaires": 60534001664,
+  "ebitda": 6209999872,
+  "resultat_net": 947000000,
+  "marge_nette": 0.01584,
+  "marge_operationnelle": 0.057600003,
+  "croissance_ca": 0.094,
+  "roe": 0.050029997,
+  "dette_fp": 3.27722,
+  "per": 7.944785,
+  "per_prev": 4.1587586,
+  "rendement_div": 0.084485404,
+  "beta": 0.804,
+  "devise_comptes": "EUR"
+ }
+}

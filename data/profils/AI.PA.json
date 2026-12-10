@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Air liquide (société)",
+  "url": "https://fr.wikipedia.org/wiki/Air_liquide_(soci%C3%A9t%C3%A9)",
+  "description_courte": "entreprise française produisant des gaz à visée industrielle ou médicale",
+  "resume": "Air liquide (AL), anciennement L'Air liquide, est un groupe industriel français d'envergure internationale, spécialiste des gaz industriels, c'est-à-dire des gaz pour l'industrie, la santé, l'environnement et la recherche. Il est présent dans soixante pays avec 66 300 employés, le groupe sert plus de 4 millions de clients et de patients. Le groupe Air liquide est coté à la Bourse de Paris et entre dans la composition de l'indice CAC 40, de l'Euro Stoxx 50 et du FTSE4Good. Deuxième groupe mondial dans le secteur depuis la fusion de Linde et Praxair en 2018, Air liquide était devenu en 2016 le premier groupe mondial à la suite du rachat de la société américaine Airgas. Linde et Air liquide dominent désormais le marché mondial des gaz industriels avec un troisième acteur Air Products, deux fois plus petit. Les autres acteurs mondiaux et régionaux sont Taiyo Nippon Sanso (Japon), Messer (Allemagne), PAG (Chine), Air Water (Japon) et Hangzhou Hangyang (Chine).",
+  "activites": [
+   {
+    "titre": "Métiers",
+    "texte": "Les deux principales activités du groupe sont : production de gaz industriels et médicaux (95,4 % du chiffre d'affaires) ; ingénierie et construction (4,6%)."
+   },
+   {
+    "titre": "Activité de lobbying",
+    "texte": "Au niveau mondial, pour 2017, l'entreprise déclare 1 770 000 euros de dépenses de lobbying en France, aux États-Unis et à Bruxelles. En Europe, pour 2018, l'entreprise déclare pour cette activité des dépenses d'un montant compris entre 800 000 et 900 000 euros, et indique avoir perçu sur la même période 1 576 000 euros de subventions de la part des institutions de l'Union européenne. En France, pour 2018, Air liquide déclare à la Haute Autorité pour la transparence de la vie publique exercer des activités de lobbying pour un montant compris entre 100 000 et 200 000 euros. Aux États-Unis, pour 2019, selon le Center for Responsive Politics, les dépenses de lobbying d'Air liquide s'élèvent à 938 000 dollars."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Specialty Chemicals",
+  "siege": "Paris, France",
+  "effectif": 65000,
+  "site": "https://www.airliquide.com",
+  "dirigeant": "Mr. Francois  Jackow (CEO & Director)",
+  "resume_en": "L'Air Liquide S.A. provides gases, technologies, and services for the industrial and health sectors in Europe, the Americas, the Asia Pacific, the Middle East, and Africa. It operates in Gas & Services, and Engineering & Construction segments. The Gas & Services segment comprises large industries business, which offers gas and energy solutions including oxygen, nitrogen, argon, hydrogen, and carbon monoxide, as well as operates cogeneration plants to supply steam and electricity to metals, chemicals, refining, and energy industries; and industrial merchant business line provides industrial gases, equipment, hardgoods, and associated services to materials and energy, materials and chemicals, food and pharmaceuticals, technology and research, and fabrication and construction sectors. This segment also includes healthcare business, which provides medical gases, home healthcare services, medical equipment, and specialty ingredient; healthcare professionals, and hospitals; and electronic business supply carrier gases, electronic specialty and advanced materials, equipment and installation, service, and analysis to semiconductor, flat panel, and photovoltaic markets. The Engineering & Construction segment designs, develops, and builds industrial gas production plants to third parties; and designs and manufacture plants in the traditional, renewable, and alternative energy sectors.",
+  "capitalisation": 118702620672,
+  "chiffre_affaires": 27045900288,
+  "ebitda": 7624500224,
+  "resultat_net": 3539399936,
+  "marge_nette": 0.13087,
+  "marge_operationnelle": 0.19676,
+  "croissance_ca": 0.008,
+  "roe": 0.13967,
+  "dette_fp": 0.63307,
+  "per": 33.746834,
+  "per_prev": 26.02234,
+  "rendement_div": 0.017433666,
+  "beta": 0.591,
+  "devise_comptes": "EUR"
+ }
+}

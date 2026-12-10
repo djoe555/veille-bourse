@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "BMW",
+  "url": "https://fr.wikipedia.org/wiki/BMW",
+  "description_courte": "Marque automobile du groupe allemand BMW",
+  "resume": "BMW (ou Bayerische Motoren Werke en allemand, litt. « Manufacture bavaroise de moteurs ») est un constructeur allemand d'automobiles haut-de-gamme, sportives et luxueuses et de motos, après avoir été un grand constructeur de moteurs d'avions. L'entreprise a été fondée en 1916 par Gustav Otto et Karl Friedrich Rapp. La marque BMW fait partie du Groupe BMW avec Mini et Rolls-Royce. Le siège social et le musée de BMW sont situés à Munich en Allemagne. En 2018, BMW a vendu 2 125 026 véhicules automobiles et 123 495 deux-roues (BMW Motorrad).",
+  "activites": [
+   {
+    "titre": "Activité de lobbying",
+    "texte": "Le constructeur est cité en 2022 dans un article du journal Le Monde, au sein duquel Pascal Canfin, président de la commission environnement du Parlement européen, dénonce le groupe au regard de ses activités de lobbying : « BMW essaie de torpiller la règle de 100 % de voitures neuves zéro émission de CO2 en 2035 et veut instaurer un système d’achat de crédits carbone qui permettrait de continuer à mettre des véhicules thermiques sur le marché. Un véritable « permis de polluer », alors que nous avons d’ores et déjà une technologie zéro émission de CO2 pour les batteries. ». Selon le Center for Responsive Politics (CRP), les dépenses de lobbying de BMW aux États-Unis s'élevaient à 590 000 dollars en 2015 et 410 000 dollars en 2016."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Auto Manufacturers",
+  "siege": "Munich, Germany",
+  "effectif": 154540,
+  "site": "https://bmwgroup.com",
+  "dirigeant": "Dr. Milan  Nedeljkovic (CEO & Chairman of the Management Board)",
+  "resume_en": "Bayerische Motoren Werke Aktiengesellschaft develops, manufactures, and sells automobiles and motorcycles, spare parts, and accessories worldwide. It operates through Automotive, Motorcycles, and Financial Services segments. The company offers automobiles under the BMW, MINI, and Rolls-Royce brands. It also develops, manufactures, and sells scooters, and motorcycles for private use and special-purpose vehicles for operational use under the BMW Motorrad brand. In addition, the company provides car rentals; credit financing; leasing that include insurance and service products; financing for dealership and customer deposits; vehicle fleet financing services for corporate car fleets under the Alphabet brand; and financial services for the automotive sector. It sells its products through retail outlet, agent, and independent dealerships. Bayerische Motoren Werke Aktiengesellschaft was founded in 1916 and is headquartered in Munich, Germany.",
+  "capitalisation": 32997083136,
+  "chiffre_affaires": 126171996160,
+  "ebitda": 13326999552,
+  "resultat_net": 6089999872,
+  "marge_nette": 0.048270002,
+  "marge_operationnelle": 0.05653,
+  "croissance_ca": -0.058,
+  "roe": 0.06252,
+  "dette_fp": 1.20725,
+  "per": 5.5931864,
+  "per_prev": 7.276965,
+  "rendement_div": 0.07730148,
+  "beta": 0.793,
+  "devise_comptes": "EUR"
+ }
+}

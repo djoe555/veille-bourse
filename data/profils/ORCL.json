@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Oracle (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Oracle_(entreprise)",
+  "description_courte": "entreprise américaine",
+  "resume": "Oracle (Oracle Corporation) est une entreprise américaine créée en 1977 par Larry Ellison. Ses produits phares sont le système de gestion de base de données Oracle Database, le serveur d'applications Oracle Weblogic Server, le progiciel de gestion intégré Oracle E-Business Suite et l'offre de cloud computing Oracle Cloud Infrastructure (OCI). En 2019, Oracle était la deuxième plus grande entreprise de logiciels en matière de chiffre d'affaires et de capitalisation boursière.",
+  "activites": [
+   {
+    "titre": "Produits",
+    "texte": "Software as a Services (SaaS - Cloud) Oracle NetSuite ERP (Enterprise Resources Planning) HCM (Human Capital Management) CRM OHC (Oracle Hospitality Connect) Oracle Cloud Infrastructure (OCI) Logiciels de bases de données MySQL Server MySQL Workbench Oracle Database Oracle SQL Developer Oracle TimesTen In-Memory Database et Oracle In-Memory Database Cache Logiciels de messagerie électronique Oracle Communications Unified Communications Suite Logiciels de virtualisation Oracle VM Oracle VM VirtualBox Solutions Java Plateformes Java Java EE Java ME Java SE JavaFX Environnements de développement JDeveloper NetBeans Oracle Application Express Serveurs d'applications Oracle GlassFish Server Oracle iPlanet Web Server Oracle WebLogic Server Centre d'assistance Siebel Systems"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Infrastructure",
+  "siege": "Austin, United States",
+  "effectif": 141000,
+  "site": "https://www.oracle.com",
+  "dirigeant": "Mr. Lawrence J. Ellison (Co-Founder, Executive Chairman & CTO)",
+  "resume_en": "Oracle Corporation offers products and services that build, run and support enterprise information technology frameworks worldwide. Its Oracle cloud software as a service offering includes various cloud software applications, including Oracle Fusion cloud enterprise resource planning ERP, Oracle Fusion cloud enterprise performance management EPM, Oracle Fusion cloud supply chain and manufacturing management SCM, Oracle Fusion cloud human capital management HCM, and NetSuite applications suite, Oracle Health applications, as well as Oracle Fusion Sales, Service, and Marketing. The company also offers cloud-based industry solutions for various industries; Oracle cloud license and on-premise license; and Oracle license support services. In addition, it provides cloud and license business' infrastructure technologies, such as the Oracle Database and MySQL Database; Java, a software development language; and middleware, including development tools and others. The company's cloud and license business' infrastructure technologies also comprise cloud-based compute, storage, and networking capabilities; and Oracle autonomous database, as well as AI, Internet-of-Things, machine learning, digital assistant, and blockchain.",
+  "capitalisation": 305597743104,
+  "chiffre_affaires": 71776002048,
+  "ebitda": 34432999424,
+  "resultat_net": 18736001024,
+  "marge_nette": 0.2636,
+  "marge_operationnelle": 0.34272,
+  "croissance_ca": 0.296,
+  "roe": 0.41192,
+  "dette_fp": 2.51716,
+  "per": 15.033742,
+  "per_prev": 8.878695,
+  "rendement_div": 0.02013085,
+  "beta": 1.813,
+  "devise_comptes": "USD"
+ }
+}

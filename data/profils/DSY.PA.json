@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Dassault Systèmes",
+  "url": "https://fr.wikipedia.org/wiki/Dassault_Syst%C3%A8mes",
+  "description_courte": "éditeur de logiciels spécialisé dans la conception 3D, le maquettisme numérique 3D et les solutions pour la gestion du cycle de vie d’un produit",
+  "resume": "Dassault Systèmes est un éditeur de logiciel spécialisé dans la conception 3D, le maquettisme numérique 3D et les solutions pour la gestion du cycle de vie d’un produit (PLM). Créé en 1981 pour informatiser la conception d'avions, Dassault Systèmes, s'appuyant sur l'idée de « virtualisation du monde », a étendu son activité dans le développement et la commercialisation de logiciels professionnels pour tous les domaines, aussi bien industriels (aéronautique et défense, ingénierie et construction, énergie, biens de consommation, etc.) que concernant, entre autres, l'architecture ou les sciences de la vie. En 2015, Dassault Systèmes est le premier éditeur de logiciel français quant au chiffre d'affaires et le deuxième européen après l'allemand SAP. L'entreprise a son siège social à Vélizy-Villacoublay, dans la partie nord du pôle technologique Paris-Saclay.",
+  "activites": [
+   {
+    "titre": "Marques et produits",
+    "texte": "Dassault Systèmes articule son offre logicielle autour de marques spécifiques à chaque grand domaine applicatif de son marché. Cette stratégie est à l'origine structurée autour des deux produits initiaux de l'éditeur : CATIA pour la conception et fabrication assistées par ordinateur et ENOVIA pour les systèmes de gestion de projets (VPM). Elle a par la suite été renforcée au cours des différentes acquisitions du groupe. CATIA, numéro 1 mondial sur son marché, est le principal outil de CAO de l'éditeur, et son application historique. C'est sa solution PLM pour la création collaborative 3D. CATIA prend en charge le processus de développement de produit, depuis sa conception initiale jusqu'à sa mise en service. Les produits SolidWorks couvrent les logiciels de conception mécanique 3D, de simulation, gestion des données produit et de collaboration."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Application",
+  "siege": "Vélizy-Villacoublay, France",
+  "effectif": 26999,
+  "site": "https://www.3ds.com",
+  "dirigeant": "Mr. Pascal  Daloz (Chairman & CEO)",
+  "resume_en": "Dassault Systèmes SE provides software solutions and services worldwide. The company offers 3D modeling applications, such as SOLIDWORKS, CATIA, GEOVIA, and BIOVIA; social and collaborative applications, including 3DEXCITE, CENTRIC PLM, and ENOVIA; and simulation applications comprising SIMULIA, DELMIA, 3DVIA. It also provides information intelligence applications consisting of NETVIBES and MEDIDATA; and OUTSCALE, an infrastructure for business experiences, as well as 3DEXPERIENCE platform, a business and innovation platform that provides organizations with a holistic and real-time vision of their business activity and ecosystem. The company distributes its products through direct and indirect sales channels, as well as commercial partners. It primarily serves companies in the aerospace and defense; architecture, engineering and construction; business services; cities and public services; consumer packaged goods  retail; high-tech; home and lifestyle; industrial equipment; infrastructure, energy, and materials; life sciences and healthcare; marine and offshore; and transportation & mobility industries. The company was incorporated in 1981 and is headquartered in Vélizy-Villacoublay, France.",
+  "capitalisation": 29938556928,
+  "chiffre_affaires": 6298100224,
+  "ebitda": 1843699968,
+  "resultat_net": 1339600000,
+  "marge_nette": 0.21270001,
+  "marge_operationnelle": 0.25524,
+  "croissance_ca": 0.063,
+  "roe": 0.14895001,
+  "dette_fp": 0.28579,
+  "per": 23.010101,
+  "per_prev": 15.698003,
+  "rendement_div": 0.0,
+  "beta": 0.594,
+  "devise_comptes": "EUR"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Capgemini",
+  "url": "https://fr.wikipedia.org/wiki/Capgemini",
+  "description_courte": "entreprise de services du numérique française",
+  "resume": "Capgemini est une entreprise de services du numérique française (ESN) créée par Serge Kampf en 1967 à Grenoble (Isère), sous le nom de Sogeti. Basée à Paris, la société fait partie du CAC 40 à la Bourse de Paris.",
+  "activites": [
+   {
+    "titre": "Métiers et activités",
+    "texte": "Le groupe définit ses métiers en 4 grandes catégories : le conseil en stratégie et transformation à travers Capgemini Invent : 6 % du CA, 12 680 salariés les services applicatifs : 64 % du CA, 122 555 salariés les services de technologie et d'ingénierie : 15 % du CA, 27 470 salariés les autres services d'infogérance : 15 % du CA, 46 490 salariés Les effectifs offshore du groupe représentent près de 122 000 salariés et 58 % de l’effectif total. (2018)"
+   },
+   {
+    "titre": "Secteurs d'activités",
+    "texte": "En 2023, les principaux secteurs de Capgemini sont : Industrie, automobile et sciences de la vie : 27 % du CA Services financiers : 22 % du CA Secteur public : 14 % du CA Biens de consommation, commerce, distribution et transport : 13 % du CA Énergie, utilities et chimie : 8 % du CA Autres : 5 % du CA"
+   },
+   {
+    "titre": "Relations entre Capgemini et le secteur public",
+    "texte": "En février 2022, à la suite de l'affaire McKinsey, la sénatrice Éliane Assassi analyse les activités de chaque cabinet sur des missions précises. Étienne Grass, ancien camarade à l’ENA de Emmanuel Macron et response de la market unit secteur public chez Capgemini, accompagné de son collègue Mathieu Dougados, PDG de Capgemini Invent, ont défendu le rôle de Capgemini. Cependant, leurs réponses vagues et leur incapacité à révéler les détails financiers du contrat ont nourri les soupçons. Elle cite notamment le cas d’un ancien salarié du groupe Capgemini, Cédric Bonamigo, nommé à la tête du service de la correspondance de l’Élysée, service qui a fait appel au même cabinet pour réorganiser ses outils numériques. Il s’agissait de mettre sur pied un système d’automatisation de la lecture du courrier pour en produire des rapports."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Information Technology Services",
+  "siege": "Paris, France",
+  "effectif": 417610,
+  "site": "https://www.capgemini.com",
+  "dirigeant": "Mr. Aiman  Ezzat (CEO, Member of Group Executive Board & Director)",
+  "resume_en": "Capgemini SE, together with its subsidiaries, provides consulting, digital transformation, technology, and engineering services primarily in North America, France, the United Kingdom, Ireland, the rest of Europe, the Asia-Pacific, and Latin America. It offers strategy and transformation services in strategy, technology, engineering, data science, and creative design fields to support companies and organizations in creating new models and new products within the digital economy. The company provides applications and technology services to help clients to develop, modernize, extend, and secure IT and digital environment, as well as designs and develops technological solutions in data strategy and architecture, data engineering, information governance, data science and analytics, artificial intelligence, and data-driven innovation fields. In addition, it offers cloud infrastructure services for its clients to build an optimal, agile, and secure foundation for business transformations; and business process outsourcing and transactional services, as well as installation and maintenance services for its clients' IT infrastructures in data centers or in the cloud. The company serves various industries, including aerospace and defense, automotive, banking and capital markets, consumer products, energy and utilities, healthcare, high-tech, hospitality and travel, insurance, life sciences, manufacturing, media and entertainment, public sector, retail, and telecoms.",
+  "capitalisation": 20510756864,
+  "chiffre_affaires": 23439998976,
+  "ebitda": 3083000064,
+  "resultat_net": 1375000064,
+  "marge_nette": 0.05866,
+  "marge_operationnelle": 0.11203,
+  "croissance_ca": 0.088,
+  "roe": 0.12202,
+  "dette_fp": 0.87509,
+  "per": 15.959339,
+  "per_prev": 8.930603,
+  "rendement_div": 0.026133742,
+  "beta": 0.651,
+  "devise_comptes": "EUR"
+ }
+}

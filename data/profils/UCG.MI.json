@@ -1,0 +1,36 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "UniCredit",
+  "url": "https://fr.wikipedia.org/wiki/UniCredit",
+  "description_courte": "banque italienne",
+  "resume": "UniCredit (FWB : CRI, Borsa Italiana : UCG; anciennement UniCredito Italiano) est un groupe bancaire italien fondé en 1998, dont le siège social et le siège de la direction générale sont à Milan. Le Groupe est également connu sous le nom d'UniCredito. Unicredit est en 2022 le deuxième groupe bancaire italien, et l’une des trois premières capitalisations boursières de la zone euro du secteur depuis le rachat de HypoVereinsbank en 2005. Il possède 8 954 agences et emploie 148 000 personnes. UniCredit est cotée aux bourses de Milan et de Francfort et fait partie de l'indice Euro Stoxx 50 des principales actions UniCredit est classée comme banque systémique par le Conseil de stabilité financière. Elle est donc soumise à une surveillance particulière et à des exigences plus strictes en matière de dotation en fonds propres.",
+  "activites": [
+   {
+    "titre": "Filiales",
+    "texte": "UniCredit S.p.A., Italie UniCredit Bank AG, Allemagne UniCredit Bank Austria AG, Autriche"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "Milan, Italy",
+  "effectif": 65954,
+  "site": "https://www.unicreditgroup.eu",
+  "dirigeant": "Mr. Andrea  Orcel (Group CEO, Head of Italy Region & Director)",
+  "resume_en": "UniCredit S.p.A. provides commercial banking services in Italy, Germany, Central Europe, and Eastern Europe. The company offers retail, private, and wealth management solutions; and institutional investor solutions. It also provides corporate finance advisory, rating advisory, financial sponsor, patient capital, capital structure advisory, and sustainable finance solutions, as well as securities services. In addition, the company offers transactional and risk management, structured finance, debt funding, equity funding, project finance, commodity trade finance, and trade and export finance services; group trade and correspondent banking services; and payments solutions. It also owns and operates a digital platform that provides a one-stop-shop solution for the lending markets, offering a wide range of private debt transactions on both primary and secondary markets. The company serves SME, corporate, multinational corporate, financial institution, and public sector clients, as well as retail, private banking, wealth management, and family office clients. It has a strategic collaboration with Accenture plc and International Business Machines to establish a new technology operating model combining the resilience of mission-critical systems with the flexibility of cloud, data, and artificial intelligence. UniCredit S.p.A. was founded in 1870 and is headquartered in Milan, Italy.",
+  "capitalisation": 118678552576,
+  "chiffre_affaires": 25629999104,
+  "resultat_net": 11345000448,
+  "marge_nette": 0.45068002,
+  "marge_operationnelle": 0.63804,
+  "croissance_ca": 0.116,
+  "roe": 0.16136,
+  "per": 10.30039,
+  "per_prev": 8.956851,
+  "rendement_div": 0.058465343,
+  "beta": 1.08,
+  "devise_comptes": "EUR"
+ }
+}

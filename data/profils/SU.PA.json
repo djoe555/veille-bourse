@@ -1,0 +1,33 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Schneider Electric",
+  "url": "https://fr.wikipedia.org/wiki/Schneider_Electric",
+  "description_courte": "entreprise multinationale française",
+  "resume": "Schneider Electric SE (Societas Europaea) est une société multinationale française créée en décembre 1836 sous le nom de Schneider et Cie avant d'être rebaptisée Schneider Electric en mai 1999. Elle est spécialiste et leader mondial des solutions numériques d'énergie et des automatisations pour l'efficacité énergétique et la durabilité. Ses solutions et ses produits sont destinés aux maisons, aux bâtiments, aux centres de données, aux infrastructures et aux industries, en combinant les technologies énergétiques, l’automatique temps réel, des logiciels et services. L'entreprise est présente dans plus de 100 pays et emploie plus de 135 000 personnes. Son siège social se situe à Rueil-Malmaison dans les Hauts-de-Seine et la direction est répartie en trois pôles : Rueil-Malmaison à Paris en France, à Boston aux États-Unis, et à Hong Kong. Schneider Electric SE est une entreprise présente dans le classement Fortune Global 500, incluse dans l'indice boursier du CAC 40 et dans l'Intercontinental Exchange (anciennement NYSE Euronext). Au cours de l'exercice 2024, la société a réalisé un chiffre d'affaires de 38,1 milliards d'euros. Schneider Electric absorbe Télémécanique, Square D et APC, parmi d'autres. La société détient 20 000 brevets actifs ou en application dans le monde et investit environ 5 % de son chiffre d'affaires annuel dans la recherche et le développement.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Industrial Machinery",
+  "siege": "Rueil-Malmaison, France",
+  "effectif": 156399,
+  "site": "https://www.se.com",
+  "dirigeant": "Mr. Caspar  Herzberg (Executive VP of Schneider Electric Software & CEO of AVEVA)",
+  "resume_en": "Schneider Electric S.E. engages in the energy management and industrial automation businesses worldwide. The company offers inverters, mounting frames, solar panels, other solar equipment, wind farm microgrid, and others; building management systems; power metering systems for buildings; smart monitoring and regulation of electricity or heat in buildings, such as thermostats and controls for lighting systems; cooling systems; insulating products; UPS; transmission and distribution wiring devices for wiring electrical circuits; low voltage electrical products, equipment, and systems; medium voltage switchgears and control gears; demand response and load shifting equipment, systems, and services; communication, software and control equipment, products, systems, and services for energy; and variable speed drives.",
+  "capitalisation": 134303555584,
+  "chiffre_affaires": 42041999360,
+  "ebitda": 8520999936,
+  "resultat_net": 4737999872,
+  "marge_nette": 0.11270001,
+  "marge_operationnelle": 0.17915002,
+  "croissance_ca": 0.098,
+  "roe": 0.18620001,
+  "dette_fp": 0.84124,
+  "per": 27.111506,
+  "per_prev": 18.195251,
+  "rendement_div": 0.018268812,
+  "beta": 1.207,
+  "devise_comptes": "EUR"
+ }
+}

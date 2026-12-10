@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Siemens Energy",
+  "url": "https://fr.wikipedia.org/wiki/Siemens_Energy",
+  "description_courte": "entreprise allemande de génie électrique et de technologie énergétique",
+  "resume": "Siemens Energy (prononcé : /ˈziːmɛns ˈenədʒi/) est une multinationale allemande spécialisée dans la fabrication de centrales électriques notamment thermiques mais également renouvelables via sa participation dans Siemens Gamesa. Elle est indépendante de son ancienne société mère Siemens AG (qui en détient 17,11 %), depuis une scission progressive depuis 2020. Elle est également présente dans la fabrication d'éléments présents pour le transport d’énergie ou encore pour l'exploitation, la transformation et le transport du pétrole et du gaz.",
+  "activites": [
+   {
+    "titre": "Produits",
+    "texte": "Production d’électricité à partir d’énergies fossiles : centrales au gaz, centrales à cycle combiné et centrales à vapeur. Composants tels que turbines à gaz, turbines à vapeur, alternateurs et compresseurs. Production d’électricité à partir de sources d’énergie renouvelables : énergie éolienne et énergie hydroélectrique. Contrôle-commande, électrotechnique et TI pour centrales électriques. Solutions de service pour centrales électriques et leurs systèmes de contrôle-commande, y compris activités de formation et de conseil. Maintenance des composants : turbines à gaz, turbines à vapeur et compresseurs d’application industrielle."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Industrial Machinery",
+  "siege": "Munich, Germany",
+  "effectif": 108000,
+  "site": "https://www.omterra.com",
+  "dirigeant": "Dr. Christian  Bruch (CEO, President, Chief Sustainability Officer & Chairman of Executive Board)",
+  "resume_en": "Siemens Energy AG operates as an energy technology company worldwide. It operates through Gas Services, Grid Technologies, Transformation of Industry, and Siemens Gamesa segments. The company provides gas and steam turbines, generators, and heat pumps, as well as performance enhancement, maintenance, digitalization, and consulting services for central and distributed power generation; and high voltage direct current transmission systems, offshore wind farm grid connections, transformers, flexible alternating current transmission systems, high voltage substations, air and gas-insulated switchgears, circuit breakers, capacitor, digital grid solutions and components, components and cyber security, and transformers and storage solutions. It also offers electrolyzers, industrial steam turbines, industrial generators, turbo and reciprocating compressors, drive systems and solutions, batteries and fuel cells, and other systems and solutions, as well as service and digital offerings; onshore and onshore wind turbines; design, engineering, manufacturing, and installation solutions for onshore markets; offshore wind turbine equipment design, manufacturing, and installation solutions; and management, operation and maintenance services for wind farms.",
+  "capitalisation": 106645356544,
+  "chiffre_affaires": 44243001344,
+  "ebitda": 6482999808,
+  "resultat_net": 3783000064,
+  "marge_nette": 0.08550999,
+  "marge_operationnelle": 0.11541,
+  "croissance_ca": 0.23,
+  "roe": 0.36879003,
+  "dette_fp": 0.25393,
+  "per": 27.668873,
+  "per_prev": 14.137998,
+  "rendement_div": 0.017871018,
+  "beta": 1.868,
+  "devise_comptes": "EUR"
+ }
+}

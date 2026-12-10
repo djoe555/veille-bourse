@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Deutsche Telekom",
+  "url": "https://fr.wikipedia.org/wiki/Deutsche_Telekom",
+  "description_courte": "entreprise allemande de télécommunications partiellement privatisée",
+  "resume": "La Deutsche Telekom AG (DT) est la plus grande société allemande et européenne de télécommunications. Elle était précédemment une filiale du monopole d'État Deutsche Bundespost, qui fut divisé en trois parties et privatisé en 1995.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Télécommunication, téléphonie mobile (178,4 millions d'abonnés à fin 2018), téléphonie fixe (27,9 millions d'abonnés), transmission de données, accès à Internet, hébergement de sites Web, messagerie. Vente de combinés mobiles, d'accessoires, et de matériels de télécommunication. Systèmes d'information et de communication."
+   },
+   {
+    "titre": "Organisation",
+    "texte": "Toutes les branches ont un nom commençant par « T- ». T-Com, couvrant le réseau de téléphonie traditionnelle T-Mobile, pour le téléphone mobile T-Online, pour l'internet dont fait partie AutoScout24 et l'ensemble des sites du groupe Scout24. T-Systems, pour les grands clients d'affaire, comprenant aussi le département de recherche et développement (Deutsche Telekom Laboratories). Deutsche Telekom détient aussi des intérêts substantiels dans d'autres sociétés de téléphone, notamment dans les pays d'Europe de l'Est comme en Slovaquie (Slovak Telekom), en Hongrie (Magyar Telekom) et en Croatie (T-Hrvatski Telekom), qui sont désormais complètement consolidées dans T-Com. Magyar Telekom détient la majorité des parts dans Cosmote (Roumanie), Makedonski Telekom (Macédoine du Nord) ainsi que Crnogorski Telekom (Monténégro)."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Communication Services",
+  "industrie": "Telecom Services",
+  "siege": "Bonn, Germany",
+  "effectif": 189348,
+  "site": "https://www.telekom.com",
+  "dirigeant": "Mr. Timotheus  Hottges (Chairman of Management Board & CEO)",
+  "resume_en": "Deutsche Telekom AG, together with its subsidiaries, provides integrated telecommunication services worldwide. It operates through Germany, United States, Europe, Systems Solutions, and Group Development segments. The company offers fixed-network services, including voice and data communication services based on fixed-network and broadband technology; and sells terminal equipment and other hardware products, as well as services to resellers. It also provides mobile voice and data services to consumers and business customers; sells mobile devices and other hardware products; and sells mobile services to resellers and to companies that buys and markets network services to third parties, such as mobile virtual network operators. In addition, the company offers internet services; internet-based TV products and services; and information and communication technology systems for multinational corporations and public sector institutions with an infrastructure of data centers and network services. Further, it provides wireless communications services; and cloud services, digital solutions, and security and advisory solutions. The company has mobile and broadband customers, as well as fixed-network lines. Deutsche Telekom AG was founded in 1995 and is headquartered in Bonn, Germany.",
+  "capitalisation": 128317440000,
+  "chiffre_affaires": 122662002688,
+  "ebitda": 43863998464,
+  "resultat_net": 8977999872,
+  "marge_nette": 0.073189996,
+  "marge_operationnelle": 0.2215,
+  "croissance_ca": 0.075,
+  "roe": 0.15404001,
+  "dette_fp": 1.60346,
+  "per": 14.6612015,
+  "per_prev": 10.515013,
+  "rendement_div": 0.03709199,
+  "beta": 0.33,
+  "devise_comptes": "EUR"
+ }
+}

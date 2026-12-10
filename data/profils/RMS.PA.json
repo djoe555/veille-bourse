@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Hermès International",
+  "url": "https://fr.wikipedia.org/wiki/Herm%C3%A8s_International",
+  "description_courte": "groupe de luxe français",
+  "resume": "Hermès International, utilisant comme appellation commerciale Hermès Paris ou simplement Hermès, est une entreprise française du secteur du luxe fondée à Paris en 1837, par Thierry Hermès. Elle est alors spécialisée dans le métier de sellier harnacheur, qui confectionne des équipements pour le cavalier et son cheval. L'entreprise s'ouvre par la suite à de nombreux autres métiers, dont la maroquinerie, qui est aujourd'hui son activité principale, puis à la soie, le prêt-à-porter, l'horlogerie, la bijouterie, les accessoires de mode et la parfumerie. Elle a investi un seizième métier, la beauté, en 2020. Sa volonté de favoriser le savoir-faire artisanal et la qualité de ses produits en a fait l'une des maisons de luxe les plus célèbres du monde. La maison Hermès est toujours contrôlée par la famille Hermès, descendante du fondateur. Elle se divise en trois branches, les cousins Dumas, Guerrand et Puech, réunis au sein de la holding H51. À l'exception de la période 2003-2013, durant laquelle Patrick Thomas en a été le PDG, l'entreprise a toujours été dirigée par un descendant du fondateur Thierry Hermès. Elle emploie aujourd'hui environ 26 500 personnes, dont 16 349 employés en France, où elle compte 63 manufactures et sites de production. En 2025, Hermès a réalisé un chiffre d'affaires de 16 milliards d'euros, pour un résultat net de 4,5 milliards d'euros.",
+  "activites": [
+   {
+    "titre": "Métiers",
+    "texte": "À la fin 2025, les activités d'Hermès International, classées en proportion de leur contribution au chiffre d'affaires, se répartissent comme suit : Maroquinerie et sellerie : 44,2 % Vêtements, chaussures et accessoires : 28,3 % Soie et produits textiles : 6 % Horlogerie : 3,4 % Parfums : 3,1 % Autres (bijoux, art de la table, etc.) : 15 %"
+   },
+   {
+    "titre": "Autres métiers d'Hermès",
+    "texte": "Parmi les autres métiers du groupe, on trouve la Maison d’Hermès, qui se compose des lignes de services de table, du linge de maison, des textiles de plein air, des objets de décoration, du mobilier et des tapis. En 1938, le bracelet Chaîne d’ancre, emblématique de la maison, est créé par Robert Dumas. Les bijoux Hermès sont pensés autour des thèmes du monde équestre ou de l’univers nautique."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Luxury Goods",
+  "siege": "Paris, France",
+  "effectif": 27107,
+  "site": "https://finance.hermes.com",
+  "dirigeant": "Mr. Axel Olivier Dumas (Executive Chairman & CEO)",
+  "resume_en": "Hermès International Société en commandite par actions engages in the production, wholesale, and retail of various goods. The company offers leather goods and saddlery, such as bags for men and women, travel articles, small leather goods and accessories, saddles, bridles, and various equestrian products and clothing; ready-to-wear garments for men and women; and accessories, including jewelry, belts, hats, gloves, internet of things products, and shoes. It also provides silk and textiles for men and women; art of living and tableware products; beauty and perfume products; and watches. In addition, the company is involved in weaving, engraving, printing, dyeing, finishing, and producing textiles; purchasing, tanning, dyeing, finishing, and selling tanneries and precious leathers; and creating and producing of metal parts. It sells its products through a network of stores in France, rest of Europe, Japan, the Asia Pacific, the Americas, and the Middle East, as well as sells watches, perfumes, and tableware through a network of specialized stores. The company was founded in 1837 and is headquartered in Paris, France. Hermès International Société en commandite par actions is a subsidiary of H51 SAS.",
+  "capitalisation": 129132380160,
+  "chiffre_affaires": 16131000320,
+  "ebitda": 7056000000,
+  "resultat_net": 4515999744,
+  "marge_nette": 0.27996,
+  "marge_operationnelle": 0.41826,
+  "croissance_ca": 0.016,
+  "roe": 0.25452,
+  "dette_fp": 0.11984,
+  "per": 28.972073,
+  "per_prev": 26.047132,
+  "rendement_div": 0.01042502,
+  "beta": 1.134,
+  "devise_comptes": "EUR"
+ }
+}

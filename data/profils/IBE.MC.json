@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Iberdrola",
+  "url": "https://fr.wikipedia.org/wiki/Iberdrola",
+  "description_courte": "entreprise espagnole de production et distribution d'énergie",
+  "resume": "Iberdrola S.A. est une entreprise espagnole spécialisée dans la production, la distribution et la commercialisation d'électricité et de gaz. Son siège social est situé à Bilbao, au Pays basque, en Espagne. L’entreprise fut fondée le 1er novembre 1992 par fusion entre Hidroeléctrica Española et Iberduero. Iberdrola figurait en 2010 parmi les 10 plus grands producteurs mondiaux d'électricité et était en 2011 le leader mondial dans le domaine de la production éolienne. Iberdrola est aussi le plus gros producteur d'énergie nucléaire d'Espagne. L'entreprise est active dans des dizaines de pays sur quatre continents et compte environ 34,3 millions de clients. Elle emploie près de 40 000 personnes à travers le monde. Iberdrola est cotée aux bourses de Bilbao et de Madrid et compte parmi les plus grandes entreprises en Espagne par sa capitalisation boursière. Son action figure à l'indice Ibex 35. En 2015, l’entreprise s’engage à réduire ses émissions de CO2 de 50% d’ici à 2030. Iberdrola annonce en 2023 un investissement total de 47 milliards €, dont 17 milliards € dans les énergies renouvelables, afin de porter la capacité renouvelable à 52 000 MW en 2025. L'entreprise est présente en France depuis 2001 et a établi son siège à Paris. Elle comptait environ 500 000 clients en France avant la crise de 2022.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "L'entreprise est active dans des dizaines de pays sur quatre continents et compte environ 34,3 millions de clients. Elle emploie près de 40 000 personnes à travers le monde."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Diversified",
+  "siege": "Bilbao, Spain",
+  "effectif": 45363,
+  "site": "https://www.iberdrola.com",
+  "dirigeant": "Mr. Pedro Azagra  Blazquez (Group CEO & Director)",
+  "resume_en": "Iberdrola, S.A. engages in the generation, production, transmission, distribution, and supply of electricity in Spain, the United Kingdom, the United States, Mexico, Brazil, Germany, France, and Australia. It generates electricity from renewable sources, such as onshore and offshore wind, photovoltaic, hydro, other energy sources, conventional nuclear, and combined cycle plants, as well as through batteries. The company is involved in the purchase and sale of electricity and gas on wholesale markets; energy retail supply activities, such as gas and electricity, and other products and services, including hydrogen, as well as non-renewable generation; and production of green hydrogen. It has a total installed capacity of 46,177 MW. In addition, the company offers heat pumps, self-consumption, solar, electric mobility, solar, etc. services to residential customers; and management of energy facilities, as well as supplies green H2, industrial heat, etc. to industrial customers. Iberdrola, S.A. was founded in 1840 and is headquartered in Bilbao, Spain.",
+  "capitalisation": 153473892352,
+  "chiffre_affaires": 46080499712,
+  "ebitda": 14493949952,
+  "resultat_net": 5438099968,
+  "marge_nette": 0.14744,
+  "marge_operationnelle": 0.21357,
+  "croissance_ca": 0.159,
+  "roe": 0.09493,
+  "dette_fp": 1.0184600000000001,
+  "per": 31.243244,
+  "per_prev": 20.760004,
+  "rendement_div": 0.03033708,
+  "beta": 0.429,
+  "devise_comptes": "EUR"
+ }
+}

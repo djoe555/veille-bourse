@@ -1,0 +1,33 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Equinor",
+  "url": "https://fr.wikipedia.org/wiki/Equinor",
+  "description_courte": "compagnie pétrolière norvégienne",
+  "resume": "Equinor Asa (auparavant Statoil et StatoilHydro) est une compagnie d'énergie pétrolière et éolienne norvégienne fondée en 1972. C'est la plus grande entreprise de Norvège avec environ 29 000 employés. Equinor est coté à la bourse d'Oslo et au NYSE, néanmoins l'État norvégien détient toujours la majorité de la société, avec 70,26 % des actions, dont 3,26 % par Folketrygdfondet, le fonds national d'assurances. Le siège d'Equinor est situé dans la capitale norvégienne du pétrole, Stavanger. Le nom Equinor vient de la volonté de la compagnie de promouvoir l'équité (Equi) et ses origines scandinaves et nordiques (Nor). L'ancien nom, Statoil, venait d'une contraction de « State oil », ou Pétrole d'État, ce qui renvoyait l’image d’une société tournée exclusivement vers les énergies fossiles.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas Integrated",
+  "siege": "Stavanger, Norway",
+  "effectif": 23545,
+  "site": "https://www.equinor.com",
+  "dirigeant": "Mr. Anders  Opedal (President & CEO)",
+  "resume_en": "Equinor ASA operates as an energy company in Norway and internationally. It operates through Exploration & Production Norway; Exploration & Production International; Exploration & Production USA; Marketing, Midstream & Processing; and Renewables segments. The company engages in the discovery and appraisal of new resources, as well as commercial development and operation of the oil and gas portfolios; oil and gas field development, well deliveries, and sourcing; research, technology development, specialist advisory services, digitalization, IT, improvement, innovation, and ventures and future business; and developing, exploring, investing in, and operating areas within renewable energy, such as offshore wind, green hydrogen, storage solutions, and solar power. It is also involved in the marketing, trading, processing, and transportation of crude oil and condensate, natural gas, NGL and refined products, including refineries, terminals, and processing plant operation; power and emissions trading; development of transportation solutions for natural gas, liquids, and crude oil, including pipelines, shipping, trucking, and rail; and provision of low carbon solutions. The company was formerly known as Statoil ASA and changed its name to Equinor ASA in May 2018. Equinor ASA was incorporated in 1972 and is headquartered in Stavanger, Norway.",
+  "capitalisation": 918740074496,
+  "chiffre_affaires": 120572002304,
+  "ebitda": 48076001280,
+  "resultat_net": 11802999808,
+  "marge_nette": 0.09789,
+  "marge_operationnelle": 0.32107,
+  "croissance_ca": 0.266,
+  "roe": 0.27569,
+  "dette_fp": 0.65923,
+  "per": 8.316577,
+  "per_prev": 8.184815,
+  "rendement_div": 0.0039887493,
+  "beta": -0.597,
+  "devise_comptes": "USD"
+ }
+}

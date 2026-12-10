@@ -1,0 +1,33 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Adyen",
+  "url": "https://fr.wikipedia.org/wiki/Adyen",
+  "description_courte": null,
+  "resume": "Adyen est une entreprise néerlandaise, fondée en 2006 par Pieter van der Does et Arnout Schuijff, de service financier spécialisée dans le paiement électronique. L'entreprise fournit une plateforme numérique et physique aux commerçants qui permet d'accepter les paiements électroniques de leurs clients. Elle gère plus de 250 moyens de paiement et plus de 180 devises différentes dans le monde. L'entreprise opère dans plus de 200 pays et comptait 4 300 salariés en 2025.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Infrastructure",
+  "siege": "Amsterdam, Netherlands",
+  "effectif": 5020,
+  "site": "https://www.adyen.com",
+  "dirigeant": "Mr. Pieter Willem van der Does (Co-Founder, Co- CEO & Member of Management Board)",
+  "resume_en": "Adyen N.V. operates a payments platform in Europe, the Middle East, Africa, North America, the Asia Pacific, and Latin America. Its platform integrates payments stack, including gateway, risk management, processing, acquiring, and settlement services. The company offers a back-end infrastructure for authorizing. It accepts payment through online, in-person payments, cross channel, and Adyen for Platforms. The company also provides optimization services, including Adyen Uplift, protect, authenticate and tokenize. In addition, it offers financial products, such as accounts, capital, issuing, and payouts. It serves digital, mobility, SaaS platforms, retail, food and beverages, subscription, and travel and hospitality businesses. The company was incorporated in 2006 and is based in Amsterdam, the Netherlands.",
+  "capitalisation": 25808914432,
+  "chiffre_affaires": 2584399872,
+  "ebitda": 1290572032,
+  "resultat_net": 1125625984,
+  "marge_nette": 0.43555,
+  "marge_operationnelle": 0.4654,
+  "croissance_ca": 0.189,
+  "roe": 0.21271,
+  "dette_fp": 0.06928,
+  "per": 22.9792,
+  "per_prev": 18.237213,
+  "rendement_div": 0.0,
+  "beta": 1.866,
+  "devise_comptes": "EUR"
+ }
+}

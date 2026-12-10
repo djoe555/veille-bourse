@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Assystem",
+  "url": "https://fr.wikipedia.org/wiki/Assystem",
+  "description_courte": "groupe spécialisé en ingénierie et gestion de projets d’infrastructures critiques et complexes",
+  "resume": "Assystem est un groupe spécialisé en ingénierie et gestion de projets d’infrastructures critiques et complexes, pour de grands groupes industriels mondiaux, principalement dans le domaine du nucléaire. La société est cotée à la Bourse de Paris au sein de l'indice CAC Mid & Small.",
+  "activites": [
+   {
+    "titre": "Domaines d'activité - Assystem Nucléaire",
+    "texte": "Historiquement fondé pour accompagner la mise en service et le démarrage du parc nucléaire français en 1966, Assystem figure aujourd’hui parmi les plus importantes entreprises internationales d’ingénierie nucléaire au monde. L'entreprise est aujourd'hui implantée dans une douzaine de pays et y consacre des activités autour des centrales nucléaires, des réacteurs de recherches ainsi que du cycle aval. La société intervient auprès des grands donneurs d’ordre à la fois sur des projets complexes d'ingénierie et sur la conception et fabrication de produits ou de solutions pour le compte de ses clients."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Engineering & Construction",
+  "siege": "Courbevoie, France",
+  "effectif": 7583,
+  "site": "https://www.assystem.com",
+  "dirigeant": "Mr. Dominique  Louis (Chairman & CEO)",
+  "resume_en": "Assystem S.A. provides engineering and infrastructure project management services in France, the United Kingdom, and internationally. The company offers siting, licensing, environmental services, system engineering and design, construction management and commissioning, and nuclear safety and risk, as well as project management office, project controls, project management consultancy consulting, and other consulting services. It also provides digital transformation consulting, engineering information systems, data as a source of value, 3D immersive technologies and tools, industrial control systems and cybersecurity, and security and site protection systems. It serves nuclear, hydrogen, renewables, grids, transportation, cities and territorial development, and defense sectors. In addition, the company offers decommissioning and waste processing, treatment, and storage services. The company was formerly known as AssystemBrime S.A. and changed its name to Assystem S.A. in June 2005. Assystem S.A. was founded in 1966 and is based in Courbevoie, France. Assystem S.A. is a subsidiary of HDL Development.",
+  "capitalisation": 564836672,
+  "chiffre_affaires": 658700032,
+  "ebitda": 33100000,
+  "resultat_net": -3500000,
+  "marge_nette": -0.0053100004,
+  "marge_operationnelle": 0.05268,
+  "croissance_ca": 0.006,
+  "roe": -0.01593,
+  "dette_fp": 0.51042,
+  "per_prev": 12.139645,
+  "rendement_div": 0.026525198,
+  "beta": 0.934,
+  "devise_comptes": "EUR"
+ }
+}

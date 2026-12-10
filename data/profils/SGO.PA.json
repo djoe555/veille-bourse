@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Saint-Gobain",
+  "url": "https://fr.wikipedia.org/wiki/Saint-Gobain",
+  "description_courte": "entreprise française spécialisée dans la production, la transformation et distribution de matériaux",
+  "resume": "Saint-Gobain est une entreprise française spécialisée dans la production, la transformation et distribution de matériaux. Fondée en 1665 par Jean-Baptiste Colbert (1619-1683) sous le nom de Manufacture royale des glaces, l'entreprise est présente dans 76 pays et emploie en 2021 près de 166 000 personnes. Depuis 2019, le siège social de l’entreprise se trouve à La Défense, 12 place de l’Iris, dans la commune de Courbevoie (92400).",
+  "activites": [
+   {
+    "titre": "Domaines d'activité et produits",
+    "texte": "L’organisation de Saint-Gobain reposait jusqu’à fin 2018 sur un système matriciel, avec trois Pôles d’activité (Matériaux Innovants, Produits pour la Construction, Distribution Bâtiment) et 14 Délégations Générales coordonnant les actions du Groupe et le représentant dans ses différents pays d’implantation. Avec le plan « Transform & Grow » lancé le 1er janvier 2019, une nouvelle organisation a été mise en place plus proche des marchés avec l’objectif de servir au mieux les clients du Groupe et de leur proposer une offre élargie et plus intégrée."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Building Products & Equipment",
+  "siege": "Courbevoie, France",
+  "effectif": 155544,
+  "site": "https://www.saint-gobain.com",
+  "dirigeant": "Mr. Benoit  Bazin (Chairman & CEO)",
+  "resume_en": "Compagnie de Saint-Gobain S.A., together with its subsidiaries, designs, manufactures, and distributes materials and solutions for the construction and industrial markets worldwide. It operates in five segments: High Performance Solutions; Northern Europe; Southern Europe  Middle East (ME) Americas; and Asia-Pacific. The company offers plaster-based products and systems for the construction and renovation markets under the Placo, Rigips, and Gyproc brands; insulation solutions for a range of applications, such as heating and air conditioning systems, insulation of pipes in industrial installations, engine and interior compartments of vehicles, household appliances, and photovoltaic panels under the Isover, CertainTeed, and Izocam brands; and mortars and construction chemicals under the Weber, Chryso, and GCP brands. It also provides ceilings under the Ecophon, CertainTeed, Eurocoustic, Gyptone, and Vinh Tuong brands; glazing solutions for buildings and mobility, including flat glass under the Saint-Gobain Glass, GlassSolutions, Vetrotech, and SageGlass brands; ductile cast iron pipe systems, covers, and gratings under the PAM brand; glass fiber materials and technical textiles; and abrasives, adhesives, sealants, adhesive tapes, foams, and films.",
+  "capitalisation": 35966615552,
+  "chiffre_affaires": 46226001920,
+  "ebitda": 6579999744,
+  "resultat_net": 2671000064,
+  "marge_nette": 0.057779998,
+  "marge_operationnelle": 0.107650004,
+  "croissance_ca": -0.011,
+  "roe": 0.11038999,
+  "dette_fp": 0.66318,
+  "per": 13.695733,
+  "per_prev": 11.193821,
+  "rendement_div": 0.030295048,
+  "beta": 1.192,
+  "devise_comptes": "EUR"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Dassault Aviation",
+  "url": "https://fr.wikipedia.org/wiki/Dassault_Aviation",
+  "description_courte": "constructeur aéronautique français",
+  "resume": "Le groupe Dassault Aviation est un constructeur aéronautique français fondé en 1916 par Marcel Dassault et qui reste le dernier groupe d'aviation au monde détenu par la famille de son fondateur et portant son nom. C'est une entreprise multinationale qui emploie 14 600 personnes en 2025, dont 77 % en France et exploite une flotte recensant plus de 2 150 avions d'affaires Falcon en service et plus de 1 000 avions de combat en service dans 90 pays. L'exportation représente 68 % du chiffre d'affaires en 2024. Ses activités, couvrant l’amont (conception, développement et production) et l’aval (vente et support) s’organisent autour de : l’aéronautique avec la création d’une centaine de prototypes et la vente de plus de 10 000 avions dans 90 pays depuis 1945, principalement des avions d'affaires qui représentent 36 % de l'activité en 2024 (Falcon) et également des avions militaires (Mirage 2000, Rafale) ; les activités spatiales (études des véhicules spatiaux, systèmes sols de télémesure et activités pyrotechniques) ; les services (Dassault Procurement Services, Dassault Falcon Jet et Dassault Falcon Service) ; les produits et services aux systèmes d’aéronautiques et de défense (Sogitec Industries).",
+  "activites": [
+   {
+    "titre": "Activités spatiales",
+    "texte": "Les systèmes sols de télémesure contribuent à chacun des tirs des lanceurs européens Ariane et Vega ou russes Soyouz depuis la Guyane. Le développement du missile MD-620 a permis de démarrer une activité d’études de véhicules spatiaux comme les lanceurs réutilisables TAS (1964-1966) et STAR-H (1986-1992), des véhicules de retour d'orbite avec la participation au programme de l'avion spatial européen Hermès (1985-1993) et au programme X-38 de la Nasa (définition de la forme du véhicule et essais en vol). Sur la base des travaux réalisés pour ces 2 programmes (Avion spatial Hermès et le corps portant X-38), Dassault Aviation étudie des projets de véhicules suborbitaux réutilisables et aéroportés, inhabités (famille VEHRA) et habités (VSH). L'entreprise participe aussi au prototype IXV de l'ESA."
+   },
+   {
+    "titre": "Services et soutien aux clients",
+    "texte": "Dassault Aviation a développé un réseau mondial de centres d’entretien, disponibilité des pièces détachées, support AOG et services de formation et a été désigné leader du marché des avions d’affaires en matière de support produit. Dassault Falcon Jet, implantée aux États-Unis (direction générale à Teberboro / New Jersey et sites industriels à Wilmington / Deleware et à Little Rock / Arkansas), commercialise les avions Falcon et en réalise les aménagements. En 2016, Dassault Falcon Jet emploie 2 453 collaborateurs et réalise un chiffre d'affaires de 1 100 millions d'Euros. Dassault Falcon Service, implantée sur l’aéroport Paris-Le Bourget, France, est la plus grande station-service au monde dédiée aux Falcon pour les opérations de maintenance et également pour la location de Falcon dans le cadre d'une activité de transport public de passagers."
+   },
+   {
+    "titre": "Attractivité employeur",
+    "texte": "Dassault Aviation se classe deuxième des Randstad Awards 2018, devenant l'entreprise préférée de 56% des français.Cette étude, qui mesure l’attractivité des employeurs auprès du grand public, est réalisée par l’institut indépendant TNS et porte sur les 250 plus grands employeurs implantés en France. Dassault Aviation intègre le classement des 100 entreprises IT les mieux notées en 2025, par le cabinet indépendant Pro-Conso France. Avec une note de 7,79/10, Dassault Aviation se hisse à la 2e place du podium dans la catégorie Aérospatial et Défense et obtient ainsi la récompense « d’Excellent employeur », « Employeur attractif » ainsi qu’ « Employeur de confiance » dans les métiers IT de son secteur. Côté classement général, Dassault Aviation devient le 3e meilleur employeur du numérique, tous secteurs d’activités confondus."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Aerospace & Defense",
+  "siege": "Saint-Cloud, France",
+  "effectif": 14564,
+  "site": "https://www.dassault-aviation.com",
+  "dirigeant": "Mr. Eric  Trappier (Chairman & CEO)",
+  "resume_en": "Dassault Aviation société anonyme, an aerospace company, engages in designing and building military aircraft, business jets, and space systems in France, the United States, and internationally. The company offers Rafale, a twin-jet fighter aircraft able to operate from both an aircraft carrier and a shore base; nEUROn, an unmanned combat air vehicle technology demonstrator; and Multi-Role Falcons, designed to perform various government and military missions. It also provides falcon family products, including Falcon 10X, Falcon 8X, Falcon 6X, Falcon 900LX, and Falcon 2000XLS. In addition, the company offers space products, including Véhicule Orbital Réutilisable de Transport et d'Exploration (VORTEX), designed to operate in space and return to Earth like an aircraft; and Intermediate eXperimental Vehicle (IXV). Further, it provides repair and maintenance of landing gear and flight controls; overhaul and repair of civil aeronautical equipment for french equipment manufacturers; aviation services and maintenance; falcon training; military aircraft mechanics training; insurance and reinsurance brokerage; training of fighter pilot; and military aircraft support services. Additionally, the company is involved in the design, production, and distribution of simulation tools; assembles and produces military and civil aerostructure parts and subassemblies; operates in defense and security markets; and production of composite aviation parts.",
+  "capitalisation": 26752202752,
+  "chiffre_affaires": 8875736064,
+  "ebitda": 943145024,
+  "resultat_net": 1004550016,
+  "marge_nette": 0.11318,
+  "marge_operationnelle": 0.08685,
+  "croissance_ca": 0.451,
+  "roe": 0.1574,
+  "dette_fp": 0.03058,
+  "per": 26.475471,
+  "per_prev": 18.967575,
+  "rendement_div": 0.013855073,
+  "beta": 0.4,
+  "devise_comptes": "EUR"
+ }
+}

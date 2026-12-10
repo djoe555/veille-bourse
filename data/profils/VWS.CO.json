@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Vestas",
+  "url": "https://fr.wikipedia.org/wiki/Vestas",
+  "description_courte": "société d'éoliennes",
+  "resume": "Vestas Wind Systems A/S, communément appelée Vestas, est une entreprise danoise fabricant d'éoliennes. Elle est cotée à la bourse de Copenhague sous la référence VWS.CO. Vestas a installé plus de 59 909 machines à travers le monde (82 GW) et a réalisé en 2017 un chiffre d'affaires de presque 10 milliards d'euros.",
+  "activites": [
+   {
+    "titre": "Activité en France",
+    "texte": "Vestas France est basée à Pérols, dans l'Hérault depuis 2002. En 2015 et depuis 5 ans, Vestas est la première en part de marché de ventes d'éoliennes avec 30 % du marché, et la première en parc installé, 24 % des éoliennes en France étant construites par Vestas, représentant une puissance installée de 1073 MW. En 2017, elle réalise un chiffre d'affaires de 572 673 000 €, dégageant un résultat de 1 204 800 € avec un effectif moyen annuel de 371 salariés."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Industrial Machinery",
+  "siege": "Aarhus, Denmark",
+  "effectif": 39480,
+  "site": "https://www.vestas.com",
+  "dirigeant": "Mr. Henrik  Andersen (Group President & CEO)",
+  "resume_en": "Vestas Wind Systems A/S engages in the design, manufacture, installation, and services of wind turbines the United States, Denmark, and internationally. It operates through two segments, Power Solutions and Service. The Power Solutions segment offers onshore and offshore wind power plants, wind turbines, development sites, etc. The Service segment engages in the sale of service contracts, spare parts, and related activities. Vestas Wind Systems A/S was founded in 1898 and is headquartered in Aarhus, Denmark.",
+  "capitalisation": 156612149248,
+  "chiffre_affaires": 20636000256,
+  "ebitda": 2220000000,
+  "resultat_net": 1120999936,
+  "marge_nette": 0.05432,
+  "marge_operationnelle": 0.079229996,
+  "croissance_ca": 0.063,
+  "roe": 0.29599002,
+  "dette_fp": 0.8620399999999999,
+  "per": 19.372759,
+  "per_prev": 13.224877,
+  "rendement_div": 0.00065445027,
+  "beta": 0.974,
+  "devise_comptes": "EUR"
+ }
+}

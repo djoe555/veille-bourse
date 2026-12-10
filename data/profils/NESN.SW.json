@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Nestlé",
+  "url": "https://fr.wikipedia.org/wiki/Nestl%C3%A9",
+  "description_courte": "entreprise d'agroalimentaire suisse",
+  "resume": "Nestlé SA (prononciation : /nɛs.le/) est une multinationale suisse fondée en 1873 par Henri Nestlé. Elle est un des plus importants acteurs de l'industrie agroalimentaire de la planète. Son siège social est situé à Vevey. Nestlé commercialise un large éventail de produits et boissons pour l'alimentation humaine et animale. Elle détient une centaine de marques différentes et est présente dans l'eau potable (Vittel, Aquarel, San Pellegrino, Perrier), les snacks (Kit Kat, Smarties, Lion), le café (Ricoré, Nespresso, Nescafé), l'alimentation surgelée (pizza Buitoni), le lait pour enfants (Nidal, Nido), les céréales (Cheerios, Chocapic) ou l'alimentation pour animaux (Purina). Avec un chiffre d'affaires de près de 89,5 milliards de francs suisses en 2025, Nestlé est classée par Forbes comme première entreprise agroalimentaire au monde. Elle est aussi la seconde plus grande entreprise laitière. Nestlé est également actionnaire majeur du groupe L'Oréal dont elle détient environ 20 % des actions. Le groupe est coté à la SIX Swiss Exchange de Zurich. Depuis son origine, elle a pour logo un nid occupé par trois, puis deux (pour rester représentatif de la famille moyenne) oiseaux nourris par un adulte.",
+  "activites": [
+   {
+    "titre": "Marques du groupe",
+    "texte": "Nestlé est une marque enregistrée dans de multiples pays. Voici un recensement des marques du groupe (qui compte parmi les plus grands embouteilleurs mondiaux), dont certaines sont distribuées dans des régions délimitées. Boissons Nescafé, Taster’s Choice, Ricoré, Ricoffy, Nespresso, Bonjour, Bonka, Nescafé Dolce Gusto, Zoégas, Loumidis, Gold Blend, Blend 37, Alta Rica, Cap Colombie, Cappuccino, Decaff, Fine Blend, Coffee Mate Eaux Nestlé Pure Life, Nestlé Aquarel, Perrier, Vittel, Contrex, Sanpellegrino, Acqua Panna, Levissima, Nestlé Vera, Arrowhead, Poland Spring, Deer Park, Al Manhal, Ozarka, Hépar, Ice Mountain, Zephyrhills, Viladrau, Naleczowianka, Valvert, Ashbourne, Buxton, Vittelloise, Henniez, Cristalp, Ste Alix, St Lamber, Sohat Autres boissons Romanette, Nestea, Nesquik, Nescau, Milo, Carnation, Caro, Build-up, Elevenses, Flo-Mix, Libby's C Drinks, Mix-O-Choc, Moonshine, Nesc…"
+   },
+   {
+    "titre": "Activité de lobbying",
+    "texte": "==== Suisse ==== Nestlé entretient de fort lien avec l'État. La Suisse défend notamment Nestlé sur la scène internationale avec les arguments de ces derniers. La Suisse est intervenue plusieurs fois contre un plan d'action pour la prévention de l'obésité mené par les États membre du PAHO."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Packaged Foods",
+  "siege": "Vevey, Switzerland",
+  "effectif": 271000,
+  "site": "https://www.nestle.com",
+  "dirigeant": "Mr. Philipp  Navratil (CEO & Member of the Executive Board)",
+  "resume_en": "Nestlé S.A., together with its subsidiaries, manufactures and distributes food and beverage, and nutritional science products in the United States, Brazil, Mexico, Greater China, the Philippines, India, the United Kingdom, France, Germany, Switzerland, and internationally. The company offers cereals, chocolate and confectionery, coffee, culinary, chilled and frozen food, dairy, drinks, food service, ice cream, nutrition and health, petcare, water, plant-based portfolio, and recipe products. It sells its products under the Nesquik Cereal, Fitness, Cheerios, Lion Cereals, Cini Minis, KitKat Cereal, Chocapic, Koko Krunch, Shreddies, Shredded Wheat Original, Corn Flakes, Trix Cereal, Aero, Baci Perugina, KitKat, Milkybar, Smarties, Cailler, Quality Street, Garoto, Nestlé Toll House, Munch, Damak, Hsu Fu Chi, Sahne Nuss, Nestlé Sustainably Sourced Cocoa, Blue Bottle Coffee, Nescafé, Nescafé Dolce Gusto, Nespresso, Starbucks Coffee At Home, DiGiorno, Garden Gourmet, Maggi, Thomy, Stouffer's, Hot Pockets, Lean Cuisine, Life Cuisine, Buitoni, Nestlé carnation, Nestlé Coffee Mate, and Nestea brands.",
+  "capitalisation": 222162632704,
+  "chiffre_affaires": 88775000064,
+  "ebitda": 16458999808,
+  "resultat_net": 7440000000,
+  "marge_nette": 0.083809994,
+  "marge_operationnelle": 0.15484,
+  "croissance_ca": -0.025,
+  "roe": 0.26244,
+  "dette_fp": 2.1300499999999998,
+  "per": 29.885813,
+  "per_prev": 18.085155,
+  "rendement_div": 0.035689615,
+  "beta": 0.461,
+  "devise_comptes": "CHF"
+ }
+}

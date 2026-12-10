@@ -1,0 +1,33 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Airbus (société)",
+  "url": "https://fr.wikipedia.org/wiki/Airbus_(soci%C3%A9t%C3%A9)",
+  "description_courte": "groupe industriel européen présent sur le secteur aéronautique et spatial civil et militaire",
+  "resume": "Le groupe Airbus SE est un groupe européen actif dans l'industrie et le secteur aéronautique et spatial, tant civil que militaire. Ses sièges sociaux sont situés à Blagnac en France (Airbus SAS) et à Leyde aux Pays-Bas (Airbus SE). Il regroupe de nombreuses entreprises internationales avec des lieux de production situés essentiellement en France, en Allemagne, en Espagne et au Royaume-Uni. Ses filiales les plus notoires sont Airbus Commercial Aircraft, Airbus Defence and Space et Airbus Helicopters. Lors de sa création en 2000, le groupe se nomme European Aeronautic Defence and Space company (EADS) et est détenu par Lagardère et Daimler ; il résulte d’une concentration de la quasi-totalité des constructeurs allemands, espagnols et français. Il a ensuite repris le nom de sa principale filiale, l'avionneur Airbus, spécialisé dans les avions civils créée en 1969, avec laquelle il fusionne. Depuis 2013, la majorité du capital du groupe est sur le marché boursier. Avec 160 000 salariés et un chiffre d’affaires de 66,8 milliards d'euros en 2017, le groupe est l’un des champions mondiaux du secteur aéronautique civil et spatial, et est en bonne place dans l'aéronautique militaire. Ses activités les plus importantes sont la construction d’avions de ligne, d’hélicoptères et d’avions militaires.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Aerospace & Defense",
+  "siege": "Leiden, Netherlands",
+  "effectif": 171027,
+  "site": "https://www.airbus.com",
+  "dirigeant": "Mr. Guillaume M. J. D. Faury (CEO & Executive Director)",
+  "resume_en": "Airbus SE, together with its subsidiaries, engages in the design, manufacture, and delivery of aeronautics and aerospace products, services, and solutions worldwide. It operates through three segments: Airbus, Airbus Helicopters, and Airbus Defence and Space. The Airbus segment develops, manufactures, markets, and sells commercial jet passenger aircraft, freighter aircraft, regional turboprop aircraft, and aircraft components, as well as provides aircraft conversion and related services. The Airbus Helicopters segment develops, manufactures, markets, and sells civil and military helicopters; and provides uncrewed aerial systems and their related services. The Airbus Defence and Space segment designs, develops, delivers, and supports crewed and uncrewed military air systems and related services. This segment also offers civil and defence space systems for telecommunications, earth observations, navigation, and science and orbital systems; and services around data processing from platforms, secure communication, and cyber security. The company has collaboration with Paras Defence & Space Technologies as industrial partner for uncrewed aerial systems. The company was formerly known as Airbus Group SE and changed its name to Airbus SE in April 2017. The company was incorporated in 1998 and is headquartered in Leiden, the Netherlands.",
+  "capitalisation": 158735745024,
+  "chiffre_affaires": 76629000192,
+  "ebitda": 8970999808,
+  "resultat_net": 6167000064,
+  "marge_nette": 0.08048,
+  "marge_operationnelle": 0.08767,
+  "croissance_ca": -0.02,
+  "roe": 0.23534,
+  "dette_fp": 0.51538,
+  "per": 25.175219,
+  "per_prev": 23.531763,
+  "rendement_div": 0.015865147,
+  "beta": 0.853,
+  "devise_comptes": "EUR"
+ }
+}

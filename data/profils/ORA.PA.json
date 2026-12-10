@@ -1,0 +1,46 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Orange (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Orange_(entreprise)",
+  "description_courte": "entreprise de télécommunications multinationale française",
+  "resume": "Orange est une entreprise française de télécommunications présente dans vingt-six pays. Orange est à l'origine une entreprise de télécommunications britannique devenue en 1999 la filiale de Mannesmann. En 2000, elle est rachetée par France Télécom, entreprise publique française. L'ancien monopole public français s'est donc internationalisé à la suite du rachat d'Orange et la plupart des marques du groupe France Télécom passent alors sous la marque Orange. Depuis février 2012 et le passage sous la marque Orange des activités de téléphonie fixe, la totalité des offres commercialisées par France Télécom utilise cette marque qui, le 1er juillet 2013, est devenue la nouvelle appellation du groupe. En 2025, Orange a réalisé un chiffre d'affaires de 40,4 milliards d'euros pour l'ensemble de ses activités, compte 340 millions de clients dans le monde et emploie près de 123 500 personnes, dont 67 600 en France.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Orange développe et commercialise cinq grandes familles de services : la téléphonie fixe par la téléphonie IP, l'Internet très haut débit par la fibre optique ; la télévision numérique et les contenus multimédias telle la vidéo à la demande ; les services de téléphonie mobile, puis Internet mobile : 2G (arrêtée), 3G, 4G, 5G ; les télécommunications d'entreprises sous la marque Equant puis Orange Business ; les services domotiques avec les offres Maison Protégée et Maison Connectée. En fonction des évolutions technologiques et du marché des télécommunications, des services sont progressivement abandonnés ou remplacés : téléphonie résidentielle sur le réseau commuté cuivre, l'Internet bas débit par modem, le haut débit par ADSL. services bancaires d'Orange Bank arrêtés en 2024, les clients sont transférés s'ils le désirent vers Hello bank!;"
+   },
+   {
+    "titre": "Services personnels et mobile",
+    "texte": "Orange utilise principalement les réseaux mobiles de 2e, 3e, 4e et 5e générations qui sont commercialisés sous la marque Orange. Au 2 novembre 2009, Orange est le premier opérateur de télécommunications mobiles en France avec 45,38 % de parts de marché. Au 31 décembre 2010, Orange compte 150 millions de clients mobiles dans le monde dont 17,9 % en France. En 2026 en France, Orange conserve sa première position avec 27 % de parts de marché pour environ 22,7 millions d'abonnés. ==== Réseau 2G ==== Le réseau 2G d'Orange sera fermé fin 2026. ==== Réseau 3G ==== Orange lance son réseau 3G en décembre 2004. Ce réseau sera fermé fin 2028. ==== Réseau 4G ==== Orange lance son réseau 4G en janvier 2013. En 2026, plus de 99 % de la population française métropolitaine est couverte par le réseau 4G d'Orange."
+   },
+   {
+    "titre": "Services convergents",
+    "texte": "Orange fonde une partie de sa stratégie dans les services convergents, dont Unik aura été la première manifestation la plus visible. Unik était, jusqu'en septembre 2012, un service développé par Orange, permettant aux abonnés mobile d'utiliser un réseau Wi-Fi pour des appels téléphoniques grâce à des téléphones spécifiques bi-modes GSM/Wi-Fi. En décembre 2010, Orange comptait 300 000 nouveaux abonnés à ce type d'offre. Orange propose d'autres services convergents comme un service de téléphonie IP avec ou sans ligne téléphonique France Télécom ou des services nommées « Mes Services Unifiés » permettant un accès à sa messagerie vocale depuis sa boîte de courriel, ou de ses courriels directement depuis le site wap d'Orange."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Communication Services",
+  "industrie": "Telecom Services",
+  "siege": "Issy-les-Moulineaux, France",
+  "effectif": 121242,
+  "site": "https://www.orange.com",
+  "dirigeant": "Ms. Christel  Heydemann (CEO & Executive Director)",
+  "resume_en": "Orange S.A. operates as a telecommunications operator in France and internationally. The company offers mobile services, such as voice, SMS, and data; and fixed broadband and narrowband services, as well as B2B fixed solutions and network services, including voice and data services. It also sells handsets, broadband equipment, connected devices, and accessories. In addition, it provides IT and integration services comprising unified communication and collaboration services, such as LAN and telephony, consultancy, integration, and project management; hosting and infrastructure services, including cloud computing; customer relations management and other applications services; security services; and video conferencing, as well as sells related equipment. Further, the company offers national and international roaming services; online advertising services; and mobile virtual network operator, network sharing, and mobile financial services, as well as sells equipment to external distributors, brokers, and operators. It markets its products and services under the Orange brand name. The company has a strategic collaboration with Nokia and NVIDIA for the development and evaluation of AI-RAN technologies The company was formerly known as France Telecom and changed its name to Orange S.A. in July 2013. Orange S.A. was incorporated in 1991 and is headquartered in Issy-les-Moulineaux, France.",
+  "capitalisation": 41295888384,
+  "chiffre_affaires": 41491001344,
+  "ebitda": 12103000064,
+  "resultat_net": 3974000128,
+  "marge_nette": 0.09983,
+  "marge_operationnelle": 0.14292,
+  "croissance_ca": 0.055,
+  "roe": 0.14163,
+  "dette_fp": 1.61477,
+  "per": 3.836207,
+  "per_prev": 14.066761,
+  "rendement_div": 0.04840271,
+  "beta": 0.248,
+  "devise_comptes": "EUR"
+ }
+}

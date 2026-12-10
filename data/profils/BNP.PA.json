@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "BNP Paribas",
+  "url": "https://fr.wikipedia.org/wiki/BNP_Paribas",
+  "description_courte": "groupe bancaire français",
+  "resume": "BNP Paribas ou simplement BNP est une banque française qui propose des services financiers à l'échelle internationale. En 2024, d'après S&P Global, elle est la plus grande banque française en termes d'actifs et la huitième plus grande au monde. Le groupe est issu de la fusion en avril 2000 entre la Banque nationale de Paris, elle-même née en 1965 de la fusion de la Banque nationale pour le commerce et l'industrie (BNCI) et du Comptoir national d'escompte de Paris (CNEP), et de la banque Paribas, établissement né au cours du XIXe siècle. Avec plus de 180 000 employés en décembre 2025, la banque est organisée selon trois grands domaines d'activités : services bancaires pour particuliers et commerçants, services d'investissement et de protection, services bancaires pour entreprises et institutions. BNP Paribas est cotée à la Bourse de Paris sur l'indice boursier du CAC 40.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "L’organisation de BNP Paribas se divise en trois sous-groupes : les services bancaires pour particuliers et professionnels, les services d'investissement et de protection, et les services bancaires pour entreprises et institutions."
+   },
+   {
+    "titre": "Services bancaires pour particuliers et professionnels",
+    "texte": "Les services bancaires pour particuliers et professionnels – pôle Commercial, Personal Banking & Services (CPBS) – regroupent des banques commerciales en France (BCEF), en Belgique avec BNP Paribas Fortis, en Italie avec BNL BNP Paribas, au Luxembourg avec BGL BNP Paribas, aux États-Unis en propre et avec Bank of the West BNP Paribas jusqu'en 2023, en Ukraine avec Ukrsibbank BNP Paribas, en Pologne avec BGZ BNP Paribas ainsi qu’en Algérie, Maroc, Pologne, Turquie, Ukraine et en Chine. Entre 2021 et 2024, BNP Paribas a vendu ses filiales au Burkina Faso, en Côte d’Ivoire, au Gabon, au Mali et en Tunisie."
+   },
+   {
+    "titre": "Services d'investissement et de protection",
+    "texte": "Les services d’investissement et de protection – pôle Investment & Protection Services (IPS) – regroupent des activités spécialisées, commercialisées soit directement, soit via des partenariats. ==== Assurance ==== Les activités liées à l’assurance, à la protection et à l’épargne sont gérées par la filiale BNP Paribas Cardif. ==== Banque privée ==== Les activités liées à la gestion de patrimoine sont regroupées chez BNP Paribas Wealth Management. ==== Gestion d’actifs ==== La filiale BNP Paribas Asset Management regroupe l’ensemble des activités liées à la gestion de capitaux. ==== Immobilier ==== BNP Paribas est également actif dans des investissements immobiliers. BNP Paribas Immobilier a racheté en 2010, l'hôpital Saint-Michel, dans le but d'y construire un centre médico-social, ainsi que des logements sociaux, en partenariat avec France Habitat et l'Association Saint-Michel."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "Paris, France",
+  "effectif": 180000,
+  "site": "https://group.bnpparibas",
+  "dirigeant": "Mr. Jean-Laurent  Bonnafe (MD, CEO & Director)",
+  "resume_en": "BNP Paribas SA provides various banking and financial products and services in Europe, the Middle East, Africa, the Americas, and the Asia Pacific. It operates through three divisions: Corporate & Institutional Banking; Commercial, Personal Banking & Services; and Investment & Protection Services. The Corporate & Institutional Banking division offers capital market, securities, financing, risk management, securities clearing, custody, consulting, transaction banking, cash management, investment banking, and financial advisory services for corporate and institutional clients. Its Commercial, Personal Banking & Services division provides financing and equipment leasing services, lending, investment, financial and non-financial services, mobility, and digital banking services, as well as current accounts, savings products, bancassurance, insurance products and services, and consumer loans. The Investment & Protection Services division provides protection, savings, investment, and real estate services to support individuals, professionals, corporate clients, and institutions, as well as asset management, insurance, protection, pensions, and private banking services. The company was formerly known as Banque Nationale de Paris and changed its name to BNP Paribas SA in May 2000. BNP Paribas SA was founded in 1822 and is headquartered in Paris, France.",
+  "capitalisation": 101895118848,
+  "chiffre_affaires": 52680998912,
+  "resultat_net": 13285000192,
+  "marge_nette": 0.26556,
+  "marge_operationnelle": 0.3729,
+  "croissance_ca": 0.097,
+  "roe": 0.109139994,
+  "per": 8.056326,
+  "per_prev": 7.1790676,
+  "rendement_div": 0.06118789,
+  "beta": 1.043,
+  "devise_comptes": "EUR"
+ }
+}

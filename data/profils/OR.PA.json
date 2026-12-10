@@ -1,0 +1,46 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "L'Oréal",
+  "url": "https://fr.wikipedia.org/wiki/L%27Or%C3%A9al",
+  "description_courte": "multinationale de la cosmétique",
+  "resume": "L’Oréal est un groupe industriel français de produits cosmétiques. La société, créée par Eugène Schueller le 30 juillet 1909, est de nos jours devenue le groupe international numéro un mondial de l'industrie cosmétique. Le groupe fait partie de l'Indice CAC 40 de la Bourse de Paris. Françoise Bettencourt et ses enfants détiennent 34,7 % du groupe et leur fortune est estimée en 2023 à plus de 90 milliards de dollars américains. Son siège est situé à Paris.",
+  "activites": [
+   {
+    "titre": "Activités actuelles",
+    "texte": "==== Secteur des cosmétiques ==== Les marques de L'Oréal sont organisées par circuit de distribution selon 4 divisions : les produits professionnels, les produits grand public, L'Oréal Luxe et la beauté dermatologique. Elles sont présentes dans 150 pays dans le monde. ===== Produits professionnels ===== Cette division, représentant l’activité originelle du groupe, propose des marques au service des professionnels de la coiffure : Alexandre de Paris, dont le groupe diffuse les produits. Baxter of California, fondée en 1965 par Baxter Finley, et acquise en 2013. Cheryl’s Cosmeceuticals, fondée en 1986 par Oscar et Cheryl Pereira, et acquise en 2013. Decléor, fondée en 1974 et acquise en 2014. Essie Professional, déclinaison professionnelle de l'activité grand public."
+   },
+   {
+    "titre": "Anciennes activités",
+    "texte": "==== Cosmétiques ==== Parfums Boucheron, licence acquise en 2008 (dans le cadre du rachat de YSL Beauté à PPR) et cédée en 2011 à Inter Parfums. Chiminter Hymo / Laboratoires d'Anglas (division hygiène beauté). Courrèges : maison de couture : acquise à 50 % en 1965 et cédée en 1983 ; licence de parfums : lancée en 1970 et cédée en 1992. Créateurs de beauté (ou Beauté Créateurs et anciennement Le Club des Créateurs de beauté), société spécialisée dans le commerce en ligne et la vente à distance des produits cosmétiques exclusifs de différents créateurs (agnès b., Cosmence, Professeur Christine Poelman, Jean-Marc Maniatis, Le Clos des Oliviers, Fifi Chachnil, Christophe Felder, Ida Delam Institut) créée en 1987 à parité avec le groupe 3 Suisses International, acquise en totalité en 2008 et arrêtée en 2014."
+   },
+   {
+    "titre": "Risques des produits pour la santé",
+    "texte": "Le 7 juin 2017, l'UFC Que choisir dénonce la présence de perturbateurs endocriniens interdits par l'Union européenne dans plusieurs produits de la marque, dont le « Gel coiffant fixation blindée Vivelle Dop » et la bille pour les yeux L’Oréal Men. Elle déconseille particulièrement l'utilisation de ces produits aux enfants, adolescents, et femmes enceintes. Le 21 mai 2019, la fédération allemande pour l'environnement et la protection de la nature (Bund) révèle en utilisant les données fournies par l'agence fédérale de l'environnement allemande comme par l'Agence européenne des produits chimiques que 654 entreprises opérant en Europe ne respectent pas, entre 2014 et 2019, le protocole européen d'enregistrement, évaluation et autorisation des produits chimiques, censé protéger la santé et l'environnement des Européens."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Household & Personal Products",
+  "siege": "Clichy, France",
+  "effectif": 95000,
+  "site": "https://www.loreal.com",
+  "dirigeant": "Mr. Nicolas  Hieronimus (CEO & Director)",
+  "resume_en": "L'Oréal S.A., through its subsidiaries, manufactures and sells cosmetic products for women and men in Europe, North America, North Asia, South Asia Pacific, the Middle East, North Africa, Sub-Saharan Africa, and Latin America. It operates through four divisions: Professional Products, Consumer Products, Luxe, and Dermatological Beauty. The company offers skincare, make-up, hair colourant, haircare, perfume, and hygiene products. It provides its products under the L'Oréal Paris, Garnier, Maybelline New York, NYX Professional Makeup, Stylenanda, Essie, Dark & Lovely, Mixa, Niely, L'Oréal Professionnel, Kérastase, Redken, Matrix, Pureology, Lancôme, Yves Saint Laurent Beauté, Armani Beauty, Kiehl's, Helena Rubinstein, Aesop, Biotherm, Valentino, Prada, Shu Uemura, IT Cosmetics, Mugler, Ralph Lauren, Urban Decay, Azzaro, Maison Margiela, Viktor&Rolf, Takami, La RochePosay, CeraVe, Vichy, SkinCeuticals, Skinbetter Science, and other brand names. The company sells its products through distribution channels, such as hair salons, local stores, e-commerce, travel retail, mass market retail, department store perfumeries, pharmacies, drug stores, medi-spas, and free-standing stores. L'Oréal S.A. was founded in 1909 and is headquartered in Clichy, France.",
+  "capitalisation": 244124925952,
+  "chiffre_affaires": 45354799104,
+  "ebitda": 10349500416,
+  "resultat_net": 6306299904,
+  "marge_nette": 0.13904001,
+  "marge_operationnelle": 0.20297001,
+  "croissance_ca": 0.058,
+  "roe": 0.19409001,
+  "dette_fp": 0.49316000000000004,
+  "per": 38.825275,
+  "per_prev": 29.855837,
+  "rendement_div": 0.015502206,
+  "beta": 0.835,
+  "devise_comptes": "EUR"
+ }
+}

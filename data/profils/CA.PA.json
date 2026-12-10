@@ -1,0 +1,46 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Groupe Carrefour",
+  "url": "https://fr.wikipedia.org/wiki/Groupe_Carrefour",
+  "description_courte": "multinationale française de la grande distribution",
+  "resume": "Carrefour est une multinationale française du secteur de la grande distribution, pionnière du concept d'hypermarché en 1963. Devenu en 1999 le numéro un européen de la grande distribution en fusionnant avec Promodès, il se hisse en 2013 au 3e rang mondial de ce secteur par son chiffre d'affaires, derrière le groupe américain Walmart. Créé en 1959 à Annecy, il est présent en Europe, en Amérique du Sud, en Afrique et en Asie, ainsi que dans d'autres zones du monde sous forme de partenariat local. Il est également présent dans d'autres formats de la grande distribution : les supermarchés, les magasins de proximité et le libre-service de gros. Hormis l'enseigne Carrefour, le groupe Carrefour exploite les enseignes Atacadão, Carrefour Bio, Carrefour City, Carrefour Contact, Carrefour Express, Carrefour Maxi, Carrefour Market, Carrefour Montagne, Globi, Gross Iper, Promocash, Proxi, Supeco, So.bio, Carrefour Outlet, Carrefour banque et assurance et plus récemment Bio c'bon, Bio Azur, Cora et Match. En 2025, le groupe compte 14 000 magasins dans plus de 40 pays.",
+  "activites": [
+   {
+    "titre": "À partir de 2012 : recentrage des activités",
+    "texte": "Début 2012, Georges Plassat, déjà directeur général délégué, est nommé président du groupe Carrefour en remplacement de Lars Olofsson. Le nouveau directeur général mène une stratégie de recentrage des activités du groupe sur les marchés où l'enseigne dispose d'une position dominante via la cession des activités dans les pays non stratégiques. Il en résulte la cession des activités de Carrefour en Grèce et à Singapour durant l'été 2012 puis de la vente de ses participations en Malaisie, Colombie et Indonésie durant l'automne pour un montant total de 2,8 milliards d'euros. En Belgique, les 83 magasins Champion exploités par le Groupe Mestdagh (soit magasins en propres, soit franchisés) passent progressivement sous l'enseigne Carrefour Market. Le 16 décembre 2013, Carrefour annonce le rachat pour 2,7 milliards d'euros, de centres commerciaux à Klépierre."
+   },
+   {
+    "titre": "Activités du groupe",
+    "texte": "Carrefour intervient sur une grande partie des formats de la grande distribution :"
+   },
+   {
+    "titre": "Services et commerce en ligne",
+    "texte": "Carrefour propose à sa clientèle des services tels qu'assurances, voyages, produits financiers, spectacles… ==== Carburants ==== Le groupe possède également Carfuel assurant la distribution de carburants. ==== Bancassurance ==== Carrefour a lancé en France, en janvier 2011, la marque Carrefour Banque (anciennement S2P - Société des Paiements PASS et CARMA Carrefour Assurances). Filiale bancaire du groupe Carrefour, Carrefour Banque commercialise depuis 1980 des produits financiers et assurances : La Carte PASS, une gamme de cartes bancaires lancée en février 2009 en partenariat avec MasterCard, distribuée à 2,4 millions de clients (fin 2015) ; Une offre de crédits à la consommation dont le rachat de crédits, représentant en 2014 un encours global de 3,2 milliards d'euros ; Des produits d'épargne avec un encours géré d'1,76 milliard d'euros en 2014 ; Des assurances auto, habitation, compl…"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Grocery Stores",
+  "siege": "Massy, France",
+  "effectif": 298604,
+  "site": "https://www.carrefour.com",
+  "dirigeant": "Mr. Alexandre  Bompard (Chairman & CEO)",
+  "resume_en": "Carrefour SA operates as a food retailer in France, Spain, Belgium, Poland, Romania, Brazil, Argentina, the Middle East, Africa, Asia, and internationally. The company operates hypermarkets, supermarkets, convenience stores, club stores, and cash and carry stores; soft discount stores; and e-commerce sites. It is also involved in the provision of financial services; banking and insurance services; property development; travel ticketing and leisure; agency; shopping mall rental; and franchise activities. Carrefour SA was founded in 1959 and is headquartered in Massy, France.",
+  "capitalisation": 9527510016,
+  "chiffre_affaires": 84606001152,
+  "ebitda": 3590000128,
+  "resultat_net": 911000000,
+  "marge_nette": 0.0088599995,
+  "marge_operationnelle": 0.0257,
+  "croissance_ca": 0.02,
+  "roe": 0.08428001,
+  "dette_fp": 1.85209,
+  "per": 6.3239436,
+  "per_prev": 7.493616,
+  "rendement_div": 0.07069971,
+  "beta": 0.556,
+  "devise_comptes": "EUR"
+ }
+}

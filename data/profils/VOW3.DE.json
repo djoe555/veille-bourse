@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Volkswagen Group",
+  "url": "https://fr.wikipedia.org/wiki/Volkswagen_Group",
+  "description_courte": "groupe automobile allemand",
+  "resume": "Volkswagen AG, régulièrement abrégé VAG (Volkswagen Aktiengesellschaft), est un groupe automobile allemand fondé en 1937 et basé à Wolfsburg en Basse-Saxe. Il commercialise de nombreux types de véhicules à travers ses marques automobiles Volkswagen, Audi, Seat, Cupra, Škoda, Porsche, Lamborghini, Bentley, les motos Ducati, et les camions Scania, MAN, Navistar. Le groupe offre également des services de financement, de crédit-bail et de gestion de flotte automobile. Volkswagen est coté à la Bourse de Francfort et faisait partie de l'indice DAX jusqu'en septembre 2025. Premier constructeur automobile en Europe depuis 1988, il est entre 2018 et 2021 le premier constructeur mondial de véhicules devant Toyota. En 2022, Volkswagen est la première entreprise allemande en chiffre d'affaires et en nombre d'employés.",
+  "activites": [
+   {
+    "titre": "1972-2000 : montée en gamme de la marque",
+    "texte": "La filiale Audi lance en 1972, l'Audi 80 ; VW lance en 1973, la Passat ; en 1974 sort la Golf et sa version coupé Scirocco. En 1976, Volkswagen lance sa première automobile à moteur diesel. En 1986, Volkswagen prend une participation de 51 % dans Seat. Les marques de luxe, arrivées à la fin des années 1990 au sein du groupe, font que celui-ci s'éloigne de l'esprit originel de Volkswagen (Volkswagen signifiant littéralement voiture du peuple en allemand), les modèles produits par celui-ci n'étant plus particulièrement « populaires ». À titre d'exemple, le Touareg partage sa plateforme avec le Porsche Cayenne."
+   },
+   {
+    "titre": "Marques",
+    "texte": "Depuis le 18 décembre 2009 et dans le cadre de son rapprochement avec Porsche SE, Volkswagen AG est détenu à hauteur de 17 % par le Qatar via Qatar Holdings. Le groupe détient les marques suivantes : Volkswagen ( Allemagne) ; Audi ( Allemagne), depuis 1964 (anciennement partie d'Auto Union, qui regroupait Audi, Wanderer, Horch, et DKW), d'où le logo conservé par Audi seule, les autres ayant disparu ; Seat ( Espagne), depuis 1986, Cupra ( Espagne), la division sportive de Seat qui devient une marque à part entière le 22 février 2018 ; Škoda ( République tchèque), depuis 1991 ; Bugatti ( France), voitures sportives de très grand luxe, depuis 1998, Acquisitions par Rimac Group en 2021."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Auto Manufacturers",
+  "siege": "Wolfsburg, Germany",
+  "effectif": 592430,
+  "site": "https://www.volkswagen-group.com",
+  "dirigeant": "Dr. Oliver  Blume Ph.D. (CEO & Chairman of the Board of Management)",
+  "resume_en": "Volkswagen AG manufactures automobiles and commercial vehicles in Europe, Germany, North America, South America, the Asia-Pacific, and internationally. It operates through three segments: Passenger Cars and Light Commercial Vehicles; Commercial Vehicles; and Financial Services. The Passenger Cars and Light Commercial Vehicles segment develops vehicles, engines and motors, vehicle software, and vehicle batteries; produces and sells passenger cars and light commercial vehicles, and the parts. This segment also offers compact cars, luxury vehicles, and motorcycles, as well as mobility solutions. The Commercial Vehicles segment engages in the development of vehicles, engines, and motors; production and sale of trucks and buses, parts, and related services. The Financial Services segment engages in the dealership and customer financing, leasing, direct banking, and insurance activities; and provision of fleet management, and mobility services. In addition, the company is involved in the large-bore diesel engines, turbomachinery, and propulsion components businesses. Further, develops physical AI data flywheel for autonomous vehicle development and connects fleet data to simulation, training, and evaluation.",
+  "capitalisation": 31711938560,
+  "chiffre_affaires": 316622012416,
+  "ebitda": 28824000512,
+  "resultat_net": 1076000000,
+  "marge_nette": 0.00535,
+  "marge_operationnelle": 0.04987,
+  "croissance_ca": -0.063,
+  "roe": 0.0039500003,
+  "dette_fp": 1.42989,
+  "per": 29.560745,
+  "per_prev": 3.3730571,
+  "rendement_div": 0.08144937,
+  "beta": 0.95,
+  "devise_comptes": "EUR"
+ }
+}

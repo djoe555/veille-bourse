@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Thales",
+  "url": "https://fr.wikipedia.org/wiki/Thales",
+  "description_courte": "groupe d'électronique français spécialisé dans l'aérospatiale, la défense, la sécurité et le transport terrestre",
+  "resume": "Thales est un groupe d'électronique français spécialisé dans l'aérospatial, la défense, la sécurité et le transport terrestre dont le siège social se situe à Meudon (Hauts-de-Seine). Coté à la Bourse de Paris, présent dans 68 pays et employant 83 000 salariés au 9 février 2026, Thales est l'un des leaders mondiaux des équipements à destination des industries de l'aéronautique, de l'espace, de la défense, de la sécurité et des modes de transport. Les origines du groupe remontent à 1998 lorsque les branches spécialisées dans les activités militaires d'Alcatel, de Dassault Électronique et de Thomson-CSF sont réunies pour former une nouvelle société. Fin 2000, l’entreprise prend son nom actuel. Thales se classe en 2026 au 12e rang mondial pour la production d'armement et au deuxième rang des entreprises d'armement françaises.",
+  "activites": [
+   {
+    "titre": "Organisation",
+    "texte": "Depuis le 1er avril 2013, le groupe Thales est organisé de façon matricielle : six activités mondiales regroupées en trois secteurs : Aérospatial (avionique, espace), Transport (systèmes de transport terrestre), Défense & Sécurité (systèmes d’information et de communication sécurisés, systèmes terrestres et aériens, systèmes de mission de défense), auxquelles s'ajoute la société Naval Group, détenue à 35 % par le Groupe ; une organisation internationale divisée entre les grands pays d’implantation du Groupe (Allemagne, Australie & Nouvelle-Zélande, Canada, États-Unis, France, Pays-Bas et Royaume-Uni), les autres pays d’Europe et les marchés émergents. Ces six activités mondiales ont remplacé les six divisions créées le 1er juillet 2004 (Aéronautique, Naval, Solutions de Sécurité et Services, Systèmes Aériens, Spatial, Systèmes Terre et Interarmées)."
+   },
+   {
+    "titre": "Activités de recherche et développement",
+    "texte": "Les dépenses de recherche et développement représentent 20 % de l'activité. Ces travaux sont menés dans les domaines techniques clés du groupe : maîtrise des systèmes complexes : interfaces, cognitique et facteurs humains, réseaux sécurisés ; matériel (ou technologie des capteurs) : physique, électromagnétisme et optique, science des matériaux ; logiciel : logiciels embarqués ; algorithmes et aide à la décision : mathématiques pour la décision, traitement de signal. La recherche scientifique au sein du groupe fait partie d'un réseau international de laboratoires. Ces travaux sont menés en collaboration avec des universités et des laboratoires de recherche publics à l'international. Le centre de recherche français est intégré au campus de l’École polytechnique à Palaiseau, dans le pôle scientifique et technologique Paris-Saclay."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Aerospace & Defense",
+  "siege": "Meudon, France",
+  "effectif": 79263,
+  "site": "https://www.thalesgroup.com",
+  "dirigeant": "Mr. Patrice  Caine (Chairman & CEO)",
+  "resume_en": "Thales S.A. provides various solutions in the defence and security, aerospace and space, and digital identity and security markets worldwide. The company offers advance air defence systems, combat systems, defence onboard electronics c4isr solutions, command and control solutions, mission and surveillance systems, airborne optronics, and airspace protection solutions; collaborative combat, intelligence, connectivity and cloud, country and force protection, military vehicle, collaborative artillery, and augmented soldier solutions; robotics and drones; above-water combat, unmanned maritime, and underwater warfare systems; naval support and services; and joint systems. It also provides mission-critical and radio communications; cyber defence and electronic warfare solutions; protection systems; unmanned aerial vehicle systems; digital transformation services; and Geonav IoT for real-time indoor/outdoor precise navigations. In addition, it offers digital identity and security solutions comprising banking and payment, data protection, digital identity, identity and access management, biometric, mobile, software monetization, secure IoT solutions, and IoT connecting and security solutions.",
+  "capitalisation": 55908577280,
+  "chiffre_affaires": 22820499456,
+  "ebitda": 3067800064,
+  "resultat_net": 1495800064,
+  "marge_nette": 0.06555,
+  "marge_operationnelle": 0.10396,
+  "croissance_ca": 0.067,
+  "roe": 0.19353001,
+  "dette_fp": 0.69537,
+  "per": 36.906376,
+  "per_prev": 22.012028,
+  "rendement_div": 0.011081893,
+  "beta": 0.103,
+  "devise_comptes": "EUR"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Adobe (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Adobe_(entreprise)",
+  "description_courte": "entreprise informatique américaine éditant des logiciels graphiques dont InDesign, Acrobat, Photoshop, Illustrator et Flash",
+  "resume": "Adobe Inc. ou Adobe, anciennement Adobe Systems (/adob/ en français, /əˈdoʊbi:/ en anglais), est une multinationale américaine. Elle commercialise des logiciels dont les plus connus sont Acrobat (Reader), Photoshop, InDesign, Illustrator, Premiere Pro, Lightroom et After Effects. Ces derniers sont utilisés dans le domaine de la lecture de fichiers PDF, l'édition vidéo, photo, audio et dans le graphisme. Ses principaux concurrents sont Canva, Figma et Apple. Adobe est côté en bourse au Nasdaq depuis 1986. Son siège social se trouve à San José (Californie).",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Le siège social d'Adobe est à San José, en Californie. La société a également des bureaux de développement à Seattle (Washington), San Francisco et San Diego (Californie), Arden Hills (Minnesota), Noida et Bangalore (Inde), Ottawa (Canada), Hambourg (Allemagne). Adobe est membre de la Business Software Alliance (BSA) et ses actions sont cotées au NASDAQ depuis 1986."
+   },
+   {
+    "titre": "Produits",
+    "texte": "Ces produits sont disponibles dans le gestionnaire d'applications Creative Cloud. (anciennement Creative Suite) Acrobat.com, suite bureautique en ligne Adobe Connect, formations et réunions en ligne After Effects, effets spéciaux pour la vidéo Animate, (ex Flash) animation multimédia Audition, traitement audio Camera Raw, pour éditer les images au format RAW Captivate, outil pour créer des simulations Character Animator, animation et de capture de mouvement Dreamweaver, création de site internet Adobe Firefly, outil d'IA générative Font, polices de caractères Illustrator, dessin / tracé vectoriel InCopy, mise en forme de texte pour les éditeurs et rédacteurs parallèlement à InDesign InDesign, mise en page (PAO) pour la presse, l'édition, la publicité et la communication Lightroom, gestion des fichiers photo pour les photographes Photoshop, création et retouche d'images Premiere Pro, mont…"
+   },
+   {
+    "titre": "Anciens produits",
+    "texte": "Atmosphere, logiciel de création d'univers virtuels en 3D (ce logiciel n'est plus commercialisé) Contribute, gestion et design de sites Internet à distance Edge, création de contenus web interactifs Encore DVD, création de menu DVD et Blu-ray Fireworks, création d'images pour le Web Flash, animations vectorielles, sites Web Flash Catalyst, conception graphique d’interfaces Flex, outil de génération d'applets Flash FreeHand, illustration vectorielle (ce logiciel n'est plus commercialisé, au profit d'Illustrator) FrameMaker, mise en page ImageReady, création d'images pour le Web (ce logiciel n'est plus commercialisé, au profit de Fireworks) LiveCycle, outil destiné à la gouvernance des systèmes d'entreprise tel que l'éditique LiveMotion (ce logiciel n'est plus commercialisé) GoLive, création et gestion de sites Internet (ce logiciel n'est plus commercialisé, au profit de Dreamweaver) Muse,…"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Application",
+  "siege": "San Jose, United States",
+  "site": "https://www.adobe.com",
+  "dirigeant": "Dr. Anil S. Chakravarthy (CEO, President & Director)",
+  "resume_en": "Adobe Inc. operates as a technology company worldwide. The Digital Media segment offers products and services that enable individuals, teams, and enterprises to create, publish, and promote content. This segment serves photographers, video editors, graphic and experience designers, game developers, content creators, students, marketers, business owners, knowledge workers, and consumers. The Digital Experience segment provides an integrated platform; and products, services, and solutions that enable brands and businesses to create, manage, execute, measure, monetize, and optimize customer experiences from analytics to commerce. This segment serves marketers, advertisers, agencies, publishers, merchandisers, merchants, web analysts, data scientists, developers, and executives across the C-suite. The Publishing and Advertising segment offers e-learning, technical document publishing, web conferencing, document and forms platform, web application development, printing, and Adobe Advertising solutions. It also provides consulting, training, customer management, technical support, and learning services. The company offers its solutions to enterprise customers, and businesses and consumers; and licenses its products to end-user customers through app stores and website at adobe.com.",
+  "capitalisation": 77984006144,
+  "chiffre_affaires": 26641999872,
+  "ebitda": 10204000256,
+  "resultat_net": 7293000192,
+  "marge_nette": 0.27374,
+  "marge_operationnelle": 0.35388002,
+  "croissance_ca": 0.108,
+  "roe": 0.61327,
+  "dette_fp": 0.53803,
+  "per": 11.856213,
+  "per_prev": 6.494538,
+  "rendement_div": 0.0,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "BAE Systems",
+  "url": "https://fr.wikipedia.org/wiki/BAE_Systems",
+  "description_courte": "entreprise britannique du secteur de la défense et de l'aérospatial",
+  "resume": "BAE Systems est une entreprise britannique travaillant dans les secteurs de la défense et de l'aérospatial, dont le siège social se trouve à Frimley (Surrey). L'entreprise a également des intérêts en Amérique du Nord via sa filiale BAE Systems Inc. L'entreprise est née le 30 novembre 1999 par le rapprochement de l'ancienne British Aerospace (BAe) et de Marconi Electronic Systems (MES). BAE Systems est l'héritier de nombreuses entreprises de la défense et de l'aéronautique, dont The Marconi Company, A. V. Roe Company, ou encore de Havilland, et British Aircraft Corporation, coréalisateur du Concorde. Depuis sa création BAE Systems s'est désengagé de certaines activités européennes en se retirant notamment d'Airbus, EADS Astrium, AMS, Atlas Elektronik. BAE Systems participe à différents projets comme le F-35 Lightning II et l'Eurofighter Typhoon. BAE Systems se classe en 2026 au cinquième rang mondial pour la production d'armement.",
+  "activites": [
+   {
+    "titre": "Produits",
+    "texte": "BAE Systems, via sa division Military Air & Information joue un rôle important dans la production d'avions militaires : les Eurofighter Typhoon, Panavia Tornado et autres bombardiers AV-8B Harrier II font partie des principaux appareils de la RAF. C'est également un des premiers partenaires du projet F-35 Ligthning II. Son avion d'entraînement BAe Hawk a été exporté dans de nombreux pays. En juillet 2006, le gouvernement britannique a déclassifié le HERTI (High Endurance Rapid Technology Insertion), avion sans pilote. L'entreprise a également des intérêts dans BAE Systems Regional Aircraft : si cette entreprise ne produit plus d'avions, elle continue d'assurer le service après-vente sur des produits comme les BAe 146/Avro, BAE ATP, Jetstream et autres BAE 748."
+   },
+   {
+    "titre": "Implantations",
+    "texte": "Les marchés domestiques sont, pour BAE Systems, l'Australie, l'Inde, l'Arabie Saoudite, le Royaume-Uni et les États-Unis"
+   },
+   {
+    "titre": "Filiale américaine",
+    "texte": "BAE Systems Inc. est la filiale américaine, dont le siège est à Arlington (Virginie). la filiale américaine réalise 36 % du chiffre d'affaires global de la société et emploie environ 32 300 personnes."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Aerospace & Defense",
+  "siege": "London, United Kingdom",
+  "effectif": 112400,
+  "site": "https://baesystems.com",
+  "dirigeant": "Dr. Charles Nicholas Woodburn CBE, Ph.D. (Group CEO & Executive Director)",
+  "resume_en": "BAE Systems plc provides defense, aerospace, and security solutions in the United States, the United Kingdom, the Middle East, Australia, Kingdom of Saudi Arabia, Europe, and internationally. The company operates through five segments: Electronic Systems, Platforms & Services, Air, Maritime, and Cyber & Intelligence. The Electronic Systems segment offers electronic warfare systems, navigation systems, electro-optical sensors, military and commercial avionics, and precision guided solutions and communications systems, as well as space electronics, spacecraft, and ground and tactical systems. The Platforms & Services segment manufactures and sells combat vehicles, weapons, and munitions; and offers naval ship repair services, as well as operates and manages two government-owned and contractor-operated ammunition plants. The Air segment develops future combat air systems and falconworks alongside edgewing, and eurofighter and MBDA. The Maritime segment provides maritime and land services, including submarine, ship build, and support programs. The Cyber & Intelligence segment offers cyber security services for national security, central government, and government enterprises. The company was formerly known as British Aerospace plc and changed its name to BAE Systems plc in May 2000. BAE Systems plc was incorporated in 1979 and is headquartered in London, the United Kingdom.",
+  "capitalisation": 62868156416,
+  "chiffre_affaires": 29379999744,
+  "ebitda": 3752999936,
+  "resultat_net": 2112999936,
+  "marge_nette": 0.07192,
+  "marge_operationnelle": 0.09908,
+  "croissance_ca": 0.077,
+  "roe": 0.18626,
+  "dette_fp": 0.7295,
+  "per": 30.30986,
+  "per_prev": 22.474024,
+  "rendement_div": 0.00017771509,
+  "beta": -0.023,
+  "devise_comptes": "GBP"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Pernod Ricard",
+  "url": "https://fr.wikipedia.org/wiki/Pernod_Ricard",
+  "description_courte": "entreprise française spécialisée dans la fabrication et la distribution de vins et spiritueux",
+  "resume": "Pernod Ricard est une entreprise française fondée en décembre 1975 par la fusion de Pernod et de Ricard. Le groupe est spécialisé dans la fabrication et la distribution de vins et spiritueux. Coté en bourse, il commercialise de nombreuses marques d'alcool, dont le pastis Ricard, le rhum Malibu, les whiskys Jameson, Chivas, Ballantine’s et la vodka Absolut. Pernod Ricard est le numéro deux mondial des spiritueux, se positionnant derrière l'anglais Diageo (Guinness, Johnnie Walker, Smirnoff), et devant le porto-ricain Bacardí-Martini. Son siège est situé cours Paul-Ricard à Paris 8e.",
+  "activites": [
+   {
+    "titre": "Sociétés de marques",
+    "texte": "Au nombre de six, elles sont situées dans les pays d'origine de leur portefeuille. The Absolut Company : produit la vodka Absolut, mais également les liqueurs Malibu et Kahlúa. Chivas Brothers : produit une partie du portefeuille des whiskies du groupe. Martell Mumm Perrier-Jouët : produit les marques de cognac Martell et de champagnes Mumm et Perrier-Jouët. Irish Distillers : produit des whiskeys en Irlande, notamment Jameson. Pernod Ricard Winemakers (anciennement appelé Premium Wine Brands) : produit les vins premium du Groupe et des spiritueux locaux en Australie, en Espagne, en Argentine et dans la zone Pacifique. Havana Club International : produit la marque de rhum Havana Club."
+   },
+   {
+    "titre": "Conflit de droits autour de la marque Havana Club",
+    "texte": "Pernod Ricard exploite la marque Havana Club en joint-venture avec l'entreprise d'État cubaine Corporación Cuba Ron. Du fait de l'expropriation de Bacardí à la suite de la révolution cubaine de 1959, le droit d'usage de la marque est contesté aux États-Unis."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Beverages - Wineries & Distilleries",
+  "siege": "Paris, France",
+  "effectif": 16006,
+  "site": "https://www.pernod-ricard.com",
+  "dirigeant": "Mr. Alexandre  Ricard (CEO, MD & Chairman)",
+  "resume_en": "Pernod Ricard SA produces and sells wines and spirits worldwide. The company offers whiskey, vodka, gin, rum, liqueur and bitters, champagne, tequila and mezcal, and aperitif under the brands Ricard, Mumm, Perrier-Jouët, Martell, Malibu, Ballantine's, Chivas, Beefeater, Jameson, Havana Club, Royal Salute, The Glenlivet, Absolut, KI NO BI, The Chuan, Midleton Very Rare, Rabbit Hole, Royal Salute, Secret Speyside, Avion, Elyx Vodka, L'Orbe, Italicus, Lillet, Pernod, Suze, Augier, Malfy, Jefferson's, Lot No. 40, Powers, Redbreast, Smooth Ambler, TX, Method & Madness, Monkey 47, Plymouth Gin, Ceder's, Green Spot, Aberlour, Scapa, Altos, Del Maguey, Ostoya, Pastis 51, ARARAT, Seagram's Gin, Kahlúa, J.P. Wiser's, Ramazzotti, 100 Pipers, Blenders Pride, Imperial Blue, Royal Stag, Imperial, Longitude 77, Long John, Passport Scotch, Something Special, Olmeca, and Wyborowa. It also provides non-alcoholic beverages under the Seagram's, Beefeater, Cinzano Spritz, Suze Tonic, Ramazzotti Arancia, Almave Ambar, Almave Blanco, Lillet Blanc, and Pacific brand names. Pernod Ricard SA was founded in 1805 and is headquartered in Paris, France.",
+  "capitalisation": 17989947392,
+  "chiffre_affaires": 9404000256,
+  "ebitda": 2624000000,
+  "resultat_net": 1203000064,
+  "marge_nette": 0.12792,
+  "marge_operationnelle": 0.25702,
+  "croissance_ca": -0.132,
+  "roe": 0.07563,
+  "dette_fp": 0.76644,
+  "per": 14.97694,
+  "per_prev": 12.110507,
+  "rendement_div": 0.065133035,
+  "beta": 0.501,
+  "devise_comptes": "EUR"
+ }
+}

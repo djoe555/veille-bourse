@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Crédit agricole",
+  "url": "https://fr.wikipedia.org/wiki/Cr%C3%A9dit_agricole",
+  "description_courte": "réseau français de banques coopératives et mutualistes",
+  "resume": "Le Crédit agricole est une banque française proposant des services financiers à l'échelle internationale. En 2018, le groupe possède le plus grand réseau de banques coopératives et mutualistes au monde, dont trente-neuf caisses régionales de Crédit agricole en France. En 2026, il est la neuvième plus importante banque au monde en termes d'actifs et la deuxième française après BNP Paribas. Officiellement créé en 1894 pour faciliter les investissements de l’agro-industrie et historiquement organisé selon un système mutualiste entre les différentes caisses régionales avec le soutien de l'État, il est devenu, à partir de la fin du XXe siècle, un groupe bancaire privé, généraliste et international, coté via sa holding Crédit agricole SA au CAC 40 de la bourse de Paris.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Diversified",
+  "siege": "Montrouge, France",
+  "effectif": 79848,
+  "site": "https://www.credit-agricole.com",
+  "dirigeant": "Mr. Olivier  Belorgey Ph.D. (Deputy CEO & Finance Director of Crédit Agricole CIB)",
+  "resume_en": "Crédit Agricole S.A. provides retail and corporate banking, insurance, and investment banking products and services in France, Italy, rest of the European Union, rest of Europe, North America, Central and South America, Africa, the Middle East, the Asia Pacific, and Japan. It operates in five segments: Asset Gathering, Large Customers, Specialized Financial Services, French Retail Banking  LCL, and International Retail Banking. The company offers savings/retirement, death and disability/creditor/group, and property and casualty insurance products; asset management; investment solutions; banking products and services, savings, wealth management, payment, cash flow management, and online banking services; personal finance and mobility; and specialized financial services. It also provides investment banking, structured finance, international trade finance, commercial banking, capital market, and syndication services; leasing, factoring, and energy and territorial financing; and asset servicing solutions for investment products, as well as various asset classes, such as execution, clearing, forex, security lending, custody, depositary banking, fund administration, middle-office outsourcing, fund distribution, and issuer services. In addition, the company offers property services, including transactions, rental, rental management, condominium trustee, and renovation under the Square Habitat brand; property development and management; and low-carbon electricity production.",
+  "capitalisation": 47300771840,
+  "chiffre_affaires": 27381999616,
+  "resultat_net": 6246000128,
+  "marge_nette": 0.26038998,
+  "marge_operationnelle": 0.41637,
+  "croissance_ca": 0.065,
+  "roe": 0.09335,
+  "per": 7.555556,
+  "per_prev": 6.394583,
+  "rendement_div": 0.10735712,
+  "beta": 0.784,
+  "devise_comptes": "EUR"
+ }
+}

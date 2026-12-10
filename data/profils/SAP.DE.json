@@ -1,0 +1,46 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "SAP (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/SAP_(entreprise)",
+  "description_courte": "entreprise allemande, éditeur de logiciel",
+  "resume": "SAP SE est une entreprise allemande de droit européen (SE signifiant Societas Europaea en latin), qui conçoit et vend des logiciels, notamment des systèmes de gestion et de maintenance, principalement à destination des entreprises et des institutions dans le monde entier. Son produit le plus connu est le progiciel de gestion intégré SAP ERP. SAP est le premier éditeur de logiciels en Europe et le quatrième dans le monde. Il est la première capitalisation boursière allemande, devant Volkswagen ou Mercedes. Son siège se trouve à Walldorf, en Allemagne.",
+  "activites": [
+   {
+    "titre": "Activités et marchés",
+    "texte": "SAP opère dans trois zones géographiques : Europe/Moyen-Orient/Afrique (EMEA), Amériques (le siège de SAP America, qui regroupe Amérique du Nord et Amérique latine, se trouve à Newtown Square, en Pennsylvanie), et Asie/Pacifique/Japon (APJ, qui regroupe Japon, Australie, Inde et plusieurs autres pays d’Asie). SAP dispose également d’un réseau de 115 filiales, et de cabinets de recherche et développement. SAP se concentre sur six secteurs : procédés industriels de fabrication, d’assemblage, de distribution et de services aux consommateurs, services financiers et publics. La société propose plus de 25 produits aux grandes entreprises et plus de 550 pour les petites et moyennes entreprises. Les différents départements opérationnels de SAP sont divisés en trois catégories : recherche et développement, activités de terrain et assistance aux consommateurs."
+   },
+   {
+    "titre": "Produits",
+    "texte": "La suite logicielle intégrée de gestion d'entreprise de SAP, Business Suite, comprend cinq applications pour les entreprises. Outre ses principaux produits ERP, l'entreprise commercialise des logiciels de base de données (notamment SAP HANA) et des technologies d'infrastructure cloud. SAP propose notamment la SAP Cloud Infrastructure (SCI), sa plateforme d'infrastructure en tant que service (IaaS) permettant l'exploitation de charges de travail SAP et tierces, en complément des services disponibles sur les clouds des hyperscaleurs. Pour répondre aux exigences de souveraineté numérique, l'entreprise déploie des solutions de « cloud souverain » destinées au secteur public et aux industries réglementées. En France, ce positionnement s'appuie notamment sur un partenariat avec Bleu (codétenu par Orange et Capgemini) pour proposer les solutions SAP dans un environnement certifié SecNumCloud."
+   },
+   {
+    "titre": "Services",
+    "texte": "SAP compte plus de 388 000 clients dans le monde, et 140 000 installations dans 130 pays. SAP voit la collaboration entre 91 000 employés, dont 15 000 consultants et formateurs et 7 700 techniciens de service et de maintenance. SAP se dote aussi de 185 000 employés vacataires, 77 centres de formation, 7 centres d’assistance internationaux et 9 centres de développement d’applications et de contenu."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Application",
+  "siege": "Walldorf, Germany",
+  "effectif": 113076,
+  "site": "https://www.sap.com",
+  "dirigeant": "Mr. Christian  Klein (CEO & Member of Executive Board)",
+  "resume_en": "SAP SE, together with its subsidiaries, provides enterprise application and business solutions worldwide. It offers SAP Business AI; SAP S/4HANA that provides software capabilities for finance, risk and project management, procurement, manufacturing, supply chain and asset management, and research and development; SAP SuccessFactors solutions for human resources, including HR, time, payroll, talent and employee experience management, and analytics and planning; and spend management solutions that covers direct and indirect spend, travel and expense, and external workforce management. The company also provides SAP customer experience solutions; SAP Business Technology platform that enables customers and partners to build, integrate, and automate applications; and SAP Business Network, a business-to-business collaboration platform that helps digitalize key business processes across the supply chain and enables communication between trading partners. In addition, it offers SAP Signavio to help customers to discover, analyze, and understand business process operations; industry solutions that provide customers and partners with industry-specific solutions; and SAP LeanIX to visualize enterprise architecture, assess interdependencies and the potential impact of IT modernization, and manage the transition toward the target landscape.",
+  "capitalisation": 215374528512,
+  "chiffre_affaires": 39387000832,
+  "ebitda": 12254000128,
+  "resultat_net": 8040000000,
+  "marge_nette": 0.20413,
+  "marge_operationnelle": 0.29121,
+  "croissance_ca": 0.132,
+  "roe": 0.18178,
+  "dette_fp": 0.22789,
+  "per": 26.430595,
+  "per_prev": 22.10005,
+  "rendement_div": 0.012938619,
+  "beta": 0.728,
+  "devise_comptes": "EUR"
+ }
+}

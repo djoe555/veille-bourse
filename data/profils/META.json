@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Meta (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Meta_(entreprise)",
+  "description_courte": "société technologique multinationale américaine",
+  "resume": "Meta ou Meta Platforms, anciennement connue sous le nom de Facebook Inc., est une multinationale américaine dirigée par Mark Zuckerberg. Propriétaire de Facebook, WhatsApp et Instagram, elle est un des géants du Web, regroupés sous l'acronyme GAFAM, aux côtés de Google, Apple, Amazon et Microsoft (le « F » fait référence à « Facebook », le premier nom de Meta). Elle est fondée en 2004 par Zuckerberg et ses camarades de Harvard. Reposant à ses débuts sur le réseau social Facebook dont Facebook Messenger, l'entreprise se développe et acquiert Instagram, WhatsApp et Oculus VR. Zuckerberg détient 13 % du capital, mais dispose d'actions spéciales lui assurant 60 % des droits de vote, soit le contrôle absolu de l'entreprise et de son conseil d'administration.",
+  "activites": [
+   {
+    "titre": "2012-2021 : développement mondial et intégration des services",
+    "texte": "En février 2014, Facebook annonce l'acquisition de WhatsApp pour 21,9 milliards de dollars, dont 4,59 milliards comptant et 223,7 millions en échange d'actions. Le 25 mars 2014, Facebook annonce l'acquisition d'Oculus VR, la société à l'origine du casque de réalité virtuelle Oculus Rift, pour deux milliards de dollars, dont 400 millions comptant (le reste étant payé en action Facebook). Facebook s'intéresse également de près aux nouvelles technologies. Ainsi, en 2014, Mark Zuckerberg participe avec l'acteur Ashton Kutcher et l'entrepreneur Elon Musk à une levée de fonds pour soutenir les activités de Vicarious, startup spécialisée dans l'intelligence artificielle. Le groupe a d'ailleurs recruté en décembre 2013, Yann Le Cun, l'un des spécialistes français de l'intelligence artificielle et de la robotique, pour diriger son laboratoire de recherche consacré à ce domaine."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Communication Services",
+  "industrie": "Internet Content & Information",
+  "siege": "Menlo Park, United States",
+  "effectif": 66775,
+  "site": "https://www.meta.com",
+  "dirigeant": "Mr. Mark Elliot Zuckerberg (Founder, Chairman & CEO)",
+  "resume_en": "Meta Platforms, Inc. engages in the development of products that enable people to connect and share with friends and family through mobile devices, personal computers, virtual reality (VR) headsets, and AI glasses in the United States, Canada, Europe, Asia-Pacific, and internationally. It operates through two segments, Family of Apps (FoA) and Reality Labs (RL). The FoA segment offers Facebook, which enables people to build community through feed, reels, stories, groups, marketplace, and other; Instagram that brings people closer through Instagram feed, stories, reels, live, and messaging; Messenger, a messaging application for people to connect with friends, family, communities, and businesses across platforms and devices through text, audio, and video calls; Meta AI, an assistant that's available across apps, as a stand-alone app, on AI glasses, and on the web; Threads, an application for text-based updates and public conversations; and WhatsApp, a messaging application that is used by people and businesses to communicate and transact. The RL segment provides virtual and augmented reality products, including consumer hardware, software, and content that help people feel connected, as well as Meta Quest devices that enable social experiences across gaming, fitness, entertainment, and more.",
+  "capitalisation": 1657517899776,
+  "chiffre_affaires": 241605001216,
+  "ebitda": 116190003200,
+  "resultat_net": 75249000448,
+  "marge_nette": 0.31145,
+  "marge_operationnelle": 0.37777,
+  "croissance_ca": 0.261,
+  "roe": 0.32264,
+  "dette_fp": 0.42161000000000004,
+  "per": 21.788305,
+  "per_prev": 18.235569,
+  "rendement_div": 0.0032249643,
+  "beta": 1.258,
+  "devise_comptes": "USD"
+ }
+}

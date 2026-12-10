@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Eni",
+  "url": "https://fr.wikipedia.org/wiki/Eni",
+  "description_courte": "entreprise pétrolière italienne",
+  "resume": "L'Ente nazionale idrocarburi (Eni) est une société italienne d'hydrocarbures créée en 1953 sous la présidence d’Enrico Mattei. Elle a été privatisée en 1998. L’État italien conserve une minorité du capital (environ 30 %). Elle est présente dans les secteurs du pétrole, du gaz naturel, de la pétrochimie, de la biochimie, de la production et la commercialisation d’énergie électrique à partir de combustibles fossiles, de cogénération et de sources renouvelables. Présente dans 62 pays, son effectif est de 32 349 salariés. Son chiffre d’affaires s’est élevé à 82,20 milliards d’euros en 2025. Eni, première société italienne par sa capitalisation boursière, est en 2008 le cinquième groupe pétrolier mondial (par chiffre d’affaires) derrière ExxonMobil, BP, Shell et TotalEnergies. En 2025, Eni se classe à la 104e place dans la liste des entreprises mondiales de Fortune 500 par le chiffre d'affaires et à la 205e place dans la liste de Forbes Global 2000 pour capitalisation boursière. Eni figurait aussi dans le Top 100 Global Energy Leaders de Thomson Reuters et dans le Top 25 de Thomson Reuters pour le secteur Oil & Gas. Eni est dirigé par Giuseppina Di Foggia (président depuis le 6 mai 2026) et Claudio Descalzi (directeur général depuis le 9 mai 2014).",
+  "activites": [
+   {
+    "titre": "Organisation",
+    "texte": "Eni est organisée en trois grandes divisions opérationnelles : Exploration & production : recherche et production d’hydrocarbures ; Gas & Power : gaz et électricité ; Refining & Marketing : raffinage et commercialisation de produits pétroliers. Le groupe pétrolier italien Eni est tourné à la fois vers la production et la distribution d'hydrocarbures. Le filiales principales sont : Azule Energy Angola SpA (anciennement Eni Angola SpA), regroupe les activités angolaises en amont, GNL et solaire d'Eni et BP ; Enibioch4in, production de biométhane ; Eni Next LLC, Société de capital-risque d'entreprise du groupe Eni ; Eni Plénitude, 100 %, vente de gaz naturel et d'électricité aux particuliers et aux entreprises."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas Integrated",
+  "siege": "Rome, Italy",
+  "effectif": 32349,
+  "site": "https://www.eni.com",
+  "dirigeant": "Mr. Claudio  Descalzi (CEO, GM & Director)",
+  "resume_en": "Eni S.p.A. operates as an integrated energy company in Italy, Other European Union, Rest of Europe, the United States, Asia, Africa, and internationally. The company engages in exploration, development, extracting, manufacturing, trading, and marketing crude oil and natural gas, oil-based fuels, chemical products, and gas-fired power, as well as energy products from renewable sources. The company operates through Exploration & Production; Global Gas & LNG Portfolio and Power; Refining and Chemicals; Enilive; Plenitude; and Corporate and Other Activities segments. The company engages in research, development, and production of oil, condensates, and natural gas. It is also involved in the supply and sale of wholesale natural gas through pipelines; electricity; and international transport, and purchase and marketing of liquefied natural gas. In addition, the company supplies bio-feedstock and crude oil; and stores, produces, distributes, and markets biofuels, oil products, biomethane, basic chemical and petrochemical products, intermediates, plastics and elastomers, and other chemicals, as well as provides smart mobility solutions and services. Further, the company engages in the retail marketing of gas, power, and related services; production and wholesale sale of electricity from renewable plants; and building and managing a network of charging points for electric vehicles. Eni S.p.A. was founded in 1953 and is headquartered in Rome, Italy.",
+  "capitalisation": 69722038272,
+  "chiffre_affaires": 97282998272,
+  "ebitda": 14659999744,
+  "resultat_net": 6893000192,
+  "marge_nette": 0.079,
+  "marge_operationnelle": 0.08464,
+  "croissance_ca": 0.267,
+  "roe": 0.1314,
+  "dette_fp": 0.69219,
+  "per": 16.70068,
+  "per_prev": 8.328951,
+  "rendement_div": 0.010951126,
+  "beta": 0.246,
+  "devise_comptes": "EUR"
+ }
+}

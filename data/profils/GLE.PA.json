@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Société générale",
+  "url": "https://fr.wikipedia.org/wiki/Soci%C3%A9t%C3%A9_g%C3%A9n%C3%A9rale",
+  "description_courte": "banque française",
+  "resume": "La Société générale est une banque universelle française, et l'une des plus anciennes du pays, fondée en 1864 par Paulin Talabot et Eugène Schneider. Son siège social est situé au 29, boulevard Haussmann, à Paris, dans un immeuble inscrit monument historique. Cotée en Bourse et membre du CAC 40, elle figure parmi les banques d'importance systémique mondiale. En 2026, elle est la quatrième banque française en matière d'actifs totaux, la septième d'Europe et la 21e mondiale. Grande banque de dépôt à la Belle Époque, elle est nationalisée en 1945 puis privatisée en 1987. Elle se développe ensuite à l'international et rachète le Crédit du Nord en 1997. En 2008, une perte de 4,9 milliards d'euros attribuée à l'un de ses opérateurs de marché, Jérôme Kerviel, donne lieu à l'affaire Kerviel. En 2026, le groupe emploie environ 110 000 salariés dans 58 pays. Ses activités sont organisées en trois pôles. Le premier réunit la banque de détail en France, dont la banque en ligne BoursoBank, la banque privée et l'assurance. Le deuxième regroupe la banque de financement et d'investissement. Le troisième rassemble la banque de détail à l'international, la mobilité, avec Ayvens, et les financements spécialisés. La Société générale est dirigée par Slawomir Krupa depuis 2023 et présidée par William Connelly depuis 2026.",
+  "activites": [
+   {
+    "titre": "Recentrage des activités avec l'arrivée de Slawomir Krupa (2023-)",
+    "texte": "Le nouveau directeur général, Slawomir Krupa, souhaite se débarrasser des activités peu rentables qui en outre handicapent le fonctionnement de la banque. En juin 2023, la Société générale annonce se retirer de plusieurs pays africains en vendant des filiales, à savoir le Congo, la Guinée-Équatoriale, la Mauritanie et le Tchad, tout en conservant ses activités dans 13 autres pays parmi lesquels la Côte d'Ivoire, le Cameroun ou le Sénégal. La filiale congolaise est cédée à l'État congolais en décembre 2023, et celle du Tchad à Coris Bank International en janvier 2024. En avril 2024, la banque annonce la conclusion d'un accord pour céder ses filiales de banque et d'assurance au Maroc au groupe Saham pour 745 millions d'euros. La cession est finalisée en décembre 2024."
+   },
+   {
+    "titre": "Activités",
+    "texte": "Le groupe Société générale compte environ 110 000 salariés, de 143 nationalités, présents dans 58 pays. Il est organisé en trois pôles d'activité, intégrant des offres ESG pour l'ensemble de ses clients."
+   },
+   {
+    "titre": "Mobilité, Banque de détail et Services financiers internationaux",
+    "texte": "Ce pôle regroupe les banques de détail à l'international, notamment la Komerční banka en République tchèque, la BRD en Roumanie et plusieurs filiales en Afrique, ainsi que les activités de mobilité et de financements spécialisés. Il comprend Ayvens, spécialiste de la location longue durée et de la gestion de flottes, qui gère environ 3,2 millions de véhicules fin 2025."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "Paris, France",
+  "effectif": 110000,
+  "site": "https://www.societegenerale.com",
+  "dirigeant": "Mr. Slawomir  Krupa (CEO & Director)",
+  "resume_en": "Société Générale Société anonyme provides banking and financial services to individuals, corporates, and institutional clients in Europe and internationally. It operates through French Retail, Private Banking and Insurance; International Retail, Mobility and Leasing Services; and Global Banking and Investor Solutions. The company offers retail banking services, such as consumer credit, vehicle leasing and fleet management, online banking, wealth management, and equipment and vendor finance services; and insurance products, including home, vehicle, family, health, and mortgage insurance. It also provides corporate and investment banking, securities, clearing services, execution, prime brokerage, and custody services; and consumer finance, advisory and financing, and asset management and private banking services. Société Générale Société anonyme was incorporated in 1864 and is headquartered in Paris, France.",
+  "capitalisation": 48239058944,
+  "chiffre_affaires": 26538000384,
+  "resultat_net": 6032000000,
+  "marge_nette": 0.25601,
+  "marge_operationnelle": 0.35933,
+  "croissance_ca": 0.076,
+  "roe": 0.09625,
+  "per": 8.178615,
+  "per_prev": 7.2371755,
+  "rendement_div": 0.025528809,
+  "beta": 0.966,
+  "devise_comptes": "EUR"
+ }
+}
