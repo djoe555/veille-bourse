@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Krones",
+  "url": "https://fr.wikipedia.org/wiki/Krones",
+  "description_courte": "entreprise allemande d'embouteillage et de conditionnement d'aliments",
+  "langue": "fr",
+  "resume": "Krones est une entreprise allemande productrice de lignes pour l'embouteillage (soutirage) et le conditionnement d'aliments liquides et boissons, produits pharmaceutiques, cosmétiques et chimiques dans des bouteilles plastiques (en PET), en verre et en canettes. L'entreprise fabrique des machines d'étirage-soufflage pour la fabrication de bouteilles PET, des lignes d'embouteillage, des étiqueteuses, des laveuses de bouteilles, des pasteurisateurs, des dispositifs de contrôle, des machines à emballer et des palettiseurs. Ceci est complété par un système de flux de matières (logistique) et de processus pour la production de boissons (brasseries, laiteries et siroperies). Par ailleurs, des projets complets de fabrication d'usine ont été réalisés dans l'industrie des boissons. Elle fait partie du SDAX.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Industrial Machinery",
+  "siege": "Neutraubling, Germany",
+  "effectif": 21411,
+  "site": "https://www.krones.com",
+  "dirigeant": "Mr. Thomas  Ricker (CEO, Chief Sales Officer & Chairman of Executive Board)",
+  "resume_en": "Krones AG, together with its subsidiaries, plans, develops, manufactures, and sells machines and lines for the fields of process, filling, and packaging technology in Germany, the rest of Europe, the Middle East, the Asia Pacific, China, the Americas, and internationally. It operates in three segments: Filling and Packaging Technology, Process Technology, and Intralogistics. The Filling and Packaging Technology segment offers machines and systems for producing PET bottles; recycling systems for converting used plastic bottles into food-grade recycled materials. The Process Technology segment supplies machines and lines for producing and processing beer, soft drinks, fruit juices, milk, dairy drinks, and alternative proteins; and provides water treatment solutions and components under the Evoguard and Ampco Pumps brands. The Intralogistics segment is involved in the planning and design of automated warehousing, and order-picking and material flow systems with automated guided vehicle systems and matching software tools. It also provides system and software solutions. The company also offers logistics systems, and custom IT and digitalization solutions that manage and optimize all production processes. It serves beverage producers; and companies from the food, chemical, pharmaceutical, and cosmetic industries. Krones AG was founded in 1951 and is headquartered in Neutraubling, Germany.",
+  "capitalisation": 3235130624,
+  "chiffre_affaires": 5656069120,
+  "ebitda": 561299008,
+  "resultat_net": 304788000,
+  "marge_nette": 0.05389,
+  "marge_operationnelle": 0.07727,
+  "croissance_ca": 0.003,
+  "croissance_bpa": 0.186,
+  "roe": 0.14194,
+  "cours_ref": 102.4,
+  "objectif": 137.7,
+  "recommandation": "buy",
+  "nb_analystes": 10,
+  "dette_fp": 0.03253,
+  "per": 10.502564,
+  "per_prev": 9.867464,
+  "rendement_div": 0.026565464,
+  "beta": 0.997,
+  "devise_comptes": "EUR"
+ }
+}

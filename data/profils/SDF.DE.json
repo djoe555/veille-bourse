@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "K+S",
+  "url": "https://fr.wikipedia.org/wiki/K%2BS",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "K+S est une entreprise minière allemande spécialisée dans la fourniture de potasse et de sel gemme pour des applications industrielles et agricoles. K+S est principalement active en Europe et en Amérique du Sud, elle emploie environ 14 000 personnes de par le monde, et fait partie de l'indice allemand MDAX.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "K+S signifie \"Kali und Salz\" (Potasse et Sel en allemand), deux matières premières qui sont au cœur de l’activité du groupe. Le groupe K+S est l’un des principaux fournisseurs mondiaux de fertilisants spéciaux et standards. Sur le marché du sel, K+S est le premier producteur mondial, avec une présence en Europe et en Amérique du Nord et du Sud. Le groupe K+S emploie plus de 15 000 personnes dans le monde et réalise un chiffre d’affaires d’environ 4 milliards d’euros en 2013. K+S est coté sur toutes les places boursières allemandes et est inscrit au DAX depuis le 22 septembre 2008."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Agricultural Inputs",
+  "siege": "Kassel, Germany",
+  "effectif": 11314,
+  "site": "https://www.kpluss.com",
+  "dirigeant": "Dr. Christian H. Meyer (Chairman of Board of Executive Directors)",
+  "resume_en": "K+S Aktiengesellschaft, together with its subsidiaries, operates as a supplier of mineral products for the agricultural, industrial, pharma, consumer, and community sectors in Europe, Germany, North America, South America, Asia, Africa, and Oceania. The company offers potassium chloride for crops, such as grain, corn, rice, soybeans, and sugar cane; fertilizer specialties that are used for crops with magnesium and sulfur requirements, including rapeseed, sugar beet, and potatoes, as well as for chloride-sensitive specialty crops such as citrus, grapes, coffee, almond trees, and vegetables; and water-soluble fertilizers for use in fertigation of fruit and vegetables under the KALISOP, KORN-KALI, ROLLKALI, PATENTKALI, ESTA KIESERIT, GRANUAID, MAGNESIA-KAINIT, SOLUMOP, SOLUSOP, SOLUCMS, EPSO TOP, EPSO MICROTOP, EPSO COMBITOP, EPSO PROFITOP, and EPSO BORTOP brands. It also provides soil, fertigation, foliar fertilizers, natural rock salt, high-purity vaccum salt and mineral salt mixtures, potassium chloride, potassium sulphate, Epsom salt, minerals for pets and livestock, potassium, magnesium, salt, salt licks for farm and wild animals, sodium chloride, salt tablets, and vacuum salt granules under the k-DRILL, KaSa, SOLSEL, NUTRIKS, AXAL PRO, REGINET, Regesal, Marina, Marina Plus, Solea, and APISAL brands.",
+  "capitalisation": 2177856000,
+  "chiffre_affaires": 3905999872,
+  "ebitda": 1357299968,
+  "resultat_net": 926499968,
+  "marge_nette": 0.23719999,
+  "marge_operationnelle": 0.25909,
+  "croissance_ca": 0.062,
+  "roe": 0.19434,
+  "cours_ref": 12.16,
+  "objectif": 16.09167,
+  "recommandation": "hold",
+  "nb_analystes": 12,
+  "dette_fp": 0.15874,
+  "per": 2.3843138,
+  "per_prev": 10.429979,
+  "rendement_div": 0.0056864335,
+  "beta": 0.352,
+  "devise_comptes": "EUR"
+ }
+}

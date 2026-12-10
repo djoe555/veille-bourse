@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Evonik",
+  "url": "https://fr.wikipedia.org/wiki/Evonik",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Evonik Industries AG est une entreprise allemande présente dans la chimie et en tant que façonnier dans l'industrie pharmaceutique. Le siège social de Evonik Industries se situe à Essen dans le Land de Rhénanie-du-Nord - Westphalie. L'entreprise, présente dans plus de cent pays, est constituée d'environ trente-et-un mille collaborateurs et a un chiffre d'affaires annuel de 14,1 milliards d'euros. En 2009, le président du conseil d’administration est l'ancien ministre allemand de l'économie et des technologies, Werner Müller. Le PDG actuel est Christian Kullmann. Evonik est l'un des principaux sponsors du Borussia Dortmund jusqu'en 2025.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Specialty Chemicals",
+  "siege": "Essen, Germany",
+  "effectif": 30319,
+  "site": "https://evonik.com",
+  "dirigeant": "Dr. Claus  Rettig (Interim CEO & Deputy Chairman of the Management Board)",
+  "resume_en": "Evonik Industries AG operates as a chemicals company in the Asia-Pacific, Europe, the Middle East, Africa, and the Americas. It operates through the Advanced Technologies, Custom Solutions, and Infrastructure segments. The Advanced Technologies segment provides polymers for medical applications; crosslinkers; hydrogen peroxide, a sterilizing agent for cleaning silicon wafers and a bleaching agent for the paper and textile industries; fumed and precipitated silicas and silanes for the automotive, tire, electronics, and cosmetics industries; and D-/L-methionine and lysine for animal nutrition. Its Custom Solutions segment provides additives for coatings, adhesives, sealants, polyurethane foams, and lubricants for the cosmetic, cleaning, and pharmaceutical industries. The Infrastructure segment engages in the infrastructure activities and offers butadiene, MTBE, butene-1, isononanol, and DINP for use in the plastic and packaging industries, production of rubber and fuels, and as plasticizers in the construction and automotive sectors. The company was founded in 1847 and is headquartered in Essen, Germany.",
+  "capitalisation": 8760799232,
+  "chiffre_affaires": 14547000320,
+  "ebitda": 1592999936,
+  "resultat_net": 174000000,
+  "marge_nette": 0.01196,
+  "marge_operationnelle": 0.05362,
+  "croissance_ca": 0.128,
+  "roe": 0.0223,
+  "cours_ref": 18.8,
+  "objectif": 18.84167,
+  "recommandation": "hold",
+  "nb_analystes": 12,
+  "dette_fp": 0.489,
+  "per": 50.810806,
+  "per_prev": 12.459572,
+  "rendement_div": 0.05235602,
+  "beta": 0.528,
+  "devise_comptes": "EUR"
+ }
+}

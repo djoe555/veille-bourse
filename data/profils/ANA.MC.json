@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Acciona",
+  "url": "https://fr.wikipedia.org/wiki/Acciona",
+  "description_courte": "entreprise de construction espagnole",
+  "langue": "fr",
+  "resume": "Acciona est une entreprise espagnole, spécialisée notamment dans le BTP et l'immobilier, ainsi que dans l'énergie (en particulier l'énergie renouvelable) et la logistique. Elle a construit notamment Nevada Solar One, la troisième centrale solaire au monde.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Engineering & Construction",
+  "siege": "Madrid, Spain",
+  "effectif": 69659,
+  "site": "https://www.acciona.com",
+  "dirigeant": "Mr. Jose Manuel Entrecanales Domecq (Executive Chairman, CEO & MD)",
+  "resume_en": "Acciona, S.A., together with its subsidiaries, provides energy and infrastructure solutions in Spain and internationally. It develops, constructs, operates, and maintains wind, solar photovoltaic, hydropower, thermal solar, and biomass plants, as well as offers energy storage, renewable energy supply, energy efficiency, self-consumption, green hydrogen, and electric mobility solutions; and designs, develops, manufactures, and distributes wind turbines. The company also engages in the construction and development of civil engineering infrastructure projects, including roads, highways and motorways, bridges, tunnels, railways and railway services, and metros and trams, as well as ports and water channels, airports and airport services, freight forwarding, data center, and substation and transmission lines; water solutions, such as waste water treatment and reuse, desalination, drinking water, integral water cycle, and water for agriculture; and social services for healthcare, university campuses, and ecosystem restoration. In addition, it is involved in the provision of sustainable cities solutions comprising efficient building, circular economy, urban ecosystems, museums and universal exhibitions, immersive experiences, and event design and management; development of housing projects, hotels and holiday resorts, fit outs, offices, and industrial properties; and fund management and stock brokerage. The company was incorporated in 1916 and is headquartered in Madrid, Spain.",
+  "capitalisation": 10300387328,
+  "chiffre_affaires": 21895999488,
+  "ebitda": 1424999936,
+  "resultat_net": 360000000,
+  "marge_nette": 0.01644,
+  "marge_operationnelle": 0.02905,
+  "croissance_ca": 0.04,
+  "croissance_bpa": -0.841,
+  "roe": 0.10446,
+  "cours_ref": 193.6,
+  "objectif": 224.86,
+  "recommandation": "hold",
+  "nb_analystes": 10,
+  "dette_fp": 2.26024,
+  "per": 29.244715,
+  "per_prev": 17.200373,
+  "rendement_div": 0.02955021,
+  "beta": 0.814,
+  "devise_comptes": "EUR"
+ }
+}

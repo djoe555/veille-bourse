@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Genmab",
+  "url": "https://fr.wikipedia.org/wiki/Genmab",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Genmab est une entreprise danoise de biotechnologie basée à Copenhague.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Biotechnology",
+  "siege": "Copenhagen, Denmark",
+  "effectif": 3244,
+  "site": "https://www.genmab.com",
+  "dirigeant": "Dr. Jan G.J. van de Winkel Ph.D. (Co-Founder, President & CEO)",
+  "resume_en": "Genmab A/S, a biotechnology company, develops antibody-based products and product candidates for the treatment of cancer and other diseases in Denmark. The company markets EPKINLY and TEPKINLY for adult patients with relapsed or refractory (R/R) diffuse large b-cell lymphoma (DLBCL), large B-cell lymphoma, and follicular lymphoma (FL); and Tivdak for adult patients with recurrent/metastatic cervical cancer with disease progression on or after chemotherapy. It is also developing Epcoritamab for R/R DLBCL and FL, first line DLBCL and FL, B-cell non-Hodgkin lymphoma, R/R chronic lymphocytic leukemia and Richter's syndrome, and aggressive mature B-cell neoplasms in pediatric patients; tisotumab vedotin for solid tumors; Acasunlimab for solid tumors and non-small cell lung cancer (NSCLC); Rinatabart Sesutecan for platinum resistant ovarian cancer and solid tumors; GEN1059, GEN1055, and GEN1057 for solid tumors; and GEN1286 for advanced solid tumors. In addition, the company offers DARZALEX/DARZALEX FASPRO for multiple myeloma (MM) and light-chain Amyloidosis; RYBREVANT for NSCLC; TECVAYLI and TALVEY for R/R MM; Kesimpta for Relapsing multiple sclerosis; and TEPEZZA for thyroid eye disease. Further, it is developing Amivantamab for recurrent/metastatic head and neck cancer, and advanced or metastatic colorectal cancer; Amlenetug for multiple system atrophy; Inclacumab for vaso-occulsive crises in sickle cell diseases; and Mim8 for hemophilia A.",
+  "capitalisation": 244662026240,
+  "chiffre_affaires": 4296000000,
+  "ebitda": 1356000000,
+  "resultat_net": 729000000,
+  "marge_nette": 0.16969,
+  "marge_operationnelle": 0.30633,
+  "croissance_ca": 0.161,
+  "croissance_bpa": -0.147,
+  "roe": 0.12066,
+  "cours_ref": 3960.0,
+  "objectif": 4345.3755,
+  "recommandation": "buy",
+  "nb_analystes": 15,
+  "dette_fp": 0.8207800000000001,
+  "per": 52.624584,
+  "per_prev": 34.754066,
+  "rendement_div": 0.0,
+  "beta": 0.516,
+  "devise_comptes": "USD"
+ }
+}

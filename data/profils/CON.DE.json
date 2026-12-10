@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Continental AG",
+  "url": "https://fr.wikipedia.org/wiki/Continental_AG",
+  "description_courte": "Groupe allemand fondé en 1871 à Hanovre, spécialisé dans la sous-traitance automobile et la transformation du caoutchouc",
+  "langue": "fr",
+  "resume": "Continental AG est un équipementier automobile allemand créé en 1871 dont le siège est à Hanovre. Connue principalement pour ses pneumatiques (branche pneumatique), cette multinationale fabrique également des pièces automobiles (branche automobile) et se consacre au recyclage de caoutchouc (ContiTech).",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "En septembre 2018, le groupe affichait un effectif de plus de 244 000 personnes réparties dans 60 pays à travers le monde, Continental AG est composé de cinq grandes divisions : Continental pneumatiques (CA : 10,4 milliards €, effectif : 48 955 personnes) ContiTech (élastomères techniques, CA : 5,4 milliards €, effectif : 42 648 personnes) Automotive Group : Chassis & Safety, Vitesco Technologies (Powertrain), Interior (systèmes électroniques, CA : 24,5 milliards €, effectifs : 124 753 personnes ). De plus, depuis le rachat de la division Automotive du groupe Siemens VDO en 2007, le CA annuel du groupe est passé de 13 à 24 milliards d'euros. L'ensemble des synergies stratégiques entre ces deux groupes a permis à ce nouvel ensemble de devenir le 4e équipementier mondial."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Auto Parts",
+  "siege": "Hanover, Germany",
+  "effectif": 75985,
+  "site": "https://www.continental.com",
+  "dirigeant": "Mr. Christian  Kotz (Chairman of the Executive Board & CEO)",
+  "resume_en": "Continental Aktiengesellschaft manufactures tire and develops and produces solutions for automotive manufacturers, industrial, and end customers worldwide. It provides tires for cars, trucks, buses, two-wheel, and specialist vehicles, as well as digital tire monitoring and management systems; and engages in the retail of tires. The company also develops solutions for industrial applications made from rubber, metal, and textiles; hoses, conveyor belts, air springs, and drive belts; and surface materials for energy, mining, agriculture, construction, as well as interior and exterior design, and automotive sectors. The company was formerly known as Continental-Caoutchouc- und Gutta-Percha Compagnie. Continental Aktiengesellschaft was founded in 1871 and is headquartered in Hanover, Germany.",
+  "capitalisation": 14884445184,
+  "chiffre_affaires": 18371000320,
+  "ebitda": 3480999936,
+  "resultat_net": 831000000,
+  "marge_nette": 0.04572,
+  "marge_operationnelle": 0.13968,
+  "croissance_ca": -0.114,
+  "roe": 0.18716,
+  "cours_ref": 74.42,
+  "objectif": 80.91667,
+  "recommandation": "buy",
+  "nb_analystes": 12,
+  "dette_fp": 1.41733,
+  "per": 18.840506,
+  "per_prev": 11.101249,
+  "rendement_div": 0.035554383,
+  "beta": 1.241,
+  "devise_comptes": "EUR"
+ }
+}

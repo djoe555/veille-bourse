@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "RTL Group",
+  "url": "https://fr.wikipedia.org/wiki/RTL_Group",
+  "description_courte": "groupe média",
+  "langue": "fr",
+  "resume": "RTL Group signifiant groupe de Radio Télévision Luxembourg, est une entreprise audiovisuelle internationale germano-luxembourgeoise, ayant son siège principal à Luxembourg et un siège administratif à Cologne. Le groupe exploite 86 chaînes de télévision et 42 stations de radio en Allemagne, en France et dans d’autres pays d'Europe. Il compte également des services de streaming, des sociétés de production audiovisuelles et divers services numériques. L'entreprise actuelle est fondée en 2000 par Bertelsmann, le Groupe Bruxelles Lambert (GBL) et Pearson. L'actionnaire Bertelsmann, basé dans la ville allemande de Gütersloh, détient aujourd’hui un peu plus de 75 % de RTL Group, lequel, en tant que filiale du groupe Bertelsmann, représente plus d'un tiers de son chiffre d'affaires et lui assure une large part de ses bénéfices. Ses filiales multimédias comme RTL Deutschland, Groupe M6, RTL Hungary et Fremantle sont les divisions principales de RTL Group.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "RTL Group exploite des chaînes de télévision, des stations de radio et des services de streaming, produit des contenus audiovisuels, propose des services numériques et opère également dans la vente de publicité. Toutes les activités sont réparties dans 14 domaines. Les principales divisions de RTL Group sont RTL Deutschland, Groupe M6, Fremantle. Divimove, RTL Hungary, RTL Luxembourg et d'autres entreprises sont regroupées sous les « activités diverses », tout comme la participation minoritaire de RTL Group dans Atresmedia, une entreprise audiovisuelle leader en Espagne."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Communication Services",
+  "industrie": "Broadcasting",
+  "siege": "Luxembourg, Luxembourg",
+  "effectif": 11931,
+  "site": "https://company.rtl.com",
+  "dirigeant": "Mr. Clement  Schwebig (CEO & Executive Director)",
+  "resume_en": "RTL Group S.A. operates as an entertainment company. The company operates television (TV) channels and radio stations; and provides streaming services, including RTL+, Videoland, and M6+ in France, Germany, Spain, Luxembourg, Hungary, and the Netherlands. It is also involved in radio and digital publishing business. In addition, the company operates Fremantle, a producer and distributor of scripted and unscripted content; Bedrock, a streaming tech business; Smartclip, an ad-tech business; and social media business under the We Are Era name. The company was founded in 1924 and is based in Luxembourg, Luxembourg. RTL Group S.A. operates as a subsidiary of Bertelsmann Capital Holding GmbH.",
+  "capitalisation": 4632112640,
+  "chiffre_affaires": 6127000064,
+  "ebitda": 535000000,
+  "resultat_net": 90000000,
+  "marge_nette": 0.16207,
+  "marge_operationnelle": 0.05174,
+  "croissance_ca": 0.039,
+  "croissance_bpa": 0.485,
+  "roe": 0.02695,
+  "cours_ref": 30.7,
+  "objectif": 34.43167,
+  "recommandation": "none",
+  "nb_analystes": 6,
+  "dette_fp": 0.36246,
+  "per": 52.0339,
+  "per_prev": 11.280792,
+  "rendement_div": 0.1821192,
+  "beta": 0.704,
+  "devise_comptes": "EUR"
+ }
+}

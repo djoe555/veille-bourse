@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Fresenius",
+  "url": "https://fr.wikipedia.org/wiki/Fresenius",
+  "description_courte": "entreprise allemande spécialisée dans les soins de santé",
+  "langue": "fr",
+  "resume": "Fresenius est une entreprise allemande spécialisée dans les soins de santé qui fait partie du DAX. En 2006, le groupe Fresenius emploie 104 872 personnes à travers le monde, pour un chiffre d’affaires de 10,8 milliards d’euros. En 2016, le groupe Fresenius emploie 232 873 personnes pour un chiffre d'affaires de 29,083 milliards d'euros.",
+  "activites": [
+   {
+    "titre": "Organisation et activité",
+    "texte": "Fresenius est organisé en quatre groupements d'activités : Fresenius Medical Care, spécialisée dans les soins rénaux, tels que les produits de dialyse, les unités de soins en dialyse et les thérapies extracorporelles. Elle n'est détenue qu'à 30 % par Fresenius. Fresenius Kabi, spécialisée dans les produits médicaux tels que la nutrition entérale et parentérale, les colloïdes, les perfusion et transfusion et l'anesthésie. Fresenius Helios, gestionnaire d'établissements de soins médicaux. Fresenius Vamed, conception, construction et exploitation de projets de santé tel que des centres de soins thermaux."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Care Facilities",
+  "siege": "Bad Homburg vor der Höhe, Germany",
+  "effectif": 179493,
+  "site": "https://www.fresenius.com",
+  "dirigeant": "Mr. Michael  Sen (CEO, President & Chairman of Management Board of Fresenius Management SE)",
+  "resume_en": "Fresenius SE & Co. KGaA, a health care company, provides products and services for chronically ill patients in North America, Europe, the Asia-Pacific, Latin America, and Africa. It operates through Fresenius Kabi and Fresenius Helios segments. The Fresenius Kabi segment offers products for therapy and care of critically and chronically ill patients, including biopharmaceuticals, clinical nutrition, MedTech products, intravenously administered generic drugs, and IV fluids. It also provides biosimilar drugs; enteral and parenteral nutrition products; and medical technologies that include disposables, infusions pumps, apheresis machines, cell therapy devices, and other products. The Fresenius Helios segment operates hospitals, medical care centers, occupational health centers, prevention centers, and outpatient health centers, as well as provision of medical diagnostics. The company has a strategic collaboration with SAP SE and Avelios Medical GmbH for the development of a cloud-native, modular hospital information system that enables digitalization of clinical and administrative processes with AI integration. The company was formerly known as Fresenius SE and changed its name to Fresenius SE & Co. KGaA in January 2011. Fresenius SE & Co. KGaA was founded in 1912 and is based in Bad Homburg vor der Höhe, Germany.",
+  "capitalisation": 28657512448,
+  "chiffre_affaires": 23608999936,
+  "ebitda": 3097400064,
+  "resultat_net": 1591000064,
+  "marge_nette": 0.06561,
+  "marge_operationnelle": 0.099259995,
+  "croissance_ca": 0.059,
+  "croissance_bpa": 0.065,
+  "roe": 0.082650006,
+  "cours_ref": 50.88,
+  "objectif": 61.1,
+  "recommandation": "strong_buy",
+  "nb_analystes": 14,
+  "dette_fp": 0.57044,
+  "per": 17.9788,
+  "per_prev": 13.221629,
+  "rendement_div": 0.019984772,
+  "beta": 0.732,
+  "devise_comptes": "EUR"
+ }
+}

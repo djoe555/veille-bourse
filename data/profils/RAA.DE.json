@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Rational",
+  "url": "https://fr.wikipedia.org/wiki/Rational",
+  "description_courte": "fabricant allemand d'équipements de cuisine industriels",
+  "langue": "fr",
+  "resume": "Rational AG est un fabricant et détaillant allemand d'équipements de cuisine commerciaux et industriels pour la préparation thermique des aliments. L'entreprise est basée à Landsberg am Lech, en Allemagne, et a été fondée par Siegfried Meister en 1973. Elle opère dans le monde entier et possède 25 filiales en Europe, Asie, Amérique du Nord et Amérique du Sud, ainsi que sept succursales en Allemagne.",
+  "activites": [
+   {
+    "titre": "Produits",
+    "texte": "La gamme de produits de Rational comprend les fours mixtes iCombi Pro et iCombi Classic ainsi que l'iVario Pro. Dans la cuisine, l'iVario peut remplacer le basculeur, la poêle, la chaudière ou la friteuse. Les appareils peuvent être mis en réseau et commandés via la plateforme ConnectedCooking. Cela permet par exemple de contrôler numériquement les menus ou la gestion des recettes. La plateforme permet de visionner des vidéos de cuisine et de présenter des recettes issues d'une bibliothèque de recettes. Les fours mixtes représentent environ 90 % des ventes d'appareils de l'entreprise, la distribution de la ligne iVario représente environ 10 % du chiffre d'affaires. Il s'agit d'un autre type d'appareil qui est produit en Alsace. Les combi-vapeurs sont produits et testés dans l'usine de Landsberg am Lech."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Industrial Machinery",
+  "siege": "Landsberg am Lech, Germany",
+  "effectif": 2920,
+  "site": "https://www.rational-online.com",
+  "dirigeant": "Dr. Peter  Stadelmann (Chairman of Executive Board & CEO)",
+  "resume_en": "RATIONAL Aktiengesellschaft engages in the development, production, and sale of cooking systems for industrial kitchens in Germany, Austria, Switzerland, United States, Canada, Mexico, China, Japan, and South Korea. The company offers iCombi Pro; iCombi Classic; combi ovens; iVario Pro, a multi-functional cooking system; The iHexagon; and ConnectedCooking, a digital kitchen management solution. It also provides accessories, care products, service parts, and services. The company serves restaurants and hotels; catering, such as company canteens, hospitals, schools, universities, military facilities, prisons, and retirement homes; and quick service restaurants, caterers, supermarkets, bakeries, snack outlets, butchers' shops, service stations, and delivery services. It sells its products through independent distribution partners. The company was founded in 1973 and is headquartered in Landsberg am Lech, Germany.",
+  "capitalisation": 7060769792,
+  "chiffre_affaires": 1315027968,
+  "ebitda": 370198016,
+  "resultat_net": 272444992,
+  "marge_nette": 0.20718001,
+  "marge_operationnelle": 0.26396,
+  "croissance_ca": 0.065,
+  "croissance_bpa": 0.104,
+  "roe": 0.30512,
+  "cours_ref": 621.0,
+  "objectif": 790.5,
+  "recommandation": "buy",
+  "nb_analystes": 14,
+  "dette_fp": 0.02321,
+  "per": 25.682383,
+  "per_prev": 24.25948,
+  "rendement_div": 0.025098039,
+  "beta": 1.213,
+  "devise_comptes": "EUR"
+ }
+}

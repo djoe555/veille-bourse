@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Accor",
+  "url": "https://fr.wikipedia.org/wiki/Accor",
+  "description_courte": "groupe hôtelier français",
+  "langue": "fr",
+  "resume": "Accor est un groupe hôtelier français fondé en 1967 par Gérard Pélisson et Paul Dubrule qui possède, gère et franchise des hôtels, des stations touristiques et des résidences de vacances. Accor est le premier groupe hôtelier en Europe et le sixième à l’échelle mondiale. Il possède un portefeuille de quarante-cinq marques dans les segments luxe (Raffles, Fairmont, Sofitel…), premium (Adagio Premium, MGallery, Pullman, Swissôtel…), milieu de gamme (Novotel, Mercure, Adagio Original…) et économique (Ibis, hôtel F1, Adagio Access…). Le groupe est présent dans plus de 110 pays et emploie près de 380 000 personnes. À fin juin 2026, il compte 5 835 hôtels et 881 928 chambres. Depuis 2016, Accor engage une diversification de ses actifs vers les nouveaux services hôteliers : résidences de luxe (Onefinestay), bureaux partagés (Wojo, Mamaworks), conciergerie (John Paul), restauration et évènements (Potel & Chabot, Paris Society), et offres de services informatiques (D-Edge, Gekko, VeryChic, Adoria, Astore, ResDiary). Le groupe est coté à la Bourse de Paris et fait partie du CAC 40. Son siège social est basé à Issy-les-Moulineaux.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "L'entreprise Accor est un groupe hôtelier qui possède, gère et franchise des hôtels, stations touristiques et résidences de vacances. Accor compte plus de 40 enseignes hôtelières qui couvrent une majeure partie de l'offre hôtelière. Ces enseignes sont présentes dans plus de 110 pays. À fin juin 2026, le groupe compte 5 835 hôtels et 881 928 chambres. Il emploie près de 380 000 personnes. 83 % du parc hôtelier d'Accor en France est sous franchise (surtout des Ibis, Ibis Styles, Ibis Budget et Mercure). Accor est le premier groupe hôtelier en Europe et le sixième à l'échelle mondiale. Basée à Issy-les-Moulineaux, la société Accor fait partie du CAC 40 à la Bourse de Paris. Accor met à disposition des bureaux privés et des espaces de cotravail sur le site Wojo (anciennement Nextdoor) et dans ses hôtels en France et à l’international."
+   },
+   {
+    "titre": "Activité de lobbying en France",
+    "texte": "Pour l'année 2017, Accor déclare à la Haute Autorité pour la transparence de la vie publique exercer des activités de lobbying en France pour un montant compris entre 100 000 et 200 000 euros. Alors que pour la même période, une enquête des journalistes de Bastamag comptabilise pour 850 000 euros de dépenses de lobbying en France."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Lodging",
+  "siege": "Issy-les-Moulineaux, France",
+  "effectif": 17337,
+  "site": "https://group.accor.com",
+  "dirigeant": "Mr. Sebastien Marie Christophe Bazin (Group Chairman, CEO & Member of Management Board)",
+  "resume_en": "Accor SA operates a chain of hotels worldwide. The company operates through Premium, Midscale and Economy; and Luxury & Lifestyle segments. Its Premium, Midscale and Economy segment includes the Ibis, Novotel, Mercure, Swissôtel, Mövenpick, and Pullman brands operating in Europe and North Africa, the Middle East, Africa, the Asia-Pacific, the Americas, and China. The company Luxury & Lifestyle segment includes the Raffles and Fairmont, Sofitel, MGallery and Emblems, and Ennismore brands. It also owns, leases, manages, and franchises hotels. In addition, the company provides discount card programs; catering and event management; digital, hotel booking, and concierge services; and other services in events, fine dining, and entertainment, as well as operation of performance venues and coworking spaces. Further, it offers hotel management, personnel, procurement, treasury and management, IT, advertising, and other advice services. Accor SA was incorporated in 1960 and is headquartered in Issy-les-Moulineaux, France.",
+  "capitalisation": 11437381632,
+  "chiffre_affaires": 5654000128,
+  "ebitda": 1033000000,
+  "resultat_net": 230000000,
+  "marge_nette": 0.058369998,
+  "marge_operationnelle": 0.15582,
+  "croissance_ca": 0.005,
+  "croissance_bpa": -0.588,
+  "roe": 0.07958,
+  "cours_ref": 50.4,
+  "objectif": 55.35882,
+  "recommandation": "buy",
+  "nb_analystes": 17,
+  "dette_fp": 1.06677,
+  "per": 43.44828,
+  "per_prev": 19.004885,
+  "rendement_div": 0.026637727,
+  "beta": 0.806,
+  "devise_comptes": "EUR"
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Valmet",
+  "url": "https://fr.wikipedia.org/wiki/Valmet",
+  "description_courte": "entreprise finlandaise",
+  "langue": "fr",
+  "resume": "Valmet Corporation est une entreprise finlandaise spécialisée dans les équipements pour les industries de la pâte, du papier et de l'énergie. Le siège social de Valmet est à Espoo, en Finlande et ses actions sont cotées à la bourse d'Helsinki.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Valmet est l’un des principaux fabricants mondiaux de machines et matériel pour l’industrie forestière. Valmet offre procédés, machines, équipements, services, papier, habillages de machines et de filtres pour les industries de la pâte, du papier et de la génération d’énergie. L’offre couvre la totalité du cycle de vie du procédé, en particulier les lignes de production neuves, les reconstructions et les services. Le segment comprend quatre branches d’activité : Papier, Fibres, Énergie et Services. Valmet est un fournisseur global de lignes de fabrication de pâte, de carton et de tissu, couvrant la totalité des procédés depuis la fabrication de la pâte jusqu’à l’emballage des bobines finies. Valmet a fourni plus de 1 500 machines à papier et les équipements pour plus de 800 lignes de production de pâte dans le monde entier."
+   },
+   {
+    "titre": "Organisation",
+    "texte": "Valmet a divisé ses activités en cinq zones géographiques: Amérique du Nord, Amérique du Sud, EMEA, Chine et Asie et Pacifique. Elle opère dans 30 pays et emploie environ 12 000 personnes. Les principaux sites de production de Valmet sont celui de Rautpohja à Jyväskylä, de Karlstad et Sundsvall en Suède ainsi Xi'an à Shanghaï en Chine. En 2017, Valmet emploie 4 600 personnes en Finlande, dont 1 300 dans les industries manufacturières. Le site de Rautpohja conçoit des machines à papier et à carton, fabrique des composants clés et assemble les machines à livrer en Europe. L’activité de Valmet comprend quatre secteurs d’activité: services, pâte à papier et énergie, papiers et automatisation."
+   },
+   {
+    "titre": "Produits et Services",
+    "texte": "En plus des pièces de rechange et des services d’expert et de maintenance, le secteur d’activité Valmet offre à ses clients : Lignes et équipements de fabrication de pâte chimique Lignes et équipements de fabrication de pâte mécanique Lignes et machines de fabrication de papier et carton et reconstructions Lignes et machines de fabrication de tissu et reconstructions Centrales de production d’énergie et chaudières de récupération de produits chimiques, évaporateurs, systèmes d’épuration de fumées et environnementaux, reconstruction et modernisation de chaudières, centrales à biomasse Services d’expert et de maintenance Toiles et filtres pour les industries de la pâte, du papier, de l’énergie et de l’exploitation minière."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Industrial Machinery",
+  "siege": "Espoo, Finland",
+  "effectif": 19400,
+  "site": "https://www.valmet.com",
+  "dirigeant": "Mr. Thomas  Hinnerskov M.Sc. (CEO & President)",
+  "resume_en": "Valmet Oyj develops and supplies process technologies, automation, and services for the pulp, paper, and energy industries in North America, Latin America, EMEA, China, and Asia-Pacific. It operates through two segments: Process Performance Solutions and Biomaterial Solutions and Services. The Process Performance Solutions segment delivers flow control technologies and automation systems, ranging from individual measurements to full plant-wide solutions. The Biomaterial Solutions and Services segment serves global producers in the pulp, paper, packaging, tissue, and bioenergy industries, providing complete production lines, key process islands; and a full range of lifecycle services, enabling improvements in fiber yield, energy and water efficiency, emissions, and operational uptime. It offers automation systems, distributed control systems, industrial applications, analyzers and measurements, industrial internet solutions, automation services, valves, pumps, and valve automation soultions. The company also provides technologies for pulp, energy, circularity, packaging, paper, and tissue, including rebuilds, upgrades, conversions, and maintenance services. In addition, the company develops digital solutions for remote or on-site monitoring and predictive maintenance. It serves pulp, board and paper, energy and industrial gas, biomaterials and fuel, chemical, and mineral industries. Valmet Oyj was founded in 1750 and is headquartered in Espoo, Finland.",
+  "capitalisation": 5206402048,
+  "chiffre_affaires": 5397000192,
+  "ebitda": 685000000,
+  "resultat_net": 284000000,
+  "marge_nette": 0.05262,
+  "marge_operationnelle": 0.100609995,
+  "croissance_ca": 0.05,
+  "croissance_bpa": -0.174,
+  "roe": 0.1125,
+  "cours_ref": 28.26,
+  "objectif": 32.75,
+  "recommandation": "buy",
+  "nb_analystes": 6,
+  "dette_fp": 0.72586,
+  "per": 18.232258,
+  "per_prev": 11.834914,
+  "rendement_div": 0.04700557,
+  "beta": 1.108,
+  "devise_comptes": "EUR"
+ }
+}

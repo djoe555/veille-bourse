@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Puig (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Puig_(entreprise)",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Puig (\\put͡ʃ\\) est une société internationale consacrée aux secteurs des parfums, des cosmétiques, et de la mode. Elle a été fondée en 1914 à Barcelone, Espagne, par Antonio Puig Castelló. Elle est dirigée par la famille Puig. Aussi bien dans le secteur de la mode que dans celui des parfums, elle travaille avec les marques Carolina Herrera, Nina Ricci et Paco Rabanne. Dans le secteur de la mode, elle est l’actionnaire majoritaire de Jean Paul Gaultier. Dans le domaine des parfums, elle produit sous licence des marques telles Comme des Garçons, Prada ou Valentino entre autres.",
+  "activites": [
+   {
+    "titre": "Marques de parfums",
+    "texte": "Puig possède plusieurs marques de parfum : Nina Ricci, Carolina Herrera, Paco Rabanne, Comme des Garçons, Antonio Banderas, Shakira, Mango, Adolfo Dominguez, Agatha Ruiz de la Prada, Payot (cosmétiques de luxe, revendus en 2014 ne fait plus partie du groupe PUIG), Jean Paul Gaultier, Massimo Dutti, Victorio & Lucchino."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Household & Personal Products",
+  "siege": "Barcelona, Spain",
+  "effectif": 12079,
+  "site": "https://www.puig.com",
+  "dirigeant": "Mr. Jose Manuel Albesa Muniesa (CEO & Director)",
+  "resume_en": "Puig Brands, S.A. operates in the beauty and fashion industry in Europe, the Middle East, Africa, the Americas, and the Asia-Pacific. The company operates through three segments: Fragrance and Fashion, Makeup, and Skincare. The Fragrance and Fashion segment designs, develops, and markets fragrances in various forms, including eau de parfum sprays and colognes, lotions, powders, creams, candles, and soaps, that are based on a particular fragrance, as well as clothing, footwear and accessories under the Carolina Herrera, Jean Paul Gaultier, Nina Ricci, Rabanne, Byredo, Christian Louboutin, Dries Van Noten, L'Artisan Parfumeur, Penhaligon's, Adolfo Domínguez, and Banderas brands. The Makeup segment engages in the creation, marketing, and sale of a range of cosmetic products, such as foundations, concealers, lipsticks, lip glosses, eyeliners, blushes, mascaras, and eyeshadows under the Carolina Herrera, Charlotte Tilbury, Rabanne, Byredo, Christian Louboutin, and Dries Van Noten brands. The Skincare segment offers cleansers, toners, moisturizers, serums, body care, exfoliators, acne, and oil correctors, facial masks, and sun care products under the Uriage, Apivita, Dr.Barbara Sturm, Kama Ayurveda, Loto del Sur, and Charlotte Tilbury brands. It sells its products in department stores, warehouses, pharmacies, drug stores, travel retail, spas, and Puig's own shops through digital channels, brands' own e-commerce, and distributors.",
+  "capitalisation": 12561413120,
+  "chiffre_affaires": 5096397824,
+  "ebitda": 975297024,
+  "resultat_net": 581502976,
+  "marge_nette": 0.1141,
+  "marge_operationnelle": 0.16555001,
+  "croissance_ca": 0.024,
+  "croissance_bpa": -0.044,
+  "roe": 0.15607001,
+  "cours_ref": 22.3,
+  "objectif": 22.22667,
+  "recommandation": "buy",
+  "nb_analystes": 15,
+  "dette_fp": 0.44466,
+  "per": 21.650486,
+  "per_prev": 18.373266,
+  "rendement_div": 0.01849255,
+  "beta": 0.145,
+  "devise_comptes": "EUR"
+ }
+}

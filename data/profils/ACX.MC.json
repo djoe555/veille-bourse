@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Acerinox",
+  "url": "https://fr.wikipedia.org/wiki/Acerinox",
+  "description_courte": "entreprise",
+  "langue": "fr",
+  "resume": "Acerinox est un producteur et distributeur espagnol d'aciers inoxydables laminés à chaud et à froid.",
+  "activites": [
+   {
+    "titre": "Implantations",
+    "texte": "Les usines du groupe sont en Espagne (Ponferrada - province de Léon, Los Barrios près de Cadix et Igualada près de Barcelone, en Afrique du sud et aux États-Unis (Kentucky). Les aciéries du groupe sont réputées pour être parmi les plus performantes au niveau mondial. En mai 1998 une fuite radioactive de césium-137 depuis l'usine de Los Barillos est observée."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Steel",
+  "siege": "Madrid, Spain",
+  "effectif": 9151,
+  "site": "https://www.acerinox.com",
+  "dirigeant": "Mr. Bernardo  Velazquez Herreros (CEO & Executive Director)",
+  "resume_en": "Acerinox, S.A., together with its subsidiaries, manufactures and distributes stainless steel and high-performance alloys in Spain, the United States, Africa, Asia, rest of Europe, and internationally. It operates through Stainless Steel and High-Performance Alloys segments. The company offers flat products, including slab, billet, black coil, plate, engraved coil/sheet, cold rolled coil and sheet, hot rolled coil and sheet, and circles; and stainless steel grades comprising austenitic, ferritic, duplex, and martensitic, as well as wire stainless steels for welding. It also provides long stainless steel products, such as wire, colour coated wire, reinforcement wire, wire rod, hexagonal wire rod, bar, hot rolled and cold rolled reinforcement bar, peeled bar, black bar, profiles, hot rolled reinforcement coil, and angles. In addition, the company offers high performance alloys, including nickel and nickel alloys, cobalt alloys, zirconium, special stainless steels, aluminum and copper, powder for 3D printing, and welding consumables. Its products are used for transport, industrial equipment and engineering, construction and infrastructure, food industry, household appliances and kitchenware, and energy and environmental technology applications. Acerinox, S.A. was incorporated in 1970 and is headquartered in Madrid, Spain.",
+  "capitalisation": 3555495424,
+  "chiffre_affaires": 5863513088,
+  "ebitda": 486735008,
+  "resultat_net": 114926000,
+  "marge_nette": 0.0196,
+  "marge_operationnelle": 0.05026,
+  "croissance_ca": 0.124,
+  "croissance_bpa": 2.4,
+  "roe": 0.04538,
+  "cours_ref": 14.27,
+  "objectif": 19.98462,
+  "recommandation": "buy",
+  "nb_analystes": 13,
+  "dette_fp": 1.09376,
+  "per": 26.92453,
+  "per_prev": 9.226393,
+  "rendement_div": 0.021364575,
+  "beta": 1.035,
+  "devise_comptes": "EUR"
+ }
+}

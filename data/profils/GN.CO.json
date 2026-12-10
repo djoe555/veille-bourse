@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "GN Store Nord",
+  "url": "https://en.wikipedia.org/wiki/GN_Store_Nord",
+  "description_courte": "Danish company",
+  "langue": "en",
+  "resume": "GN Store Nord A/S is a Danish manufacturer of hearing aids (GN ReSound/GN Hearing), speakerphones, videobars and headsets (Jabra (GN Audio) and SteelSeries). GN Store Nord A/S is listed on NASDAQ OMX Copenhagen (ISIN code DK0010272632).",
+  "activites": [
+   {
+    "titre": "Business",
+    "texte": "Today, the GN Group consists of GN Store Nord A/S, GN Hearing A/S, and GN Audio A/S. GN develops and manufactures intelligent hearing, audio, video, and gaming solutions. GN's offerings are marketed by the brands ReSound, Jabra, SteelSeries, Beltone, Interton, Danavox, and FalCom in more than 100 markets globally."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Consumer Electronics",
+  "siege": "Ballerup, Denmark",
+  "effectif": 7856,
+  "site": "https://www.gn.com",
+  "dirigeant": "Mr. Peter  Karlstromer (Chief Executive Officer)",
+  "resume_en": "GN Store Nord A/S provides hearing, audio, video, and gaming solutions in Denmark, Europe, North America, and internationally. The company operates through Hearing, Enterprise, and Gaming segments. The Hearing segment produces and sells hearing instruments and products. The Enterprise segment supplies audio and video devices for professional use. The Gaming segment produces gaming devices and peripherals. It offers its products under the ReSound, Beltone, Interton, Danavox, Jabra Enhance, Jabra, BlueParrott, FalCom, SteelSeries, and KontrolFreek brands. GN Store Nord A/S was founded in 1869 and is based in Ballerup, Denmark.",
+  "capitalisation": 18770745344,
+  "chiffre_affaires": 16519999488,
+  "ebitda": 1750000000,
+  "resultat_net": 350000000,
+  "marge_nette": -0.01677,
+  "marge_operationnelle": 0.10932,
+  "croissance_ca": 0.025,
+  "croissance_bpa": 3.832,
+  "roe": 0.03791,
+  "cours_ref": 129.4,
+  "objectif": 120.8,
+  "recommandation": "buy",
+  "nb_analystes": 11,
+  "dette_fp": 0.9987600000000001,
+  "per_prev": 28.611921,
+  "rendement_div": 0.0,
+  "beta": 1.328,
+  "devise_comptes": "DKK"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Henkel",
+  "url": "https://fr.wikipedia.org/wiki/Henkel",
+  "description_courte": "entreprise allemande",
+  "langue": "fr",
+  "resume": "Henkel AG & Co. KGaA est une entreprise allemande présente dans trois domaines d'activités : les détergents et l'entretien domestique (28 % du chiffre d’affaires en 2013), les cosmétiques (21 %), et les colles et adhésifs (50 %). Créé en 1876, Henkel détient des positions fortes, auprès des industriels comme des consommateurs, avec des marques comme Le Chat, Mir, Super Croix, X-TRA, Minidou, Schwarzkopf, Diadermine, Vademecum, Pritt, Pattex, Rubson ou encore Loctite. Employant 51 350 personnes, le groupe a réalisé un chiffre d’affaires de 18,714 milliards d’euros, soit une hausse des ventes de 3,5 % (organiquement : +3,1 %) et un résultat d’exploitation ajusté de 3,172 milliards d’euros en 2016. Les actions préférentielles Henkel sont listées à l’indice boursier allemand DAX.",
+  "activites": [
+   {
+    "titre": "Marques",
+    "texte": "Les marques internationales du groupe comme Fa ou Loctite, cohabitent avec des marques locales comme Le Chat ou Rubson. Les domaines d'application du groupe Henkel sont : entretien de la maison, bricolage, soin du corps, cosmétique ou encore adhésifs dans l'industrie du transport, de l’électronique ou de l’emballage. En 2008, Henkel possédait environ 750 marques au total et déclarait vouloir réduire ce portefeuille ; le groupe a confirmé cette intention lors de la présentation des résultats de 2019."
+   },
+   {
+    "titre": "Liste non exhaustive des marques",
+    "texte": "==== Colles et adhésifs ==== Loctite (Super Glue 3), une marque de colles fortes Metylan, une marque de colles pour papier peint, créée en 1953 Pattex, une marque de produits de collages divers, créée en 1956 Pritt, une marque de colles dédiées aux écoliers Rubson, une marque de produits pour lutter contre l’humidité, créée en 1957 Tangit, une marque de colles spéciales pour plomberie et sanitaires, créée en 1963 ==== Beauté et cosmétiques ==== Color Mask, la première coloration masque, créée en 2012 Couleur Ultime, une coloration réutilisable, créée en 2013 Denivit, une marque de dentifrice, créée en 1978 Diadermine, une marque de soins pour le visage, créée en 1904 Fa, une marque de soins pour le corps, créée en 1954 Gliss, une gamme de soins pour les cheveux abîmés, créée en 2011 Men Perfect, une marque de coloration cheveux pour hommes Mont Saint Michel parfums, une marque d’eaux de…"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Household & Personal Products",
+  "siege": "Düsseldorf, Germany",
+  "effectif": 47800,
+  "site": "https://www.henkel.com",
+  "dirigeant": "Dr. Carsten  Knobel (CEO & Chairman of the Management Board - Henkel Management AG)",
+  "resume_en": "Henkel AG & Co. KGaA, together with its subsidiaries, engages in the adhesive technologies and consumer brands businesses in Europe, India, the Middle East, Africa, North America, Latin America, the Asia Pacific. It offers adhesives, sealants, and functional coatings for various business areas, including packaging and consumer goods; mobility and electronics; and craftsmen, construction, and professional industries. The company also provides hair styling, hair colorants, and hair care products; and body care products, as well as distributes its products through brick-and-mortar stores, hair salons, and digital channels. In addition, it offers laundry and home care products, such as heavy-duty and specialty detergents, fabric softeners and laundry additives, and other fabric cleaning and fabric care products; dishwashing products; and hard surface and toilet cleaners. Further, the company provides household cleaners products. The company was founded in 1876 and is headquartered in Düsseldorf, Germany.",
+  "capitalisation": 35586396160,
+  "chiffre_affaires": 20440999936,
+  "ebitda": 3254000128,
+  "resultat_net": 1912999936,
+  "marge_nette": 0.09359,
+  "marge_operationnelle": 0.13879,
+  "croissance_ca": -0.005,
+  "croissance_bpa": -0.081,
+  "roe": 0.09395,
+  "cours_ref": 87.9,
+  "objectif": 84.84444,
+  "recommandation": "hold",
+  "nb_analystes": 18,
+  "dette_fp": 0.32159,
+  "per": 18.742004,
+  "per_prev": 14.786678,
+  "rendement_div": 0.023279352,
+  "beta": 0.497,
+  "devise_comptes": "EUR"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Jenoptik",
+  "url": "https://fr.wikipedia.org/wiki/Jenoptik",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Jenoptik est un groupe d’opto-électronique basé à Iéna, en Thuringe (Allemagne). Descendant de la société d’avant-guerre Zeiss. Les activités du groupe sont regroupées au sein de cinq branches : Systèmes optiques, Lasers & Traitement des matériaux, Métrologie industrielle, Sécurité routière et Défense & Systèmes civils.",
+  "activites": [
+   {
+    "titre": "Structure et activités du groupe",
+    "texte": "Branche Lasers & Traitement des matériaux Lasers : Structures de couches épitaxiales individuelles sur plaquettes Barres lasers & émetteurs simples de première qualité Lasers à diodes haute performance de grande fiabilité Lasers solides innovants (par ex. lasers verre, lasers à fibres) Systèmes laser à impulsion et à onde entretenue de grande puissance Systèmes de traitement laser : pour la découpe, le soudage et la perforation de matières plastiques, de métaux, de verre, de céramique et de matériaux semi-conducteurs pour le traitement – texturisation, suppression, séparation, perçage et dopage – de cellules solaires Branche Systèmes optiques Systèmes, modules et sous-ensembles optomécaniques et opto-électroniques Composants optiques enrobés complexes, asphères, filtres, lentilles cylindriques Composants optiques diffractifs et réfractifs, systèmes micro-optiques Systèmes et composants d…"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Electronic Components",
+  "siege": "Jena, Germany",
+  "effectif": 4001,
+  "site": "https://www.jenoptik.com",
+  "dirigeant": "Dr. Dominic  Dorfner (CEO & Chairman of Executive Board)",
+  "resume_en": "Jenoptik AG provides advanced photonic solutions and smart mobility solutions in Germany and internationally. The company operates through Semiconductor & Advanced Manufacturing, Biophotonics, Metrology & Production Solutions, and Smart Mobility Solutions segments. It provides imaging solutions and cameras, including microscope and thermographic camera, imaging modules, polymer-based camera modules, and miniaturized digital microscope subsystem; and laser and laser technology, such as laser ablation, scoring, cutting, and rangefinder, as well as laser OEM solutions comprising diode laser and disk laser technology, diode pumped disk lasers, laser systems, and LK heat sink. The company offers optics and microoptics, including objective lenses for laser material processing, customized and standardized objective lenses, polymer optics, and optical and microoptical components; optical shaft measuring systems, optical 3D measurement technology, optical in-line inspection, vision-systems, and ultra-fast opto-electronic probe card; and optoelectronics and optoelectronic systems comprising system partner for optoelectronic systems, customized-specific optoelectronic systems, optoelectronics assemblies and subsystems, light modulation, and photodiodes and LEDs.",
+  "capitalisation": 2042256000,
+  "chiffre_affaires": 1096545024,
+  "ebitda": 216519008,
+  "resultat_net": 100427000,
+  "marge_nette": 0.09109,
+  "marge_operationnelle": 0.1443,
+  "croissance_ca": 0.18,
+  "croissance_bpa": 0.595,
+  "roe": 0.09994,
+  "cours_ref": 35.68,
+  "objectif": 52.22222,
+  "recommandation": "buy",
+  "nb_analystes": 9,
+  "dette_fp": 0.4072,
+  "per": 20.38857,
+  "per_prev": 14.015516,
+  "rendement_div": 0.01103144,
+  "beta": 1.27,
+  "devise_comptes": "EUR"
+ }
+}

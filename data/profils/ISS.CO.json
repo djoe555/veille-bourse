@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "ISS (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/ISS_(entreprise)",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "ISS est une entreprise opérant dans les services d'infrastructures, spécialisée notamment dans le nettoyage, présente dans une trentaine de pays.",
+  "activites": [
+   {
+    "titre": "Activités et filiales en France",
+    "texte": "En 2012, le chiffre d'affaires de la société en France est de 1,2 milliard d'euros. Après avoir cédé ses activités Espaces Verts en 2015 et Hygiène/Prévention en 2019, son chiffre d'affaires est de 611 millions en 2021. En 2022, ISS emploie 18 000 salariés en France, et propose des prestations dans 3 domaines : Propreté : propreté et services associés des sites tertiaires, sites industriels, établissements de santé/zones à empoussièrement contrôlée, agro-alimentaire, transport Logistique & Production : délégation de production et logistique Facility Management : pilotage de plusieurs activités avec un interlocuteur unique autour des services aux occupants (gestion du courrier, factotum, propreté...) et du multi-technique (climatisation, chauffage, électricité) Marc De Oliveira est président d'ISS France depuis 2022."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Business Services",
+  "siege": "Søborg, Denmark",
+  "effectif": 260728,
+  "site": "https://www.issworld.com",
+  "dirigeant": "Mr. Kasper  Fangel (Group CEO & Member of the Executive Group Management Board)",
+  "resume_en": "ISS A/S operates as workplace experience and facility management company in the United Kingdom, Ireland, the United States, Canada, Switzerland, Germany, Australia, New Zealand, Türkiye, Spain, Denmark, and internationally. The company offers space office, space plus, and space production; transportation and infrastructure cleaning, food hygiene, and hospitality and cleaning services; and catering, fine dining and event catering; and micro-kitchens and vending services, as well as operates restaurants and pop-ups. It also provides security services comprising front of house, concierge and manned guarding, video surveillance, and technical services. In addition, the company offers support services, which include front desk and reception, meeting and conference management, switchboards and service desk, concierge, mail and courier, document, executive and administrative support, and experience curation and management services. Further, the company provides energy management, asset management, critical environments, and waste management services. Additionally, it designs and delivers workplace strategies and solutions, such as portfolio strategy, curated experience and workplace strategy, workplace and service design, relocation strategy, capital projects, and mental rebuild services. It serves financial and professional services, life science, and technology industries. ISS A/S was founded in 1901 and is headquartered in Søborg, Denmark.",
+  "capitalisation": 47541948416,
+  "chiffre_affaires": 87773003776,
+  "ebitda": 4757000192,
+  "resultat_net": 2787000064,
+  "marge_nette": 0.03175,
+  "marge_operationnelle": 0.04874,
+  "croissance_ca": 0.074,
+  "croissance_bpa": 0.271,
+  "roe": 0.28561002,
+  "cours_ref": 313.4,
+  "objectif": 335.76923,
+  "recommandation": "buy",
+  "nb_analystes": 13,
+  "dette_fp": 2.00733,
+  "per": 18.435293,
+  "per_prev": 13.620615,
+  "rendement_div": 0.010197579,
+  "beta": 0.8,
+  "devise_comptes": "DKK"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Carlsberg",
+  "url": "https://fr.wikipedia.org/wiki/Carlsberg",
+  "description_courte": "compagnie brassicole danoise",
+  "langue": "fr",
+  "resume": "Carlsberg est une compagnie brassicole danoise. Elle est le quatrième brasseur au monde (en 2011, part de marché mondial en volume de 5,6 %), et est présente dans près de 140 pays. Le siège social est à Valby, Copenhague. La principale bière de la compagnie est la Carlsberg, mais le groupe brasse aussi la Tuborg, ainsi que de nombreuses bières locales. Carlsberg emploie quelque 40 000 personnes. Le rachat de SABMiller par AB InBev le 10 octobre 2016 en a fait le troisième groupe brassicole mondial. Le groupe est contrôlé par la fondation Carlsberg.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Beverages - Brewers",
+  "siege": "Copenhagen, Denmark",
+  "effectif": 36056,
+  "site": "https://www.carlsberggroup.com",
+  "dirigeant": "Mr. Jacob  Aarup-Andersen (Group CEO & Member of Executive Board)",
+  "resume_en": "Carlsberg A/S produces and markets beer, soft drinks, and other beverage products in Western Europe, Asia, Central and Eastern Europe, India, and internationally. The company was founded in 1847 and is headquartered in Copenhagen, Denmark.",
+  "capitalisation": 133361623040,
+  "chiffre_affaires": 90293002240,
+  "ebitda": 18406000640,
+  "resultat_net": 6394999808,
+  "marge_nette": 0.07082,
+  "marge_operationnelle": 0.14849,
+  "croissance_ca": 0.026,
+  "croissance_bpa": 0.13,
+  "roe": 0.2044,
+  "cours_ref": 1009.0,
+  "objectif": 1087.3914,
+  "recommandation": "buy",
+  "nb_analystes": 23,
+  "dette_fp": 1.34191,
+  "per": 20.933609,
+  "per_prev": 14.319268,
+  "rendement_div": 0.02855736,
+  "beta": 0.624,
+  "devise_comptes": "DKK"
+ }
+}

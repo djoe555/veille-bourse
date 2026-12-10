@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Commerzbank",
+  "url": "https://fr.wikipedia.org/wiki/Commerzbank",
+  "description_courte": "banque allemande",
+  "langue": "fr",
+  "resume": "Commerzbank ou Commerzbank AG est une importante banque universelle allemande, dont le siège social est officiellement situé à Francfort-sur-le-Main depuis 1990, après avoir été successivement implantée à Hambourg (1870-1905), Berlin (1905-1945), une période de fragmentation d'après-guerre (1945-1958), puis à Düsseldorf (1958-1990). Elle fait partie des plus grandes institutions financières d'Allemagne. La Commerzbank fait partie des cinq plus grandes banques d'Allemagne. Depuis sa fondation en 1870, elle s'est développée grâce à plusieurs acquisitions, notamment celle de Dresdner Bank en 2008-2009, une opération de sauvetage grâce à laquelle le gouvernement allemand est devenu l'actionnaire de référence de l'entité combinée. Commerzbank est présente dans plus de 50 pays dans le monde. Elle emploie 48 500 employés, dont 8 100 en dehors de l'Allemagne qui s’occupent de plus de 8 millions de clients à travers le monde, notamment en Europe, en Asie et aux États-Unis. La banque compte plus de 11 millions de clients privés et de petites entreprises en Allemagne et plus de 70 000 entreprises, multinationales, prestataires de services financiers et clients institutionnels dans le monde entier. La banque finance près d'un tiers du commerce extérieur allemand. En Allemagne, Commerzbank dispose d’un réseau d'environ 800 agences.",
+  "activites": [
+   {
+    "titre": "Activités en France",
+    "texte": "Installée à Paris depuis 1976, Commerzbank propose aux grandes entreprises françaises ainsi qu'aux filiales françaises de groupes internationaux une gamme complète de services tant de banque commerciale et que de banque d'affaires en liaison avec les équipes spécialisés de son siège à Francfort et de l'ensemble du réseau du groupe. Commerzbank propose également en France aux investisseurs particuliers et professionnels une gamme complète de warrants et de certificats cotés sur Euronext Paris. Il se situe au 3e rang des émetteurs de warrants en 2007 en termes de volume de transactions derrière BNP Paribas et Société générale."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "Frankfurt am Main, Germany",
+  "effectif": 40390,
+  "site": "https://www.commerzbank.de",
+  "dirigeant": "Dr. Bettina  Orlopp (CEO & Chairwoman of the Board of Managing Directors)",
+  "resume_en": "Commerzbank AG provides banking and capital market products and services to private and small business customers, corporate, financial service providers, and institutional clients in Germany, rest of Europe, the Americas, and Asia. It operates through two segments, Private and Small-Business Customers, and Corporate Clients. The company offers current, money market, checking, business accounts; insurance products; credit and debit cards; pension scheme; card payment terminal; and various loans. It also offers installment loans; renovation loans, debt structuring, car loan, overdraft facility; real estate financing; term deposits; and online banking services, as well as trades securities, such as shares, funds, ETFs, certificates, options and futures, and bonds. In addition, the company provides wealth management services. Commerzbank AG was founded in 1870 and is headquartered in Frankfurt am Main, Germany.",
+  "capitalisation": 34230427648,
+  "chiffre_affaires": 12115000320,
+  "resultat_net": 3096999936,
+  "marge_nette": 0.28114,
+  "marge_operationnelle": 0.43137002,
+  "croissance_ca": 0.085,
+  "croissance_bpa": 0.525,
+  "roe": 0.1033,
+  "cours_ref": 31.67,
+  "objectif": 40.21667,
+  "recommandation": "hold",
+  "nb_analystes": 12,
+  "per": 10.883162,
+  "per_prev": 8.183823,
+  "rendement_div": 0.03504301,
+  "beta": 0.757,
+  "devise_comptes": "EUR"
+ }
+}

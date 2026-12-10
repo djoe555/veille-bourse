@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Ambu (company)",
+  "url": "https://en.wikipedia.org/wiki/Ambu_(company)",
+  "description_courte": "Company producing medical devices",
+  "langue": "en",
+  "resume": "Ambu, or officially Ambu A/S, is a Danish company that develops, produces and markets single-use endoscopy solutions, diagnostic and life-supporting equipment to hospitals, private practices, and rescue services. It was founded in Denmark in 1937, as Testa Laboratorium, by German engineer Holger Hesse. The largest business areas are anesthesia, cardiology, neurology, pulmonology, urology and gastroenterology. The company's most important products are devices for artificial ventilation, single-use endoscopes and single-use electrodes for ECG tests and neurophysiological mappings.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Devices",
+  "siege": "Ballerup, Denmark",
+  "effectif": 4664,
+  "site": "https://www.ambu.com",
+  "dirigeant": "Ms. Britt Meelby Jensen (Chief Executive Officer)",
+  "resume_en": "Ambu A/S, together with its subsidiaries, researches, develops, manufactures, markets, and sells medical technology solutions in North America, Europe, and internationally. The company offers endoscopy products, including bronchoscopes, video laryngoscopes, rhinolaryngoscopes, duodenoscopes, gastroscopes, cystoscopes, ureteroscopes, and displaying and processing units; neurology products, such as EEG and EMG electrodes, EMG guided injections, and intraoperative monitoring products; and cardiology products comprising ECG electrodes. It also provides airway management and anaesthesia products, which include double and single lumen tubes, endobronchial blockers, laryngeal and face masks, breathing bags, and resuscitators. In addition, the company offers emergency care and training products, such as extrication collars and ALS and BLS training manikins, resuscitators, extrication collars, video laryngoscopes. Ambu A/S was founded in 1937 and is headquartered in Ballerup, Denmark.",
+  "capitalisation": 23320522752,
+  "chiffre_affaires": 6471000064,
+  "ebitda": 972000000,
+  "resultat_net": 642000000,
+  "marge_nette": 0.099209994,
+  "marge_operationnelle": 0.13151,
+  "croissance_ca": 0.16,
+  "croissance_bpa": 1.167,
+  "roe": 0.10451,
+  "cours_ref": 89.75,
+  "objectif": 103.03333,
+  "recommandation": "buy",
+  "nb_analystes": 9,
+  "dette_fp": 0.09486,
+  "per": 37.086777,
+  "per_prev": 23.057398,
+  "rendement_div": 0.0061202184,
+  "beta": 1.334,
+  "devise_comptes": "DKK"
+ }
+}

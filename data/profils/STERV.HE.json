@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Stora Enso",
+  "url": "https://fr.wikipedia.org/wiki/Stora_Enso",
+  "description_courte": "entreprise finno-suédoise fabricant du papier",
+  "langue": "fr",
+  "resume": "Stora Enso est une entreprise finno-suédoise. C'est un des plus importants groupes mondiaux dans le domaine de la production de papier, née en 1998 de la fusion du groupe suédois Stora AB, la plus ancienne société à responsabilité limitée de la planète, dont les origines remontent à 1288, et de la société finlandaise Enso-Gutzeit Oy. Le groupe a son siège à Helsinki. Il est aujourd'hui deuxième mondial dans son secteur, derrière le groupe américain International Paper.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Packaging & Containers",
+  "siege": "Helsinki, Finland",
+  "effectif": 19000,
+  "site": "https://www.storaenso.com",
+  "dirigeant": "Mr. Hans  Sohlstrom M.Sc., M.Sc. (Tech.) (President & CEO)",
+  "resume_en": "Stora Enso Oyj provides renewable solutions for the packaging, biomaterials, wooden constructions, and paper industries in Finland and internationally. It operates through Packaging Materials, Packaging Solutions, Biomaterials, Wood Products, Forest, and Other segments. The company's Packaging Materials segment offers virgin and recycled fiber replace fossil-based materials, renewable and recyclable packaging materials for food and beverage, and transport packaging. Its Packaging Solutions segment develops and sells fiber-based packaging products and services, including converting carton and corrugated boards for packaging solutions for retail, e-commerce, and industrials. The company's Biomaterials segment provides various pulp for packaging, paper, tissue, specialties, and hygiene products; and tall oil and turpentine from biomass. Its Wood Products segment offers wood-based solutions, including digital tools for design and construction of building projects with wood; applications for windows and doors; and pellets for sustainable heating solutions. The company's Forest segment engages in sustainable forest management, as well as supplies wood. The company's Other segment produces electricity and heat. It serves packaging manufacturers, brand owners, retailers, converters, and construction companies. The company was incorporated in 1996 and is headquartered in Helsinki, Finland.",
+  "capitalisation": 6895693312,
+  "chiffre_affaires": 9274999808,
+  "ebitda": 710000000,
+  "resultat_net": 379000000,
+  "marge_nette": 0.04323,
+  "marge_operationnelle": 0.02059,
+  "croissance_ca": -0.019,
+  "croissance_bpa": -0.96,
+  "roe": 0.03749,
+  "cours_ref": 8.744,
+  "objectif": 11.27692,
+  "recommandation": "buy",
+  "nb_analystes": 13,
+  "dette_fp": 0.29925,
+  "per": 18.216667,
+  "per_prev": 12.369501,
+  "rendement_div": 0.028383289,
+  "beta": 0.602,
+  "devise_comptes": "EUR"
+ }
+}

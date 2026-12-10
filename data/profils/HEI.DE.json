@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Heidelberg Materials",
+  "url": "https://fr.wikipedia.org/wiki/Heidelberg_Materials",
+  "description_courte": "Cimentier allemand",
+  "langue": "fr",
+  "resume": "Heidelberg Materials (anciennement HeidelbergerCement) est une entreprise allemande dont le siège est à Heidelberg, dans le quartier Neuenheim. L'entreprise est le plus gros producteur allemand de ciment. À l'échelle mondiale, pour ce qui est de la capacité de production, HeidelbergCement est le 2e plus grand groupe cimentier (176 millions de tonnes/an) après le suisse Holcim (340 millions de tonnes/an) et avant le mexicain Cemex (94 millions de tonnes/an). HeidelbergCement est cotée au DAX.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Building Materials",
+  "siege": "Heidelberg, Germany",
+  "effectif": 50603,
+  "site": "https://www.heidelbergmaterials.de",
+  "dirigeant": "Dr. Dominik  von Achten Ph.D. (Chairman of Managing Board)",
+  "resume_en": "Heidelberg Materials AG, together with its subsidiaries, produces and distributes cement, aggregates, ready-mixed concrete, and asphalt worldwide. The company provides cement products; natural stone aggregates, including sand and gravel; crushed aggregates comprising stone chippings and crushed stones; and ready-mixed concrete for use in the construction of tunnels or bridges, office buildings, or schools, as well as to produce precast concrete parts, such as stairs, ceiling elements, or structural components. It also offers asphalt; and trades in cement, clinker, secondary cementitious materials, solid, alternative fuels, other building materials, and additives. The company was formerly known as HeidelbergCement AG and changed its name to Heidelberg Materials AG in May 2023. Heidelberg Materials AG was founded in 1873 and is headquartered in Heidelberg, Germany.",
+  "capitalisation": 32496982016,
+  "chiffre_affaires": 21734100992,
+  "ebitda": 4081900032,
+  "resultat_net": 2033900032,
+  "marge_nette": 0.091680005,
+  "marge_operationnelle": 0.14088,
+  "croissance_ca": 0.017,
+  "croissance_bpa": 0.088,
+  "roe": 0.11698,
+  "cours_ref": 184.85,
+  "objectif": 208.26315,
+  "recommandation": "buy",
+  "nb_analystes": 19,
+  "dette_fp": 0.50409,
+  "per": 16.144106,
+  "per_prev": 12.704066,
+  "rendement_div": 0.019128587,
+  "beta": 0.803,
+  "devise_comptes": "EUR"
+ }
+}

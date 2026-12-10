@@ -1,0 +1,47 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Telefónica",
+  "url": "https://fr.wikipedia.org/wiki/Telef%C3%B3nica",
+  "description_courte": "entreprise multinationale espagnole de télécommunications",
+  "langue": "fr",
+  "resume": "Telefónica est une entreprise multinationale espagnole de télécommunications. Elle est présente en Europe, en Amérique latine, et compte 44 millions de lignes fixes dont 19 millions en Espagne. Sa filiale de téléphonie mobile Telefónica Móviles compte plus de 54 millions d’abonnés dont 20 millions en Espagne. Telefónica est le plus grand actionnaire du portail Internet Terra Networks, et délivre l’ADSL à plus d’un million d’abonnés. Présente mondialement, c'est une des plus grandes compagnies de télécommunications mobiles et fixes du monde : troisième quant au nombre de clients (avec l'acquisition d'O2, de Movistar et de Manx Telecom), derrière China Mobile et Vodafone, et dans le top 5 en capitalisation boursière.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Telefónica est un opérateur de télécommunications, leader sur les marchés de langues espagnole et portugaise. L'entreprise détient plus de 203 millions de clients à travers le monde (chiffres de 2006) dans la cinquantaine de pays où la firme est implantée. Le principal marché, dont elle était l'opérateur historique, est l'Espagne mais une vingtaine de marché sont stratégiques pour le groupe. Les pays où l'opérateur est bien implanté sont les pays de langue espagnole et portugaise: le Portugal, Argentine, le Brésil, le Pérou, le Chili, la Colombie, le Salvador, le Mexique et le Guatemala ainsi que le Maroc (deuxième opérateur du pays)."
+   },
+   {
+    "titre": "Filiales",
+    "texte": "Telefónica possède des filiales principalement dans le secteur des télécommunications, mais aussi dans celui des médias, des assurances, ou encore des stades. Elle est principalement présente dans les pays latino-américains, mais aussi en certains pays européens comme l'Allemagne, le Royaume-Uni, et l'Espagne."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Communication Services",
+  "industrie": "Telecom Services",
+  "siege": "Madrid, Spain",
+  "effectif": 82175,
+  "site": "https://www.telefonica.com",
+  "dirigeant": "Mr. Marc Thomas Murtra Millar (Executive Chairman & CEO)",
+  "resume_en": "Telefónica, S.A., together with its subsidiaries, provides telecommunications services in Spain, Brazil, Germany, and the United Kingdom. The company offers digital services for residential customers, such as entertainment, home connectivity and security; and advanced solutions for businesses and public administrations, including cloud, cybersecurity, IoT, artificial intelligence, and professional services. It also provides wholesale services to other operators; fixed and wireless telephony services. It is also involved in the wholesale commercialization of a fiber-to-the-home network; and manages borrowing activities. In addition, the company offers ecosystem services, such as devices, health, insurance, video content, solar energy, alarm systems, advertising, financial services and education, etc.; traffic, connection fees, regular network usage fees, interconnection, network and equipment leasing, and handset sales; and other digital services comprising Pay TV and value-added services. Telefónica, S.A. was incorporated in 1924 and is based in Madrid, Spain.",
+  "capitalisation": 19231744000,
+  "chiffre_affaires": 35788001280,
+  "ebitda": 7265999872,
+  "resultat_net": -2078000000,
+  "marge_nette": -0.07751,
+  "marge_operationnelle": 0.04538,
+  "croissance_ca": -0.059,
+  "croissance_bpa": 1.911,
+  "roe": -0.073460005,
+  "cours_ref": 3.417,
+  "objectif": 3.75909,
+  "recommandation": "hold",
+  "nb_analystes": 22,
+  "dette_fp": 2.21914,
+  "per_prev": 8.41087,
+  "rendement_div": 0.044027004,
+  "beta": 0.347,
+  "devise_comptes": "EUR"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "HelloFresh",
+  "url": "https://fr.wikipedia.org/wiki/HelloFresh",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "HelloFresh est une entreprise allemande de kits repas basée à Berlin avec une présence internationale. La société est cotée à la Bourse de Francfort depuis son introduction en bourse (IPO) en novembre 2017. À la fin de l’année 2022, l’entreprise comptait environ 7,1 millions de clients actifs dans le monde, dont 3,4 millions aux États-Unis.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Grocery Stores",
+  "siege": "Berlin, Germany",
+  "effectif": 11447,
+  "site": "https://www.hellofreshgroup.com",
+  "dirigeant": "Mr. Dominik Sebastian Richter (Group CEO & Chairman of Management Board)",
+  "resume_en": "HelloFresh SE, together with its subsidiaries, operates as meal kit provider in the United States, Canada, and internationally. The company provides meal kits; add-on products including soups, desserts, bakery products, salads, and surcharge products; ready-to-eat meals; and other products. It operates under the HelloFresh, Chefs Plate, Good Chop, Pets Table, EveryPlate, Factor, Green Chef, and YouFoodz brand names. HelloFresh SE was founded in 2011 and is headquartered in Berlin, Germany.",
+  "capitalisation": 398197984,
+  "chiffre_affaires": 6200099840,
+  "ebitda": 242700000,
+  "resultat_net": -24900000,
+  "marge_nette": -0.00402,
+  "marge_operationnelle": 0.02303,
+  "croissance_ca": -0.098,
+  "roe": -0.042529996,
+  "cours_ref": 2.747,
+  "objectif": 3.53364,
+  "recommandation": "hold",
+  "nb_analystes": 11,
+  "dette_fp": 1.68363,
+  "per_prev": 8.295585,
+  "rendement_div": 0.0,
+  "beta": 0.418,
+  "devise_comptes": "EUR"
+ }
+}

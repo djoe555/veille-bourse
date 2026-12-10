@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Outokumpu (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Outokumpu_(entreprise)",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Outokumpu est une multinationale finlandaise, dont le siège est à Espoo, spécialisée dans les aciers inoxydables et les technologies métallurgiques.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Steel",
+  "siege": "Helsinki, Finland",
+  "effectif": 8269,
+  "site": "https://www.outokumpu.com",
+  "dirigeant": "Ms. Kati ter Horst M.B.A., M.Sc. (President & CEO)",
+  "resume_en": "Outokumpu Oyj produces and sells various stainless-steel products in Finland, Germany, Italy, the United Kingdom, other European countries, North America, the Asia-Pacific, and internationally. It operates through Europe, the Americas, Ferrochrome, and Other operations segments. The company offers cold rolled coils, strips, and sheets; hot rolled coils, strips, and plates; quarto plates; precision strips; and specialized components, such as welded stainless-steel I-beams, H-beams, hollow-section tubes, bent profiles, duprof structural sections, hardened and customized press plates, suction roll shells, and blancs and disks. It also provides stainless steel powder which includes Supra 316L, Dura 17-4PH, Ultra 904L, Therma 253MA, Dura 4116, and Ni-free austenitic stainless-steel powder, ferritic grades as well as tailored product; and nickel-based alloys for environments in the process industry, oil and gas, and electric vehicles. In addition, the company offers cutting, polishing and brushing, welding, machining, plate bending and other services. Further, its products are used in various applications, including commercial kitchens, cooking, food industry, and home appliances; automotive and transportation; building and infrastructure; energy; marine; and heavy industries. Outokumpu Oyj was founded in 1910 and is headquartered in Helsinki, Finland.",
+  "capitalisation": 1547061760,
+  "chiffre_affaires": 5747999744,
+  "ebitda": 183000000,
+  "resultat_net": -25000000,
+  "marge_nette": -0.00435,
+  "marge_operationnelle": 0.00017000001,
+  "croissance_ca": 0.198,
+  "roe": -0.00721,
+  "cours_ref": 3.282,
+  "objectif": 4.7,
+  "recommandation": "buy",
+  "nb_analystes": 12,
+  "dette_fp": 0.18624,
+  "per_prev": 10.391666,
+  "rendement_div": 0.038598575,
+  "beta": 1.562,
+  "devise_comptes": "EUR"
+ }
+}

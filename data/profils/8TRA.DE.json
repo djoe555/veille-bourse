@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Traton",
+  "url": "https://en.wikipedia.org/wiki/Traton",
+  "description_courte": "European vehicle manufacturing company",
+  "langue": "en",
+  "resume": "Traton SE, known as the Traton Group (formerly Volkswagen Truck & Bus AG), is a subsidiary of the Volkswagen Group and one of the world's largest commercial vehicle manufacturers, with its Scania, MAN, International, Volkswagen Truck & Bus, IC Bus and Neoplan brands. The company also has digital services branded as RIO. In 2025, the group sold 305,486 vehicles. The range of products includes light-, medium-, and heavy-duty trucks, as well as vans and buses. As of December 31, 2025, Traton employed around 108,000 people in its commercial vehicle brands.",
+  "activites": [
+   {
+    "titre": "Traton Financial Services AB",
+    "texte": "Traton Financial Services is Traton's captive finance business, providing financial and insurance products and other services under the following customer facing brands: Scania Financial Services MAN Financial Services International Financial Volkswagen Truck & Bus Financial Services"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Farm & Heavy Construction Machinery",
+  "siege": "Munich, Germany",
+  "effectif": 109805,
+  "site": "https://traton.com",
+  "dirigeant": "Mr. Christian  Levin M.B.A., M.Sc. (CEO & Chairman of the Executive Board)",
+  "resume_en": "Traton SE, together with its subsidiaries, manufactures and sells commercial vehicles in Germany, rest of Europe, the United States of America, rest of North America, Brazil, rest of South America, and internationally. It operates through Scania Vehicles and Services; MAN Truck & Bus; International Motors; Volkswagen Truck & Bus; and TRATON Financial Services segments. The company offers heavy-duty trucks; light commercial options and durable construction vehicles; school buses under the IC Bus brand; commercial buses; vans, trucks, and buses; and diesel and gas engines, as well as services for passenger and freight transport. It provides a cloud-based platform for the transport and logistics industry under the RIO brand; after-sales services; and custom digital solutions, as well as operates charging stations for commercial vehicles. The company offers its products and services under the MAN, Scania, International, and Volkswagen Truck & Bus brands. In addition, it finances, insures, and leases commercial vehicles. The company was founded in 2015 and is headquartered in Munich, Germany. Traton SE is a subsidiary of Volkswagen International Luxemburg S.A.",
+  "capitalisation": 16959998976,
+  "chiffre_affaires": 45050998784,
+  "ebitda": 4982000128,
+  "resultat_net": 3118000128,
+  "marge_nette": 0.06921,
+  "marge_operationnelle": 0.05738,
+  "croissance_ca": 0.087,
+  "croissance_bpa": 4.17,
+  "roe": 0.16249001,
+  "cours_ref": 33.92,
+  "objectif": 37.07176,
+  "recommandation": "hold",
+  "nb_analystes": 17,
+  "dette_fp": 1.42868,
+  "per": 5.4446225,
+  "per_prev": 5.957995,
+  "rendement_div": 0.026956523,
+  "beta": 1.347,
+  "devise_comptes": "EUR"
+ }
+}

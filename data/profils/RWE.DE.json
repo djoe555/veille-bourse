@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "RWE",
+  "url": "https://fr.wikipedia.org/wiki/RWE",
+  "description_courte": "multinationale allemande de l'énergie",
+  "langue": "fr",
+  "resume": "RWE AG est un conglomérat allemand basé à Essen œuvrant dans le secteur de l'énergie, et en particulier dans la production et fourniture d'électricité, gaz, eau et services environnementaux. RWE est le deuxième producteur d'électricité en Allemagne. Malgré son engagement à fermer ses centrales au lignite d'ici 2030, RWE poursuit son projet de développement de la mine de Garzweiler, considérée nécessaire pour la sécurité d'approvisionnement du pays. Grâce à l'acquisition en août 2022 de Clean Energy Businesses, il devient aux États-Unis la quatrième entreprise d'énergies renouvelables et le deuxième opérateur solaire. Le Groupe est actif en Europe, en Amérique du Nord et en Asie-Pacifique et emploie environ 20 000 personnes. En avril 2016, l’entreprise a confié ses activités liées à la production d’énergies renouvelables ainsi que ses activités de réseau à une entité distincte, Innogy, qu'il a vendue à E.ON en mars 2018, en conservant les actifs dans les énergies renouvelables. Plus tard, en juillet 2020, à la suite d'un accord d’échanges d’actifs, le portefeuille international de production d’énergie renouvelable des entreprises E.ON et Innogy a été transféré à RWE. RWE s'est engagé en septembre 2019 à atteindre la neutralité carbone à l'horizon 2040, puis en octobre 2022 à fermer ses centrales à charbon en 2030.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "RWE est le deuxième producteur d'électricité en Allemagne. Grâce à l'acquisition en août 2022 de Clean Energy Businesses, il devient la quatrième entreprise d'énergie renouvelable et le deuxième opérateur solaire aux États-Unis. Mais, malgré son engagement à fermer ses centrales au lignite d'ici 2030, RWE poursuit son projet de développement de la mine de Garzweiler nécessaire pour la sécurité d'approvisionnement du pays. Après avoir vendu en mars 2018 à E.ON AG sa filiale Innogy, RWE détient une participation minoritaire dans E.ON. RWE est le deuxième acteur mondial dans l'éolien en mer. Le Groupe est actif en Europe, en Amérique du Nord et en Asie-Pacifique et emploie environ 20 000 personnes. RWE possède en Angleterre l'entreprise RWE npower et possède aussi d'autres filiales : RWE Power, RWE Energy et RWE Trading. Aux États-Unis, il achète Consol Energy"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Diversified",
+  "siege": "Essen, Germany",
+  "effectif": 19558,
+  "site": "https://www.rwe.com",
+  "dirigeant": "Dr. Markus  Krebber Ph.D. (Chairman of the Executive Board & CEO)",
+  "resume_en": "RWE Aktiengesellschaft generates and supplies electricity from renewable and conventional sources in Germany, the United Kingdom, rest of Europe, North America, and internationally. It operates through five segments: Offshore Wind; Onshore Wind/Solar; Flexible Generation; Supply & Trading; and Phaseout Technologies. The company generates wind, hydro, solar, gas, lignite, and biomass electricity. It also trades in electricity, gas, and energy commodities; operates gas storage facilities; and engages in battery storage activities, as well as lignite mining and refining. The company serves commercial, industrial, and municipal customers. RWE Aktiengesellschaft was founded in 1898 and is headquartered in Essen, Germany.",
+  "capitalisation": 46705512448,
+  "chiffre_affaires": 16876999680,
+  "ebitda": 1003000000,
+  "resultat_net": 681000000,
+  "marge_nette": 0.040349998,
+  "marge_operationnelle": -0.05979,
+  "croissance_ca": 0.456,
+  "roe": 0.02685,
+  "cours_ref": 59.88,
+  "objectif": 70.75556,
+  "recommandation": "buy",
+  "nb_analystes": 18,
+  "dette_fp": 0.5386299999999999,
+  "per": 63.03158,
+  "per_prev": 17.458845,
+  "rendement_div": 0.020127475,
+  "beta": 0.552,
+  "devise_comptes": "EUR"
+ }
+}

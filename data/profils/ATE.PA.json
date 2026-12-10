@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Alten",
+  "url": "https://fr.wikipedia.org/wiki/Alten",
+  "description_courte": "cabinet de conseil en ingénierie",
+  "langue": "fr",
+  "resume": "ALTEN est une multinationale française d'ingénierie et conseil en technologies et une entreprise de services du numérique (ESN) créée en 1988. Elle est présente dans plus de 30 pays et emploie à fin 2025 plus de 57 400 salariés dont 51 000 ingénieurs. ALTEN met à disposition auprès de ses 6 500 clients des ingénieurs intervenant sur leurs projets technologiques pour des durées allant de la journée à plusieurs années.",
+  "activites": [
+   {
+    "titre": "Implantations",
+    "texte": "Le siège d’ALTEN est situé à Boulogne-Billancourt. Le groupe est présent dans plus de 30 pays dont la France, l'Espagne, le Portugal, l'Italie, l'Allemagne, l'Autriche, le Royaume-Uni, la Belgique, les Pays-Bas, le Luxembourg, la Pologne, la Roumanie, le Danemark, la Suède, la Finlande, la Suisse, les États-Unis, le Canada, le Mexique, la Chine, l'Inde, le Japon, la Corée du Sud, le Vietnam, ou encore le Maroc."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Information Technology Services",
+  "siege": "Boulogne-Billancourt, France",
+  "effectif": 58700,
+  "site": "https://www.alten.com",
+  "dirigeant": "Mr. Pierre  Marcel (Deputy CEO & Executive Vice President)",
+  "resume_en": "Alten S.A. operates as an engineering and technology consultancy company in France, North America, Germany, Scandinavia, Benelux, Iberian, Italy, the United Kingdom, the Asia-Pacific, Switzerland, Eastern Europe, and internationally. It undertakes projects for the technical, research and development, and information systems divisions of industrial, telecoms, and service clients. The company also provides engineering services, such as mechanic and materials, data management, systems engineering and PDM, project management office, quality assurance, manufacturing, environment, health and safety, electronics; embedded software; and construction infrastructure services. In addition, it provides IT services comprising AMOA and business analyst; cybersecurity; artificial intelligence; application software; data management; green IT; software testing and QA; and cloud and infrastructure services. The company serves customers in aeronautics, space, defense and naval, security, automotive, rail and mobility, energy and environment, life sciences and health, banking, industrial equipment and electronics, banking, finance and insurance, telecoms, retail, services, media, and public sectors and government services. Alten S.A. was incorporated in 1988 and is headquartered in Boulogne-Billancourt, France.",
+  "capitalisation": 3059805952,
+  "chiffre_affaires": 4124059904,
+  "ebitda": 354278016,
+  "resultat_net": 138130000,
+  "marge_nette": 0.03349,
+  "marge_operationnelle": 0.07837,
+  "croissance_ca": 0.012,
+  "croissance_bpa": 0.421,
+  "roe": 0.06229,
+  "cours_ref": 89.45,
+  "objectif": 106.83333,
+  "recommandation": "buy",
+  "nb_analystes": 6,
+  "dette_fp": 0.1219,
+  "per": 22.196028,
+  "per_prev": 10.277297,
+  "rendement_div": 0.01655629,
+  "beta": 1.212,
+  "devise_comptes": "EUR"
+ }
+}

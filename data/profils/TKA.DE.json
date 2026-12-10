@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "ThyssenKrupp",
+  "url": "https://fr.wikipedia.org/wiki/ThyssenKrupp",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "ThyssenKrupp AG est un groupe de sidérurgie allemand officiellement créé en 1999 de la fusion de Friedrich Krupp AG Hoesch-Krupp et de Thyssen AG. Ayant des filiales sur plusieurs continents, ses sièges sociaux se situent à Essen et Duisbourg. Le précédent siège social se situait à Düsseldorf. ThyssenKrupp emploie plus de 100 000 employés et se structure en six divisions : Sidérurgie (Steel Europe), Composants automobiles (Components technology), Ascenseurs (Elevator technology), Matière (Material services), Solutions industrielles (Industrial solutions) et Systèmes marins (Marine systems) [TKMS].",
+  "activites": [
+   {
+    "titre": "Filiales",
+    "texte": "ThyssenKrupp Presta ThyssenKrupp Marine Systems, détenu à 75 % aux côtés de One Equity Partners. L'entreprise Blohm & Voss est elle-même une filiale de ThyssenKrupp Marine Systems. Atlas Elektronik Transrapid, fabricant du train à sustentation magnétique allemand, détenu à parité avec Siemens. Thyssenkrupp Encasa , spécialisée dans le secteur de l'accessibilité, à savoir : ascenseurs privatifs, monte-escaliers et plateforme PMR (Personne à Mobilité Réduite). thyssenkrupp encasa est le spécialiste de la mobilité à domicile. Thyssenkrupp Industrial Solutions, spécialisée dans la cimenterie. Drieux-Combaluzier, ascensoristes spécialistes des immeubles parisiens"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Conglomerates",
+  "siege": "Essen, Germany",
+  "effectif": 87930,
+  "site": "https://www.thyssenkrupp.com",
+  "dirigeant": "Mr. Miguel Angel Lopez Borrego (CEO & Chairman of the Executive Board)",
+  "resume_en": "thyssenkrupp AG, together with its subsidiaries, provides industrial and technology solutions and services in Germany, the United States, China, and internationally. The company operates in five segments: Automotive Technology, Decarbon Technologies, Materials Services, Steel Europe, and Marine Systems The company offers chassis and drive components, forged components, lightweight car body components, springs and stabilizers, body construction systems, drive and battery assembly systems, automation and mechatronic solutions; electrolysis technologies, green hydrogen solutions, chemical and cement plant engineering solutions, slewing bearings, bearings, and seamless rolled rings; raw materials, materials processing services, warehousing, logistics, supply chain management, and data-driven digital services; flat steel products, sheet steel, precision cut-to-length sheets, coated products, tinplate, and grain-oriented and non-oriented electrical steel; and submarines, surface vessels, unmanned systems, maritime electronics, sensors, sonar systems, effectors, software solutions, and command-and-control systems. It serves the automotive, engineering, energy and utilities, packaging, construction, aerospace, distribution, data center, defense, metal processing, machinery, chemical, cement, lime, mobility, wind energy, solar energy, and hydrogen industries. The company was founded in 1811 and is headquartered in Essen, Germany.",
+  "capitalisation": 6483667968,
+  "chiffre_affaires": 32781000704,
+  "ebitda": 150000000,
+  "resultat_net": -26000000,
+  "marge_nette": -0.00079,
+  "marge_operationnelle": -0.014249999,
+  "croissance_ca": 0.018,
+  "croissance_bpa": -0.488,
+  "roe": 0.00244,
+  "cours_ref": 10.415,
+  "objectif": 15.2257,
+  "recommandation": "buy",
+  "nb_analystes": 8,
+  "dette_fp": 0.07055,
+  "per": 22.641304,
+  "per_prev": 8.595787,
+  "rendement_div": 0.014278915,
+  "beta": 1.674,
+  "devise_comptes": "EUR"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Merck & Co.",
+  "url": "https://fr.wikipedia.org/wiki/Merck_%26_Co.",
+  "description_courte": "laboratoire pharmaceutique américain",
+  "langue": "fr",
+  "resume": "Merck & Co. Inc. ou Merck Sharp and Dohme (MSD) est un laboratoire pharmaceutique américain. Société employant 68 000 personnes dans le monde, elle est l'une des cinq plus grandes sociétés pharmaceutiques mondiales. Ancienne filiale américaine du groupe Merck KGaA, elle est autonome depuis 1917, et n’a plus aucun lien avec son ancien groupe.",
+  "activites": [
+   {
+    "titre": "Principaux produits",
+    "texte": "Gardasil, un vaccin contre les HPV 6, 11, 16 et 18. Ezetrol (ézétimibe), premier inhibiteur de l'absorption intestinale du cholestérol (avec Schering Plough) prescrit dans le traitement de l'hypercholestérolémie en association avec une statine. Isentress, premier inhibiteur de l'intégrase du VIH. RotaTeq, vaccin contre le rotavirus. Vioxx, prescrit dans le traitement de l'arthrose. Zocor (simvastatine), première statine, prescrit dans le traitement de l'hypercholestérolémie. Singulair (montélukast), inhibiteur des leucotriènes, prescrit contre l'asthme."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Drug Manufacturers - Specialty & Generic",
+  "siege": "Darmstadt, Germany",
+  "effectif": 61949,
+  "site": "https://www.merckgroup.com",
+  "dirigeant": "Dr. Kai  Beckmann (CEO & Chair of Management Board)",
+  "resume_en": "Merck KGaA operates as a science and technology company in Europe, North America, Latin America, Middle East and Africa, and the Asia Pacific. The Life Science segment offers products, solutions, and services to academic, research and diagnostic labs, biotech, and pharmaceutical companies, as well as the industrial sector; reagents, consumables, devices, instruments, software, and services for research, production, and testing to lab water instruments, microbiology and biomonitoring products, test assays, analytical reagents, and flow cytometry kits and instruments. This segment also provides traditional and novel therapies, such as ration devices, chromatography resins, single-use systems, process chemicals, and excipients for bioprocessing; contract development, manufacturing and testing services, which supports customers from preclinical phases to commercialization. The Healthcare segment discovers, develops, manufactures, and markets prescription drugs and biopharmaceuticals to the therapeutic areas of oncology, rare diseases, neurology and immunology, fertility, cardiovascular, and metabolic and endocrinological disorders.",
+  "capitalisation": 67151441920,
+  "chiffre_affaires": 21443999744,
+  "ebitda": 6056000000,
+  "resultat_net": 1919000064,
+  "marge_nette": 0.089490004,
+  "marge_operationnelle": 0.17035,
+  "croissance_ca": 0.058,
+  "croissance_bpa": -0.498,
+  "roe": 0.06408,
+  "cours_ref": 154.45,
+  "objectif": 164.93333,
+  "recommandation": "buy",
+  "nb_analystes": 15,
+  "dette_fp": 0.38124,
+  "per": 35.262554,
+  "per_prev": 16.846622,
+  "rendement_div": 0.0,
+  "beta": 0.805,
+  "devise_comptes": "EUR"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Cellnex Telecom",
+  "url": "https://fr.wikipedia.org/wiki/Cellnex_Telecom",
+  "description_courte": "compagnie de télécommunication espagnole",
+  "langue": "fr",
+  "resume": "Cellnex Telecom est une entreprise espagnole spécialisée dans les infrastructures de télécommunication notamment dans la gestion des pylônes de télécommunication (aussi appelé une TowerCo).",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "Real Estate Services",
+  "siege": "Madrid, Spain",
+  "effectif": 2494,
+  "site": "https://www.cellnex.com",
+  "dirigeant": "Mr. Marco Emilio Angelo Patuano (CEO & Executive Director)",
+  "resume_en": "Cellnex Telecom, S.A. engages in the management of terrestrial telecommunications infrastructures in France, Italy, the United Kingdom, Spain, Poland, the Netherlands, Portugal, Switzerland, Denmark, Sweden, Ireland, and Austria. It operates through four segments: Towers; DAS, Small Cells, and RAN as a Service; Fiber, Connectivity, and Housing Services; and Broadcast. The Towers segment provides integrated network passive infrastructure services; other wireless telecommunications; and broadband network operators services, as well as colocation and engineering services. The DAS, Small Cells, and RAN as a Service segment offers services, such as RAN as a Service, which entails the emission and transmission active services; PPDR services comprising active infrastructure management for public administrations, including TETRA and 4G/LTE mission critical service networks; operation and maintenance; infrastructure support services; and other services that include smart cities/Internet of Things. The Fiber, Connectivity, and Housing Services segment provides data transport through fiber, including fibre-to-the-tower (FTTT), connectivity, backhaul transmission, and hosting services in edge data centers infrastructure.",
+  "capitalisation": 16400564224,
+  "chiffre_affaires": 4221256960,
+  "ebitda": 2591459072,
+  "resultat_net": -316776000,
+  "marge_nette": -0.075040005,
+  "marge_operationnelle": 0.12364,
+  "croissance_ca": 0.301,
+  "roe": -0.02243,
+  "cours_ref": 25.02,
+  "objectif": 34.17826,
+  "recommandation": "buy",
+  "nb_analystes": 23,
+  "dette_fp": 1.6919300000000002,
+  "per_prev": -622.5429,
+  "rendement_div": 0.0,
+  "beta": 1.309,
+  "devise_comptes": "EUR"
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Scout24",
+  "url": "https://fr.wikipedia.org/wiki/Scout24",
+  "description_courte": "opérateur allemand de portails en ligne",
+  "langue": "fr",
+  "resume": "Le groupe Scout24 est une holding basée à Munich qui gère en Europe plusieurs sociétés de services en ligne. En 2004 le groupe T-Online International AG a acquis Scout24 de la compagnie Beisheim Holding Suisse (Otto Baeisheim). Grâce à la fusion de la T-Online International AG et la Deutsche Telekom, le groupe Scout24 est une filiale directe de la Deutsche Telekom depuis juin 2006. En 2011, la Deutsche Telekom a vendu le Site de bourse aux emplois appartenant auparavant à Scout24, JobScout24 à la société CareerBuilder. En 2014, Hellman & Friedman détient 70 % du groupe, la Deutsche Telekom garde 30 %. Le groupe Scout24 est actif dans 22 pays en proposant des services et en posant des annonces pouvant atteindre 14 millions d’utilisateurs uniques. Le groupe Scout24 emploie environ 1 300 personnes. Scout24 Holding GmbH détient 50,1 % de la compagnie Scout24 Schweiz AG.",
+  "activites": [
+   {
+    "titre": "Les sites de services",
+    "texte": "ImmobilienScout24 : Immobilier (présence dans 7 pays) AutoScout24 : Véhicules d'occasion (présence dans 18 pays) FriendScout24 : Rencontres (présence dans 7 pays) FinanceScout24 : Finance (présence dans 1 pays) TravelScout24 : Voyages (présence dans 1 pays)"
+   },
+   {
+    "titre": "Activités",
+    "texte": "AutosMercado24 propose à ses clients un catalogue de véhicules particuliers et utilitaires comprenant notamment des modèles des marques Audi, BMW, Mercedes-Benz, Volkswagen, Toyota, Renault, Peugeot, Opel, Nissan, Hyundai, Kia, Ford, Citroën, Fiat, Mazda, Mitsubishi, Škoda et Seat. La plateforme permet aux acheteurs de consulter les véhicules disponibles, d'obtenir des devis personnalisés et d'organiser l'importation vers plusieurs pays d'Amérique latine."
+   },
+   {
+    "titre": "Services",
+    "texte": "Les services proposés comprennent : Recherche et sélection de véhicules ; Vérification des informations fournies par les vendeurs ; Accompagnement à l'achat ; Organisation du transport international ; Assistance administrative et douanière ; Livraison des véhicules dans les pays de destination."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Communication Services",
+  "industrie": "Internet Content & Information",
+  "siege": "Berlin, Germany",
+  "effectif": 921,
+  "site": "https://www.scout24.com",
+  "dirigeant": "Mr. Ralf  Weitz (CEO & Chairman of the Management Board)",
+  "resume_en": "Scout24 SE operates ImmoScout24, a digital marketplace for the residential and commercial real estate sectors in Germany and internationally. The company operates through Professional and Private segments. It offers Pay-per-ad, for listing real estate without membership; Realtor Lead Engine (RLE) for selling real estate; Mortgage Lead Engine; CRM software solutions for real estate agents; and ESG energy performance certificates. In addition, the company provides software solutions for real estate valuations, such as viewings and expert opinions; an automated valuation model, a product for the automated valuation of real estate through application programming interfaces; provision of transaction-related documents for real estate professionals; and training courses, digital training, and education software. Further, it offers SearchPlus and SearchPlus for buying, which offers market analysis and a digital document folder; LivingPlus for digital services and legal protection; and LettingPlus, a cloud-based software solution to supports private landlords in rental and property management. It offers its products under the ImmoScout24, FLOWFACT, Vermietet.de, immoverkauf24, Propstack, BaufiTeam, SPRENGNETTER, Wohnungsboerse, bulwiengesa, EXPLOREAL, neubau kompass, and ENERGIE AUSWEIS 48 brand names. The company serves residential and business real estate agents, appraisers, financing intermediaries and banks, consumers, homeowners, and commercial service providers.",
+  "capitalisation": 6215390720,
+  "chiffre_affaires": 736260992,
+  "ebitda": 373104512,
+  "resultat_net": 252343008,
+  "marge_nette": 0.34273997,
+  "marge_operationnelle": 0.48668,
+  "croissance_ca": 0.197,
+  "croissance_bpa": -0.27,
+  "roe": 0.19055,
+  "cours_ref": 89.25,
+  "objectif": 108.01667,
+  "recommandation": "buy",
+  "nb_analystes": 18,
+  "dette_fp": 0.53786,
+  "per": 19.318182,
+  "per_prev": 18.724903,
+  "rendement_div": 0.016519824,
+  "beta": 0.566,
+  "devise_comptes": "EUR"
+ }
+}

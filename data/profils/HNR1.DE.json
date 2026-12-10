@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Hannover Re",
+  "url": "https://fr.wikipedia.org/wiki/Hannover_Re",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Hannover Re (en allemand Hannover Rück SE), avec un chiffre d'affaires brut d'environ 27 milliards d'euros, est l'un des plus grands groupes de réassurance dans le monde. Son siège social est situé à Hanovre, en Allemagne. Le groupe est contrôlé à 50,2 pour cent par Talanx. La société est créée en 1966 sous le nom de Aktiengesellschaft für Transport- und Rückversicherung (ATR). Hannover Re souscrit toutes les branches d'assurances de personnes, de biens et responsabilités, et dispose d'un réseau de filiales, succursales et de bureaux de représentation sur les cinq continents avec un effectif total d'environ 3 300 personnes. Les affaires allemandes sont souscrites par la filiale E+S Rück. Les notations décernées par les plus importantes agences de notation du secteur des assurances à Hannover Re reflètent sa très forte sécurité financière (Standard & Poor's AA- \"Very Strong\" and A.M. Best A+ \"Superior\"). En 2025, Clemens Jungsthöfel a succédé à Jean-Jacques Henchoz au poste de président du directoire de Hannover Re.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance - Reinsurance",
+  "siege": "Hanover, Germany",
+  "effectif": 3732,
+  "site": "https://www.hannover-re.com",
+  "dirigeant": "Mr. Clemens  Jungsthofel (CEO & Chairman of the Executive Board)",
+  "resume_en": "Hannover Rück SE, together with its subsidiaries, provides reinsurance products and services in Germany, the United Kingdom, France, Europe, the United States, Asia, Australia, Africa, and internationally. It operates through Property & Casualty Reinsurance; and Life & Health Reinsurance segments. The company provides property and casualty reinsurance solutions for agricultural, livestock, and bloodstock; aviation and space; natural catastrophe; credit, surety, and political risks; cyber; digital; marine and upstream energy; natural catastrophes; advanced and facultative business, insurance-linked securities and structured reinsurance; and parametric solutions. It also offers risk solutions in the areas of critical illness, disability, health, longevity, long term care, and mortality. In addition, the company offers group life, retirement, lifestyle, credit life, and Takaful reinsurance products. Further, the company provides various financial solutions, including new-business financing; monetization of embedded value; reserve and solvency relief; and reinsurance and solvency II businesses. The company was formerly known as Hannover Rückversicherung AG and changed its name to Hannover Rück SE in March 2013. Hannover Rück SE was founded in 1966 and is based in Hanover, Germany. Hannover Rück SE operates as a subsidiary of Talanx AG.",
+  "capitalisation": 35793227776,
+  "chiffre_affaires": 22792200192,
+  "ebitda": 3405199872,
+  "resultat_net": 2777299968,
+  "marge_nette": 0.12185001,
+  "marge_operationnelle": 0.14556,
+  "croissance_ca": 0.022,
+  "croissance_bpa": 0.067,
+  "roe": 0.21363,
+  "cours_ref": 296.8,
+  "objectif": 291.73334,
+  "recommandation": "hold",
+  "nb_analystes": 15,
+  "dette_fp": 0.28146,
+  "per": 12.898739,
+  "per_prev": 12.156281,
+  "rendement_div": 0.041778073,
+  "beta": 0.084,
+  "devise_comptes": "EUR"
+ }
+}

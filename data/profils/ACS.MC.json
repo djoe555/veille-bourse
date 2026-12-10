@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Grupo ACS",
+  "url": "https://fr.wikipedia.org/wiki/Grupo_ACS",
+  "description_courte": "entreprise espagnole de construction",
+  "langue": "fr",
+  "resume": "Actividades de Construcción y Servicios ou Grupo ACS (Ibex 35 : ACS) est une entreprise espagnole de construction.",
+  "activites": [
+   {
+    "titre": "Services",
+    "texte": "Urbaser, gestion des déchets Clece, services aux entreprises (nettoyage, restauration, etc.) Dragados SPL Continental-Auto, compagnie de transport interurbain en autocar TP Ferro, concessionnaire de la LGV Perpignan-Figueras avec Eiffage Enfin le groupe est actionnaires minoritaires de ces diverses compagnies: Abertis Iberdrola Urbis"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Engineering & Construction",
+  "siege": "Madrid, Spain",
+  "effectif": 167803,
+  "site": "https://www.grupoacs.com",
+  "dirigeant": "Mr. Juan Santamaria Cases (CEO & Director)",
+  "resume_en": "ACS, Actividades de Construcción y Servicios, S.A. provides construction and related services in Spain, the United States, Australia, Canada, Germany, the rest of Europe, and internationally. It operates through five segments: Turner, CIMIC, Engineering and Construction, Infrastructure, and Other. The Turner segment offers comprehensive construction and project management services, focusing on high-tech growth markets, including data centers and battery plants, primarily in North America. The CIMIC segment delivers construction, services, and public-private partnership (PPP) solutions, and includes mining services through Thiess. The Engineering and Construction segment encompasses Dragados' activities in Europe and North America, as well as Hochtief's construction and PPP operations in Europe. The Infrastructure segment covers Iridium and ACS Digital & Energy, and manages a 50% equity interest in Abertis Infraestructuras, S.A., focusing on digitalization, energy transition, sustainable mobility, concessions, and traditional infrastructure across Europe, Latin America, and North America. The Other segment comprises real estate, renewable energy, water assets, facilities management, social and health services, and insurance activities.",
+  "capitalisation": 22266990592,
+  "chiffre_affaires": 54356680704,
+  "ebitda": 2458636032,
+  "resultat_net": 1084339968,
+  "marge_nette": 0.01995,
+  "marge_operationnelle": 0.03238,
+  "croissance_ca": 0.194,
+  "croissance_bpa": 0.355,
+  "roe": 0.25011,
+  "cours_ref": 85.7,
+  "objectif": 126.89737,
+  "recommandation": "buy",
+  "nb_analystes": 19,
+  "dette_fp": 2.42406,
+  "per": 17.597536,
+  "per_prev": 17.04255,
+  "rendement_div": 0.021940036,
+  "beta": 0.66,
+  "devise_comptes": "EUR"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Delivery Hero",
+  "url": "https://fr.wikipedia.org/wiki/Delivery_Hero",
+  "description_courte": "entreprise allemande de livraison de plats cuisinés",
+  "langue": "fr",
+  "resume": "Delivery Hero est une entreprise allemande de livraison de plats cuisinés fondée en 2011. Le groupe opère dans 70 pays et est actif en Europe, en Asie, en Afrique, au Moyen Orient, et en Amérique du Sud. Il détient notamment Hungryhouse, Woowa Brothers, Glovo, Food Panda, Baedal Minjok, Foody, Zomato, et InstaShop.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Internet Retail",
+  "siege": "Berlin, Germany",
+  "effectif": 54343,
+  "site": "https://www.deliveryhero.com",
+  "dirigeant": "Mr. Lars Niklas Oestberg (Co-Founder, MD, CEO, Chairman of the Management Board & Member of Global Advisory Board)",
+  "resume_en": "Delivery Hero SE provides online food ordering, quick commerce, and delivery services. The company also offers advertising services. It operates in approximately 70 countries across Asia, the Middle East, Africa, Europe, and Latin America. Delivery Hero SE was founded in 2011 and is headquartered in Berlin, Germany.",
+  "capitalisation": 11654030336,
+  "chiffre_affaires": 14932299776,
+  "ebitda": 144000000,
+  "resultat_net": -779000000,
+  "marge_nette": -0.05217,
+  "marge_operationnelle": -0.0050199996,
+  "croissance_ca": 0.127,
+  "roe": -0.37822,
+  "cours_ref": 37.64,
+  "objectif": 39.3425,
+  "recommandation": "hold",
+  "nb_analystes": 12,
+  "dette_fp": 3.8757900000000003,
+  "per_prev": 71.743065,
+  "rendement_div": 0.0,
+  "beta": 1.894,
+  "devise_comptes": "EUR"
+ }
+}

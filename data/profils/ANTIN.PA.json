@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Antin Infrastructure Partners",
+  "url": "https://fr.wikipedia.org/wiki/Antin_Infrastructure_Partners",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Antin Infrastructure Partners est une société de capital-investissement (Private equity) axée sur l'investissement dans les infrastructures, ayant des bureaux à Paris, Londres et Luxembourg. Il gère en 2021 19,1 milliards d'actifs.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Asset Management",
+  "siege": "Paris, France",
+  "effectif": 213,
+  "site": "https://www.antin-ip.com",
+  "dirigeant": "Mr. Alain  Rauscher (Co-Founder, CEO & Chairman of the Board)",
+  "resume_en": "Antin Infrastructure Partners S.A. is a private equity firm specializing in infrastructure investments. The firm does not invest in projects which involve technological or commercial risk associated with developing a clientele in a competitive market or invest alongside partners which could represent counterparty risk. It seeks to invest in main infrastructure sectors including transportation, energy, digital, social infrastructure, environment, and telecommunication. The firm focuses on toll roads, tunnels, highways, tramways, bridges; airports; ports; urban rail, bus lines; car parks in transport; Motorway Service Areas (MSAs); gas storage; LNG terminals; transmission (pipelines, high-voltage electricity transmission); distribution; buildings and public works, generation (non-merchant); water infrastructure (pipelines & sewage units); waste management in energy and environment; and GSM towers; ADSL networks; broadcast networks; cable networks; and satellites in Telecommunication. It typically invests in non-listed companies based in continental Europe including United Kingdom and North America. It seeks to invest between EUR 600 million ($643.62 million) to EUR 1000 million ($1072.70 million) in flagship, between EUR 50 million ($53.63 million) to EUR 300 million ($321.81 million) in mid cap, and between EUR 20 million ($21.45 million) to EUR 200 million ($214.54 million) in nextgen.",
+  "capitalisation": 1334070656,
+  "chiffre_affaires": 282772992,
+  "ebitda": 136488000,
+  "resultat_net": 101606000,
+  "marge_nette": 0.35931998,
+  "marge_operationnelle": 0.47502998,
+  "croissance_ca": -0.065,
+  "croissance_bpa": -0.103,
+  "roe": 0.21502,
+  "cours_ref": 7.5,
+  "objectif": 9.93333,
+  "recommandation": "hold",
+  "nb_analystes": 9,
+  "dette_fp": 0.13961,
+  "per": 13.157895,
+  "per_prev": 13.832279,
+  "rendement_div": 0.08355438,
+  "beta": 1.114,
+  "devise_comptes": "EUR"
+ }
+}

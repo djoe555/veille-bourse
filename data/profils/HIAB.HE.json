@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Hiab Corporation",
+  "url": "https://en.wikipedia.org/wiki/Hiab_Corporation",
+  "description_courte": "Finnish industrial machinery company",
+  "langue": "en",
+  "resume": "Hiab Corporation (natively Hiab Oyj; formerly Cargotec Corporation, natively Cargotec Oyj) is a Finnish industrial machinery company. It provides on-road load-handling solutions for various customer groups, which the company refers to as essential industries. Hiab's offering consists of loader cranes (Hiab, Effer, Argos and Ing brands), truck-mounted forklifts (Moffett and Princeton), Loglift forestry cranes, Jonsered recycling cranes, Multilift demountables and hooklifts, Galfab roll-off cable hoists and tail lifts (Zepro, Del and Waltco brands). Hiab's service brand is Hi-Perform.",
+  "activites": [
+   {
+    "titre": "Recent activities",
+    "texte": "In November 2025, Hiab announced that it had signed an agreement to acquire the Brazilian crane manufacturer ING Cranes for an undisclosed amount. The acquisition was completed in January 2026. In January 2026, Hiab announced that it plans changes to its operating model, drives cost reductions and changes its leadership team."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Farm & Heavy Construction Machinery",
+  "siege": "Helsinki, Finland",
+  "effectif": 5156,
+  "site": "https://www.hiabgroup.com",
+  "dirigeant": "Mr. Scott Allen Phillips (President & CEO)",
+  "resume_en": "Hiab Oyj provides smart and on road load-handling solutions and services in Finland. The company provides loader cranes under HIAB, EFFER, and ARGOS brands; truck-mounted forklifts under MOFFETT and PRINCETON brands; forestry cranes under LOGLIFT brand; recycling cranes under JONSERED brand; demountable and hooklifts under MULTILIFT brand; roll-off cable hoists under GALFAB brand; tail lifts under ZEPRO, DEL, and WALTCO brands. It also offers maintenance, equipment warranty, and spare parts. The company serves waste and recycling, defense logistics, retail and final mile, and construction industries. The company was formerly known as Cargotec Corporation and changed its name to Hiab Oyj in March 2025. Hiab Oyj was founded in 1944 and is headquartered in Helsinki, Finland.",
+  "capitalisation": 3104414464,
+  "chiffre_affaires": 1663800064,
+  "ebitda": 219800000,
+  "resultat_net": 126300000,
+  "marge_nette": 0.07411,
+  "marge_operationnelle": 0.11137,
+  "croissance_ca": 0.389,
+  "croissance_bpa": -0.082,
+  "roe": 0.12476,
+  "cours_ref": 48.14,
+  "objectif": 62.8,
+  "recommandation": "buy",
+  "nb_analystes": 5,
+  "dette_fp": 0.98083,
+  "per": 24.436548,
+  "per_prev": 13.892376,
+  "rendement_div": 0.02424368,
+  "beta": 1.239,
+  "devise_comptes": "EUR"
+ }
+}

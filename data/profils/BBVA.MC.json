@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Garanti BBVA",
+  "url": "https://fr.wikipedia.org/wiki/Garanti_BBVA",
+  "description_courte": "groupe bancaire turque",
+  "langue": "fr",
+  "resume": "Garanti BBVA ((tr) Türkiye Garanti Bankası A.Ş) est un groupe bancaire et financier turc dont le siège est à Istanbul. En 2018, elle est la seconde banque privée du pays en termes d'actifs consolidés avec 98,2 milliards de $. Elle fait partie de l'indice ISE-100 de la bourse d'Istanbul. Elle possède 12 millions de compte-clients répartis à travers 936 agences en Turquie, 6 filiales à l'étranger (Chypre, Luxembourg, Malte), et trois bureaux de représentation à Londres, Dusseldorf et Shanghai.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Diversified",
+  "siege": "Bilbao, Spain",
+  "effectif": 127216,
+  "site": "https://www.bbva.com",
+  "dirigeant": "Mr. Onur  Genc (CEO & Executive Director)",
+  "resume_en": "Banco Bilbao Vizcaya Argentaria, S.A., together with its subsidiaries, provides various financial services in Spain, Mexico, Turkey, South America, Europe, the United States, and Asia. The company offers traditional retail, wholesale, investment, and transaction banking. It also engages in financial, insurance, asset management, and capital markets businesses, as well as digital banking. The company was formerly known as Banco Bilbao Vizcaya, S.A. and changed its name to Banco Bilbao Vizcaya Argentaria, S.A. in January 2000. Banco Bilbao Vizcaya Argentaria, S.A. was founded in 1857 and is headquartered in Bilbao, Spain.",
+  "capitalisation": 118651125760,
+  "chiffre_affaires": 35562000384,
+  "resultat_net": 11201999872,
+  "marge_nette": 0.32616,
+  "marge_operationnelle": 0.54249,
+  "croissance_ca": 0.184,
+  "croissance_bpa": 0.238,
+  "roe": 0.19838,
+  "cours_ref": 21.77,
+  "objectif": 24.75522,
+  "recommandation": "hold",
+  "nb_analystes": 23,
+  "per": 11.107142,
+  "per_prev": 9.241532,
+  "rendement_div": 0.043654367,
+  "beta": 0.806,
+  "devise_comptes": "EUR"
+ }
+}

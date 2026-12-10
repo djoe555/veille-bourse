@@ -1,0 +1,52 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Konecranes",
+  "url": "https://fr.wikipedia.org/wiki/Konecranes",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Konecranes est une entreprise finlandaise de fabrication de matériel de levage et de matériel de manutention. Elle a été créée à Hyvinkää en Finlande en 1994.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Konecranes conçoit, fabrique, commercialise et entretient toute une gamme de solutions complexes de levage industriel : Pont roulant Palan Grue Portique de levage Grue portuaire et portique portuaire Porte-conteneur"
+   },
+   {
+    "titre": "Implantation",
+    "texte": "Konecranes est présent dans 43 pays. Le siège pour la France est situé à Vernouillet (Eure-et-Loir) avec des agences à Orléans, Châlons en Champagne (ex- MHPS Demag France), Tours, Bordeaux, Paris, Strasbourg, Lyon, Marseille, Rouen, Nantes et Lille, des points d'implantation à Metz, Le Mans et Poitiers et une agence portuaire au Havre."
+   },
+   {
+    "titre": "Marques",
+    "texte": "Les produits et services de Konecranes sont commercialisés sous les marques de KONECRANES, CGP, CGMS, KCI, VINSON, NOELL, KÜLICKE, KUBI, MATMAN SMV et la marque P&H appartient également au Groupe Konecranes"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Farm & Heavy Construction Machinery",
+  "siege": "Hyvinkää, Finland",
+  "effectif": 16476,
+  "site": "https://www.konecranes.com",
+  "dirigeant": "Mr. Marko  Tulokas M.Sc. (Eng), MBA (President & CEO)",
+  "resume_en": "Konecranes Plc manufactures, sells, and services material handling products in Europe, the Middle East, Africa, the Americas, and the Asia-Pacific. It operates through three segments: Industrial Service, Industrial Equipment, and Port Solutions. The Industrial Service segment provides maintenance services for various industrial cranes and hoists. The Industrial Equipment segment offers industrial cranes and wire rope hoists, crane manufacturing components, digital controls, and software and automation; chain hoists, workstation lifting systems, overhead cranes, and cranes and hoists for hazardous environments. The Port Solutions segment provides equipment, services and software, and products, such as ship-to shore cranes, yard cranes, lift trucks, mobile harbor cranes, straddle carriers, and automated guided vehicles. It also offers maintenance, repair and digital services, and spare parts for the container handling industry. It serves general manufacturing metals production, power generation, automotive, pulp and paper, raw materials and chemicals, and container handling industries. The company was founded in 1910 and is headquartered in Hyvinkää, Finland.",
+  "capitalisation": 6810383360,
+  "chiffre_affaires": 4191800064,
+  "ebitda": 613100032,
+  "resultat_net": 398900000,
+  "marge_nette": 0.09516,
+  "marge_operationnelle": 0.12792,
+  "croissance_ca": 0.114,
+  "croissance_bpa": 0.136,
+  "roe": 0.19434,
+  "cours_ref": 28.78,
+  "objectif": 35.5,
+  "recommandation": "none",
+  "nb_analystes": 4,
+  "dette_fp": 0.18515,
+  "per": 17.233534,
+  "per_prev": 14.107843,
+  "rendement_div": 0.025720164,
+  "beta": 1.225,
+  "devise_comptes": "EUR"
+ }
+}

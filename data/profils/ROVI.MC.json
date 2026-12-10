@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Laboratorios Farmaceuticos Rovi",
+  "url": "https://en.wikipedia.org/wiki/Laboratorios_Farmaceuticos_Rovi",
+  "description_courte": "Spanish pharmaceutical company",
+  "langue": "en",
+  "resume": "Laboratorios Farmaceuticos Rovi SA is a Spanish pharmaceutical company. The company is a member of the IBEX 35 stock market index.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Drug Manufacturers - Specialty & Generic",
+  "siege": "Pozuelo de Alarcón, Spain",
+  "effectif": 1950,
+  "site": "https://www.rovi.es",
+  "dirigeant": "Mr. Juan  Lopez-Belmonte Encina (Chairman & CEO)",
+  "resume_en": "Laboratorios Farmaceuticos Rovi, S.A. manufactures, sells, and markets pharmaceutical products in Spain, European Union, OECD countries, and internationally. The company offers prescription products, including Ameride, Bertanel, Bluxam, Enoxaparin Rovi, Calcium Vitamine D3 Rovi, Exxiv, Prinvil, Rhodogil, Glufan, Hibor, Hirobriz Breezhaler, Neparvis, Mysimba, Orvatez, Tryptizol, Ulunar Breezhaler, and Volutsa. It also provides hospital products, such as Iomeron and Iopamiro, Multihance and Y Prohance, Sonovue, Empowercta+, Empowermr, and CT Express; catheter care under the Fibrilin brand; and Sodium Heparin Rovi. In addition, the company offers contract-manufacturing services comprising compounding, sterile filling and terminal sterilisation, inspection, installation of safety devices, labelling, packaging, serialisation and aggregation, for different injectable pharmaceutical forms, such as prefilled syringes, vials and cartridges, as well as manufacturing and packaging services for solid products. Further, it offers low-molecular-weight heparin, Okedi, and Rolcya; and develops Letrozole SIE and Risperidone QUAR. Its products are used for cardiology, osteoarticular/women's health, anesthesia /pain, diagnostic imaging contrast agents, central nervous system, urology, endocrinology, respiratory, and primary healthcare areas. The company was incorporated in 1946 and is headquartered in Pozuelo de Alarcón, Spain. Laboratorios Farmaceúticos Rovi, S.A.",
+  "capitalisation": 3293617152,
+  "chiffre_affaires": 828590016,
+  "ebitda": 195664992,
+  "resultat_net": 205568992,
+  "marge_nette": 0.24809,
+  "marge_operationnelle": 0.20228,
+  "croissance_ca": 0.264,
+  "roe": 0.28708,
+  "cours_ref": 64.4,
+  "objectif": 74.77778,
+  "recommandation": "none",
+  "nb_analystes": 9,
+  "dette_fp": 0.12643000000000001,
+  "per": 15.784314,
+  "per_prev": 19.548325,
+  "rendement_div": 0.0,
+  "beta": 0.278,
+  "devise_comptes": "EUR"
+ }
+}

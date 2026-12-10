@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Naturgy",
+  "url": "https://fr.wikipedia.org/wiki/Naturgy",
+  "description_courte": "compagnie espagnole du secteur de l'énergie",
+  "langue": "fr",
+  "resume": "Naturgy, anciennement Gas Natural, est une entreprise d'origine espagnole du secteur de l'énergie. Ses activités principales sont la distribution et commercialisation de gaz naturel et d'électricité. Son siège social a été transféré de Barcelone à Madrid à la suite du processus d'indépendance catalan. Gas Natural Fenosa est cotée sur le marché des quatre Bourses espagnoles et fait partie de l’indice Ibex 35. Ses actionnaires principaux sont en 2015 : à 23,4 % des investisseurs institutionnels internationaux, à 24,4 % La Caixa, à 20 % Repsol, 20 % GIP, 8,2 % retail et à 4 % Sonatrach. La société est un des leaders mondiaux dans l'approvisionnement en gaz naturel liquéfié dans le bassin Atlantique et méditerranéen. Elle opère principalement en Espagne et Amérique latine mais également en Europe du Nord au travers de sa filiale Gas Natural Europe (France, Italie, Allemagne, Pays-Bas, Belgique). En 2015, la société est présente dans plus de 30 pays et approvisionne plus de 23 millions de clients. Elle possède une capacité électrique installée de 15,5 GW. Son actuel président est Isidre Fainé et son Directeur Général est Rafael Villaseca Marco.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Regulated Gas",
+  "siege": "Madrid, Spain",
+  "effectif": 6639,
+  "site": "https://www.naturgy.com",
+  "dirigeant": "Mr. Francisco Miguel Reynes Massanet (CEO & Executive Chairman)",
+  "resume_en": "Naturgy Energy Group, S.A., together with its subsidiaries, engages in the supply, liquefaction, regasification, transport, storage, distribution, and sale of gas. It operates through Distribution Networks and Energy Markets segments. The company is involved in the regulated gas and electricity distribution; management of transport infrastructure; trade and shipping of liquefied natural gas; supply, procurement, and management of other gas infrastructure; and management of gas pipeline. It also manages conventional thermal generation facilities; facilities and generation projects using wind energy, mini hydro, solar and cogeneration, as well as hydroelectric power; photovoltaic generation projects; and renewable electricity generation projects. In addition, the company is involved in renewable gas projects, such as biomethane and green hydrogen; supply of gas, electricity and services to end customers. It operates in Spain, Australia, the United States, Argentina, Brazil, Chile, Mexico, Panama, the rest of Latin America, and the rest of Europe. The company was formerly known as Gas Natural SDG, S.A. and changed its name to Naturgy Energy Group, S.A. in June 2018. Naturgy Energy Group, S.A. was incorporated in 1843 and is based in Madrid, Spain.",
+  "capitalisation": 29922512896,
+  "chiffre_affaires": 20242999296,
+  "ebitda": 5160750080,
+  "resultat_net": 2112999936,
+  "marge_nette": 0.10438,
+  "marge_operationnelle": 0.18604,
+  "croissance_ca": 0.141,
+  "roe": 0.23698999,
+  "cours_ref": 32.3,
+  "objectif": 31.84333,
+  "recommandation": "buy",
+  "nb_analystes": 18,
+  "dette_fp": 1.6296100000000002,
+  "per": 14.953703,
+  "per_prev": 14.947682,
+  "rendement_div": 0.05520898,
+  "beta": 0.476,
+  "devise_comptes": "EUR"
+ }
+}

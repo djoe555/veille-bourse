@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Argenx",
+  "url": "https://fr.wikipedia.org/wiki/Argenx",
+  "description_courte": "société biopharmaceutique belgo-néerlandaise spécialisée en immunologie",
+  "langue": "fr",
+  "resume": "Argenx est une société pharmaceutique belgo-néerlandaise spécialisée dans l’immunologie. Société européenne de droit néerlandais depuis le 26 avril 2017, elle mène ses activités de recherche et développent à Zwijnaarde, près de Gand. Son principal médicament, le Vyvgart (efgartigimod alfa), est autorisé pour le traitement de la myasthénie généralisée aux États-Unis, dans l'Union européenne, au Japon et dans plusieurs autres pays.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Biotechnology",
+  "siege": "Amsterdam, Netherlands",
+  "effectif": 1863,
+  "site": "https://argenx.com",
+  "dirigeant": "Ms. Karen  Massey (CEO & Executive Director)",
+  "resume_en": "argenx SE, a commercial-stage biopharma company, develops various therapies for the treatment of autoimmune diseases in the United States, Japan, China, the Netherlands, and internationally. The company offers VYVGART for the treatment of gMG and immune thrombocytopenia (ITP), and VYVGART HYTRULO for the treatment of gMG and chronic inflammatory demyelinating polyneuropathy (CIDP). It also develops efgartigimod for the treatment of seronegative gMG, ocular myasthenia gravis (MG), primary ITP, grave's disease, myositis, Sjögren's disease, systemic sclerosis, and AMR; empasiprubart for MMN, delayed graft function, and CIDP; and adimanebart for congenital myasthenic syndrome and spinal muscular atrophy. In addition, the company is developing ARGX-213, a neonatal Fc receptor (FcRn)-targeted antibody engineered for half-life extension and sustained IgG reduction; ARGX-124, a FcRn pipeline candidate; ARGX-109, which targets IL-6 to treat inflammation; ARGX-121, which targets immunoglobulin A; and ARGX-118, which develops antibodies against Galectin-10, as well as cusatuzumab, ARGX-112, ARGX-114, and ARGX-115. It has strategic partnerships and license agreements with Zai Lab to develop and commercialize efgartigimod; Halozyme Therapeutics to its ENHANZE for the prevention and treatment of human diseases; OncoVerity, Inc for cusatuzumab; and AbbVie, Inc. for ARGX-115. argenx SE was incorporated in 2008 and is based in Amsterdam, the Netherlands.",
+  "capitalisation": 67759742976,
+  "chiffre_affaires": 5915468800,
+  "ebitda": 1901066752,
+  "resultat_net": 1877035008,
+  "marge_nette": 0.31731,
+  "marge_operationnelle": 0.31944,
+  "croissance_ca": 0.521,
+  "croissance_bpa": 0.506,
+  "cours_ref": 1077.5,
+  "objectif": 1168.6439,
+  "recommandation": "buy",
+  "nb_analystes": 14,
+  "dette_fp": 0.005580000000000001,
+  "per": 43.30788,
+  "per_prev": 31.318752,
+  "rendement_div": 0.0,
+  "beta": -0.093,
+  "devise_comptes": "USD"
+ }
+}

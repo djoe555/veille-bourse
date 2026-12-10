@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Endesa",
+  "url": "https://fr.wikipedia.org/wiki/Endesa",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Endesa est une entreprise espagnole active dans les secteurs de l’électricité et du gaz naturel. Elle est le leader sur le marché électrique en Espagne et le deuxième opérateur du marché portugais avec un actif total de 30,696 milliards d’euros au 31 décembre 2014. Elle est présente sur toute la chaîne de valeur de l’énergie : approvisionnement et production, transport, distribution, fourniture et services énergétiques. Depuis octobre 2007, Endesa appartient au groupe italien ENEL. Le groupe est présent dans plus de 30 pays sur 4 continents et fournit ses services à 61 millions de clients (2014). En France, Endesa opère à travers la succursale de sa société Endesa Energía SA. Les activités principales d’Endesa Energía France sont la vente de gaz naturel et de services aux industriels et professionnels, la fourniture de Gaz naturel liquéfié (GNL) et la fourniture de Gaz naturel pour véhicules (GNV). Depuis 2014, elle développe son activité envers les copropriétés.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Regulated Electric",
+  "siege": "Madrid, Spain",
+  "effectif": 8886,
+  "site": "https://www.endesa.com",
+  "dirigeant": "Mr. Gianni Vittorio Armani (CEO & Director)",
+  "resume_en": "Endesa, S.A. engages in the generation, distribution, and sale of electricity in Spain, Portugal, France, Germany, the United Kingdom, Switzerland, Luxembourg, the Netherlands, Singapore, Italy, Morocco, and internationally. It generates electricity from various energy sources, such as hydroelectric, nuclear, thermal, wind, and solar. The company also offers advisory services and technology relating to energy, distributed generation, and energy demand management; deploys infrastructures for charging electric vehicles, vehicle-to-grid, and second-life services for batteries; develops integrated services for local administrations, such as public lighting, smart city development, energy services, and solutions for connectivity; and provides financial solutions for energy producers, as well as offers engineering and construction services for facilities related to the electricity business. As of December 31, 2025, it had an installed capacity of 22, 616 MW; operated 321,843 km of distribution networks and transmission grids; and distributed electricity to 9,590 thousand customers and gas to 1,699 thousand customers. The company was formerly known as Empresa Nacional de Electricidad, S.A. and changed its name to Endesa, S.A. in June 1997. The company was incorporated in 1944 and is headquartered in Madrid, Spain. Endesa, S.A. is a subsidiary of Enel Iberia Srl.",
+  "capitalisation": 44346699776,
+  "chiffre_affaires": 22467000320,
+  "ebitda": 5635999744,
+  "resultat_net": 2448999936,
+  "marge_nette": 0.109,
+  "marge_operationnelle": 0.16549,
+  "croissance_ca": 0.27,
+  "croissance_bpa": -0.267,
+  "roe": 0.27212,
+  "cours_ref": 43.72,
+  "objectif": 37.34087,
+  "recommandation": "underperform",
+  "nb_analystes": 23,
+  "dette_fp": 1.34626,
+  "per": 18.369747,
+  "per_prev": 18.037495,
+  "rendement_div": 0.02444745,
+  "beta": 0.5,
+  "devise_comptes": "EUR"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "FLSmidth",
+  "url": "https://en.wikipedia.org/wiki/FLSmidth",
+  "description_courte": "Multinational technology company based in Copenhagen, Denmark",
+  "langue": "en",
+  "resume": "FLSmidth & Co. A/S is a Danish multinational technology company based in Copenhagen, Denmark. With almost 11,000 employees worldwide, it provides the global mining and cement industries with equipment and services. For the mining industry, the company provides technology for copper, gold, nickel, zinc and lithium mining, and for the cement industry, it provides technology for cement production. FLSmidth is listed on NASDAQ OMX Nordic Copenhagen (the former Copenhagen Stock Exchange) in the C25 index and has offices in more than 60 countries worldwide.",
+  "activites": [
+   {
+    "titre": "Core business and Group strategy",
+    "texte": "In 2019, through the sustainability pledge “MissionZero”, FLSmidth committed to providing technologies to accelerate mining and cement towards zero emissions by 2030. Mining and cement operations have a significant impact on the environment, contributing approximately 10% of global CO2 emissions. The company already has much of the technology needed to help both industries reduce emissions, while new technologies will be developed through R&D partnerships with customers, universities, start-ups and companies from different industries. In 2021, FLSmidth signed up to the Science Based Targets initiative, gaining validation for specific sustainability-related targets aligned to the most ambitious scenario of the 2015 Paris Agreement, which aims to keep global warming below 1.5 °C."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Industrial Machinery",
+  "siege": "Copenhagen, Denmark",
+  "effectif": 5297,
+  "site": "https://fls.com",
+  "dirigeant": "Mr. Toni  Laaksonen (Chief Executive Officer)",
+  "resume_en": "FLSmidth & Co. A/S provides flowsheet technology and service solutions for the mining industries in Denmark, the United States of America, Canada, Chile, Brazil, Peru, Australia, North and South America, Europe, the Middle East, Africa, and Asia. The company operates through three segments: Service; Products; and Pumps, Cyclones & Valves (PC&V). The company offers mineral processing equipment, such as hydrocyclones and REFLUX classifiers; cone and roll crushers, crushing stations, gyratory and jaw crushers, and sizers; centrifuges, thickeners and clarifiers, and filters; apron and belt feeders, buffalo and vibrating feeders, mine hoists, hybrid apron feeders, and mine shaft equipment; and attrition scrubbers, column and forced-air flotation cells, mixed and self-aspirated flotation cells, and REFLUX and coarse flotation cells.",
+  "capitalisation": 25810305024,
+  "chiffre_affaires": 15096000512,
+  "ebitda": 2520000000,
+  "resultat_net": 1660000000,
+  "marge_nette": 0.10148,
+  "marge_operationnelle": 0.14395,
+  "croissance_ca": 0.1,
+  "croissance_bpa": 0.043,
+  "roe": 0.1607,
+  "cours_ref": 492.4,
+  "objectif": 655.0,
+  "recommandation": "buy",
+  "nb_analystes": 12,
+  "dette_fp": 0.29725,
+  "per": 16.039087,
+  "per_prev": 14.393645,
+  "rendement_div": 0.008093889,
+  "beta": 1.367,
+  "devise_comptes": "DKK"
+ }
+}

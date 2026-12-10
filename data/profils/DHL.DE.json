@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Deutsche Post",
+  "url": "https://fr.wikipedia.org/wiki/Deutsche_Post",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Deutsche Post AG, connue sous l'appellation DHL Group, est une multinationale allemande spécialisée dans le transport et la logistique, maison-mère de la société d'origine américaine DHL. Fondée en 1989, elle était précédemment une filiale du monopole d'État Deutsche Bundespost créée en 1947 et est progressivement privatisée à partir de 1995. Le groupe connaît plusieurs appellations, telles que Deutsche Post DHL Group entre 2015 et 2023, puis adopte en juillet 2023 le nom de sa filiale d'origine américaine : DHL Group. DHL Group se charge de l’envoi de courriers, de colis en Allemagne, en Europe et dans le monde entier. L’acheminement du courrier de particuliers ou des entreprises peut être suivi en accusé de réception, soit en colis express soit au tarif normal. Le centre de tri de Darmstadt se trouve sur la Luisenplatz en plein centre-ville. DHL Group travaille en collaboration avec les autres groupes internationaux de postes. L'exercice 2014 laisse apparaître un résultat net supérieur à 2 milliards d'euros.",
+  "activites": [
+   {
+    "titre": "Organisation de la société",
+    "texte": "DHL Group se compose aujourd'hui de deux groupes majeurs : Deutsche Post, l'entreprise de poste allemande, chargée du transport de courrier et colis en Allemagne ; DHL, le groupe de transport et logistique international, lui-même composé de plusieurs divisions spécialisées."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Integrated Freight & Logistics",
+  "siege": "Bonn, Germany",
+  "effectif": 583977,
+  "site": "https://group.dhl.com",
+  "dirigeant": "Dr. Tobias  Meyer C.F.A. (CEO of Global Business Services & Chairman of the Management Board)",
+  "resume_en": "DHL AG provides logistics and mail communication services in Germany and Internationally. The company operates through five segments: Express, Global Forwarding, Supply Chain, eCommerce, and Post and Parcel Germany. Its Express segment offers time-definite courier and express delivery services for business and private customers, including Time Definite International cross-border transport with standardized transit times, medical express temperature-controlled shipment solutions, general cargo air freight, door-to-door courier services, and customs clearance, operating a global air freight network with dedicated aircraft and service points across Europe, the Middle East and Africa, the Americas, and Asia Pacific. The Global Forwarding segment provides international air, ocean, and overland freight forwarding services through its Global Forwarding and Freight business units. The Supply Chain segment delivers contract logistics services and supply chain solutions built on modular components, including warehousing, transport, e-fulfillment, and value-added services. The eCommerce segment provides international and domestic parcel delivery services in selected countries across Europe, Asia, and the United States, along with non-TDI cross-border parcel services.",
+  "capitalisation": 66751668224,
+  "chiffre_affaires": 88115003392,
+  "ebitda": 8705000448,
+  "resultat_net": 3784999936,
+  "marge_nette": 0.04296,
+  "marge_operationnelle": 0.070760004,
+  "croissance_ca": 0.126,
+  "croissance_bpa": 0.095,
+  "roe": 0.17865999,
+  "cours_ref": 59.64,
+  "objectif": 59.98421,
+  "recommandation": "hold",
+  "nb_analystes": 19,
+  "dette_fp": 1.18045,
+  "per": 17.75,
+  "per_prev": 15.068254,
+  "rendement_div": 0.031229453,
+  "beta": 1.103,
+  "devise_comptes": "EUR"
+ }
+}

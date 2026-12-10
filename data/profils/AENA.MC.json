@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-10",
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Airports & Air Services",
+  "siege": "Madrid, Spain",
+  "effectif": 10238,
+  "site": "https://www.aena.es",
+  "dirigeant": "Mr. Maurici  Lucena Betriu (Chairman & CEO)",
+  "resume_en": "Aena S.M.E., S.A., together with its subsidiaries, engages in the management of airports in Spain, Brazil, the United Kingdom, Mexico, and Colombia. The company operates through Airports, Real Estate Services, Región de Murcia International Airport, and International segments. It also manages commercial spaces in airport terminals, and a network of car parks; and leasing or transfer use of land, office buildings, warehouses, hangars, and cargo vessels to airlines, air cargo operators, handling agents and other airport service providers. In addition, the company is involved in the operation of duty-free shops, food and beverage, and specialty shops; rental of cars; advertising; baggage wrapping machines; other vending machines; regulated services, including pharmacies, tobacconists, lottery vendors, etc.; and provision of financial services, such as currency exchange, VAT refunds, and ATMs, as well as advisory services to international airports. Aena S.M.E., S.A. was formerly known as Aena, S.A. and changed its name to Aena S.M.E., S.A. in April 2017. The company was founded in 1991 and is headquartered in Madrid, Spain. Aena S.M.E., S.A. operates as a subsidiary of Entidad Pública Empresarial ENAIRE.",
+  "capitalisation": 43140001792,
+  "chiffre_affaires": 6806080000,
+  "ebitda": 3897051904,
+  "resultat_net": 2331990016,
+  "marge_nette": 0.34263,
+  "marge_operationnelle": 0.46662,
+  "croissance_ca": 0.115,
+  "croissance_bpa": 0.136,
+  "roe": 0.25794,
+  "cours_ref": 28.76,
+  "objectif": 27.68182,
+  "recommandation": "buy",
+  "nb_analystes": 22,
+  "dette_fp": 0.8215699999999999,
+  "per": 14.308458,
+  "per_prev": 17.627518,
+  "rendement_div": 0.037899863,
+  "beta": 0.758,
+  "devise_comptes": "EUR"
+ }
+}

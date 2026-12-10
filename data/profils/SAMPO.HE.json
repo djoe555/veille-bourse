@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Groupe Sampo",
+  "url": "https://fr.wikipedia.org/wiki/Groupe_Sampo",
+  "description_courte": "compagnie",
+  "langue": "fr",
+  "resume": "Le groupe Sampo est un groupe d'entreprises finlandaises spécialisées dans les assurances et les services financiers. Elle a son siège à Helsinki, où elle est également cotée en bourse.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance - Diversified",
+  "siege": "Helsinki, Finland",
+  "effectif": 15510,
+  "site": "https://www.sampo.com",
+  "dirigeant": "Mr. Morten  Thorsrud (Group CEO, MD & Member of Group Executive Committee)",
+  "resume_en": "Sampo Oyj, together with its subsidiaries, provides non-life insurance products and services in Finland, Sweden, Norway, Denmark, Estonia, Lithuania, Latvia, Spain, Gibraltar, Germany, the Netherlands, France, and the United Kingdom. The company operates through Private Nordic, Private UK, Nordic Commercial, and Nordic Industrial segments. It offers property, casualty, liability, accident, sickness, household, homeowner, motor, travel, marine, aviation, transport, forest, livestock, health, workers compensation, car, van, and bike insurance, as well as reinsurance products under the If, Topdanmark, and Hastings brand names. Sampo Oyj was founded in 1909 and is based in Helsinki, Finland.",
+  "capitalisation": 26950744064,
+  "chiffre_affaires": 10650000384,
+  "ebitda": 1756999936,
+  "resultat_net": 1224999936,
+  "marge_nette": 0.11502,
+  "marge_operationnelle": 0.16122,
+  "croissance_ca": -0.092,
+  "croissance_bpa": -0.636,
+  "roe": 0.15997,
+  "cours_ref": 10.295,
+  "objectif": 11.15,
+  "recommandation": "buy",
+  "nb_analystes": 15,
+  "dette_fp": 0.34380000000000005,
+  "per": 22.380434,
+  "per_prev": 16.632202,
+  "rendement_div": 0.034367543,
+  "beta": 0.203,
+  "devise_comptes": "EUR"
+ }
+}

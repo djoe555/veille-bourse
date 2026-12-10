@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Bankinter",
+  "url": "https://fr.wikipedia.org/wiki/Bankinter",
+  "description_courte": "réseau bancaire espagnol",
+  "langue": "fr",
+  "resume": "Bankinter est une entreprise bancaire espagnole cotée à l'Ibex 35. Actuellement, la Banque est le 6e réseau du secteur en Espagne.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "Madrid, Spain",
+  "effectif": 6667,
+  "site": "https://www.bankinter.com",
+  "dirigeant": "Ms. Gloria  Ortiz Portero (CEO & Executive Director)",
+  "resume_en": "Bankinter, S.A. provides various banking products and services to individuals, corporates, and small- and medium-sized enterprises in Spain, Luxembourg, Portugal, and Ireland. The company operates through Commercial Banking, Corporate Banking, BKCF Spain, BK Portugal, BK Ireland, and Other Businesses segments. It offers smart digital, payroll, pension, business, non-salary, currency, youth, current, and management accounts; debit and credit cards; cash management cash pooling; guarantees; mortgages and loan products; financing; and investment banking and wealth management services. The company also provides investment funds, retirement, broker, alternative investment, deposit, and treasury bills; SEPA direct debit, VAT and invoice advance, commercial discount, factoring, cheque deposits, and POS; and cheque and promissory notes, confirming, payroll, and tax and social security; treasury management and documentary business; and VAT advance, multi-currency and open-term credit account, leasing, and structured financing services. In addition, it offers home, life, health, death, and motor vehicle; property, multi-risk, civil liability, construction and decennial, trade credit, and personal; general and business liability, liability for executives, construction, and machinery and equipment; group life, health, and accident; and pension scheme insurance products.",
+  "capitalisation": 11997595648,
+  "chiffre_affaires": 2867172096,
+  "resultat_net": 1179138048,
+  "marge_nette": 0.41125,
+  "marge_operationnelle": 0.63743997,
+  "croissance_ca": 0.055,
+  "croissance_bpa": 0.1,
+  "roe": 0.17641,
+  "cours_ref": 13.35,
+  "objectif": 16.71864,
+  "recommandation": "buy",
+  "nb_analystes": 22,
+  "per": 10.511811,
+  "per_prev": 9.21287,
+  "rendement_div": 0.011434895,
+  "beta": 0.062,
+  "devise_comptes": "EUR"
+ }
+}

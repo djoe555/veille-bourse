@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Hochtief",
+  "url": "https://fr.wikipedia.org/wiki/Hochtief",
+  "description_courte": "entreprise de construction allemande",
+  "langue": "fr",
+  "resume": "Hochtief Aktiengesellschaft est une entreprise de construction allemande fondée à Francfort en 1874 et dont le siège social se situe aujourd'hui à Essen. Hochtief est spécialiste des ponts, tunnels, barrages, ports, aéroports, centrales nucléaires. Le groupe possède des filiales aux Pays-Bas, au Brésil, en Suède, en Argentine, en Australie, à Hong Kong, en Afrique du Sud, au Moyen-Orient, en Pologne, en Russie, aux États-Unis. Son actionnaire majoritaire était l'électricien allemand RWE. C'est un des plus grands groupes mondiaux de ce secteur avec les français Vinci et Bouygues et les chinois China Railway Group et China Railway Construction Corporation. Hochtief employait 66 178 personnes fin 2009 pour un chiffre d'affaires de 18.166 milliards d'euros en 2009, celui-ci provenant pour plus de 80 % des opérations extérieures à l'Allemagne.",
+  "activites": [
+   {
+    "titre": "Les principales filiales",
+    "texte": "Allemandes : Hochtief AirPort, Hochtief Verkehrswegebau, Hochtief Rohrleitung- und Kanalbau, Hochtief Umwelt, Streif, Streif Baulogistik, Hochtief Fertigteilbau, A.L.E.X.Bau, Hochtief Facility Management À l'étranger : Hochtief (U.K.) Construction CTD Hochtief do Brasil (Brésil, 91,42 %) Beta Acquisition Corporation (U.S.) Turner Corporation (U.S.) Kitchell Corporation (U.S., 35,34 %) PT Ballast Nedam Indonesia Construction (47,44 %) Ballast Nedam (Pays-Bas, 48 %) Hochtief Russia Leighton Holdings (Australia, 46,96 %) Concor Limited (South Africa, 49,99 %) Hochtief Polska (Pologne) Garantie-Koza Insaat Sanayi ve Ticaret(Turquie, 41,93 %) Hochtief Construcciones (Argentine) PT Ballast Nedam Indonesia Construction"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Engineering & Construction",
+  "siege": "Essen, Germany",
+  "effectif": 64415,
+  "site": "https://www.hochtief.com",
+  "dirigeant": "Mr. Peter J. Davoren (CEO & President of Turner Construction Company)",
+  "resume_en": "HOCHTIEF Aktiengesellschaft engages in the construction business worldwide. It operates under Turner, CIMIC, Engineering and construction, and Abertis segment. The company provides solutions for large-scale building, civil engineering and industrial projects, including engineering, project management, supply chain, and procurement services to the execution of civil works and industrial and infrastructure maintenance services, as well as construction management services. It also engages in the engineering and construction businesses for public and private clients; infrastructure investment activities; and industrial, energy, natural resources, and civil infrastructure business. HOCHTIEF Aktiengesellschaft was founded in 1873 and is headquartered in Essen, Germany. HOCHTIEF Aktiengesellschaft is a subsidiary of ACS, Actividades de Construcción y Servicios, S.A.",
+  "capitalisation": 26260834304,
+  "chiffre_affaires": 42178232320,
+  "ebitda": 1747611008,
+  "resultat_net": 974352000,
+  "marge_nette": 0.0231,
+  "marge_operationnelle": 0.03141,
+  "croissance_ca": 0.223,
+  "croissance_bpa": 0.489,
+  "roe": 0.79535,
+  "cours_ref": 349.0,
+  "objectif": 443.76364,
+  "recommandation": "hold",
+  "nb_analystes": 11,
+  "dette_fp": 5.56888,
+  "per": 26.539925,
+  "per_prev": 18.561737,
+  "rendement_div": 0.018803418,
+  "beta": 0.858,
+  "devise_comptes": "EUR"
+ }
+}

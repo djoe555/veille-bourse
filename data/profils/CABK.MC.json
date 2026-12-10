@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "CaixaBank",
+  "url": "https://fr.wikipedia.org/wiki/CaixaBank",
+  "description_courte": "banque espagnole",
+  "langue": "fr",
+  "resume": "CaixaBank est une entreprise financière espagnole qui comprend les anciennes activités bancaires et assurantielles de La Caixa. Elle est détenue à 61 % par La Caixa. Elle possède un certain nombre de participations que détenait La Caixa, alors que d'autres sont transférées dans une filiale Criteria CaixaHolding détenue directement par La Caixa.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "Valencia, Spain",
+  "effectif": 47747,
+  "site": "https://www.caixabank.com",
+  "dirigeant": "Mr. Gonzalo Maria Gortazar Rotaeche (CEO & Executive Director)",
+  "resume_en": "CaixaBank, S.A., together with its subsidiaries, provides various banking products and services for individuals and businesses in Spain, Portugal, and internationally. It operates through four segments: Retail Banking, Business Banking, Private Banking, and CIB segments. The company offers retail, private, business, institutional, corporate and investment, premier, InTouch, and international banking; payment methods; savings and investment products; financing; life, life-risk, and non-life insurance; traditional financial and independent advice, and broker services; ATMs; pension fund management; asset and wealth management; securitization fund management; consumer finance; IT services; and back-office administration services. It also engages in the management of collective investment institutions; holding of property assets; promotion of business and entrepreneurial initiatives; development of digital projects; vehicle and equipment leasing; project management, maintenance, logistics, and procurement; marketing of products and cashless platforms; mortgage loan management; digital business; hotels; private security of goods and people; shopping center real estate; administration, management, development, and operation of real estate; and reinsurance activities. The company was formerly known as Criteria CaixaCorp, S.A. and changed its name to CaixaBank, S.A. in July 2011. CaixaBank, S.A. was founded in 1904 and is based in Valencia, Spain.",
+  "capitalisation": 76759769088,
+  "chiffre_affaires": 15918999552,
+  "resultat_net": 6176000000,
+  "marge_nette": 0.40555,
+  "marge_operationnelle": 0.58584,
+  "croissance_ca": 0.077,
+  "croissance_bpa": 0.233,
+  "roe": 0.16523,
+  "cours_ref": 11.065,
+  "objectif": 13.38286,
+  "recommandation": "buy",
+  "nb_analystes": 21,
+  "per": 12.027173,
+  "per_prev": 10.203987,
+  "rendement_div": 0.04579274,
+  "beta": 0.115,
+  "devise_comptes": "EUR"
+ }
+}

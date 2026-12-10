@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Kone",
+  "url": "https://fr.wikipedia.org/wiki/Kone",
+  "description_courte": "entreprise finlandaise spécialisée dans les ascenseurs, les escaliers mécaniques et les portes automatiques",
+  "langue": "fr",
+  "resume": "Kone (/ko.ne/, qui signifie « machine » en finnois) est une entreprise finlandaise spécialisée dans les ascenseurs, escaliers mécaniques et portes automatiques. L’entreprise emploie plus de 55 000 collaborateurs dans plus de 60 pays et a réalisé un chiffre d’affaires de 8,9 milliards d’euros en 2017.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Industrial Machinery",
+  "siege": "Espoo, Finland",
+  "effectif": 65299,
+  "site": "https://www.kone.com",
+  "dirigeant": "Mr. Philippe  Delorme M.B.A., M.Sc. (President, CEO & Member of Executive Board)",
+  "resume_en": "KONE Oyj, together with its subsidiaries, engages in the elevator and escalator business worldwide. The company provides elevators, escalators, automatic building doors, and integrated access control solutions, as well as maintenance and modernization solutions. It also offers KONE Office Flow, a modular connected people flow solution that delivers personalized access and enhanced user experiences in workplaces; health and well-being solutions for elevators, escalators, and doors; KONE Access, an access control system, which is integrated with elevator system and building doors; KONE Destination, a destination control system that reduce waiting and travel times; KONE infotainment, a communication channel for building tenants and visitors; and monitoring solutions that enable real-time inspection of elevators and escalators. In addition, the company provides people flow planning and consulting services; solutions for special buildings and large projects; cybersecurity solutions; and energy solutions for greener buildings. It also offers hands-on, immersive training to technicians, engineers, and service professional through a training center in Egypt. KONE Oyj was founded in 1908 and is based in Espoo, Finland.",
+  "capitalisation": 31687862272,
+  "chiffre_affaires": 11512800256,
+  "ebitda": 1543000064,
+  "resultat_net": 987699968,
+  "marge_nette": 0.08579001,
+  "marge_operationnelle": 0.11851,
+  "croissance_ca": 0.052,
+  "croissance_bpa": 0.209,
+  "roe": 0.37504002,
+  "cours_ref": 61.14,
+  "objectif": 60.64762,
+  "recommandation": "buy",
+  "nb_analystes": 21,
+  "dette_fp": 0.2419,
+  "per": 32.178947,
+  "per_prev": 24.671133,
+  "rendement_div": 0.029402155,
+  "beta": 0.761,
+  "devise_comptes": "EUR"
+ }
+}

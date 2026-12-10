@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Nokian Tyres",
+  "url": "https://fr.wikipedia.org/wiki/Nokian_Tyres",
+  "description_courte": "entreprise de production de pneus finlandaise",
+  "langue": "fr",
+  "resume": "Nokian Tyres, qui utilise le nom de Nokian Renkaat en Finlande, est une entreprise finlandaise. C'est le plus important fabricant de pneumatiques des pays nordiques.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Auto Parts",
+  "siege": "Nokia, Finland",
+  "effectif": 4277,
+  "site": "https://www.nokiantyres.com",
+  "dirigeant": "Mr. Paolo  Pompei (President & CEO)",
+  "resume_en": "Nokian Renkaat Oyj develops and manufactures tires for passenger cars, trucks, and heavy machineries in Nordics, Central Europe, North America, and internationally. It operates through Passenger Car Tyres; Heavy Tyres; and Vianor segments. The company develops and produces winter, summer, and all-season tires for passenger cars, SUVs, and vans; tires for forestry machinery; tires for ports and terminals, mining, agriculture, trucks and buses, earthmoving, and road maintenance. It also sells car, truck, buse, and van tires under the Nokian Tyres and other tire brands; other automotive products and services; provide car maintenance and tire service; and operates Vianor service centers. The company distributes its products through Vianor chain, Vianor Partner chain, Nokian Tyres Authorized Dealers network, as well as through tire dealers, car dealerships, and vehicle manufacturers, and online stores. Nokian Renkaat Oyj was founded in 1898 and is headquartered in Nokia, Finland.",
+  "capitalisation": 1895129984,
+  "chiffre_affaires": 1435000064,
+  "ebitda": 185800000,
+  "resultat_net": 36800000,
+  "marge_nette": 0.02564,
+  "marge_operationnelle": 0.06216,
+  "croissance_ca": 0.044,
+  "croissance_bpa": 3.169,
+  "roe": 0.03184,
+  "cours_ref": 13.74,
+  "objectif": 13.31111,
+  "recommandation": "underperform",
+  "nb_analystes": 9,
+  "dette_fp": 0.8595,
+  "per": 50.888885,
+  "per_prev": 15.687976,
+  "rendement_div": 0.017869906,
+  "beta": 1.334,
+  "devise_comptes": "EUR"
+ }
+}

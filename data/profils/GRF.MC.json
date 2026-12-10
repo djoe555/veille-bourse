@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Grifols",
+  "url": "https://fr.wikipedia.org/wiki/Grifols",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Grifols est un groupe médical espagnol opérant dans le domaine de la santé (production de plasma sanguin) et fondé en 1940 par le docteur Dr José Antonio Grifols Roig.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Drug Manufacturers - General",
+  "siege": "Barcelona, Spain",
+  "effectif": 25000,
+  "site": "https://www.grifols.com",
+  "dirigeant": "Mr. Jose Ignacio  Abia Buenache (CEO & Director)",
+  "resume_en": "Grifols, S.A., together with its subsidiaries, engages in the research, development, production, and marketing of plasma-derived medicines in the United States, Canada, Spain, Europe, and internationally. It operates through four segments: Biopharma, Diagnostic, Bio Supplies, and Others. The company offers various hemoderivatives from human plasma for immunology, infectious diseases, hepatology, intensive care, pulmonology, hematology, and neurology treatment areas; and markets diagnostic testing equipment, reagents, and other equipment, as well as provides transfusion medicine, clinical diagnostics, and testing services. It also offers biological products, including albumin, albumin-derived products, immunoglobulins, thrombin, other proteins, and intermediate plasma products to pharma and biotech companies for biopharma use; and whole blood, blood components, processed plasma, and clinical samples to life-science research and in-vitro diagnostic companies for diagnostic use.",
+  "capitalisation": 6370891776,
+  "chiffre_affaires": 7597000192,
+  "ebitda": 1736231040,
+  "resultat_net": 489000000,
+  "marge_nette": 0.06437,
+  "marge_operationnelle": 0.18853001,
+  "croissance_ca": 0.094,
+  "roe": 0.07333,
+  "cours_ref": 9.36,
+  "objectif": 14.89091,
+  "recommandation": "buy",
+  "nb_analystes": 11,
+  "dette_fp": 1.12095,
+  "per": 13.183099,
+  "per_prev": 8.562019,
+  "rendement_div": 0.0,
+  "beta": 1.104,
+  "devise_comptes": "EUR"
+ }
+}

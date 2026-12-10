@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Metso (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Metso_(entreprise)",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Metso est une entreprise finlandaise issue de la fusion de deux sociétés finlandaises. Metso Outotec Oyj est créée en 2020 lors de la fusion d'Outotec et de Metso Minerals. La société se concentre sur la fourniture de technologies et de services pour les mines industrielles, les agrégats et le pétrole et le gaz, le recyclage, le raffinage des métaux, la fabrication de papiers et d'autres industries de transformation. La société a commencé ses activités le 1er juillet 2020. En mai 2023, Metso Outotec a abrégé son nom en Metso.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Farm & Heavy Construction Machinery",
+  "siege": "Espoo, Finland",
+  "effectif": 18104,
+  "site": "https://www.metso.com",
+  "dirigeant": "Mr. Sami  Takaluoma M.Sc. (CEO, President & Member of the Executive Team)",
+  "resume_en": "Metso Oyj provides technologies, end-to-end solutions, and services for the aggregates, minerals processing, and metals refining industries in Europe, North and Central America, South America, the Asia Pacific, Greater China, Africa, the Middle East, and India. It operates in two segments, Aggregates and Minerals. The company provides various equipment, parts, and services for contractors, aggregates quarries, manufacturing sand, slag recycling, and construction and demolition waste recycling; mobile equipment; and stationary equipment, such as crushers, screens, crushing and screening plants, conveyors, chutes, feeders, and air classifiers. It also offers loading and hauling, crushing, conveying, screening, grinding, floatation, magnetic separation, filtration, material and slurry handling, thickening and clarifying, hydrometallurgy, in-pit crush and convey, tailing management, digital twins, and automation services. In addition, the company provides spare and wear parts, including haul truck liners, crusher spares and wears, conveyor parts, screen/feeder spares, screening media, mill liners and spares, floatation and filtration parts, stacker reclaimers parts, apron feeder parts, slurry pumps parts, thickener parts, and wear lining products. Further, it offers life cycle, maintenance and repairs, modernizations and upgrades, process optimization, and training services. The company was formerly known as Metso Outotec Oyj.",
+  "capitalisation": 12670136320,
+  "chiffre_affaires": 5402999808,
+  "ebitda": 866600000,
+  "resultat_net": 487000000,
+  "marge_nette": 0.08902001,
+  "marge_operationnelle": 0.13411,
+  "croissance_ca": 0.034,
+  "croissance_bpa": -0.059,
+  "roe": 0.18566,
+  "cours_ref": 15.3,
+  "objectif": 18.105,
+  "recommandation": "buy",
+  "nb_analystes": 20,
+  "dette_fp": 0.59795,
+  "per": 26.37931,
+  "per_prev": 17.377872,
+  "rendement_div": 0.026007803,
+  "beta": 1.237,
+  "devise_comptes": "EUR"
+ }
+}

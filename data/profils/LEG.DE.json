@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "LEG Immobilien",
+  "url": "https://en.wikipedia.org/wiki/LEG_Immobilien",
+  "description_courte": null,
+  "langue": "en",
+  "resume": "LEG Immobilien SE (formerly Landesentwicklungsgesellschaft) is a German property company. As of 2025, it is a constituent of the MDAX trading index of German mid-cap companies. The company was established as a housing provider operating in the German Land of North Rhine-Westphalia. It was privatized in 2008 and has operated since 2013 as a publicly traded company. The headquarters is located in Düsseldorf, the Land capital (Landeshauptstadt) of North Rhine-Westphalia. In August 2020, the company changed its legal form from Aktiengesellschaft to Societas Europaea. As of year-end 2025, the company has around 1,800 employees and holds around 171,360 apartments and properties. A takeover bid by Deutsche Wohnen failed in 2015. In December 2021, the company significantly expanded its portfolio by acquiring around 15,400 apartments from the Adler Group.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "Real Estate Services",
+  "siege": "Düsseldorf, Germany",
+  "effectif": 1940,
+  "site": "https://www.leg-wohnen.de/unternehmen",
+  "dirigeant": "Mr. Lars  von Lackum (CEO & Chairman of the Management Board)",
+  "resume_en": "LEG Immobilien SE, together with its subsidiaries, operates as an integrated property company in Germany. It engages in the performance of services and management of equity investments; property management and location development; performance of services for third parties and housing industry services; and generation of electricity and heat. The company also provides information technology (IT) services for third parties and management services for third-party properties. Additionally, it offers residential and commercial units, as well as garages and parking spaces. LEG Immobilien SE was founded in 1970 and is headquartered in Düsseldorf, Germany.",
+  "capitalisation": 4249720320,
+  "chiffre_affaires": 1479200000,
+  "ebitda": 639900032,
+  "resultat_net": 709699968,
+  "marge_nette": 0.47979,
+  "marge_operationnelle": 0.42165002,
+  "croissance_ca": 0.006,
+  "croissance_bpa": -0.843,
+  "roe": 0.081709996,
+  "cours_ref": 55.3,
+  "objectif": 63.71429,
+  "recommandation": "buy",
+  "nb_analystes": 14,
+  "dette_fp": 1.07331,
+  "per": 6.2204723,
+  "per_prev": 9.132481,
+  "rendement_div": 0.052236136,
+  "beta": 1.327,
+  "devise_comptes": "EUR"
+ }
+}

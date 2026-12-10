@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Kemira",
+  "url": "https://fr.wikipedia.org/wiki/Kemira",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Kemira est une entreprise de l'industrie chimique finlandaise, fondée en 1920. Elle a son siège à Helsinki. Kemira est devenue le premier producteur de produits chimiques pour la pâte à papier et les machines à papier après son acquisition d'activités similaires de Lanxess.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Chemicals",
+  "siege": "Helsinki, Finland",
+  "effectif": 4828,
+  "site": "https://www.kemira.com",
+  "dirigeant": "Mr. Antti  Salminen M.sc. Econ (CEO, President, MD and Chairman of Management Board)",
+  "resume_en": "Kemira Oyj operates as a chemicals company in Finland, rest of Europe, the Middle East, Africa, the Americas, and the Asia Pacific. It operates in three segments: Water Solutions, Packaging & Hygiene Solutions, and Fiber Essentials. It offers clean, safe, and affordable drinking water through efficient water processing, wastewater treatment, and reuse, supported by advanced digital technologies for customers in municipalities and water intensive industries. The company also provides functional and safe products enabled by efficient and compliant production processes and advanced digital technologies, serving customers in packaging, board, and tissue. In addition, it offers bright, clean, and strong pulp produced through efficient pulping and bleaching processes supported by advanced digital technologies for customers in pulp production. Kemira Oyj was founded in 1920 and is headquartered in Helsinki, Finland.",
+  "capitalisation": 2193392640,
+  "chiffre_affaires": 2743699968,
+  "ebitda": 396500000,
+  "resultat_net": 118000000,
+  "marge_nette": 0.04301,
+  "marge_operationnelle": 0.080369994,
+  "croissance_ca": 0.031,
+  "croissance_bpa": -0.446,
+  "roe": 0.07729,
+  "cours_ref": 15.15,
+  "objectif": 17.68333,
+  "recommandation": "none",
+  "nb_analystes": 6,
+  "dette_fp": 0.53545,
+  "per": 18.9375,
+  "per_prev": 11.828822,
+  "rendement_div": 0.050098877,
+  "beta": 0.432,
+  "devise_comptes": "EUR"
+ }
+}

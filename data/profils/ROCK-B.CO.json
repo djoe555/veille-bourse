@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Rockwool International",
+  "url": "https://fr.wikipedia.org/wiki/Rockwool_International",
+  "description_courte": "entreprise d'origine danoise spécialisée dans la fabrication de produits en laine minérale",
+  "langue": "fr",
+  "resume": "Rockwool International, également connu sous les noms de Rockwool A/S (ou AS) ou Groupe ROCKWOOL, est une entreprise multinationale spécialisée dans la fabrication de produits en laine minérale, dont le siège social est situé à Hedehusene, dans le Grand Copenhague, au Danemark. L'unité R&D de l'entreprise, qui emploie 100 personnes en 2016, est située au siège social à Copenhague. En 2009, Rockwool International est le premier fabricant mondial de matériaux d'isolation, mais il retombe au deuxième rang en 2016. En 2009, 90 % des revenus de l'entreprise proviennent de la vente de produits d'isolation, et 80 % de ses ventes en Europe.",
+  "activites": [
+   {
+    "titre": "Impact environnemental de l'implantation de Rockwool dans l'Aisne",
+    "texte": "En 2023, le projet d'implantation d'une usine Rockwool à Courmelles dans l'Aisne suscite des contestations. Quelque 1 300 personnes manifestent le 3 juin à Soissons pour protester contre l'impact environnemental de l'usine, en particulier le rejet dans l’air de poussières et de produits comme les phénols, les formaldéhydes et l’ammoniac."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Building Products & Equipment",
+  "siege": "Hedehusene, Denmark",
+  "effectif": 12031,
+  "site": "https://www.rockwool.com/group",
+  "dirigeant": "Mr. Jes Munk Hansen (President & CEO)",
+  "resume_en": "Rockwool A/S produces and sells stone wool insulation products in Western Europe, Eastern Europe, Russia, North America, Asia, and internationally. The company operates through two segments: Insulation and Systems segments. The company offers products, including solutions for ceiling systems, ventilated façades, friction and water management and stone wool substrate. It also offers roof, floor, façade, ceiling, partition wall, internal and exterior wall, HVAC, acoustic, and technical insulation, as well as passive fire protection, industrial insulation, marine and offshore insulation, OEM, basement, chimney, shed, and garage insulation products. In addition, the company provides acoustic ceilings and walls, cladding boards, rainwater management, and prefab building systems, engineered fibers, noise and vibration control, and horticultural substrates. It sells its products under the ROCKWOOL, Rockfon, Rockpanel, Grodan, and Lapinus brand names. Rockwool A/S was founded in 1909 and is based in Hedehusene, Denmark.",
+  "capitalisation": 35604000768,
+  "chiffre_affaires": 3990000128,
+  "ebitda": 815000000,
+  "resultat_net": -17000000,
+  "marge_nette": -0.06266,
+  "marge_operationnelle": 0.13859999,
+  "croissance_ca": 0.028,
+  "croissance_bpa": -0.333,
+  "roe": -0.0057099997,
+  "cours_ref": 172.0,
+  "objectif": 186.52086,
+  "recommandation": "hold",
+  "nb_analystes": 14,
+  "per_prev": 12.965612,
+  "rendement_div": 0.003452244,
+  "beta": 1.497,
+  "devise_comptes": "EUR"
+ }
+}

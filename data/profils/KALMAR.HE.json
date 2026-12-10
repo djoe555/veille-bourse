@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-10",
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Farm & Heavy Construction Machinery",
+  "siege": "Helsinki, Finland",
+  "effectif": 5339,
+  "site": "https://www.kalmarglobal.com",
+  "dirigeant": "Mr. Sami  Niiranen M.Sc. (President & CEO)",
+  "resume_en": "Kalmar Oyj provides heavy material handling equipment and services for ports, terminals, distribution centres, manufacturing, and heavy logistics industries in the Americas, Europe, Asia, the Middle East, and Africa. It operates in two segments, Equipment and Services. The company offers reach stackers, forklift trucks, empty container handlers, terminal tractors, straddle carriers, and spreaders. It also provides spare parts; on-call and contract maintenance services; and data, analytics, and AI services. In addition, the company offers lifecycle services, including refurbishments, and fleet management and upgrades; equipment that can use hydrotreated vegetable oil (HVO); and robotics equipment. The company was incorporated in 2024 and is headquartered in Helsinki, Finland.",
+  "capitalisation": 2298816512,
+  "chiffre_affaires": 1819399936,
+  "ebitda": 257200000,
+  "resultat_net": 167300000,
+  "marge_nette": 0.09195,
+  "marge_operationnelle": 0.119049996,
+  "croissance_ca": -0.006,
+  "croissance_bpa": -0.143,
+  "roe": 0.23512,
+  "cours_ref": 35.98,
+  "objectif": 41.8,
+  "recommandation": "hold",
+  "nb_analystes": 5,
+  "dette_fp": 0.38664000000000004,
+  "per": 13.785441,
+  "per_prev": 11.913907,
+  "rendement_div": 0.03038674,
+  "beta": 0.797,
+  "devise_comptes": "EUR"
+ }
+}

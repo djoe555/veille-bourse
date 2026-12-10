@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Royal Unibrew",
+  "url": "https://fr.wikipedia.org/wiki/Royal_Unibrew",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Royal Unibrew est un groupe brassicole fondé en 1989 et situé à Faxe, au Danemark.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Beverages - Brewers",
+  "siege": "Faxe, Denmark",
+  "effectif": 4006,
+  "site": "https://www.royalunibrew.com",
+  "dirigeant": "Mr. Lars  Jensen (CEO, President & Member of Executive Board)",
+  "resume_en": "Royal Unibrew A/S engages in the production of beverages in Denmark, Germany, Norway, Sweden, Italy, the Netherlands, France, Finland, Lithuania, Latvia, Estonia, Belgium, Luxembourg, and internationally. It offers soft drinks under the Faxe Kondi, Jaffa, Lemon Soda, Lorina, Royal Club, Fonti di Crodo, Adelhardt, Frem, Rebæl, Crystal Clear, Sisi, Sourcy Vitamin Water, Borg, Hansa, CB, and Pommac brands, as well as other partner brands. The company also provides energy drinks under the Faxe Kondi Booster, CULT, Crazy Tiger, Lemon Soda Energy, Jaffa Booster, and ED energy brands; water under the Novelle, Egekilde, Sourcy, Vichy Original, Olden, Mangali, and other partner brands; and malt beverages under the Vitamalt, Supermalt, and Powermalt brands. In addition, it offers beers under the Ceres Italy, Faxe, Royal, Hansa, Anarkist, Lapin Kulta, Amsterdam, Bauskas, Albani, Too Old To Die Young, Slots, Fuglsang, Thor, Nørrebro Bryghus, Schiøtz, Ceres Denmark, Borg, Kalnapilis, Helsinki Bryggeri, Tanker, Vilkmergés, Aura, Nøgne Ø, CB, Madonas Alus, Lielvardes, Frederikstad, Karjala, Lahden Erikois, Maltti, Lacplesis and other partner brands.",
+  "capitalisation": 23519748096,
+  "chiffre_affaires": 15859999744,
+  "ebitda": 3028499968,
+  "resultat_net": 1646000000,
+  "marge_nette": 0.10378,
+  "marge_operationnelle": 0.14571,
+  "croissance_ca": 0.01,
+  "croissance_bpa": 0.107,
+  "roe": 0.25023,
+  "cours_ref": 501.5,
+  "objectif": 503.6,
+  "recommandation": "hold",
+  "nb_analystes": 15,
+  "dette_fp": 0.93998,
+  "per": 14.837278,
+  "per_prev": 13.330791,
+  "rendement_div": 0.03158934,
+  "beta": 0.275,
+  "devise_comptes": "DKK"
+ }
+}

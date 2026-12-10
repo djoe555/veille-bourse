@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Anheuser-Busch InBev",
+  "url": "https://fr.wikipedia.org/wiki/Anheuser-Busch_InBev",
+  "description_courte": "groupe brassicole multinational belgo-brésilien",
+  "langue": "fr",
+  "resume": "Anheuser-Busch InBev (AB InBev) est un groupe brassicole belge et le plus grand groupe brassicole au monde de par le volume de bière brassée. Coté en bourse, son siège social est situé à Louvain en Belgique. Le groupe résulte de l'acquisition de Anheuser-Busch par InBev en 2008.",
+  "activites": [
+   {
+    "titre": "Marques",
+    "texte": "Anheuser-Busch InBev divise son portefeuille de marques en trois catégories : les « marques globales », les « marques internationales » et les « marques locales »."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Beverages - Brewers",
+  "siege": "Leuven, Belgium",
+  "effectif": 137000,
+  "site": "https://www.ab-inbev.com",
+  "dirigeant": "Mr. Michel Dimitrios  Doukeris (Global Chief Executive Officer)",
+  "resume_en": "Anheuser-Busch InBev SA/NV produces and sells beer in North America, Middle Americas, South America, Europe, the Middle East, Africa, and the Asia Pacific. It operates through North America, Middle Americas, South America, EMEA, Asia Pacific, and Global Export and Holding Companies segments. The company also offers flavored malt beverages, soft drinks, spirit-based ready-to-drink cocktails and beverages, and energy drinks. In addition, it operates BEES, a business-to-business digital commerce platform; on-demand delivery platforms under the Zé Delivery and TaDa Delivery brands; and premium at-home draft system under the PerfectDraft brand. The company provides a portfolio of approximately 500 beer brands, which primarily include Budweiser, Corona Extra, Michelob Ultra, and Stella Artois; Aguila, Brahma, Carling Black Label, Cass Fresh, Jupiler, Quilmes, SKOL, and Victoria; Beck's, Hoegaarden, and Leffe; Antarctica, Bud Light, Castle, Castle Lite, Cristal, Harbin, Modelo Especial, Sedrin, and Skol brands, as well as non-beer brands comprising Brutal Fruit, Cutwater, and NÜTRL brands. The company was formerly known as InBev SA and changed its name to Anheuser-Busch InBev SA/NV in November 2008. Anheuser-Busch InBev SA/NV was founded in 1366 and is headquartered in Leuven, Belgium.",
+  "capitalisation": 140989628416,
+  "chiffre_affaires": 63994998784,
+  "ebitda": 20263000064,
+  "resultat_net": 9868999680,
+  "marge_nette": 0.15422,
+  "marge_operationnelle": 0.26713,
+  "croissance_ca": 0.091,
+  "croissance_bpa": 0.525,
+  "cours_ref": 71.6,
+  "objectif": 85.513885,
+  "recommandation": "buy",
+  "nb_analystes": 25,
+  "dette_fp": 0.7188,
+  "per": 17.007126,
+  "per_prev": 16.653217,
+  "rendement_div": 0.022592286,
+  "beta": 0.739,
+  "devise_comptes": "USD"
+ }
+}

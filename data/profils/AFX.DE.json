@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Carl Zeiss Meditec",
+  "url": "https://fr.wikipedia.org/wiki/Carl_Zeiss_Meditec",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Carl Zeiss Meditec est une entreprise allemande qui fait partie de l'indice TecDAX.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Carl Zeiss Meditec équipe le chirurgien de moyens de visualisation, tant au bloc opératoire qu'en cabinet pour la chirurgie oculaire, la neurochirurgie, la chirurgie rachidienne, la chirurgie plastique et réparatrice, la chirurgie ORL, les soins dentaires et la gynécologie : microscopes d'examen et d'opération ; loupes médicales ; radiothérapie peropératoire ; systèmes de visualisation numériques pour les affections rétiniennes, la cataracte, le glaucome et les anomalies de la réfraction ; laser femto-seconde. La société commercialise également des cristallins artificiels (intraocular lens, ou IOL) servant à équiper les personnes opérées de la cataracte."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Instruments & Supplies",
+  "siege": "Jena, Germany",
+  "effectif": 5784,
+  "site": "https://www.zeiss.com/meditec-ag/de/investor-relations.html?vaURL=www.zeiss.de/meditec-ag/ir",
+  "dirigeant": "Ms. Bronwyn  Brophy O´Connor (CEO & Chairman of Management Board)",
+  "resume_en": "Carl Zeiss Meditec AG operates as a medical technology company in Germany, rest of Europe, North America, Asia, and internationally. It operates in two segments, Ophthalmology and Microsurgery. The Ophthalmology segment offers products and solutions for the diagnosis and treatment of chronic eye diseases, including slit lamps, refractometers, and tonometers; optical coherence tomography and fundus cameras for retina examination; functional glaucoma diagnostic devices (perimeters); surgical ophthalmology products comprising surgical microscopes, biometers, and phacoemulsification and vitrectomy equipment; intraocular lenses for cataract surgery; and systems and consumables for laser eye surgery that include the VISUMAX femtosecond laser, which enables minimally invasive correction of vision defects using lenticular extraction, as well as digital products for the storage, analysis, and sharing of clinical data. The Microsurgery segment provides products and solutions for minimally invasive surgical treatments, including surgical visualization, interoperative radiotherapy, interoperative pathology, special surgical instruments, and digital clinical workflow solutions, including ZEISS CLINIC 360. It serves physicians in various fields and hospitals. The company was founded in 1846 and is headquartered in Jena, Germany. Carl Zeiss Meditec AG operates as a subsidiary of ZEISS Group.",
+  "capitalisation": 2785398016,
+  "chiffre_affaires": 2181244928,
+  "ebitda": 217840496,
+  "resultat_net": 121510000,
+  "marge_nette": 0.055710003,
+  "marge_operationnelle": 0.072340004,
+  "croissance_ca": 0.024,
+  "croissance_bpa": 0.975,
+  "cours_ref": 31.82,
+  "objectif": 27.30625,
+  "recommandation": "underperform",
+  "nb_analystes": 16,
+  "dette_fp": 0.27558,
+  "per": 22.892086,
+  "per_prev": 21.973316,
+  "rendement_div": 0.016985793,
+  "beta": 1.355,
+  "devise_comptes": "EUR"
+ }
+}

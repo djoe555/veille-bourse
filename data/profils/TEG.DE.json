@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "TAG Tegernsee Immobilien und Beteiligung",
+  "url": "https://en.wikipedia.org/wiki/TAG_Tegernsee_Immobilien_und_Beteiligung",
+  "description_courte": "Property company",
+  "langue": "en",
+  "resume": "TAG Tegernsee Immobilien und Beteiligungs-AG (TAG Tegernsee Property and Holding Company) is a property company from Germany with its head office in Hamburg. Until 1998 as Tegernsee-Bahn (Tegernsee Railway) it operated the railway line from Schaftlach via Gmund to Tegernsee. The company is listed in the share index, MDAX.",
+  "activites": [
+   {
+    "titre": "Subsidiaries and holdings",
+    "texte": "TAG Immobilien AG operates as a holding company for a large number of subsidiaries. Key operational units include: TAG Wohnen GmbH: The primary management company for the group's residential portfolio. TAG Colonia-Immobilien AG: A major subsidiary (approx. 84.1%) focused on residential holdings, formerly known as Colonia Real Estate AG. Bau-Verein zu Hamburg Immobilien GmbH: A historic real estate developer in the Hamburg region, fully integrated into the group. TAG Handwerkerservice GmbH: Provides facility management and repair services for the group's properties. ROBYG S.A.: A significant Polish property developer acquired in 2022 to expand TAG's presence in the Eastern European market. As of 2025, the group holds interests in over 80 subsidiaries, including various regional housing companies."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "Real Estate - Diversified",
+  "siege": "Hamburg, Germany",
+  "effectif": 2035,
+  "site": "https://www.tag-ag.com",
+  "dirigeant": "Ms. Claudia  Hoyer (COO, Co-CEO & Member of Management Board)",
+  "resume_en": "TAG Immobilien AG, a real estate company, engages in the development, management, and sale of residential property portfolio in Germany. It is also involved in the rental business. The company was formerly known as TAG Tegernsee Immobilien-und Beteiligungs-Aktiengesellschaft and changed its name to TAG Immobilien AG in September 2008. TAG Immobilien AG was founded in 1882 and is headquartered in Hamburg, Germany.",
+  "capitalisation": 2294653696,
+  "chiffre_affaires": 1043232000,
+  "ebitda": 327163008,
+  "resultat_net": -59813000,
+  "marge_nette": -0.057329997,
+  "marge_operationnelle": 0.30418,
+  "croissance_ca": 0.13,
+  "croissance_bpa": -0.743,
+  "roe": -0.0166,
+  "cours_ref": 12.06,
+  "objectif": 15.645,
+  "recommandation": "strong_buy",
+  "nb_analystes": 10,
+  "dette_fp": 1.04714,
+  "per_prev": 9.271147,
+  "rendement_div": 0.032786887,
+  "beta": 1.341,
+  "devise_comptes": "EUR"
+ }
+}

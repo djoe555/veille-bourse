@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Freenet AG",
+  "url": "https://fr.wikipedia.org/wiki/Freenet_AG",
+  "description_courte": "société allemande de télécommunications cotée en bourse",
+  "langue": "fr",
+  "resume": "Freenet AG est une entreprise allemande qui fait partie de l'indice TecDAX. Freenet AG est un groupe de télécommunications allemand. Cette société offre des services de téléphonie mobile et de connexions à Internet (DSL et par fibre optique).",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Communication Services",
+  "industrie": "Telecom Services",
+  "siege": "Büdelsdorf, Germany",
+  "effectif": 2761,
+  "site": "https://www.freenet.ag",
+  "dirigeant": "Mr. Robin John Andres Harries (CEO & Chairman of the Executive Board)",
+  "resume_en": "freenet AG provides telecommunications, broadcasting, and multimedia services for mobile communications/mobile internet, and digital lifestyle sectors in Germany. It operates through Mobile Communications, TV and Media, and Other/Holding segments. The Mobile Communications segment engages in marketing mobile communications services, which include voice and data services from the mobile network operators; planning, set up, installation, and maintenance services for WiFi networks; and selling and distribution of mobile devices, as well as offering additional services for mobile data communications and digital lifestyle. This segment also provides network-independent services and tariffs; tariffs of the network operators; and freenet Internet, an app-based Internet product. The TV and Media segment is involved in the planning, project management, construction, operation, service, and marketing services for broadcast-related solutions for business clients in the broadcasting and media sectors; and the provision of services to end users in the field of DVB-T2 and IPTV. The Other/Holding segment offers portal services, such as e-commerce/advertising services; payment services; various digital products and entertainment formats for downloading and displaying, as well as use on mobile devices; communication development solutions, IT services, and other services; narrowband voice services; data services; and distribution services.",
+  "capitalisation": 3095810816,
+  "chiffre_affaires": 2901400064,
+  "ebitda": 381800000,
+  "resultat_net": 214600000,
+  "marge_nette": 0.07438,
+  "marge_operationnelle": 0.11687,
+  "croissance_ca": 0.263,
+  "croissance_bpa": -0.312,
+  "roe": 0.15055001,
+  "cours_ref": 26.24,
+  "objectif": 26.75556,
+  "recommandation": "hold",
+  "nb_analystes": 9,
+  "dette_fp": 0.55732,
+  "per": 14.183784,
+  "per_prev": 11.368166,
+  "rendement_div": 0.07943208,
+  "beta": 0.263,
+  "devise_comptes": "EUR"
+ }
+}

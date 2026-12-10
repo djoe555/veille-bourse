@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Orion (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Orion_(entreprise)",
+  "description_courte": "compagnie finlandaise",
+  "langue": "fr",
+  "resume": "Orion Corporation est une entreprise pharmaceutique finlandaise. Fondée en 1917, elle a son siège à Espoo et est également cotée en bourse.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Dans le secteur pharmaceutique, Orion recherche, développe, fabrique et commercialise des médicaments à destination humaine et à usage vétérinaire ainsi que des substances actives. L'activité Pharmaceutique représente environ 95% du chiffre d’affaires d’Orion. Une part importante du chiffre d’affaires provient d’inventions pharmaceutiques issues des activités de recherche de la société."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Drug Manufacturers - General",
+  "siege": "Espo, Finland",
+  "effectif": 4215,
+  "site": "https://www.orionpharma.com",
+  "dirigeant": "Dr. Liisa  Hurme Ph.D. (President, CEO & Chairman of Executive Management Board)",
+  "resume_en": "Orion Oyj develops, manufactures, and markets human and veterinary pharmaceuticals and active pharmaceutical ingredients (APIs) in Finland, Scandinavia, rest of Europe, North America, and internationally. It offers pharmaceutical products, which includes Nubeqa for the treatment of prostate cancer; Entacapone, Stalevo, Comtess, and Comtan to treat Parkinson's disease; Burana for inflammatory pain; Divina series for menopausal symptoms; Simdax for acute decompensated heart failure; Fareston for breast cancer; Quetiapine products for antipsychotic; Trexan for rheumatoid arthritis and cancer; Easyhaler product portfolio for asthma and COPD; and Dexdor, Precedex, and Dexmedetomidine products for human use. The company also provides Salmeterol/fluticasone Easyhaler, Budesonide/formoterol Easyhaler, Formoterol Easyhaler, Budesonide Easyhaler, Beclomet Easyhaler, and Buventol Easyhaler drugs for the treatment of asthma and chronic obstructive pulmonary disease. In addition, it offers veterinary drugs comprising Bonqat, Clevor, Domosedan, Domitor, Antisedan, Dexdomitor, Domosedan Gel, Sileo, and Tessie; APIs for generic compounds and proprietary products, as well as contract manufacturing services; and markets and sells drugs and products manufactured by other companies. Additionally, the company provides self-care products, including non-prescription medicines, cosmetics, dietary supplements, vitamins, and skincare products. It also offers its products online.",
+  "capitalisation": 14612112384,
+  "chiffre_affaires": 2176800000,
+  "ebitda": 884400000,
+  "resultat_net": 658700032,
+  "marge_nette": 0.3026,
+  "marge_operationnelle": 0.38111,
+  "croissance_ca": 0.281,
+  "croissance_bpa": 0.75,
+  "roe": 0.54494,
+  "cours_ref": 104.1,
+  "objectif": 92.16667,
+  "recommandation": "buy",
+  "nb_analystes": 6,
+  "dette_fp": 0.08975,
+  "per": 22.24359,
+  "per_prev": 20.61533,
+  "rendement_div": 0.016901407,
+  "beta": 0.239,
+  "devise_comptes": "EUR"
+ }
+}

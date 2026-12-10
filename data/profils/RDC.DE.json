@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Redcare Pharmacy",
+  "url": "https://en.wikipedia.org/wiki/Redcare_Pharmacy",
+  "description_courte": "Online pharmacy retailer",
+  "langue": "en",
+  "resume": "Redcare Pharmacy N.V. (until 2023 Shop Apotheke Europe) is a publicly listed mail-order pharmacy retailer headquartered in Sevenum, Netherlands. The company has locations in Sevenum, Cologne, Berlin, Munich, Warsaw, Milan, Lille, Eindhoven and Tongeren. The product range includes over-the-counter and prescription drugs, nutritional supplements and beauty and health products. The company is currently active in Germany, Austria, France, Belgium, Italy, Netherlands and Switzerland.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Pharmaceutical Retailers",
+  "siege": "Sevenum, Netherlands",
+  "effectif": 2163,
+  "site": "https://www.redcare-pharmacy.com",
+  "dirigeant": "Mr. Schmid von Linstow (CEO & Member of the Managing Board)",
+  "resume_en": "Redcare Pharmacy NV operates the online pharmacy business in the Netherlands, Germany, Italy, Belgium, Switzerland, Austria, and France. It offers prescription and non-prescription over-the-counter pharmaceuticals, beauty and personal care products, and food supplements. The company was formerly known as Shop Apotheke Europe N.V. and changed its name to Redcare Pharmacy NV in June 2023. Redcare Pharmacy NV was founded in 2001 and is based in Sevenum, the Netherlands.",
+  "capitalisation": 1289150592,
+  "chiffre_affaires": 3344900096,
+  "ebitda": 30500000,
+  "resultat_net": -34000000,
+  "marge_nette": -0.01016,
+  "marge_operationnelle": 0.0029300002,
+  "croissance_ca": 0.177,
+  "roe": -0.070700005,
+  "cours_ref": 64.1,
+  "objectif": 91.6,
+  "recommandation": "buy",
+  "nb_analystes": 10,
+  "dette_fp": 0.74397,
+  "per_prev": 47.574516,
+  "rendement_div": 0.0,
+  "beta": 1.462,
+  "devise_comptes": "EUR"
+ }
+}

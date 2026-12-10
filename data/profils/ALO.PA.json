@@ -1,0 +1,46 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Alstom",
+  "url": "https://fr.wikipedia.org/wiki/Alstom",
+  "description_courte": "multinationale française spécialisée dans le secteur du transport ferroviaire",
+  "langue": "fr",
+  "resume": "Alstom est une multinationale française, spécialisée dans le secteur des transports, principalement ferroviaires (trains, tramways et métros), secteur dont elle est le deuxième acteur mondial, devant l'allemand Siemens depuis le rachat de son concurrent canadien Bombardier en 2021, et derrière le leader chinois CRRC Corporation Limited. Alstom faisait partie du groupe Alcatel-Alsthom, nouveau nom de la Compagnie générale d'électricité (CGE), avant la mise en commun de ses activités avec une partie du groupe britannique General Electric Company (GEC) prenant le nom de GEC-Alsthom. Elle est ensuite introduite en bourse en tant que société autonome. À l'origine Als-Thom, contraction d'« Alsace » et de « Thomson », devenu Alsthom, était le résultat de la fusion, réalisée en septembre 1928, d'une partie de la Société alsacienne de constructions mécaniques (SACM) basée à Mulhouse puis à Belfort, spécialiste de la construction de locomotives, et de la Compagnie française pour l'exploitation des procédés Thomson-Houston (CFTH), société franco-américaine spécialiste des équipements de traction électrique ferroviaire et de la construction électromécanique. Elle devient Alsthom en 1932, puis Alsthom Atlantique en 1976, puis GEC-Alsthom en 1989 et Alstom depuis 1998.",
+  "activites": [
+   {
+    "titre": "Filiale de la Compagnie générale d'électricité",
+    "texte": "En 1964, la Compagnie générale d'électricité (CGE) et Alsthom créent trois filiales communes se répartissant des fabrications différentes : Alsthom-Savoisienne (transformateurs et machines électriques), Delle-Alsthom (appareillages moyenne tension) et Unelec (appareillages basse tension). En 1969, la CGE, qui avait absorbé Alcatel en 1966, devient l'actionnaire majoritaire d'Alsthom. En 1972, Alsthom absorbe Brissonneau et Lotz. La fusion des Chantiers de l'Atlantique et d'Alsthom donnant naissance au groupe Alsthom-Atlantique intervient en octobre 1976, soit deux mois après le début de l'entrée en négociation. À partir de 1977, la Compagnie électro-mécanique est progressivement absorbée par Alsthom, qui devient CEM-Alsthom en 1983. En 1982, la CGE est nationalisée. Le capital est détenu par l'État jusqu'à la privatisation de 1987."
+   },
+   {
+    "titre": "Produits",
+    "texte": "Au 18 juillet 2026, les produits Alstom sont les suivants : Au 19 décembre 2021, les produits Alstom issus de Bombardier sont les suivants :"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Railroads",
+  "siege": "Saint-Ouen, France",
+  "effectif": 87832,
+  "site": "https://www.alstom.com",
+  "dirigeant": "Mr. Martin  Sion (CEO & Director)",
+  "resume_en": "Alstom SA provides solutions for rail transport industry in Europe, the Americas, the Asia Pacific, the Middle East, Central Asia, and Africa. The company offers rolling stock solutions comprising people movers and monorails, light rails, metros, commuter and regional trains, high-speed trains, and locomotives; asset optimization, connectivity, and security and city mobility solutions; and signaling products, such as urban, mainline, and freight and mining signaling. It also provides APM, monorail, tram, metro, and main line systems; and tracklaying and track, catenary free and ground feeding, electrification, cybersecurity, and engineering consultancy solutions, as well as electromechanical equipment. In addition, the company offers rail maintenance, modernization, overhaul, parts, repair and overhauls, and support services. Further, it provides various components, including bogies, motors, dampers, brake friction products, switchgears, traction and auxiliary converters, transformers, green traction solutions, interiors, and train control and information systems. The company offers its products and solutions to original equipment manufacturers, operators, and asset owners. Alstom SA was founded in 1928 and is based in Saint-Ouen, France.",
+  "capitalisation": 4175603456,
+  "chiffre_affaires": 19441999872,
+  "ebitda": 158000000,
+  "resultat_net": -894000000,
+  "marge_nette": -0.043720003,
+  "marge_operationnelle": -0.01461,
+  "croissance_ca": 0.03,
+  "roe": -0.07534,
+  "cours_ref": 9.026,
+  "objectif": 14.18667,
+  "recommandation": "hold",
+  "nb_analystes": 15,
+  "dette_fp": 0.33029000000000003,
+  "per_prev": 6.4767976,
+  "rendement_div": 0.0,
+  "beta": 1.231,
+  "devise_comptes": "EUR"
+ }
+}

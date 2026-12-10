@@ -1,0 +1,46 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Siltronic",
+  "url": "https://en.wikipedia.org/wiki/Siltronic",
+  "description_courte": "Silicon wafer manufacturer",
+  "langue": "en",
+  "resume": "Siltronic AG is a German manufacturer of wafers made of hyperpure silicon headquartered in Munich.",
+  "activites": [
+   {
+    "titre": "Production sites",
+    "texte": "Burghausen, Germany Freiberg, Germany Portland, United States Singapore, Singapore"
+   },
+   {
+    "titre": "Products",
+    "texte": "Siltronic AG sells silicon wafers with diameters from 200 mm to 300 mm (8 to 12 inches) with many different features such as: Crystal growth according to Czochralski method or Float Zone method Polished, epitaxial, as cut, lapped, etched surface Silicon wafers are offered with boron, phosphorus, antimony and arsenic doping. Siltronic AG and Samsung Electronic of South Korea are partners in a joint venture to produce 300mm (12 inch) wafers in a factory in Singapore."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Semiconductors",
+  "siege": "Munich, Germany",
+  "effectif": 4300,
+  "site": "https://www.siltronic.com",
+  "dirigeant": "Dr. Michael  Heckmeier (CEO & Chairman of Executive Board)",
+  "resume_en": "Siltronic AG, together with its subsidiaries, develops, produces, markets, and sells hyperpure silicon wafers for the semiconductor industry in Germany, Rest of Europe, the United States, Taiwan, Mainland China, South Korea, Rest of Asia, and internationally. The company offers polished and epitaxial wafers. It also provides Ultimate Silicon for use in CMOS technologies, such as DRAM and NAND components and memory chips; Float zone/FZ wafer based on float zone method; and HIREF wafers for discrete applications. Its products are used in electrical applications comprising computers, smartphones, industrial equipment, wind turbines, and cars with and without electric drives. The company was formerly known as Wacker Siltronic AG and changed its name to Siltronic AG in 2004. Siltronic AG was founded in 1953 and is headquartered in Munich, Germany.",
+  "capitalisation": 1614359936,
+  "chiffre_affaires": 1355100032,
+  "ebitda": 287000000,
+  "resultat_net": -202500000,
+  "marge_nette": -0.14944,
+  "marge_operationnelle": -0.13475001,
+  "croissance_ca": 0.183,
+  "roe": -0.11147001,
+  "cours_ref": 48.92,
+  "objectif": 90.1,
+  "recommandation": "buy",
+  "nb_analystes": 10,
+  "dette_fp": 0.67467,
+  "per_prev": -13.14047,
+  "rendement_div": 0.0,
+  "beta": 1.603,
+  "devise_comptes": "EUR"
+ }
+}

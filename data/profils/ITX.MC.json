@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Inditex",
+  "url": "https://fr.wikipedia.org/wiki/Inditex",
+  "description_courte": "entreprise espagnole du secteur textile",
+  "langue": "fr",
+  "resume": "Inditex, acronyme de Industria de Diseño Textil, est un groupe espagnol spécialisé dans la confection et la distribution de textile fast fashion avec plus de 7 000 magasins dans le monde et plusieurs marques dont principalement Zara. Selon le Wall Street Journal, c'est « le plus gros vendeur de prêt-à-porter du monde ».",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Inditex possède plusieurs marques : Zara et Zara Home, Pull and Bear, Massimo Dutti, Bershka, Stradivarius, Oysho et Uterqüe. Son siège social est situé à Arteixo, en Galice, au nord-ouest de l'Espagne, où travaillent 300 stylistes. En 2011, le groupe comprend plus d'une centaine d'entreprises ainsi que 5 527 boutiques, dont 1830 sous l'enseigne Zara, 525 pour Massimo Dutti, et une centaine pour Lefties réparties dans 82 pays. La même année le groupe Inditex est leader mondial de la confection textile devant H&M par son chiffre d'affaires et ses bénéfices. Le groupe Inditex ouvre environ 500 magasins par an à travers le monde : 560 en 2007, 483 pour 2011 dont 250 en Europe et 132 en Chine, et 480 à 520 prévus dans le monde en 2012, dont 123 en Chine où le groupe possède déjà 275 points de vente qui représentent 18 % des ventes du groupe."
+   },
+   {
+    "titre": "Marques du groupe",
+    "texte": "Zara : principale marque de la chaîne. Elle couvre des styles très différents, des vêtements de tous les jours, plus décontractés, aux vêtements plus sérieux ou formels, y compris des robes casual et des robes de soirée pour événements. Elle propose de la mode pour femmes, hommes et enfants. Zara Home : spécialisé dans les articles destinés à l'habillement et à la décoration de la maison. Son engagement dans le textile est complété par des produits tels que la vaisselle, les couverts, la verrerie et les objets de décoration. Bershka : le style des magasins Bershka est jeune et informel, avec une image liée à la musique, aux tendances et aux nouvelles technologies pour le public âgé de 13 à 25 ans. Stradivarius : au sein du groupe Inditex, c'est l'une des marques qui a connu la plus forte croissance ces dernières années. Elle s'adresse aux jeunes femmes."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Apparel Retail",
+  "siege": "Corunna, Spain",
+  "effectif": 66440,
+  "site": "https://www.inditex.com",
+  "dirigeant": "Mr. Oscar Garcia Maceiras (CEO & Executive Director)",
+  "resume_en": "Industria de Diseño Textil, S.A., together with its subsidiaries, engages in the retail and online distribution of clothing, footwear, accessories, and household products in Spain, rest of Europe, the Americas, Asia, and internationally. The company sells its products under the Zara, Pull&Bear, Massimo Dutti, Bershka, Stradivarius, Oysho, Lefties, and Zara Home. It is also involved in the textile manufacturing, logistics, design, insurance, construction, buyer activities, and real estate businesses, as well as provides financial services. Industria de Diseño Textil, S.A. was founded in 1963 and is headquartered in Corunna, Spain.",
+  "capitalisation": 182975643648,
+  "chiffre_affaires": 42218000384,
+  "ebitda": 9916000256,
+  "resultat_net": 6579999744,
+  "marge_nette": 0.15586,
+  "marge_operationnelle": 0.20214,
+  "croissance_ca": 0.097,
+  "croissance_bpa": 0.094,
+  "roe": 0.33995998,
+  "cours_ref": 58.74,
+  "objectif": 63.37083,
+  "recommandation": "buy",
+  "nb_analystes": 24,
+  "dette_fp": 0.31317,
+  "per": 27.838865,
+  "per_prev": 24.819893,
+  "rendement_div": 0.020073604,
+  "beta": 0.911,
+  "devise_comptes": "EUR"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Evotec",
+  "url": "https://en.wikipedia.org/wiki/Evotec",
+  "description_courte": "German biopharmaceutical company",
+  "langue": "en",
+  "resume": "Evotec SE is a publicly listed drug discovery and development company headquartered in Hamburg, Germany. The company operates globally, largely through external alliances with pharmaceutical and biotechnology companies, academic institutions, patient advocacy groups, and venture capitalists. As of 31 December 2021 Evotec had a market capitalization of €7.5 billion and a pipeline of more than 130 partnered programs in discovery, pre-clinical development and clinical development. The company's 4,200+ employees work across a number of therapeutic areas including CNS/neurology (e.g. Alzheimer's disease, Huntington's disease), metabolic diseases (e.g. Diabetes), Cancer, and inflammatory and infectious diseases. It has long-term discovery alliances with Bristol Myers Squibb, Bayer, Sanofi, Boehringer Ingelheim, the CHDI Foundation, Lilly, Takeda, Sernova, and more. On 28 October 2009 the company was listed on the TecDAX index, which tracks the performance of the 30 largest German companies from the technology sector. On 24 September 2018 Evotec joined the MDAX index, following a rule change that enabled dual listing. The MDAX tracks 60 Prime Standard shares from sectors excluding technology. On 8 November 2021, Evotec completed its secondary listing on the U.S. Nasdaq stock exchange on November 8 and raised $500 million.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Drug Manufacturers - Specialty & Generic",
+  "siege": "Hamburg, Germany",
+  "effectif": 4379,
+  "site": "https://www.evotec.com",
+  "dirigeant": "Dr. Christian  Wojczewski Ph.D. (CEO & Chairperson of the Management Board)",
+  "resume_en": "Evotec SE operates as a drug discovery and development company in the United States, Germany, France, the United Kingdom, Switzerland, and internationally. It operates in two segments, Shared R&D and Just  Evotec Biologics. The company is developing pharmaceutical products in various therapeutic areas, such as oncology, autoimmune, cancer, diabetes, heart failure, immunology, pain and inflammation, infectious, kidney, liver, respiratory, fibrotic and metabolic diseases, and rare diseases. It is also developingcentral nervous system (CNS) and cardiometabolic diseases; and animal and women health. The company has collaboration agreements with Mass General Brigham and Joslin Diabetes Center focusing on cardiometabolic diseases; BMS antiviral; Novo Nordisk cell therapy; University of Oxford; German Cancer Research Center; University Hospital in Hamburg; University of Toronto, Harvard, and Yale; Johns Hopkins University; Ospedale San Raffaele (OSR); and National University of Singapore. In addition, it has a partnership with LAB282, LAB150, beLAB2122, beLAB1407, LAB eN², Danube Labs, VC Amplitude Ventures, LaB eN2, and 65LAB. Further, the company serves pharma and biotechnology companies, academic institutions, patient advocacy groups, and venture capital. Evotec SE has strategic collaboration with Almirall, S.A. for the development of novel therapeutics for severe skin diseases, including a range of immune-mediated inflammatory conditions.",
+  "capitalisation": 509111680,
+  "chiffre_affaires": 718321984,
+  "ebitda": -59781000,
+  "resultat_net": -180704992,
+  "marge_nette": -0.25157,
+  "marge_operationnelle": -0.17961,
+  "croissance_ca": 0.006,
+  "roe": -0.25067,
+  "cours_ref": 2.868,
+  "objectif": 3.75,
+  "recommandation": "none",
+  "nb_analystes": 7,
+  "dette_fp": 0.75089,
+  "per_prev": -6.2802463,
+  "rendement_div": 0.0,
+  "beta": 1.314,
+  "devise_comptes": "EUR"
+ }
+}

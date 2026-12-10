@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Hensoldt",
+  "url": "https://fr.wikipedia.org/wiki/Hensoldt",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Hensoldt AG est une entreprise allemande spécialisée dans l'électronique militaire et dans la défense. Hensoldt AG se classait en 2026 au 56e rang mondial pour la production d'armement.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Hensoldt se positionne comme un spécialiste des capteurs et radars et fournit, par exemple, un nouveau radar Euroradar CAPTOR pour l'Eurofighter Typhoon. Il a développé un radar spécial (radar passif) pour la détection des avions furtifs, et doit fournir des technologies clés pour l'avion de chasse germano-franco-espagnol du futur dans le cadre du projet dit « Système de combat aérien du futur » (SCAF)."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Aerospace & Defense",
+  "siege": "Taufkirchen, Germany",
+  "effectif": 9899,
+  "site": "https://www.hensoldt.net",
+  "dirigeant": "Mr. Oliver  Dorre (CEO & Chairman of Management Board)",
+  "resume_en": "Hensoldt AG, together with its subsidiaries, provides sensor solutions for defense and security applications worldwide. It operates through Sensors and Optronics segments. It offers mobile and stationary radar, and identification friend or foe systems used for surveillance, reconnaissance, civil air traffic control, and air defense; systems for secure data connections for air, sea and land platforms; electronic systems for the acquisition and evaluation of radar and radio signals and jammers; defensive cyber solutions; and situational awareness systems, mission computers, and flight data recorders. The company also provides electronic self-protection systems that integrate missile, laser and radar warning sensors; customer support and service activities; simulation solutions, training courses and special services, and components and solutions for space-based sensors; and solutions and services for secure digitalization and networking in military and civil dimensions. In addition, it offers telescopic sights, visors, laser rangefinders, night vision devices and thermal imaging cameras; devices for surveillance and target acquisition for armored vehicles; submarine periscopes, optronic mast systems, and other electro-optical systems for use at sea; and mobile and stationary surveillance solutions; and special equipment for industrial and space applications.",
+  "capitalisation": 10917059584,
+  "chiffre_affaires": 2782000128,
+  "ebitda": 392000000,
+  "resultat_net": 161000000,
+  "marge_nette": 0.05787,
+  "marge_operationnelle": 0.107480004,
+  "croissance_ca": 0.176,
+  "croissance_bpa": 3.721,
+  "roe": 0.1658,
+  "cours_ref": 94.52,
+  "objectif": 94.4,
+  "recommandation": "buy",
+  "nb_analystes": 15,
+  "dette_fp": 1.57559,
+  "per": 66.0979,
+  "per_prev": 36.96953,
+  "rendement_div": 0.0059203445,
+  "beta": 0.45,
+  "devise_comptes": "EUR"
+ }
+}

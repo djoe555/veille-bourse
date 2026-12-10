@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Ferrovial (entreprise espagnole)",
+  "url": "https://fr.wikipedia.org/wiki/Ferrovial_(entreprise_espagnole)",
+  "description_courte": "entreprise espagnole",
+  "langue": "fr",
+  "resume": "Ferrovial S.E. (BMAD : FER), fondée en 1952, est une entreprise espagnole du secteur des transports cotée à l'Ibex 35.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Ferrovial est un des leaders mondiaux d'opérateur d'infrastructures et de services municipaux. Le groupe emploie en 2016 74000 employés et s'est implanté das 15 pays. L'activité de Ferrovial se déploie dans quatre secteurs différents : Services de maintenance des voiries, des espaces urbains, des infrastructures Promotion, investissement et gestion d'autoroutes privées Ingénierie civile, design et construction d'infrastructures immobilières Gestion d'aéroports"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Engineering & Construction",
+  "siege": "Amsterdam, Netherlands",
+  "effectif": 22359,
+  "site": "https://www.ferrovial.com",
+  "dirigeant": "Mr. Ignacio Madridejos Fernandez (CEO & Executive Director)",
+  "resume_en": "Ferrovial N.V., together with its subsidiaries, engages in the development, construction, and operation of highways and airports in the United States, Poland, Spain, the United Kingdom, Canada, and internationally. It operates through four segments: Construction, Highways, Airports, and Energy. The company is involved in the development, financing, and operation of toll road infrastructure and construction activities, including the design and construction of public and private works; construction of public infrastructures; and development, financing, investing, and operation of airports. It engages in the development and construction of energy transmission and renewable generation energy infrastructure, as well as rendering of services regarding energy efficiency; and operation of waste management plants. The company was founded in 1952 and is based in Amsterdam, the Netherlands.",
+  "capitalisation": 40347541504,
+  "chiffre_affaires": 9859000320,
+  "ebitda": 1548000000,
+  "resultat_net": 592000000,
+  "marge_nette": 0.06147,
+  "marge_operationnelle": 0.11451,
+  "croissance_ca": 0.052,
+  "croissance_bpa": -0.52,
+  "roe": 0.11615,
+  "cours_ref": 56.24,
+  "objectif": 60.38337,
+  "recommandation": "buy",
+  "nb_analystes": 21,
+  "dette_fp": 1.4409100000000001,
+  "per": 36.051285,
+  "per_prev": 48.1375,
+  "rendement_div": 0.009858658,
+  "beta": 0.726,
+  "devise_comptes": "EUR"
+ }
+}

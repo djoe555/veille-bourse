@@ -1,0 +1,46 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Banco Sabadell",
+  "url": "https://fr.wikipedia.org/wiki/Banco_Sabadell",
+  "description_courte": "banque espagnole",
+  "langue": "fr",
+  "resume": "Banco Sabadell (Banc Sabadell en catalan), est le cinquième groupe bancaire à capital privé espagnol. Il est composé de plusieurs banques, marques, sociétés filiales, et de sociétés dont il détient des parts et qui englobent tous les domaines de la finance. Se consacrant à la banque commerciale, il a considérablement pénétré le marché des entreprises et des particuliers à revenu moyen et élevé. Il dispose d'un réseau de 1 387 agences, dans lesquelles travaillent quelque 10 699 employés. Il est coté à la Bourse de Madrid et fait partie de l'indice Ibex 35.",
+  "activites": [
+   {
+    "titre": "Marques bancaires",
+    "texte": "SabadellAtlántico: est la marque de référence du groupe sur le marché espagnol. Présente dans tout le pays, à l'exception des territoires sur lesquels opèrent SabadellGuipuzcoano et Banco Herrero. SabadellGuipuzcoano: anciennement Banco Guipuzcoano. C'est la marque dans les régions de Navarre, La Rioja et du Pays basque. Banco Herrero: c'est la marque de la banque dans les Asturies et en León. C'est le premier réseau bancaire des Asturies et l'un des plus importants de León. SabadellSolbank: c'est la marque du groupe spécialisée sur le marché des particuliers étrangers qui résident en Espagne de manière stable, et des entreprises ayant une activité centrée sur les domaines l'immobilier dédiés au tourisme. ActivoBank: marque de référence sur le marché espagnol des banques en ligne. Sabadell United Bank: marque de banque commerciale aux États-Unis."
+   },
+   {
+    "titre": "Filiales",
+    "texte": "Banco Urquijo: banque filiale spécialisée dans la prestation de services de banque privée, appartient à 100 % à Banco Sabadell. Banco Sabadell de Andorra: filiale de la banque en Andorre. Propriété partagée entre Banco de Sabadell (51 %) et des actionnaires locaux (49 %). Dexia Sabadell: filiale qui se consacre principalement au financement des administrations locales. Propriété partagée entre Banco Sabadell (40 %) et le Groupe Dexia (60 %). BanSabadell Fincom: s'occupe du financement à la consommation des particuliers. Appartient à 100 % à Banco Sabadell."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Diversified",
+  "siege": "Sabadell, Spain",
+  "effectif": 13749,
+  "site": "https://grupbancsabadell.com",
+  "dirigeant": "Mr. Marc Armengol Dulcet (CEO & Executive Director)",
+  "resume_en": "Banco de Sabadell, S.A. provides banking products and services in Spain, the United Kingdom, and Mexico. The company offers retail banking products, including investment products and medium- and long-term finance, such as consumer loans, mortgages, leasing and rental services, as well as other short-term finance; and cards and insurance products to individuals for personal use. It also provides financial products and services comprising investment and financing products, which include working capital products, revolving loans, and medium- and long-term finance; and custom structured finance and capital market solutions, and specialized advice for businesses; and cards and PoS terminals, as well as import and export and personalized expert advice services to companies and self-employed persons. In addition, the company offers corporate banking services consisting of financial and advisory solutions to large corporations and financial institutions; and structured finance, treasury, investment banking, trading, and custody and research services. Further, it provides current and savings accounts, loans, credit cards, and mortgages; and banking and financial services for corporate and commercial banking. Banco de Sabadell, S.A. was founded in 1881 and is based in Sabadell, Spain.",
+  "capitalisation": 16357006336,
+  "chiffre_affaires": 4237528064,
+  "resultat_net": 1012691968,
+  "marge_nette": 0.41567,
+  "marge_operationnelle": 0.42713,
+  "croissance_ca": -0.151,
+  "croissance_bpa": 0.044,
+  "roe": 0.08896,
+  "cours_ref": 3.498,
+  "objectif": 3.737,
+  "recommandation": "hold",
+  "nb_analystes": 20,
+  "per": 13.992,
+  "per_prev": 10.483097,
+  "rendement_div": 0.0,
+  "beta": 0.504,
+  "devise_comptes": "EUR"
+ }
+}

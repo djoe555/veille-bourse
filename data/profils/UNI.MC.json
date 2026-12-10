@@ -1,0 +1,36 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Unicaja",
+  "url": "https://fr.wikipedia.org/wiki/Unicaja",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Le Monte de Piedad y Caja de Ahorros de Ronda, Cádiz, Almería, Málaga y Antequera (Mont de Piété et Caisse d'épargne de Ronda, Cadix, Almería, Málaga et Antequera), plus connu sous le nom de Unicaja est une banque, une caisse d'épargne et une compagnie d'assurance espagnole, qui constitue la première entité financière d'Andalousie.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "Málaga, Spain",
+  "effectif": 7418,
+  "site": "https://www.unicajabanco.com",
+  "dirigeant": "Mr. Isidro Rubiales Gil (CEO & Director)",
+  "resume_en": "Unicaja Banco, S.A. engages in the retail banking business in Spain. The company offers current, savings, young person, and payment accounts; term deposits; debit, business, and credit cards; mortgages; study, eco-mobility, mobility vehicle, reform, and home loans; and home, car, health, accident, funeral, company and agro uni, company health, SME and retail damage, corporate liability, agricultural, and life insurance products. It also provides pension plans; investment funds; bill and tax payment, and collection management services; payments; POS products; short-term and medium/long-term financing; ATM, foreign trade facility, and currency management and exchange services; and private and personal banking services, as well as digital and mobile banking services. The company was founded in 1991 and is headquartered in Málaga, Spain.",
+  "capitalisation": 8381944320,
+  "chiffre_affaires": 2049752960,
+  "resultat_net": 665505984,
+  "marge_nette": 0.32801998,
+  "marge_operationnelle": 0.51002,
+  "croissance_ca": 0.068,
+  "roe": 0.101160005,
+  "cours_ref": 3.262,
+  "objectif": 3.28,
+  "recommandation": "underperform",
+  "nb_analystes": 18,
+  "per": 12.546155,
+  "per_prev": 11.365854,
+  "rendement_div": 0.09727273,
+  "beta": 0.364,
+  "devise_comptes": "EUR"
+ }
+}

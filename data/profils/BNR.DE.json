@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Brenntag",
+  "url": "https://fr.wikipedia.org/wiki/Brenntag",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Brenntag SE est une entreprise allemande. Il s'agit de la société holding du groupe Brenntag. L'entreprise a été fondée en 1874 à Berlin et est spécialisée dans la distribution de produits chimiques. Son siège à Essen et elle exerce ses activités dans plus de 600 sites dans 72 pays avec plus de 17 500 employés. Le 29 mars 2010, Brenntag a fait son entrée à la bourse de Francfort et a été admise au MDAX le 21 juin 2010. Depuis 2021, Brenntag est divisée en deux divisions mondiales. Brenntag Essentials fournit des produits chimiques de procédé pour une large gamme d'applications au niveau local, tandis que Brenntag Specialties se concentre sur les ingrédients et les services destinés à certains secteurs clés tels que l'industrie pharmaceutique et la nutrition.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Specialty Chemicals",
+  "siege": "Essen, Germany",
+  "effectif": 17300,
+  "site": "https://www.brenntag.com",
+  "dirigeant": "Mr. Jens  Birgersson (Chairman of the Management Board & CEO)",
+  "resume_en": "Brenntag SE distributes chemicals and ingredients in Germany, the United States, the United Kingdom, China, Canada, Italy, Poland, France, and internationally. The company operates in two segments, Brenntag Essentials and Brenntag Specialties. It provides just-in-time delivery, product mixing, blending, repackaging, inventory management, and drum return handling, as well as application, marketing and supply chain solutions, technical and formulation support, comprehensive regulatory know-how, and digital solutions, such as digital sales channels and product platforms. The company serves customers in various industries, including nutrition, pharma, beauty and care, and water treatment; and industrial markets, as well as coatings, adhesives, sealants and elastomers, and constructions, polymers, and rubber industries. The company was founded in 1874 and is headquartered in Essen, Germany.",
+  "capitalisation": 7920982016,
+  "chiffre_affaires": 15699500032,
+  "ebitda": 1087500032,
+  "resultat_net": 380600000,
+  "marge_nette": 0.02424,
+  "marge_operationnelle": 0.05266,
+  "croissance_ca": 0.147,
+  "croissance_bpa": 0.141,
+  "roe": 0.08652,
+  "cours_ref": 54.86,
+  "objectif": 58.73333,
+  "recommandation": "hold",
+  "nb_analystes": 15,
+  "dette_fp": 0.8419199999999999,
+  "per": 20.859314,
+  "per_prev": 13.573699,
+  "rendement_div": 0.033450704,
+  "beta": 0.525,
+  "devise_comptes": "EUR"
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Porsche SE",
+  "url": "https://fr.wikipedia.org/wiki/Porsche_SE",
+  "description_courte": "holding automobile allemande",
+  "langue": "fr",
+  "resume": "Porsche Automobil Holding SE, généralement abrégée en Porsche SE, est une entreprise holding allemande qui détient des participations dans l'industrie automobile. Cette entreprise ne doit pas être confondue avec le constructeur automobile Porsche AG. Les participations principales de Porsche SE sont dans l'entreprise Volkswagen AG et dans Porsche AG : Porsche SE a son siège à Zuffenhausen, un quartier de la ville de Stuttgart, dans le Bade-Wurtemberg et est détenue majoritairement par la Famille Porsche . Porsche SE a été créée en juin 2007 en renommant l'ancienne entreprise Dr. Ing. hc F. Porsche AG. Elle est devenue une société holding détenant la participation des familles Porsche-Piëch dans le constructeur automobile Porsche AG. Ainsi, les activités de construction automobile étaient séparées des activités de holding. L'entreprise Dr. Ing. hc F. Porsche AG (qui signifie Doktor Ingenieur honoris causa Ferdinand Porsche Aktiengesellschaft ), qui produit et fabrique les véhicules de la ligne automobile Porsche, est une filiale de Volkswagen AG et de Porsche SE, le solde étant côté en bourse.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Auto Manufacturers",
+  "siege": "Stuttgart, Germany",
+  "effectif": 49,
+  "site": "https://www.porsche-se.com",
+  "dirigeant": "Mr. Hannes  Ruoff (CEO of Porsche Asia Pacific)",
+  "resume_en": "Porsche Automobil Holding SE, through its subsidiaries, operates as an automobile manufacturer worldwide. It operates in two segments, Core Investments and Portfolio Investments. The company is involved in investments in the areas of mobility and industrial technology. It offers its products under the Volkswagen, Audi, SEAT, KODA, Cupra Bentley, Lamborghini, Ducati, and Porsche brand names. The company was formerly known as Dr. Ing. h.c. F. Porsche Aktiengesellschaft and changed its name to Porsche Automobil Holding SE in November 2007. Porsche Automobil Holding SE was incorporated in 2007 and is headquartered in Stuttgart, Germany.",
+  "capitalisation": 6930437120,
+  "ebitda": -60750000,
+  "resultat_net": -1372000000,
+  "marge_nette": 0.0,
+  "marge_operationnelle": 0.0,
+  "roe": -0.03867,
+  "cours_ref": 22.63,
+  "objectif": 33.53125,
+  "recommandation": "hold",
+  "nb_analystes": 8,
+  "dette_fp": 0.19233,
+  "per_prev": 1.8472518,
+  "rendement_div": 0.06480687,
+  "beta": 0.935,
+  "devise_comptes": "EUR"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Lanxess",
+  "url": "https://fr.wikipedia.org/wiki/Lanxess",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Lanxess est un groupe allemand de chimie de spécialités. Il fait partie du MDAX. En ce qui concerne le chiffre d'affaires, Lanxess est le 9e groupe chimique d'Allemagne. Avec 52 sites de production, le groupe est présent dans le monde entier. Les activités clés sont le développement, la production et la vente de matières plastiques, de caoutchoucs synthétiques, de produits chimiques intermédiaires et de spécialités. Le groupe a été créé en 2004 à partir de l'activité chimique et d'une partie de l'activité polymères de Bayer.",
+  "activites": [
+   {
+    "titre": "Produits",
+    "texte": "La vaste gamme des produits de Lanxess est répartie sur trois segments : Performance Polymers Performance Chemicals Advanced Intermediates Les activités polymères – production des caoutchoucs synthétiques et des matières plastiques – sont regroupées dans le segment « Performance Polymers » : en particulier les pneumatiques des voitures particulières et des poids lourds sont fabriqués à partir des caoutchoucs de Lanxess. Les caoutchoucs sont également utilisés dans les joints et les gainages de câbles dans l’automobile, le bâtiment… En ce qui concerne les plastiques, on les retrouve dans l’automobile, dans l’industrie électronique et électrotechnique, dans les sports et loisirs… Avec son segment « Performance Chemicals », Lanxess offre un large éventail de produits chimiques fonctionnels et de process utilisés dans de nombreuses industries."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Specialty Chemicals",
+  "siege": "Cologne, Germany",
+  "effectif": 11417,
+  "site": "https://lanxess.com",
+  "dirigeant": "Mr. Matthias  Zachert (Chairman of the Board of Management)",
+  "resume_en": "LANXESS Aktiengesellschaft, a specialty chemicals company, engages in the development, manufacture, and marketing of chemical intermediates, additives, and consumer protection products worldwide. It operates through three segments: Consumer Protection, Specialty Additives, and Advanced Intermediates. The company provides material protection products; disinfectant, hygiene, and preservative solutions; flavors and fragrances; liquid purification technologies for the treatment of water and other liquids; and precursors and intermediates for the agrochemicals, pharmaceuticals, and specialty chemicals industries. It also offers additives, lubricants, flame retardants, plasticizers, and bromine derivatives for various rubber, plastic and paint, electrical/electronics, and construction industries. In addition, the company provides basic and fine chemicals, organometallics, and inorganic pigments for the coloring of construction materials, as well as paints and coatings. It serves the energy, natural resources, industrial applications, nutrition, health, consumer goods, agriculture, animal health, construction, chemicals, and mobility industries. LANXESS Aktiengesellschaft was founded in 1863 and is headquartered in Cologne, Germany.",
+  "capitalisation": 971395904,
+  "chiffre_affaires": 5673999872,
+  "ebitda": 245000000,
+  "resultat_net": -662000000,
+  "marge_nette": -0.11667,
+  "marge_operationnelle": -0.01974,
+  "croissance_ca": 0.096,
+  "roe": -0.17891,
+  "cours_ref": 11.25,
+  "objectif": 14.53571,
+  "recommandation": "hold",
+  "nb_analystes": 14,
+  "dette_fp": 0.85493,
+  "per_prev": 14.33742,
+  "rendement_div": 0.008431704,
+  "beta": 1.154,
+  "devise_comptes": "EUR"
+ }
+}

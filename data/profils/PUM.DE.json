@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Puma (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Puma_(entreprise)",
+  "description_courte": "entreprise allemande spécialisée dans la fabrication d'articles de sport",
+  "langue": "fr",
+  "resume": "Puma est une entreprise allemande spécialisée dans la fabrication d'articles de sport fondée en 1948 par Rudolf Dassler, frère aîné d'Adolf Dassler (le fondateur d'Adidas), et basée à Herzogenaurach en Bavière. La famille Pinault, à travers les sociétés Artémis et Kering, était l'actionnaire majoritaire de 2007 jusqu'à son désengagement important entre 2018 et 2021. Connue comme « la marque au félin bondissant » et présente dans plus de 120 pays, Puma est le troisième équipementier sportif dans le monde derrière Nike et Adidas.",
+  "activites": [
+   {
+    "titre": "Produits",
+    "texte": "Les produits sont principalement vendus sous les marques « Puma », « Cobra » et « Tretorn » Chaussures : elles représentent 46,47 % du chiffre d'affaires de l’entreprise en 2021. Vêtements : ils représentent 36,91 % du chiffre d'affaires de l’entreprise en 2021. Accessoires (ballons, sacs, lunettes) : ils représentent 16,62 % du chiffre d'affaires de l’entreprise en 2021."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Footwear & Accessories",
+  "siege": "Herzogenaurach, Germany",
+  "effectif": 20000,
+  "site": "https://www.about.puma.com",
+  "dirigeant": "Mr. Arthur  Hoeld (CEO & Chairman of Management Board)",
+  "resume_en": "PUMA SE, together with its subsidiaries, engages in the development and sale of sports and sports lifestyle products in Europe, Middle East, Africa, India, North America, Latin America, Greater China, Rest of Asia-Pacific, and internationally. It offers sports lifestyle products for football, handball, rugby, cricket, volleyball, track and field, motor sports, golf, and basketball. The company also issues licenses to independent partners to design, develop, manufacture, and sell glasses, safety shoes, workwear, and gaming accessories. It sells its products under the PUMA and Cobra Golf brands through retail stores, factory outlets, and online stores, as well as wholesale and retail trade. PUMA SE was founded in 1919 and is headquartered in Herzogenaurach, Germany.",
+  "capitalisation": 3300423936,
+  "chiffre_affaires": 6895600128,
+  "ebitda": -23150000,
+  "resultat_net": -437600000,
+  "marge_nette": -0.06349,
+  "marge_operationnelle": -0.030450001,
+  "croissance_ca": -0.05,
+  "roe": -0.22702,
+  "cours_ref": 22.42,
+  "objectif": 27.76579,
+  "recommandation": "hold",
+  "nb_analystes": 19,
+  "dette_fp": 1.4670500000000002,
+  "per_prev": 89.60115,
+  "rendement_div": 0.0,
+  "beta": 1.052,
+  "devise_comptes": "EUR"
+ }
+}

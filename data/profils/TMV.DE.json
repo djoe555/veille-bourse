@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "TeamViewer SE",
+  "url": "https://fr.wikipedia.org/wiki/TeamViewer_SE",
+  "description_courte": "entreprise allemande de logiciels",
+  "langue": "fr",
+  "resume": "TeamViewer SE est une entreprise technologique internationale basée à Göppingen, en Allemagne. L'entreprise s'est fait connaître grâce au développement du logiciel d'accès et d'assistance à distance éponyme TeamViewer. TeamViewer AG donne la possibilité à ses clients de se connecter, surveiller et contrôler ordinateurs, machines informatiques et autres appareils. Les logiciels de TeamViewer sont utilisés par des entreprises de toutes tailles et de tous secteurs, par exemple pour numériser les processus de la chaîne de valeur industrielle. L'entreprise est cotée en bourse et est membre de MDAX et TecDAX.",
+  "activites": [
+   {
+    "titre": "Produits",
+    "texte": "TeamViewer s'est fait connaître principalement par la création d’une solution d'accès à distance, ainsi que de contrôle et de maintenance à distance des ordinateurs et appareils mobiles. Le logiciel, appelé TeamViewer, prend en charge tous les principaux systèmes d'exploitation d'ordinateurs de bureau, de smartphones et de tablettes, notamment Windows, Linux, macOS, Android et iOS/iPadOS. Le logiciel est gratuit pour une utilisation privée et non commerciale. La plateforme TeamViewer permet la connexion d'un large éventail d'appareils dans des entreprises de toutes tailles et de tous secteurs. De plus, TeamViewer propose des applications de réalité augmentée pour aider les travailleurs à simplifier leurs processus de travail grâce à des instructions étape par étape ou pour aider les techniciens de maintenance à résoudre à distance des problèmes complexes sur les machines."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Application",
+  "siege": "Göppingen, Germany",
+  "effectif": 1925,
+  "site": "https://www.teamviewer.com",
+  "dirigeant": "Mr. Oliver  Steil (Chairman of the Management Board & CEO)",
+  "resume_en": "TeamViewer SE, together with its subsidiaries, provides remote connectivity solutions worldwide. The company offers TeamViewer remote, a remote access, control, and management solution; TeamViewer Tensor, an enterprise connectivity solution for remote support, control and management of enterprise IT, smart devices, and industrial equipment; TeamViewer Frontline, a digital workflow, instruction, and assistance for smart frontline operations; and TeamViewer Dex, a real-time diagnostics and remediation, monitoring and analytics for insights and AI-driven automation. It also provides augmented reality and mixed reality-based solutions for manual processes in logistics, manufacturing, and aftersales operations. The company was founded in 2005 and is headquartered in Göppingen, Germany.",
+  "capitalisation": 652979200,
+  "chiffre_affaires": 743315968,
+  "ebitda": 267254000,
+  "resultat_net": 137650000,
+  "marge_nette": 0.18518,
+  "marge_operationnelle": 0.3388,
+  "croissance_ca": -0.026,
+  "croissance_bpa": 0.268,
+  "roe": 0.64954,
+  "cours_ref": 4.16,
+  "objectif": 7.03846,
+  "recommandation": "buy",
+  "nb_analystes": 13,
+  "dette_fp": 2.8970299999999995,
+  "per": 5.5466666,
+  "per_prev": 3.9101417,
+  "rendement_div": 0.0,
+  "beta": 1.187,
+  "devise_comptes": "EUR"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Nokia",
+  "url": "https://fr.wikipedia.org/wiki/Nokia",
+  "description_courte": "entreprise multinationale de télécommunications finlandaise",
+  "langue": "fr",
+  "resume": "Nokia Corporation est une entreprise multinationale de télécommunications finlandaise fondée en 1865 par Fredrik Idestam et Leo Mechelin. Devenu le premier constructeur mondial de téléphones mobiles en 1998, il le reste jusqu'en 2011 avant de perdre l'année suivante son titre de numéro un mondial au profit de Samsung. Le 3 septembre 2013, Nokia se sépare de sa division « terminaux mobiles », alors en déclin, qui est reprise par Microsoft et recentre son activité sur sa division « réseaux » Nokia Networks. En octobre 2014, Microsoft choisit d'arrêter de commercialiser des smartphones sous la marque Nokia. En 2016, Nokia choisit de confier l'usage de la marque pour les terminaux de téléphonie mobile à la société finlandaise HMD Global Oy, fondée par d'anciens cadres de Nokia corporation.",
+  "activites": [
+   {
+    "titre": "Services",
+    "texte": "Nokia a proposé à partir de 2009 des services permettant de transférer les données multimédia provenant d'Internet et de les capturer/réceptionner avec leur téléphone (logiciel Ovi). Visual radio permettait d'avoir un fichier playlist permettant d'éviter la configuration des radios FM puisqu'il n'existe pas de recherche automatique de radio sur les téléphones compatibles radio FM analogique (Nokia N95). Nokia proposait jusqu'en 2011 cet ensemble de services Internet permettant de réaliser la liaison entre ordinateur et téléphone mobile/smartphone sous le nom d'Ovi. Ces services cessent en 2011 avec l'arrêt des activités de terminaux téléphoniques."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Communication Equipment",
+  "siege": "Espoo, Finland",
+  "effectif": 78005,
+  "site": "https://www.nokia.com",
+  "dirigeant": "Mr. Justin  Hotard (President & CEO)",
+  "resume_en": "Nokia Oyj, together with its subsidiaries, provides mobile, fixed, and cloud network solutions in North and Latin America, Greater China, India, Asia Pacific, Europe, the Middle East, and Africa. It operates in four segments: Network Infrastructure, Mobile Networks, Cloud and Network Services, and Nokia Technologies. The company offers fixed network solutions, such as fiber and copper technologies, access infrastructure, in-home Wi-Fi solutions, and cloud and virtualization services; IP network solutions, which delivers IP edge routing and data center networking solutions for residential, mobile, enterprise, and cloud applications; and optical networks solutions, which provides optical transport networks for metro, regional, and long-haul applications. It also provides mobile technology products, agentic AI platform, and services for radio access networks and microwave radio links for transport networks; and network management solutions, as well as network planning, optimization, network deployment, and technical support services. In addition, the company offers cloud and network services, including open, secure, automated, and scalable software and solutions; and 5G core, secure autonomous networks, private wireless and industrial edge, and network APIs. Further, it licenses intellectual property, including patents, technologies, and the Nokia brand.",
+  "capitalisation": 41185734656,
+  "chiffre_affaires": 20848001024,
+  "ebitda": 2755000064,
+  "resultat_net": 785000000,
+  "marge_nette": 0.03751,
+  "marge_operationnelle": 0.098859996,
+  "croissance_ca": 0.097,
+  "croissance_bpa": 2.221,
+  "roe": 0.03882,
+  "cours_ref": 7.278,
+  "objectif": 10.44478,
+  "recommandation": "buy",
+  "nb_analystes": 23,
+  "dette_fp": 0.15814999999999999,
+  "per": 51.985714,
+  "per_prev": 17.160236,
+  "rendement_div": 0.019089174,
+  "beta": 0.77,
+  "devise_comptes": "EUR"
+ }
+}

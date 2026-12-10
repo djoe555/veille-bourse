@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Mapfre",
+  "url": "https://fr.wikipedia.org/wiki/Mapfre",
+  "description_courte": "compagnie d'assurance",
+  "langue": "fr",
+  "resume": "Mapfre (acronyme de Mutua de la Agrupación de Propietarios de Fincas Rústicas de España) est une entreprise d'assurance espagnole cotée à l'Ibex 35 contrôlée par la fondation du même nom, no 1 du marché de l'assurance espagnol.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance - Diversified",
+  "siege": "Majadahonda, Spain",
+  "effectif": 30846,
+  "site": "https://www.mapfre.com",
+  "dirigeant": "Mr. Antonio  Huertas Mejias (President, CEO & Chairman)",
+  "resume_en": "Mapfre, S.A., together with its subsidiaries, engages in insurance, reinsurance, and financial activities in Spain. The company offers life; health; accident; property and casualty protection that include automobile insurance, homeowner and commercial risk, and family third-party liability insurance; savings and investment; retirement; burial; travel and leisure insurance; and agriculture and livestock insurance products. It also provides investment and pension funds; reinsurance services; insurance for businesses; and business multirisk insurance. The company serves its products to companies, small, medium, and large corporations, as well as to professionals, entrepreneurs, the self-employed, and small businesses. The company was formerly known as Corporacion Mapfre and changed its name to Mapfre, S.A. in December 2006. Mapfre, S.A. was founded in 1933 and is based in Majadahonda, Spain. Mapfre, S.A. operates as a subsidiary of Cartera Mapfre, S.L.",
+  "capitalisation": 12320252928,
+  "chiffre_affaires": 31161499648,
+  "ebitda": 3862650112,
+  "resultat_net": 1227900032,
+  "marge_nette": 0.0394,
+  "marge_operationnelle": 0.11748999,
+  "croissance_ca": 0.431,
+  "roe": 0.18375,
+  "cours_ref": 4.014,
+  "objectif": 4.3475,
+  "recommandation": "hold",
+  "nb_analystes": 10,
+  "dette_fp": 0.27619,
+  "per": 10.563158,
+  "per_prev": 9.500816,
+  "rendement_div": 0.027080256,
+  "beta": 0.281,
+  "devise_comptes": "EUR"
+ }
+}

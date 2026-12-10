@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Nordex",
+  "url": "https://fr.wikipedia.org/wiki/Nordex",
+  "description_courte": "entreprise",
+  "langue": "fr",
+  "resume": "Nordex SE est une entreprise européenne dont le siège social et les ateliers de fabrication sont situés à Rostock alors que la direction est à Hambourg en Allemagne. La société, détenue par le groupe espagnol Acciona depuis 2016, fait partie de l'indice TecDAX de la Bourse de Francfort. Elle fabrique, implante et répare des éoliennes terrestres de 4 à 6 MW de puissance à travers le monde. L'entreprise n'est pas présente dans le secteur des éoliennes offshore. Le groupe dispose de filiales opérationnelles en Afrique du Sud, Argentine, Australie, Brésil, Chili, Danemark, Mexiques, Etats-Unis, France, Grèce, Inde, Irlande, Italie, Pakistan, Pologne, Portugal, Royaume-Uni, Suède, Turquie et Uruguay. Le groupe Nordex SE dispose d'usines de production et d'assemblage en Allemagne, au Brésil, en Chine, en Espagne, en Inde et en Pologne et au Mexique dans le cadre d'un partenariat.",
+  "activites": [
+   {
+    "titre": "Crise et reprise d'activité",
+    "texte": "En 2003, Nordex connait une grave crise avec un ralentissement économique général, une baisse de la demande d'éoliennes et une quasi-absence de commandes. Nordex enregistre de fortes pertes. En 2005, une restructuration va entraîner une forte réduction de la gamme de produits et l'usine principale de Give est fermée supprimant 150 emplois. Les filiales Südwind Energy GmbH et Nordex Energy GmbH sont fusionnées. La société réduit son capital dans un rapport de 10:1, suivi d'un refinancement global. Les principaux actionnaires, CMP Management, Goldman Sachs et Momentum (Suzanne Klatten) sont fortement impliqués. À partir de 2005, la société connait un nouvel essor. En 2006, la première installation offshore d'Allemagne est construite à Breitling et la production de grandes turbines commence en Chine."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Industrial Machinery",
+  "siege": "Hamburg, Germany",
+  "effectif": 12376,
+  "site": "https://www.nordex-online.com",
+  "dirigeant": "Mr. Jose Luis Blanco Diéguez (Chairman of Management Board & CEO)",
+  "resume_en": "Nordex SE, together with its subsidiaries, develops, manufactures, and distributes multi-megawatt onshore wind turbines in Europe, North America, Latin America, and internationally. It operates in Projects and Services segments. The company offers Delta4000 and Delta series turbine platforms. It also provides project development; maintenance and repair; spare parts; remote monitoring services for wind farms; upgrades; and technical and efficiency enhancements for existing turbines. Nordex SE was incorporated in 1985 and is headquartered in Hamburg, Germany with a production facility in Izmir, Türkiye.",
+  "capitalisation": 9200441344,
+  "chiffre_affaires": 8492338176,
+  "ebitda": 960796032,
+  "resultat_net": 496284992,
+  "marge_nette": 0.05844,
+  "marge_operationnelle": 0.10058,
+  "croissance_ca": 0.282,
+  "croissance_bpa": 1.695,
+  "roe": 0.36991,
+  "cours_ref": 38.84,
+  "objectif": 52.13333,
+  "recommandation": "buy",
+  "nb_analystes": 15,
+  "dette_fp": 0.32726999999999995,
+  "per": 19.323383,
+  "per_prev": 13.854853,
+  "rendement_div": 0.0,
+  "beta": 1.141,
+  "devise_comptes": "EUR"
+ }
+}

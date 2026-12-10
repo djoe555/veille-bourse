@@ -1,0 +1,40 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Adocia",
+  "url": "https://fr.wikipedia.org/wiki/Adocia",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Adocia est une entreprise de biotechnologie spécialisée dans le développement de formulations de protéines thérapeutiques destinées au traitement du diabète. Adocia est cotée à la bourse de Paris.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "La société a mis au point une combinaison injectable d'insuline et de pramlintide (un analogue de l'amyline), qui a fait l'objet de tests cliniques satisfaisants de phase I. Elle mène avec l'INSERM-Lille un projet de greffe de cellules prélevées sur le pancréas d'un donneur et préalablement protégées dans une matrice hydrogel afin d'éviter la dégradation par l'attaque immunitaire du receveur. Ce procédé a fait l'objet d'un dépôt de brevet début janvier 2021."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Biotechnology",
+  "siege": "Lyon, France",
+  "effectif": 80,
+  "site": "https://www.adocia.com",
+  "dirigeant": "Mr. Olivier  Soula M.B.A., Ph.D. (Co-Founder, CEO & Director)",
+  "resume_en": "Adocia SA, a clinical-stage biotechnology company, researches and develops therapeutic solutions for diabetes and obesity. The company's proprietary BioChaperone technological platform provides molecular delivery of therapeutic proteins. The company provides BioChaperone Lispro U100 and U200, which are ultra-rapid formulations based on rapid prandial insulin lispro; BioChaperone GLP-1 Amylin, a combination of acting insulin glargine and rapid-acting insulin lispro, as well as M1Pram, a combination of insulin M1 and pramlintide. Its preclinical pipeline includes products for the treatment of diabetes and obesity, including AdoShell Islets, an ultra rapid insulin; AdOral Sema, an oral form of GLP-1 semaglutide; and AdoXLongSem, a long-lasting injectable formulation of semaglutide. The company has a strategic alliance with Tonghua Dongbao Pharmaceutical Co., Ltd. to develop and commercialize BioChaperone Lispro in China and other Asian and Middle Eastern territories. Adocia SA was incorporated in 2005 and is headquartered in Lyon, France.",
+  "capitalisation": 69904952,
+  "chiffre_affaires": 2982000,
+  "ebitda": -14252000,
+  "resultat_net": -15896000,
+  "marge_nette": 0.0,
+  "marge_operationnelle": -4.9554,
+  "croissance_ca": -0.394,
+  "cours_ref": 3.088,
+  "objectif": 9.45,
+  "recommandation": "none",
+  "nb_analystes": 4,
+  "per_prev": -0.43211356,
+  "rendement_div": 0.0,
+  "beta": 0.305,
+  "devise_comptes": "EUR"
+ }
+}

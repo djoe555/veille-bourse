@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Inmobiliaria Colonial",
+  "url": "https://fr.wikipedia.org/wiki/Inmobiliaria_Colonial",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Inmobiliaria Colonial est une entreprise espagnole cotée à la bourse de Madrid, et qui a fait partie de l'Ibex 35.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Office",
+  "siege": "Barcelona, Spain",
+  "effectif": 226,
+  "site": "https://www.inmocolonial.com",
+  "dirigeant": "Mr. Pedro  Vinolas Serra (CEO & & Vice-Chairman)",
+  "resume_en": "Colonial SFL, Socimi S. A. is the leading platform in the prime commercial real estate market in Europe, with a presence in the main business areas of Barcelona, Madrid, Paris and Berlin. It owns a unique portfolio of commercial properties totaling more than 1 million square meters, with a gross asset value exceeding 12.0 billion euros. The Group follows a dedicated long-term strategy focused on value creation through a high-quality client portfolio and asset appreciation. Looking ahead, Colonial SFL will continue to lead the urban transformation of city centers in the European market, recognized for its expertise and professionalism, financial strength and profitability, while providing excellent sustainable real estate solutions adapted to the needs of its clients. Colonial SFL, Socimi S. A. was incorporated in Spain.",
+  "capitalisation": 3062839296,
+  "chiffre_affaires": 439833984,
+  "ebitda": 337522240,
+  "resultat_net": 330648992,
+  "marge_nette": 0.75176,
+  "marge_operationnelle": 0.75518996,
+  "croissance_ca": -0.055,
+  "cours_ref": 4.892,
+  "objectif": 6.18031,
+  "recommandation": "buy",
+  "nb_analystes": 16,
+  "dette_fp": 0.74861,
+  "per": 8.894546,
+  "per_prev": 12.979915,
+  "rendement_div": 0.0,
+  "beta": 1.211,
+  "devise_comptes": "EUR"
+ }
+}

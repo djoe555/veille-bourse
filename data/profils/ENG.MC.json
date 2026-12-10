@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Enagás",
+  "url": "https://fr.wikipedia.org/wiki/Enag%C3%A1s",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Enagás est une entreprise espagnole cotée à l'Ibex 35.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Regulated Gas",
+  "siege": "Madrid, Spain",
+  "effectif": 1402,
+  "site": "https://www.enagas.es/es/",
+  "dirigeant": "Mr. Arturo Gonzalo Aizpiri Ph.D. (CEO & Executive Director)",
+  "resume_en": "Enagás, S.A. engages in the transmission, storage, and regasification of natural gas. It operates through Regulated Gas Activities, Regulated Activities  Hydrogen Infrastructure, New Businesses, and International segments. The company provides gas transmission services through primary and secondary transmission pipelines; and natural gas regasification services, as well as operates underground storage facilities. It is also involved hydrogen infrastructure activities; and non-regulated activities related to new energies, such as biomethane, ammonia, and CO2. In addition, the company engages in the technical management of the gas system; financial management; gas transmission; development of industrial projects and activities relating to LNG terminals; development and implementation of facilities for the supply of natural gas; provision of commercial services; designing, constructing, operating, and maintaining hydrogen and other gas production facilities; and maritime transport activities by managing merchant ships. The company was incorporated in 1972 and is headquartered in Madrid, Spain.",
+  "capitalisation": 4995119616,
+  "chiffre_affaires": 930401024,
+  "ebitda": 425716992,
+  "resultat_net": 280412000,
+  "marge_nette": 0.30139,
+  "marge_operationnelle": 0.21186,
+  "croissance_ca": -0.091,
+  "roe": 0.11879,
+  "cours_ref": 19.19,
+  "objectif": 17.76053,
+  "recommandation": "hold",
+  "nb_analystes": 19,
+  "dette_fp": 1.31755,
+  "per": 14.110294,
+  "per_prev": 16.920908,
+  "rendement_div": 0.031397175,
+  "beta": 0.266,
+  "devise_comptes": "EUR"
+ }
+}

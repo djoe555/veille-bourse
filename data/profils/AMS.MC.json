@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Amadeus IT Group",
+  "url": "https://en.wikipedia.org/wiki/Amadeus_IT_Group",
+  "description_courte": "Spanish travel technology company",
+  "langue": "en",
+  "resume": "Amadeus IT Group, S.A. () is a Spanish multinational technology company that provides software for the global travel and tourism industry. The parent company of Amadeus IT Group, holding over 99.7% of the firm, is Amadeus IT Holding S.A. It was listed on the Spanish stock exchanges on 29 April 2010. Amadeus has central sites in Madrid, Spain (corporate headquarters and marketing), Sophia Antipolis, France (product development), London, UK (product development), Breda, Netherlands (development), Erding, Germany (Data center) and Bangalore, India (product development) as well as regional offices in Bangkok, Buenos Aires, Dubai, Miami, Istanbul, Singapore, and Sydney. At market level, Amadeus maintains customer operations through 173 local Amadeus Commercial Organisations (ACOs) covering 195 countries. The Amadeus group employs 21,500 employees worldwide, and listed in Forbes' list of \"The World's Largest Public Companies\" as No. 985.",
+  "activites": [
+   {
+    "titre": "Business model and other business lines",
+    "texte": "In 2000, Amadeus was awarded the development of two new operational applications for British Airways and Qantas: the inventory management and the departure control systems. These products were outside of the core expertise domain of Amadeus and were built with the expertise of the airlines."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Information Technology Services",
+  "siege": "Madrid, Spain",
+  "effectif": 20605,
+  "site": "https://amadeus.com",
+  "dirigeant": "Mr. Luis  Maroto Camino (President, CEO & Executive Director)",
+  "resume_en": "Amadeus IT Group, S.A., together with its subsidiaries, operates as a transaction processor for the travel and tourism industry in Europe, Central and South America, the Middle East, Africa, and Asia Pacific. It operates in three segments: Air Distribution, Air IT Solutions, and Hospitality & Other Solutions. The company acts as an international network providing real-time search, pricing, booking, ticketing, and other processing solutions through Amadeus GDS, Alt?a Passenger Service System, and New Skies platforms. It also offers travel providers a portfolio of technology solutions, which automate certain mission-critical business processes, such as reservations, inventory management, payments, and departure control. In addition, the company is involved in the installation of industrial machinery and equipment; provision of mobility, insurance and ferry, travel advertising, software development and definition, software distribution, distribution, regional support and management, data processing, intermediation, computer consulting, consultancy and technology development for digital invoicing and payments, and information technology services; and e-commerce business.",
+  "capitalisation": 26098296832,
+  "chiffre_affaires": 6697399808,
+  "ebitda": 2508800000,
+  "resultat_net": 1330000000,
+  "marge_nette": 0.19858,
+  "marge_operationnelle": 0.27499,
+  "croissance_ca": 0.064,
+  "croissance_bpa": 0.098,
+  "roe": 0.26435,
+  "cours_ref": 62.14,
+  "objectif": 72.20957,
+  "recommandation": "buy",
+  "nb_analystes": 23,
+  "dette_fp": 0.70209,
+  "per": 19.980707,
+  "per_prev": 15.869611,
+  "rendement_div": 0.015732087,
+  "beta": 0.607,
+  "devise_comptes": "EUR"
+ }
+}

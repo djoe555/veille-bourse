@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Lufthansa",
+  "url": "https://fr.wikipedia.org/wiki/Lufthansa",
+  "description_courte": "compagnie aérienne nationale allemande",
+  "langue": "fr",
+  "resume": "Lufthansa (Deutsche Lufthansa AG) (code IATA : LH ; code OACI : DLH) (FWB : LHA) est la compagnie aérienne nationale allemande ainsi que la première compagnie aérienne européenne en nombre de passagers transportés devant Ryanair et Air France-KLM. Elle est cofondatrice et pilier européen de Star Alliance. Lufthansa détient Lufthansa Cargo et depuis 2005 Swiss International Air Lines. Sa filiale Lufthansa Regional contrôle notamment Lufthansa CityLine, ou encore Air Dolomiti.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Airlines",
+  "siege": "Cologne, Germany",
+  "effectif": 101979,
+  "site": "https://www.lufthansagroup.com",
+  "dirigeant": "Mr. Carsten  Spohr (Chairman of the Executive Board & CEO)",
+  "resume_en": "Deutsche Lufthansa AG operates as an aviation company in Europe, North America, Central and South America, Aisa/Pacific, the Middle East, and Africa. It operates in three segments: Passenger Airlines; Logistics; and Maintenance, Repair and Overhaul (MRO). The Passenger Airlines segment offers products and services to passengers of Lufthansa Airlines, SWISS, Austrian Airlines, Brussels Airlines, and Eurowings. The Logistics segment provides airfreight container management, time-critical shipments, and customs clearance services; and digital and modular logistics solutions for cross-border e-commerce solutions. The MRO segment provides maintenance, repair, and overhaul services for civil commercial aircraft serving original equipment manufacturers, aircraft leasing companies, VIP jet operators, government, armed forces, and airlines. It also sells flight tickets and related ancillary services through agents, its own websites, or other airlines; offers vocational and professional training for cockpit and cabin crew; and IT solutions. The company operates a fleet of 737 aircraft. Deutsche Lufthansa AG was founded in 1926 and is headquartered in Cologne, Germany.",
+  "capitalisation": 10698217472,
+  "chiffre_affaires": 42140999680,
+  "ebitda": 3236999936,
+  "resultat_net": 968000000,
+  "marge_nette": 0.0228,
+  "marge_operationnelle": 0.028900001,
+  "croissance_ca": 0.093,
+  "croissance_bpa": 0.296,
+  "roe": 0.0769,
+  "cours_ref": 8.9,
+  "objectif": 9.48947,
+  "recommandation": "hold",
+  "nb_analystes": 19,
+  "dette_fp": 1.06468,
+  "per": 11.124999,
+  "per_prev": 7.190524,
+  "rendement_div": 0.03738953,
+  "beta": 1.104,
+  "devise_comptes": "EUR"
+ }
+}

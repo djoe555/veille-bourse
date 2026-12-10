@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Siemens Healthineers",
+  "url": "https://fr.wikipedia.org/wiki/Siemens_Healthineers",
+  "description_courte": "Enterprise médicale allemande",
+  "langue": "fr",
+  "resume": "Siemens Healthineers est une entreprise allemande spécialisée dans le matériel médical. Elle est issue de la branche dédiée dans le matériel médical de Siemens.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Devices",
+  "siege": "Forchheim, Germany",
+  "effectif": 71629,
+  "site": "https://www.siemens-healthineers.com",
+  "dirigeant": "Dr. Bernhard  Montag Ph.D. (President, CEO & Chairman of Management Board)",
+  "resume_en": "Siemens Healthineers AG, through its subsidiaries, develops, manufactures, and sells a range of diagnostic and therapeutic products and services to healthcare providers in Germany, the United States, rest of Europe, CIS, Africa, the Middle East, the Americas, the Asia Pacific, Japan, and China. It operates in four segments: Imaging, Diagnostics, Varian, and Advanced Therapies. The Imaging segment offers magnetic resonance imaging, computed tomography, X-ray, molecular imaging, and ultrasound systems; and software solutions to support the reading and structured reporting of diagnostic images from different modalities. Its Diagnostics segment provides in-vitro diagnostic products and services to healthcare providers in the fields of general and specialty laboratory, and point-of-care diagnostics; and workflow solutions for laboratories and informatics products. The Varian segment offers microwave, cryoablation, and embolization technologies, as well as clinical professional services for cancer care that support oncology departments in hospitals and clinics; and customized support for cancer care operations. Its Advanced Therapies segment provides products that are designed to support image-guided minimally invasive clinical procedures in various areas, such as cardiology, neurology, and oncology; angiography systems and mobile C-arms; and AI-powered clinical applications.",
+  "capitalisation": 48522309632,
+  "chiffre_affaires": 23630000128,
+  "ebitda": 4084999936,
+  "resultat_net": 2214000128,
+  "marge_nette": 0.09369001,
+  "marge_operationnelle": 0.13517,
+  "croissance_ca": 0.073,
+  "croissance_bpa": -0.008,
+  "roe": 0.118030004,
+  "cours_ref": 43.45,
+  "objectif": 47.67,
+  "recommandation": "buy",
+  "nb_analystes": 20,
+  "dette_fp": 0.73992,
+  "per": 22.055838,
+  "per_prev": 16.603298,
+  "rendement_div": 0.02258356,
+  "beta": 0.874,
+  "devise_comptes": "EUR"
+ }
+}

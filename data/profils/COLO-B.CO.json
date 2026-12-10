@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Coloplast",
+  "url": "https://fr.wikipedia.org/wiki/Coloplast",
+  "description_courte": "entreprise danoise",
+  "langue": "fr",
+  "resume": "Coloplast est une entreprise danoise. Fondé en 1957, le groupe est spécialisé dans la production, la commercialisation et la distribution de dispositifs médicaux visant à faciliter la vie des personnes souffrant d’altérations physiques intimes. Son siège social est basé à Humlebæk. Coloplast emploie plus de 12 000 collaborateurs répartis dans 41 pays. Ses produits et services sont commercialisés dans 139 pays. Le groupe possède 8 sites de production : 1 au Costa-Rica, 1 en France, 1 au Danemark, 2 en Hongrie et 1 en Chine. Le groupe est coté à la Bourse de Copenhague et fait partie de l'indice C20.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Coloplast commercialise ses produits et services à l’échelle mondiale. Les produits sont distribués via les professionnels de santé dans les hôpitaux, les institutions, les grossistes et les revendeurs. Sur certains marchés, les produits peuvent être livrés directement aux consommateurs finaux (à domicile). En France, ce service est possible grâce à la filiale de distribution Lilial. Le groupe intervient dans quatre domaines d’activité : Soin des stomies : leader mondial sur ce segment, Coloplast représente 40% de la part de marché mondial avec un portefeuille d’appareillages conçus pour réduire les fuites et maintenir une peau saine. Soin des troubles de la continence : également leader mondial sur la continence avec 36% de part de marché, Coloplast développe des solutions pour les troubles de la vessie et de l’intestin."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Instruments & Supplies",
+  "siege": "Humlebæk, Denmark",
+  "effectif": 17270,
+  "site": "https://www.coloplast.com",
+  "dirigeant": "Mr. Gavin  Wood (President & CEO)",
+  "resume_en": "Coloplast A/S develops and sells intimate healthcare products and services in Denmark, the United States, the United Kingdom, France, and internationally. The company operates through five segments: Chronic Care, Voice & Respiratory Care, Interventional Urology, Advanced Wound Dressings, and Biologics. It provides ostomy care products, including SenSura Mio, which provides fit individual body shapes and discretion for various types of ostomies; and SenSura Ostomy care solutions, as well as ostomy accessories under the Brava brand. The company also offers continence care products, such as Conveen Active urine bags; SpeediCath catheters that offer catheterization for both genders; Peristeen Plus, a transanal irrigation system; and Peristeen Light, a low-volume transanal irrigation. In addition, it provides wound care products comprising conforming dressing under the Biatain Silicone brand and hydrocolloid dressing under the Comfeel brand. Further, the company develops, produces, and markets products for the surgical treatment of urological and gynecological disorders, such as erectile dysfunction, urinary stone diseases, benign prostate hyperplasia, voiding dysfunctions, and urinary incontinence.",
+  "capitalisation": 106824499200,
+  "chiffre_affaires": 28941000704,
+  "ebitda": 8416000000,
+  "resultat_net": 3073999872,
+  "marge_nette": 0.10622,
+  "marge_operationnelle": 0.25732002,
+  "croissance_ca": 0.072,
+  "croissance_bpa": 0.356,
+  "roe": 0.20214,
+  "cours_ref": 474.0,
+  "objectif": 474.61905,
+  "recommandation": "hold",
+  "nb_analystes": 21,
+  "dette_fp": 1.5056,
+  "per": 34.750732,
+  "per_prev": 17.67722,
+  "rendement_div": 0.046786003,
+  "beta": 0.543,
+  "devise_comptes": "DKK"
+ }
+}

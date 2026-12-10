@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Symrise",
+  "url": "https://fr.wikipedia.org/wiki/Symrise",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Symrise est une entreprise allemande de production d'arômes et de parfums qui fait partie du MDAX. Elle fait également partie des sept membres réguliers de l'Association internationale du parfum (IFRA).",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Specialty Chemicals",
+  "siege": "Holzminden, Germany",
+  "effectif": 12936,
+  "site": "https://www.symrise.com",
+  "dirigeant": "Dr. Jean-Yves  Parisot (CEO & Member of Executive Board)",
+  "resume_en": "Symrise AG operates as a supplier of fragrances, flavorings, cosmetic base materials and active ingredients, and functional ingredients and solutions in Europe, Africa, the Middle East, North America, the Asia Pacific, and Latin America. It operates in two segments, Taste, Nutrition & Health; and Scent & Care. The Taste, Nutrition & Health segment provides functional ingredients and product solutions used in the production of food and beverages; savory flavors; sweets, chocolate, chewing gum, baked goods, cereals, ice cream, milk, yogurt and milk alternatives; natural and sustainable ingredients for food and beverage manufacturers, baby food, and dietary supplements; product solutions and services for pet food manufacturers; sustainable ingredients and services for fish feed manufacturers to develop solutions for fish and shrimp farms; and probiotics for food supplements and functional foods. The Scent & Care segment develops, produces, and sells fragrance ingredients and compositions, aroma molecules, cosmetic ingredients, and mint flavors, as well as specific application processes for such substances. This segment's products are used by manufacturers of perfumes, personal care and cosmetic products, cleaning products, detergents, air fresheners, and oral care products. The company was founded in 1874 and is headquartered in Holzminden, Germany.",
+  "capitalisation": 13237886976,
+  "chiffre_affaires": 4914876928,
+  "ebitda": 735681024,
+  "resultat_net": 246082000,
+  "marge_nette": 0.05007,
+  "marge_operationnelle": 0.12606,
+  "croissance_ca": -0.006,
+  "croissance_bpa": -0.004,
+  "roe": 0.06708,
+  "cours_ref": 96.5,
+  "objectif": 105.03571,
+  "recommandation": "buy",
+  "nb_analystes": 14,
+  "dette_fp": 0.60613,
+  "per": 54.519775,
+  "per_prev": 21.66407,
+  "rendement_div": 0.012836312,
+  "beta": 0.567,
+  "devise_comptes": "EUR"
+ }
+}

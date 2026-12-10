@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Merlin Properties",
+  "url": "https://en.wikipedia.org/wiki/Merlin_Properties",
+  "description_courte": "Spanish real estate company",
+  "langue": "en",
+  "resume": "MERLIN Properties SOCIMI, S.A. is a Spanish real estate investment trust (REIT) focused on the acquisition and management of commercial assets and infrastructure in the Iberian Peninsula. The company operates primarily in the office, shopping center, logistics, and data center segments. The company is a constituent of several stock market indices, including the IBEX 35, STOXX Europe 600, FTSE EPRA/NAREIT, GPR Global Index, GPR-250 Index, MSCI Small Caps indices and the Dow Jones Sustainability Index (DJSI).",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Office",
+  "siege": "Madrid, Spain",
+  "effectif": 295,
+  "site": "https://www.merlinproperties.com",
+  "dirigeant": "Mr. Ismael  Clemente Orrego (Executive Vice-Chairman & CEO)",
+  "resume_en": "MERLIN Properties SOCIMI, S.A. is one of the largest real estate and infrastructure companies listed on the Spanish Stock Exchange. It specializes in the development, acquisition and management of commercial property in the Iberian Peninsula, mainly investing in offices, shopping centers, logistics facilities and data centers within the Core and Core Plus segments. MERLIN Properties SOCIMI, S.A. was incorporated in 2014 in Spain.",
+  "capitalisation": 7009149440,
+  "chiffre_affaires": 600609024,
+  "ebitda": 451088256,
+  "resultat_net": 872656000,
+  "marge_nette": 1.45295,
+  "marge_operationnelle": 0.74181,
+  "croissance_ca": -0.006,
+  "croissance_bpa": 0.062,
+  "roe": 0.10042,
+  "cours_ref": 11.32,
+  "objectif": 16.65619,
+  "recommandation": "buy",
+  "nb_analystes": 21,
+  "dette_fp": 0.57245,
+  "per": 7.6486483,
+  "per_prev": 19.832163,
+  "rendement_div": 0.03687445,
+  "beta": 0.951,
+  "devise_comptes": "EUR"
+ }
+}

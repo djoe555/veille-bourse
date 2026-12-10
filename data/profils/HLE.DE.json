@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-10",
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Auto Parts",
+  "siege": "Lippstadt, Germany",
+  "effectif": 32951,
+  "site": "https://www.hella.com",
+  "dirigeant": "Prof. Peter  Laier Dipl.-Ing. (CEO & Chairman of the Management Board)",
+  "resume_en": "HELLA GmbH & Co. KGaA, together with its subsidiaries, develops, manufactures, and sells lighting technology and electronic components for automotive industry. It operates through three segments: Lighting, Electronics, and Lifecycle Solutions. The Lighting segment offers headlamps, com-bination rear lamps, and body and interior lighting, as well as car body lighting including radomes, illuminated logos, and front phygital shields. The Electronics segment provides automated driving products, sensors and actuators, energy management products; and body electronics, including lighting electronics and access systems. The Lifecycle Solutions segment offers vehicle diagnostics, emissions testing, battery testing, light adjustment, and calibration service, as well as data-based services; and sells vehicle wear parts, spare parts, and accessories to dealers and independent workshops. This segment develops, manufactures, and distributes lighting and electronic products for special vehicles comprising construction vehicles and agricultural, buses, trucks, and trailers, motor homes, as well as marine sectors. The company was formerly known as HELLA KGaA Hueck & Co. and changed its name to HELLA GmbH & Co. KGaA in October 2017. HELLA GmbH & Co. KGaA was founded in 1899 and is headquartered in Lippstadt, Germany. HELLA GmbH & Co. KGaA operates as a subsidiary of Forvia Germany Gmbh.",
+  "capitalisation": 7222222336,
+  "chiffre_affaires": 7870684160,
+  "ebitda": 843763008,
+  "resultat_net": 112332000,
+  "marge_nette": 0.01427,
+  "marge_operationnelle": 0.05527,
+  "croissance_ca": 0.008,
+  "croissance_bpa": -0.091,
+  "roe": 0.036429998,
+  "cours_ref": 65.0,
+  "objectif": 65.0,
+  "recommandation": "underperform",
+  "nb_analystes": 2,
+  "dette_fp": 0.42780999999999997,
+  "per": 63.72549,
+  "per_prev": 30.51586,
+  "rendement_div": 0.0033536586,
+  "beta": 0.358,
+  "devise_comptes": "EUR"
+ }
+}

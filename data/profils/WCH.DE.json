@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Wacker Chemie",
+  "url": "https://fr.wikipedia.org/wiki/Wacker_Chemie",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Wacker Chemie AG est un groupe chimique allemand fondé le 13 octobre 1914, dont le siège est basé à Munich. L'entreprise est cotée au MDAX.",
+  "activites": [
+   {
+    "titre": "Secteurs d'activités",
+    "texte": "Wacker Silicones : Huiles, émulsions, caoutchoucs et résines silicones, silanes, silices pyrogénées, élastomères silicones thermoplastiques ; Wacker Polymers : Acétates de polyvinyle et copolymères d'acétate de vinyle sous forme de poudres polymères redispersables, de dispersions, de résines solides et de solutions ; Wacker Biosolutions : Produits biotechnologiques tels que cyclodextrines, cystéine et produits biopharmaceutiques, produits de chimie fine et résines solides de polyacétate de vinyle ; Wacker Polysilicon : Silicium polycristallin pour l’industrie des semi-conducteurs et du photovoltaïque ; Siltronic : Tranches et monocristaux de silicium ultrapur pour composants semi-conducteurs."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Specialty Chemicals",
+  "siege": "Munich, Germany",
+  "effectif": 15916,
+  "site": "https://www.wacker.com",
+  "dirigeant": "Dr. Christian  Hartel (CEO, President & Member of Executive Board)",
+  "resume_en": "Wacker Chemie AG, together with its subsidiaries, produces and sells chemical products in Europe, Asia, the Americas, and internationally. The company operates through four segments: Silicones, Polymers, Biosolutions, and Polysilicon. It offers silanes, siloxanes, silicone fluids, silicone emulsions, silicone elastomers, silicone resins, and pyrogenic silica; and binders and polymeric additives, including dispersible polymer powders and dispersions. The company also provides pharmaceutical proteins, vaccines, cyclodextrins, cysteine, polyvinyl acetate solid resins, and acetylacetone, as well as pharmaceutical actives, food additives, and agrochemicals; and hyperpure polysilicon. In addition, it engages in forums; e-business, such as ERP system, EDI integration, delivery forecast, and e-invoicing; and support services. The company serves automotive, construction, chemical, semiconductor, consumer goods, medical technology, pharmaceutical, and photovoltaic industries. It exports its products. The company was formerly known as Wacker-Chemie GMBH and changed its name to Wacker Chemie AG in October 2005. Wacker Chemie AG was founded in 1914 and is headquartered in Munich, Germany. The company operates as a subsidiary of Dr. Alexander Wacker Familiengesellschaft mbH.",
+  "capitalisation": 3792913920,
+  "chiffre_affaires": 5642699776,
+  "ebitda": 711600000,
+  "resultat_net": -268100000,
+  "marge_nette": -0.047509998,
+  "marge_operationnelle": 0.050580002,
+  "croissance_ca": 0.094,
+  "roe": -0.05673,
+  "cours_ref": 76.35,
+  "objectif": 82.72727,
+  "recommandation": "hold",
+  "nb_analystes": 11,
+  "dette_fp": 0.53398,
+  "per_prev": 28.550486,
+  "rendement_div": 0.0,
+  "beta": 0.761,
+  "devise_comptes": "EUR"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Air France-KLM Cargo",
+  "url": "https://fr.wikipedia.org/wiki/Air_France-KLM_Cargo",
+  "description_courte": "filiale d'Air France chargée du transport de marchandises",
+  "langue": "fr",
+  "resume": "Air France Cargo (code AITA : AF ; code OACI : AFR ; indicatif radio : airfrans) est une filiale d'Air France chargée de son activité fret. De ce fait, elle fait partie de la holding Aravel Group (anciennement groupe Air France-KLM). Air France Cargo n'existe plus en tant que marque (en dehors des États-Unis pour cause de loi antitrust), il s'agit maintenant de la marque Air France-KLM-Martinair Cargo. Le commandement du Cargo Management Team (CTM) est assuré au niveau groupe AF-KLM par Adriaan den Heijer pour Air France KLM Martinair Cargo et Christophe Boucher pour l’entité Air France Cargo de la compagnie nationale Air France.",
+  "activites": [
+   {
+    "titre": "Activités et produits",
+    "texte": "Segmentation Produits : \"Équation\" / \"Cohésion\" / \"Variation\" / \"Dimension\" + \"Poste\". Produits transportés : Pharmaceutiques / Animaux vivants / Œuvres d'art / Matériel aérospatial / Mode / Périssables / Automobiles / Articles réglementés / etc. Classement mondial : 3e place IATA en TKT (Tonnes/Km/Transportées)2013. Classement Européen : 2e place. Résultats AFKLMP Cargo fin 2012 : 1 400 000 tonnes transportées. Superficie du Hub Cargo d'AF Cargo-CDG : 120 000 m2 (équivalent 12 terrains de football)avec une capacité de traitement d'environ 1 million de tonnes Superficie du Hub Cargo KLM-MP Cargo Amsterdam-Schiphol (SPL) : 68 000 m2 avec une capacité de traitement de 500 000 tonnes."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Airlines",
+  "siege": "Paris, France",
+  "effectif": 80513,
+  "site": "https://www.airfranceklm.com",
+  "dirigeant": "Mr. Benjamin M. Smith (CEO & Director)",
+  "resume_en": "Air France-KLM SA, together with its subsidiaries, provides passenger and cargo transportation services. The company operates through Network, Maintenance, Transavia, and Other segments. It also offers airframe and engine maintenance, and component support services, including electronic, mechanical, pneumatic, hydraulic, and other services. The company provides its services under the Air France, KLM, and Transavia brand names. It operates in France, rest of Europe, North Africa, the Caribbean, West Indies, French Guyana, Indian Ocean, Africa, the Middle East, North America, Mexico, French Polynesia, South America, Asia, and New Caledonia. Air France-KLM SA was founded in 1919 and is headquartered in Paris, France.",
+  "capitalisation": 3975966208,
+  "chiffre_affaires": 34858000384,
+  "ebitda": 3828000000,
+  "resultat_net": 1267000064,
+  "marge_nette": 0.03801,
+  "marge_operationnelle": 0.0638,
+  "croissance_ca": 0.076,
+  "croissance_bpa": 0.347,
+  "roe": 0.47087002,
+  "cours_ref": 15.15,
+  "objectif": 14.95,
+  "recommandation": "hold",
+  "nb_analystes": 20,
+  "dette_fp": 3.9718299999999997,
+  "per": 3.2029598,
+  "per_prev": 3.1655023,
+  "rendement_div": 0.0,
+  "beta": 1.205,
+  "devise_comptes": "EUR"
+ }
+}

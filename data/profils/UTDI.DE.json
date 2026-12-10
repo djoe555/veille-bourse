@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "United Internet",
+  "url": "https://fr.wikipedia.org/wiki/United_Internet",
+  "description_courte": "fournisseur d'accès internet allemand",
+  "langue": "fr",
+  "resume": "United Internet est une entreprise allemande qui fait partie de l'indice TecDAX depuis 2003. Elle possède notamment l'hébergeur 1&1 IONOS (anciennement 1&1 Internet).",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "L'entreprise regroupe dix marques et est impliquée dans deux domaines. United Internet s'adresse aux clients commerciaux comme des fournisseurs, et aux particuliers. United Internet vend des services sur les marques GMX, Web.de et 1&1 IONOS. En plus, l'entreprise offre des marques blanches via InterNetX et via Fasthosts pour les clients à les revendre. Dans le domaine du marketing numérique, United Internet offre des produits aux clients publicitaires derrière les marques AdLINK Media, affilinet et Sedo."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Communication Services",
+  "industrie": "Telecom Services",
+  "siege": "Montabaur, Germany",
+  "effectif": 10218,
+  "site": "https://www.united-internet.de",
+  "dirigeant": "Mr. Ralph  Dommermuth (Founder, CEO & Member of the Management Board)",
+  "resume_en": "United Internet AG, through its subsidiaries, operates as an Internet service provider worldwide. The company operates through Consumer Access, Business Access, Consumer Applications, and Business Applications segments. It offers landline-based broadband and mobile internet products, including home networks, online storage, smart home, and IPTV for private users; and telecommunication products ranging from fiber-optic direct connections to tailored ICT solutions, which include voice, data, and network solutions, as well as infrastructure services to national and international carriers and ISPs. The company also provides applications and services for home users, such as personal information management applications comprising email, to-do lists, appointments, and addresses; and online cloud storage and office software. In addition, it provides business applications for freelancers and small to medium enterprises, such as domains, websites, web hosting, servers, e-shops, group work, online cloud storage, and office software, as well as cloud solutions and infrastructure. It offers its access products through the yourfone, smartmobile.de, 1&1, and 1&1 Versatel brand names; and applications through GMX, mail.com, WEB.DE, home.pl, Arsys, STRATO, IONOS, Fasthosts, we22, InterNetX, united-domains, and World4You brand names.",
+  "capitalisation": 4524880896,
+  "chiffre_affaires": 6239820800,
+  "ebitda": 1053692992,
+  "resultat_net": 322036992,
+  "marge_nette": 0.05006,
+  "marge_operationnelle": 0.10183,
+  "croissance_ca": 0.022,
+  "croissance_bpa": 0.115,
+  "roe": 0.079,
+  "cours_ref": 26.18,
+  "objectif": 32.62,
+  "recommandation": "buy",
+  "nb_analystes": 10,
+  "dette_fp": 0.63803,
+  "per": 14.707866,
+  "per_prev": 12.451488,
+  "rendement_div": 0.018882176,
+  "beta": 0.514,
+  "devise_comptes": "EUR"
+ }
+}

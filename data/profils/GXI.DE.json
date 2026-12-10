@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Gerresheimer",
+  "url": "https://fr.wikipedia.org/wiki/Gerresheimer",
+  "description_courte": "fabricant allemand d'emballages primaires en verre spécial et en matières plastiques",
+  "langue": "fr",
+  "resume": "Gerresheimer AG est une entreprise d'emballage primaire en verre allemande faisant partie du MDAX.",
+  "activites": [
+   {
+    "titre": "Implantations",
+    "texte": "L'entreprise est présente dans 47 sites dans 16 pays en Europe, Asie et Amérique Latine."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Instruments & Supplies",
+  "siege": "Düsseldorf, Germany",
+  "effectif": 13161,
+  "site": "https://www.gerresheimer.com",
+  "dirigeant": "Mr. Wolf Uwe Lehmann (CFO & Member of the Management Board)",
+  "resume_en": "Gerresheimer AG, together with its subsidiaries, provides drug containment solutions in Germany and internationally. The company operates through three divisions: Plastics & Devices, Primary Packaging Glass, and Advanced Technologies. It offers prefillable syringes, plastic and glass packaging solutions, vials, glass cartridges and ampoules, bottles and containers, and containers, bottles, caps, closures, applicators, and accessories; development, industrialization, and contract manufacturing of drug delivery programs; project and quality management; and drug delivery devices, including inhalers, injection/auto injectors, and pen injectors. The company also provides diagnostic and medical devices comprising point-of-care tests, laboratory disposables, chemical and technical bottles, diagnostic and polymer vials, dropper bottles, PET bottles, and medical products comprising lancing devices, infusion sets, and disposable systems. In addition, it offers cosmetic packaging solutions, such as moulded glass flacons and jars; tubular glass ampoules, droppers, samplers and vials; and plastic packaging products, as well as pharmaceutical, laboratory, and regulatory affairs services. The company offers its products to pharmacy chains, supermarkets, and wholesalers. The company serves pharma, biotech, medical technology, diagnostics, cosmetics, glass containers, and food and beverage industries. Gerresheimer AG was founded in 1864 and is based in Düsseldorf, Germany.",
+  "capitalisation": 1183340288,
+  "chiffre_affaires": 2287098112,
+  "ebitda": 320580992,
+  "resultat_net": -433564992,
+  "marge_nette": -0.19983,
+  "marge_operationnelle": 0.010240001,
+  "croissance_ca": -0.053,
+  "roe": -0.35756,
+  "cours_ref": 34.26,
+  "objectif": 29.20833,
+  "recommandation": "hold",
+  "nb_analystes": 12,
+  "dette_fp": 2.51868,
+  "per_prev": 13.884611,
+  "rendement_div": 0.0,
+  "beta": 0.476,
+  "devise_comptes": "EUR"
+ }
+}

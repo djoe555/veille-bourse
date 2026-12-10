@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "CTS Eventim",
+  "url": "https://en.wikipedia.org/wiki/CTS_Eventim",
+  "description_courte": "German ticketing and entertainment company",
+  "langue": "en",
+  "resume": "CTS Eventim is a German company in the leisure-events market, with ticketing and live entertainment, headquartered in Bremen. It is one of the 50 companies comprising the MDAX index.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Communication Services",
+  "industrie": "Entertainment",
+  "siege": "Hamburg, Germany",
+  "effectif": 4986,
+  "site": "https://corporate.eventim.de",
+  "dirigeant": "Mr. Klaus-Peter  Schulenberg (Chairman of Management Board & CEO)",
+  "resume_en": "CTS Eventim AG & Co. KGaA, together with its subsidiaries, operates in the leisure events market in Germany, Italy, Switzerland, the United States, Austria, the United Kingdom, Spain, Netherlands, Finland, France, Denmark, Sweden, Norway, Chile, Brazil, and internationally. The company operates through two segments, Ticketing and Live Entertainment. Its Ticketing segment produces, sells, brokers, distributes, and markets tickets for concerts, festivals, plays, musicals, trade fairs, art shows, film showings, exhibitions, edutainment, sports, and other events. It markets tickets in-store, online, and via mobile devices through using the internet EVENTIM.Web; EVENTIM.Net, its network platform; EVENTIM.Inhouse, for in-house ticketing; EVENTIM.Tixx, for sports ticketing; EVENTIM.Light, a self-service product for small, independent organizers; and EVENTIM.Access, a solution for ticket sales and admission control. This segment also provides EVENTIM.Pass ticket, which protects unauthorized resale and offers artists and organizers fair revenue and control. The Live Entertainment segment plans, prepares, and performs tours, events, and festivals, including music events and concerts, as well as markets music productions. This segment is also involved in the operation of venues. The company was formerly known as CTS EVENTIM AG and changed its name to CTS Eventim AG & Co. KGaA in May 2014. CTS Eventim AG & Co. KGaA was founded in 1989 and is headquartered in Hamburg, Germany.",
+  "capitalisation": 6815382016,
+  "chiffre_affaires": 3252910080,
+  "ebitda": 518464000,
+  "resultat_net": 298404992,
+  "marge_nette": 0.091730006,
+  "marge_operationnelle": 0.14694001,
+  "croissance_ca": -0.053,
+  "croissance_bpa": -0.16,
+  "roe": 0.27932,
+  "cours_ref": 71.0,
+  "objectif": 84.30667,
+  "recommandation": "buy",
+  "nb_analystes": 15,
+  "dette_fp": 0.09304,
+  "per": 22.829582,
+  "per_prev": 19.279228,
+  "rendement_div": 0.021006564,
+  "beta": 1.21,
+  "devise_comptes": "EUR"
+ }
+}

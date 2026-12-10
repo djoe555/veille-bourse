@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Jyske Bank",
+  "url": "https://fr.wikipedia.org/wiki/Jyske_Bank",
+  "description_courte": "banque danois",
+  "langue": "fr",
+  "resume": "Jyske Bank est la troisième banque du Danemark en termes de part de marché. Basée à Silkeborg, elle emploie près de 4 000 salariés et est présente en France, en Allemagne, aux Pays-Bas, en Suisse et à Gibraltar.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "Silkeborg, Denmark",
+  "effectif": 3885,
+  "site": "https://www.jyskebank.dk",
+  "dirigeant": "Mr. Lars Stensgaard Morch (CEO, MD & Member of Executive Board)",
+  "resume_en": "Jyske Bank A/S provides financial solutions in Denmark and Germany. The company operates through Banking Activities, Mortgage Activities, and Leasing Activities segments. The Banking Activities segment provides advisory services relating to traditional financial solutions for personal, private banking, and corporate customers; and trading and investment services, including trading in interest rate products, currencies, equities, commodities, and derivatives for corporate and institutional customers. The Mortgage Activities segment offers financial solutions for the financing of real property to Danish personal customers, corporate customers, and subsidized rental housing. The Leasing Activities segment provides financial solutions in the form of leasing and financing within car financing, as well as leasing and financing of equipment for the corporate sector. The company also offers pension and insurance products; investment and asset-management products; and payment and advisory services, as well as online and mobile banking services. Jyske Bank A/S was incorporated in 1917 and is based in Silkeborg, Denmark.",
+  "capitalisation": 60307202048,
+  "chiffre_affaires": 14074000384,
+  "resultat_net": 4838000128,
+  "marge_nette": 0.36251,
+  "marge_operationnelle": 0.49339,
+  "croissance_ca": -0.039,
+  "croissance_bpa": -0.075,
+  "roe": 0.098400004,
+  "cours_ref": 1085.0,
+  "objectif": 1209.0,
+  "recommandation": "none",
+  "nb_analystes": 5,
+  "per": 12.953677,
+  "per_prev": 10.786866,
+  "rendement_div": 0.022789426,
+  "beta": 0.373,
+  "devise_comptes": "DKK"
+ }
+}

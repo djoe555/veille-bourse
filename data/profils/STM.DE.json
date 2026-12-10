@@ -1,0 +1,30 @@
+{
+ "maj": "2026-12-10",
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Industrial Machinery",
+  "siege": "Koblenz, Germany",
+  "effectif": 7046,
+  "site": "https://www.stabilus.com",
+  "dirigeant": "Dr. Michael  Buchsner (CEO & Chairman of Management Board)",
+  "resume_en": "Stabilus SE, together with its subsidiaries, engages in the development, production, and distribution of gas springs, dampers, electromechanical damper opening systems, vibration isolation products, and industrial components. The company offers pneumatic and electronic grippers, clamps, and tools for robotics. It also provides motion control for electronic and mechanical solutions; and consulting and other services. Its products are used in automotive, commercial vehicles, aerospace, navy, railways, energy and construction, industrial machinery and automation, health, leisure, and furniture industries. The company operates in Germany, other European countries, the Middle East, Africa, North America, South America, the Asia-Pacific, and internationally. It has a strategic partnership with Synapticon GmbH for the production of integrated actuators for humanoid robots. Stabilus SE was founded in 1934 and is based in Koblenz, Germany.",
+  "capitalisation": 336908000,
+  "chiffre_affaires": 1197625984,
+  "ebitda": 232558000,
+  "resultat_net": 25113000,
+  "marge_nette": 0.020969998,
+  "marge_operationnelle": 0.07597,
+  "croissance_ca": -0.045,
+  "roe": 0.040409997,
+  "cours_ref": 13.64,
+  "objectif": 18.33333,
+  "recommandation": "buy",
+  "nb_analystes": 6,
+  "dette_fp": 1.07827,
+  "per": 5.956332,
+  "per_prev": 4.3213654,
+  "rendement_div": 0.0,
+  "beta": 0.916,
+  "devise_comptes": "EUR"
+ }
+}

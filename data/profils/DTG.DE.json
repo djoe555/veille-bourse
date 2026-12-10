@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Daimler Truck",
+  "url": "https://fr.wikipedia.org/wiki/Daimler_Truck",
+  "description_courte": "constructeur allemand de véhicules industriels : camions et bus",
+  "langue": "fr",
+  "resume": "Daimler Truck Holding AG, abrégé en Daimler Truck, est un groupe allemand de construction de poids-lourds : camions et autobus. Il est issu d'une scission de Daimler effective en décembre 2021.",
+  "activites": [
+   {
+    "titre": "Filiales",
+    "texte": "Daimler Truck commercialise des poids-lourds sous différentes marques dans le monde :"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Farm & Heavy Construction Machinery",
+  "siege": "Leinfelden-Echterdingen, Germany",
+  "effectif": 100497,
+  "site": "https://www.daimlertruck.com",
+  "dirigeant": "Ms. Karin  Radstrom (President, CEO & Member of the Board of Management)",
+  "resume_en": "Daimler Truck Holding AG manufactures and sells light, medium- and heavy-duty trucks and buses in Europe, North America, Asia, Latin America, and internationally. The company operates through five segments: Trucks North America, Mercedes-Benz Trucks, Trucks Asia, Daimler Buses, and Financial Services. It offers light, medium, and heavy-duty trucks; city and intercity buses, coaches, and bus chassis; industrial engines; and special vehicles used in various sector, as well as new and used commercial vehicles. The company also provides various financial services, such as rental, leasing, and financing for vehicles; and charging infrastructure, insurance brokerage, payment, and integrated services for zero emission vehicles. In addition, it offers connectivity solutions under the Detroit Connect, Truckonnect, TruckLive, OMNIplus ON, Mercedes-Benz Uptime, and Fleetboard brand names; and aftersales services, as well as sells spare parts. It provides trucks and buses under the Mercedes-Benz, Freightliner, Western Star, FUSO, BharatBenz, RIZON, Setra, and Thomas Built Buses brands. The company was founded in 1896 and is headquartered in Leinfelden-Echterdingen, Germany.",
+  "capitalisation": 33996738560,
+  "chiffre_affaires": 46644998144,
+  "ebitda": 4220999936,
+  "resultat_net": 1384999936,
+  "marge_nette": 0.06022,
+  "marge_operationnelle": 0.07439,
+  "croissance_ca": 0.192,
+  "croissance_bpa": 0.602,
+  "roe": 0.062090002,
+  "cours_ref": 44.89,
+  "objectif": 50.64444,
+  "recommandation": "buy",
+  "nb_analystes": 18,
+  "dette_fp": 1.22277,
+  "per": 24.264864,
+  "per_prev": 9.41955,
+  "rendement_div": 0.041295372,
+  "beta": 0.931,
+  "devise_comptes": "EUR"
+ }
+}

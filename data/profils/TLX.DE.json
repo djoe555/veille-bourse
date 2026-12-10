@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Talanx",
+  "url": "https://fr.wikipedia.org/wiki/Talanx",
+  "description_courte": "groupe d'assurances allemand",
+  "langue": "fr",
+  "resume": "Talanx AG est un groupe d'assurances allemand dont le siège social se situe à Hanovre. Ses activités principales sont l'assurance, la réassurance et la gestion d'actifs. En termes de primes brutes émises, Talanx est le troisième grand assureur en Allemagne et fait partie des dix plus grandes compagnies d'assurance en Europe. Le groupe est contrôlé par HDI Haftpflichtverband der Deutschen Industrie. Le groupe Talanx est un fournisseur multimarques, regroupant des enseignes prestigieuses telles que HDI et Hannover Re. Le groupe est coté au MDAX. Le groupe est actif dans plus de 175 pays, notamment en Europe centrale et orientale et en Amérique latine.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance - Diversified",
+  "siege": "Hanover, Germany",
+  "effectif": 30000,
+  "site": "https://www.talanx.com",
+  "dirigeant": "Mr. Torsten  Leue (Chairman of the Management Board & CEO)",
+  "resume_en": "Talanx AG provides insurance and reinsurance products and services worldwide. The company offers life, casualty, third-party liability, space insurance, legal protection, fire, burglary and theft, tap water, plate glass, storm damage, comprehensive householders, comprehensive homeowners, hail, livestock, engineering, omnium, marine, business interruption, travel assistance, aviation and space liability, credit and surety, extended coverage, fire and fire business interruption insurance products, other property, and other non-life products. It also provides bancassurance activities; motor, life and property, fire, casualty, health, personal accident, and specialty insurance products, unit-linked life, annuity, term life, occupation disability; aviation and agricultural business; coverage for cyber and digital risks; parametric solutions; and structured reinsurance, as well as facultative and nat cat business; and asset management businesses. In addition, the company offers insurance cover, as well as customized products; and financial services. It has operations in Germany, the United Kingdom, Türkiye, Central and Eastern Europe, Rest of Europe, the United States, Rest of North America, Latin America, Asia, Australia, and Africa. The company was founded in 1903 and is based in Hanover, Germany. Talanx AG is a subsidiary of HDI Haftpflichtverband der Deutschen Industrie V.a.G.",
+  "capitalisation": 35842183168,
+  "chiffre_affaires": 46846001152,
+  "ebitda": 8881999872,
+  "resultat_net": 2711000064,
+  "marge_nette": 0.05787,
+  "marge_operationnelle": 0.188,
+  "croissance_ca": 0.102,
+  "croissance_bpa": 0.177,
+  "roe": 0.2008,
+  "cours_ref": 138.8,
+  "objectif": 137.85715,
+  "recommandation": "buy",
+  "nb_analystes": 7,
+  "per": 13.106705,
+  "per_prev": 11.641239,
+  "rendement_div": 0.025769506,
+  "beta": 0.287,
+  "devise_comptes": "EUR"
+ }
+}

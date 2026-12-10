@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Danske Bank",
+  "url": "https://fr.wikipedia.org/wiki/Danske_Bank",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Danske Bank est une des principales banques danoises. Danske Bank détient après l'acquisition en 2001 de BG Bank, près de 50 % du marché bancaire danois. Depuis le milieu des années 1990, la banque a opéré une expansion en dehors du pays, en Norvège, Suède, Finlande, Estonie, Lettonie, Lituanie, Irlande, Australie.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "Copenhagen, Denmark",
+  "effectif": 19406,
+  "site": "https://danskebank.com",
+  "dirigeant": "Mr. Carsten Rasch Egeriis (Chief Executive Officer)",
+  "resume_en": "Danske Bank A/S provides various banking products and services to corporate, institutional, and international clients. The company offers banking, mortgage finance, insurance, pension, real-estate brokerage, asset management, trading in fixed income products, foreign exchange, and equities. It also provides advisory services to personal and private banking customers. In addition, the company offers financing, risk management, investment, and financial advisory services for large corporates and institutions; healthcare solutions; and online and mobile banking services. It operates in Denmark, Finland, Sweden, Norway, the United Kingdom, Ireland, Lithuania, Luxembourg, Poland, and the United States of America. The company was founded in 1871 and is headquartered in Copenhagen, Denmark.",
+  "capitalisation": 297095168000,
+  "chiffre_affaires": 58987999232,
+  "resultat_net": 24583999488,
+  "marge_nette": 0.41676,
+  "marge_operationnelle": 0.55637,
+  "croissance_ca": 0.09,
+  "croissance_bpa": 0.179,
+  "roe": 0.14109,
+  "cours_ref": 370.6,
+  "objectif": 420.73334,
+  "recommandation": "buy",
+  "nb_analystes": 15,
+  "per": 12.271523,
+  "per_prev": 11.11487,
+  "rendement_div": 0.045342613,
+  "beta": 0.597,
+  "devise_comptes": "DKK"
+ }
+}

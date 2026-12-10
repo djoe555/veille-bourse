@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "DSV (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/DSV_(entreprise)",
+  "description_courte": "entreprise de logistique danoise",
+  "langue": "fr",
+  "resume": "DSV (De Sammensluttede Vognmænd af 13-7 1976 A/S) est une entreprise de logistique basée à Hedehusene au Danemark.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Integrated Freight & Logistics",
+  "siege": "Hedehusene, Denmark",
+  "effectif": 148405,
+  "site": "https://www.dsv.com",
+  "dirigeant": "Mr. Jens Hesselberg Lund (Group CEO & Member of the Executive Board)",
+  "resume_en": "DSV A/S offers freight forwarding and logistics services in Europe, the Middle East, Africa, North America, South America, Asia, Australia, and the Pacific. It operates through three segments: Air & Sea, Road, and Solutions. The company provides air freight, charter, and sea-air freight services, as well as unit load devices; sea freight services, including less-than-container load services, sea freight services, break bulk, sea containers, and DSV LCL sailing schedule services; and warehousing, e-commerce fulfilment, supply chain, contract logistics, and logistics solutions. It also offers road freight services, such as full load, part load, and groupage; conventional freight forwarding services and tailored project cargo solutions; and freight management, customs clearance, decarbonising logistics, order management, insurance, and e-commerce solutions. The company serves the automotive, technology, healthcare, energy, industrial, consumer, defense, aerospace, and chemical industries. The company was formerly known as DSV Panalpina A/S and changed its name to DSV A/S in September 2021. DSV A/S was incorporated in 1976 and is based in Hedehusene, Denmark.",
+  "capitalisation": 347575844864,
+  "chiffre_affaires": 299491000320,
+  "ebitda": 27056001024,
+  "resultat_net": 8024999936,
+  "marge_nette": 0.02612,
+  "marge_operationnelle": 0.07751,
+  "croissance_ca": 0.121,
+  "croissance_bpa": 0.448,
+  "roe": 0.06861,
+  "cours_ref": 1459.0,
+  "objectif": 1826.0,
+  "recommandation": "strong_buy",
+  "nb_analystes": 22,
+  "dette_fp": 0.73245,
+  "per": 43.513275,
+  "per_prev": 18.588589,
+  "rendement_div": 0.0047879615,
+  "beta": 0.952,
+  "devise_comptes": "DKK"
+ }
+}

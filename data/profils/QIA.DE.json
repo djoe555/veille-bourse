@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Qiagen",
+  "url": "https://fr.wikipedia.org/wiki/Qiagen",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Qiagen est une société qui vend des kits de biologie moléculaire. Ces produits sont destinés à la préparation d'échantillon en préanalyse et des solutions de diagnostic moléculaire. Fondée en 1984, Qiagen est désormais une compagnie de holding néerlandaise avec un centre opérationnel basé à Hilden en Allemagne. Qiagen possède des filiales dans 14 pays et emploie environ 5200 personnes à travers le monde.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Diagnostics & Research",
+  "siege": "Venlo, Netherlands",
+  "effectif": 5400,
+  "site": "https://www.qiagen.com",
+  "dirigeant": "Mr. Jonathan M. Pratt (MD, CEO & Member of Management Board)",
+  "resume_en": "Qiagen N.V. provides sample to insight solutions that transform biological samples into molecular insights worldwide. The company offers sample technology consumables, such as nucleic acid stabilization and purification kits for sample materials, manual and automated processing for genotyping, gene expression, and viral and bacterial analysis, as well as silica membranes and magnetic bead technologies; secondary sample technology consumables, including kits and components for purification of nucleic acids; and instruments for nucleic acid purification, quality control, and accessories. It also provides Immune response consumables, such as interferon-gamma release assay for TB testing, and assays for post-transplant testing and viral load monitoring; oncology and sexual and reproductive health consumables, inclsuing assays for prenatal testing and detection of sexually transmitted diseases and HPV; assays for analysis of genomic variants; and sample to insight instruments, including one-step molecular analysis of hard-to-diagnose syndromes, and integrated PCR testing.",
+  "capitalisation": 9330545664,
+  "chiffre_affaires": 2115649024,
+  "ebitda": 751241984,
+  "resultat_net": 384932000,
+  "marge_nette": 0.18195,
+  "marge_operationnelle": 0.26705998,
+  "croissance_ca": 0.029,
+  "croissance_bpa": -0.192,
+  "roe": 0.108059995,
+  "cours_ref": 45.185,
+  "objectif": 44.0,
+  "recommandation": "hold",
+  "nb_analystes": 5,
+  "dette_fp": 0.47435000000000005,
+  "per": 28.41824,
+  "per_prev": 19.369843,
+  "rendement_div": 0.007719453,
+  "beta": 0.555,
+  "devise_comptes": "USD"
+ }
+}

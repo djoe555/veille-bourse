@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Knorr-Bremse",
+  "url": "https://fr.wikipedia.org/wiki/Knorr-Bremse",
+  "description_courte": "entreprise allemande",
+  "langue": "fr",
+  "resume": "Knorr-Bremse AG est une entreprise allemande, un des leaders mondiaux des systèmes de frein à air comprimé pour véhicules routiers lourds et ferroviaires. Le siège social est à Munich (Bavière), avec des représentations dans le monde entier. Au cours de sa longue histoire (plus d'un siècle depuis les débuts à Berlin, en 1905), Knorr a absorbé de nombreux concurrents. Parmi les plus célèbres, l'équipementier américain Bendix, bien connu des automobilistes pour ses kits complets (étriers, plaquettes, disques...) et systèmes ABS. Ce qui ne l'a pas empêché de connaître, à l'instar de nombreux acteurs du secteur, des turbulences au cours de la période récente, fin des années 2000. Son principal concurrent mondial est la société Faiveley Transport.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Auto Parts",
+  "siege": "Munich, Germany",
+  "effectif": 25809,
+  "site": "https://www.knorr-bremse.com",
+  "dirigeant": "Mr. Marc  Llistosella Y Bischoff (CEO & Chairman of Executive Board)",
+  "resume_en": "Knorr-Bremse AG, together with its subsidiaries, develops, produces, and markets brake systems for rail and commercial vehicles and other safety-critical systems worldwide. It operates in two segments, Rail Vehicle Systems and Commercial Vehicle Systems. The Rail Vehicle Systems segment offers braking systems, entrance and HVAC systems, sanitary systems, coupling systems, digital solutions, smart services for optimizing rail traffic, power electrics, rail computing and communication (RCC)/TCMS, signaling systems, stationary and mobile testing equipment, windshield wiper and wash systems, and extensive aftermarket solutions. The Commercial Vehicle Systems segment provides pneumatic braking systems comprising brake control systems, disk brakes, drum brakes, brake cylinders, valves, and pedal units; steering systems; vehicle dynamics solutions, such as anti-lock braking systems and electronic stability programs; driver assistance systems; automated driving and electronic leveling control; energy supply and distribution systems, including compressors and air treatment products; and engine components and transmission control systems, such as vibration dampers, engine air management, transmission control, and gear/clutch actuation products for trucks, buses, trailers, and agricultural machinery. The company offers leasing, holding, logistics, and media and IT services. The company was founded in 1905 and is headquartered in Munich, Germany.",
+  "capitalisation": 15700880384,
+  "chiffre_affaires": 8110000128,
+  "ebitda": 1320999936,
+  "resultat_net": 618000000,
+  "marge_nette": 0.0762,
+  "marge_operationnelle": 0.13403,
+  "croissance_ca": 0.09,
+  "croissance_bpa": 0.212,
+  "roe": 0.19841999,
+  "cours_ref": 97.4,
+  "objectif": 116.8,
+  "recommandation": "buy",
+  "nb_analystes": 15,
+  "dette_fp": 0.69608,
+  "per": 25.564304,
+  "per_prev": 18.164524,
+  "rendement_div": 0.019085886,
+  "beta": 1.082,
+  "devise_comptes": "EUR"
+ }
+}

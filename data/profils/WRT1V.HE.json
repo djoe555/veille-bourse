@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Wärtsilä",
+  "url": "https://fr.wikipedia.org/wiki/W%C3%A4rtsil%C3%A4",
+  "description_courte": "entreprise industrielle finlandaise",
+  "langue": "fr",
+  "resume": "Wärtsilä est une entreprise finlandaise spécialisée dans la fabrication industrielle de générateurs électriques et de moteurs de bateaux. Fondée en 1834, elle a son siège dans la capitale, Helsinki, où elle est également cotée en bourse.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Industrial Machinery",
+  "siege": "Helsinki, Finland",
+  "effectif": 17455,
+  "site": "https://www.wartsila.com",
+  "dirigeant": "Mr. Hakan  Agnevall M.B.A., M.Sc. (President, CEO & Member of Management Board)",
+  "resume_en": "Wärtsilä Oyj Abp offers technologies and lifecycle solutions for the marine and energy markets worldwide. It offers energy storage; engine and hybrid power plants; and data centre power solutions, as well as lifecycle solutions, lifecycle upgrades, spare parts and field services, and decarbonisation solutions. It also provides engine power plant products, such as gas, multi-fuel, and diesel engines; Quantum BESS portfolio, a battery energy storage system (BESS) solutions; GEMS Digital Energy Platform, a software platform that monitors, controls, and optimizes energy assets on site and portfolio levels. In addition, the company offers power and propulsion products, such as electric shipping and hybrid ships, engine and generating sets, propulsors and gears, and shaft line solutions; liquid and gas handling products, including ballast water management, freshwater generation, waste and wastewater treatment, gas solutions, and exhaust treatment equipment; port and fleet optimization; simulation and training solutions; and marine navigation solutions. The company collaborate with RCT Solutions to launch Valo which is a global battery energy storage system integrator. Further, it provides spare parts, technical support, maintenance and repair, lifecycle upgrades, lifecycle agreements, training, and cyber services; and decarbonization solutions for existing fleets and newbuild vessels. The company was founded in 1834 and is headquartered in Helsinki, Finland.",
+  "capitalisation": 15134301184,
+  "chiffre_affaires": 6988000256,
+  "ebitda": 895000000,
+  "resultat_net": 656000000,
+  "marge_nette": 0.086,
+  "marge_operationnelle": 0.11806,
+  "croissance_ca": 0.069,
+  "croissance_bpa": -0.327,
+  "roe": 0.24681999,
+  "cours_ref": 25.66,
+  "objectif": 30.47222,
+  "recommandation": "hold",
+  "nb_analystes": 18,
+  "dette_fp": 0.20586,
+  "per": 23.117117,
+  "per_prev": 19.664042,
+  "rendement_div": 0.020881671,
+  "beta": 1.226,
+  "devise_comptes": "EUR"
+ }
+}

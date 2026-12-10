@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "International Airlines Group",
+  "url": "https://fr.wikipedia.org/wiki/International_Airlines_Group",
+  "description_courte": "compagnie aérienne, résultat de la fusion de Iberia et de British Airways",
+  "langue": "fr",
+  "resume": "International Consolidated Airlines Group S.A., connu sous le nom International Airlines Group (IAG), est la holding née de la fusion entre la compagnie nationale anglaise British Airways et l'espagnole Iberia le 8 avril 2010. Le groupe hispano-britannique IAG possède 598 avions, volant vers 279 destinations et transportant plus de 100 millions de passagers chaque année. Il est le troisième plus grand groupe en Europe et le sixième dans le monde, pour ce qui est des revenus. La société holding de droit espagnol dont le siège social est à Madrid est cotée aux bourses de Londres et de Madrid. Numéro deux européen en capitalisation, devant Air France-KLM et derrière l'allemand Lufthansa, le groupe reste derrière en chiffre d'affaires (23 milliards d'euros, contre 29 pour Lufthansa et 25 pour Air France-KLM).",
+  "activites": [
+   {
+    "titre": "Filiales",
+    "texte": "Aer Lingus British Airways BA CityFlyer BMI (Depuis 2012) Comair Limited 18 % Sun Air Iberia Air Nostrum Level Vueling"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Airlines",
+  "siege": "Harmondsworth, United Kingdom",
+  "effectif": 54620,
+  "site": "https://www.iairgroup.com",
+  "dirigeant": "Mr. Luis  Gallego Martin (Group CEO & Executive Director)",
+  "resume_en": "International Consolidated Airlines Group S.A., together with its subsidiaries, engages in the provision of passenger and cargo transportation services in the North Atlantic, Latin America, the Caribbean, Europe, Africa, the Middle East, South Asia, the Asia Pacific, and internationally. It operates through British Airways, Iberia, Vueling, Aer Lingus, and IAG Loyalty segments. The company manufactures, repairs, maintains, overhauls, retrofits, repurposes, upgrades aircraft, and aircraft parts and equipment. In addition, it provides airline operations, insurance, aircraft leasing, aircraft maintenance, tour operation, air freight operations, call center, ground handling, trustee, retail, IT, finance, flight procurement, storage, aircraft technical assistance, human resources support, and airport infrastructure development services; and manages airline loyalty reward currency. The company was incorporated in 2009 and is headquartered in Harmondsworth, the United Kingdom.",
+  "capitalisation": 23540320256,
+  "chiffre_affaires": 33787000832,
+  "ebitda": 6032999936,
+  "resultat_net": 2903000064,
+  "marge_nette": 0.08592,
+  "marge_operationnelle": 0.13825,
+  "croissance_ca": 0.045,
+  "croissance_bpa": -0.05,
+  "cours_ref": 5.46,
+  "objectif": 6.31818,
+  "recommandation": "buy",
+  "nb_analystes": 11,
+  "dette_fp": 1.60665,
+  "per": 8.400001,
+  "per_prev": 7.300539,
+  "rendement_div": 0.018836869,
+  "beta": 1.262,
+  "devise_comptes": "EUR"
+ }
+}

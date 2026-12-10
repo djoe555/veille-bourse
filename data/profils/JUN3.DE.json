@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Jungheinrich",
+  "url": "https://fr.wikipedia.org/wiki/Jungheinrich",
+  "description_courte": "entreprise allemande",
+  "langue": "fr",
+  "resume": "Le groupe Jungheinrich, basé à Hambourg en Allemagne, est l'un des leaders internationaux dans les secteurs d'équipements de manutention, de stockage et de gestion des flux de marchandises. Dans ces secteurs, la société est classée numéro trois dans le monde et à la deuxième place en Europe.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Industrial Machinery",
+  "siege": "Hamburg, Germany",
+  "effectif": 21183,
+  "site": "https://www.jungheinrich.com",
+  "dirigeant": "Dr. Lars  Brzoska (Chairman of the Board of Management & Corporate Labor Director)",
+  "resume_en": "Jungheinrich Aktiengesellschaft, through its subsidiaries, provides products and solutions for the intralogistics sector with a portfolio of material handling equipment, automated systems, and warehouse equipment and services worldwide. It operates in two segments, Intralogistics and Financial Services. The Intralogistics segment engages in the development, production, sale, and short-term rental of new material handling equipment and warehousing equipment products, including automation; sale and short-term leasing of used trucks; and provision of spare parts, as well as maintenance and repair services. The Financial Services segment is involved in sales financing and usage transfer of material handling and warehousing equipment. Its products include electric and hand pallet trucks, and electric pallet stackers; order pickers; reach trucks; very narrow aisle trucks and EKX cold store high rack stackers; electric forklifts; and tow tractors, tugger train trailers, shuttles, used forklift trucks, and assistance systems. The company also offers rental fleet, and battery and charger rental solutions; contract and event hire services; full flex rental services; automated guided vehicles, conveyor technology, and stacker cranes; lithium-ion and lead-acid batteries; charging technology; powertrain solutions; electric drives/drivetrains; controllers; electromechanics components, control pedals, and displays; electric mounting panels; and cable sets.",
+  "capitalisation": 2052240128,
+  "chiffre_affaires": 5562100224,
+  "ebitda": 507824992,
+  "resultat_net": 164200000,
+  "marge_nette": 0.02952,
+  "marge_operationnelle": 0.074310005,
+  "croissance_ca": 0.035,
+  "cours_ref": 20.12,
+  "objectif": 29.95833,
+  "recommandation": "buy",
+  "nb_analystes": 12,
+  "dette_fp": 1.3003399999999998,
+  "per": 54.37838,
+  "per_prev": 7.314662,
+  "rendement_div": 0.014146341,
+  "beta": 1.758,
+  "devise_comptes": "EUR"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Nordea",
+  "url": "https://fr.wikipedia.org/wiki/Nordea",
+  "description_courte": "banque finlandaise",
+  "langue": "fr",
+  "resume": "Nordea Bank est un groupe bancaire basé à Helsinki et présent dans les pays nordiques. Sampo Group Oyj, groupe financier finlandais, est son principal actionnaire. Elle est poursuivie en 2024 pour blanchiment.",
+  "activites": [
+   {
+    "titre": "Activité dans le monde",
+    "texte": "Actuellement, Nordea est présent via des filiales dans les pays suivants : Danemark, Suède, Norvège, Finlande, Estonie, Lettonie, Lituanie, Luxembourg, Pologne, Suisse et Allemagne. Nordea est coté aux indices boursiers suivants : OMX Helsinki 25, OMX Copenhagen 20, OMX Stockholm 30. Nordea a plus de 1400 agences qui desservent 10 millions de clients. En 2006, le personnel était dispersé principalement entre 5 pays : 8 214 employés en Finlande; 8 084 personnes au Danemark; 8 038 personnes en Suède; 3 335 personnes en Norvège; 1 090 personnes en Pologne."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "Helsinki, Finland",
+  "effectif": 28376,
+  "site": "https://www.nordea.com",
+  "dirigeant": "Mr. Frank  Vang-Jensen (President & Group CEO)",
+  "resume_en": "Nordea Bank Abp offers banking products and services for individuals, families, and businesses in Sweden, Finland, Norway, Denmark, and internationally. It operates through Personal Banking, Business Banking, Large Corporates & Institutions, and Asset & Wealth Management segments. The company provides various financial services to customers through mobile banking, over the phone, online meetings, and branch offices. It also offers payments, cash management, cards, working capital management, and cards and finance solutions. In addition, the company provides financing, payment, investment banking, capital market products, and securities services; and investment, savings, and risk management solutions. Further, it offers savings products and asset management, including investment funds, discretionary management, portfolio advice, and equity trading and pension accounts; and asset-based financing through leasing, hire purchase, factoring, and sales to finance partners, such as dealers, vendors and retailers, as well as life insurance and pension products and services. The company was founded in 1820 and is headquartered in Helsinki, Finland.",
+  "capitalisation": 54503682048,
+  "chiffre_affaires": 11582999552,
+  "resultat_net": 4670000128,
+  "marge_nette": 0.40318,
+  "marge_operationnelle": 0.52784,
+  "croissance_ca": -0.014,
+  "croissance_bpa": -0.028,
+  "roe": 0.1487,
+  "cours_ref": 16.06,
+  "objectif": 18.86875,
+  "recommandation": "buy",
+  "nb_analystes": 8,
+  "per": 11.722628,
+  "per_prev": 10.273731,
+  "rendement_div": 0.07982806,
+  "beta": 0.7,
+  "devise_comptes": "EUR"
+ }
+}

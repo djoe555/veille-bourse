@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Sacyr Vallehermoso",
+  "url": "https://fr.wikipedia.org/wiki/Sacyr_Vallehermoso",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Sacyr Vallehermoso est une entreprise espagnole principalement de construction d'infrastructure et de promotion immobilière, cotée à l'Ibex 35. Le groupe a également d'autres activités comme la maintenance, nettoyage et l'installation de conduites d'eau.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Engineering & Construction",
+  "siege": "Madrid, Spain",
+  "effectif": 13979,
+  "site": "https://www.sacyr.com",
+  "dirigeant": "Mr. Pedro Antonio Siguenza Hernandez (CEO & Director)",
+  "resume_en": "Sacyr, S.A. engages in the development and operation of infrastructure concessions worldwide. It is involved in the infrastructure development, such as transportation, sanitation, water, and waste treatment; development of large-scale civil engineering, industrial transport infrastructure, and building projects; water treatment, purification, desalination, purification, and reuse, as well as operation and maintenance of facilities. The company was formerly known as Sacyr Vallehermoso S.A. and changed its name to Sacyr, S.A. in August 2013. Sacyr, S.A. is based in Madrid, Spain.",
+  "capitalisation": 3473132544,
+  "chiffre_affaires": 5024653824,
+  "ebitda": 1344260480,
+  "resultat_net": 139871008,
+  "marge_nette": 0.02784,
+  "marge_operationnelle": 0.23546,
+  "croissance_ca": 0.14,
+  "roe": 0.12042,
+  "cours_ref": 4.368,
+  "objectif": 5.349,
+  "recommandation": "strong_buy",
+  "nb_analystes": 10,
+  "dette_fp": 4.139460000000001,
+  "per": 24.266666,
+  "per_prev": 18.701834,
+  "rendement_div": 0.045496114,
+  "beta": 0.691,
+  "devise_comptes": "EUR"
+ }
+}

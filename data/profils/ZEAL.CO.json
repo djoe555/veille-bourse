@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Zealand Pharma",
+  "url": "https://en.wikipedia.org/wiki/Zealand_Pharma",
+  "description_courte": "Danish biotechnology research company",
+  "langue": "en",
+  "resume": "Zealand Pharma A/S is a Danish biotechnology research company, which designs and develops peptide-based medicines, mainly focusing on metabolic diseases like diabetes and obesity. The company's head office is situated in Søborg near Copenhagen, and it has close to 200 employees. In 2018, they opened a subsidiary in the US. Zealand Pharma forms part of the Danish-Swedish life science cluster Medicon Valley.",
+  "activites": [
+   {
+    "titre": "Product development",
+    "texte": "Zealand Pharma does not promote and sell products in the market themselves, however, they form partnerships with several international pharmaceutical companies, who are responsible for placing the products on the market. Zealand Pharma is mostly known and recognized for the diabetes medication Lyxumia, which has been developed in collaboration with the French pharmaceutical company Sanofi. Since 2014, Zealand Pharma has collaborated with the coronary care unit at Rigshospitalet in Copenhagen developing the medication Danegaptid, which should serve the purpose of preventing injuries in the tissue of the heart, frequently seen among angioplasty patients. Furthermore, they are developing several orphan drugs with government assistance."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Biotechnology",
+  "siege": "Søborg, Denmark",
+  "effectif": 605,
+  "site": "https://www.zealandpharma.com",
+  "dirigeant": "Mr. Adam Sinding Steensberg M.D. (President & CEO)",
+  "resume_en": "Zealand Pharma A/S, a biotechnology company, engages in the discovery, development, and commercialization of peptide-based medicines in Denmark and the United States. The company has a portfolio of medicines focusing on gastrointestinal and metabolic diseases, and other specialty disease areas with unmet medical needs. It also provides Zegalogue, a single use syringe or autoinjector for the treatment of severe hypoglycemia; and Dasiglucagon bi-hormone artificial pancreas systems containing insulin and dasiglucagon. Its pipeline includes Dasiglucagon for treating congenital hyperinsulinism. In addition, the company developing glepaglutide, a long acting GLP-2 analog, which is in Phase III clinical trials for the treatment of short bowel syndrome. The company was incorporated in 1997 and is based in Søborg, Denmark.",
+  "capitalisation": 15773431808,
+  "chiffre_affaires": 4597859840,
+  "ebitda": 2735046912,
+  "resultat_net": 3090008064,
+  "marge_nette": 0.67205,
+  "marge_operationnelle": 0.59029996,
+  "croissance_ca": -0.92,
+  "roe": 0.19075,
+  "cours_ref": 237.8,
+  "objectif": 370.66666,
+  "recommandation": "buy",
+  "nb_analystes": 12,
+  "dette_fp": 0.028079999999999997,
+  "per": 5.389846,
+  "per_prev": 32.384804,
+  "rendement_div": 0.0,
+  "beta": 0.468,
+  "devise_comptes": "DKK"
+ }
+}

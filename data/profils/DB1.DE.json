@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Deutsche Börse",
+  "url": "https://fr.wikipedia.org/wiki/Deutsche_B%C3%B6rse",
+  "description_courte": "entreprise allemande spécialisée dans les opérations boursières",
+  "langue": "fr",
+  "resume": "Deutsche Börse AG est une entreprise allemande spécialisée dans les opérations boursières. Elle gère des marchés boursiers, qu'ils portent sur des actions boursières ou des produits dérivés. Elle offre aussi des services de courtage mobilier et sert d'intermédiaire financier.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Négociation : exécution et gestion d'opérations sur les produits dérivés, actions, obligations, warrants. Compensation, de règlement-livraison et de conservation de titres. Diffusion de données de marché, développement et d'implémentation de solutions informatiques. Elle emploie plus 3 200 personnes en Europe, aux États-Unis et en Asie. Elle possède des filiales en Allemagne, au Luxembourg, en République tchèque, en Suisse et en Espagne. Elle a aussi des représentants à Londres, Paris, Chicago, New York, Hong Kong et Dubaï. Elle opère au sein de la bourse de Francfort qui en 2009 était la 9e place boursière mondiale en matière de capitalisation. Clearstream International est une filiale de Deutsche Börse."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Financial Data & Stock Exchanges",
+  "siege": "Eschborn, Germany",
+  "effectif": 15433,
+  "site": "https://deutsche-boerse.com",
+  "dirigeant": "Dr. Stephan  Leithner Ph.D. (CEO, MD & Chairman of the Executive Board)",
+  "resume_en": "Deutsche Börse AG operates as an international exchange organization in Germany, rest of Europe, the United States, and the Asia-Pacific. The company operates through four segments: Investment Management Solutions, Trading & Clearing, Fund Services, and Securities Services. The Investment Management Solutions segment offers financial data, analytics, and software-as-a-service solutions including research, data collection, data analysis, and the provision of indices, analytics and investment management software to institutional investors, banks, and corporate clients. The Trading & Clearing segment engages in the development and operation of markets and trading systems for securities, derivatives, commodities, currencies, digital assets, and other asset classes. This segment handles settlement of transactions through clearing houses. Its Fund Services segment provides infrastructure and services for fund processing, including order routing, settlement, custody, data and distribution support for investment funds. The Securities Services segment offers various services for securities issuance, settlement, custody as well as collateral, securities lending, and liquidity management. The company was founded in 1585 and is headquartered in Eschborn, Germany.",
+  "capitalisation": 56521129984,
+  "chiffre_affaires": 8034999808,
+  "ebitda": 3476999936,
+  "resultat_net": 2200999936,
+  "marge_nette": 0.27392998,
+  "marge_operationnelle": 0.41033,
+  "croissance_ca": 0.162,
+  "croissance_bpa": 0.198,
+  "roe": 0.20336,
+  "cours_ref": 317.2,
+  "objectif": 323.5,
+  "recommandation": "buy",
+  "nb_analystes": 14,
+  "dette_fp": 0.72225,
+  "per": 25.872757,
+  "per_prev": 22.824858,
+  "rendement_div": 0.01303538,
+  "beta": 0.276,
+  "devise_comptes": "EUR"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Altarea",
+  "url": "https://fr.wikipedia.org/wiki/Altarea",
+  "description_courte": "entreprise foncière française",
+  "langue": "fr",
+  "resume": "Altarea, anciennement Altarea Cogedim, est un promoteur immobilier français spécialisé dans le secteur du logement, de l'immobilier d'entreprise et du commerce. La société est également une foncière détenant principalement des centres commerciaux. Altarea est cotée sur le compartiment A d'Euronext Paris.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Residential",
+  "siege": "Paris, France",
+  "effectif": 1594,
+  "site": "https://www.altarea.com",
+  "dirigeant": "Mr. Edward Rodolphe Paul Arkwright (Group CEO and President of History & Heritage)",
+  "resume_en": "Altarea SCA is France's leading integrated real estate group. Operating as both a property investor and developer, the Group is the only player active across all asset classes. Retail, residential, commercial real estate, logistics, data centers, renewable energy and real estate investment solutions: Altarea SCA brings together the most comprehensive integrated platform of expertise in the market. This unique value-creating model meets the essential needs of people and local communities. Altarea SCA was incorporated in 1994 in France.",
+  "capitalisation": 1820444160,
+  "chiffre_affaires": 1928400000,
+  "ebitda": 194200000,
+  "resultat_net": 35800000,
+  "marge_nette": 0.01856,
+  "marge_operationnelle": 0.09453,
+  "croissance_ca": -0.093,
+  "croissance_bpa": 2.676,
+  "roe": 0.03533,
+  "cours_ref": 73.6,
+  "objectif": 103.5,
+  "recommandation": "none",
+  "nb_analystes": 2,
+  "dette_fp": 0.9301200000000001,
+  "per": 49.066666,
+  "per_prev": 7.9421086,
+  "rendement_div": 0.10840108,
+  "beta": 0.779,
+  "devise_comptes": "EUR"
+ }
+}

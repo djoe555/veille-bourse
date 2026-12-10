@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "William Demant",
+  "url": "https://fr.wikipedia.org/wiki/William_Demant",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "William Demant est une entreprise danoise fabricant notamment des prothèses auditives.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Devices",
+  "siege": "Smørum, Denmark",
+  "effectif": 26616,
+  "site": "https://www.demant.com",
+  "dirigeant": "Mr. Søren  Nielsen (CEO, President & Member of Executive Board)",
+  "resume_en": "Demant A/S operates as a hearing healthcare company in Europe, North America, Asia, Pacific region, and internationally. It engages in the development, manufacture, and wholesale of hearing aids; owning and operating hearing care clinics; and offers hearing and balance assessment solutions used by audiologists, ENT doctors, and balance clinics. The company was formerly known as William Demant Holding A/S and changed its name to Demant A/S in March 2019. Demant A/S was founded in 1904 and is headquartered in Smørum, Denmark.",
+  "capitalisation": 77231071232,
+  "chiffre_affaires": 24630999040,
+  "ebitda": 4972000256,
+  "resultat_net": 2424000000,
+  "marge_nette": 0.06553,
+  "marge_operationnelle": 0.17202,
+  "croissance_ca": 0.148,
+  "croissance_bpa": 0.064,
+  "roe": 0.23297001,
+  "cours_ref": 366.2,
+  "objectif": 359.4,
+  "recommandation": "buy",
+  "nb_analystes": 20,
+  "dette_fp": 1.79217,
+  "per": 31.760626,
+  "per_prev": 21.02296,
+  "rendement_div": 0.0,
+  "beta": 0.723,
+  "devise_comptes": "DKK"
+ }
+}

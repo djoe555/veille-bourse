@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "ArcelorMittal",
+  "url": "https://fr.wikipedia.org/wiki/ArcelorMittal",
+  "description_courte": "entreprise multinationale du secteur sidérurgique",
+  "langue": "fr",
+  "resume": "ArcelorMittal est un groupe sidérurgique mondial. Son siège social est installé à Luxembourg. En 2021, il est le deuxième plus important producteur d'acier au monde, avec 79,26 millions de tonnes produites. Il est classé 156e dans le classement 2016 Fortune Global 500 des plus grandes sociétés du monde. Le groupe est né en 2006, de l'OPA de Mittal Steel Company sur Arcelor. En 2022, le groupe emploie 154 352 salariés, dont 38 % en Europe.",
+  "activites": [
+   {
+    "titre": "Activités de lobbying",
+    "texte": "==== Aux États-Unis ==== Selon le Center for Responsive Politics, les dépenses de lobbying d'ArcelorMittal aux États-Unis s'élèvent en 2017 à 1 610 000 dollars. ==== Auprès des institutions de l'Union européenne ==== ArcelorMittal est inscrit depuis 2009 au registre de transparence des représentants d'intérêts auprès de la Commission européenne. Il déclare en 2017 pour cette activité des dépenses annuelles d'un montant compris entre 1 500 000 et 1 750 000 euros."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Steel",
+  "siege": "Luxembourg, Luxembourg",
+  "effectif": 125554,
+  "site": "https://corporate.arcelormittal.com",
+  "dirigeant": "Mr. Aditya  Mittal (CEO & Director)",
+  "resume_en": "ArcelorMittal S.A., together with its subsidiaries, operates as integrated steel and mining companies in the Americas, Europe, Asia, and Africa. It offers semi-finished flat products, including slabs; finished flat products comprising plates, hot- and cold-rolled coils and sheets, hot-dipped and electro-galvanized coils and sheets, tinplate, and color coated coils and sheets; semi-finished long products, such as blooms and billets; finished long products consisting of bars, wire-rods, structural sections, rails, sheet piles, and wire-products; and seamless and welded pipes and tubes. The company also provides mining products, such as iron ore lumps, fines, concentrate, pellets, and sinter feeds; and coking coal. It sells its products to various customers in the automotive, appliance, engineering, construction, energy, and machinery industries through a centralized marketing organization, and distributors. The company operates iron ore mining activities in Brazil, Bosnia, Liberia, Mexico, South Africa, and Ukraine, as well as in India and in Canada. ArcelorMittal S.A. was founded in 1976 and is headquartered in Luxembourg, Luxembourg.",
+  "capitalisation": 42288824320,
+  "chiffre_affaires": 63654998016,
+  "ebitda": 4988000256,
+  "resultat_net": 1044000000,
+  "marge_nette": 0.0164,
+  "marge_operationnelle": 0.03235,
+  "croissance_ca": 0.052,
+  "roe": 0.018339999,
+  "cours_ref": 56.24,
+  "objectif": 59.1,
+  "recommandation": "buy",
+  "nb_analystes": 2,
+  "dette_fp": 0.24201,
+  "per": 47.661022,
+  "per_prev": 10.167225,
+  "rendement_div": 0.010359117,
+  "beta": 1.683,
+  "devise_comptes": "USD"
+ }
+}

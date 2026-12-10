@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "MTU Aero Engines",
+  "url": "https://fr.wikipedia.org/wiki/MTU_Aero_Engines",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "MTU Aero Engines AG (originellement BMW Flugmotorenbau puis MAN Turbo) est une entreprise allemande qui fait partie de l’indice boursier MDAX, attachée à la conception et à la production de composants de propulsion aéronautique. Travaillant en partie sous forme de consortiums, elle participe ainsi à des projets essentiels du monde aéronautique et aérospatial. Certains des produits conçus sont par exemple les réacteurs des Panavia Tornado et des Eurofighter Typhoon, les turbopropulseurs équipant l’Airbus A400M ou encore la motorisation MTR 390 de l'hélicoptère Tigre. MTU Aero Engines AG se classait en 2023 au 93e rang mondial pour la production d'armement.",
+  "activites": [
+   {
+    "titre": "Organisation",
+    "texte": "Les différents sites de MTU Aero Engines à travers le monde : MTU Aero Engines, Munich (Allemagne) - Siège Social MTU Maintenance Hannover (Hanovre, Allemagne) MTU Maintenance Berlin-Brandenbourg (Berlin) MTU Maintenance Canada (Richmond, Colombie Britannique, Canada) MTU Maintenance Zhuhai (Zhuhai, Chine) MTU Aero Engines North America (Rocky Hill, Connecticut, États-Unis) MTU Aero Engines Polska (Pologne) Vericor Power Systems (Alpharetta, Georgie, États-Unis) En 2010, le chiffre d'affaires était ventilé selon : Moteurs pour aéronefs civils : 1 178 millions d'euros ; Moteurs pour aéronefs militaires : 486 millions € ; Maintenance : 1 074 millions €. En 2010, l'activité moteurs civils et militaires employait 4 965 salariés et l'activité maintenance 2 942."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Aerospace & Defense",
+  "siege": "Munich, Germany",
+  "effectif": 13674,
+  "site": "https://www.mtu.de",
+  "dirigeant": "Dr. Johannes  Bussmann (CEO & Chairman of the Executive Board)",
+  "resume_en": "MTU Aero Engines AG, together with its subsidiaries, engages in the development, manufacture, sale, and maintenance of commercial and military aircraft engines, and aero-derivative industrial gas turbines in Germany, other European countries, North America, Asia, and internationally. It operates through two segments: Original Equipment Manufacturing Business; and Maintenance, Repair, and Overhaul Business. The company offers commercial aircraft engines for wide body aircraft, narrow body, regional jets, helicopters, business jets, and turboprops; military aircraft engines for fighter jets, helicopters, and transporters; and industrial gas turbines. It also maintains, repairs, and overhauls commercial and military engines; and manufactures and markets various spare parts. The company was formerly known as MTU Aero Engines Holding AG and changed its name to MTU Aero Engines AG in May 2013. MTU Aero Engines AG was founded in 1913 and is headquartered in Munich, Germany.",
+  "capitalisation": 19027101696,
+  "chiffre_affaires": 9523000320,
+  "ebitda": 1428000000,
+  "resultat_net": 928000000,
+  "marge_nette": 0.097449996,
+  "marge_operationnelle": 0.12076,
+  "croissance_ca": 0.136,
+  "croissance_bpa": -0.097,
+  "roe": 0.21056,
+  "cours_ref": 353.2,
+  "objectif": 403.90475,
+  "recommandation": "hold",
+  "nb_analystes": 21,
+  "dette_fp": 0.55567,
+  "per": 20.825474,
+  "per_prev": 17.044548,
+  "rendement_div": 0.0,
+  "beta": 0.833,
+  "devise_comptes": "EUR"
+ }
+}

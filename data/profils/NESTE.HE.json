@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Neste (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Neste_(entreprise)",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Neste est une entreprise finlandaise spécialisée dans le raffinage. Neste est détenue à 50,1 % par l'État finlandais, la partie restante étant cotée à la bourse d'Helsinki et faisant partie de l'indice boursier OMX Helsinki 25. En 2024, le chiffre d'affaires de Neste s'est établi à 20,6 milliards d'euros. En 2025, Neste est la première société finlandaise en termes de chiffre d'affaires. L'entreprise est présente dans quatorze pays. Le PDG (président et CEO) actuel est Heikki Malinen (63 ans), depuis le 15 octobre 2024.",
+  "activites": [
+   {
+    "titre": "Produits pétroliers",
+    "texte": "Neste raffine le pétrole pour produire de l'essence, du diesel, les carburants pour l'aviation et la marine, des mazouts légers et lourds, les huiles de base, des carburants spéciaux, des solvants, du gaz de pétrole liquéfié et du bitume. Neste possède une raffinerie de pétrole en Finlande avec des lignes de production à la raffinerie de Porvoo et à la raffinerie de Naantali. La société possède également des raffineries de diesel renouvelable à Singapour et à Rotterdam aux Pays-Bas."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas Refining & Marketing",
+  "siege": "Espoo, Finland",
+  "effectif": 5094,
+  "site": "https://www.neste.com",
+  "dirigeant": "Mr. Heikki  Malinen M.B.A., M.Sc., M.Sc. (Econ.) (CEO & President)",
+  "resume_en": "Neste Oyj, together with its subsidiaries, provides renewable diesel and sustainable aviation fuel in Finland, other Nordic countries, Baltic Rim, other European countries, the United States, and internationally. The company operates through Renewable Products, Oil Products, Marketing & Services segments. It produces, markets, and sells renewable diesel, sustainable aviation fuel, and related solutions. The company also provides various oil products, including diesel, gasoline, aviation and marine fuels, light and heavy fuel oils, gasoline components, and special fuels, such as small-engine gasoline, solvents, and liquid gases for retailers and distributors, oil majors and trading companies, and companies marketing lubricants and solvents. In addition, the company markets and sells lower emission fuels, oil products, and associated digital solutions to consumers, transport service providers, aviation, shipping, industrial and agricultural, and municipalities and heating fuel customers and fuel distributors; and markets transport fuels and electric vehicle charging services. The company was formerly known as Neste Oil Oyj and changed its name to Neste Oyj in June 2015. Neste Oyj was founded in 1948 and is headquartered in Espoo, Finland.",
+  "capitalisation": 17002095616,
+  "chiffre_affaires": 22655000576,
+  "ebitda": 3856999936,
+  "resultat_net": 2448999936,
+  "marge_nette": 0.108100004,
+  "marge_operationnelle": 0.14138,
+  "croissance_ca": 0.445,
+  "croissance_bpa": 8.643,
+  "roe": 0.29251,
+  "cours_ref": 22.13,
+  "objectif": 34.03947,
+  "recommandation": "buy",
+  "nb_analystes": 19,
+  "dette_fp": 0.49058999999999997,
+  "per": 6.9591193,
+  "per_prev": 7.5365925,
+  "rendement_div": 0.008673027,
+  "beta": 0.566,
+  "devise_comptes": "EUR"
+ }
+}

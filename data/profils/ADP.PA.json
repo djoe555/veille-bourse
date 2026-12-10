@@ -1,0 +1,52 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Groupe ADP",
+  "url": "https://fr.wikipedia.org/wiki/Groupe_ADP",
+  "description_courte": "entreprise française de plates-formes aéroportuaires",
+  "langue": "fr",
+  "resume": "Groupe ADP (Aéroports de Paris S.A) est une entreprise française qui aménage, maintient et exploite des aéroports en France et à l'international. L'entreprise gère notamment, sous sa marque Paris Aéroport, les aéroports de Paris-Charles de Gaulle, de Paris-Orly et de Paris-Le Bourget, ainsi qu'une dizaine d'aérodromes d'aviation civile en Île-de-France. Le Groupe ADP s'appuie sur un réseau de 26 aéroports à travers le monde - exploités en pleine propriété, en contrat de gestion ou en concession. En 2025, 379 millions de passagers ont été accueillis sur l'ensemble de ce réseau, dont 107 millions de passagers pour Paris Aéroport. Aéroports de Paris SA est la société de tête du Groupe ADP. Introduite en bourse le 16 mai 2006 sous l'acronyme ADP, elle est cotée à l'Euronext Paris (SBF 120). Au 31 décembre 2025, l’État français détient 50,6 % du capital et 60,3 % des droits de vote de la société.",
+  "activites": [
+   {
+    "titre": "2016 à 2019 : refonte de la stratégie et montée en puissance de deux marques",
+    "texte": "Le 14 avril 2016, la société Aéroports de Paris S.A. met en place une refonte de sa stratégie et lance deux nouvelles marques distinctes : Groupe ADP : une marque institutionnelle qui endosse tout le savoir-faire d’Aéroports de Paris S.A. en France et à l’international ; Paris Aéroport : une marque grand public pour les voyageurs qui devient un vecteur de communications locales en coiffant les trois aéroports parisiens : Paris-Charles de Gaulle, Paris-Orly et Paris-Le Bourget. En mars 2017, Groupe ADP quitte ses locaux du boulevard Raspail, dans le 14e arrondissement de Paris, et installe son nouveau siège social au pied des pistes de l’aéroport Paris-Charles de Gaulle, à Roissypôle sur la commune de Tremblay-en-France. Paris Aéroport franchit pour la première fois le seuil des 100 millions de passagers accueillis par an en 2017."
+   },
+   {
+    "titre": "Présentation globale et tour d'horizon des activités",
+    "texte": "Le chiffre d'affaires du Groupe ADP se reparti entre quatre grandes familles de métiers : les activités aéronautiques exercées à Paris, les activités Commerces & Services en aérogare à Paris, l'immobilier et enfin l'international et les développements aéroportuaires. Au quotidien, les experts du Groupe ADP interviennent dans tous les domaines clés de l’exploitation aéroportuaire. Ce travail inclut, la mise en service de nouvelles infrastructures et installations (terminaux, pistes, trieurs à bagages, etc.), l'assistance à la certification aéroportuaire, l'optimisation de l'exploitation et les opérations, le développement des revenus aéronautiques et non aéronautiques (commerces et services en aérogare, revenus immobilier), l'augmentation du trafic par un développement proactif de la connectivité (aviation markerting et route development)."
+   },
+   {
+    "titre": "Des activités aéronautiques fondées sur les redevances",
+    "texte": "Le premier métier du groupe ADP rassemble les expertises en matière d'exploitation des aéroports parisiens au service des compagnies aériennes qui, en contrepartie de l'utilisation des infrastructures et des services associent, payent des redevances aéroportuaires, dont le régime est prévu par le Code des transports. On distingue ainsi les redevances par passager (pour les services liés à l'embarquement-débarquement, la gestion des bagages, etc.), les redevances d'atterrissage ou encore les redevances de stationnement, mais aussi des redevances spécialisées comme le dégivrage des avions durant les épisodes neigeux. Le chiffre d’affaires des activités aéronautique est de 2 192 Millions d’€ en 2025 (+6,7% par rapport à 2024). Le produit de ces redevances sert à financer les investissements dans les infrastructures à Paris, qui répondent en retour aux besoins des compagnies aériennes."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Airports & Air Services",
+  "siege": "Tremblay-en-France, France",
+  "effectif": 26055,
+  "site": "https://www.parisaeroport.fr",
+  "dirigeant": "Mr. Philippe  Pascal (Chairman & CEO)",
+  "resume_en": "Aeroports de Paris SA, together with its subsidiaries, operates and designs airports in France, Turkey, Kazakhstan, Jordan, Georgia, and internationally. It operates in five segments: Aviation; Retail and Services; Real Estate; International and Airport Developments; and Other Activities. The Aviation segment offers airport services, such as landing, parking, and passengers; check-in and boarding counters, baggage handling facilities, de-icing facilities, and the supplying of electricity to aircraft; and security and airport safety services, including security checkpoints and screening systems, aircraft rescue, and fire-fighting services. Its Retail and Services segment is involved in retail activities in terminals comprising retail shops, bars and restaurants, banks and currency exchange offices, and car rentals; commercial distribution; advertising; car parks; production and supply of heat, drinking water, and access to the chilled distribution networks; tourism; luxury passenger services; and construction of metro station. The Real Estate segment engages in property leasing services; construction, commercialization, and lease management of office buildings, logistic buildings, and freight terminals; and rental of serviced land. Its International and Airport Developments segment designs and operates airport activities. The Other Activities segment offers telecom and cybersecurity services.",
+  "capitalisation": 11871978496,
+  "chiffre_affaires": 6755999744,
+  "ebitda": 2124999936,
+  "resultat_net": 597000000,
+  "marge_nette": 0.088369995,
+  "marge_operationnelle": 0.18606001,
+  "croissance_ca": 0.016,
+  "croissance_bpa": 2.222,
+  "roe": 0.12818,
+  "cours_ref": 120.0,
+  "objectif": 129.96875,
+  "recommandation": "buy",
+  "nb_analystes": 16,
+  "dette_fp": 2.18873,
+  "per": 20.0,
+  "per_prev": 17.935183,
+  "rendement_div": 0.02502085,
+  "beta": 0.855,
+  "devise_comptes": "EUR"
+ }
+}

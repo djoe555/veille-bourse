@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Tryg",
+  "url": "https://fr.wikipedia.org/wiki/Tryg",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Tryg est une compagnie d'assurance danoise.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance - Diversified",
+  "siege": "Ballerup, Denmark",
+  "effectif": 6758,
+  "site": "https://www.tryg.com",
+  "dirigeant": "Mr. Johan Kirstein Brammer (Group CEO & Member of Executive Board)",
+  "resume_en": "Tryg A/S, together with its subsidiaries, engages in the provision of insurance products and services to private, small and medium sized commercial, and corporate customers in Denmark, the United States, rest of Nordic, Luxembourg, the United Kingdom, and internationally. It operates through Private and Commercial segments. The company offers insurance products, such as motor, content, house, accident, travel, motorcycle, and pet and health, as well as property, liability, workers' compensation, and health under the Trygg-Hansa, Atlantica, Bilsport & MC, and Moderna Djurförsäkringar brands. It sells its products through its sales agents, online, call centers, franchises, bancassurance, car dealers, real estate agents, insurance brokers, and partners. The company was founded in 1731 and is headquartered in Ballerup, Denmark.",
+  "capitalisation": 101834178560,
+  "chiffre_affaires": 43662000128,
+  "ebitda": 6941000192,
+  "resultat_net": 4642999808,
+  "marge_nette": 0.10842,
+  "marge_operationnelle": 0.13813,
+  "croissance_ca": 0.026,
+  "croissance_bpa": 0.107,
+  "roe": 0.12478,
+  "cours_ref": 170.9,
+  "objectif": 170.63333,
+  "recommandation": "buy",
+  "nb_analystes": 15,
+  "dette_fp": 0.20303000000000002,
+  "per": 22.108667,
+  "per_prev": 15.6886,
+  "rendement_div": 0.049047895,
+  "beta": 0.087,
+  "devise_comptes": "DKK"
+ }
+}

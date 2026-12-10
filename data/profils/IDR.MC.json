@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Indra Sistemas",
+  "url": "https://fr.wikipedia.org/wiki/Indra_Sistemas",
+  "description_courte": "entreprise",
+  "langue": "fr",
+  "resume": "Indra est une entreprise espagnole spécialisée dans l'informatique. Deuxième entreprise européenne de son secteur pour ce qui est de la capitalisation boursière et deuxième entreprise espagnole en matière d'investissement en RD. Indra se classait en 2026 au 78e rang mondial pour la production d'armement.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "En 2009, les ventes d'Indra ont atteint les 2,557 milliards d'euros, dont plus d'un tiers sur le marché international. Elle compte plus de 30 000 employés et ses clients sont répartis dans plus de 100 pays. Elle compte des filiales dans 40 pays. D'abord connue pour sa position de leader mondial du contrôle du trafic aérien, ses technologies spécialisées dans les processus électoraux a permis d'organiser plus de 300 élections dans 18 pays. Par ailleurs, elle a mis en place des solutions permettant d'offrir un service de téléphonie mobile à plus de 250 millions de clients dans 20 pays. Elle vend également des systèmes de sécurité et de défense, ainsi que des services informatiques pour l'administration et d'e-santé."
+   },
+   {
+    "titre": "Produits",
+    "texte": "Radar LANZA (radar aéronautique) Lanza LTR-25 (radar aéronautique mobile tactique) Indra Arine(Radar d'acquisition et de surveillance terrestre) Mantis EQF(drone de reconnaissance)"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Information Technology Services",
+  "siege": "Alcobendas, Spain",
+  "effectif": 58975,
+  "site": "https://www.indracompany.com",
+  "dirigeant": "Mr. Josep Maria Recasens (Chief Executive & Director)",
+  "resume_en": "Indra Sistemas, S.A., together with its subsidiaries, provides technology services for the defense, aerospace, and advanced digital technologies sectors in Spain, Brazil, the rest of America, Italy, the rest of Europe, Asia, the Middle East, and Africa. It operates through the Defense, Air Traffic, Mobility, and Minsait segments. The company engages in the design, development, production, integration, and maintenance of systems, solutions, and services based on the use of information technologies, including computing, electronics, and communications. It also offers radars and radar systems, air defense systems, surveillance, security and unmanned vehicles, and shipboard systems for air and naval platforms; command and control systems, communications systems, and simulators; land military vehicles; unmanned aerial systems; satellite communication systems; air traffic management systems and equipment; air traffic control training services; and ticketing and tolling systems, information and control systems for multiple infrastructures and modes of transport, railway safety and signaling systems, and transport planning and consulting services.",
+  "capitalisation": 11867662336,
+  "chiffre_affaires": 6504626176,
+  "ebitda": 815347008,
+  "resultat_net": 500028992,
+  "marge_nette": 0.076869994,
+  "marge_operationnelle": 0.100360006,
+  "croissance_ca": 0.227,
+  "croissance_bpa": 0.779,
+  "roe": 0.26326,
+  "cours_ref": 67.92,
+  "objectif": 71.32188,
+  "recommandation": "buy",
+  "nb_analystes": 16,
+  "dette_fp": 0.60363,
+  "per": 20.707317,
+  "per_prev": 20.534962,
+  "rendement_div": 0.0,
+  "beta": 1.011,
+  "devise_comptes": "EUR"
+ }
+}

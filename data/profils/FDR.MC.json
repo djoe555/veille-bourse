@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Fluidra",
+  "url": "https://en.wikipedia.org/wiki/Fluidra",
+  "description_courte": "Spanish pool manufacturer",
+  "langue": "en",
+  "resume": "Fluidra is a Spanish pool manufacturer currently part of the IBEX 35, the benchmark index of the Bolsa de Madrid, Spain's largest stock exchange.",
+  "activites": [
+   {
+    "titre": "Business lines",
+    "texte": "Fluidra works in the pool and wellness sector, manufacturing and distributing equipment to build, upgrade and maintain a swimming pool, i.e. filtration, pumping, disinfection and water treatment, LED lighting, heating, cladding, as well as ornamental elements, together with connected applications (APPs) that allow remote control of the installation."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Leisure",
+  "siege": "Sant Cugat del Vallès, Spain",
+  "effectif": 6579,
+  "site": "https://www.fluidra.com",
+  "dirigeant": "Mr. Eloy  Planes Corts (Executive Chairman & Co-CEO)",
+  "resume_en": "Fluidra, S.A., together with its subsidiaries, designs, manufactures, distributes, and markets accessories and machinery for swimming-pools, irrigation and water treatment, and residential and commercial pool purification market worldwide. It offers basic equipment, which includes pumps, valves, filters, heaters, ladders, showers, grates, lights, and cleaning accessories; specialized equipment, such as robotic cleaners, pool covers, fire and water features, slides, diving boards, and connected products; spare parts; and above-ground pools and ponds. The company also provides products and services for public-use aquatic facilities, including hotel and resort swimming pools, water parks, municipal swimming pools, competition pools, fountains, lagoons, and aquariums; and wellness products comprising saunas, steam baths, sensory showers, and Nordic baths. In addition, it offers systems for maintaining water quality in residential pools, such as disinfection systems comprising salt chlorinators and UV equipment, pH regulators, and pumps and other accessories; and chemical products. Further, the company provides fluid handling and control systems and components, such as pipes, valves, and thermoplastic made accessories designed to carry fluids. Additionally, it offers irrigation accessories for landscaping around pools, and fluid handling and flow control products for industrial use. It sells its products under the AstralPool, Zodiac, Jandy, Polaris, Gre, Cepex, CtxPro, S.R.",
+  "capitalisation": 3451446784,
+  "chiffre_affaires": 2307677952,
+  "ebitda": 391281984,
+  "resultat_net": 166360000,
+  "marge_nette": 0.07209,
+  "marge_operationnelle": 0.13034001,
+  "croissance_ca": 0.15,
+  "roe": 0.10524,
+  "cours_ref": 18.16,
+  "objectif": 25.49867,
+  "recommandation": "buy",
+  "nb_analystes": 15,
+  "dette_fp": 0.79386,
+  "per": 20.636364,
+  "per_prev": 11.747202,
+  "rendement_div": 0.0,
+  "beta": 0.871,
+  "devise_comptes": "EUR"
+ }
+}

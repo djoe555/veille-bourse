@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Fuchs Petrolub",
+  "url": "https://fr.wikipedia.org/wiki/Fuchs_Petrolub",
+  "description_courte": "entreprise allemand",
+  "langue": "fr",
+  "resume": "Fuchs Petrolub est une entreprise allemande fabricant de l'industrie pétrochimique. Elle fait partie de l'indice MDAX, depuis le 23 juin 2008. La société a été fondée en 1931 par Rudolf Fuchs à Mannheim (Bade-Wurtemberg). La famille du fondateur contrôle encore aujourd'hui le capital de la société. Elle conçoit, fabrique et commercialise des lubrifiants pour l'industrie et la première monte ou la rechange automobile. FUCHS Petrolub est représentée en France par sa filiale FUCHS Lubrifiant France SA, située à Nanterre (Hauts-de-Seine).",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Specialty Chemicals",
+  "siege": "Mannheim, Germany",
+  "effectif": 7213,
+  "site": "https://www.fuchs.com/group",
+  "dirigeant": "Mr. Stefan Rudolf Fuchs (Chairman of Executive Board & CEO)",
+  "resume_en": "Fuchs SE, together with its subsidiaries, develops, produces, and distributes specialty lubricants and functional fluids in Europe, the Middle East, Africa, the Asia Pacific, and North and South America. The company offers automotive and industrial lubricants, such as biodegradable lubricants, central and mobile hydraulic oils, dry coatings, engine and gear oils, motorcycle/two wheelers, service fluids, chain lubricants, machine oils, open gear lubricants, compressor and refrigeration oils, release agents, slideways oils, fluids and industrial oils, hydraulic oils, and textile machine and turbine oils, as well as various oils for the agriculture sector. It also provides lubricating greases comprising assembly pastes, biodegradable and food grade greases, multi-purpose/long-life greases, pastes for extreme temperatures, perfluorinated pastes, and wheel bearing greases, as well as gear boxes; and greases for central lubricating systems, extreme temperature, machine tools, plain and roller bearings, rail vehicles, spray cans or rattle cans, and solid lubricants.",
+  "capitalisation": 5659200000,
+  "chiffre_affaires": 3988999936,
+  "ebitda": 609000000,
+  "resultat_net": 359000000,
+  "marge_nette": 0.09,
+  "marge_operationnelle": 0.13136,
+  "croissance_ca": 0.253,
+  "roe": 0.17702,
+  "cours_ref": 43.2,
+  "objectif": 49.75,
+  "recommandation": "none",
+  "nb_analystes": 10,
+  "dette_fp": 0.0662,
+  "per": 15.766423,
+  "per_prev": 15.706978,
+  "rendement_div": 0.027865883,
+  "beta": 0.726,
+  "devise_comptes": "EUR"
+ }
+}

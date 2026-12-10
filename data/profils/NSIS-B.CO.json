@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Novonesis",
+  "url": "https://en.wikipedia.org/wiki/Novonesis",
+  "description_courte": "Danish biotechnology company",
+  "langue": "en",
+  "resume": "Novozymes A/S (trading as Novonesis) is a Danish biotechnology company. Novonesis was formed in 2024 through the merger of Novozymes and Chr. Hansen. The company develops enzymes, microbial cultures, and other biological products used in food and beverage production, household products, agriculture, and bioenergy. The merger, first announced in December 2022, was the largest merger in history between two Danish companies. It would combine Novozymes' industrial-enzyme business with Chr. Hansen's microbial cultures and food-ingredient operations. The company is publicly traded on Nasdaq Copenhagen and is part of the OMX Copenhagen 25 Index. The company's largest shareholder is Novo Holdings, which is owned by the Novo Nordisk Foundation. As of 2025, Novonesis has approximately 11,600 employees and activities in over 45 countries.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Specialty Chemicals",
+  "siege": "Lyngby, Denmark",
+  "effectif": 10933,
+  "site": "https://www.novonesis.com",
+  "dirigeant": "Ms. Ester  Baiget (President & CEO)",
+  "resume_en": "Novozymes A/S produces and sells industrial enzymes, functional proteins, and microorganisms in Denmark, rest of Europe, North America, the Asia Pacific, the Middle East, Africa, and Latin America. It provides biosolutions for the food and beverage industry, such as dairy, baking, beverage, meat, plant-based, functional, and other foods, as well as precision protein and early lie nutrition. The company also offers bioenergy solutions including biodiesel; biogas from agricultural and industrial residues and food waste; biomass; carbon capture; ethanol for liquefaction, saccharification, fermentation, and fiber conversion; and renewable diesel. In addition, it provides dishwashing, home cleaning, laundry, medical, and industrial and institutional cleaning services; gastrointestinal, immune, mental, women's, children's cardiometabolic, and oral human health solutions. Further, the company offers corn and wheat separation, liquefaction, saccharification, filtration, isomerization, maltose, and specialties solutions; corn, cotton, forages, peanuts, pulses, soybeans, wheat, small grains, bioyield, and biocontrol solutions; silage, diary and beef cattle, poultry, swine, aquaculture solutions; pet care solutions; leather and textiles solutions; fiber modification, bleach boosting, deposit control, and starch modification solutions; and distilling, oils and fats, sustainable plastic solutions. Additionally, it provides lipases, proteases, oxidoreductases, and carbohydrases.",
+  "capitalisation": 206429552640,
+  "chiffre_affaires": 4372199936,
+  "ebitda": 1637100032,
+  "resultat_net": 681500032,
+  "marge_nette": 0.15587,
+  "marge_operationnelle": 0.23366,
+  "croissance_ca": 0.071,
+  "croissance_bpa": 0.356,
+  "roe": 0.062069997,
+  "cours_ref": 443.1,
+  "objectif": 517.5,
+  "recommandation": "buy",
+  "nb_analystes": 14,
+  "dette_fp": 0.27911,
+  "per": 40.614117,
+  "per_prev": 24.685236,
+  "rendement_div": 0.0019772118,
+  "beta": 0.639,
+  "devise_comptes": "EUR"
+ }
+}

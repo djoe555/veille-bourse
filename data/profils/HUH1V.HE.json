@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Huhtamäki",
+  "url": "https://fr.wikipedia.org/wiki/Huhtam%C3%A4ki",
+  "description_courte": "entreprise finlandaise spécialisée dans l'emballage",
+  "langue": "fr",
+  "resume": "Huhtamäki est une entreprise finlandaise spécialisée dans l'emballage. Huhtamäki est une entreprise historiquement liée à la confiserie, ayant diversifié ses activités au point d'être considérée comme un conglomérat, avant de se concentrer dans le secteur de l'emballage.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Packaging & Containers",
+  "siege": "Espoo, Finland",
+  "effectif": 17314,
+  "site": "https://www.huhtamaki.com",
+  "dirigeant": "Mr. Ralf Klaus Wunderlich (President, CEO & Chair)",
+  "resume_en": "Huhtamäki Oyj provides packaging solutions in the United States, Germany, the United Kingdom, India, Turkey, Australia, Thailand, Poland, South Africa, Spain, Finland, and internationally. It operates through Foodservice Packaging, North America, Flexible Packaging, and Fiber Packaging segments. The company offers beverage-to-go packaging solutions, which includes single and double-wall paper, coffee and cold drinks cups, cup carriers, lids, accessories and short run prints customized paper cups; food-to-go packaging solutions, such as trays, containers, clamshells, scoops, bowls, wraps, and various accessories for take-away and dining; and egg trays, egg cartons, fruit trays, and wine bottle separators. In addition, it provides stickpacks, sachets, and valve pouches for coffee packaging; stand-up and spouted pouches for liquid drinks; and tea bag envelopes, paper tags, and outer packaging for tea packaging, as well as powder drinks packaging. Further, the company offers packaged food consisting of satchets, stand up pouches, cube laminates, and cartons for culinary, ice cream, confectionary, stock cube, and other retail food markets; and pet food packaging, such as 4-side seal pouches and stand-up pouches for dry food, wet food, and snacks and treats.",
+  "capitalisation": 2784233216,
+  "chiffre_affaires": 3954200064,
+  "ebitda": 500900000,
+  "resultat_net": 209100000,
+  "marge_nette": 0.05288,
+  "marge_operationnelle": 0.08429,
+  "croissance_ca": 0.049,
+  "croissance_bpa": 0.024,
+  "roe": 0.11101,
+  "cours_ref": 26.52,
+  "objectif": 32.25,
+  "recommandation": "none",
+  "nb_analystes": 10,
+  "dette_fp": 0.7683199999999999,
+  "per": 13.326633,
+  "per_prev": 10.737625,
+  "rendement_div": 0.043116488,
+  "beta": 0.436,
+  "devise_comptes": "EUR"
+ }
+}

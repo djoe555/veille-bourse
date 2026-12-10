@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Acciona Energía",
+  "url": "https://fr.wikipedia.org/wiki/Acciona_Energ%C3%ADa",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Acciona Energía est une filiale du groupe Acciona qui conçoit des solutions fondées sur les énergies renouvelables. Basée à Madrid, ACCIONA Energía est une entreprise qui se consacre à divers secteurs liés à l'énergie : développement et structuration de projets, ingénierie, construction, approvisionnement, exploitation, maintenance, gestion d'actifs et gestion et vente d'énergie propre.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Acciona Energía (dont la dénomination sociale est Corporación Acciona Energías Renovables, SA) possède des actifs d'énergie renouvelable dans cinq technologies (éolien, solaire photovoltaïque, hydro-électrique, biomasse et solaire thermique), soit 11,2 gigawatts (GW) de capacité installée en tout, au 31 décembre 2021. Répartie dans 16 pays sur cinq continents, ces capacités lui ont permis de produire, en 2021, 24,5 térawattheures (TWh) d'énergie renouvelable, soit l'équivalent de la consommation électrique de 7,6 millions de foyers. Outre la production et la vente d'énergies renouvelables, l’expertise d’ACCIONA Energía couvre l’autoconsommation, l’économie d’énergie et l’efficacité énergétique, l’installation et l’exploitation d'infrastructures de recharge pour véhicules électriques et l’hydrogène vert, pour les entreprises et les institutions."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Renewable",
+  "siege": "Madrid, Spain",
+  "effectif": 2933,
+  "site": "https://www.acciona-energia.com",
+  "dirigeant": "Ms. Arantza  Ezpeleta Puras (CEO & Director)",
+  "resume_en": "Corporación Acciona Energías Renovables, S.A. engages in the promotion, construction, operation, maintenance, and development of renewable energy projects in Spain and internationally. The company operates onshore wind, photovoltaic solar, solar thermal, biomass, hydraulic, and energy storage renewable technology projects. It is also involved in renewable energy supply, green hydrogen, energy efficiency, electric mobility, and self-consumption decarbonization solutions. In addition, the company engages in fuel imports and exports; and sales and co-generation services, including engineering, consulting, and auditing of sites and projects, as well as drafting plans. The company was incorporated in 2008 and is headquartered in Madrid, Spain. Corporación Acciona Energías Renovables, S.A. is a subsidiary of Acciona, S.A.",
+  "capitalisation": 6542916608,
+  "chiffre_affaires": 3339000064,
+  "ebitda": 971000000,
+  "resultat_net": 182000000,
+  "marge_nette": 0.05451,
+  "marge_operationnelle": 0.14435,
+  "croissance_ca": -0.344,
+  "roe": 0.03311,
+  "cours_ref": 20.16,
+  "objectif": 23.24737,
+  "recommandation": "hold",
+  "nb_analystes": 19,
+  "dette_fp": 0.8259799999999999,
+  "per": 35.36842,
+  "per_prev": 29.352242,
+  "rendement_div": 0.0015098137,
+  "beta": 0.508,
+  "devise_comptes": "EUR"
+ }
+}

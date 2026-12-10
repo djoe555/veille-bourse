@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "GEA Group",
+  "url": "https://fr.wikipedia.org/wiki/GEA_Group",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "GEA Group AG, exactement Global Engineering Alliance, est une entreprise allemande. Elle est cotée dans l’index boursier allemand MDAX. Son siège social se trouve à Düsseldorf en Rhénanie-du-Nord-Westphalie. Elle est l'un des acteurs internationaux majeurs de l’ingénierie mécanique et l’ingénierie d’usine. Ses marchés principaux sont ceux de l’énergie, de la pétrochimie et de l’agroalimentaire (dont les boissons). En 2005, le groupe emploie 17 500 collaborateurs dans plus de 250 filiales et dans plus de 50 pays, avec un chiffre d’affaires de 4,5 milliards d’euros. Jusqu'en 2005, le siège était situé à Francfort-sur-le-Main et de 2005 à 2011 à Bochum, avant de venir à Düsseldorf.",
+  "activites": [
+   {
+    "titre": "Organisation",
+    "texte": "Le groupe GEA est organisé en 11 « divisions » regroupées en 4 « segments » principaux. Customized Systems Segment Refrigeration Air Treatment Process Equipment Segment Mechanical Separation Process Equipment Dairy Farm Systems Process Engineering Segment Process Engineering Energy Technology Plant Engineering Segment Lurgi Lurgi Lentjes Gas Cleaning Zimmer Chaque division possède une structure organisationnelle décentralisée avec une responsabilité globale pour être orientée vers le client final. En 2007, la filiale Lurgi du groupe est vendue à la société française Air liquide pour un montant de 200 millions d'euros."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Industrial Machinery",
+  "siege": "Düsseldorf, Germany",
+  "effectif": 20007,
+  "site": "https://www.gea.com",
+  "dirigeant": "Mr. Stefan  Klebert Dipl.-Ing., MBA (CEO & Chairman of the Executive Board)",
+  "resume_en": "GEA Group Aktiengesellschaft produces and supplies systems and components to the food, beverage, and pharmaceutical industries worldwide. The company operates through Separation & Flow Technologies; Liquid & Power Technologies; Food & Health Technologies; Farm Technologies; and Heating & Refrigeration Technologies segments. It manufactures process-related components and machinery, notably separators, decanters, homogenizers, valves, and pumps; and process solutions, including brewing systems, liquid processing and filling, concentration, fermentation, crystallization, purification, drying, powder handling, and packaging, as well as systems for carbon capture and emission control for dairy, new-food, beverage, food, chemical, and other industries. The company also prepares, marinates, and processes meat, poultry, seafood, vegan products, and snack and pasta, as well as slicing, packaging lines, freeze drying, granulators, and tablet presses for pharmaceutical industry. In addition, it offers customer solutions for milk production and livestock farming comprising automatic milking and feeding system, conventional milking solutions, manure handling, and digital herd management tools; and energy solutions in the field of industrial refrigeration and heating for various industries, including food, beverage, dairy, oil and gas, supporting automation, digital, and service platform.",
+  "capitalisation": 11520064512,
+  "chiffre_affaires": 5736056832,
+  "ebitda": 761281024,
+  "resultat_net": 442748000,
+  "marge_nette": 0.07704,
+  "marge_operationnelle": 0.11270001,
+  "croissance_ca": 0.07,
+  "croissance_bpa": 0.066,
+  "roe": 0.18000999,
+  "cours_ref": 70.8,
+  "objectif": 74.41176,
+  "recommandation": "buy",
+  "nb_analystes": 17,
+  "dette_fp": 0.10692,
+  "per": 26.029413,
+  "per_prev": 18.468716,
+  "rendement_div": 0.018055554,
+  "beta": 0.769,
+  "devise_comptes": "EUR"
+ }
+}

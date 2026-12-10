@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Ströer",
+  "url": "https://en.wikipedia.org/wiki/Str%C3%B6er",
+  "description_courte": "German advertising company",
+  "langue": "en",
+  "resume": "Ströer SE & Co. KGaA is a German out-of-home advertising, online advertising, billboards and street furniture company with headquarters in Cologne.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Communication Services",
+  "industrie": "Advertising Agencies",
+  "siege": "Cologne, Germany",
+  "effectif": 11292,
+  "site": "https://www.stroeer.de",
+  "dirigeant": "Mr. Udo  Müller MBA (Founder, Chairman of Management Board & CEO)",
+  "resume_en": "Ströer SE & Co. KGaA provides out-of-home (OOH) media and digital out-of-home advertising services in Germany and internationally. The company operates through three segments: OOH Media, Digital & Dialog Media, and DaaS & E-Commerce. It offers traditional analog OOH advertising products, including traditional poster media to advertisements at bus and tram shelters, and on public transport. The company also provides local marketing of digital products to small and medium-sized customers; online marketing activities on both internal and third-party advertising platforms; telesales, telemarketing, and field sales services, including customer communication services; and processing and provision of statistical market and consumer data under the Statista brand. In addition, it operates t-online.de, a news portal; and special interest portals, such as giga.de, familie.de, desired.de, and kino.de. Further, the company provides make-up and facial, body, and hair care products under the M. Asam, ahuhu organic hair care, YOUTH-LIFT, and Kräuterhof brands through e-commerce, brick- and-mortar retail, and telesales channels, as well as through international wholesale business. Ströer SE & Co. KGaA was incorporated in 2016 and is based in Cologne, Germany.",
+  "capitalisation": 2448742144,
+  "chiffre_affaires": 2153696000,
+  "ebitda": 548027008,
+  "resultat_net": 120060000,
+  "marge_nette": 0.055749997,
+  "marge_operationnelle": 0.114779994,
+  "croissance_ca": 0.044,
+  "roe": 0.29948,
+  "cours_ref": 43.9,
+  "objectif": 48.91429,
+  "recommandation": "buy",
+  "nb_analystes": 7,
+  "dette_fp": 4.34738,
+  "per": 20.418604,
+  "per_prev": 12.466173,
+  "rendement_div": 0.04214123,
+  "beta": 1.046,
+  "devise_comptes": "EUR"
+ }
+}

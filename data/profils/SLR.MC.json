@@ -1,0 +1,30 @@
+{
+ "maj": "2026-12-10",
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Renewable",
+  "siege": "Madrid, Spain",
+  "effectif": 212,
+  "site": "https://www.solariaenergia.com",
+  "dirigeant": "Mr. Jose Arturo Diaz-Tejeiro Larranaga (CEO & First Vice President of the Board of Directors)",
+  "resume_en": "Solaria Energía y Medio Ambiente, S.A., together with its subsidiaries, generates solar photovoltaic energy. It owns, manages, and operates a pipeline of approximately 14,200 MW of photovoltaic plants in Spain, Italy, Portugal, Uruguay, and Greece. The company was incorporated in 2002 and is based in Madrid, Spain.",
+  "capitalisation": 1883858048,
+  "chiffre_affaires": 366952000,
+  "ebitda": 321352256,
+  "resultat_net": 173390000,
+  "marge_nette": 0.47250998,
+  "marge_operationnelle": 0.75248003,
+  "croissance_ca": -0.039,
+  "roe": 0.18944,
+  "cours_ref": 14.31,
+  "objectif": 21.1,
+  "recommandation": "buy",
+  "nb_analystes": 16,
+  "dette_fp": 1.40585,
+  "per": 7.994414,
+  "per_prev": 8.111418,
+  "rendement_div": 0.0,
+  "beta": 1.028,
+  "devise_comptes": "EUR"
+ }
+}

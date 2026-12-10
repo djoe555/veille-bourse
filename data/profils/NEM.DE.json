@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Nemetschek",
+  "url": "https://fr.wikipedia.org/wiki/Nemetschek",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Le groupe Nemetschek (Nemetschek SE) est un fournisseur de logiciels pour l’architecture, l’ingénierie et l’industrie du bâtiment. L’entreprise développe et commercialise des solutions destinées à la conception, à la construction et à la gestion de bâtiments et de biens immobiliers. Elle conçoit également des applications multimédias.",
+  "activites": [
+   {
+    "titre": "Secteurs d’activité",
+    "texte": "Depuis 2008, la société Nemetschek AG est une holding couvrant quatre secteurs d’activité : la conception (architecture et ingénierie), la construction, la gestion et le multimédia. La holding coiffe treize marques de produits qui conservent leur autonomie."
+   },
+   {
+    "titre": "Les principales filiales",
+    "texte": "Allplan La société Allplan GmbH, dont le siège se trouve à Munich, a été fondée le 1er janvier 2008. Elle développe et commercialise la gamme Allplan, produit phare de Nemetschek depuis de nombreuses années. D’après ses propres informations, l’entreprise emploie près de 400 salariés (2012). Utilisé dans toute l’Europe, Allplan est un logiciel plate-forme destiné aux architectes, aux ingénieurs en génie civil, aux responsables des travaux et aux responsables des services généraux pour la conception et la gestion des bâtiments. Allplan Campus est une plate-forme en ligne qui s’adresse tout spécialement aux élèves, aux étudiants et aux enseignants. Elle propose des téléchargements, des films d’e-learning et de la documentation de formation pour les futurs architectes, ingénieurs ou dessinateurs en génie civil."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Application",
+  "siege": "Munich, Germany",
+  "effectif": 4797,
+  "site": "https://www.nemetschek.com",
+  "dirigeant": "Mr. Yves  Padrines (CEO & Chairman of Executive Board)",
+  "resume_en": "Nemetschek SE provides software solutions for architecture, engineering, construction, operation, and media industries in Germany, the rest of Europe, the Americas, the Asia Pacific, and internationally. The company operates in four segments: Design, Build, Manage, and Media. The Design segment offers software solutions primarily under the Allplan, Graphisoft, and dRofus brands for architects, designers, engineers, structural engineers, specialist planners, and landscape designers, as well as developers and general contractors. This segment provides building information modeling (BIM) solutions for computer-aided design and engineering. The Build segment offers 5D BIM solutions, commercial enterprise resource planning solutions, and cloud-based workflow solutions under the Nevaris and Bluebeam brands to construction companies, developers, suppliers, general contractors, planning offices, architects, and civil engineers. The Manage segment provides software solutions for property, facility, and workplace management; building platforms for the operation and management of buildings under the Spacewell and Crem Solutions brands to property managers, facility managers, global real estate companies, banks, and insurance companies.",
+  "capitalisation": 6017070080,
+  "chiffre_affaires": 1337097984,
+  "ebitda": 364795008,
+  "resultat_net": 237670000,
+  "marge_nette": 0.17774999,
+  "marge_operationnelle": 0.23322001,
+  "croissance_ca": 0.266,
+  "croissance_bpa": -0.164,
+  "roe": 0.13284999,
+  "cours_ref": 52.1,
+  "objectif": 82.64706,
+  "recommandation": "buy",
+  "nb_analystes": 17,
+  "dette_fp": 0.25198,
+  "per": 25.048077,
+  "per_prev": 18.847311,
+  "rendement_div": 0.012330009,
+  "beta": 0.728,
+  "devise_comptes": "EUR"
+ }
+}

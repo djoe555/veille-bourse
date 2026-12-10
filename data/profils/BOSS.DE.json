@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Hugo Boss",
+  "url": "https://fr.wikipedia.org/wiki/Hugo_Boss",
+  "description_courte": "groupe international de mode",
+  "langue": "fr",
+  "resume": "Hugo Boss AG est un groupe international de mode, basé en Allemagne. Il a été fondé en 1924 par Hugo Ferdinand Boss. Dans les années 1930, il bénéficie de nombreuses commandes de costumes militaires de la part du régime nazi. Le fondateur tombe en disgrâce après la guerre, puis est partiellement réhabilité, mais il meurt peu après et la firme est transmise à sa famille : d’abord son gendre puis deux petits-fils à la fin des années 1960. Elle se développe surtout à partir des années 1970 et 1980 grâce à des actions commerciales et publicitaires judicieuses.",
+  "activites": [
+   {
+    "titre": "Marques",
+    "texte": "Hugo Boss rassemble quatre lignes « hommes » et quatre « femmes » (ainsi que trois lignes « enfants » sous licence) sous deux marques distinctes : BOSS et HUGO. Depuis le printemps 2009, Hugo Boss commercialise une collection de prêt-à-porter pour enfants de 0 à 16 ans, conçue et fabriquée sous licence par Children Worldwide Fashion (CWF), filiale du fonds d'investissement Invus (groupe Artal), et leader européen de la mode enfant haut-de-gamme et de luxe sous licence. Localisée aux Herbiers en Vendée, CWF assure l'ensemble des processus de création, production et distribution. Les collections varient selon les pays, et les produits disponibles sont pour la plupart différents d'un pays à l'autre, rendant certains vêtements exclusifs à tel ou tel territoire."
+   },
+   {
+    "titre": "Parfums et produits d'hygiène",
+    "texte": "En 1984, les frères Holy attribuent la licence des parfums Hugo Boss à la marque américaine Procter & Gamble, plus particulièrement à sa division P&G Beauté."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Apparel Manufacturing",
+  "siege": "Metzingen, Germany",
+  "effectif": 16663,
+  "site": "https://www.hugoboss.com",
+  "dirigeant": "Mr. Daniel  Grieder (Chairman of the Managing Board & CEO)",
+  "resume_en": "Hugo Boss AG, together with its subsidiaries, provides apparel, shoes, and accessories for men and women worldwide. It offers licensed products, such as fragrances, eyewear, and watches. The company also provides sportswear for tennis and padel, gym and running, ski, golf, equestrian, and swimming. It markets and sells its products under the BOSS and HUGO brand names through freestanding stores, shop-in-shops, factory outlets, multi-brand stores, and franchise business, as well as online retailers, distribution, and stores. The company was founded in 1924 and is based in Metzingen, Germany.",
+  "capitalisation": 2603500800,
+  "chiffre_affaires": 4036837888,
+  "ebitda": 478227008,
+  "resultat_net": 206480000,
+  "marge_nette": 0.051149998,
+  "marge_operationnelle": 0.088879995,
+  "croissance_ca": -0.043,
+  "croissance_bpa": -0.176,
+  "roe": 0.13535,
+  "cours_ref": 37.83,
+  "objectif": 38.54,
+  "recommandation": "hold",
+  "nb_analystes": 15,
+  "dette_fp": 0.5986899999999999,
+  "per": 12.652175,
+  "per_prev": 13.585484,
+  "rendement_div": 0.0010562451,
+  "beta": 0.688,
+  "devise_comptes": "EUR"
+ }
+}

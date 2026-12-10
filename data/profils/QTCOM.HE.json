@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Qt Group",
+  "url": "https://fr.wikipedia.org/wiki/Qt_Group",
+  "description_courte": "société gérant le développement des logiciels Qt",
+  "langue": "fr",
+  "resume": "Qt Group est une entreprise d'informatique basée à Espoo (Finlande) qui a changé plusieurs fois de nom : The Qt Company, Qt Development Frameworks, Qt Software, Trolltech et encore avant cela Quasar Technologies. Elle est spécialisée dans le développement d'outils et de bibliothèques de développement multiplate-forme et fournit également des services de conseil.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Application",
+  "siege": "Espoo, Finland",
+  "effectif": 1002,
+  "site": "https://www.qt.io",
+  "dirigeant": "Mr. Juha Pekka Varelius M.Sc., M.Sc. (Econ.) (President & CEO)",
+  "resume_en": "Qt Group Oyj offers cross-platform solutions for the software development lifecycle in Finland, rest of Europe, the Asia Pacific, and North America. The company offers Qt Design Studio, which turns design visions into production-ready UIs; Qt Creator IDE, a cross-platform integrated development environment for software development; Qt Framework, a comprehensive set of libraries and APIs; Qt AI Assistant that offloads developers from tasks to free time for coding; Qt for MCUs designs, develops, and tests modern applications for microcontrollers; and Figma to Qt, a plugin that helps to reduce iterations and ensure design comes to life. It also provides quality assurance tools comprising Squish, an automated GUI testing for cross-platform desktop, mobile, embedded, and web applications; Coco for code coverage analysis and tool qualification; Test Center, a test result management platform; Axivion Static Code Analysis, a static code analysis that checks software for style violations; and Axivion Architecture Verification, an automated architecture check that guarantees necessary conformance. In addition, the company offers professional and support services. It serves the automotive, aviation and aerospace, industrial vehicle, micro-mobility interface, consumer electronics, industrial automation, and medical device industries. Qt Group Oyj was founded in 1995 and is headquartered in Espoo, Finland.",
+  "capitalisation": 736345152,
+  "chiffre_affaires": 242812992,
+  "ebitda": 52921000,
+  "resultat_net": 22432000,
+  "marge_nette": 0.09238,
+  "marge_operationnelle": 0.14142999,
+  "croissance_ca": 0.27,
+  "croissance_bpa": -0.333,
+  "roe": 0.11113,
+  "cours_ref": 29.0,
+  "objectif": 38.125,
+  "recommandation": "buy",
+  "nb_analystes": 4,
+  "dette_fp": 0.59526,
+  "per": 33.72093,
+  "per_prev": 15.123859,
+  "rendement_div": 0.0,
+  "beta": 1.528,
+  "devise_comptes": "EUR"
+ }
+}

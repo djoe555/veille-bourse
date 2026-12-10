@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Zalando",
+  "url": "https://fr.wikipedia.org/wiki/Zalando",
+  "description_courte": "entreprise de commerce électronique allemande, spécialisée dans la vente de chaussures et de vêtements",
+  "langue": "fr",
+  "resume": "Zalando est une entreprise de commerce en ligne allemande, spécialisée dans la vente de chaussures et de vêtements, basée à Berlin. Créée en 2008 par Rocket Internet, elle est présente dans 23 pays européens. L'entreprise est le numéro un européen du commerce en ligne dans le secteur de la mode.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Pour se démarquer de ses concurrents comme Gebrüder Götz, l’expansion est non seulement géographique, mais aussi au niveau horizontal en proposant une offre plus large de produits. Zalando propose un catalogue constitué de 150 000 produits et plus de 2 000 marques. On y trouve des marques très connues, telles qu’Adidas, Nike, Levi's, Desigual ou Mango, des marques exclusives telles que XXIV Carats Paris, Kiomi, Mint&Berry, Even&Odd ou Zign et des marques de luxe telles que Vivienne Westwood, Moschino, Versace ou Karl Lagerfeld. Le 3 novembre 2026, Zalando annonce le lancement d'un nouvel agent IA permettant à ses clients de commander des articles de partenaires sur son propre site."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Internet Retail",
+  "siege": "Berlin, Germany",
+  "effectif": 17349,
+  "site": "https://corporate.zalando.com",
+  "dirigeant": "Mr. Robert  Gentz (Co-Founder, Co-CEO, GM & Member of the Management Board)",
+  "resume_en": "Zalando SE operates an online platform for fashion and lifestyle products in Germany and internationally. The company operates through Business-to-Business and Business-to-Consumer segments. It engages in the development, sourcing, marketing, retail, and commission sale of various type of goods, including shoes, apparel, accessories, and beauty products with free delivery and returns, as well as various payment options. The company sells its products through Lounge by Zalando and its outlets. Zalando SE was founded in 2008 and is headquartered in Berlin, Germany.",
+  "capitalisation": 6869996032,
+  "chiffre_affaires": 13666199552,
+  "ebitda": 710800000,
+  "resultat_net": 61900000,
+  "marge_nette": 0.00453,
+  "marge_operationnelle": 0.0319,
+  "croissance_ca": 0.051,
+  "roe": 0.022739999,
+  "cours_ref": 28.13,
+  "objectif": 35.69565,
+  "recommandation": "buy",
+  "nb_analystes": 23,
+  "dette_fp": 0.52241,
+  "per": 122.304344,
+  "per_prev": 14.61238,
+  "rendement_div": 0.0,
+  "beta": 1.499,
+  "devise_comptes": "EUR"
+ }
+}

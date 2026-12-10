@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Mandatum Life",
+  "url": "https://fr.wikipedia.org/wiki/Mandatum_Life",
+  "description_courte": "compagnie d'assurance finlandaise",
+  "langue": "fr",
+  "resume": "La compagnie d'assurance-vie Mandatum (finnois : Mandatum Henkivakuutusosakeyhtiö, anglais : Mandatum Life), auparavant Henki-Sampo établie en 1997, est une compagnie d'assurance basée à Helsinki en Finlande.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Financial Conglomerates",
+  "siege": "Helsinki, Finland",
+  "effectif": 626,
+  "site": "https://www.mandatum.fi",
+  "dirigeant": "Mr. Petri Kalervo Niemisvirta LL.M. (President & CEO)",
+  "resume_en": "Mandatum Oyj provides various financial services in Finland. The company offers asset and wealth management, savings and investment, compensation, and rewards consultation, as well as pension plans and personal risk insurance solutions. It also operates online trading platform. The company serves corporate, retail, institutional, and wealth management clients. Mandatum Oyj was founded in 1874 and is headquartered in Helsinki, Finland.",
+  "capitalisation": 2933724672,
+  "chiffre_affaires": 442700000,
+  "ebitda": 203300000,
+  "resultat_net": 113600000,
+  "marge_nette": 0.25661,
+  "marge_operationnelle": 0.45629,
+  "croissance_ca": -0.123,
+  "croissance_bpa": -0.333,
+  "roe": 0.09172,
+  "cours_ref": 5.83,
+  "objectif": 5.88,
+  "recommandation": "underperform",
+  "nb_analystes": 5,
+  "dette_fp": 0.3601,
+  "per": 30.68421,
+  "per_prev": 16.144665,
+  "rendement_div": 0.14468086,
+  "beta": 0.104,
+  "devise_comptes": "EUR"
+ }
+}

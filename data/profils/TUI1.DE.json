@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "TUI Group",
+  "url": "https://fr.wikipedia.org/wiki/TUI_Group",
+  "description_courte": "société de voyage et de tourisme",
+  "langue": "fr",
+  "resume": "TUI Group (de l'anglais : Travel Union International ; TUI est également l'acronyme de « Trusted » (fiable), « Unique » et « Inspiring » (inspirant)) est une société de voyage et tourisme multinationale dont le siège est à Hanovre, en Allemagne. C'est le plus grand groupe et leader de tourisme du monde et le premier voyagiste français. Il possède des agences de voyage, hôtels, navires de croisière, des magasins de détail et six compagnies aériennes. C'est la plus grande flotte de vacances du monde. TUI est listé conjointement sur la Bourse de Francfort et la Bourse de Londres en tant que constituant de l'indice FTSE 100. À l'origine, TUI était un groupe industriel métallurgique qui s'appelait Preussag. Mais, au milieu des années 1990, la firme a décidé de se réinventer en tant que groupe de tourisme. Pour ce faire, les activités industrielles de la société ont été liquidées pour pouvoir acheter des agences de voyages comme ce fut le cas en 2002 avec le rachat du groupe français Nouvelles Frontières.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Travel Services",
+  "siege": "Hanover, Germany",
+  "effectif": 47321,
+  "site": "https://www.tuigroup.com/",
+  "dirigeant": "Mr. Sebastian  Ebel (CEO & Chairman of Executive Board)",
+  "resume_en": "TUI AG, together with its subsidiaries, provides tourism services internationally. The company operates hotels and resorts under the Mora, Royalton, Riu, Robinson, TUI Blue, TUI Magic Life, Atlantica, Grupotel, Iberotel, Akra, TUI Suneo, and AQI brands; as well as cruises under the TUI Cruises, Hapag-Lloyd Cruises, and Marella brands. It also provides an online market for tours and activities, including experiences and tours; and operates aircraft. It distributes its services through markets and airlines, direct to customers, and via third parties, such as online travel agents and tour operators. The company was formerly known as Preussag AG and changed its name to TUI AG in June 2002. TUI AG was founded in 1968 and is headquartered in Hanover, Germany.",
+  "capitalisation": 3676845312,
+  "chiffre_affaires": 23433601024,
+  "ebitda": 1083000064,
+  "resultat_net": 547600000,
+  "marge_nette": 0.02337,
+  "marge_operationnelle": 0.03018,
+  "croissance_ca": -0.038,
+  "croissance_bpa": -0.319,
+  "roe": 0.22927,
+  "cours_ref": 7.246,
+  "objectif": 9.9,
+  "recommandation": "buy",
+  "nb_analystes": 13,
+  "dette_fp": 1.21928,
+  "per": 6.089075,
+  "per_prev": 4.8376327,
+  "rendement_div": 0.024200054,
+  "beta": 1.364,
+  "devise_comptes": "EUR"
+ }
+}
