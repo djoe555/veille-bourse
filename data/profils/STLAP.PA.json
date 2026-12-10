@@ -4,6 +4,7 @@
   "titre": "Stellantis",
   "url": "https://fr.wikipedia.org/wiki/Stellantis",
   "description_courte": "groupe automobile multinational franco-italo-américain",
+  "langue": "fr",
   "resume": "Stellantis est un groupe automobile multinational italo-américano-français, de droit néerlandais, fondé le 16 janvier 2021 à la suite de la fusion des groupes Fiat Chrysler Automobiles (FCA) et PSA. Le siège social est installé à Hoofddorp, aux Pays-Bas. Stellantis exploite et commercialise quinze marques automobiles, dix issues du groupe italo-américain Fiat Chrysler Automobiles (FCA) (Abarth, Alfa Romeo, Chrysler, Dodge, Fiat Automobiles, Fiat Professional, Jeep, Lancia, Maserati et Ram) et cinq issues du groupe français Groupe PSA (Citroën, DS Automobiles, Opel, Peugeot et Vauxhall). Elle détient également de nombreuses marques de services (dont Stellantis Finance & Services, Free2Move et Leasys), équipementiers (dont Mopar) et des participations dans diverses coentreprises. Les premiers actionnaires de Stellantis sont la famille Agnelli via leur holding Exor et la famille Peugeot via leur holding Peugeot 1810.",
   "activites": [
    {
@@ -28,6 +29,10 @@
   "marge_operationnelle": -0.00775,
   "croissance_ca": 0.011,
   "roe": -0.26479998,
+  "cours_ref": 2.9935,
+  "objectif": 8.0,
+  "recommandation": "none",
+  "nb_analystes": 1,
   "dette_fp": 0.90765,
   "per_prev": 7.675641,
   "rendement_div": 0.0,

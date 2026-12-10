@@ -4,6 +4,7 @@
   "titre": "Société générale",
   "url": "https://fr.wikipedia.org/wiki/Soci%C3%A9t%C3%A9_g%C3%A9n%C3%A9rale",
   "description_courte": "banque française",
+  "langue": "fr",
   "resume": "La Société générale est une banque universelle française, et l'une des plus anciennes du pays, fondée en 1864 par Paulin Talabot et Eugène Schneider. Son siège social est situé au 29, boulevard Haussmann, à Paris, dans un immeuble inscrit monument historique. Cotée en Bourse et membre du CAC 40, elle figure parmi les banques d'importance systémique mondiale. En 2026, elle est la quatrième banque française en matière d'actifs totaux, la septième d'Europe et la 21e mondiale. Grande banque de dépôt à la Belle Époque, elle est nationalisée en 1945 puis privatisée en 1987. Elle se développe ensuite à l'international et rachète le Crédit du Nord en 1997. En 2008, une perte de 4,9 milliards d'euros attribuée à l'un de ses opérateurs de marché, Jérôme Kerviel, donne lieu à l'affaire Kerviel. En 2026, le groupe emploie environ 110 000 salariés dans 58 pays. Ses activités sont organisées en trois pôles. Le premier réunit la banque de détail en France, dont la banque en ligne BoursoBank, la banque privée et l'assurance. Le deuxième regroupe la banque de financement et d'investissement. Le troisième rassemble la banque de détail à l'international, la mobilité, avec Ayvens, et les financements spécialisés. La Société générale est dirigée par Slawomir Krupa depuis 2023 et présidée par William Connelly depuis 2026.",
   "activites": [
    {
@@ -34,7 +35,12 @@
   "marge_nette": 0.25601,
   "marge_operationnelle": 0.35933,
   "croissance_ca": 0.076,
+  "croissance_bpa": 0.311,
   "roe": 0.09625,
+  "cours_ref": 67.31,
+  "objectif": 88.75,
+  "recommandation": "buy",
+  "nb_analystes": 20,
   "per": 8.178615,
   "per_prev": 7.2371755,
   "rendement_div": 0.025528809,

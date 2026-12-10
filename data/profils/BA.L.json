@@ -4,6 +4,7 @@
   "titre": "BAE Systems",
   "url": "https://fr.wikipedia.org/wiki/BAE_Systems",
   "description_courte": "entreprise britannique du secteur de la défense et de l'aérospatial",
+  "langue": "fr",
   "resume": "BAE Systems est une entreprise britannique travaillant dans les secteurs de la défense et de l'aérospatial, dont le siège social se trouve à Frimley (Surrey). L'entreprise a également des intérêts en Amérique du Nord via sa filiale BAE Systems Inc. L'entreprise est née le 30 novembre 1999 par le rapprochement de l'ancienne British Aerospace (BAe) et de Marconi Electronic Systems (MES). BAE Systems est l'héritier de nombreuses entreprises de la défense et de l'aéronautique, dont The Marconi Company, A. V. Roe Company, ou encore de Havilland, et British Aircraft Corporation, coréalisateur du Concorde. Depuis sa création BAE Systems s'est désengagé de certaines activités européennes en se retirant notamment d'Airbus, EADS Astrium, AMS, Atlas Elektronik. BAE Systems participe à différents projets comme le F-35 Lightning II et l'Eurofighter Typhoon. BAE Systems se classe en 2026 au cinquième rang mondial pour la production d'armement.",
   "activites": [
    {
@@ -35,10 +36,15 @@
   "marge_nette": 0.07192,
   "marge_operationnelle": 0.09908,
   "croissance_ca": 0.077,
+  "croissance_bpa": 0.056,
   "roe": 0.18626,
+  "cours_ref": 2152.0,
+  "objectif": 2303.9521,
+  "recommandation": "buy",
+  "nb_analystes": 21,
   "dette_fp": 0.7295,
   "per": 30.30986,
-  "per_prev": 22.474024,
+  "per_prev": 22.395437,
   "rendement_div": 0.00017771509,
   "beta": -0.023,
   "devise_comptes": "GBP"

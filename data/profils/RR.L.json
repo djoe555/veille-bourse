@@ -4,6 +4,7 @@
   "titre": "Rolls-Royce (entreprise)",
   "url": "https://fr.wikipedia.org/wiki/Rolls-Royce_(entreprise)",
   "description_courte": "multinationale britannique dans le secteur des transports, de l'armement et de l'aéronautique",
+  "langue": "fr",
   "resume": "Rolls-Royce Holdings plc est un fabricant britannique de moteurs d'avions et de navires, et concepteur de navires. Rolls Royce a été nationalisé en 1971, la division aérospatiale étant depuis longtemps la plus importante du groupe. La division automobile est détachée du groupe en 1973 et devient Rolls-Royce Motors, et Rolls-Royce plc est privatisée en 1987. Rolls-Royce est au deuxième rang mondial des fabricants de moteurs d'avion militaires. En 2004, les ventes militaires représentaient 23 % des ventes totales, l'aérospatial civil 51 %, l'activité marine 16 % et l'activité énergie 8 %. Rolls-Royce se classait en 2026 au 29e rang mondial pour la production d'armement.",
   "activites": [
    {
@@ -27,10 +28,15 @@
   "marge_nette": 0.13114999,
   "marge_operationnelle": 0.20717,
   "croissance_ca": 0.206,
+  "croissance_bpa": -0.63,
   "roe": 1.14485,
+  "cours_ref": 1413.8,
+  "objectif": 1751.1,
+  "recommandation": "strong_buy",
+  "nb_analystes": 20,
   "dette_fp": 1.5173500000000002,
   "per": 39.27222,
-  "per_prev": 27.869112,
+  "per_prev": 27.789135,
   "rendement_div": 7.7738514e-05,
   "beta": 1.267,
   "devise_comptes": "GBP"

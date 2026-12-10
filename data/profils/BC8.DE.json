@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Bechtle",
+  "url": "https://fr.wikipedia.org/wiki/Bechtle",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Bechtle AG est une SSII et un distributeur de matériel informatique B2B allemand. Bechtle fait partie de l’indice TecDAX et aujourd’hui le groupe est présent dans plus de 60 villes à travers l’Europe. Créée à Heilbronn en 1983, aujourd’hui le siège est situé à Neckarsulm, Allemagne, l'entreprise opère à travers l’Europe grâce à ses 14 filiales (Suisse, Angleterre, Italie, Pays-Bas, France, Autriche, Espagne, Belgique, Portugal, Irlande, Pologne, République tchèque, Hongrie).",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Information Technology Services",
+  "siege": "Neckarsulm, Germany",
+  "effectif": 16583,
+  "site": "https://www.bechtle.com",
+  "dirigeant": "Dr. Thomas  Olemotz Dipl.-Kfm (CEO & Chairman of The Executive Board)",
+  "resume_en": "Bechtle AG provides information technology (IT) services in Germany, France, Benelux, and Europe. It operates through IT System House & Managed Services and IT E-Commerce segments. The company offers IT strategy consulting, hardware and software solutions, IT infrastructure consulting, modern workplace, application solutions, project planning and implementation, system integration, maintenance and training to multi cloud and managed services, and IT security services and artificial intelligence. The company also provides data centers workplace, networking, cybersecurity, IoT solutions, data and analytics, engineering and manufacturing, consulting, professional, managed, financial, and e-procurement services. In addition, it offers business applications, including business intelligence, collaboration, customer relationship management, and enterprise resource planning. Bechtle AG was founded in 1983 and is headquartered in Neckarsulm, Germany.",
+  "chiffre_affaires": 6857758208,
+  "ebitda": 455520000,
+  "resultat_net": 251634000,
+  "marge_nette": 0.03669,
+  "marge_operationnelle": 0.05461,
+  "croissance_ca": 0.061,
+  "croissance_bpa": 0.106,
+  "roe": 0.122329995,
+  "cours_ref": 32.14,
+  "objectif": 42.54545,
+  "recommandation": "buy",
+  "nb_analystes": 11,
+  "dette_fp": 0.48882,
+  "per": 16.232323,
+  "per_prev": 14.545816,
+  "rendement_div": 0.021224985,
+  "beta": 0.879,
+  "devise_comptes": "EUR"
+ }
+}

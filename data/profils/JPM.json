@@ -1,5 +1,18 @@
 {
  "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "JPMorgan Chase",
+  "url": "https://fr.wikipedia.org/wiki/JPMorgan_Chase",
+  "description_courte": "holding financière",
+  "langue": "fr",
+  "resume": "JPMorgan Chase & Co., cotée sur le NYSE (ticker : JPM), est une holding financière, née de la fusion entre la Chase Manhattan Bank et J.P. Morgan & Co. en janvier 2001. Le siège social du groupe est à New York, les sièges sociaux des activités de banque de détail et de banque commerciale sont situés à Chicago. Elle est la plus grande banque des États-Unis et figure parmi les plus importantes du monde, avec un total de bilan de 2 513 milliards $US en actifs, une valeur de marché de 306,6 milliards $US, et des opérations dans plus de 60 pays. La firme est un leader dans la banque d'investissement, les services financiers pour les particuliers et les entreprises, les transactions financières, le marché des CDS et des produits dérivés, la gestion d'actifs, la banque privée et le capital-investissement. Elle possède le deuxième plus gros hedge funds des États-Unis et du monde. JPMorgan Chase compte plus de 90 millions de clients. Elle a d'importants bureaux aux États-Unis, au Royaume-Uni (Bournemouth, Londres, Glasgow) et Tokyo. Elle regroupe de nombreuses institutions financières renommées telles que JP Morgan, Chase Manhattan, Chemical, Manufacturers Hanover, Bank One, First Chicago, National Bank of Detroit. Elle est, d'après le Forbes Global 2000 de 2017, la quatrième entreprise mondiale.",
+  "activites": [
+   {
+    "titre": "Tromperie dans les produits financiers liés à l'immobilier",
+    "texte": "La Banque avait commercialisé en avril 2007 un produit financier complexe lié à des prêts dans l'immobilier, sans informer les investisseurs du rôle joué par le fond « Magnetar Capital », un fond appartenant à la Banque dont le rôle était précisément de miser sur la baisse de ces produits financiers. Dix mois plus tard, les produits avaient perdu quasiment toute leur valeur, provoquant une perte cumulée totale de 126 millions $ US chez les investisseurs. Afin de mettre fin aux poursuites pour tromperie de l'organisme américain de contrôle des marchés financiers, la Banque a finalement accepté en juin 2011 de rembourser les investisseurs."
+   }
+  ]
+ },
  "yahoo": {
   "secteur": "Financial Services",
   "industrie": "Banks - Diversified",
@@ -8,15 +21,20 @@
   "site": "https://www.jpmorganchase.com",
   "dirigeant": "Mr. James  Dimon (Chairman & CEO)",
   "resume_en": "JPMorgan Chase & Co. operates as a bank and financial holding company in the United States, rest of North America, Europe, the Middle East, Africa, the Asia Pacific, Latin America, and the Caribbean. It operates in three segments: Consumer & Community Banking, Commercial & Investment Bank, and Asset & Wealth Management. The company offers deposit, investment and lending products, and cash management; mortgage origination and servicing activities; residential mortgages and home equity loans; and credit cards, payment solutions, travel services, merchant offers, lifestyle benefits, auto loans, and leases to consumers and small businesses through bank branches, ATMs, and digital and telephone banking. It also provides investment banking, market-making, financing, custody, and securities products and services; corporate strategy and structure advisory, equity and debt market capital-raising, and loan origination and syndication services; cash and derivative instruments, risk management solutions, prime brokerage, clearing, and research; and fund services, liquidity and trading services, and data solutions products for large corporations, financial institutions, merchants, start-ups, small and midsized companies, local governments, municipalities, nonprofits, and commercial real estate clients.",
-  "capitalisation": 812191645696,
+  "capitalisation": 806933495808,
   "chiffre_affaires": 190732992512,
   "resultat_net": 64526999552,
   "marge_nette": 0.34592,
   "marge_operationnelle": 0.44787997,
   "croissance_ca": 0.102,
+  "croissance_bpa": 0.099,
   "roe": 0.18013,
-  "per": 12.78061,
-  "per_prev": 11.915578,
+  "cours_ref": 303.8425,
+  "objectif": 372.91666,
+  "recommandation": "buy",
+  "nb_analystes": 24,
+  "per": 12.697868,
+  "per_prev": 11.838436,
   "rendement_div": 0.019668043,
   "beta": 1.026,
   "devise_comptes": "USD"

@@ -4,6 +4,7 @@
   "titre": "Dassault Aviation",
   "url": "https://fr.wikipedia.org/wiki/Dassault_Aviation",
   "description_courte": "constructeur aéronautique français",
+  "langue": "fr",
   "resume": "Le groupe Dassault Aviation est un constructeur aéronautique français fondé en 1916 par Marcel Dassault et qui reste le dernier groupe d'aviation au monde détenu par la famille de son fondateur et portant son nom. C'est une entreprise multinationale qui emploie 14 600 personnes en 2025, dont 77 % en France et exploite une flotte recensant plus de 2 150 avions d'affaires Falcon en service et plus de 1 000 avions de combat en service dans 90 pays. L'exportation représente 68 % du chiffre d'affaires en 2024. Ses activités, couvrant l’amont (conception, développement et production) et l’aval (vente et support) s’organisent autour de : l’aéronautique avec la création d’une centaine de prototypes et la vente de plus de 10 000 avions dans 90 pays depuis 1945, principalement des avions d'affaires qui représentent 36 % de l'activité en 2024 (Falcon) et également des avions militaires (Mirage 2000, Rafale) ; les activités spatiales (études des véhicules spatiaux, systèmes sols de télémesure et activités pyrotechniques) ; les services (Dassault Procurement Services, Dassault Falcon Jet et Dassault Falcon Service) ; les produits et services aux systèmes d’aéronautiques et de défense (Sogitec Industries).",
   "activites": [
    {
@@ -35,9 +36,14 @@
   "marge_nette": 0.11318,
   "marge_operationnelle": 0.08685,
   "croissance_ca": 0.451,
+  "croissance_bpa": 0.09,
   "roe": 0.1574,
+  "cours_ref": 350.8,
+  "objectif": 366.82352,
+  "recommandation": "buy",
+  "nb_analystes": 17,
   "dette_fp": 0.03058,
-  "per": 26.475471,
+  "per": 26.455503,
   "per_prev": 18.967575,
   "rendement_div": 0.013855073,
   "beta": 0.4,

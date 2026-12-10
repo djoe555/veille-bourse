@@ -1,0 +1,50 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Bayer (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Bayer_(entreprise)",
+  "description_courte": "société chimique et pharmaceutique allemande",
+  "langue": "fr",
+  "resume": "Bayer AG est une société pharmaceutique et agrochimique allemande fondée en 1863 à Barmen (aujourd'hui une partie de Wuppertal), notamment par Friedrich Bayer et Johann Friedrich Weskott, dont le siège social est à Leverkusen, Rhénanie-du-Nord-Westphalie en Allemagne. Bayer développe des médicaments, des produits de santé sans ordonnance et des produits phytosanitaires pour l’agriculture. Bayer est la première entreprise à avoir synthétisé de l’aspirine pure en 1897.",
+  "activites": [
+   {
+    "titre": "Diversification de l'activité dans les années 2000",
+    "texte": "En 2002, Bayer AG acquiert la branche agronomique d'Aventis (Aventis CropScience). Celle-ci devient alors Bayer CropScience AG. Cette branche s'occupe d'agrochimie et de semences génétiquement modifiées : céréales, coton, etc. Afin de séparer les gestions opérationnelles et stratégiques, Bayer AG a été réorganisé en décembre 2003 en une société de groupement. Une société anonyme a été affectée à chaque secteur de Bayer AG : Bayer CropScience AG (agrochimie) ; Bayer HealthCare AG (santé, dont le laboratoire pharmaceutique Bayer Schering Pharma) ; Bayer Material Science AG (polyuréthane, polycarbonate, matières premières pour vernis et colles). En 2004, Bayer scinde ses activités de chimie de spécialité dans Lanxess. Depuis 2005, Supradyn et Rennie rejoignent le groupe Bayer. Bayer AG lance le 23 mars 2006 une OPA sur Schering AG. L'acquisition est effective le 2 juillet 2007."
+   },
+   {
+    "titre": "Concentration des activités sur les sciences du vivant et acquisition de Monsanto",
+    "texte": "Fin 2015, Bayer cède sa division scientifique de matériaux haute performance afin de créer une compagnie publique et indépendante, Covestro, tout en gardant 70 % de ses parts. Bayer fait ainsi le choix stratégique de concentrer ses efforts sur ses activités en sciences du vivant. Les parts de Covestro sont mises en vente à la Bourse de Francfort en octobre 2015. En mars 2017, Bayer vend une partie (11 %) de sa participation dans sa filiale Covestro pour 1,46 milliard d'euros, la ramenant à 53,3 %. En septembre 2017, sa participation dans Covestro passe à 24,6 % après plusieurs ventes successives. En mai 2018, Bayer vend une participation de 10,4 % dans Covestro pour 1,8 milliard d'euros, ne gardant alors qu'une participation de 6,8 % dans ce dernier. En mai 2016, Bayer annonce le lancement d'une offre d'acquisition de 62 milliards de dollars sur Monsanto, après deux semaines de rumeurs."
+   },
+   {
+    "titre": "Activités actuelles",
+    "texte": "Les activités de Bayer s’articulent aujourd’hui autour de trois divisions : Pharmaceuticals (médicaments de prescription), Consumer Health (médicaments en vente libre) et Crop Science (productions agricoles). En 2020, Bayer comprend plus de 385 filiales et coentreprises dans le monde et opère dans 79 pays. Le groupe emploie plus de 99 530 personnes et son chiffre d'affaires s'élève à 41,4 milliards d’euros. Le groupe consacre également 4,9 milliards d’euros à la recherche et au développement."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Drug Manufacturers - General",
+  "siege": "Leverkusen, Germany",
+  "effectif": 87775,
+  "site": "https://www.bayer.com",
+  "dirigeant": "Mr. William N. Anderson (Chairman of the Management Board & CEO)",
+  "resume_en": "Bayer Aktiengesellschaft operates as a life science company in Europe, the Middle East, Africa, Germany, Switzerland, North America, the United States, the Asia Pacific, China, Latin America, and Brazil. It operates through Pharmaceuticals, Consumer Health, and Crop Science segments. The Pharmaceuticals segment provides prescription products primarily for cardiology and women's health care; specialty therapeutics in the areas of oncology, hematology, and ophthalmology; and diagnostic imaging equipment and contrast agents, as well as cell and gene therapy. The Consumer Health segment offers nonprescription over-the-counter medicines for self-medication and self-care; nutritional supplements; allergy, cough, and cold; dermatology; pain and cardiovascular risk prevention; and digestive health products. The Crop Science segment offers chemical and biological crop protection products, improved plant traits, seeds, digital solutions, and pest and weed management products, as well as customer services for agriculture. It also engages in the breeding, propagation, and production/processing of seeds, including seed dressing. The company distributes its products through wholesalers, pharmacies and pharmacy chains, supermarkets, online and other retailers, and hospitals, as well as directly to farmers.",
+  "capitalisation": 52913360896,
+  "chiffre_affaires": 45767999488,
+  "ebitda": 11452000256,
+  "resultat_net": -1447000064,
+  "marge_nette": -0.03162,
+  "marge_operationnelle": 0.16527,
+  "croissance_ca": 0.041,
+  "roe": -0.045640003,
+  "cours_ref": 53.86,
+  "objectif": 62.75,
+  "recommandation": "buy",
+  "nb_analystes": 18,
+  "dette_fp": 1.3443399999999999,
+  "per_prev": 11.072941,
+  "rendement_div": 0.002003643,
+  "beta": 0.786,
+  "devise_comptes": "EUR"
+ }
+}

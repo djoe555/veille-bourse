@@ -4,6 +4,7 @@
   "titre": "Enel",
   "url": "https://fr.wikipedia.org/wiki/Enel",
   "description_courte": "entreprise énergétique italienne",
+  "langue": "fr",
   "resume": "Enel (acronyme de l'italien : Ente nazionale per l'energia elettrica) était, jusqu'à sa privatisation en 1999, la société nationale italienne d'électricité ; elle reste le principal producteur d'énergie électrique du pays et en Europe. Elle est également devenue un groupe italien multiservice (électricité, eau, gaz), tout en étant un des poids lourds de la production électrique à l'échelle mondiale, avec 283,1 TWh d'électricité et 7,8 milliards de mètres cubes de gaz vendus en 2014. Enel est le plus important producteur d'énergie géothermique au monde avec plus de cent ans d'expérience et trente-deux centrales en service en Italie et vingt dans le monde. L'entreprise dispose également des plus importantes centrales photovoltaïques en service en Italie. La première réalisation remonte à 1993 à Serre Persano d'une capacité de 3,3 MW, et va exploiter d'ici à 2008 sa nouvelle unité à Montalto di Castro de 6 MW.",
   "activites": [
    {
@@ -31,7 +32,12 @@
   "marge_nette": 0.054569997,
   "marge_operationnelle": 0.17729001,
   "croissance_ca": 0.276,
+  "croissance_bpa": 0.114,
   "roe": 0.12385,
+  "cours_ref": 9.988,
+  "objectif": 10.31739,
+  "recommandation": "buy",
+  "nb_analystes": 23,
   "dette_fp": 1.5381200000000002,
   "per": 22.7,
   "per_prev": 13.000299,

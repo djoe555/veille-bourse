@@ -1,5 +1,13 @@
 {
  "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Bank of America",
+  "url": "https://fr.wikipedia.org/wiki/Bank_of_America",
+  "description_courte": "banque américaine",
+  "langue": "fr",
+  "resume": "Bank of America (BOA ou BofA) est une banque américaine. En 2021 c'est la deuxième plus grande banque américaine en termes de dépôt après JPMorgan Chase avec 1 900 milliards de dollars d'encours. Le siège social du groupe est situé à Charlotte en Caroline du Nord depuis sa fusion-absorption avec NationsBank en 1998. Cotée au New York Stock Exchange (NYSE : BAC), elle fait partie de l'indice Dow Jones du 19 février 2008 au 23 septembre 2013. Elle est, d'après le Forbes Global 2000 de 2017, la septième entreprise mondiale.",
+  "activites": []
+ },
  "yahoo": {
   "secteur": "Financial Services",
   "industrie": "Banks - Diversified",
@@ -8,15 +16,20 @@
   "site": "https://www.bankofamerica.com",
   "dirigeant": "Mr. Brian Thomas Moynihan (Chairman & CEO)",
   "resume_en": "Bank of America Corporation, through its subsidiaries, provides various financial products and services for individual consumers, small and middle-market businesses, institutional investors, large corporations, and governments worldwide. It operates through four segments: Consumer Banking, Global Wealth & Investment Management (GWIM), Global Banking, and Global Markets. The Consumer Banking segment offers traditional and money market savings accounts, certificates of deposit and IRAs, checking accounts, and investment accounts and products; credit and debit cards; residential mortgages and home equity loans; and direct and indirect loans. The GWIM segment provides investment management, brokerage, banking, and trust and retirement products and services; wealth management solutions; and customized solutions, including specialty asset management services. The Global Banking segment offers lending products and services, including commercial loans, leases, commitment facilities, trade finance, and commercial real estate and asset-based lending; treasury solutions, and underwriting and advisory services. The Global Markets segment provides market-making, financing, securities clearing, settlement, and custody services; securities and derivative products; and risk management products using interest rate, equity, credit, currency and commodity derivatives, foreign exchange, fixed-income, and mortgage-related products.",
-  "capitalisation": 314546028544,
+  "capitalisation": 312993480704,
   "chiffre_affaires": 114874998784,
   "resultat_net": 30762999808,
   "marge_nette": 0.28064,
   "marge_operationnelle": 0.35306,
   "croissance_ca": 0.034,
+  "croissance_bpa": -0.125,
   "roe": 0.1073,
-  "per": 10.905502,
-  "per_prev": 8.813788,
+  "cours_ref": 45.36,
+  "objectif": 61.58696,
+  "recommandation": "buy",
+  "nb_analystes": 23,
+  "per": 10.851675,
+  "per_prev": 8.770285,
   "rendement_div": 0.024978466,
   "beta": 1.187,
   "devise_comptes": "USD"

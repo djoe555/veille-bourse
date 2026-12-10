@@ -4,6 +4,7 @@
   "titre": "Mercedes-Benz",
   "url": "https://fr.wikipedia.org/wiki/Mercedes-Benz",
   "description_courte": "marque et constructeur automobile allemands",
+  "langue": "fr",
   "resume": "Mercedes-Benz (prononcé en allemand : /mɛʁˈtseːdəsˌbɛnts/) est une marque allemande d'automobiles (modèles premium, de sport et de luxe), de camions, d'autocars et d'autobus indépendante, fondée en 1926 par trois constructeurs : Daimler-Motoren-Gesellschaft, Mercedes et Benz & Cie Mercedes-Benz est également établie depuis 2019 comme constructeur automobile à part entière sous la dénomination Mercedes-Benz AG, filiale de Mercedes-Benz Group, depuis la décision de Daimler AG de se scinder en deux entités distinctes. L'entreprise Daimler a établi sa réputation en sport automobile, dans les années 1930, puis dans le championnat du monde de Formule 1 jusqu'en 1955, et à nouveau depuis 2010, où elle domine l'ère des moteurs turbo-hybrides avec huit sacres consécutifs chez les constructeurs de 2014 à 2021.",
   "activites": [
    {
@@ -27,10 +28,15 @@
   "marge_nette": 0.04198,
   "marge_operationnelle": 0.0684,
   "croissance_ca": -0.045,
+  "croissance_bpa": 0.344,
   "roe": 0.05875,
+  "cours_ref": 36.115,
+  "objectif": 48.0695,
+  "recommandation": "buy",
+  "nb_analystes": 20,
   "dette_fp": 1.02738,
-  "per": 6.4606442,
-  "per_prev": 6.4407234,
+  "per": 6.3359656,
+  "per_prev": 6.439391,
   "rendement_div": 0.09508286,
   "beta": 0.741,
   "devise_comptes": "EUR"

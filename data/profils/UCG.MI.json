@@ -4,6 +4,7 @@
   "titre": "UniCredit",
   "url": "https://fr.wikipedia.org/wiki/UniCredit",
   "description_courte": "banque italienne",
+  "langue": "fr",
   "resume": "UniCredit (FWB : CRI, Borsa Italiana : UCG; anciennement UniCredito Italiano) est un groupe bancaire italien fondé en 1998, dont le siège social et le siège de la direction générale sont à Milan. Le Groupe est également connu sous le nom d'UniCredito. Unicredit est en 2022 le deuxième groupe bancaire italien, et l’une des trois premières capitalisations boursières de la zone euro du secteur depuis le rachat de HypoVereinsbank en 2005. Il possède 8 954 agences et emploie 148 000 personnes. UniCredit est cotée aux bourses de Milan et de Francfort et fait partie de l'indice Euro Stoxx 50 des principales actions UniCredit est classée comme banque systémique par le Conseil de stabilité financière. Elle est donc soumise à une surveillance particulière et à des exigences plus strictes en matière de dotation en fonds propres.",
   "activites": [
    {
@@ -26,9 +27,14 @@
   "marge_nette": 0.45068002,
   "marge_operationnelle": 0.63804,
   "croissance_ca": 0.116,
+  "croissance_bpa": 0.275,
   "roe": 0.16136,
-  "per": 10.30039,
-  "per_prev": 8.956851,
+  "cours_ref": 79.21,
+  "objectif": 100.79944,
+  "recommandation": "buy",
+  "nb_analystes": 18,
+  "per": 10.533244,
+  "per_prev": 8.960691,
   "rendement_div": 0.058465343,
   "beta": 1.08,
   "devise_comptes": "EUR"

@@ -4,6 +4,7 @@
   "titre": "Novo Nordisk",
   "url": "https://fr.wikipedia.org/wiki/Novo_Nordisk",
   "description_courte": "entreprise danoise",
+  "langue": "fr",
   "resume": "Novo (Anciennement Novo Nordisk) est une entreprise pharmaceutique danoise. Elle est spécialisée dans les traitements contre le diabète mais aussi dans l'hémostase, l'hormone de croissance, les traitements hormonaux et l'obésité. En 2022, elle était la 6e entreprise pharmaceutique du monde quant à la valeur marché. En septembre 2023, Novo devient la première capitalisation boursière en Europe grâce au succès de son antidiabétique coupe-faim sémaglutide (Ozempic, Wegovy). Toutefois, Novo souffre en 2024-2025 d'une concurrence accrue d'Eli Lilly, et perd son brevet de fabrication au Canada du sémaglutide le 4 janvier 2026 à la suite d'une stupéfiante bévue, ce qui fait chuter la capitalisation boursière de l'entreprise à partir de l'été 2024.",
   "activites": [
    {
@@ -27,7 +28,12 @@
   "marge_nette": 0.33921,
   "marge_operationnelle": 0.50778997,
   "croissance_ca": 0.056,
+  "croissance_bpa": -0.158,
   "roe": 0.58384,
+  "cours_ref": 286.2,
+  "objectif": 297.19916,
+  "recommandation": "hold",
+  "nb_analystes": 24,
   "dette_fp": 0.61744,
   "per": 11.227933,
   "per_prev": 12.66713,

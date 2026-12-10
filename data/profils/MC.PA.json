@@ -1,24 +1,12 @@
 {
  "maj": "2026-12-10",
  "wikipedia": {
-  "titre": "LVMH - Moët Hennessy Louis Vuitton",
-  "url": "https://fr.wikipedia.org/wiki/LVMH_-_Mo%C3%ABt_Hennessy_Louis_Vuitton",
-  "description_courte": "groupe français d’entreprises de luxe",
-  "resume": "LVMH - Moët Hennessy Louis Vuitton SE est un groupe français d'entreprises, fondé en 1987 par Alain Chevalier et Henry Racamier, qui est aujourd'hui numéro un mondial de l'industrie du luxe quant au chiffre d'affaires. Issu du rapprochement, en 1987, des entreprises Moët Hennessy — elle-même née de la fusion entre le producteur de champagne Moët et Chandon et le fabricant de cognac Hennessy — et Louis Vuitton, il a depuis 1989 pour actionnaire majoritaire Christian Dior SE, par le biais des holdings Financière Agache, Agache SCA et Agache commandité SAS, propriété de la famille Arnault. Il est actuellement dirigé par l'homme d'affaires Bernard Arnault. Le groupe est le premier acteur mondial du luxe et possède un portefeuille de plus de soixante-dix marques. Il est notamment présent dans les vins et spiritueux avec notamment Château d'Yquem, Moët & Chandon, Dom Pérignon, Veuve Clicquot, Krug, Hennessy et Glenmorangie, ainsi que dans la mode et la joaillerie avec Louis Vuitton, Dior, Givenchy, Celine, Kenzo, Fendi, Guerlain, Marc Jacobs, Chaumet, Thomas Pink, Tiffany & Co. et Bulgari. Le groupe est aussi actif dans les médias avec Les Échos, Le Parisien et Radio Classique, dans la distribution avec Sephora et Le Bon Marché, et dans l’hôtellerie de luxe, notamment avec le palace Cheval Blanc Courchevel et le groupe Belmond.",
-  "activites": [
-   {
-    "titre": "Secteurs d'activités",
-    "texte": "Le groupe est organisé autour de sept pôles d'activités : les vins et spiritueux ; la mode et la maroquinerie ; les parfums et cosmétiques ; les montres et la joaillerie ; la distribution sélective ; l'hôtellerie et autres activités ; les médias."
-   },
-   {
-    "titre": "Hôtellerie et autres activités",
-    "texte": "En avril 2010, le groupe créé la filiale LVMH Hotel Management destinée à gérer les hôtels de luxe de l'entreprise. Fin 2011, alors que LVMH commence à développer sa marque Cheval Blanc, le conglomérat indien Delhi Land & Finance met en vente sa participation majoritaire dans Aman Resorts une enseigne hôtelière de luxe ; le groupe français est intéressé, mais plusieurs entreprises sont également en course. Finalement, un consortium monté par Omar Amanat et Vladislav Doronine sera préféré à LVMH. Le premier hôtel de luxe a ouvert bien avant dans la station de sports d'hiver de Courchevel sous le nom de Cheval Blanc. Cet établissement classé plus tard « palace » est suivi d'un autre aux Maldives, un à Saint-Barthélemy puis des projets Paris et Saint-Tropez. Ces hôtels sont tous uniques et ne sont donc pas construits sur le même modèle."
-   },
-   {
-    "titre": "Hypocrisie sur l'origine française des produits",
-    "texte": "En 2016, alors que LVMH fait de l'origine française de ses produits un argument commercial, le documentaire satirique Merci Patron ! critique la gestion sociale de Bernard Arnault, révélant que de très nombreux produits sont en réalité confectionnés en Pologne, à Madagascar ou en Asie, pendant que les usines françaises ferment. Alors que la presse, les critiques et les spectateurs soulignent ce film, Bernard Arnault fait pression sur les médias dépendants de son groupe pour ne pas médiatiser l'affaire. En 2016 également, LVMH est accusé de condamner l’entreprise Logo de Morez (172 personnes) à la fermeture en refusant de renouveler les licences des marques Fred et TAG Heuer."
-   }
-  ]
+  "titre": "LVMH",
+  "url": "https://en.wikipedia.org/wiki/LVMH",
+  "description_courte": "French multinational luxury goods conglomerate",
+  "langue": "en",
+  "resume": "LVMH Moët Hennessy Louis Vuitton SE is a French multinational holding company and conglomerate that specializes in luxury goods and has its headquarters in Paris, France. The company was formed in 1987 through the merger of fashion house Louis Vuitton (founded in 1854) with Moët Hennessy, which had been established by the 1971 merger between the champagne producer Moët & Chandon (founded in 1743) and the cognac producer Hennessy (founded in 1765). In April 2023, LVMH became the first European company to surpass a valuation of $500 billion. In 2023, the company was ranked 47th in the Forbes Global 2000. LVMH controls around 60 subsidiaries that manage 75 luxury brands and is extremely popular in France, Japan and the United States. In addition to Louis Vuitton and Moët Hennessy, LVMH's portfolio includes Christian Dior SE, Givenchy, Fendi, Celine, Kenzo, Tiffany & Co., Bulgari, Loewe, TAG Heuer, Sephora and Loro Piana. The subsidiaries are often managed independently, under the umbrellas of six branches: Fashion Group, Wines and Spirits, Perfumes and Cosmetics, Watches and Jewelry, Selective Distribution, and Other Activities. LVMH owns Les Echos-Le Parisien Group, its media subsidiary. The wine estate of Château d'Yquem, whose origins date back to 1593, is under LVMH ownership.",
+  "activites": []
  },
  "yahoo": {
   "secteur": "Consumer Cyclical",
@@ -35,10 +23,15 @@
   "marge_nette": 0.13658,
   "marge_operationnelle": 0.21823,
   "croissance_ca": -0.029,
+  "croissance_bpa": 0.008,
   "roe": 0.16586,
+  "cours_ref": 386.7,
+  "objectif": 477.54074,
+  "recommandation": "buy",
+  "nb_analystes": 27,
   "dette_fp": 0.53306,
-  "per": 17.625341,
-  "per_prev": 16.559235,
+  "per": 17.529467,
+  "per_prev": 16.329203,
   "rendement_div": 0.03284072,
   "beta": 0.874,
   "devise_comptes": "EUR"

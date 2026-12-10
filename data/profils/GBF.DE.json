@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Bilfinger (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Bilfinger_(entreprise)",
+  "description_courte": "entreprise",
+  "langue": "fr",
+  "resume": "Bilfinger SE, dont le siège social est à Mannheim en Allemagne, est une grande entreprise allemande de construction et services qui fait partie du SDAX. La société a été connue comme Bilfinger Berger, a cependant changé son nom en 2012.",
+  "activites": [
+   {
+    "titre": "Domaines d'activité",
+    "texte": "Bilfinger SE est une société internationale de construction et services qui opère dans l'immobilier, les infrastructures et les services industriels. Bilfinger est cotée à la Deutsche Börse et entre dans la composition de l'indice MDAX. La gamme de services offerts vont du conseil, au développement, a la planification, au financement et la construction clé en main, à la maintenance et l'exploitation. Bilfinger est titulaire de la huitième place dans le classement européen des sociétés de construction. Bilfinger, à la suite de quelques acquisitions et cessions de nombreuses années consécutives, n'est plus une entreprise de construction classique mais surtout un fournisseur de services pour les installations industrielles, les centrales électriques et l'immobilier."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Engineering & Construction",
+  "siege": "Mannheim, Germany",
+  "effectif": 30709,
+  "site": "https://www.bilfinger.com",
+  "dirigeant": "Dr. Thomas  Schulz Ph.D. (Chairman of Executive Board & CEO)",
+  "resume_en": "Bilfinger SE provides industrial services to customers in the process industry primarily in Europe, North America, and the Middle East. It operates through three segments: Engineering & Maintenance Europe; Engineering & Maintenance International; and Technologies. The company offers engineering, project, maintenance, turnaround, rotating equipment, inspection, insulation, scaffolding, corrosion protection, mechanical, electrical, instrumentation, control, digital services, and decommissioning of nuclear power plants. It also provides services in the field of nuclear energy, battery production, district heating and waste heat, hydropower, waste recycling and wastewater treatment, hydrogen, carbon capture and storage, wind power, biogas, and environmental tech. In addition, the company offers consulting and engineering; prefabrication and installation; and access and insulation services, as well as maintenance, engineering, extension, new construction, and operation of industrial plants. The company serves customers in energy, chemicals and petrochemicals, pharma and biopharma, and oil and gas industries. Bilfinger SE was founded in 1880 and is headquartered in Mannheim, Germany.",
+  "capitalisation": 2068624512,
+  "chiffre_affaires": 5549899776,
+  "ebitda": 334900000,
+  "resultat_net": 175800000,
+  "marge_nette": 0.03171,
+  "marge_operationnelle": 0.04701,
+  "croissance_ca": -0.014,
+  "croissance_bpa": -0.211,
+  "roe": 0.13151,
+  "cours_ref": 56.0,
+  "objectif": 72.4,
+  "recommandation": "none",
+  "nb_analystes": 5,
+  "dette_fp": 0.36460000000000004,
+  "per": 11.715481,
+  "per_prev": 10.314006,
+  "rendement_div": 0.04886562,
+  "beta": 0.646,
+  "devise_comptes": "EUR"
+ }
+}

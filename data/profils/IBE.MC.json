@@ -4,6 +4,7 @@
   "titre": "Iberdrola",
   "url": "https://fr.wikipedia.org/wiki/Iberdrola",
   "description_courte": "entreprise espagnole de production et distribution d'énergie",
+  "langue": "fr",
   "resume": "Iberdrola S.A. est une entreprise espagnole spécialisée dans la production, la distribution et la commercialisation d'électricité et de gaz. Son siège social est situé à Bilbao, au Pays basque, en Espagne. L’entreprise fut fondée le 1er novembre 1992 par fusion entre Hidroeléctrica Española et Iberduero. Iberdrola figurait en 2010 parmi les 10 plus grands producteurs mondiaux d'électricité et était en 2011 le leader mondial dans le domaine de la production éolienne. Iberdrola est aussi le plus gros producteur d'énergie nucléaire d'Espagne. L'entreprise est active dans des dizaines de pays sur quatre continents et compte environ 34,3 millions de clients. Elle emploie près de 40 000 personnes à travers le monde. Iberdrola est cotée aux bourses de Bilbao et de Madrid et compte parmi les plus grandes entreprises en Espagne par sa capitalisation boursière. Son action figure à l'indice Ibex 35. En 2015, l’entreprise s’engage à réduire ses émissions de CO2 de 50% d’ici à 2030. Iberdrola annonce en 2023 un investissement total de 47 milliards €, dont 17 milliards € dans les énergies renouvelables, afin de porter la capacité renouvelable à 52 000 MW en 2025. L'entreprise est présente en France depuis 2001 et a établi son siège à Paris. Elle comptait environ 500 000 clients en France avant la crise de 2022.",
   "activites": [
    {
@@ -27,7 +28,12 @@
   "marge_nette": 0.14744,
   "marge_operationnelle": 0.21357,
   "croissance_ca": 0.159,
+  "croissance_bpa": -0.134,
   "roe": 0.09493,
+  "cours_ref": 23.12,
+  "objectif": 21.91458,
+  "recommandation": "hold",
+  "nb_analystes": 24,
   "dette_fp": 1.0184600000000001,
   "per": 31.243244,
   "per_prev": 20.760004,

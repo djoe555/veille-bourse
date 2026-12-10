@@ -4,6 +4,7 @@
   "titre": "Unilever",
   "url": "https://fr.wikipedia.org/wiki/Unilever",
   "description_courte": "société britannique qui produit des biens de consommation",
+  "langue": "fr",
   "resume": "Unilever (/ˈjuːniˌliːvə/) est une multinationale anglo-néerlandaise, dont le siège social est situé à Londres et à Rotterdam. Le groupe est présent dans l'alimentation et l’hygiène et contrôle de nombreuses marques connues. Unilever est en 2010, par son volume de ventes, le quatrième acteur mondial du marché de l'agroalimentaire, derrière Nestlé, PepsiCo et Coca-Cola Company. En 2022, la société emploie 127 000 salariés pour un chiffre d'affaires de 60,1 milliards d'euros.",
   "activites": [
    {
@@ -35,7 +36,12 @@
   "marge_nette": 0.18319,
   "marge_operationnelle": 0.20030001,
   "croissance_ca": 0.005,
+  "croissance_bpa": -0.056,
   "roe": 0.31869,
+  "cours_ref": 5045.0,
+  "objectif": 5335.5938,
+  "recommandation": "buy",
+  "nb_analystes": 15,
   "dette_fp": 1.7539699999999998,
   "per": 13.821918,
   "per_prev": 17.227657,

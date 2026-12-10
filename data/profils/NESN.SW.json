@@ -4,6 +4,7 @@
   "titre": "Nestlé",
   "url": "https://fr.wikipedia.org/wiki/Nestl%C3%A9",
   "description_courte": "entreprise d'agroalimentaire suisse",
+  "langue": "fr",
   "resume": "Nestlé SA (prononciation : /nɛs.le/) est une multinationale suisse fondée en 1873 par Henri Nestlé. Elle est un des plus importants acteurs de l'industrie agroalimentaire de la planète. Son siège social est situé à Vevey. Nestlé commercialise un large éventail de produits et boissons pour l'alimentation humaine et animale. Elle détient une centaine de marques différentes et est présente dans l'eau potable (Vittel, Aquarel, San Pellegrino, Perrier), les snacks (Kit Kat, Smarties, Lion), le café (Ricoré, Nespresso, Nescafé), l'alimentation surgelée (pizza Buitoni), le lait pour enfants (Nidal, Nido), les céréales (Cheerios, Chocapic) ou l'alimentation pour animaux (Purina). Avec un chiffre d'affaires de près de 89,5 milliards de francs suisses en 2025, Nestlé est classée par Forbes comme première entreprise agroalimentaire au monde. Elle est aussi la seconde plus grande entreprise laitière. Nestlé est également actionnaire majeur du groupe L'Oréal dont elle détient environ 20 % des actions. Le groupe est coté à la SIX Swiss Exchange de Zurich. Depuis son origine, elle a pour logo un nid occupé par trois, puis deux (pour rester représentatif de la famille moyenne) oiseaux nourris par un adulte.",
   "activites": [
    {
@@ -31,10 +32,15 @@
   "marge_nette": 0.083809994,
   "marge_operationnelle": 0.15484,
   "croissance_ca": -0.025,
+  "croissance_bpa": -0.315,
   "roe": 0.26244,
+  "cours_ref": 86.37,
+  "objectif": 89.48636,
+  "recommandation": "buy",
+  "nb_analystes": 22,
   "dette_fp": 2.1300499999999998,
   "per": 29.885813,
-  "per_prev": 18.085155,
+  "per_prev": 18.071646,
   "rendement_div": 0.035689615,
   "beta": 0.461,
   "devise_comptes": "CHF"

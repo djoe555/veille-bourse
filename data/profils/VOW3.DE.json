@@ -4,6 +4,7 @@
   "titre": "Volkswagen Group",
   "url": "https://fr.wikipedia.org/wiki/Volkswagen_Group",
   "description_courte": "groupe automobile allemand",
+  "langue": "fr",
   "resume": "Volkswagen AG, régulièrement abrégé VAG (Volkswagen Aktiengesellschaft), est un groupe automobile allemand fondé en 1937 et basé à Wolfsburg en Basse-Saxe. Il commercialise de nombreux types de véhicules à travers ses marques automobiles Volkswagen, Audi, Seat, Cupra, Škoda, Porsche, Lamborghini, Bentley, les motos Ducati, et les camions Scania, MAN, Navistar. Le groupe offre également des services de financement, de crédit-bail et de gestion de flotte automobile. Volkswagen est coté à la Bourse de Francfort et faisait partie de l'indice DAX jusqu'en septembre 2025. Premier constructeur automobile en Europe depuis 1988, il est entre 2018 et 2021 le premier constructeur mondial de véhicules devant Toyota. En 2022, Volkswagen est la première entreprise allemande en chiffre d'affaires et en nombre d'employés.",
   "activites": [
    {
@@ -32,6 +33,10 @@
   "marge_operationnelle": 0.04987,
   "croissance_ca": -0.063,
   "roe": 0.0039500003,
+  "cours_ref": 63.26,
+  "objectif": 95.52222,
+  "recommandation": "buy",
+  "nb_analystes": 18,
   "dette_fp": 1.42989,
   "per": 29.560745,
   "per_prev": 3.3730571,

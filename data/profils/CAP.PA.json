@@ -4,6 +4,7 @@
   "titre": "Capgemini",
   "url": "https://fr.wikipedia.org/wiki/Capgemini",
   "description_courte": "entreprise de services du numérique française",
+  "langue": "fr",
   "resume": "Capgemini est une entreprise de services du numérique française (ESN) créée par Serge Kampf en 1967 à Grenoble (Isère), sous le nom de Sogeti. Basée à Paris, la société fait partie du CAC 40 à la Bourse de Paris.",
   "activites": [
    {
@@ -35,7 +36,12 @@
   "marge_nette": 0.05866,
   "marge_operationnelle": 0.11203,
   "croissance_ca": 0.088,
+  "croissance_bpa": -0.307,
   "roe": 0.12202,
+  "cours_ref": 125.6,
+  "objectif": 151.20177,
+  "recommandation": "buy",
+  "nb_analystes": 17,
   "dette_fp": 0.87509,
   "per": 15.959339,
   "per_prev": 8.930603,

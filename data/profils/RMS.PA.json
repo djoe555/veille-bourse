@@ -4,6 +4,7 @@
   "titre": "Hermès International",
   "url": "https://fr.wikipedia.org/wiki/Herm%C3%A8s_International",
   "description_courte": "groupe de luxe français",
+  "langue": "fr",
   "resume": "Hermès International, utilisant comme appellation commerciale Hermès Paris ou simplement Hermès, est une entreprise française du secteur du luxe fondée à Paris en 1837, par Thierry Hermès. Elle est alors spécialisée dans le métier de sellier harnacheur, qui confectionne des équipements pour le cavalier et son cheval. L'entreprise s'ouvre par la suite à de nombreux autres métiers, dont la maroquinerie, qui est aujourd'hui son activité principale, puis à la soie, le prêt-à-porter, l'horlogerie, la bijouterie, les accessoires de mode et la parfumerie. Elle a investi un seizième métier, la beauté, en 2020. Sa volonté de favoriser le savoir-faire artisanal et la qualité de ses produits en a fait l'une des maisons de luxe les plus célèbres du monde. La maison Hermès est toujours contrôlée par la famille Hermès, descendante du fondateur. Elle se divise en trois branches, les cousins Dumas, Guerrand et Puech, réunis au sein de la holding H51. À l'exception de la période 2003-2013, durant laquelle Patrick Thomas en a été le PDG, l'entreprise a toujours été dirigée par un descendant du fondateur Thierry Hermès. Elle emploie aujourd'hui environ 26 500 personnes, dont 16 349 employés en France, où elle compte 63 manufactures et sites de production. En 2025, Hermès a réalisé un chiffre d'affaires de 16 milliards d'euros, pour un résultat net de 4,5 milliards d'euros.",
   "activites": [
    {
@@ -31,10 +32,15 @@
   "marge_nette": 0.27996,
   "marge_operationnelle": 0.41826,
   "croissance_ca": 0.016,
+  "croissance_bpa": -0.003,
   "roe": 0.25452,
+  "cours_ref": 1234.5,
+  "objectif": 1493.3458,
+  "recommandation": "hold",
+  "nb_analystes": 24,
   "dette_fp": 0.11984,
-  "per": 28.972073,
-  "per_prev": 26.047132,
+  "per": 28.709303,
+  "per_prev": 25.759865,
   "rendement_div": 0.01042502,
   "beta": 1.134,
   "devise_comptes": "EUR"

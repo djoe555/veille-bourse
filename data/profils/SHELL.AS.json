@@ -4,6 +4,7 @@
   "titre": "Shell (entreprise)",
   "url": "https://fr.wikipedia.org/wiki/Shell_(entreprise)",
   "description_courte": "compagnie pétrolière anglo-néerlandaise",
+  "langue": "fr",
   "resume": "Shell (également appelée Royal Dutch Petroleum, Royal Dutch / Shell, Royal Dutch Shell, Koninklijke Nederlandse Shell N.V, ou encore Shell Oil en Amérique du Nord) est une compagnie pétrolière britannique, l'une des plus importantes sociétés multinationales. En 2019, Shell est classé au 5e rang des entreprises mondiales avec un chiffre d’affaires de 396,5 milliards de dollars US, et second groupe pétrolier au monde. Cette même année, son résultat net a été de 23,3 milliards de dollars US. Shell est l'une des principales entreprises émettrices de gaz à effet de serre dans le secteur des hydrocarbures. L'entreprise est impliquée dans la controverse sur le réchauffement climatique planétaire. La compagnie est active dans le lobbying pour bloquer des mesures de lutte contre le réchauffement climatique, mais aussi financer le discours climatodénialiste.",
   "activites": [
    {
@@ -31,7 +32,12 @@
   "marge_nette": 0.1018,
   "marge_operationnelle": 0.1525,
   "croissance_ca": 0.362,
+  "croissance_bpa": 1.367,
   "roe": 0.17432,
+  "cours_ref": 45.405,
+  "objectif": 49.885952,
+  "recommandation": "none",
+  "nb_analystes": 6,
   "dette_fp": 0.38130000000000003,
   "per": 9.191296,
   "per_prev": 8.901452,

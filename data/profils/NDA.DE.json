@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Aurubis",
+  "url": "https://fr.wikipedia.org/wiki/Aurubis",
+  "description_courte": "second plus grand producteur mondial de cuivre",
+  "langue": "fr",
+  "resume": "Aurubis AG (anciennement Norddeutsche Affinerie AG) est une entreprise allemande, le plus gros producteur de cuivre en Europe et le deuxième dans le monde. Elle est cotée au MDAX, produit annuellement plus d'un million de tonnes de cuivre et emploie plus de six mille personnes.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Metal Fabrication",
+  "siege": "Hamburg, Germany",
+  "effectif": 6738,
+  "site": "https://www.aurubis.com",
+  "dirigeant": "Dr. Toralf A. Haag Ph.D. (Chief Executive Officer & Member of the Executive Board)",
+  "resume_en": "Aurubis AG processes metal concentrates and recycling materials in Germany. The company engages in processing of scrap metals, organic and inorganic metalbearing recycling raw materials, and industrial residues. It also offers copper cast rods and specialty wires, shapes, bars and profiles, industrial rolled products, and architectural rolled products. In addition, the company produces gold, silver, tin, lead, lead-bismuth alloy, lead-antimony litharge, tellurium metals, and tellurium dioxide. Further, the company engages in the recycling of copper and alloy scrap; printed circuit board and electronic scrap; mixed heavy metal fractions and shredder; residues, slimes, and sludges; preciouse metal recycling material; tin scrap; and copper iron and bimetal scrap. Additionally, it provides sulfuric acid, iron-silicate, smelter intermediates, and selenium, as well as produces various products from purchased copper and copper alloy scrap, electronic scrap, and industrial residues. The company was formerly known as Norddeutsche Affinerie AG and changed its name to Aurubis AG in April 2009. Aurubis AG was incorporated in 1866 and is headquartered in Hamburg, Germany.",
+  "capitalisation": 5217254400,
+  "chiffre_affaires": 24931999744,
+  "ebitda": 1696000000,
+  "resultat_net": 1139000064,
+  "marge_nette": 0.045679998,
+  "marge_operationnelle": 0.05732,
+  "croissance_ca": 0.632,
+  "croissance_bpa": 3.375,
+  "roe": 0.20462,
+  "cours_ref": 119.5,
+  "objectif": 127.125,
+  "recommandation": "hold",
+  "nb_analystes": 8,
+  "dette_fp": 0.10378,
+  "per": 4.582055,
+  "per_prev": 11.7099,
+  "rendement_div": 0.017241377,
+  "beta": 1.414,
+  "devise_comptes": "EUR"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Aixtron",
+  "url": "https://fr.wikipedia.org/wiki/Aixtron",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Aixtron est une entreprise allemande qui fait partie de l'indice TecDAX. Elle est spécialisée dans la fabrication de réacteurs permettant de déposer des couches de semi-conducteur par épitaxie en phase gazeuse à partir d'organométalliques. Ces semiconducteurs sont utilisés en hyperfréquence et aussi pour fabriquer des lasers et des diodes électroluminescentes.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Semiconductor Equipment & Materials",
+  "siege": "Herzogenrath, Germany",
+  "effectif": 996,
+  "site": "https://www.aixtron.com",
+  "dirigeant": "Dr. Felix J. Grawert Ph.D. (President, CEO & Chairman of Executive Board)",
+  "resume_en": "AIXTRON SE, together with its subsidiaries, manufactures and sells deposition equipment to the semiconductor industry in Asia, Europe, and the United States. The company offers G10-SiC, G10-GaN, G10-AsP, AIX G5+ C, Closed Coupled Showerhead systems for research and development, AIX 2800G4-TM, and AIX G5 WW C. It also develops, produces, and installs equipment for the deposition of semiconductor materials; and offers deposition processes, consulting, training, customer support, and other related services, as well as peripheral equipment and services to support the operation of its systems. In addition, the company engages in supplying deposition equipment for volume production; and research and development and pre-series production activities. Its products are used in laser, LED, display technologies, optical data transmission, SiC and GaN power electronics, and other applications. AIXTRON SE was founded in 1983 and is headquartered in Herzogenrath, Germany.",
+  "capitalisation": 3208757760,
+  "chiffre_affaires": 545142976,
+  "ebitda": 128178000,
+  "resultat_net": 80500000,
+  "marge_nette": 0.14767,
+  "marge_operationnelle": 0.20005,
+  "croissance_ca": 0.536,
+  "croissance_bpa": 1.818,
+  "roe": 0.08507,
+  "cours_ref": 28.45,
+  "objectif": 44.98,
+  "recommandation": "buy",
+  "nb_analystes": 15,
+  "dette_fp": 0.3467,
+  "per": 38.445946,
+  "per_prev": 18.053406,
+  "rendement_div": 0.0052173915,
+  "beta": 0.833,
+  "devise_comptes": "EUR"
+ }
+}

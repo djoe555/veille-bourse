@@ -4,6 +4,7 @@
   "titre": "Groupe ING",
   "url": "https://fr.wikipedia.org/wiki/Groupe_ING",
   "description_courte": "entreprise multinationale de services financiers",
+  "langue": "fr",
   "resume": "Le groupe ING (en néerlandais : ING Groep) est une institution financière internationale de bancassurance d’origine néerlandaise, constituée en 1991 de la fusion entre la compagnie d’assurance Nationale Nederlanden et la banque à réseau NMB Postbank. ING est historiquement l'abréviation de Internationale Nederlanden Groep (littéralement « Groupe des Pays-Bas Internationaux »). Elle connaît une croissance externe très rapide, devenant fin 2007 la deuxième banque de détail mondiale après Mitsubishi UFJ Financial Group avec plus de 338 milliards d'euros en épargne. Lourdement affectée par la crise financière de 2008, l'action d'ING perd 68,7 % en un an avant que celle-ci ne soit en partie nationalisée par le gouvernement néerlandais de Jan Peter Balkenende, qui recapitalise le groupe avec plus de 10 milliards d’euros. Elle est en 2013 la 6e entreprise dans le secteur bancaire.",
   "activites": [
    {
@@ -34,7 +35,12 @@
   "marge_nette": 0.34398997,
   "marge_operationnelle": 0.52025,
   "croissance_ca": 0.045,
+  "croissance_bpa": 0.075,
   "roe": 0.17757,
+  "cours_ref": 27.58,
+  "objectif": 34.6565,
+  "recommandation": "buy",
+  "nb_analystes": 20,
   "per": 11.786325,
   "per_prev": 9.243247,
   "rendement_div": 0.053347692,

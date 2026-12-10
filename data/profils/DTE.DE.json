@@ -4,6 +4,7 @@
   "titre": "Deutsche Telekom",
   "url": "https://fr.wikipedia.org/wiki/Deutsche_Telekom",
   "description_courte": "entreprise allemande de télécommunications partiellement privatisée",
+  "langue": "fr",
   "resume": "La Deutsche Telekom AG (DT) est la plus grande société allemande et européenne de télécommunications. Elle était précédemment une filiale du monopole d'État Deutsche Bundespost, qui fut divisé en trois parties et privatisé en 1995.",
   "activites": [
    {
@@ -31,7 +32,12 @@
   "marge_nette": 0.073189996,
   "marge_operationnelle": 0.2215,
   "croissance_ca": 0.075,
+  "croissance_bpa": 0.155,
   "roe": 0.15404001,
+  "cours_ref": 26.83,
+  "objectif": 34.7,
+  "recommandation": "buy",
+  "nb_analystes": 18,
   "dette_fp": 1.60346,
   "per": 14.6612015,
   "per_prev": 10.515013,

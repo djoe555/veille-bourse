@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Adidas",
+  "url": "https://fr.wikipedia.org/wiki/Adidas",
+  "description_courte": "équipementier sportif allemand",
+  "langue": "fr",
+  "resume": "Adidas, stylisé adidas, (anciennement Gebrüder Dassler Schuhfabrik) est une firme allemande fondée en 1949 par Adolf Dassler, spécialisée dans la fabrication d'articles de sport, basée à Herzogenaurach en Allemagne. Elle est mondialement connue sous l'appellation « la marque aux trois bandes », des trois bandes parallèles qui constituent son logo. Pionnier, leader pendant de longues années dans les articles destinés aux sportifs et aussi principal concurrent de Nike, le leader mondial actuel du secteur, Adidas est l'un des équipementiers sportifs les plus connus au monde.",
+  "activites": [
+   {
+    "titre": "Produits",
+    "texte": "Adidas vend de nombreux produits grâce à son site et ses nombreux magasins à travers le monde. Elle vend essentiellement des chaussures, des vêtements de sport, du sportswear et des équipements sportifs."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Footwear & Accessories",
+  "siege": "Herzogenaurach, Germany",
+  "effectif": 48487,
+  "site": "https://company.adidas.com",
+  "dirigeant": "Mr. Bjorn  Gulden (CEO & Chairman of Executive Board)",
+  "resume_en": "adidas AG, together with its subsidiaries, designs, develops, produces, and markets a range of athletic and sports lifestyle products in Europe, Greater China, Japan, South Korea, Latin America, North America, and internationally. The company offers footwear and apparel, as well as accessories and gear, including bags, balls, sunglasses, and fitness equipment under the adidas brand; golf footwear and apparel under the adidas Golf brand; and outdoor footwear under the Five Ten brand. It sells its products through its own retail stores, mono-branded franchise stores, shop-in-shops, joint ventures with retail partners, and co-branded stores, as well as through its wholesale and e-commerce platforms. The company was formerly known as adidas-Salomon AG and changed its name to adidas AG in June 2006. adidas AG was founded in 1920 and is headquartered in Herzogenaurach, Germany.",
+  "capitalisation": 27886921728,
+  "chiffre_affaires": 26663000064,
+  "ebitda": 2958000128,
+  "resultat_net": 1624999936,
+  "marge_nette": 0.06091,
+  "marge_operationnelle": 0.091809995,
+  "croissance_ca": 0.094,
+  "croissance_bpa": 0.581,
+  "roe": 0.26327,
+  "cours_ref": 164.95,
+  "objectif": 197.83871,
+  "recommandation": "buy",
+  "nb_analystes": 31,
+  "dette_fp": 0.8985,
+  "per": 17.793959,
+  "per_prev": 14.064164,
+  "rendement_div": 0.016465744,
+  "beta": 1.113,
+  "devise_comptes": "EUR"
+ }
+}

@@ -4,6 +4,7 @@
   "titre": "Siemens",
   "url": "https://fr.wikipedia.org/wiki/Siemens",
   "description_courte": "multinationale allemande",
+  "langue": "fr",
   "resume": "Siemens AG (prononcé en allemand /ˈziːmɛns/) est un conglomérat allemand spécialisé dans les secteurs de l'énergie, de la santé, de l'industrie et du bâtiment. Il a été fondé en 1847 par Werner von Siemens. Le groupe, dont le siège est à Munich, est le premier employeur privé d'Allemagne et la plus grande société d'ingénierie (en termes d'effectifs) en Europe.",
   "activites": [
    {
@@ -27,7 +28,12 @@
   "marge_nette": 0.10181,
   "marge_operationnelle": 0.13178,
   "croissance_ca": 0.105,
+  "croissance_bpa": 0.353,
   "roe": 0.12983,
+  "cours_ref": 265.8,
+  "objectif": 310.41293,
+  "recommandation": "buy",
+  "nb_analystes": 24,
   "dette_fp": 0.61777,
   "per": 24.588343,
   "per_prev": 19.918692,

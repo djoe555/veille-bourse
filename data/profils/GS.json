@@ -1,5 +1,22 @@
 {
  "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Goldman Sachs",
+  "url": "https://fr.wikipedia.org/wiki/Goldman_Sachs",
+  "description_courte": "banque d'investissement",
+  "langue": "fr",
+  "resume": "Goldman Sachs (inscrite The Goldman Sachs Group, Inc. à la Bourse de New York), également connue sous les noms GS, Goldman et The Firm (« La Firme ») est une banque d'investissement créée en 1869 dont le siège social mondial est situé au 200 West Street dans le Financial District de Manhattan, à New York. Goldman Sachs dispose de bureaux dans les plus importantes places financières dont New York, Londres, Tokyo, Paris. Goldman Sachs propose des activités de conseil en fusion-acquisition, de financement d'entreprise et des investissements de capitaux et le commerce de biens. L'établissement financier s'est fait connaître du public pour sa fabrication de produits dérivés financiers pendant la crise des subprimes et la crise de la dette grecque, qui ont contribué à la crise financière de 2007 à 2011.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Les activités de Goldman Sachs sont divisées en cinq grands pôles : la banque d’investissement, les marchés de capitaux, l’investissement et les prêts, la gestion d’actifs et la recherche. De 8,2 milliards de dollars en 2005, le revenu net avant impôt de la banque est passé à 19,8 milliards en 2009. Les opérations de trading représentent 75 % des 45 milliards de dollars de revenus de Goldman Sachs en 2009. Selon Lloyd Blankfein, Goldman Sachs est un Market maker qui réalise 10 à 15 % de ses activités pour son propre compte."
+   },
+   {
+    "titre": "Les activités de marchés",
+    "texte": "Les équipes de Goldman Sachs conseillent une clientèle institutionnelle globale lors de l’achat et de la vente d’instruments financiers sur les marchés de capitaux. Goldman Sachs leur permet d’intervenir sur l’ensemble des classes d’actifs et sur les principaux marchés dans le monde. Le département compensation fournit à ses clients un accès direct aux actions et aux produits dérivés de toutes les bourses mondiales. Les activités de Prime Brokerage de Goldman Sachs permettent à leurs clients Hedge Fund de gérer leurs risques, de contrôler la performance de leurs portefeuilles et de financer leurs activités."
+   }
+  ]
+ },
  "yahoo": {
   "secteur": "Financial Services",
   "industrie": "Capital Markets",
@@ -8,16 +25,21 @@
   "site": "https://www.goldmansachs.com",
   "dirigeant": "Mr. David M. Solomon (Chairman & CEO)",
   "resume_en": "The Goldman Sachs Group, Inc., a financial institution, provides a range of financial services for corporations, financial institutions, governments, and individuals in the Americas, Europe, the Middle East, Africa, and Asia. It operates through three segments: Global Banking & Markets, Asset & Wealth Management, and Platform Solutions. The Global Banking & Markets segment provides financial advisory services, including strategic advisory assignments related to mergers and acquisitions, divestitures, corporate defense activities, restructurings, and spin-offs; equity and debt underwriting of public offerings and private placements; relationship lending and acquisition financing; secured lending through structured credit and asset-backed lending, such as warehouse, residential and commercial mortgage, corporate, consumer, auto, and student loans; financing through securities purchased under agreements to resell; and commodity financing through structured transactions. This segment also offers client execution activities for cash and derivative instruments; credit and interest rate products; and provision of mortgages, currencies, commodities, and equities related products.",
-  "capitalisation": 231206289408,
+  "capitalisation": 229242060800,
   "chiffre_affaires": 71036002304,
   "resultat_net": 21241999360,
   "marge_nette": 0.31208,
   "marge_operationnelle": 0.39498,
   "croissance_ca": 0.233,
+  "croissance_bpa": 0.388,
   "roe": 0.17712,
+  "cours_ref": 794.78,
+  "objectif": 1013.8571,
+  "recommandation": "buy",
+  "nb_analystes": 21,
   "dette_fp": 7.5601400000000005,
-  "per": 11.525377,
-  "per_prev": 10.781419,
+  "per": 11.427463,
+  "per_prev": 10.689824,
   "rendement_div": 0.022053147,
   "beta": 1.285,
   "devise_comptes": "USD"

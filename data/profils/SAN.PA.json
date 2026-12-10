@@ -4,6 +4,7 @@
   "titre": "Sanofi",
   "url": "https://fr.wikipedia.org/wiki/Sanofi",
   "description_courte": "entreprise pharmaceutique française",
+  "langue": "fr",
   "resume": "Sanofi est une entreprise transnationale française dont les activités incluent la pharmacie (notamment des médicaments de prescription dans les domaines du diabète, des maladies rares, de la sclérose en plaques et de l'oncologie et des produits de santé grand public) et la fabrication de vaccins. Dans le secteur de la santé, Sanofi occupe le troisième rang mondial en termes de chiffre d'affaires (34,46 milliards d'euros en 2018), mais seulement le onzième pour la capitalisation boursière (138.160 milliards de dollars en 2025). Sanofi réalise 72,6 % de son chiffre d'affaires hors d'Europe et emploie plus de 100 000 personnes dans une centaine de pays (dont 25 400 en France). Très rentable, elle a distribué 3,773 milliards d'euros de dividendes à ses actionnaires en 2018 sur un résultat net de 6,82 milliards d'euros. Troisième capitalisation boursière de la Bourse de Paris (99 milliards d'euros, fin 2018, derrière TotalEnergies et le groupe LVMH), elle est détenue à hauteur de 9,48 % par L'Oréal. Première entreprise française en matière de recherche et développement, Sanofi a investi 5,894 milliards d'euros dans ce domaine en 2018 (17,1 % du CA).",
   "activites": [
    {
@@ -31,10 +32,15 @@
   "marge_nette": 0.081949994,
   "marge_operationnelle": 0.22275999,
   "croissance_ca": 0.157,
+  "croissance_bpa": 0.094,
   "roe": 0.057150003,
+  "cours_ref": 97.3,
+  "objectif": 109.29524,
+  "recommandation": "buy",
+  "nb_analystes": 21,
   "dette_fp": 0.27094999999999997,
   "per": 28.121387,
-  "per_prev": 10.38945,
+  "per_prev": 10.2692375,
   "rendement_div": 0.0,
   "beta": 0.175,
   "devise_comptes": "EUR"

@@ -1,5 +1,18 @@
 {
  "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Southern Company",
+  "url": "https://fr.wikipedia.org/wiki/Southern_Company",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Southern Company ( NYSE : SO ) est une entreprise du secteur énergétique américain dont les principales activités sont la production, le transport et distribution de l'électricité, principalement dans le Sud-est des États-Unis. La société, dont le siège social est situé à Atlanta, occupe le quatrième rang parmi les plus importantes sociétés de services publics aux États-Unis. Ses ventes d'électricité ont atteint 186,1 térawatts-heures en 2009 et la puissance installée totale de ses centrales s'établissait à 42 932 mégawatts. Ses quatre entreprises réglementées de distribution d'électricité desservent 4,4 millions de clients en Alabama, en Géorgie, en Floride et au Mississippi. Son réseau de distribution d'électricité s'étend sur 120 000 mi2 (310 800 km2) et comprend 27 000 mi (43 500 km) de lignes de distribution.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "La Southern est reconnue pour ses tarifs d'électricité inférieurs de 17 pour cent à la moyenne nationale, ainsi que pour le rétablissement rapide du service en cas de tempête. Au cours des dernières années, certaines pratiques de Southern ont toutefois soulevé la controverse, notamment sa position sur les changements climatiques ainsi que des allégations d'infractions au code de conduite de la Federal Energy Regulatory Commission, qui réglemente l'industrie de l'électricité aux États-Unis. Ainsi, la filiale de commercialisation d'électricité de la Southern, Southern Power, a été accusée d'accorder un traitement préférentiel à Georgia Power, un distributeur réglementé appartenant au même groupe, lors d'un d'appel d'offres pour un contrat d'approvisionnement. Southern a accepté de payer une amende et de renforcer la séparation fonctionnelle entre ses activités de gros et de détail."
+   }
+  ]
+ },
  "yahoo": {
   "secteur": "Utilities",
   "industrie": "Utilities - Regulated Electric",
@@ -8,17 +21,22 @@
   "site": "https://www.southerncompany.com",
   "dirigeant": "Mr. Christopher C. Womack (CEO, President & Chairman)",
   "resume_en": "The Southern Company, through its subsidiaries, engages in the sale of electricity. The company offers electric service to retail customers and wholesale customers; and energy-related products and services to natural gas choice markets. It also develops, constructs, acquires, owns, operates, and manages power generation assets, as well as battery energy storage projects; sells electricity at market-based rates in the wholesale market; and deploys microgrids for commercial, industrial, governmental, and utility customers. In addition, the company is involved in the distribution of natural gas in Illinois, Georgia, Virginia, and Tennessee; distributes energy and resilience solutions; and invests in telecommunications. The Southern Company was incorporated in 1945 and is headquartered in Atlanta, Georgia.",
-  "capitalisation": 109271719936,
+  "capitalisation": 109312466944,
   "chiffre_affaires": 31199000576,
   "ebitda": 14727000064,
   "resultat_net": 4992999936,
   "marge_nette": 0.16003999,
   "marge_operationnelle": 0.27376,
   "croissance_ca": 0.13,
+  "croissance_bpa": 0.143,
   "roe": 0.11897001,
+  "cours_ref": 93.89,
+  "objectif": 98.45,
+  "recommandation": "hold",
+  "nb_analystes": 20,
   "dette_fp": 1.68493,
-  "per": 21.428082,
-  "per_prev": 19.016043,
+  "per": 21.436073,
+  "per_prev": 19.023132,
   "rendement_div": 0.0317326,
   "beta": 0.283,
   "devise_comptes": "USD"

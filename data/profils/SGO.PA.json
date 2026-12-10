@@ -4,6 +4,7 @@
   "titre": "Saint-Gobain",
   "url": "https://fr.wikipedia.org/wiki/Saint-Gobain",
   "description_courte": "entreprise française spécialisée dans la production, la transformation et distribution de matériaux",
+  "langue": "fr",
   "resume": "Saint-Gobain est une entreprise française spécialisée dans la production, la transformation et distribution de matériaux. Fondée en 1665 par Jean-Baptiste Colbert (1619-1683) sous le nom de Manufacture royale des glaces, l'entreprise est présente dans 76 pays et emploie en 2021 près de 166 000 personnes. Depuis 2019, le siège social de l’entreprise se trouve à La Défense, 12 place de l’Iris, dans la commune de Courbevoie (92400).",
   "activites": [
    {
@@ -27,7 +28,12 @@
   "marge_nette": 0.057779998,
   "marge_operationnelle": 0.107650004,
   "croissance_ca": -0.011,
+  "croissance_bpa": -0.12,
   "roe": 0.11038999,
+  "cours_ref": 73.82,
+  "objectif": 92.90588,
+  "recommandation": "buy",
+  "nb_analystes": 17,
   "dette_fp": 0.66318,
   "per": 13.695733,
   "per_prev": 11.193821,

@@ -4,6 +4,7 @@
   "titre": "Engie",
   "url": "https://fr.wikipedia.org/wiki/Engie",
   "description_courte": "entreprise française du secteur de l'énergie",
+  "langue": "fr",
   "resume": "Engie est un groupe industriel énergétique français. Son principal actionnaire est l'État français, qui détenait, fin 2025, un peu moins d'un quart de son capital. Le groupe naît le 22 juillet 2008 d'une fusion entre Gaz de France (GDF) et Suez. En avril 2015, le groupe annonce le changement de son nom commercial, « GDF Suez » devenant « Engie », dénomination sociale du groupe à partir du 29 juillet 2015. En 2016, le groupe s'engage dans une profonde mutation visant la transition énergétique et le numérique. Sa stratégie industrielle évolue, marquée par les changements de gouvernance. En 2021, Engie compte 101 000 salariés. En 2022, le groupe a réalisé un chiffre d'affaires de 93,9 milliards d'euros, en hausse de 62,2 %. Coté à Bruxelles, Luxembourg et Paris, le groupe est présent dans les indices boursiers CAC 40, BEL20 et Euronext 100.",
   "activites": [
    {
@@ -35,7 +36,12 @@
   "marge_nette": 0.05989,
   "marge_operationnelle": 0.12692,
   "croissance_ca": -0.036,
+  "croissance_bpa": 0.143,
   "roe": 0.12218001,
+  "cours_ref": 26.17,
+  "objectif": 30.13333,
+  "recommandation": "buy",
+  "nb_analystes": 18,
   "dette_fp": 1.4377000000000002,
   "per": 16.055214,
   "per_prev": 12.105429,

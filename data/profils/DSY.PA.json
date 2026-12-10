@@ -4,6 +4,7 @@
   "titre": "Dassault Systèmes",
   "url": "https://fr.wikipedia.org/wiki/Dassault_Syst%C3%A8mes",
   "description_courte": "éditeur de logiciels spécialisé dans la conception 3D, le maquettisme numérique 3D et les solutions pour la gestion du cycle de vie d’un produit",
+  "langue": "fr",
   "resume": "Dassault Systèmes est un éditeur de logiciel spécialisé dans la conception 3D, le maquettisme numérique 3D et les solutions pour la gestion du cycle de vie d’un produit (PLM). Créé en 1981 pour informatiser la conception d'avions, Dassault Systèmes, s'appuyant sur l'idée de « virtualisation du monde », a étendu son activité dans le développement et la commercialisation de logiciels professionnels pour tous les domaines, aussi bien industriels (aéronautique et défense, ingénierie et construction, énergie, biens de consommation, etc.) que concernant, entre autres, l'architecture ou les sciences de la vie. En 2015, Dassault Systèmes est le premier éditeur de logiciel français quant au chiffre d'affaires et le deuxième européen après l'allemand SAP. L'entreprise a son siège social à Vélizy-Villacoublay, dans la partie nord du pôle technologique Paris-Saclay.",
   "activites": [
    {
@@ -27,7 +28,12 @@
   "marge_nette": 0.21270001,
   "marge_operationnelle": 0.25524,
   "croissance_ca": 0.063,
+  "croissance_bpa": 0.099,
   "roe": 0.14895001,
+  "cours_ref": 22.78,
+  "objectif": 25.61053,
+  "recommandation": "hold",
+  "nb_analystes": 19,
   "dette_fp": 0.28579,
   "per": 23.010101,
   "per_prev": 15.698003,

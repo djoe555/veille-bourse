@@ -4,6 +4,7 @@
   "titre": "TotalEnergies",
   "url": "https://fr.wikipedia.org/wiki/TotalEnergies",
   "description_courte": "compagnie multinationale française de production et de fourniture d'hydrocarbures",
+  "langue": "fr",
   "resume": "TotalEnergies SE , ancienne Compagnie française des pétroles (CFP), puis Total, est une multinationale française de production et de fourniture d’hydrocarbures et d’autres sources d’énergies : pétrole et biocarburants, gaz naturel et gaz verts, énergies renouvelables et électricité. Ses activités couvrent l'ensemble de la chaîne de production, de l'extraction du pétrole brut et du gaz naturel, aux activités de raffinage, de pétrochimie, de distribution commerciale, de production d'électricité, jusqu'au transport et stockage de dioxyde de carbone. Fondée en 1924 sous la présidence d'Ernest Mercier sous le nom de « Compagnie française des pétroles », son premier directeur fut Louis Tronchère. Son siège social se situe depuis les années 1980 dans le quartier d'affaires de La Défense. TotalEnergies est fréquemment mise en cause pour les émissions de gaz à effet de serre de ses activités pétrolières et gazières, responsables du changement climatique. L'entreprise débourse plusieurs dizaines de millions d'euros chaque année, d'une part en lobbying pour contrer les politiques climatiques, d'autre part en communication en faveur de ses investissements dans les énergies renouvelables.",
   "activites": [
    {
@@ -35,10 +36,15 @@
   "marge_nette": 0.10456,
   "marge_operationnelle": 0.16996,
   "croissance_ca": 0.411,
+  "croissance_bpa": 1.232,
   "roe": 0.17828,
+  "cours_ref": 79.77,
+  "objectif": 93.35492,
+  "recommandation": "buy",
+  "nb_analystes": 22,
   "dette_fp": 0.46122,
   "per": 9.25406,
-  "per_prev": 7.597194,
+  "per_prev": 7.6073256,
   "rendement_div": 0.050265793,
   "beta": 0.069,
   "devise_comptes": "USD"

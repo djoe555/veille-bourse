@@ -4,6 +4,7 @@
   "titre": "Fortum",
   "url": "https://fr.wikipedia.org/wiki/Fortum",
   "description_courte": "entreprise finlandaise du secteur de l'énergie",
+  "langue": "fr",
   "resume": "Fortum est l’un des principaux producteurs nordiques d’énergie. L’entreprise basée à Espoo, en Finlande, produit, distribue et vend de l’électricité dans 14 pays d’Europe du Nord, le pourtour de la Baltique et la Russie Occidentale. L’énergie hydraulique (41 %) et nucléaire (31,5 % pour l'Europe et la Russie) sont les deux principaux types d’énergie produits et gérés par Fortum. Fortum est cotée sur à la bourse NASDAQ OMX Helsinki, et est actuellement le seul énergéticien nordique enregistré au Dow Jones Sustainability Index (DJSI).",
   "activites": [
    {
@@ -27,7 +28,12 @@
   "marge_nette": 0.14208001,
   "marge_operationnelle": 0.17257,
   "croissance_ca": 0.199,
+  "croissance_bpa": -0.404,
   "roe": 0.099709995,
+  "cours_ref": 22.75,
+  "objectif": 23.46842,
+  "recommandation": "hold",
+  "nb_analystes": 19,
   "dette_fp": 0.52576,
   "per": 25.277779,
   "per_prev": 19.74295,

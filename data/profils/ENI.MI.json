@@ -4,6 +4,7 @@
   "titre": "Eni",
   "url": "https://fr.wikipedia.org/wiki/Eni",
   "description_courte": "entreprise pétrolière italienne",
+  "langue": "fr",
   "resume": "L'Ente nazionale idrocarburi (Eni) est une société italienne d'hydrocarbures créée en 1953 sous la présidence d’Enrico Mattei. Elle a été privatisée en 1998. L’État italien conserve une minorité du capital (environ 30 %). Elle est présente dans les secteurs du pétrole, du gaz naturel, de la pétrochimie, de la biochimie, de la production et la commercialisation d’énergie électrique à partir de combustibles fossiles, de cogénération et de sources renouvelables. Présente dans 62 pays, son effectif est de 32 349 salariés. Son chiffre d’affaires s’est élevé à 82,20 milliards d’euros en 2025. Eni, première société italienne par sa capitalisation boursière, est en 2008 le cinquième groupe pétrolier mondial (par chiffre d’affaires) derrière ExxonMobil, BP, Shell et TotalEnergies. En 2025, Eni se classe à la 104e place dans la liste des entreprises mondiales de Fortune 500 par le chiffre d'affaires et à la 205e place dans la liste de Forbes Global 2000 pour capitalisation boursière. Eni figurait aussi dans le Top 100 Global Energy Leaders de Thomson Reuters et dans le Top 25 de Thomson Reuters pour le secteur Oil & Gas. Eni est dirigé par Giuseppina Di Foggia (président depuis le 6 mai 2026) et Claudio Descalzi (directeur général depuis le 9 mai 2014).",
   "activites": [
    {
@@ -27,7 +28,12 @@
   "marge_nette": 0.079,
   "marge_operationnelle": 0.08464,
   "croissance_ca": 0.267,
+  "croissance_bpa": 3.438,
   "roe": 0.1314,
+  "cours_ref": 24.55,
+  "objectif": 28.34545,
+  "recommandation": "buy",
+  "nb_analystes": 22,
   "dette_fp": 0.69219,
   "per": 16.70068,
   "per_prev": 8.328951,

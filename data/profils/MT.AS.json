@@ -4,6 +4,7 @@
   "titre": "ArcelorMittal",
   "url": "https://fr.wikipedia.org/wiki/ArcelorMittal",
   "description_courte": "entreprise multinationale du secteur sidérurgique",
+  "langue": "fr",
   "resume": "ArcelorMittal est un groupe sidérurgique mondial. Son siège social est installé à Luxembourg. En 2021, il est le deuxième plus important producteur d'acier au monde, avec 79,26 millions de tonnes produites. Il est classé 156e dans le classement 2016 Fortune Global 500 des plus grandes sociétés du monde. Le groupe est né en 2006, de l'OPA de Mittal Steel Company sur Arcelor. En 2022, le groupe emploie 154 352 salariés, dont 38 % en Europe.",
   "activites": [
    {
@@ -28,6 +29,10 @@
   "marge_operationnelle": 0.03235,
   "croissance_ca": 0.052,
   "roe": 0.018339999,
+  "cours_ref": 56.3,
+  "objectif": 71.369514,
+  "recommandation": "buy",
+  "nb_analystes": 14,
   "dette_fp": 0.24201,
   "per": 47.711864,
   "per_prev": 8.794549,

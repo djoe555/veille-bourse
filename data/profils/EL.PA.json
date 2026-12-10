@@ -4,6 +4,7 @@
   "titre": "EssilorLuxottica",
   "url": "https://fr.wikipedia.org/wiki/EssilorLuxottica",
   "description_courte": "multinationale franco-italienne de lunetterie et d'équipements optiques",
+  "langue": "fr",
   "resume": "EssilorLuxottica est une multinationale franco-italienne fondée le 1er octobre 2018 par la fusion du français Essilor et de l'italien Luxottica. C'est le groupe leader dans la conception, la production et la commercialisation de verres ophtalmiques (Varilux, Crizal, etc), d'équipements optiques, de lunettes de vue et de lunettes de soleil (Ray-Ban, Oakley, Persol, etc). L'entreprise réalise un chiffre d'affaires de près de 20 milliards d'euros pour près de 1,5 milliard d'euros de bénéfices en 2021. La société est cotée sur le marché Euronext Paris. Avec une capitalisation boursière de 66 milliards d'euros au 25 mai 2022, c'est la 9e capitalisation du CAC 40 et la 20e de Euro Stoxx 50. Son siège est basé à Charenton-le-Pont près de Paris et à Milan.",
   "activites": [
    {
@@ -27,7 +28,12 @@
   "marge_nette": 0.085159995,
   "marge_operationnelle": 0.12815,
   "croissance_ca": 0.057,
+  "croissance_bpa": 0.123,
   "roe": 0.06723,
+  "cours_ref": 170.45,
+  "objectif": 215.21739,
+  "recommandation": "buy",
+  "nb_analystes": 23,
   "dette_fp": 0.38359000000000004,
   "per": 31.859814,
   "per_prev": 21.630518,

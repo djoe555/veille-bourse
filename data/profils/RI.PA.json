@@ -4,6 +4,7 @@
   "titre": "Pernod Ricard",
   "url": "https://fr.wikipedia.org/wiki/Pernod_Ricard",
   "description_courte": "entreprise française spécialisée dans la fabrication et la distribution de vins et spiritueux",
+  "langue": "fr",
   "resume": "Pernod Ricard est une entreprise française fondée en décembre 1975 par la fusion de Pernod et de Ricard. Le groupe est spécialisé dans la fabrication et la distribution de vins et spiritueux. Coté en bourse, il commercialise de nombreuses marques d'alcool, dont le pastis Ricard, le rhum Malibu, les whiskys Jameson, Chivas, Ballantine’s et la vodka Absolut. Pernod Ricard est le numéro deux mondial des spiritueux, se positionnant derrière l'anglais Diageo (Guinness, Johnnie Walker, Smirnoff), et devant le porto-ricain Bacardí-Martini. Son siège est situé cours Paul-Ricard à Paris 8e.",
   "activites": [
    {
@@ -31,7 +32,12 @@
   "marge_nette": 0.12792,
   "marge_operationnelle": 0.25702,
   "croissance_ca": -0.132,
+  "croissance_bpa": -0.478,
   "roe": 0.07563,
+  "cours_ref": 71.44,
+  "objectif": 80.07895,
+  "recommandation": "buy",
+  "nb_analystes": 19,
   "dette_fp": 0.76644,
   "per": 14.97694,
   "per_prev": 12.110507,

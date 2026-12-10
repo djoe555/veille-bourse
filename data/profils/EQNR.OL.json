@@ -4,6 +4,7 @@
   "titre": "Equinor",
   "url": "https://fr.wikipedia.org/wiki/Equinor",
   "description_courte": "compagnie pétrolière norvégienne",
+  "langue": "fr",
   "resume": "Equinor Asa (auparavant Statoil et StatoilHydro) est une compagnie d'énergie pétrolière et éolienne norvégienne fondée en 1972. C'est la plus grande entreprise de Norvège avec environ 29 000 employés. Equinor est coté à la bourse d'Oslo et au NYSE, néanmoins l'État norvégien détient toujours la majorité de la société, avec 70,26 % des actions, dont 3,26 % par Folketrygdfondet, le fonds national d'assurances. Le siège d'Equinor est situé dans la capitale norvégienne du pétrole, Stavanger. Le nom Equinor vient de la volonté de la compagnie de promouvoir l'équité (Equi) et ses origines scandinaves et nordiques (Nor). L'ancien nom, Statoil, venait d'une contraction de « State oil », ou Pétrole d'État, ce qui renvoyait l’image d’une société tournée exclusivement vers les énergies fossiles.",
   "activites": []
  },
@@ -23,6 +24,10 @@
   "marge_operationnelle": 0.32107,
   "croissance_ca": 0.266,
   "roe": 0.27569,
+  "cours_ref": 388.8,
+  "objectif": 420.77338,
+  "recommandation": "hold",
+  "nb_analystes": 25,
   "dette_fp": 0.65923,
   "per": 8.316577,
   "per_prev": 8.184815,

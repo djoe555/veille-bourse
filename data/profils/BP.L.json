@@ -4,6 +4,7 @@
   "titre": "BP (entreprise)",
   "url": "https://fr.wikipedia.org/wiki/BP_(entreprise)",
   "description_courte": "compagnie britannique du secteur pétrolier",
+  "langue": "fr",
   "resume": "La société BP est une compagnie britannique de recherche, d'extraction, de raffinage et de vente de pétrole fondée en 1909, anciennement nommée Anglo-Persian Oil Company (APOC-1909), puis Anglo-Iranian Oil Company (AIOC-1935), puis British Petroleum Company (BP-1954), puis BPAmoco (2001), avant d'être renommée BP (2002). Après ses fusions avec Amoco, Atlantic Richfield (Arco) et Burmah Castrol, elle devient la plus grande société du Royaume-Uni et la troisième compagnie pétrolière mondiale. La division BP de Londres est évaluée à environ cinquante milliards de dollars (environ trente-neuf milliards d'euros). Internationalement, BP est présente dans plus de cent pays et emploie environ 79 700 personnes en 2010. Depuis 2010, l'image de l'entreprise a souffert de la mauvaise publicité due à l'explosion de l'une de ses plates-formes pétrolières, Deepwater Horizon qui coûta la vie à 11 personnes le 20 avril 2010. Elle est considérée comme l'une des plus importantes catastrophes écologiques liées à l'exploitation du pétrole de l'Histoire, et qui lui a valu une amende record de 4,5 milliards de dollars (janvier 2013). Néanmoins, la même année, malgré une perte de bénéfices, elle affichait un chiffre d'affaires de 308,928 milliards de dollars américains, la classant au 4e rang des plus grandes entreprises mondiales selon leur chiffre d'affaires.",
   "activites": [
    {
@@ -27,7 +28,12 @@
   "marge_nette": 0.03839,
   "marge_operationnelle": 0.13411,
   "croissance_ca": 0.414,
+  "croissance_bpa": 3.05,
   "roe": 0.13424,
+  "cours_ref": 570.1,
+  "objectif": 674.8224,
+  "recommandation": "buy",
+  "nb_analystes": 18,
   "dette_fp": 0.87465,
   "per": 21.926924,
   "per_prev": 7.791075,

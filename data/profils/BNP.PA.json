@@ -4,6 +4,7 @@
   "titre": "BNP Paribas",
   "url": "https://fr.wikipedia.org/wiki/BNP_Paribas",
   "description_courte": "groupe bancaire français",
+  "langue": "fr",
   "resume": "BNP Paribas ou simplement BNP est une banque française qui propose des services financiers à l'échelle internationale. En 2024, d'après S&P Global, elle est la plus grande banque française en termes d'actifs et la huitième plus grande au monde. Le groupe est issu de la fusion en avril 2000 entre la Banque nationale de Paris, elle-même née en 1965 de la fusion de la Banque nationale pour le commerce et l'industrie (BNCI) et du Comptoir national d'escompte de Paris (CNEP), et de la banque Paribas, établissement né au cours du XIXe siècle. Avec plus de 180 000 employés en décembre 2025, la banque est organisée selon trois grands domaines d'activités : services bancaires pour particuliers et commerçants, services d'investissement et de protection, services bancaires pour entreprises et institutions. BNP Paribas est cotée à la Bourse de Paris sur l'indice boursier du CAC 40.",
   "activites": [
    {
@@ -34,7 +35,12 @@
   "marge_nette": 0.26556,
   "marge_operationnelle": 0.3729,
   "croissance_ca": 0.097,
+  "croissance_bpa": 0.082,
   "roe": 0.109139994,
+  "cours_ref": 92.97,
+  "objectif": 121.49789,
+  "recommandation": "buy",
+  "nb_analystes": 19,
   "per": 8.056326,
   "per_prev": 7.1790676,
   "rendement_div": 0.06118789,

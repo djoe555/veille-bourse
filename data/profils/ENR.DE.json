@@ -4,6 +4,7 @@
   "titre": "Siemens Energy",
   "url": "https://fr.wikipedia.org/wiki/Siemens_Energy",
   "description_courte": "entreprise allemande de génie électrique et de technologie énergétique",
+  "langue": "fr",
   "resume": "Siemens Energy (prononcé : /ˈziːmɛns ˈenədʒi/) est une multinationale allemande spécialisée dans la fabrication de centrales électriques notamment thermiques mais également renouvelables via sa participation dans Siemens Gamesa. Elle est indépendante de son ancienne société mère Siemens AG (qui en détient 17,11 %), depuis une scission progressive depuis 2020. Elle est également présente dans la fabrication d'éléments présents pour le transport d’énergie ou encore pour l'exploitation, la transformation et le transport du pétrole et du gaz.",
   "activites": [
    {
@@ -27,9 +28,14 @@
   "marge_nette": 0.08550999,
   "marge_operationnelle": 0.11541,
   "croissance_ca": 0.23,
+  "croissance_bpa": 6.738,
   "roe": 0.36879003,
+  "cours_ref": 125.34,
+  "objectif": 190.1811,
+  "recommandation": "buy",
+  "nb_analystes": 27,
   "dette_fp": 0.25393,
-  "per": 27.668873,
+  "per": 28.681923,
   "per_prev": 14.137998,
   "rendement_div": 0.017871018,
   "beta": 1.868,

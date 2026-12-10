@@ -4,6 +4,7 @@
   "titre": "Safran (entreprise)",
   "url": "https://fr.wikipedia.org/wiki/Safran_(entreprise)",
   "description_courte": "groupe industriel et technologique français",
+  "langue": "fr",
   "resume": "Safran est un groupe industriel et technologique français, présent au niveau international dans les domaines de l’aéronautique, de l'espace et de la défense. Il est créé en 2005 lors de la fusion entre Snecma et Sagem. Depuis septembre 2011, il est coté au CAC 40. Ses métiers sont la conception et la production de moteurs d’avions, d’hélicoptères et de fusées, d’équipements aéronautiques et de défense. Après l’absorption de Zodiac Aerospace en 2018, le groupe compte plus de 100 000 employés en 2025. Safran se classe en 2026 au 28e rang mondial pour la production d'armement et au quatrième rang des entreprises d'armement françaises.",
   "activites": [
    {
@@ -31,7 +32,12 @@
   "marge_nette": 0.11564,
   "marge_operationnelle": 0.13935,
   "croissance_ca": 0.16,
+  "croissance_bpa": -0.651,
   "roe": 0.2749,
+  "cours_ref": 317.1,
+  "objectif": 356.9565,
+  "recommandation": "buy",
+  "nb_analystes": 23,
   "dette_fp": 0.33744999999999997,
   "per": 32.860107,
   "per_prev": 25.292265,

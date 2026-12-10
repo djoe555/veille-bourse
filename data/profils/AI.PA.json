@@ -4,6 +4,7 @@
   "titre": "Air liquide (société)",
   "url": "https://fr.wikipedia.org/wiki/Air_liquide_(soci%C3%A9t%C3%A9)",
   "description_courte": "entreprise française produisant des gaz à visée industrielle ou médicale",
+  "langue": "fr",
   "resume": "Air liquide (AL), anciennement L'Air liquide, est un groupe industriel français d'envergure internationale, spécialiste des gaz industriels, c'est-à-dire des gaz pour l'industrie, la santé, l'environnement et la recherche. Il est présent dans soixante pays avec 66 300 employés, le groupe sert plus de 4 millions de clients et de patients. Le groupe Air liquide est coté à la Bourse de Paris et entre dans la composition de l'indice CAC 40, de l'Euro Stoxx 50 et du FTSE4Good. Deuxième groupe mondial dans le secteur depuis la fusion de Linde et Praxair en 2018, Air liquide était devenu en 2016 le premier groupe mondial à la suite du rachat de la société américaine Airgas. Linde et Air liquide dominent désormais le marché mondial des gaz industriels avec un troisième acteur Air Products, deux fois plus petit. Les autres acteurs mondiaux et régionaux sont Taiyo Nippon Sanso (Japon), Messer (Allemagne), PAG (Chine), Air Water (Japon) et Hangzhou Hangyang (Chine).",
   "activites": [
    {
@@ -31,7 +32,12 @@
   "marge_nette": 0.13087,
   "marge_operationnelle": 0.19676,
   "croissance_ca": 0.008,
+  "croissance_bpa": 0.007,
   "roe": 0.13967,
+  "cours_ref": 186.62,
+  "objectif": 204.025,
+  "recommandation": "strong_buy",
+  "nb_analystes": 20,
   "dette_fp": 0.63307,
   "per": 33.746834,
   "per_prev": 26.02234,

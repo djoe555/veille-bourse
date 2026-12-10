@@ -4,6 +4,7 @@
   "titre": "Santander (entreprise)",
   "url": "https://fr.wikipedia.org/wiki/Santander_(entreprise)",
   "description_courte": "banque",
+  "langue": "fr",
   "resume": "Santander est la première banque espagnole et l'une des principales d'Europe. Son siège social est basé dans la ville qui lui a donné son nom, Santander (Cantabrie), tandis que son siège opérationnel est installé à Boadilla del Monte (communauté de Madrid). Cotée à Madrid, Londres, Milan et New York, elle était dirigée de 1986 à 2014 par Emilio Botín, compte 182 958 salariés, 90,1 millions de clients et 13 390 à travers le monde. Banco Santander est concentré principalement sur neuf marchés : Espagne, Portugal, Allemagne, Royaume-Uni, Brésil, Mexique, Chili, Argentine et États-Unis d'Amérique. Elle est à son apogée en 2010 la sixième entreprise mondiale selon le Forbes Global 2000.",
   "activites": [
    {
@@ -26,7 +27,12 @@
   "marge_nette": 0.32578,
   "marge_operationnelle": 0.42141998,
   "croissance_ca": 0.088,
+  "croissance_bpa": -0.043,
   "roe": 0.13063,
+  "cours_ref": 10.55,
+  "objectif": 13.67952,
+  "recommandation": "buy",
+  "nb_analystes": 21,
   "per": 11.593407,
   "per_prev": 8.451291,
   "rendement_div": 0.023424428,

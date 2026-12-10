@@ -4,6 +4,7 @@
   "titre": "Thales",
   "url": "https://fr.wikipedia.org/wiki/Thales",
   "description_courte": "groupe d'électronique français spécialisé dans l'aérospatiale, la défense, la sécurité et le transport terrestre",
+  "langue": "fr",
   "resume": "Thales est un groupe d'électronique français spécialisé dans l'aérospatial, la défense, la sécurité et le transport terrestre dont le siège social se situe à Meudon (Hauts-de-Seine). Coté à la Bourse de Paris, présent dans 68 pays et employant 83 000 salariés au 9 février 2026, Thales est l'un des leaders mondiaux des équipements à destination des industries de l'aéronautique, de l'espace, de la défense, de la sécurité et des modes de transport. Les origines du groupe remontent à 1998 lorsque les branches spécialisées dans les activités militaires d'Alcatel, de Dassault Électronique et de Thomson-CSF sont réunies pour former une nouvelle société. Fin 2000, l’entreprise prend son nom actuel. Thales se classe en 2026 au 12e rang mondial pour la production d'armement et au deuxième rang des entreprises d'armement françaises.",
   "activites": [
    {
@@ -31,7 +32,12 @@
   "marge_nette": 0.06555,
   "marge_operationnelle": 0.10396,
   "croissance_ca": 0.067,
+  "croissance_bpa": -0.27,
   "roe": 0.19353001,
+  "cours_ref": 272.0,
+  "objectif": 285.1579,
+  "recommandation": "buy",
+  "nb_analystes": 19,
   "dette_fp": 0.69537,
   "per": 36.906376,
   "per_prev": 22.012028,

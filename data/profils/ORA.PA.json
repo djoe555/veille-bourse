@@ -4,6 +4,7 @@
   "titre": "Orange (entreprise)",
   "url": "https://fr.wikipedia.org/wiki/Orange_(entreprise)",
   "description_courte": "entreprise de télécommunications multinationale française",
+  "langue": "fr",
   "resume": "Orange est une entreprise française de télécommunications présente dans vingt-six pays. Orange est à l'origine une entreprise de télécommunications britannique devenue en 1999 la filiale de Mannesmann. En 2000, elle est rachetée par France Télécom, entreprise publique française. L'ancien monopole public français s'est donc internationalisé à la suite du rachat d'Orange et la plupart des marques du groupe France Télécom passent alors sous la marque Orange. Depuis février 2012 et le passage sous la marque Orange des activités de téléphonie fixe, la totalité des offres commercialisées par France Télécom utilise cette marque qui, le 1er juillet 2013, est devenue la nouvelle appellation du groupe. En 2025, Orange a réalisé un chiffre d'affaires de 40,4 milliards d'euros pour l'ensemble de ses activités, compte 340 millions de clients dans le monde et emploie près de 123 500 personnes, dont 67 600 en France.",
   "activites": [
    {
@@ -36,9 +37,13 @@
   "marge_operationnelle": 0.14292,
   "croissance_ca": 0.055,
   "roe": 0.14163,
+  "cours_ref": 15.575,
+  "objectif": 18.74706,
+  "recommandation": "buy",
+  "nb_analystes": 17,
   "dette_fp": 1.61477,
-  "per": 3.836207,
-  "per_prev": 14.066761,
+  "per": 3.817402,
+  "per_prev": 14.237396,
   "rendement_div": 0.04840271,
   "beta": 0.248,
   "devise_comptes": "EUR"

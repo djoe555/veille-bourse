@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Beiersdorf",
+  "url": "https://fr.wikipedia.org/wiki/Beiersdorf",
+  "description_courte": "entreprise allemande de cosmétiques & soins",
+  "langue": "fr",
+  "resume": "Beiersdorf AG (FWB : BEI) est une entreprise allemande présente dans les domaines de la cosmétique, de la dermo-cosmétique et des premiers soins. Avec un chiffre d'affaires supérieur à 9 milliards d'euros en 2023, le groupe est numéro 1 sur le marché du soin de la peau et se situe à la 7e place des acteurs de l'hygiène beauté . Présent dans le monde à travers 176 filiales, Beiersdorf est une entreprise cotée à la bourse de Francfort qui emploie 19 128 personnes et distribue ses produits dans plus de 180 pays sur les cinq continents. Aujourd'hui, le principal centre de recherche est situé à Hambourg et plus de 200 brevets sont déposés en moyenne chaque année. En tout, plus de 1 000 chercheurs développent les nouveaux produits de Beiersdorf. La société est cotée en bourse de Francfort et fait partie des indices Prime Standard et Dax 30.",
+  "activites": [
+   {
+    "titre": "Marques du groupe",
+    "texte": "Structuré autour d'une stratégie de développement reposant sur trois circuits de distribution spécifiques, le groupe Beiersdorf développe et fabrique ses produits au travers de treize grandes marques : Atrix DUO Elastoplast Eucerin Florena Futuro Hansaplast Labello (ou Liposan en Espagne) La Prairie Nivea 8x4 Tesa En France, les marques vendues sont : en grande distribution : Nivea, Labello (hygiène beauté) et Hansaplast (premiers soins et préservatifs), en pharmacie et parapharmacie : Eucerin et Nobacter (soin pour les peaux sensibles et atopiques) et Elastoplast (premiers soins), en magasin spécialisé (distribution sélective): La Prairie et Juvena (soin et parfum)."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Household & Personal Products",
+  "siege": "Hamburg, Germany",
+  "effectif": 22326,
+  "site": "https://www.beiersdorf.com",
+  "dirigeant": "Mr. Vincent  Warnery (CEO & Chairman of the Executive Board)",
+  "resume_en": "Beiersdorf Aktiengesellschaft, together with its subsidiaries, manufactures and distributes consumer goods in Europe, the United States, Africa, Asia, and Australia. The company operates through two segments: Consumer Business and Tesa Business. The Consumer Business Segment offers skin and body care products. The Tesa Business segment provides adhesive tapes and self-adhesive solutions for industries, craft businesses, and consumers. This segment also offers its system solutions to the automotive, consumer electronics, printing and packaging, and electrical systems sectors. It operates an online store. The company offers its products under the NIVEA, Eucerin, Hansaplast, La Prairie, Chantecaille, Coppertone, Labello / NIVEA Lip / Liposan, ATRIX, 8x4, HIDROFUGAL, tesa, SKIN STORIES, GAMMON, Aquaphor, Elastoplast, and CURITAS brand names, as well as regionally focused brands. Beiersdorf Aktiengesellschaft was founded in 1882 and is headquartered in Hamburg, Germany. Beiersdorf Aktiengesellschaft is a subsidiary of maxingvest ag. Beiersdorf Aktiengesellschaft operates as a subsidiary of Maxingvest GmbH & Co. KGaA.",
+  "capitalisation": 17266989056,
+  "chiffre_affaires": 9616000000,
+  "ebitda": 1580000000,
+  "resultat_net": 938000000,
+  "marge_nette": 0.097550005,
+  "marge_operationnelle": 0.13613,
+  "croissance_ca": -0.045,
+  "croissance_bpa": 0.019,
+  "roe": 0.10887,
+  "cours_ref": 79.18,
+  "objectif": 81.28571,
+  "recommandation": "hold",
+  "nb_analystes": 21,
+  "dette_fp": 0.01221,
+  "per": 18.543325,
+  "per_prev": 19.892473,
+  "rendement_div": 0.012444002,
+  "beta": 0.456,
+  "devise_comptes": "EUR"
+ }
+}

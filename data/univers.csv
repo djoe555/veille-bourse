@@ -1,0 +1,1474 @@
+ticker,nom,marche,devise,pays,secteur,indices
+ADS.DE,Adidas,EU,EUR,Allemagne,Luxe & consommation,DAX | Euro Stoxx 50
+AIXA.DE,Aixtron,EU,EUR,Allemagne,Semi-conducteurs,MDAX
+ALV.DE,Allianz,EU,EUR,Allemagne,Banques & assurance,DAX | Euro Stoxx 50
+AT1.DE,Aroundtown,EU,EUR,Allemagne,Immobilier & BTP,MDAX
+NDA.DE,Aurubis,EU,EUR,Allemagne,Matériaux & mines,MDAX
+BAS.DE,BASF,EU,EUR,Allemagne,Matériaux & mines,DAX | Euro Stoxx 50
+BMW.DE,BMW,EU,EUR,Allemagne,Automobile,DAX | Euro Stoxx 50
+BAYN.DE,Bayer,EU,EUR,Allemagne,Santé,DAX | Euro Stoxx 50
+BC8.DE,Bechtle,EU,EUR,Allemagne,Tech & logiciels,MDAX
+BFSA.DE,Befesa,EU,EUR,Allemagne,Autre,MDAX
+BEI.DE,Beiersdorf,EU,EUR,Allemagne,Luxe & consommation,DAX
+GBF.DE,Bilfinger,EU,EUR,Allemagne,Autre,MDAX
+BNR.DE,Brenntag,EU,EUR,Allemagne,Luxe & consommation,DAX
+EVD.DE,CTS Eventim,EU,EUR,Allemagne,Luxe & consommation,MDAX
+AFX.DE,Carl Zeiss Meditec,EU,EUR,Allemagne,Tech & logiciels,MDAX
+CBK.DE,Commerzbank,EU,EUR,Allemagne,Banques & assurance,DAX
+CON.DE,Continental,EU,EUR,Allemagne,Automobile,DAX
+DTG.DE,Daimler Truck,EU,EUR,Allemagne,Automobile,DAX
+DHER.DE,Delivery Hero,EU,EUR,Allemagne,Autre,MDAX
+DBK.DE,Deutsche Bank,EU,EUR,Allemagne,Banques & assurance,DAX | Euro Stoxx 50
+DB1.DE,Deutsche Börse,EU,EUR,Allemagne,Banques & assurance,DAX | Euro Stoxx 50
+DHL.DE,Deutsche Post,EU,EUR,Allemagne,"Industrie, défense & transport",DAX | Euro Stoxx 50
+DTE.DE,Deutsche Telekom,EU,EUR,Allemagne,Télécoms,DAX | Euro Stoxx 50
+EOAN.DE,E.ON,EU,EUR,Allemagne,Électricité & renouvelables,DAX
+EVK.DE,Evonik,EU,EUR,Allemagne,Autre,MDAX
+EVT.DE,Evotec,EU,EUR,Allemagne,Tech & logiciels,MDAX
+FRA.DE,Fraport,EU,EUR,Allemagne,Autre,MDAX
+FNTN.DE,Freenet,EU,EUR,Allemagne,Télécoms,MDAX
+FRE.DE,Fresenius,EU,EUR,Allemagne,Santé,DAX | MDAX
+FME.DE,Fresenius Medical Care,EU,EUR,Allemagne,Santé,DAX
+FPE3.DE,Fuchs Petrolub,EU,EUR,Allemagne,Autre,MDAX
+G1A.DE,GEA Group,EU,EUR,Allemagne,"Industrie, défense & transport",DAX | MDAX
+GXI.DE,Gerresheimer,EU,EUR,Allemagne,Matériaux & mines,MDAX
+HNR1.DE,Hannover Re,EU,EUR,Allemagne,Banques & assurance,DAX
+HEI.DE,Heidelberg Materials,EU,EUR,Allemagne,Immobilier & BTP,DAX
+HLE.DE,Hella,EU,EUR,Allemagne,Automobile,MDAX
+HFG.DE,HelloFresh,EU,EUR,Allemagne,Autre,MDAX
+HEN3.DE,Henkel,EU,EUR,Allemagne,Luxe & consommation,DAX
+HAG.DE,Hensoldt,EU,EUR,Allemagne,"Industrie, défense & transport",MDAX
+HOT.DE,Hochtief,EU,EUR,Allemagne,Immobilier & BTP,MDAX
+BOSS.DE,Hugo Boss,EU,EUR,Allemagne,Autre,MDAX
+IFX.DE,Infineon Technologies,EU,EUR,Allemagne,Tech & logiciels,DAX | Euro Stoxx 50
+JEN.DE,Jenoptik,EU,EUR,Allemagne,Autre,MDAX
+JUN3.DE,Jungheinrich,EU,EUR,Allemagne,"Industrie, défense & transport",MDAX
+SDF.DE,K+S,EU,EUR,Allemagne,Matériaux & mines,MDAX
+KGX.DE,KION Group,EU,EUR,Allemagne,Autre,MDAX
+KBX.DE,Knorr-Bremse,EU,EUR,Allemagne,Autre,MDAX
+KRN.DE,Krones,EU,EUR,Allemagne,Autre,MDAX
+LEG.DE,LEG Immobilien,EU,EUR,Allemagne,Immobilier & BTP,MDAX
+LXS.DE,Lanxess,EU,EUR,Allemagne,Autre,MDAX
+LHA.DE,Lufthansa,EU,EUR,Allemagne,"Industrie, défense & transport",MDAX
+MTX.DE,MTU Aero Engines,EU,EUR,Allemagne,"Industrie, défense & transport",DAX
+MBG.DE,Mercedes-Benz Group,EU,EUR,Allemagne,Automobile,DAX | Euro Stoxx 50
+MRK.DE,Merck,EU,EUR,Allemagne,Santé,DAX
+MUV2.DE,Munich Re,EU,EUR,Allemagne,Banques & assurance,DAX | Euro Stoxx 50
+NEM.DE,Nemetschek,EU,EUR,Allemagne,Tech & logiciels,MDAX
+NDX1.DE,Nordex,EU,EUR,Allemagne,Autre,MDAX
+PAH3.DE,Porsche SE,EU,EUR,Allemagne,Automobile,DAX
+PUM.DE,Puma,EU,EUR,Allemagne,Autre,MDAX
+QIA.DE,Qiagen,EU,EUR,Allemagne,Santé,DAX
+RRTL.DE,RTL Group,EU,EUR,Allemagne,Luxe & consommation,MDAX
+RWE.DE,RWE,EU,EUR,Allemagne,Électricité & renouvelables,DAX
+RAA.DE,Rational,EU,EUR,Allemagne,Autre,MDAX
+RDC.DE,Redcare Pharmacy,EU,EUR,Allemagne,Santé,MDAX
+RHM.DE,Rheinmetall,EU,EUR,Allemagne,"Industrie, défense & transport",DAX | Euro Stoxx 50
+SAP.DE,SAP,EU,EUR,Allemagne,Tech & logiciels,DAX | Euro Stoxx 50
+G24.DE,Scout24,EU,EUR,Allemagne,Autre,DAX | MDAX
+SIE.DE,Siemens,EU,EUR,Allemagne,"Industrie, défense & transport",DAX | Euro Stoxx 50
+ENR.DE,Siemens Energy,EU,EUR,Allemagne,Tech & logiciels,DAX | Euro Stoxx 50
+SHL.DE,Siemens Healthineers,EU,EUR,Allemagne,Santé,DAX
+WAF.DE,Siltronic,EU,EUR,Allemagne,Semi-conducteurs,MDAX
+STM.DE,Stabilus,EU,EUR,Allemagne,Automobile,MDAX
+SAX.DE,Ströer,EU,EUR,Allemagne,Luxe & consommation,MDAX
+SY1.DE,Symrise,EU,EUR,Allemagne,Matériaux & mines,DAX
+TEG.DE,TAG Tegernsee Immobilien und Beteiligung,EU,EUR,Allemagne,Immobilier & BTP,MDAX
+TUI1.DE,TUI,EU,EUR,Allemagne,Autre,MDAX
+TLX.DE,Talanx,EU,EUR,Allemagne,Immobilier & BTP,MDAX
+TMV.DE,TeamViewer,EU,EUR,Allemagne,Tech & logiciels,MDAX
+TKA.DE,ThyssenKrupp,EU,EUR,Allemagne,"Industrie, défense & transport",MDAX
+8TRA.DE,Traton,EU,EUR,Allemagne,Autre,MDAX
+UTDI.DE,United Internet,EU,EUR,Allemagne,Télécoms,MDAX
+VOW3.DE,Volkswagen Group,EU,EUR,Allemagne,Automobile,DAX
+VNA.DE,Vonovia,EU,EUR,Allemagne,Immobilier & BTP,DAX
+WCH.DE,Wacker Chemie,EU,EUR,Allemagne,Autre,MDAX
+ZAL.DE,Zalando,EU,EUR,Allemagne,Autre,DAX
+ABI.BR,Anheuser-Busch InBev,EU,EUR,Belgique,Luxe & consommation,Euro Stoxx 50
+ARGX.BR,Argenx,EU,EUR,Belgique,Santé,Euro Stoxx 50
+MAERSK-A.CO,A.P. Møller-Mærsk (class A),EU,DKK,Danemark,"Industrie, défense & transport",OMX Copenhague 25
+MAERSK-B.CO,A.P. Møller-Mærsk (class B),EU,DKK,Danemark,"Industrie, défense & transport",OMX Copenhague 25
+ALSYDB.CO,AL Sydbank,EU,DKK,Danemark,Banques & assurance,OMX Copenhague 25
+AMBU-B.CO,Ambu,EU,DKK,Danemark,Santé,OMX Copenhague 25
+CARL-B.CO,Carlsberg Group,EU,DKK,Danemark,Luxe & consommation,OMX Copenhague 25
+COLO-B.CO,Coloplast,EU,DKK,Danemark,Santé,OMX Copenhague 25
+DSV.CO,DSV,EU,DKK,Danemark,"Industrie, défense & transport",OMX Copenhague 25
+DANSKE.CO,Danske Bank,EU,DKK,Danemark,Banques & assurance,OMX Copenhague 25
+DEMANT.CO,Demant,EU,DKK,Danemark,Santé,OMX Copenhague 25
+FLS.CO,FLSmidth & Co.,EU,DKK,Danemark,Immobilier & BTP,OMX Copenhague 25
+GN.CO,GN Store Nord,EU,DKK,Danemark,Santé,OMX Copenhague 25
+GMAB.CO,Genmab,EU,DKK,Danemark,Santé,OMX Copenhague 25
+ISS.CO,ISS,EU,DKK,Danemark,"Industrie, défense & transport",OMX Copenhague 25
+JYSK.CO,Jyske Bank,EU,DKK,Danemark,Banques & assurance,OMX Copenhague 25
+NKT.CO,NKT,EU,DKK,Danemark,"Industrie, défense & transport",OMX Copenhague 25
+NOVO-B.CO,Novo Nordisk,EU,DKK,Danemark,Santé,OMX Copenhague 25
+NSIS-B.CO,Novonesis,EU,DKK,Danemark,Santé,OMX Copenhague 25
+PNDORA.CO,Pandora,EU,DKK,Danemark,Luxe & consommation,OMX Copenhague 25
+ROCK-B.CO,Rockwool International,EU,DKK,Danemark,Immobilier & BTP,OMX Copenhague 25
+RBREW.CO,Royal Unibrew,EU,DKK,Danemark,Luxe & consommation,OMX Copenhague 25
+TRYG.CO,Tryg,EU,DKK,Danemark,Banques & assurance,OMX Copenhague 25
+VWS.CO,Vestas Wind Systems,EU,DKK,Danemark,Autre,OMX Copenhague 25
+ZEAL.CO,Zealand Pharma,EU,DKK,Danemark,Santé,OMX Copenhague 25
+ORSTED.CO,Ørsted,EU,DKK,Danemark,Électricité & renouvelables,OMX Copenhague 25
+ACS.MC,ACS,EU,EUR,Espagne,Immobilier & BTP,IBEX 35
+AENA.MC,AENA,EU,EUR,Espagne,Autre,IBEX 35
+ANA.MC,Acciona,EU,EUR,Espagne,Immobilier & BTP,IBEX 35
+ANE.MC,Acciona Energía,EU,EUR,Espagne,Autre,IBEX 35
+ACX.MC,Acerinox,EU,EUR,Espagne,Matériaux & mines,IBEX 35
+AMS.MC,Amadeus IT Group,EU,EUR,Espagne,Autre,IBEX 35
+MTS.MC,ArcelorMittal,EU,EUR,Espagne,Matériaux & mines,IBEX 35
+BBVA.MC,BBVA,EU,EUR,Espagne,Banques & assurance,IBEX 35 | Euro Stoxx 50
+SAB.MC,Banco Sabadell,EU,EUR,Espagne,Banques & assurance,IBEX 35
+BKT.MC,Bankinter,EU,EUR,Espagne,Banques & assurance,IBEX 35
+CABK.MC,CaixaBank,EU,EUR,Espagne,Banques & assurance,IBEX 35
+CLNX.MC,Cellnex Telecom,EU,EUR,Espagne,Télécoms,IBEX 35
+ENG.MC,Enagás,EU,EUR,Espagne,Autre,IBEX 35
+ELE.MC,Endesa,EU,EUR,Espagne,Autre,IBEX 35
+FER.MC,Ferrovial,EU,EUR,Espagne,Autre,IBEX 35
+FDR.MC,Fluidra,EU,EUR,Espagne,Autre,IBEX 35
+GRF.MC,Grifols,EU,EUR,Espagne,Santé,IBEX 35
+IBE.MC,Iberdrola,EU,EUR,Espagne,Électricité & renouvelables,IBEX 35 | Euro Stoxx 50
+ITX.MC,Inditex,EU,EUR,Espagne,Luxe & consommation,IBEX 35 | Euro Stoxx 50
+IDR.MC,Indra,EU,EUR,Espagne,Tech & logiciels,IBEX 35
+COL.MC,Inmobiliaria Colonial,EU,EUR,Espagne,Immobilier & BTP,IBEX 35
+IAG.MC,International Airlines Group,EU,EUR,Espagne,Autre,IBEX 35
+ROVI.MC,Laboratorios Rovi,EU,EUR,Espagne,Santé,IBEX 35
+LOG.MC,Logista,EU,EUR,Espagne,"Industrie, défense & transport",IBEX 35
+MAP.MC,Mapfre,EU,EUR,Espagne,Banques & assurance,IBEX 35
+MRL.MC,Merlin Properties,EU,EUR,Espagne,Immobilier & BTP,IBEX 35
+NTGY.MC,Naturgy,EU,EUR,Espagne,Autre,IBEX 35
+PUIG.MC,Puig,EU,EUR,Espagne,Autre,IBEX 35
+RED.MC,Redeia Corporación,EU,EUR,Espagne,Autre,IBEX 35
+REP.MC,Repsol,EU,EUR,Espagne,Pétrole & gaz,IBEX 35
+SCYR.MC,Sacyr,EU,EUR,Espagne,Immobilier & BTP,IBEX 35
+SAN.MC,Santander,EU,EUR,Espagne,Banques & assurance,IBEX 35 | Euro Stoxx 50
+SLR.MC,Solaria,EU,EUR,Espagne,Autre,IBEX 35
+TEF.MC,Telefónica,EU,EUR,Espagne,Télécoms,IBEX 35
+UNI.MC,Unicaja,EU,EUR,Espagne,Banques & assurance,IBEX 35
+ELISA.HE,Elisa,EU,EUR,Finlande,Télécoms,OMX Helsinki 25
+FORTUM.HE,Fortum,EU,EUR,Finlande,Électricité & renouvelables,OMX Helsinki 25
+HIAB.HE,Hiab,EU,EUR,Finlande,"Industrie, défense & transport",OMX Helsinki 25
+HUH1V.HE,Huhtamäki,EU,EUR,Finlande,"Industrie, défense & transport",OMX Helsinki 25
+KNEBV.HE,KONE,EU,EUR,Finlande,"Industrie, défense & transport",OMX Helsinki 25
+KALMAR.HE,Kalmar  B,EU,EUR,Finlande,"Industrie, défense & transport",OMX Helsinki 25
+KEMIRA.HE,Kemira,EU,EUR,Finlande,Matériaux & mines,OMX Helsinki 25
+KESKOB.HE,Kesko B,EU,EUR,Finlande,Luxe & consommation,OMX Helsinki 25
+KCR.HE,Konecranes,EU,EUR,Finlande,"Industrie, défense & transport",OMX Helsinki 25
+MANTA.HE,Mandatum,EU,EUR,Finlande,Banques & assurance,OMX Helsinki 25
+METSO.HE,Metso,EU,EUR,Finlande,"Industrie, défense & transport",OMX Helsinki 25
+NESTE.HE,Neste,EU,EUR,Finlande,Autre,OMX Helsinki 25
+NOKIA.HE,Nokia,EU,EUR,Finlande,Tech & logiciels,OMX Helsinki 25 | Euro Stoxx 50
+TYRES.HE,Nokian Tyres,EU,EUR,Finlande,Luxe & consommation,OMX Helsinki 25
+NDA-FI.HE,Nordea,EU,EUR,Finlande,Banques & assurance,OMX Helsinki 25 | Euro Stoxx 50
+ORNBV.HE,Orion,EU,EUR,Finlande,Santé,OMX Helsinki 25
+OUT1V.HE,Outokumpu,EU,EUR,Finlande,Matériaux & mines,OMX Helsinki 25
+QTCOM.HE,Qt Group,EU,EUR,Finlande,Tech & logiciels,OMX Helsinki 25
+SAMPO.HE,Sampo A,EU,EUR,Finlande,Banques & assurance,OMX Helsinki 25
+STERV.HE,Stora Enso R,EU,EUR,Finlande,Matériaux & mines,OMX Helsinki 25
+TIETO.HE,TietoEVRY,EU,EUR,Finlande,Tech & logiciels,OMX Helsinki 25
+UPM.HE,UPM-Kymmene,EU,EUR,Finlande,Matériaux & mines,OMX Helsinki 25
+VALMT.HE,Valmet,EU,EUR,Finlande,"Industrie, défense & transport",OMX Helsinki 25
+WRT1V.HE,Wärtsilä,EU,EUR,Finlande,"Industrie, défense & transport",OMX Helsinki 25
+ADP.PA,ADP,EU,EUR,France,Autre,SBF 120
+AC.PA,Accor,EU,EUR,France,Luxe & consommation,CAC 40 | SBF 120
+ADOC.PA,Adocia,EU,EUR,France,Autre,SBF 120
+AF.PA,Air France-KLM,EU,EUR,France,Autre,SBF 120 | CAC Mid 60
+AI.PA,Air Liquide,EU,EUR,France,Pétrole & gaz,CAC 40 | SBF 120 | Euro Stoxx 50
+AIR.PA,Airbus,EU,EUR,France,"Industrie, défense & transport",CAC 40 | DAX | Euro Stoxx 50
+ALO.PA,Alstom,EU,EUR,France,Autre,SBF 120
+ALTA.PA,Altarea,EU,EUR,France,Autre,SBF 120
+ATE.PA,Alten,EU,EUR,France,Autre,SBF 120 | CAC Mid 60
+ANTIN.PA,Antin Infrastructure Partners,EU,EUR,France,Autre,SBF 120
+ARG.PA,Argan,EU,EUR,France,Autre,SBF 120 | CAC Mid 60
+AKE.PA,Arkema,EU,EUR,France,Autre,SBF 120
+PRC.PA,Artprice,EU,EUR,France,Autre,SBF 120
+ATO.PA,Atos,EU,EUR,France,Autre,SBF 120 | CAC Mid 60
+CS.PA,Axa,EU,EUR,France,Banques & assurance,CAC 40 | SBF 120 | Euro Stoxx 50
+AYV.PA,Ayvens,EU,EUR,France,Autre,SBF 120 | CAC Mid 60
+BNP.PA,BNP Paribas,EU,EUR,France,Banques & assurance,CAC 40 | SBF 120 | Euro Stoxx 50
+BB.PA,Bic,EU,EUR,France,Autre,SBF 120 | CAC Mid 60
+BOL.PA,Bolloré,EU,EUR,France,Autre,SBF 120 | CAC Mid 60
+EN.PA,Bouygues,EU,EUR,France,"Industrie, défense & transport",CAC 40 | SBF 120
+BVI.PA,Bureau Veritas,EU,EUR,France,"Industrie, défense & transport",CAC 40 | SBF 120
+CAP.PA,Capgemini,EU,EUR,France,Tech & logiciels,CAC 40 | SBF 120
+CARM.PA,Carmila,EU,EUR,France,Autre,SBF 120 | CAC Mid 60
+CA.PA,Carrefour,EU,EUR,France,Luxe & consommation,CAC 40 | SBF 120
+CO.PA,Casino,EU,EUR,France,Autre,SBF 120
+CLARI.PA,Clariane,EU,EUR,France,Autre,SBF 120 | CAC Mid 60
+COFA.PA,Coface,EU,EUR,France,Autre,SBF 120 | CAC Mid 60
+COV.PA,Covivio,EU,EUR,France,Autre,SBF 120 | CAC Mid 60
+ACA.PA,Crédit Agricole,EU,EUR,France,Banques & assurance,CAC 40
+DBV.PA,DBV Technologies,EU,EUR,France,Autre,CAC Mid 60
+BN.PA,Danone,EU,EUR,France,Luxe & consommation,CAC 40 | SBF 120 | Euro Stoxx 50
+AM.PA,Dassault Aviation,EU,EUR,France,Autre,SBF 120
+DSY.PA,Dassault Systèmes,EU,EUR,France,Tech & logiciels,CAC 40
+DBG.PA,Derichebourg,EU,EUR,France,Autre,SBF 120 | CAC Mid 60
+EDEN.PA,Edenred,EU,EUR,France,Autre,SBF 120
+FGR.PA,Eiffage,EU,EUR,France,"Industrie, défense & transport",CAC 40 | SBF 120
+ELIOR.PA,Elior,EU,EUR,France,Autre,SBF 120
+ELIS.PA,Elis,EU,EUR,France,Autre,SBF 120 | CAC Mid 60
+EMEIS.PA,Emeis,EU,EUR,France,Autre,SBF 120 | CAC Mid 60
+ENGI.PA,Engie,EU,EUR,France,Pétrole & gaz,CAC 40 | SBF 120 | Euro Stoxx 50
+ERA.PA,Eramet,EU,EUR,France,Autre,SBF 120 | CAC Mid 60
+EL.PA,EssilorLuxottica,EU,EUR,France,Santé,CAC 40 | SBF 120 | Euro Stoxx 50
+RF.PA,Eurazeo,EU,EUR,France,Autre,SBF 120 | CAC Mid 60
+ERF.PA,Eurofins Scientific,EU,EUR,France,Santé,CAC 40 | SBF 120
+ENX.PA,Euronext,EU,EUR,France,Banques & assurance,CAC 40 | SBF 120
+ETL.PA,Eutelsat,EU,EUR,France,Autre,CAC Mid 60
+EXA.PA,Exail Technologies,EU,EUR,France,Autre,CAC Mid 60
+EXENS.PA,Exosens,EU,EUR,France,Autre,CAC Mid 60
+FDJU.PA,FDJ,EU,EUR,France,Autre,SBF 120 | CAC Mid 60
+FRVIA.PA,Forvia,EU,EUR,France,Autre,SBF 120 | CAC Mid 60
+GTT.PA,Gaztransport & Technigaz,EU,EUR,France,Autre,SBF 120
+GFC.PA,Gecina,EU,EUR,France,Autre,SBF 120 | CAC Mid 60
+GNFT.PA,Genfit,EU,EUR,France,Autre,CAC Mid 60
+GET.PA,Getlink,EU,EUR,France,Autre,SBF 120
+RMS.PA,Hermès,EU,EUR,France,Luxe & consommation,CAC 40 | Euro Stoxx 50
+IDL.PA,ID Logistics Group,EU,EUR,France,Autre,SBF 120 | CAC Mid 60
+ICAD.PA,Icade,EU,EUR,France,Autre,SBF 120 | CAC Mid 60
+NK.PA,Imerys,EU,EUR,France,Autre,SBF 120 | CAC Mid 60
+ITP.PA,Interparfums,EU,EUR,France,Autre,SBF 120
+IVA.PA,Inventiva,EU,EUR,France,Autre,CAC Mid 60
+IPN.PA,Ipsen,EU,EUR,France,Autre,SBF 120
+IPS.PA,Ipsos,EU,EUR,France,Autre,SBF 120 | CAC Mid 60
+DEC.PA,JCDecaux,EU,EUR,France,Autre,SBF 120 | CAC Mid 60
+KER.PA,Kering,EU,EUR,France,Luxe & consommation,CAC 40 | SBF 120
+LI.PA,Klepierre,EU,EUR,France,Autre,SBF 120
+OR.PA,L'Oréal,EU,EUR,France,Luxe & consommation,CAC 40 | Euro Stoxx 50
+MC.PA,LVMH,EU,EUR,France,Luxe & consommation,CAC 40 | SBF 120 | Euro Stoxx 50
+LR.PA,Legrand,EU,EUR,France,Électricité & renouvelables,CAC 40 | SBF 120
+FII.PA,Lisi,EU,EUR,France,Autre,CAC Mid 60
+MAU.PA,Maurel & Prom,EU,EUR,France,Autre,SBF 120 | CAC Mid 60
+MEDCL.PA,MedinCell,EU,EUR,France,Autre,SBF 120 | CAC Mid 60
+MERY.PA,Mercialys,EU,EUR,France,Autre,SBF 120 | CAC Mid 60
+MRN.PA,Mersen,EU,EUR,France,Autre,SBF 120 | CAC Mid 60
+ML.PA,Michelin,EU,EUR,France,Automobile,CAC 40 | SBF 120
+NANO.PA,Nanobiotix,EU,EUR,France,Autre,CAC Mid 60
+NEX.PA,Nexans,EU,EUR,France,Autre,SBF 120
+NXI.PA,Nexity,EU,EUR,France,Autre,SBF 120
+OPM.PA,OPmobility,EU,EUR,France,Autre,SBF 120 | CAC Mid 60
+ORA.PA,Orange,EU,EUR,France,Télécoms,CAC 40 | SBF 120
+RI.PA,Pernod Ricard,EU,EUR,France,Luxe & consommation,CAC 40 | SBF 120
+PLNW.PA,Planisware,EU,EUR,France,Autre,SBF 120
+PLX.PA,Pluxee,EU,EUR,France,Autre,SBF 120 | CAC Mid 60
+PUB.PA,Publicis,EU,EUR,France,Télécoms,CAC 40 | SBF 120
+QDT.PA,Quadient S.A.,EU,EUR,France,Autre,SBF 120
+RCO.PA,Remy Cointreau,EU,EUR,France,Autre,SBF 120 | CAC Mid 60
+RNO.PA,Renault,EU,EUR,France,Automobile,CAC 40 | SBF 120
+RXL.PA,Rexel,EU,EUR,France,Autre,SBF 120
+RBT.PA,Robertet,EU,EUR,France,Autre,SBF 120
+RUI.PA,Rubis,EU,EUR,France,Autre,SBF 120 | CAC Mid 60
+SK.PA,SEB,EU,EUR,France,Autre,SBF 120 | CAC Mid 60
+SESG.PA,SES,EU,EUR,France,Autre,SBF 120 | CAC Mid 60
+STMPA.PA,STMicroelectronics,EU,EUR,France,Semi-conducteurs,CAC 40
+SAF.PA,Safran,EU,EUR,France,"Industrie, défense & transport",CAC 40 | SBF 120 | Euro Stoxx 50
+SGO.PA,Saint-Gobain,EU,EUR,France,"Industrie, défense & transport",CAC 40 | SBF 120 | Euro Stoxx 50
+SAN.PA,Sanofi,EU,EUR,France,Santé,CAC 40 | SBF 120 | Euro Stoxx 50
+DIM.PA,Sartorius Stedim Biotech,EU,EUR,France,Autre,SBF 120
+SU.PA,Schneider Electric,EU,EUR,France,Électricité & renouvelables,CAC 40 | SBF 120 | Euro Stoxx 50
+SCR.PA,Scor SE,EU,EUR,France,Autre,SBF 120
+GLE.PA,Société Générale,EU,EUR,France,Banques & assurance,CAC 40
+SW.PA,Sodexo,EU,EUR,France,Autre,SBF 120
+SOI.PA,Soitec,EU,EUR,France,Autre,SBF 120
+SOP.PA,Sopra Steria,EU,EUR,France,Autre,SBF 120 | CAC Mid 60
+SPIE.PA,Spie,EU,EUR,France,Autre,SBF 120
+STLAP.PA,Stellantis,EU,EUR,France,Automobile,CAC 40 | SBF 120
+TFI.PA,TF1,EU,EUR,France,Autre,SBF 120 | CAC Mid 60
+TE.PA,Technip Energies,EU,EUR,France,Autre,SBF 120
+TEP.PA,Teleperformance,EU,EUR,France,Autre,SBF 120
+HO.PA,Thales,EU,EUR,France,"Industrie, défense & transport",CAC 40 | SBF 120
+TTE.PA,TotalEnergies,EU,EUR,France,Pétrole & gaz,CAC 40 | SBF 120 | Euro Stoxx 50
+TRI.PA,Trigano,EU,EUR,France,Autre,SBF 120 | CAC Mid 60
+UBI.PA,Ubisoft,EU,EUR,France,Autre,SBF 120 | CAC Mid 60
+URW.PA,Unibail-Rodamco-Westfield,EU,EUR,France,Immobilier & BTP,CAC 40 | SBF 120
+FR.PA,Valeo,EU,EUR,France,Autre,SBF 120 | CAC Mid 60
+VK.PA,Vallourec,EU,EUR,France,Autre,SBF 120 | CAC Mid 60
+VLA.PA,Valneva,EU,EUR,France,Autre,SBF 120 | CAC Mid 60
+VIE.PA,Veolia,EU,EUR,France,Électricité & renouvelables,CAC 40 | SBF 120
+VRLA.PA,Verallia,EU,EUR,France,Autre,SBF 120
+VCT.PA,Vicat,EU,EUR,France,Autre,SBF 120
+DG.PA,Vinci,EU,EUR,France,"Industrie, défense & transport",CAC 40 | SBF 120 | Euro Stoxx 50
+VIRP.PA,Virbac,EU,EUR,France,Autre,SBF 120 | CAC Mid 60
+VIRI.PA,Viridien,EU,EUR,France,Autre,SBF 120 | CAC Mid 60
+VIV.PA,Vivendi,EU,EUR,France,Autre,SBF 120 | CAC Mid 60
+VU.PA,Vusion,EU,EUR,France,Autre,SBF 120 | CAC Mid 60
+MF.PA,Wendel,EU,EUR,France,Autre,SBF 120 | CAC Mid 60
+WLN.PA,Worldline,EU,EUR,France,Autre,SBF 120 | CAC Mid 60
+XFAB.PA,X-Fab,EU,EUR,France,Autre,SBF 120
+A2A.MI,A2A,EU,EUR,Italie,Électricité & renouvelables,FTSE MIB
+AMP.MI,Amplifon,EU,EUR,Italie,Santé,FTSE MIB
+AVIO.MI,Avio,EU,EUR,Italie,"Industrie, défense & transport",FTSE MIB
+AZM.MI,Azimut,EU,EUR,Italie,Banques & assurance,FTSE MIB
+BPE.MI,BPER Banca,EU,EUR,Italie,Banques & assurance,FTSE MIB
+BGN.MI,Banca Generali,EU,EUR,Italie,Banques & assurance,FTSE MIB
+BMED.MI,Banca Mediolanum,EU,EUR,Italie,Banques & assurance,FTSE MIB
+BMPS.MI,Banca Monte dei Paschi di Siena,EU,EUR,Italie,Banques & assurance,FTSE MIB
+BAMI.MI,Banco BPM,EU,EUR,Italie,Banques & assurance,FTSE MIB
+BC.MI,Brunello Cucinelli,EU,EUR,Italie,Luxe & consommation,FTSE MIB
+BZU.MI,Buzzi,EU,EUR,Italie,Immobilier & BTP,FTSE MIB
+CPR.MI,Campari,EU,EUR,Italie,Luxe & consommation,FTSE MIB
+ENEL.MI,Enel,EU,EUR,Italie,Électricité & renouvelables,FTSE MIB | Euro Stoxx 50
+ENI.MI,Eni,EU,EUR,Italie,Autre,FTSE MIB | Euro Stoxx 50
+RACE.MI,Ferrari,EU,EUR,Italie,Automobile,FTSE MIB | Euro Stoxx 50
+FCT.MI,Fincantieri,EU,EUR,Italie,Immobilier & BTP,FTSE MIB
+FBK.MI,FinecoBank,EU,EUR,Italie,Banques & assurance,FTSE MIB
+G.MI,Generali,EU,EUR,Italie,Banques & assurance,FTSE MIB
+HER.MI,Hera,EU,EUR,Italie,Électricité & renouvelables,FTSE MIB
+INW.MI,INWIT,EU,EUR,Italie,Télécoms,FTSE MIB
+ISP.MI,Intesa Sanpaolo,EU,EUR,Italie,Banques & assurance,FTSE MIB | Euro Stoxx 50
+IG.MI,Italgas,EU,EUR,Italie,Électricité & renouvelables,FTSE MIB
+LDO.MI,Leonardo,EU,EUR,Italie,"Industrie, défense & transport",FTSE MIB
+LTMC.MI,Lottomatica Group,EU,EUR,Italie,Autre,FTSE MIB
+MB.MI,Mediobanca,EU,EUR,Italie,Banques & assurance,FTSE MIB
+MONC.MI,Moncler,EU,EUR,Italie,Luxe & consommation,FTSE MIB
+NEXI.MI,Nexi,EU,EUR,Italie,"Industrie, défense & transport",FTSE MIB
+PIRC.MI,Pirelli & C.,EU,EUR,Italie,Automobile,FTSE MIB
+PST.MI,Poste italiane,EU,EUR,Italie,Banques & assurance,FTSE MIB
+PRY.MI,Prysmian,EU,EUR,Italie,"Industrie, défense & transport",FTSE MIB
+STMMI.MI,STMicroelectronics,EU,EUR,Italie,Tech & logiciels,FTSE MIB
+SPM.MI,Saipem,EU,EUR,Italie,Autre,FTSE MIB
+SRG.MI,Snam,EU,EUR,Italie,Autre,FTSE MIB
+STLAM.MI,Stellantis,EU,EUR,Italie,Automobile,FTSE MIB
+TPRO.MI,Technoprobe,EU,EUR,Italie,Tech & logiciels,FTSE MIB
+TIT.MI,Telecom Italia,EU,EUR,Italie,Télécoms,FTSE MIB
+TEN.MI,Tenaris,EU,EUR,Italie,Autre,FTSE MIB
+TRN.MI,Terna,EU,EUR,Italie,Électricité & renouvelables,FTSE MIB
+UCG.MI,UniCredit,EU,EUR,Italie,Banques & assurance,FTSE MIB | Euro Stoxx 50
+UNI.MI,Unipol,EU,EUR,Italie,Banques & assurance,FTSE MIB
+ABN.AS,ABN AMRO,EU,EUR,Pays-Bas,Banques & assurance,AEX | AMX
+ASM.AS,ASM International,EU,EUR,Pays-Bas,Tech & logiciels,AEX
+ASML.AS,ASML Holding,EU,EUR,Pays-Bas,Tech & logiciels,AEX | Euro Stoxx 50
+ASRNL.AS,ASR Nederland,EU,EUR,Pays-Bas,Banques & assurance,AEX
+AALB.AS,Aalberts,EU,EUR,Pays-Bas,Tech & logiciels,AMX
+AMG.AS,Advanced Metallurgical Group,EU,EUR,Pays-Bas,"Industrie, défense & transport",AMX
+ADYEN.AS,Adyen,EU,EUR,Pays-Bas,"Industrie, défense & transport",AEX | Euro Stoxx 50
+AGN.AS,Aegon,EU,EUR,Pays-Bas,Banques & assurance,AEX
+AD.AS,Ahold Delhaize,EU,EUR,Pays-Bas,Luxe & consommation,AEX | Euro Stoxx 50
+AKZA.AS,AkzoNobel,EU,EUR,Pays-Bas,Matériaux & mines,AEX
+ALFEN.AS,Alfen,EU,EUR,Pays-Bas,Tech & logiciels,AMX
+APAM.AS,Aperam,EU,EUR,Pays-Bas,Matériaux & mines,AMX
+ARCAD.AS,Arcadis,EU,EUR,Pays-Bas,"Industrie, défense & transport",AMX
+MT.AS,ArcelorMittal,EU,EUR,Pays-Bas,Matériaux & mines,CAC 40 | AEX
+BESI.AS,BE Semiconductors,EU,EUR,Pays-Bas,Tech & logiciels,AEX
+BFIT.AS,Basic-Fit,EU,EUR,Pays-Bas,Autre,AMX
+CRBN.AS,Corbion,EU,EUR,Pays-Bas,Luxe & consommation,AMX
+DSFIR.AS,DSM Firmenich AG,EU,EUR,Pays-Bas,Luxe & consommation,AEX
+ECMPA.AS,Eurocommercial Properties,EU,EUR,Pays-Bas,Immobilier & BTP,AMX
+EXO.AS,Exor,EU,EUR,Pays-Bas,Banques & assurance,AEX
+FAGR.AS,Fagron,EU,EUR,Pays-Bas,Santé,AMX
+FLOW.AS,Flow traders,EU,EUR,Pays-Bas,Autre,AMX
+FUR.AS,Fugro,EU,EUR,Pays-Bas,"Industrie, défense & transport",AMX
+HEIA.AS,Heineken,EU,EUR,Pays-Bas,Luxe & consommation,AEX
+IMCD.AS,IMCD,EU,EUR,Pays-Bas,Matériaux & mines,AEX
+INGA.AS,ING Group,EU,EUR,Pays-Bas,Banques & assurance,AEX | Euro Stoxx 50
+KPN.AS,KPN,EU,EUR,Pays-Bas,Télécoms,AEX
+NN.AS,NN Group,EU,EUR,Pays-Bas,Banques & assurance,AEX
+OCI.AS,OCI,EU,EUR,Pays-Bas,Autre,AMX
+PHIA.AS,Philips,EU,EUR,Pays-Bas,Santé,AEX
+PNL.AS,PostNL,EU,EUR,Pays-Bas,Autre,AMX
+PRX.AS,Prosus,EU,EUR,Pays-Bas,Tech & logiciels,AEX | Euro Stoxx 50
+REN.AS,RELX,EU,EUR,Pays-Bas,Luxe & consommation,AEX
+RAND.AS,Randstad,EU,EUR,Pays-Bas,"Industrie, défense & transport",AEX
+SBMO.AS,SBM Offshore,EU,EUR,Pays-Bas,Pétrole & gaz,AMX
+SHELL.AS,Shell plc,EU,EUR,Pays-Bas,Autre,AEX
+TWEKA.AS,TKH Group,EU,EUR,Pays-Bas,Électricité & renouvelables,AMX
+UNA.AS,Unilever,EU,EUR,Pays-Bas,Luxe & consommation,AEX
+UMG.AS,Universal Music Group,EU,EUR,Pays-Bas,Luxe & consommation,AEX
+VPK.AS,Vopak,EU,EUR,Pays-Bas,"Industrie, défense & transport",AMX
+WKL.AS,Wolters Kluwer,EU,EUR,Pays-Bas,Luxe & consommation,AEX
+ALTR.LS,Altri,EU,EUR,Portugal,Autre,PSI
+BCP.LS,Banco Comercial Português,EU,EUR,Portugal,Banques & assurance,PSI
+CTT.LS,CTT Correios de Portugal,EU,EUR,Portugal,"Industrie, défense & transport",PSI
+COR.LS,Corticeira Amorim,EU,EUR,Portugal,"Industrie, défense & transport",PSI
+EDPR.LS,EDP Renováveis,EU,EUR,Portugal,Électricité & renouvelables,PSI
+EDP.LS,Energias de Portugal,EU,EUR,Portugal,Électricité & renouvelables,PSI
+GALP.LS,Galp Energia,EU,EUR,Portugal,Autre,PSI
+IBS.LS,Ibersol,EU,EUR,Portugal,Luxe & consommation,PSI
+JMT.LS,Jerónimo Martins,EU,EUR,Portugal,Luxe & consommation,PSI
+EGL.LS,Mota-Engil,EU,EUR,Portugal,Immobilier & BTP,PSI
+NOS.LS,NOS,EU,EUR,Portugal,Télécoms,PSI
+NBA.LS,Novabase,EU,EUR,Portugal,Tech & logiciels,PSI
+PHR.LS,Pharol,EU,EUR,Portugal,Télécoms,PSI
+RENE.LS,Redes Energéticas Nacionais,EU,EUR,Portugal,Électricité & renouvelables,PSI
+SEM.LS,Semapa,EU,EUR,Portugal,Autre,PSI
+SON.LS,Sonae,EU,EUR,Portugal,Luxe & consommation,PSI
+NVG.LS,The Navigator Company,EU,EUR,Portugal,Autre,PSI
+III.L,3i,EU,GBp,Royaume-Uni,Banques & assurance,FTSE 100
+ABDN.L,Aberdeen Group,EU,GBp,Royaume-Uni,Banques & assurance,FTSE 100
+ADM.L,Admiral Group,EU,GBp,Royaume-Uni,Banques & assurance,FTSE 100
+AAF.L,Airtel Africa,EU,GBp,Royaume-Uni,Télécoms,FTSE 100
+ALW.L,Alliance Witan,EU,GBp,Royaume-Uni,Autre,FTSE 100
+AAL.L,Anglo American plc,EU,GBp,Royaume-Uni,"Industrie, défense & transport",FTSE 100
+ANTO.L,Antofagasta plc,EU,GBp,Royaume-Uni,"Industrie, défense & transport",FTSE 100
+ABF.L,Associated British Foods,EU,GBp,Royaume-Uni,Luxe & consommation,FTSE 100
+AZN.L,AstraZeneca,EU,GBp,Royaume-Uni,Tech & logiciels,FTSE 100
+AUTO.L,Autotrader Group,EU,GBp,Royaume-Uni,Tech & logiciels,FTSE 100
+AV.L,Aviva,EU,GBp,Royaume-Uni,Banques & assurance,FTSE 100
+BA.L,BAE Systems,EU,GBp,Royaume-Uni,"Industrie, défense & transport",FTSE 100
+BP.L,BP,EU,GBp,Royaume-Uni,Électricité & renouvelables,FTSE 100
+BT-A.L,BT Group,EU,GBp,Royaume-Uni,Télécoms,FTSE 100
+BAB.L,Babcock International,EU,GBp,Royaume-Uni,"Industrie, défense & transport",FTSE 100
+BBY.L,Balfour Beatty,EU,GBp,Royaume-Uni,Immobilier & BTP,FTSE 100
+BARC.L,Barclays,EU,GBp,Royaume-Uni,Banques & assurance,FTSE 100
+BTRW.L,Barratt Redrow,EU,GBp,Royaume-Uni,Immobilier & BTP,FTSE 100
+BATS.L,British American Tobacco,EU,GBp,Royaume-Uni,Luxe & consommation,FTSE 100
+BLND.L,British Land,EU,GBp,Royaume-Uni,Immobilier & BTP,FTSE 100
+BNZL.L,Bunzl,EU,GBp,Royaume-Uni,"Industrie, défense & transport",FTSE 100
+BRBY.L,Burberry Group,EU,GBp,Royaume-Uni,Luxe & consommation,FTSE 100
+CNA.L,Centrica,EU,GBp,Royaume-Uni,Pétrole & gaz,FTSE 100
+CCEP.L,Coca-Cola Europacific Partners,EU,GBp,Royaume-Uni,Luxe & consommation,FTSE 100
+CCH.L,Coca-Cola HBC,EU,GBp,Royaume-Uni,Luxe & consommation,FTSE 100
+CPG.L,Compass Group,EU,GBp,Royaume-Uni,Luxe & consommation,FTSE 100
+CCC.L,Computacenter,EU,GBp,Royaume-Uni,Tech & logiciels,FTSE 100
+CTEC.L,Convatec,EU,GBp,Royaume-Uni,Santé,FTSE 100
+CRDA.L,Croda International,EU,GBp,Royaume-Uni,Matériaux & mines,FTSE 100
+DCC.L,DCC Energy,EU,GBp,Royaume-Uni,"Industrie, défense & transport",FTSE 100
+DGE.L,Diageo,EU,GBp,Royaume-Uni,Luxe & consommation,FTSE 100
+DPLM.L,Diploma,EU,GBp,Royaume-Uni,"Industrie, défense & transport",FTSE 100
+EZJ.L,EasyJet,EU,GBp,Royaume-Uni,Luxe & consommation,FTSE 100
+EDV.L,Endeavour Mining,EU,GBp,Royaume-Uni,Matériaux & mines,FTSE 100
+EXPN.L,Experian,EU,GBp,Royaume-Uni,"Industrie, défense & transport",FTSE 100
+FCIT.L,F & C Investment Trust,EU,GBp,Royaume-Uni,Autre,FTSE 100
+FRES.L,Fresnillo plc,EU,GBp,Royaume-Uni,Matériaux & mines,FTSE 100
+GSK.L,GSK plc,EU,GBp,Royaume-Uni,Tech & logiciels,FTSE 100
+GAW.L,Games Workshop,EU,GBp,Royaume-Uni,Luxe & consommation,FTSE 100
+GLEN.L,Glencore,EU,GBp,Royaume-Uni,"Industrie, défense & transport",FTSE 100
+HSBA.L,HSBC,EU,GBp,Royaume-Uni,Banques & assurance,FTSE 100
+HLN.L,Haleon,EU,GBp,Royaume-Uni,Tech & logiciels,FTSE 100
+HLMA.L,Halma plc,EU,GBp,Royaume-Uni,Électricité & renouvelables,FTSE 100
+HSX.L,Hiscox,EU,GBp,Royaume-Uni,Banques & assurance,FTSE 100
+HWDN.L,Howdens Joinery,EU,GBp,Royaume-Uni,Luxe & consommation,FTSE 100
+ICG.L,ICG,EU,GBp,Royaume-Uni,Banques & assurance,FTSE 100
+IGG.L,IG Group,EU,GBp,Royaume-Uni,Banques & assurance,FTSE 100
+IHG.L,IHG Hotels & Resorts,EU,GBp,Royaume-Uni,Luxe & consommation,FTSE 100
+IMI.L,IMI,EU,GBp,Royaume-Uni,Électricité & renouvelables,FTSE 100
+IMB.L,Imperial Brands,EU,GBp,Royaume-Uni,Luxe & consommation,FTSE 100
+INF.L,Informa,EU,GBp,Royaume-Uni,Luxe & consommation,FTSE 100
+IAG.L,International Airlines Group,EU,GBp,Royaume-Uni,Luxe & consommation,FTSE 100
+ITRK.L,Intertek,EU,GBp,Royaume-Uni,"Industrie, défense & transport",FTSE 100
+INVP.L,Investec,EU,GBp,Royaume-Uni,Banques & assurance,FTSE 100
+ITH.L,Ithaca Energy,EU,GBp,Royaume-Uni,Électricité & renouvelables,FTSE 100
+JD.L,JD Sports,EU,GBp,Royaume-Uni,Luxe & consommation,FTSE 100
+KGF.L,Kingfisher plc,EU,GBp,Royaume-Uni,Luxe & consommation,FTSE 100
+LAND.L,Land Securities,EU,GBp,Royaume-Uni,Immobilier & BTP,FTSE 100
+LGEN.L,Legal & General,EU,GBp,Royaume-Uni,Banques & assurance,FTSE 100
+BGEO.L,Lion Finance Group,EU,GBp,Royaume-Uni,Banques & assurance,FTSE 100
+LLOY.L,Lloyds Banking Group,EU,GBp,Royaume-Uni,Banques & assurance,FTSE 100
+LSEG.L,London Stock Exchange Group,EU,GBp,Royaume-Uni,Banques & assurance,FTSE 100
+LMP.L,LondonMetric Property,EU,GBp,Royaume-Uni,Immobilier & BTP,FTSE 100
+MNG.L,M&G,EU,GBp,Royaume-Uni,Banques & assurance,FTSE 100
+MKS.L,Marks & Spencer,EU,GBp,Royaume-Uni,Luxe & consommation,FTSE 100
+MRO.L,Melrose Industries,EU,GBp,Royaume-Uni,"Industrie, défense & transport",FTSE 100
+MTLN.L,Metlen Energy & Metals,EU,GBp,Royaume-Uni,Pétrole & gaz,FTSE 100
+NWG.L,NatWest Group,EU,GBp,Royaume-Uni,Banques & assurance,FTSE 100
+NG.L,National Grid plc,EU,GBp,Royaume-Uni,Pétrole & gaz,FTSE 100
+NXT.L,Next plc,EU,GBp,Royaume-Uni,Luxe & consommation,FTSE 100
+PSON.L,Pearson plc,EU,GBp,Royaume-Uni,Luxe & consommation,FTSE 100
+PSH.L,Pershing Square Holdings,EU,GBp,Royaume-Uni,Autre,FTSE 100
+PCT.L,Polar Capital Technology Trust,EU,GBp,Royaume-Uni,Autre,FTSE 100
+PRU.L,Prudential plc,EU,GBp,Royaume-Uni,Banques & assurance,FTSE 100
+REL.L,RELX,EU,GBp,Royaume-Uni,Tech & logiciels,FTSE 100
+RKT.L,Reckitt,EU,GBp,Royaume-Uni,Luxe & consommation,FTSE 100
+RTO.L,Rentokil Initial,EU,GBp,Royaume-Uni,"Industrie, défense & transport",FTSE 100
+RIO.L,Rio Tinto,EU,GBp,Royaume-Uni,"Industrie, défense & transport",FTSE 100
+RR.L,Rolls-Royce Holdings,EU,GBp,Royaume-Uni,"Industrie, défense & transport",FTSE 100
+SSE.L,SSE plc,EU,GBp,Royaume-Uni,Électricité & renouvelables,FTSE 100
+SGE.L,Sage Group,EU,GBp,Royaume-Uni,Tech & logiciels,FTSE 100
+SBRY.L,Sainsbury's,EU,GBp,Royaume-Uni,Luxe & consommation,FTSE 100
+SMT.L,Scottish Mortgage Investment Trust,EU,GBp,Royaume-Uni,Autre,FTSE 100
+SGRO.L,Segro,EU,GBp,Royaume-Uni,Immobilier & BTP,FTSE 100
+SVT.L,Severn Trent,EU,GBp,Royaume-Uni,Pétrole & gaz,FTSE 100
+SHEL.L,Shell plc,EU,GBp,Royaume-Uni,Électricité & renouvelables,FTSE 100
+SN.L,Smith & Nephew,EU,GBp,Royaume-Uni,Santé,FTSE 100
+SMIN.L,Smiths Group,EU,GBp,Royaume-Uni,"Industrie, défense & transport",FTSE 100
+SPX.L,Spirax Group,EU,GBp,Royaume-Uni,"Industrie, défense & transport",FTSE 100
+STJ.L,St. James's Place,EU,GBp,Royaume-Uni,Banques & assurance,FTSE 100
+STAN.L,Standard Chartered,EU,GBp,Royaume-Uni,Banques & assurance,FTSE 100
+SDLF.L,Standard Life,EU,GBp,Royaume-Uni,Banques & assurance,FTSE 100
+TSCO.L,Tesco,EU,GBp,Royaume-Uni,Luxe & consommation,FTSE 100
+BBOX.L,Tritax Big Box REIT,EU,GBp,Royaume-Uni,Immobilier & BTP,FTSE 100
+ULVR.L,Unilever,EU,GBp,Royaume-Uni,Luxe & consommation,FTSE 100
+UU.L,United Utilities,EU,GBp,Royaume-Uni,Pétrole & gaz,FTSE 100
+VOD.L,Vodafone Group,EU,GBp,Royaume-Uni,Télécoms,FTSE 100
+WPP.L,WPP,EU,GBp,Royaume-Uni,Luxe & consommation,FTSE 100
+WEIR.L,Weir,EU,GBp,Royaume-Uni,"Industrie, défense & transport",FTSE 100
+WTB.L,Whitbread,EU,GBp,Royaume-Uni,Luxe & consommation,FTSE 100
+ABBN.SW,ABB Ltd,EU,CHF,Suisse,"Industrie, défense & transport",SMI
+ACLN.SW,Accelleron,EU,CHF,Suisse,"Industrie, défense & transport",SMIM
+ADEN.SW,Adecco,EU,CHF,Suisse,"Industrie, défense & transport",SMIM
+ALC.SW,Alcon Inc,EU,CHF,Suisse,Santé,SMI
+AMRZ.SW,Amrize AG,EU,CHF,Suisse,Matériaux & mines,SMI
+AVOL.SW,Avolta,EU,CHF,Suisse,Luxe & consommation,SMIM
+BARN.SW,Barry Callebaut,EU,CHF,Suisse,Luxe & consommation,SMIM
+BEAN.SW,Belimo,EU,CHF,Suisse,"Industrie, défense & transport",SMIM
+CLN.SW,Clariant,EU,CHF,Suisse,Matériaux & mines,SMIM
+CFR.SW,Compagnie Financière Richemont SA,EU,CHF,Suisse,Luxe & consommation,SMI
+EMSN.SW,Ems-Chemie,EU,CHF,Suisse,Matériaux & mines,SMIM
+FHZN.SW,Flughafen Zürich,EU,CHF,Suisse,"Industrie, défense & transport",SMIM
+GALD.SW,Galderma,EU,CHF,Suisse,Santé,SMI | SMIM
+GALE.SW,Galenica,EU,CHF,Suisse,Santé,SMIM
+GEBN.SW,Geberit AG,EU,CHF,Suisse,"Industrie, défense & transport",SMI
+GF.SW,Georg Fischer,EU,CHF,Suisse,"Industrie, défense & transport",SMIM
+GIVN.SW,Givaudan SA,EU,CHF,Suisse,Matériaux & mines,SMI
+HBAN.SW,Helvetia Bâloise,EU,CHF,Suisse,Banques & assurance,SMIM
+HOLN.SW,Holcim Limited,EU,CHF,Suisse,Matériaux & mines,SMI
+BAER.SW,Julius Bär,EU,CHF,Suisse,Banques & assurance,SMIM
+LISN.SW,Lindt & Sprüngli,EU,CHF,Suisse,Luxe & consommation,SMIM
+LOGN.SW,Logitech International SA,EU,CHF,Suisse,Tech & logiciels,SMI
+LONN.SW,Lonza Group AG,EU,CHF,Suisse,Santé,SMI
+NESN.SW,Nestlé SA,EU,CHF,Suisse,Luxe & consommation,SMI
+NOVN.SW,Novartis International AG,EU,CHF,Suisse,Santé,SMI
+PSPN.SW,PSP Swiss Property,EU,CHF,Suisse,Immobilier & BTP,SMIM
+PGHN.SW,Partners Group Holding AG,EU,CHF,Suisse,Banques & assurance,SMI
+RO.SW,Roche (bearer share),EU,CHF,Suisse,Santé,SMIM
+ROP.SW,Roche Holding AG,EU,CHF,Suisse,Santé,SMI
+SGSN.SW,SGS,EU,CHF,Suisse,"Industrie, défense & transport",SMIM
+SIGN.SW,SIG,EU,CHF,Suisse,Matériaux & mines,SMIM
+SDZ.SW,Sandoz,EU,CHF,Suisse,Santé,SMI | SMIM
+SCHN.SW,Schindler,EU,CHF,Suisse,"Industrie, défense & transport",SMIM
+SIKA.SW,Sika AG,EU,CHF,Suisse,Matériaux & mines,SMI
+SOON.SW,Sonova,EU,CHF,Suisse,Santé,SMIM
+STMN.SW,Straumann,EU,CHF,Suisse,Santé,SMIM
+SUNN.SW,Sunrise,EU,CHF,Suisse,Télécoms,SMIM
+UHR.SW,Swatch,EU,CHF,Suisse,Luxe & consommation,SMIM
+SLHN.SW,Swiss Life Holding AG,EU,CHF,Suisse,Banques & assurance,SMI
+SPSN.SW,Swiss Prime Site,EU,CHF,Suisse,Immobilier & BTP,SMIM
+SREN.SW,Swiss Reinsurance Company Ltd,EU,CHF,Suisse,Banques & assurance,SMI
+SQN.SW,Swissquote,EU,CHF,Suisse,Banques & assurance,SMIM
+TEMN.SW,Temenos,EU,CHF,Suisse,Tech & logiciels,SMIM
+UBSG.SW,UBS Group AG,EU,CHF,Suisse,Banques & assurance,SMI
+VACN.SW,VAT,EU,CHF,Suisse,"Industrie, défense & transport",SMIM
+ZURN.SW,Zurich Insurance Group AG,EU,CHF,Suisse,Banques & assurance,SMI
+ABB.ST,ABB Ltd,EU,SEK,Suède,"Industrie, défense & transport",OMX Stockholm 30
+ADDT-B.ST,Addtech B,EU,SEK,Suède,"Industrie, défense & transport",OMX Stockholm 30
+ALFA.ST,Alfa Laval,EU,SEK,Suède,"Industrie, défense & transport",OMX Stockholm 30
+ASSA-B.ST,Assa Abloy B,EU,SEK,Suède,"Industrie, défense & transport",OMX Stockholm 30
+AZN.ST,AstraZeneca,EU,SEK,Suède,Santé,OMX Stockholm 30
+ATCO-A.ST,Atlas Copco A,EU,SEK,Suède,"Industrie, défense & transport",OMX Stockholm 30
+BOL.ST,Boliden,EU,SEK,Suède,Matériaux & mines,OMX Stockholm 30
+EQT.ST,EQT,EU,SEK,Suède,Banques & assurance,OMX Stockholm 30
+EPI-A.ST,Epiroc A,EU,SEK,Suède,"Industrie, défense & transport",OMX Stockholm 30
+ERIC-B.ST,Ericsson B,EU,SEK,Suède,Tech & logiciels,OMX Stockholm 30
+ESSITY-B.ST,Essity B,EU,SEK,Suède,Luxe & consommation,OMX Stockholm 30
+EVO.ST,Evolution,EU,SEK,Suède,Luxe & consommation,OMX Stockholm 30
+SHB-A.ST,Handelsbanken A,EU,SEK,Suède,Banques & assurance,OMX Stockholm 30
+HM-B.ST,Hennes & Mauritz B,EU,SEK,Suède,Luxe & consommation,OMX Stockholm 30
+HEXA-B.ST,Hexagon B,EU,SEK,Suède,Tech & logiciels,OMX Stockholm 30
+INDU-C.ST,Industrivärden C,EU,SEK,Suède,Banques & assurance,OMX Stockholm 30
+INVE-B.ST,Investor B,EU,SEK,Suède,Banques & assurance,OMX Stockholm 30
+LIFCO-B.ST,Lifco B,EU,SEK,Suède,"Industrie, défense & transport",OMX Stockholm 30
+NIBE-B.ST,Nibe Industrier B,EU,SEK,Suède,"Industrie, défense & transport",OMX Stockholm 30
+NDA-SE.ST,Nordea Bank Abp,EU,SEK,Suède,Banques & assurance,OMX Stockholm 30
+SCA-B.ST,SCA B,EU,SEK,Suède,Matériaux & mines,OMX Stockholm 30
+SEB-A.ST,SEB A,EU,SEK,Suède,Banques & assurance,OMX Stockholm 30
+SKF-B.ST,SKF B,EU,SEK,Suède,"Industrie, défense & transport",OMX Stockholm 30
+SAAB-B.ST,Saab B,EU,SEK,Suède,"Industrie, défense & transport",OMX Stockholm 30
+SAND.ST,Sandvik,EU,SEK,Suède,"Industrie, défense & transport",OMX Stockholm 30
+SKA-B.ST,Skanska B,EU,SEK,Suède,"Industrie, défense & transport",OMX Stockholm 30
+SWED-A.ST,Swedbank A,EU,SEK,Suède,Banques & assurance,OMX Stockholm 30
+TEL2-B.ST,Tele2 B,EU,SEK,Suède,Télécoms,OMX Stockholm 30
+TELIA.ST,Telia Company,EU,SEK,Suède,Télécoms,OMX Stockholm 30
+VOLV-B.ST,Volvo B,EU,SEK,Suède,"Industrie, défense & transport",OMX Stockholm 30
+MMM,3M,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+AOS,A. O. Smith,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+AAON,AAON,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+ACM,AECOM,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+AGCO,AGCO,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+AGNC,AGNC Investment,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+APA,APA Corporation,US,USD,États-Unis,Pétrole & gaz,S&P 500
+APG,APi Group,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+T,AT&T,US,USD,États-Unis,Télécoms,S&P 500
+ATI,ATI Inc.,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+ABBV,AbbVie,US,USD,États-Unis,Tech & logiciels,S&P 500
+ABT,Abbott Laboratories,US,USD,États-Unis,Santé,S&P 500
+ANF,Abercrombie & Fitch,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+ACN,Accenture,US,USD,États-Unis,Tech & logiciels,S&P 500
+AYI,Acuity Inc.,US,USD,États-Unis,Électricité & renouvelables,S&P MidCap 400
+ADBE,Adobe Inc.,US,USD,États-Unis,Tech & logiciels,S&P 500
+WMS,Advanced Drainage Systems,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+AEIS,Advanced Energy,US,USD,États-Unis,Semi-conducteurs,S&P MidCap 400
+AMD,Advanced Micro Devices,US,USD,États-Unis,Semi-conducteurs,S&P 500
+AVAV,AeroVironment,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+AMG,Affiliated Managers Group,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+AFL,Aflac,US,USD,États-Unis,Banques & assurance,S&P 500
+A,Agilent Technologies,US,USD,États-Unis,Santé,S&P 500
+ADC,Agree Realty,US,USD,États-Unis,Immobilier & BTP,S&P MidCap 400
+APD,Air Products,US,USD,États-Unis,Pétrole & gaz,S&P 500
+ABNB,Airbnb,US,USD,États-Unis,Luxe & consommation,S&P 500
+AKAM,Akamai Technologies,US,USD,États-Unis,Tech & logiciels,S&P 500
+ALK,Alaska Air Group,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+ALB,Albemarle Corporation,US,USD,États-Unis,Matériaux & mines,S&P 500
+ACI,Albertsons,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+AA,Alcoa,US,USD,États-Unis,Matériaux & mines,S&P MidCap 400
+ARE,Alexandria Real Estate Equities,US,USD,États-Unis,Immobilier & BTP,S&P 500
+ALGN,Align Technology,US,USD,États-Unis,Santé,S&P 500
+ALLE,Allegion,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+ALGM,Allegro MicroSystems,US,USD,États-Unis,Semi-conducteurs,S&P MidCap 400
+LNT,Alliant Energy,US,USD,États-Unis,Électricité & renouvelables,S&P 500
+ALSN,Allison Transmission,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+ALL,Allstate,US,USD,États-Unis,Banques & assurance,S&P 500
+ALLY,Ally Financial,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+GOOGL,Alphabet Inc. (Class A),US,USD,États-Unis,Tech & logiciels,S&P 500
+GOOG,Alphabet Inc. (Class C),US,USD,États-Unis,Tech & logiciels,S&P 500
+MO,Altria,US,USD,États-Unis,Luxe & consommation,S&P 500
+AMZN,Amazon,US,USD,États-Unis,Luxe & consommation,S&P 500
+AMCR,Amcor,US,USD,États-Unis,Matériaux & mines,S&P 500
+AEE,Ameren,US,USD,États-Unis,Électricité & renouvelables,S&P 500
+AAL,American Airlines Group,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+AEP,American Electric Power,US,USD,États-Unis,Électricité & renouvelables,S&P 500
+AXP,American Express,US,USD,États-Unis,Banques & assurance,S&P 500
+AFG,American Financial Group,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+AHR,American Healthcare REIT,US,USD,États-Unis,Santé,S&P MidCap 400
+AMH,American Homes 4 Rent,US,USD,États-Unis,Immobilier & BTP,S&P MidCap 400
+AIG,American International Group,US,USD,États-Unis,Banques & assurance,S&P 500
+AMT,American Tower,US,USD,États-Unis,Télécoms,S&P 500
+AWK,American Water Works,US,USD,États-Unis,Électricité & renouvelables,S&P 500
+AMP,Ameriprise Financial,US,USD,États-Unis,Banques & assurance,S&P 500
+AME,Ametek,US,USD,États-Unis,Électricité & renouvelables,S&P 500
+AMGN,Amgen,US,USD,États-Unis,Tech & logiciels,S&P 500
+AMKR,Amkor Technology,US,USD,États-Unis,Semi-conducteurs,S&P MidCap 400
+APH,Amphenol,US,USD,États-Unis,Tech & logiciels,S&P 500
+ADI,Analog Devices,US,USD,États-Unis,Semi-conducteurs,S&P 500
+NLY,Annaly Capital Management,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+AM,Antero Midstream,US,USD,États-Unis,Pétrole & gaz,S&P MidCap 400
+AR,Antero Resources,US,USD,États-Unis,Pétrole & gaz,S&P MidCap 400
+AON,Aon plc,US,USD,États-Unis,Banques & assurance,S&P 500
+APO,Apollo Global Management,US,USD,États-Unis,Banques & assurance,S&P 500
+APPF,AppFolio,US,USD,États-Unis,Tech & logiciels,S&P MidCap 400
+APP,AppLovin,US,USD,États-Unis,Télécoms,S&P 500
+AAPL,Apple Inc.,US,USD,États-Unis,Tech & logiciels,S&P 500
+AIT,Applied Industrial Technologies,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+AMAT,Applied Materials,US,USD,États-Unis,Semi-conducteurs,S&P 500
+ATR,AptarGroup,US,USD,États-Unis,Matériaux & mines,S&P MidCap 400
+APTV,Aptiv,US,USD,États-Unis,Automobile,S&P 500
+ARMK,Aramark,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+ACGL,Arch Capital Group,US,USD,États-Unis,Banques & assurance,S&P 500
+ADM,Archer Daniels Midland,US,USD,États-Unis,Luxe & consommation,S&P 500
+ARES,Ares Management,US,USD,États-Unis,Banques & assurance,S&P 500
+ANET,Arista Networks,US,USD,États-Unis,Tech & logiciels,S&P 500
+ARW,Arrow Electronics,US,USD,États-Unis,Tech & logiciels,S&P MidCap 400
+ARWR,Arrowhead Pharmaceuticals,US,USD,États-Unis,Tech & logiciels,S&P MidCap 400
+AJG,Arthur J. Gallagher & Co.,US,USD,États-Unis,Banques & assurance,S&P 500
+ASH,Ashland Inc.,US,USD,États-Unis,Matériaux & mines,S&P MidCap 400
+ASB,Associated Bank,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+AIZ,Assurant,US,USD,États-Unis,Banques & assurance,S&P 500
+ATO,Atmos Energy,US,USD,États-Unis,Pétrole & gaz,S&P 500
+AN,AutoNation,US,USD,États-Unis,Automobile,S&P MidCap 400
+AZO,AutoZone,US,USD,États-Unis,Automobile,S&P 500
+ADSK,Autodesk,US,USD,États-Unis,Tech & logiciels,S&P 500
+ALV,Autoliv,US,USD,États-Unis,Automobile,S&P MidCap 400
+ADP,Automatic Data Processing,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+AVTR,Avantor,US,USD,États-Unis,Santé,S&P MidCap 400
+AVY,Avery Dennison,US,USD,États-Unis,Matériaux & mines,S&P 500
+AVNT,Avient,US,USD,États-Unis,Matériaux & mines,S&P MidCap 400
+CAR,Avis Budget Group,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+AVT,Avnet,US,USD,États-Unis,Tech & logiciels,S&P MidCap 400
+AXTA,Axalta,US,USD,États-Unis,Matériaux & mines,S&P MidCap 400
+AXON,Axon Enterprise,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+BJ,BJ's Wholesale Club,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+BNY,BNY Mellon,US,USD,États-Unis,Banques & assurance,S&P 500
+BWXT,BWX Technologies,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+BXP,"BXP, Inc.",US,USD,États-Unis,Immobilier & BTP,S&P 500
+BKR,Baker Hughes,US,USD,États-Unis,Pétrole & gaz,S&P 500
+BALL,Ball Corporation,US,USD,États-Unis,Matériaux & mines,S&P 500
+OZK,Bank OZK,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+BAC,Bank of America,US,USD,États-Unis,Banques & assurance,S&P 500
+BBWI,"Bath & Body Works, Inc.",US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+BAX,Baxter International,US,USD,États-Unis,Santé,S&P 500
+BDX,Becton Dickinson,US,USD,États-Unis,Santé,S&P 500
+BDC,Belden Inc.,US,USD,États-Unis,Tech & logiciels,S&P MidCap 400
+BSY,Bentley Systems,US,USD,États-Unis,Tech & logiciels,S&P MidCap 400
+BRK-B,Berkshire Hathaway,US,USD,États-Unis,Banques & assurance,S&P 500
+BBY,Best Buy,US,USD,États-Unis,Tech & logiciels,S&P 500
+BILL,Bill Holdings,US,USD,États-Unis,Tech & logiciels,S&P MidCap 400
+BIO,Bio-Rad Laboratories,US,USD,États-Unis,Santé,S&P MidCap 400
+BMRN,BioMarin Pharmaceutical,US,USD,États-Unis,Tech & logiciels,S&P MidCap 400
+BIIB,Biogen,US,USD,États-Unis,Tech & logiciels,S&P 500
+BLK,BlackRock,US,USD,États-Unis,Banques & assurance,S&P 500
+BX,Blackstone Inc.,US,USD,États-Unis,Banques & assurance,S&P 500
+XYZ,"Block, Inc.",US,USD,États-Unis,Banques & assurance,S&P 500
+BE,Bloom Energy,US,USD,États-Unis,Électricité & renouvelables,S&P 500
+BA,Boeing,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+BKNG,Booking Holdings,US,USD,États-Unis,Luxe & consommation,S&P 500
+BAH,Booz Allen Hamilton,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+BWA,BorgWarner,US,USD,États-Unis,Automobile,S&P MidCap 400
+BSX,Boston Scientific,US,USD,États-Unis,Santé,S&P 500
+BYD,Boyd Gaming,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+HZN,Bright Horizon Energy Corporation,US,USD,États-Unis,Électricité & renouvelables,S&P MidCap 400
+BTSG,BrightSpring Health Services,US,USD,États-Unis,Santé,S&P MidCap 400
+BHF,Brighthouse Financial,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+BCO,Brink's,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+EAT,Brinker International,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+BMY,Bristol Myers Squibb,US,USD,États-Unis,Santé,S&P 500
+BRX,Brixmor Property Group,US,USD,États-Unis,Immobilier & BTP,S&P MidCap 400
+AVGO,Broadcom,US,USD,États-Unis,Semi-conducteurs,S&P 500
+BR,Broadridge Financial Solutions,US,USD,États-Unis,Tech & logiciels,S&P 500
+BRO,Brown & Brown,US,USD,États-Unis,Banques & assurance,S&P 500
+BF-B,Brown–Forman,US,USD,États-Unis,Luxe & consommation,S&P 500
+BRKR,Bruker,US,USD,États-Unis,Santé,S&P MidCap 400
+BC,Brunswick,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+BG,Bunge Global,US,USD,États-Unis,Luxe & consommation,S&P 500
+BURL,Burlington Stores,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+CHRW,C.H. Robinson,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+CACI,CACI International,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+CBRE,CBRE Group,US,USD,États-Unis,Immobilier & BTP,S&P 500
+CDW,CDW Corporation,US,USD,États-Unis,Tech & logiciels,S&P 500
+CF,CF Industries,US,USD,États-Unis,Matériaux & mines,S&P 500
+CME,CME Group,US,USD,États-Unis,Banques & assurance,S&P 500
+CMS,CMS Energy,US,USD,États-Unis,Électricité & renouvelables,S&P 500
+CNH,CNH Industrial,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+CNO,CNO Financial Group,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+CNX,CNX Resources,US,USD,États-Unis,Pétrole & gaz,S&P MidCap 400
+CDP,COPT Defense Properties,US,USD,États-Unis,Immobilier & BTP,S&P MidCap 400
+CRH,CRH plc,US,USD,États-Unis,Immobilier & BTP,S&P 500
+CSX,CSX Corporation,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+CVS,CVS Health,US,USD,États-Unis,Santé,S&P 500
+CBT,Cabot Corp,US,USD,États-Unis,Matériaux & mines,S&P MidCap 400
+CDNS,Cadence Design Systems,US,USD,États-Unis,Tech & logiciels,S&P 500
+CPT,Camden Property Trust,US,USD,États-Unis,Immobilier & BTP,S&P 500
+COF,Capital One,US,USD,États-Unis,Banques & assurance,S&P 500
+CAH,Cardinal Health,US,USD,États-Unis,Santé,S&P 500
+CTRE,CareTrust REIT,US,USD,États-Unis,Santé,S&P MidCap 400
+CSL,Carlisle Companies,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+CG,Carlyle Group (The),US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+CCL,Carnival Corporation,US,USD,États-Unis,Luxe & consommation,S&P 500
+CRS,Carpenter Technology,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+CARR,Carrier Global,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+CVNA,Carvana,US,USD,États-Unis,Automobile,S&P 500
+CASY,Casey's,US,USD,États-Unis,Luxe & consommation,S&P 500
+CAT,Caterpillar Inc.,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+CAVA,Cava Group,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+CBOE,Cboe Global Markets,US,USD,États-Unis,Banques & assurance,S&P 500
+CELH,Celsius Holdings,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+COR,Cencora,US,USD,États-Unis,Santé,S&P 500
+CNC,Centene Corporation,US,USD,États-Unis,Santé,S&P 500
+CNP,CenterPoint Energy,US,USD,États-Unis,Électricité & renouvelables,S&P 500
+CRL,Charles River Laboratories,US,USD,États-Unis,Santé,S&P 500
+SCHW,Charles Schwab Corporation,US,USD,États-Unis,Banques & assurance,S&P 500
+CHTR,Charter Communications,US,USD,États-Unis,Télécoms,S&P 500
+CHE,Chemed Corp.,US,USD,États-Unis,Santé,S&P MidCap 400
+CVX,Chevron Corporation,US,USD,États-Unis,Pétrole & gaz,S&P 500
+CHWY,Chewy,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+CHYM,Chime Financial,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+CMG,Chipotle Mexican Grill,US,USD,États-Unis,Luxe & consommation,S&P 500
+CHH,Choice Hotels,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+CHRD,Chord Energy,US,USD,États-Unis,Pétrole & gaz,S&P MidCap 400
+CB,Chubb Limited,US,USD,États-Unis,Banques & assurance,S&P 500
+CHD,Church & Dwight,US,USD,États-Unis,Luxe & consommation,S&P 500
+CHDN,Churchill Downs Inc.,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+CIEN,Ciena,US,USD,États-Unis,Tech & logiciels,S&P 500
+CI,Cigna,US,USD,États-Unis,Santé,S&P 500
+CINF,Cincinnati Financial,US,USD,États-Unis,Banques & assurance,S&P 500
+CTAS,Cintas,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+CRUS,Cirrus Logic,US,USD,États-Unis,Semi-conducteurs,S&P MidCap 400
+CSCO,Cisco,US,USD,États-Unis,Tech & logiciels,S&P 500
+C,Citigroup,US,USD,États-Unis,Banques & assurance,S&P 500
+CFG,Citizens Financial Group,US,USD,États-Unis,Banques & assurance,S&P 500
+CLH,Clean Harbors,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+CLF,Cleveland-Cliffs,US,USD,États-Unis,Matériaux & mines,S&P MidCap 400
+CLX,Clorox,US,USD,États-Unis,Luxe & consommation,S&P 500
+CSGP,CoStar Group,US,USD,États-Unis,Immobilier & BTP,S&P 500
+KO,Coca-Cola Company (The),US,USD,États-Unis,Luxe & consommation,S&P 500
+COKE,Coca-Cola Consolidated,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+CDE,Coeur Mining,US,USD,États-Unis,Matériaux & mines,S&P MidCap 400
+CGNX,Cognex,US,USD,États-Unis,Tech & logiciels,S&P MidCap 400
+CTSH,Cognizant,US,USD,États-Unis,Tech & logiciels,S&P 500
+COHR,Coherent Corp.,US,USD,États-Unis,Tech & logiciels,S&P 500
+COIN,Coinbase,US,USD,États-Unis,Banques & assurance,S&P 500
+CL,Colgate-Palmolive,US,USD,États-Unis,Luxe & consommation,S&P 500
+COLB,Columbia Banking System,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+COLM,Columbia Sportswear,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+CMCSA,Comcast,US,USD,États-Unis,Télécoms,S&P 500
+FIX,Comfort Systems USA,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+CVLT,CommVault Systems,US,USD,États-Unis,Tech & logiciels,S&P MidCap 400
+CBSH,Commerce Bancshares,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+CMC,Commercial Metals,US,USD,États-Unis,Matériaux & mines,S&P MidCap 400
+COP,ConocoPhillips,US,USD,États-Unis,Pétrole & gaz,S&P 500
+ED,Consolidated Edison,US,USD,États-Unis,Électricité & renouvelables,S&P 500
+STZ,Constellation Brands,US,USD,États-Unis,Luxe & consommation,S&P 500
+CEG,Constellation Energy,US,USD,États-Unis,Électricité & renouvelables,S&P 500
+COO,Cooper Companies (The),US,USD,États-Unis,Santé,S&P 500
+CPRT,Copart,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+CORT,Corcept Therapeutics,US,USD,États-Unis,Santé,S&P MidCap 400
+CNM,Core & Main,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+CRBG,Corebridge Financial,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+GLW,Corning Inc.,US,USD,États-Unis,Tech & logiciels,S&P 500
+CPAY,Corpay,US,USD,États-Unis,Banques & assurance,S&P 500
+CTVA,Corteva,US,USD,États-Unis,Matériaux & mines,S&P MidCap 400
+COST,Costco,US,USD,États-Unis,Luxe & consommation,S&P 500
+CUZ,Cousins Properties,US,USD,États-Unis,Immobilier & BTP,S&P MidCap 400
+CR,Crane,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+CXT,Crane NXT,US,USD,États-Unis,Tech & logiciels,S&P MidCap 400
+CROX,Crocs,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+CRWD,CrowdStrike,US,USD,États-Unis,Tech & logiciels,S&P 500
+CCI,Crown Castle,US,USD,États-Unis,Télécoms,S&P 500
+CCK,Crown Holdings,US,USD,États-Unis,Matériaux & mines,S&P MidCap 400
+CUBE,CubeSmart,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+CMI,Cummins,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+CW,Curtiss-Wright,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+CYTK,Cytokinetics,US,USD,États-Unis,Tech & logiciels,S&P MidCap 400
+DHI,D. R. Horton,US,USD,États-Unis,Immobilier & BTP,S&P 500
+DTM,DT Midstream,US,USD,États-Unis,Pétrole & gaz,S&P MidCap 400
+DTE,DTE Energy,US,USD,États-Unis,Électricité & renouvelables,S&P 500
+DVA,DaVita,US,USD,États-Unis,Santé,S&P 500
+DHR,Danaher Corporation,US,USD,États-Unis,Santé,S&P 500
+DRI,Darden Restaurants,US,USD,États-Unis,Luxe & consommation,S&P 500
+DAR,Darling Ingredients,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+DDOG,Datadog,US,USD,États-Unis,Tech & logiciels,S&P 500
+DECK,Deckers Brands,US,USD,États-Unis,Luxe & consommation,S&P 500
+DE,Deere & Company,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+DELL,Dell Technologies,US,USD,États-Unis,Tech & logiciels,S&P 500
+DAL,Delta Air Lines,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+XRAY,Dentsply Sirona,US,USD,États-Unis,Santé,S&P MidCap 400
+DVN,Devon Energy,US,USD,États-Unis,Pétrole & gaz,S&P 500
+DXCM,Dexcom,US,USD,États-Unis,Santé,S&P 500
+FANG,Diamondback Energy,US,USD,États-Unis,Pétrole & gaz,S&P 500
+DKS,Dick's Sporting Goods,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+DLR,Digital Realty,US,USD,États-Unis,Immobilier & BTP,S&P 500
+DOCN,DigitalOcean,US,USD,États-Unis,Tech & logiciels,S&P MidCap 400
+DOCU,Docusign,US,USD,États-Unis,Tech & logiciels,S&P MidCap 400
+DLB,Dolby,US,USD,États-Unis,Tech & logiciels,S&P MidCap 400
+DG,Dollar General,US,USD,États-Unis,Luxe & consommation,S&P 500
+DLTR,Dollar Tree,US,USD,États-Unis,Luxe & consommation,S&P 500
+D,Dominion Energy,US,USD,États-Unis,Électricité & renouvelables,S&P 500
+DPZ,Domino's,US,USD,États-Unis,Luxe & consommation,S&P 500
+DCI,Donaldson Company,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+DASH,DoorDash,US,USD,États-Unis,Luxe & consommation,S&P 500
+DOV,Dover Corporation,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+DOW,Dow Inc.,US,USD,États-Unis,Matériaux & mines,S&P 500
+DOCS,Doximity,US,USD,États-Unis,Tech & logiciels,S&P MidCap 400
+DBX,Dropbox,US,USD,États-Unis,Tech & logiciels,S&P MidCap 400
+DD,DuPont,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+DUK,Duke Energy,US,USD,États-Unis,Électricité & renouvelables,S&P 500
+DUOL,Duolingo,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+BROS,Dutch Bros Inc.,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+DY,Dycom Industries,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+DT,Dynatrace,US,USD,États-Unis,Tech & logiciels,S&P MidCap 400
+EOG,EOG Resources,US,USD,États-Unis,Pétrole & gaz,S&P 500
+EPR,EPR Properties,US,USD,États-Unis,Immobilier & BTP,S&P MidCap 400
+EQT,EQT Corporation,US,USD,États-Unis,Pétrole & gaz,S&P 500
+ESAB,ESAB,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+EXLS,EXL Service,US,USD,États-Unis,Tech & logiciels,S&P MidCap 400
+EXP,Eagle Materials,US,USD,États-Unis,Immobilier & BTP,S&P MidCap 400
+EWBC,East West Bancorp,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+EGP,EastGroup Properties,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+ETN,Eaton Corporation,US,USD,États-Unis,Électricité & renouvelables,S&P 500
+ECHO,EchoStar,US,USD,États-Unis,Télécoms,S&P 500
+ECL,Ecolab,US,USD,États-Unis,Matériaux & mines,S&P 500
+EIX,Edison International,US,USD,États-Unis,Électricité & renouvelables,S&P 500
+EW,Edwards Lifesciences,US,USD,États-Unis,Santé,S&P 500
+ELAN,Elanco,US,USD,États-Unis,Santé,S&P MidCap 400
+ELV,Elevance Health,US,USD,États-Unis,Santé,S&P 500
+EME,Emcor,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+EMR,Emerson Electric,US,USD,États-Unis,Électricité & renouvelables,S&P 500
+EHC,Encompass Health,US,USD,États-Unis,Santé,S&P MidCap 400
+ENS,EnerSys,US,USD,États-Unis,Électricité & renouvelables,S&P MidCap 400
+ENSG,Ensign Group,US,USD,États-Unis,Santé,S&P MidCap 400
+ENTG,Entegris,US,USD,États-Unis,Semi-conducteurs,S&P MidCap 400
+ETR,Entergy,US,USD,États-Unis,Électricité & renouvelables,S&P 500
+NVST,Envista Holdings,US,USD,États-Unis,Santé,S&P MidCap 400
+EFX,Equifax,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+EQIX,Equinix,US,USD,États-Unis,Immobilier & BTP,S&P 500
+EQH,Equitable Holdings,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+ELS,Equity Lifestyle Properties,US,USD,États-Unis,Immobilier & BTP,S&P MidCap 400
+ERIE,Erie Indemnity,US,USD,États-Unis,Banques & assurance,S&P 500
+ESNT,Essent Group Ltd.,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+WTRG,Essential Utilities,US,USD,États-Unis,Électricité & renouvelables,S&P MidCap 400
+ESS,Essex Property Trust,US,USD,États-Unis,Immobilier & BTP,S&P 500
+EL,Estée Lauder Companies (The),US,USD,États-Unis,Luxe & consommation,S&P 500
+EEFT,Euronet Worldwide,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+EVR,Evercore,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+EG,Everest Group,US,USD,États-Unis,Banques & assurance,S&P 500
+EVRG,Evergy,US,USD,États-Unis,Électricité & renouvelables,S&P 500
+P,Everpure,US,USD,États-Unis,Tech & logiciels,S&P 500
+ES,Eversource Energy,US,USD,États-Unis,Électricité & renouvelables,S&P 500
+EXEL,Exelixis,US,USD,États-Unis,Tech & logiciels,S&P MidCap 400
+EXC,Exelon,US,USD,États-Unis,Électricité & renouvelables,S&P 500
+EXE,Expand Energy,US,USD,États-Unis,Pétrole & gaz,S&P 500
+EXPE,Expedia Group,US,USD,États-Unis,Luxe & consommation,S&P 500
+EXPD,Expeditors International,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+EXPO,"Exponent, Inc.",US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+EXR,Extra Space Storage,US,USD,États-Unis,Immobilier & BTP,S&P 500
+XOM,ExxonMobil,US,USD,États-Unis,Pétrole & gaz,S&P 500
+FFIV,"F5, Inc.",US,USD,États-Unis,Tech & logiciels,S&P 500
+FNB,FNB Corporation,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+FCN,FTI Consulting,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+FN,Fabrinet,US,USD,États-Unis,Tech & logiciels,S&P MidCap 400
+FDS,FactSet,US,USD,États-Unis,Banques & assurance,S&P 500
+FICO,Fair Isaac,US,USD,États-Unis,Tech & logiciels,S&P 500
+FAST,Fastenal,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+FDX,FedEx,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+FDXF,FedEx Freight,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+FRT,Federal Realty Investment Trust,US,USD,États-Unis,Immobilier & BTP,S&P 500
+FHI,Federated Hermes,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+FERG,Ferguson Enterprises,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+FNF,Fidelity National Financial,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+FIS,Fidelity National Information Services,US,USD,États-Unis,Banques & assurance,S&P 500
+FITB,Fifth Third Bancorp,US,USD,États-Unis,Banques & assurance,S&P 500
+FAF,First American Financial Corporation,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+FFIN,First Financial Bankshares,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+FHN,First Horizon,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+FR,First Industrial Realty Trust,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+FSLR,First Solar,US,USD,États-Unis,Semi-conducteurs,S&P 500
+FCFS,FirstCash,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+FE,FirstEnergy,US,USD,États-Unis,Électricité & renouvelables,S&P 500
+FISV,Fiserv,US,USD,États-Unis,Banques & assurance,S&P 500
+FIVE,Five Below,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+FLG,Flagstar Bank,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+FLEX,Flex Ltd.,US,USD,États-Unis,Tech & logiciels,S&P 500
+FND,Floor & Decor,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+FLS,Flowserve,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+FLR,Fluor,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+F,Ford Motor Company,US,USD,États-Unis,Automobile,S&P 500
+FORM,FormFactor,US,USD,États-Unis,Semi-conducteurs,S&P MidCap 400
+FTNT,Fortinet,US,USD,États-Unis,Tech & logiciels,S&P 500
+FTV,Fortive,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+FBIN,Fortune Brands Innovations,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+FOXA,Fox Corporation (Class A),US,USD,États-Unis,Télécoms,S&P 500
+FOX,Fox Corporation (Class B),US,USD,États-Unis,Télécoms,S&P 500
+BEN,Franklin Resources,US,USD,États-Unis,Banques & assurance,S&P 500
+FCX,Freeport-McMoRan,US,USD,États-Unis,Matériaux & mines,S&P 500
+CFR,Frost Bank,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+GATX,GATX,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+GE,GE Aerospace,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+GEHC,GE HealthCare,US,USD,États-Unis,Santé,S&P 500
+GEV,GE Vernova,US,USD,États-Unis,Électricité & renouvelables,S&P 500
+GXO,GXO Logistics,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+GME,GameStop,US,USD,États-Unis,Tech & logiciels,S&P MidCap 400
+GLPI,Gaming and Leisure Properties,US,USD,États-Unis,Immobilier & BTP,S&P MidCap 400
+GAP,Gap Inc.,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+GRMN,Garmin,US,USD,États-Unis,Luxe & consommation,S&P 500
+IT,Gartner,US,USD,États-Unis,Tech & logiciels,S&P 500
+GEN,Gen Digital,US,USD,États-Unis,Tech & logiciels,S&P 500
+GNRC,Generac,US,USD,États-Unis,Électricité & renouvelables,S&P 500
+GD,General Dynamics,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+GIS,General Mills,US,USD,États-Unis,Luxe & consommation,S&P 500
+GM,General Motors,US,USD,États-Unis,Automobile,S&P 500
+G,Genpact,US,USD,États-Unis,Tech & logiciels,S&P MidCap 400
+GNTX,Gentex,US,USD,États-Unis,Automobile,S&P MidCap 400
+GPC,Genuine Parts Company,US,USD,États-Unis,Luxe & consommation,S&P 500
+GILD,Gilead Sciences,US,USD,États-Unis,Tech & logiciels,S&P 500
+GBCI,Glacier Bancorp,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+GKOS,Glaukos,US,USD,États-Unis,Santé,S&P MidCap 400
+GPN,Global Payments,US,USD,États-Unis,Banques & assurance,S&P 500
+GL,Globe Life,US,USD,États-Unis,Banques & assurance,S&P 500
+GMED,Globus Medical,US,USD,États-Unis,Santé,S&P MidCap 400
+GDDY,GoDaddy,US,USD,États-Unis,Tech & logiciels,S&P 500
+GS,Goldman Sachs,US,USD,États-Unis,Banques & assurance,S&P 500
+GGG,Graco Inc.,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+GHC,Graham Holdings,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+LOPE,Grand Canyon Education,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+GPK,Graphic Packaging,US,USD,États-Unis,Matériaux & mines,S&P MidCap 400
+GEF,"Greif, Inc.",US,USD,États-Unis,Matériaux & mines,S&P MidCap 400
+GWRE,Guidewire Software,US,USD,États-Unis,Tech & logiciels,S&P MidCap 400
+HRB,H&R Block,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+HCA,HCA Healthcare,US,USD,États-Unis,Santé,S&P 500
+DINO,HF Sinclair,US,USD,États-Unis,Pétrole & gaz,S&P MidCap 400
+HPQ,HP Inc.,US,USD,États-Unis,Tech & logiciels,S&P 500
+HAE,Haemonetics,US,USD,États-Unis,Santé,S&P MidCap 400
+HAL,Halliburton,US,USD,États-Unis,Pétrole & gaz,S&P 500
+HALO,Halozyme,US,USD,États-Unis,Tech & logiciels,S&P MidCap 400
+HLNE,Hamilton Lane,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+HWC,Hancock Whitney,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+THG,Hanover Insurance,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+HOG,Harley-Davidson,US,USD,États-Unis,Automobile,S&P MidCap 400
+HIG,Hartford (The),US,USD,États-Unis,Banques & assurance,S&P 500
+HAS,Hasbro,US,USD,États-Unis,Luxe & consommation,S&P 500
+HQY,HealthEquity,US,USD,États-Unis,Santé,S&P MidCap 400
+HR,Healthcare Realty Trust,US,USD,États-Unis,Santé,S&P MidCap 400
+DOC,Healthpeak Properties,US,USD,États-Unis,Santé,S&P 500
+HL,Hecla Mining,US,USD,États-Unis,Matériaux & mines,S&P MidCap 400
+HSIC,Henry Schein,US,USD,États-Unis,Santé,S&P 500
+HSY,Hershey Company (The),US,USD,États-Unis,Luxe & consommation,S&P 500
+HPE,Hewlett Packard Enterprise,US,USD,États-Unis,Tech & logiciels,S&P 500
+HXL,Hexcel,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+HGV,Hilton Grand Vacations,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+HLT,Hilton Worldwide,US,USD,États-Unis,Luxe & consommation,S&P 500
+HIMS,Hims & Hers Health,US,USD,États-Unis,Santé,S&P MidCap 400
+HOMB,Home BancShares,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+HD,Home Depot (The),US,USD,États-Unis,Luxe & consommation,S&P 500
+HONA,Honeywell Aerospace,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+HON,Honeywell Technologies,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+HRL,Hormel Foods,US,USD,États-Unis,Luxe & consommation,S&P 500
+HST,Host Hotels & Resorts,US,USD,États-Unis,Immobilier & BTP,S&P 500
+HLI,Houlihan Lokey,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+HWM,Howmet Aerospace,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+HUBS,HubSpot,US,USD,États-Unis,Tech & logiciels,S&P MidCap 400
+HUBB,Hubbell Incorporated,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+HUM,Humana,US,USD,États-Unis,Santé,S&P 500
+HBAN,Huntington Bancshares,US,USD,États-Unis,Banques & assurance,S&P 500
+HII,Huntington Ingalls Industries,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+H,Hyatt,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+IBM,IBM,US,USD,États-Unis,Tech & logiciels,S&P 500
+IEX,IDEX Corporation,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+IESC,IES Holdings,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+IPGP,IPG Photonics,US,USD,États-Unis,Tech & logiciels,S&P MidCap 400
+IQV,IQVIA,US,USD,États-Unis,Santé,S&P 500
+ITT,ITT Inc.,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+IDA,Idacorp,US,USD,États-Unis,Électricité & renouvelables,S&P MidCap 400
+IDXX,Idexx Laboratories,US,USD,États-Unis,Santé,S&P 500
+ITW,Illinois Tool Works,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+ILMN,"Illumina, Inc.",US,USD,États-Unis,Santé,S&P 500
+INCY,Incyte,US,USD,États-Unis,Tech & logiciels,S&P 500
+IRT,Independence Realty Trust,US,USD,États-Unis,Immobilier & BTP,S&P MidCap 400
+IR,Ingersoll Rand,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+INGR,Ingredion,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+PODD,Insulet Corporation,US,USD,États-Unis,Santé,S&P 500
+INTC,Intel,US,USD,États-Unis,Semi-conducteurs,S&P 500
+IDCC,InterDigital,US,USD,États-Unis,Tech & logiciels,S&P MidCap 400
+IBKR,Interactive Brokers,US,USD,États-Unis,Banques & assurance,S&P 500
+ICE,Intercontinental Exchange,US,USD,États-Unis,Banques & assurance,S&P 500
+IFF,International Flavors & Fragrances,US,USD,États-Unis,Matériaux & mines,S&P 500
+IP,International Paper,US,USD,États-Unis,Matériaux & mines,S&P 500
+IBOC,Intl Bancshares Corp,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+INTU,Intuit,US,USD,États-Unis,Tech & logiciels,S&P 500
+ISRG,Intuitive Surgical,US,USD,États-Unis,Santé,S&P 500
+IVZ,Invesco,US,USD,États-Unis,Banques & assurance,S&P 500
+INVH,Invitation Homes,US,USD,États-Unis,Immobilier & BTP,S&P 500
+IRM,Iron Mountain,US,USD,États-Unis,Immobilier & BTP,S&P 500
+JBHT,J.B. Hunt,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+SJM,J.M. Smucker Company (The),US,USD,États-Unis,Luxe & consommation,S&P 500
+JPM,JPMorgan Chase,US,USD,États-Unis,Banques & assurance,S&P 500
+JBL,Jabil,US,USD,États-Unis,Tech & logiciels,S&P 500
+JKHY,Jack Henry & Associates,US,USD,États-Unis,Banques & assurance,S&P 500
+J,Jacobs Solutions,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+JHX,James Hardie Industries,US,USD,États-Unis,Immobilier & BTP,S&P MidCap 400
+JAZZ,Jazz Pharmaceuticals,US,USD,États-Unis,Santé,S&P MidCap 400
+JEF,Jefferies,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+JNJ,Johnson & Johnson,US,USD,États-Unis,Santé,S&P 500
+JCI,Johnson Controls,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+JLL,Jones Lang LaSalle,US,USD,États-Unis,Immobilier & BTP,S&P MidCap 400
+KBH,KB Home,US,USD,États-Unis,Immobilier & BTP,S&P MidCap 400
+KBR,"KBR, Inc.",US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+KKR,KKR & Co.,US,USD,États-Unis,Banques & assurance,S&P 500
+KLAC,KLA Corporation,US,USD,États-Unis,Semi-conducteurs,S&P 500
+KDP,Keurig Dr Pepper,US,USD,États-Unis,Luxe & consommation,S&P 500
+KEY,KeyCorp,US,USD,États-Unis,Banques & assurance,S&P 500
+KEYS,Keysight Technologies,US,USD,États-Unis,Tech & logiciels,S&P 500
+KRC,Kilroy Realty Corp,US,USD,États-Unis,Immobilier & BTP,S&P MidCap 400
+KMB,Kimberly-Clark,US,USD,États-Unis,Luxe & consommation,S&P 500
+KIM,Kimco Realty,US,USD,États-Unis,Immobilier & BTP,S&P 500
+KMI,Kinder Morgan,US,USD,États-Unis,Pétrole & gaz,S&P 500
+KNSL,Kinsale Capital Group,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+KEX,Kirby Corporation,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+KRG,Kite Realty Group Trust,US,USD,États-Unis,Immobilier & BTP,S&P MidCap 400
+KNF,Knife River Corporation,US,USD,États-Unis,Immobilier & BTP,S&P MidCap 400
+KNX,Knight-Swift,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+KHC,Kraft Heinz,US,USD,États-Unis,Luxe & consommation,S&P 500
+KTOS,Kratos Defense & Security Solutions,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+KR,Kroger,US,USD,États-Unis,Luxe & consommation,S&P 500
+KRYS,Krystal Biotech,US,USD,États-Unis,Tech & logiciels,S&P MidCap 400
+KD,Kyndryl,US,USD,États-Unis,Tech & logiciels,S&P MidCap 400
+LHX,L3Harris,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+LH,Labcorp,US,USD,États-Unis,Santé,S&P 500
+LRCX,Lam Research,US,USD,États-Unis,Semi-conducteurs,S&P 500
+LAMR,Lamar Advertising Company,US,USD,États-Unis,Immobilier & BTP,S&P MidCap 400
+LSTR,Landstar System,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+LNTH,Lantheus Holdings,US,USD,États-Unis,Santé,S&P MidCap 400
+LVS,Las Vegas Sands,US,USD,États-Unis,Luxe & consommation,S&P 500
+LSCC,Lattice Semiconductor,US,USD,États-Unis,Semi-conducteurs,S&P MidCap 400
+LEA,Lear,US,USD,États-Unis,Automobile,S&P MidCap 400
+LDOS,Leidos,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+LEN,Lennar,US,USD,États-Unis,Immobilier & BTP,S&P 500
+LII,Lennox International,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+LLY,Lilly (Eli),US,USD,États-Unis,Santé,S&P 500
+LECO,Lincoln Electric,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+LIN,Linde plc,US,USD,États-Unis,Pétrole & gaz,S&P 500
+LAD,Lithia Motors,US,USD,États-Unis,Automobile,S&P MidCap 400
+LFUS,Littelfuse,US,USD,États-Unis,Tech & logiciels,S&P MidCap 400
+LIVN,LivaNova,US,USD,États-Unis,Santé,S&P MidCap 400
+LYV,Live Nation Entertainment,US,USD,États-Unis,Télécoms,S&P 500
+LMT,Lockheed Martin,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+L,Loews Corporation,US,USD,États-Unis,Banques & assurance,S&P 500
+LPX,Louisiana-Pacific,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+LOW,Lowe's,US,USD,États-Unis,Luxe & consommation,S&P 500
+LULU,Lululemon Athletica,US,USD,États-Unis,Luxe & consommation,S&P 500
+LITE,Lumentum,US,USD,États-Unis,Tech & logiciels,S&P 500
+LYB,LyondellBasell,US,USD,États-Unis,Matériaux & mines,S&P 500
+MTB,M&T Bank,US,USD,États-Unis,Banques & assurance,S&P 500
+MTSI,MACOM Technology Solutions,US,USD,États-Unis,Semi-conducteurs,S&P MidCap 400
+MTG,MGIC Investment Corporation,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+MGM,MGM Resorts,US,USD,États-Unis,Luxe & consommation,S&P 500
+MKSI,MKS Inc.,US,USD,États-Unis,Semi-conducteurs,S&P MidCap 400
+MP,MP Materials,US,USD,États-Unis,Matériaux & mines,S&P MidCap 400
+MSA,MSA Safety,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+MSM,MSC Industrial Direct,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+MSCI,MSCI,US,USD,États-Unis,Banques & assurance,S&P 500
+M,Macy's,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+MANH,Manhattan Associates,US,USD,États-Unis,Tech & logiciels,S&P MidCap 400
+CART,Maplebear Inc.,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+MPC,Marathon Petroleum,US,USD,États-Unis,Pétrole & gaz,S&P 500
+MAR,Marriott International,US,USD,États-Unis,Luxe & consommation,S&P 500
+MRSH,Marsh McLennan,US,USD,États-Unis,Banques & assurance,S&P 500
+MLM,Martin Marietta Materials,US,USD,États-Unis,Immobilier & BTP,S&P 500
+MRVL,Marvell Technology,US,USD,États-Unis,Semi-conducteurs,S&P 500
+MTZ,MasTec,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+MAS,Masco,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+MA,Mastercard,US,USD,États-Unis,Banques & assurance,S&P 500
+MTDR,Matador Resources,US,USD,États-Unis,Pétrole & gaz,S&P MidCap 400
+MAT,Mattel,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+MMS,Maximus Inc.,US,USD,États-Unis,Tech & logiciels,S&P MidCap 400
+MKC,McCormick & Company,US,USD,États-Unis,Luxe & consommation,S&P 500
+MCD,McDonald's,US,USD,États-Unis,Luxe & consommation,S&P 500
+MCK,McKesson,US,USD,États-Unis,Santé,S&P 500
+MEDP,Medpace,US,USD,États-Unis,Santé,S&P MidCap 400
+MDT,Medtronic,US,USD,États-Unis,Santé,S&P 500
+MRK,Merck & Co.,US,USD,États-Unis,Santé,S&P 500
+MET,MetLife,US,USD,États-Unis,Banques & assurance,S&P 500
+META,Meta Platforms,US,USD,États-Unis,Tech & logiciels,S&P 500
+MTD,Mettler Toledo,US,USD,États-Unis,Santé,S&P 500
+MCHP,Microchip Technology,US,USD,États-Unis,Semi-conducteurs,S&P 500
+MU,Micron Technology,US,USD,États-Unis,Semi-conducteurs,S&P 500
+MSFT,Microsoft,US,USD,États-Unis,Tech & logiciels,S&P 500
+MAA,Mid-America Apartment Communities,US,USD,États-Unis,Immobilier & BTP,S&P 500
+MIDD,Middleby,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+MRNA,Moderna,US,USD,États-Unis,Tech & logiciels,S&P 500
+MOH,Molina Healthcare,US,USD,États-Unis,Santé,S&P MidCap 400
+MDLZ,Mondelez International,US,USD,États-Unis,Luxe & consommation,S&P 500
+MPWR,Monolithic Power Systems,US,USD,États-Unis,Semi-conducteurs,S&P 500
+MNST,Monster Beverage,US,USD,États-Unis,Luxe & consommation,S&P 500
+MCO,Moody's Corporation,US,USD,États-Unis,Banques & assurance,S&P 500
+MOG-A,Moog Inc.,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+MS,Morgan Stanley,US,USD,États-Unis,Banques & assurance,S&P 500
+MORN,"Morningstar, Inc.",US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+MOS,Mosaic Company (The),US,USD,États-Unis,Matériaux & mines,S&P 500
+MSI,Motorola Solutions,US,USD,États-Unis,Tech & logiciels,S&P 500
+MLI,Mueller Industries,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+MUR,Murphy Oil,US,USD,États-Unis,Pétrole & gaz,S&P MidCap 400
+MUSA,Murphy USA,US,USD,États-Unis,Automobile,S&P MidCap 400
+NNN,NNN Reit,US,USD,États-Unis,Immobilier & BTP,S&P MidCap 400
+NOV,NOV Inc.,US,USD,États-Unis,Pétrole & gaz,S&P MidCap 400
+NRG,NRG Energy,US,USD,États-Unis,Électricité & renouvelables,S&P 500
+NVR,"NVR, Inc.",US,USD,États-Unis,Immobilier & BTP,S&P 500
+NXPI,NXP Semiconductors,US,USD,États-Unis,Semi-conducteurs,S&P 500
+NDAQ,"Nasdaq, Inc.",US,USD,États-Unis,Banques & assurance,S&P 500
+NFG,National Fuel Gas,US,USD,États-Unis,Pétrole & gaz,S&P MidCap 400
+NTAP,NetApp,US,USD,États-Unis,Tech & logiciels,S&P 500
+NFLX,Netflix,US,USD,États-Unis,Télécoms,S&P 500
+NBIX,Neurocrine Biosciences,US,USD,États-Unis,Tech & logiciels,S&P MidCap 400
+NJR,New Jersey Resources,US,USD,États-Unis,Pétrole & gaz,S&P MidCap 400
+NYT,New York Times Company,US,USD,États-Unis,Télécoms,S&P MidCap 400
+NEU,NewMarket Corporation,US,USD,États-Unis,Matériaux & mines,S&P MidCap 400
+NEM,Newmont,US,USD,États-Unis,Matériaux & mines,S&P 500
+NWSA,News Corp (Class A),US,USD,États-Unis,Télécoms,S&P 500
+NWS,News Corp (Class B),US,USD,États-Unis,Télécoms,S&P 500
+NXST,Nexstar Media Group,US,USD,États-Unis,Télécoms,S&P MidCap 400
+NEE,NextEra Energy,US,USD,États-Unis,Électricité & renouvelables,S&P 500
+NXT,Nextpower,US,USD,États-Unis,Électricité & renouvelables,S&P MidCap 400
+NI,NiSource,US,USD,États-Unis,Électricité & renouvelables,S&P 500
+NKE,"Nike, Inc.",US,USD,États-Unis,Luxe & consommation,S&P 500
+NDSN,Nordson Corporation,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+NSC,Norfolk Southern,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+NTRS,Northern Trust,US,USD,États-Unis,Banques & assurance,S&P 500
+NOC,Northrop Grumman,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+NCLH,Norwegian Cruise Line Holdings,US,USD,États-Unis,Luxe & consommation,S&P 500
+NOVT,Novanta,US,USD,États-Unis,Tech & logiciels,S&P MidCap 400
+NUE,Nucor,US,USD,États-Unis,Matériaux & mines,S&P 500
+NTNX,Nutanix,US,USD,États-Unis,Tech & logiciels,S&P MidCap 400
+NVDA,Nvidia,US,USD,États-Unis,Semi-conducteurs,S&P 500
+ORLY,O'Reilly Automotive,US,USD,États-Unis,Automobile,S&P 500
+OGE,OGE Energy,US,USD,États-Unis,Électricité & renouvelables,S&P MidCap 400
+ON,ON Semiconductor,US,USD,États-Unis,Semi-conducteurs,S&P 500
+OXY,Occidental Petroleum,US,USD,États-Unis,Pétrole & gaz,S&P 500
+OKTA,"Okta, Inc.",US,USD,États-Unis,Tech & logiciels,S&P 500
+ODFL,Old Dominion,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+ONB,Old National Bank,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+ORI,Old Republic International,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+OLLI,Ollie's Bargain Outlet,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+OHI,Omega Healthcare Investors,US,USD,États-Unis,Santé,S&P MidCap 400
+OMC,Omnicom Group,US,USD,États-Unis,Télécoms,S&P 500
+OGS,One Gas,US,USD,États-Unis,Pétrole & gaz,S&P MidCap 400
+OKE,Oneok,US,USD,États-Unis,Pétrole & gaz,S&P 500
+ONTO,Onto Innovation,US,USD,États-Unis,Semi-conducteurs,S&P MidCap 400
+OPCH,Option Care Health,US,USD,États-Unis,Santé,S&P MidCap 400
+ORCL,Oracle Corporation,US,USD,États-Unis,Tech & logiciels,S&P 500
+ORA,Ormat Technologies,US,USD,États-Unis,Électricité & renouvelables,S&P MidCap 400
+OSK,Oshkosh,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+OTIS,Otis Worldwide,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+OVV,Ovintiv,US,USD,États-Unis,Pétrole & gaz,S&P MidCap 400
+OC,Owens Corning,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+PBF,PBF Energy,US,USD,États-Unis,Pétrole & gaz,S&P MidCap 400
+PCG,PG&E Corporation,US,USD,États-Unis,Électricité & renouvelables,S&P 500
+PNC,PNC Financial Services,US,USD,États-Unis,Banques & assurance,S&P 500
+PPG,PPG Industries,US,USD,États-Unis,Matériaux & mines,S&P 500
+PPL,PPL Corporation,US,USD,États-Unis,Électricité & renouvelables,S&P 500
+PTC,PTC Inc.,US,USD,États-Unis,Tech & logiciels,S&P 500
+PVH,PVH Corp.,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+PCAR,Paccar,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+PKG,Packaging Corporation of America,US,USD,États-Unis,Matériaux & mines,S&P 500
+PLTR,Palantir Technologies,US,USD,États-Unis,Tech & logiciels,S&P 500
+PANW,Palo Alto Networks,US,USD,États-Unis,Tech & logiciels,S&P 500
+PK,Park Hotels & Resorts,US,USD,États-Unis,Immobilier & BTP,S&P MidCap 400
+PH,Parker Hannifin,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+PSN,Parsons Corporation,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+PYPL,PayPal,US,USD,États-Unis,Banques & assurance,S&P 500
+PAYX,Paychex,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+PAYC,"Paycom Software, Inc.",US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+PCTY,Paylocity,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+PEGA,Pegasystems,US,USD,États-Unis,Tech & logiciels,S&P MidCap 400
+PAG,Penske Automotive Group,US,USD,États-Unis,Automobile,S&P MidCap 400
+PNR,Pentair,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+PEN,"Penumbra, Inc.",US,USD,États-Unis,Santé,S&P MidCap 400
+PEP,PepsiCo,US,USD,États-Unis,Luxe & consommation,S&P 500
+PFGC,Performance Food Group,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+PR,Permian Resources,US,USD,États-Unis,Pétrole & gaz,S&P MidCap 400
+PFE,Pfizer,US,USD,États-Unis,Santé,S&P 500
+PM,Philip Morris International,US,USD,États-Unis,Luxe & consommation,S&P 500
+PSX,Phillips 66,US,USD,États-Unis,Pétrole & gaz,S&P 500
+PPC,Pilgrim's Pride,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+PNFP,Pinnacle Financial Partners,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+PNW,Pinnacle West Capital,US,USD,États-Unis,Électricité & renouvelables,S&P 500
+PINS,Pinterest,US,USD,États-Unis,Tech & logiciels,S&P MidCap 400
+PLNT,Planet Fitness,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+PII,Polaris,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+POR,Portland General Electric,US,USD,États-Unis,Électricité & renouvelables,S&P MidCap 400
+POST,Post Holdings,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+PRI,Primerica,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+PFG,Principal Financial Group,US,USD,États-Unis,Banques & assurance,S&P 500
+PG,Procter & Gamble,US,USD,États-Unis,Luxe & consommation,S&P 500
+PGR,Progressive Corporation,US,USD,États-Unis,Banques & assurance,S&P 500
+PLD,Prologis,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+PB,Prosperity Bancshares,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+PRU,Prudential Financial,US,USD,États-Unis,Banques & assurance,S&P 500
+PEG,Public Service Enterprise Group,US,USD,États-Unis,Électricité & renouvelables,S&P 500
+PSA,Public Storage,US,USD,États-Unis,Immobilier & BTP,S&P 500
+PHM,PulteGroup,US,USD,États-Unis,Immobilier & BTP,S&P 500
+Q,Qnity Electronics,US,USD,États-Unis,Semi-conducteurs,S&P 500
+QCOM,Qualcomm,US,USD,États-Unis,Semi-conducteurs,S&P 500
+QLYS,Qualys,US,USD,États-Unis,Tech & logiciels,S&P MidCap 400
+PWR,Quanta Services,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+DGX,Quest Diagnostics,US,USD,États-Unis,Santé,S&P 500
+RBA,RB Global,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+RBC,RBC Bearings,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+RH,RH,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+RLI,RLI Corp.,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+RPM,RPM International,US,USD,États-Unis,Matériaux & mines,S&P MidCap 400
+RTX,RTX Corporation,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+RL,Ralph Lauren Corporation,US,USD,États-Unis,Luxe & consommation,S&P 500
+RMBS,Rambus,US,USD,États-Unis,Semi-conducteurs,S&P MidCap 400
+RRC,Range Resources,US,USD,États-Unis,Pétrole & gaz,S&P MidCap 400
+RJF,Raymond James Financial,US,USD,États-Unis,Banques & assurance,S&P 500
+RYN,Rayonier,US,USD,États-Unis,Immobilier & BTP,S&P MidCap 400
+O,Realty Income,US,USD,États-Unis,Immobilier & BTP,S&P 500
+RDDT,Reddit,US,USD,États-Unis,Tech & logiciels,S&P 500
+RRX,Regal Rexnord,US,USD,États-Unis,Électricité & renouvelables,S&P MidCap 400
+REG,Regency Centers,US,USD,États-Unis,Immobilier & BTP,S&P 500
+REGN,Regeneron Pharmaceuticals,US,USD,États-Unis,Tech & logiciels,S&P 500
+RF,Regions Financial Corporation,US,USD,États-Unis,Banques & assurance,S&P 500
+RGA,Reinsurance Group of America,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+RS,"Reliance, Inc.",US,USD,États-Unis,Matériaux & mines,S&P MidCap 400
+RNR,RenaissanceRe,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+RGEN,Repligen,US,USD,États-Unis,Tech & logiciels,S&P MidCap 400
+RSG,Republic Services,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+RMD,ResMed,US,USD,États-Unis,Santé,S&P 500
+RVTY,Revvity,US,USD,États-Unis,Santé,S&P 500
+REXR,Rexford Industrial Realty,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+HOOD,Robinhood Markets,US,USD,États-Unis,Banques & assurance,S&P 500
+RKT,Rocket Companies,US,USD,États-Unis,Banques & assurance,S&P 500
+ROK,Rockwell Automation,US,USD,États-Unis,Électricité & renouvelables,S&P 500
+ROIV,Roivant Sciences,US,USD,États-Unis,Tech & logiciels,S&P MidCap 400
+ROL,"Rollins, Inc.",US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+ROP,Roper Technologies,US,USD,États-Unis,Tech & logiciels,S&P 500
+ROST,Ross Stores,US,USD,États-Unis,Luxe & consommation,S&P 500
+RCL,Royal Caribbean Group,US,USD,États-Unis,Luxe & consommation,S&P 500
+RGLD,Royal Gold,US,USD,États-Unis,Matériaux & mines,S&P MidCap 400
+RYAN,Ryan Specialty,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+R,Ryder,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+SPGI,S&P Global,US,USD,États-Unis,Banques & assurance,S&P 500
+SBAC,SBA Communications,US,USD,États-Unis,Télécoms,S&P 500
+SEIC,SEI Investments Company,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+SLM,SLM Corp,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+SPXC,SPX Technologies,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+STAG,STAG Industrial,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+SBRA,Sabra Health Care REIT,US,USD,États-Unis,Santé,S&P MidCap 400
+SAIA,Saia,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+CRM,Salesforce,US,USD,États-Unis,Tech & logiciels,S&P 500
+SNDK,Sandisk,US,USD,États-Unis,Tech & logiciels,S&P 500
+SANM,Sanmina Corporation,US,USD,États-Unis,Tech & logiciels,S&P MidCap 400
+SLB,Schlumberger,US,USD,États-Unis,Pétrole & gaz,S&P 500
+SAIC,Science Applications Intl Corp,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+SMG,Scotts Miracle-Gro Company,US,USD,États-Unis,Matériaux & mines,S&P MidCap 400
+STX,Seagate Technology,US,USD,États-Unis,Tech & logiciels,S&P 500
+SIGI,Selective Insurance Group,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+SRE,Sempra,US,USD,États-Unis,Électricité & renouvelables,S&P 500
+SMTC,Semtech,US,USD,États-Unis,Semi-conducteurs,S&P MidCap 400
+ST,Sensata Technologies,US,USD,États-Unis,Électricité & renouvelables,S&P MidCap 400
+SCI,Service Corp Intl,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+NOW,ServiceNow,US,USD,États-Unis,Tech & logiciels,S&P 500
+SN,SharkNinja,US,USD,États-Unis,Luxe & consommation,S&P 500
+SHW,Sherwin-Williams,US,USD,États-Unis,Matériaux & mines,S&P 500
+FOUR,Shift4,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+SITM,SiTime,US,USD,États-Unis,Semi-conducteurs,S&P MidCap 400
+SLGN,Silgan Holdings,US,USD,États-Unis,Matériaux & mines,S&P MidCap 400
+SLAB,Silicon Labs,US,USD,États-Unis,Semi-conducteurs,S&P MidCap 400
+SPG,Simon Property Group,US,USD,États-Unis,Immobilier & BTP,S&P 500
+SSD,Simpson Manufacturing,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+SIRI,SiriusXM,US,USD,États-Unis,Télécoms,S&P MidCap 400
+SKYD,Skydance,US,USD,États-Unis,Télécoms,S&P 500
+SWKS,Skyworks Solutions,US,USD,États-Unis,Semi-conducteurs,S&P 500
+SW,Smurfit Westrock,US,USD,États-Unis,Matériaux & mines,S&P 500
+SNA,Snap-on,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+SOLS,Solstice Advanced Materials,US,USD,États-Unis,Matériaux & mines,S&P MidCap 400
+SOLV,Solventum,US,USD,États-Unis,Tech & logiciels,S&P 500
+SGI,Somnigroup International,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+SON,Sonoco,US,USD,États-Unis,Matériaux & mines,S&P MidCap 400
+SHC,Sotera Health,US,USD,États-Unis,Santé,S&P MidCap 400
+SSB,South State Bank,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+SO,Southern Company,US,USD,États-Unis,Électricité & renouvelables,S&P 500
+LUV,Southwest Airlines,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+SWX,Southwest Gas Corp,US,USD,États-Unis,Pétrole & gaz,S&P MidCap 400
+SR,Spire,US,USD,États-Unis,Pétrole & gaz,S&P MidCap 400
+SFM,Sprouts Farmers Market,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+SARO,StandardAero,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+SWK,Stanley Black & Decker,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+SBUX,Starbucks,US,USD,États-Unis,Luxe & consommation,S&P 500
+STWD,Starwood Property Trust,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+STT,State Street Corporation,US,USD,États-Unis,Banques & assurance,S&P 500
+STLD,Steel Dynamics,US,USD,États-Unis,Matériaux & mines,S&P 500
+STE,Steris,US,USD,États-Unis,Santé,S&P 500
+STRL,Sterling Infrastructure,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+SF,Stifel,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+SYK,Stryker Corporation,US,USD,États-Unis,Santé,S&P 500
+SUI,Sun Communities,US,USD,États-Unis,Immobilier & BTP,S&P MidCap 400
+SMCI,Supermicro,US,USD,États-Unis,Tech & logiciels,S&P 500
+SYNA,Synaptics,US,USD,États-Unis,Semi-conducteurs,S&P MidCap 400
+SYF,Synchrony Financial,US,USD,États-Unis,Banques & assurance,S&P 500
+SNPS,Synopsys,US,USD,États-Unis,Tech & logiciels,S&P 500
+SYY,Sysco,US,USD,États-Unis,Luxe & consommation,S&P 500
+TMUS,T-Mobile US,US,USD,États-Unis,Télécoms,S&P 500
+TROW,T. Rowe Price,US,USD,États-Unis,Banques & assurance,S&P 500
+SNX,TD Synnex,US,USD,États-Unis,Tech & logiciels,S&P MidCap 400
+TEL,TE Connectivity,US,USD,États-Unis,Tech & logiciels,S&P 500
+TJX,TJX Companies,US,USD,États-Unis,Luxe & consommation,S&P 500
+TKO,TKO Group Holdings,US,USD,États-Unis,Télécoms,S&P 500
+TTMI,TTM Technologies,US,USD,États-Unis,Tech & logiciels,S&P MidCap 400
+TXNM,TXNM Energy,US,USD,États-Unis,Électricité & renouvelables,S&P MidCap 400
+TTWO,Take-Two Interactive,US,USD,États-Unis,Télécoms,S&P 500
+TLN,Talen Energy,US,USD,États-Unis,Électricité & renouvelables,S&P MidCap 400
+TPR,"Tapestry, Inc.",US,USD,États-Unis,Luxe & consommation,S&P 500
+TRGP,Targa Resources,US,USD,États-Unis,Pétrole & gaz,S&P 500
+TGT,Target Corporation,US,USD,États-Unis,Luxe & consommation,S&P 500
+FTI,TechnipFMC,US,USD,États-Unis,Pétrole & gaz,S&P MidCap 400
+TDY,Teledyne Technologies,US,USD,États-Unis,Tech & logiciels,S&P 500
+THC,Tenet Health,US,USD,États-Unis,Santé,S&P MidCap 400
+TER,Teradyne,US,USD,États-Unis,Semi-conducteurs,S&P 500
+TEX,Terex,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+TSLA,"Tesla, Inc.",US,USD,États-Unis,Automobile,S&P 500
+TTEK,Tetra Tech,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+TXCP,Texas Capital Bancshares,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+TXN,Texas Instruments,US,USD,États-Unis,Semi-conducteurs,S&P 500
+TPL,Texas Pacific Land Corporation,US,USD,États-Unis,Pétrole & gaz,S&P 500
+TXRH,Texas Roadhouse,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+TXT,Textron,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+MZTI,The Marzetti Company,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+TMO,Thermo Fisher Scientific,US,USD,États-Unis,Santé,S&P 500
+THO,Thor Industries,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+TKR,Timken,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+TOST,"Toast, Inc.",US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+TOL,Toll Brothers,US,USD,États-Unis,Immobilier & BTP,S&P MidCap 400
+TTC,Toro,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+TSCO,Tractor Supply,US,USD,États-Unis,Luxe & consommation,S&P 500
+TT,Trane Technologies,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+TDG,TransDigm Group,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+TRU,TransUnion,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+RIG,Transocean Ltd.,US,USD,États-Unis,Pétrole & gaz,S&P MidCap 400
+TNL,Travel + Leisure Co.,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+TRV,Travelers Companies (The),US,USD,États-Unis,Banques & assurance,S&P 500
+TREX,Trex,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+TRMB,Trimble Inc.,US,USD,États-Unis,Tech & logiciels,S&P 500
+TFC,Truist Financial,US,USD,États-Unis,Banques & assurance,S&P 500
+TWLO,Twilio,US,USD,États-Unis,Tech & logiciels,S&P 500
+TYL,Tyler Technologies,US,USD,États-Unis,Tech & logiciels,S&P 500
+TSN,Tyson Foods,US,USD,États-Unis,Luxe & consommation,S&P 500
+USB,U.S. Bancorp,US,USD,États-Unis,Banques & assurance,S&P 500
+UDR,"UDR, Inc.",US,USD,États-Unis,Immobilier & BTP,S&P 500
+UFPI,UFP Industries,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+UGI,UGI Corp,US,USD,États-Unis,Pétrole & gaz,S&P MidCap 400
+ULS,UL Solutions,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+UMBF,UMB Financial Corp.,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+USFD,US Foods,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+UBER,Uber,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+PATH,UiPath,US,USD,États-Unis,Tech & logiciels,S&P MidCap 400
+ULTA,Ulta Beauty,US,USD,États-Unis,Luxe & consommation,S&P 500
+UNP,Union Pacific Corporation,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+UAL,United Airlines Holdings,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+UBSI,United Bankshares,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+UPS,United Parcel Service,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+URI,United Rentals,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+UTHR,United Therapeutics,US,USD,États-Unis,Tech & logiciels,S&P MidCap 400
+UNH,UnitedHealth Group,US,USD,États-Unis,Santé,S&P 500
+OLED,Universal Display,US,USD,États-Unis,Semi-conducteurs,S&P MidCap 400
+UHS,Universal Health Services,US,USD,États-Unis,Santé,S&P 500
+UNM,Unum,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+VFC,VF Corporation,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+MTN,Vail Resorts,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+VLO,Valero Energy,US,USD,États-Unis,Pétrole & gaz,S&P 500
+VLY,Valley Bank,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+VMI,Valmont Industries,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+VVV,Valvoline,US,USD,États-Unis,Automobile,S&P MidCap 400
+VEEV,Veeva Systems,US,USD,États-Unis,Tech & logiciels,S&P 500
+VTR,Ventas,US,USD,États-Unis,Santé,S&P 500
+VLTO,Veralto,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+VRSN,Verisign,US,USD,États-Unis,Tech & logiciels,S&P 500
+VRSK,Verisk Analytics,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+VZ,Verizon,US,USD,États-Unis,Télécoms,S&P 500
+VRTX,Vertex Pharmaceuticals,US,USD,États-Unis,Tech & logiciels,S&P 500
+VRT,Vertiv,US,USD,États-Unis,Électricité & renouvelables,S&P 500
+VTRS,Viatris,US,USD,États-Unis,Santé,S&P 500
+VIAV,Viavi Solutions,US,USD,États-Unis,Tech & logiciels,S&P MidCap 400
+VICI,Vici Properties,US,USD,États-Unis,Immobilier & BTP,S&P 500
+VICR,Vicor Corporation,US,USD,États-Unis,Électricité & renouvelables,S&P MidCap 400
+VNOM,Viper Energy,US,USD,États-Unis,Pétrole & gaz,S&P MidCap 400
+V,Visa Inc.,US,USD,États-Unis,Banques & assurance,S&P 500
+VC,Visteon,US,USD,États-Unis,Automobile,S&P MidCap 400
+VST,Vistra Corp.,US,USD,États-Unis,Électricité & renouvelables,S&P 500
+VMRK,Vivmark Residential,US,USD,États-Unis,Immobilier & BTP,S&P 500
+VNT,Vontier,US,USD,États-Unis,Tech & logiciels,S&P MidCap 400
+VNO,Vornado Realty Trust,US,USD,États-Unis,Immobilier & BTP,S&P MidCap 400
+VOYA,Voya Financial,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+VMC,Vulcan Materials Company,US,USD,États-Unis,Immobilier & BTP,S&P 500
+VYLR,Vylor,US,USD,États-Unis,Luxe & consommation,S&P 500
+WPC,W. P. Carey,US,USD,États-Unis,Immobilier & BTP,S&P MidCap 400
+WRB,W. R. Berkley Corporation,US,USD,États-Unis,Banques & assurance,S&P 500
+GWW,W. W. Grainger,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+WEC,WEC Energy Group,US,USD,États-Unis,Électricité & renouvelables,S&P 500
+WCC,WESCO International,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+WEX,WEX Inc.,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+WAB,Wabtec,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+WMT,Walmart,US,USD,États-Unis,Luxe & consommation,S&P 500
+DIS,Walt Disney Company (The),US,USD,États-Unis,Télécoms,S&P 500
+WMG,Warner Music Group,US,USD,États-Unis,Télécoms,S&P MidCap 400
+WM,Waste Management,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+WAT,Waters Corporation,US,USD,États-Unis,Santé,S&P 500
+WSO,Watsco,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+WTS,Watts Water Technologies,US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+WFRD,Weatherford International,US,USD,États-Unis,Pétrole & gaz,S&P MidCap 400
+WFC,Wells Fargo,US,USD,États-Unis,Banques & assurance,S&P 500
+WELL,Welltower,US,USD,États-Unis,Santé,S&P 500
+WST,West Pharmaceutical Services,US,USD,États-Unis,Santé,S&P 500
+WAL,Western Alliance Bancorporation,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+WDC,Western Digital,US,USD,États-Unis,Tech & logiciels,S&P 500
+WLK,Westlake Corporation,US,USD,États-Unis,Matériaux & mines,S&P MidCap 400
+WY,Weyerhaeuser,US,USD,États-Unis,Immobilier & BTP,S&P 500
+WHR,Whirlpool Corporation,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+WMB,Williams Companies,US,USD,États-Unis,Pétrole & gaz,S&P 500
+WSM,"Williams-Sonoma, Inc.",US,USD,États-Unis,Luxe & consommation,S&P 500
+WTW,Willis Towers Watson,US,USD,États-Unis,Banques & assurance,S&P 500
+WING,Wingstop,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+WTFC,Wintrust Financial,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+WWD,"Woodward, Inc.",US,USD,États-Unis,Électricité & renouvelables,S&P MidCap 400
+WDAY,"Workday, Inc.",US,USD,États-Unis,Tech & logiciels,S&P 500
+WH,Wyndham Hotels & Resorts,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+WYNN,Wynn Resorts,US,USD,États-Unis,Luxe & consommation,S&P 500
+XPO,"XPO, Inc.",US,USD,États-Unis,"Industrie, défense & transport",S&P MidCap 400
+XEL,Xcel Energy,US,USD,États-Unis,Électricité & renouvelables,S&P 500
+XYL,Xylem Inc.,US,USD,États-Unis,"Industrie, défense & transport",S&P 500
+YETI,Yeti Holdings,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+YUM,Yum! Brands,US,USD,États-Unis,Luxe & consommation,S&P 500
+ZBRA,Zebra Technologies,US,USD,États-Unis,Tech & logiciels,S&P 500
+ZBH,Zimmer Biomet,US,USD,États-Unis,Santé,S&P 500
+ZION,Zions Bancorporation,US,USD,États-Unis,Banques & assurance,S&P MidCap 400
+ZTS,Zoetis,US,USD,États-Unis,Santé,S&P 500
+ELF,e.l.f. Beauty,US,USD,États-Unis,Luxe & consommation,S&P MidCap 400
+EBAY,eBay Inc.,US,USD,États-Unis,Luxe & consommation,S&P 500
+NVT,nVent Electric plc,US,USD,États-Unis,Électricité & renouvelables,S&P MidCap 400

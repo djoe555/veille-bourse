@@ -4,6 +4,7 @@
   "titre": "STMicroelectronics",
   "url": "https://fr.wikipedia.org/wiki/STMicroelectronics",
   "description_courte": "fabricant franco-italien de semi-conducteurs",
+  "langue": "fr",
   "resume": "STMicroelectronics (souvent appelé simplement ST) est une multinationale italo-française de droit néerlandais qui conçoit, fabrique et commercialise des puces électroniques. Elle est l'un des tout premiers acteurs mondiaux du secteur économique de la production de semi-conducteurs. En septembre 2017, le groupe réintègre le CAC 40 après être sorti de l'indice quatre ans auparavant. Les deux premiers actionnaires de STMicroelectronics sont l’État Italien et Bpifrance (27,25 %), suivis du fonds de pension américain Capital Group Companies (4,25 %). Le groupe est coté en bourse en Europe et à New York. Son siège social est situé à Amsterdam aux Pays-Bas et son siège opérationnel est situé à Plan-les-Ouates, près de Genève, en Suisse.",
   "activites": [
    {
@@ -35,7 +36,12 @@
   "marge_nette": 0.038039997,
   "marge_operationnelle": 0.07916,
   "croissance_ca": 0.179,
+  "croissance_bpa": 0.21,
   "roe": 0.02952,
+  "cours_ref": 37.455,
+  "objectif": 64.15225,
+  "recommandation": "buy",
+  "nb_analystes": 20,
   "dette_fp": 0.18742999999999999,
   "per": 74.91,
   "per_prev": 15.27105,

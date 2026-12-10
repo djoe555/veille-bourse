@@ -4,6 +4,7 @@
   "titre": "Axa",
   "url": "https://fr.wikipedia.org/wiki/Axa",
   "description_courte": "assurance et groupe financier",
+  "langue": "fr",
   "resume": "Axa est un groupe international français spécialisé dans l'assurance.",
   "activites": [
    {
@@ -30,9 +31,14 @@
   "marge_nette": 0.10379,
   "marge_operationnelle": 0.11265001,
   "croissance_ca": 0.045,
+  "croissance_bpa": 0.132,
   "roe": 0.14881,
+  "cours_ref": 46.9,
+  "objectif": 52.37412,
+  "recommandation": "buy",
+  "nb_analystes": 17,
   "dette_fp": 1.19437,
-  "per": 12.540108,
+  "per": 12.64151,
   "per_prev": 10.454608,
   "rendement_div": 0.04880101,
   "beta": 0.551,

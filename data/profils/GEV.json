@@ -1,5 +1,18 @@
 {
  "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "GE Vernova",
+  "url": "https://fr.wikipedia.org/wiki/GE_Vernova",
+  "description_courte": "multinationale spécialisée dans l'énergie et issue de la scission de General Electric",
+  "langue": "fr",
+  "resume": "GE Vernova est une multinationale spécialisée dans l'énergie, dont l'industrie nucléaire et les énergies renouvelables. Elle est basée à Cambridge (Massachusetts), aux États-Unis. GE Vernova est issue de la fusion, puis de la scission des activités dans l'énergie de General Electric en 2024 : GE Power, GE Renewable Energy, et GE Digital. Dans le domaine de l'éolien en mer, son principal concurrent est l'entreprise germano-espagnole Siemens Gamesa, qui pourrait détrôner la future éolienne de GE Vernova Haliade-X, développée à Cherbourg, l'une des plus puissantes au monde. À travers GE Steam Power et sa filiale GEAST, GE Vernova développait aussi à Belfort la turbine nucléaire Arabelle, la plus puissante au monde, mais cette filiale a été cédée en mai 2024 à EDF.",
+  "activites": [
+   {
+    "titre": "Organisation",
+    "texte": "Au 2 avril 2024, GE Vernova est organisée en quatre divisions basées aux États-Unis, en France et au Danemark : Power, dirigée par Mavi Zingoni (Cambridge, États-Unis) ; GE Gas Power, (Schenectady, États-Unis) ; GE Hydro Power, anciennement Alstom Power Hydro (Boulogne-Billancourt, France) ; GE Hitachi Nuclear Energy (Wilmington, États-Unis) ; GE Steam Power, dirigé par Valérie Marjollet (Baden, Suisse) ; GE Steam Power Service (US), conservé par GE Vernova ; GE Steam Power Service (hors Amériques), cédé à EDF et devenu Arabelle Solutions en 2024 ; GE Steam Power Systems, cédé à EDF et devenu Arabelle Solutions en 2024 ; Wind, dirigé par Vic Abate (Boulogne-Billancourt, France) ; GE Offshore Wind, anciennement Alstom Wind (Nantes, France) ; GE Onshore Wind (Boulogne-Billancourt, France) ; LM Wind Power (Kolding, Danemark) ; Electrification Systems, dirigé par Philippe Piron (Boulogne-Bil…"
+   }
+  ]
+ },
  "yahoo": {
   "secteur": "Industrials",
   "industrie": "Specialty Industrial Machinery",
@@ -8,17 +21,22 @@
   "site": "https://www.gevernova.com",
   "dirigeant": "Mr. Scott L. Strazik (CEO, President & Director)",
   "resume_en": "GE Vernova Inc., an energy company, engages in the provision of various products and services that generate, transfer, orchestrate, convert, and store electricity in the United States, Europe, Asia, the Middle East, and Africa. The company operates through three segments: Power, Wind, and Electrification. The Power segment designs, manufactures, and services gas, nuclear, hydro, and steam technologies. It serves industrial, government, and other customers. The Wind segment offers wind generation technologies, including onshore and offshore wind turbines and blades. The Electrification segment provides grid solutions; power conversion; electrification software; and solar and storage solutions technologies required for the transmission, distribution, conversion, storage, and orchestration of electricity from point of generation to point of consumption. The company was incorporated in 2023 and is headquartered in Cambridge, Massachusetts.",
-  "capitalisation": 186536460288,
+  "capitalisation": 184077598720,
   "chiffre_affaires": 44039999488,
   "ebitda": 5047000064,
   "resultat_net": 10368000000,
   "marge_nette": 0.23542,
   "marge_operationnelle": 0.08218,
   "croissance_ca": 0.268,
+  "croissance_bpa": 1.933,
   "roe": 0.93035007,
+  "cours_ref": 695.48,
+  "objectif": 1121.4943,
+  "recommandation": "buy",
+  "nb_analystes": 33,
   "dette_fp": 0.29893000000000003,
-  "per": 18.300962,
-  "per_prev": 26.861214,
+  "per": 18.059725,
+  "per_prev": 26.50714,
   "rendement_div": 0.0026972718,
   "beta": 1.189,
   "devise_comptes": "USD"

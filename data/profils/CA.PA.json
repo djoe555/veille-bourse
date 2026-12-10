@@ -4,6 +4,7 @@
   "titre": "Groupe Carrefour",
   "url": "https://fr.wikipedia.org/wiki/Groupe_Carrefour",
   "description_courte": "multinationale française de la grande distribution",
+  "langue": "fr",
   "resume": "Carrefour est une multinationale française du secteur de la grande distribution, pionnière du concept d'hypermarché en 1963. Devenu en 1999 le numéro un européen de la grande distribution en fusionnant avec Promodès, il se hisse en 2013 au 3e rang mondial de ce secteur par son chiffre d'affaires, derrière le groupe américain Walmart. Créé en 1959 à Annecy, il est présent en Europe, en Amérique du Sud, en Afrique et en Asie, ainsi que dans d'autres zones du monde sous forme de partenariat local. Il est également présent dans d'autres formats de la grande distribution : les supermarchés, les magasins de proximité et le libre-service de gros. Hormis l'enseigne Carrefour, le groupe Carrefour exploite les enseignes Atacadão, Carrefour Bio, Carrefour City, Carrefour Contact, Carrefour Express, Carrefour Maxi, Carrefour Market, Carrefour Montagne, Globi, Gross Iper, Promocash, Proxi, Supeco, So.bio, Carrefour Outlet, Carrefour banque et assurance et plus récemment Bio c'bon, Bio Azur, Cora et Match. En 2025, le groupe compte 14 000 magasins dans plus de 40 pays.",
   "activites": [
    {
@@ -36,6 +37,10 @@
   "marge_operationnelle": 0.0257,
   "croissance_ca": 0.02,
   "roe": 0.08428001,
+  "cours_ref": 13.47,
+  "objectif": 15.43667,
+  "recommandation": "hold",
+  "nb_analystes": 15,
   "dette_fp": 1.85209,
   "per": 6.3239436,
   "per_prev": 7.493616,

@@ -4,6 +4,7 @@
   "titre": "SAP (entreprise)",
   "url": "https://fr.wikipedia.org/wiki/SAP_(entreprise)",
   "description_courte": "entreprise allemande, éditeur de logiciel",
+  "langue": "fr",
   "resume": "SAP SE est une entreprise allemande de droit européen (SE signifiant Societas Europaea en latin), qui conçoit et vend des logiciels, notamment des systèmes de gestion et de maintenance, principalement à destination des entreprises et des institutions dans le monde entier. Son produit le plus connu est le progiciel de gestion intégré SAP ERP. SAP est le premier éditeur de logiciels en Europe et le quatrième dans le monde. Il est la première capitalisation boursière allemande, devant Volkswagen ou Mercedes. Son siège se trouve à Walldorf, en Allemagne.",
   "activites": [
    {
@@ -35,9 +36,14 @@
   "marge_nette": 0.20413,
   "marge_operationnelle": 0.29121,
   "croissance_ca": 0.132,
+  "croissance_bpa": 0.134,
   "roe": 0.18178,
+  "cours_ref": 186.6,
+  "objectif": 243.65334,
+  "recommandation": "buy",
+  "nb_analystes": 27,
   "dette_fp": 0.22789,
-  "per": 26.430595,
+  "per": 26.771881,
   "per_prev": 22.10005,
   "rendement_div": 0.012938619,
   "beta": 0.728,

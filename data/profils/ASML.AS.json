@@ -4,6 +4,7 @@
   "titre": "ASML",
   "url": "https://fr.wikipedia.org/wiki/ASML",
   "description_courte": "entreprise néerlandaise fabriquant des machines de photolithographie pour les semi-conducteurs",
+  "langue": "fr",
   "resume": "ASML (acronyme d'Advanced Semiconductor Materials Lithography) est l'un des leaders mondiaux de la fabrication de machines de photolithographie pour l'industrie des semi-conducteurs. ASML est créé en 1984 et basée à Veldhoven aux Pays-Bas. L'entreprise est cotée sur Euronext et sur le Nasdaq. Elle fait partie de l'indice Euronext 100.",
   "activites": [
    {
@@ -27,7 +28,12 @@
   "marge_nette": 0.34135,
   "marge_operationnelle": 0.38551998,
   "croissance_ca": 0.552,
+  "croissance_bpa": 1.359,
   "roe": 0.65636003,
+  "cours_ref": 1185.0,
+  "objectif": 2064.121,
+  "recommandation": "strong_buy",
+  "nb_analystes": 33,
   "dette_fp": 0.08897000000000001,
   "per": 33.876503,
   "per_prev": 20.796186,

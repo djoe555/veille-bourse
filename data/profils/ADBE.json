@@ -4,6 +4,7 @@
   "titre": "Adobe (entreprise)",
   "url": "https://fr.wikipedia.org/wiki/Adobe_(entreprise)",
   "description_courte": "entreprise informatique américaine éditant des logiciels graphiques dont InDesign, Acrobat, Photoshop, Illustrator et Flash",
+  "langue": "fr",
   "resume": "Adobe Inc. ou Adobe, anciennement Adobe Systems (/adob/ en français, /əˈdoʊbi:/ en anglais), est une multinationale américaine. Elle commercialise des logiciels dont les plus connus sont Acrobat (Reader), Photoshop, InDesign, Illustrator, Premiere Pro, Lightroom et After Effects. Ces derniers sont utilisés dans le domaine de la lecture de fichiers PDF, l'édition vidéo, photo, audio et dans le graphisme. Ses principaux concurrents sont Canva, Figma et Apple. Adobe est côté en bourse au Nasdaq depuis 1986. Son siège social se trouve à San José (Californie).",
   "activites": [
    {
@@ -27,17 +28,22 @@
   "site": "https://www.adobe.com",
   "dirigeant": "Dr. Anil S. Chakravarthy (CEO, President & Director)",
   "resume_en": "Adobe Inc. operates as a technology company worldwide. The Digital Media segment offers products and services that enable individuals, teams, and enterprises to create, publish, and promote content. This segment serves photographers, video editors, graphic and experience designers, game developers, content creators, students, marketers, business owners, knowledge workers, and consumers. The Digital Experience segment provides an integrated platform; and products, services, and solutions that enable brands and businesses to create, manage, execute, measure, monetize, and optimize customer experiences from analytics to commerce. This segment serves marketers, advertisers, agencies, publishers, merchandisers, merchants, web analysts, data scientists, developers, and executives across the C-suite. The Publishing and Advertising segment offers e-learning, technical document publishing, web conferencing, document and forms platform, web application development, printing, and Adobe Advertising solutions. It also provides consulting, training, customer management, technical support, and learning services. The company offers its solutions to enterprise customers, and businesses and consumers; and licenses its products to end-user customers through app stores and website at adobe.com.",
-  "capitalisation": 77984006144,
+  "capitalisation": 79091351552,
   "chiffre_affaires": 26641999872,
   "ebitda": 10204000256,
   "resultat_net": 7293000192,
   "marge_nette": 0.27374,
   "marge_operationnelle": 0.35388002,
   "croissance_ca": 0.108,
+  "croissance_bpa": 0.078,
   "roe": 0.61327,
+  "cours_ref": 203.2152,
+  "objectif": 246.12563,
+  "recommandation": "hold",
+  "nb_analystes": 32,
   "dette_fp": 0.53803,
-  "per": 11.856213,
-  "per_prev": 6.494538,
+  "per": 12.024568,
+  "per_prev": 6.592598,
   "rendement_div": 0.0,
   "devise_comptes": "USD"
  }

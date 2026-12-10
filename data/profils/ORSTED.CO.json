@@ -4,6 +4,7 @@
   "titre": "Ørsted (entreprise)",
   "url": "https://fr.wikipedia.org/wiki/%C3%98rsted_(entreprise)",
   "description_courte": "entreprises du secteur énergétique au Danemark",
+  "langue": "fr",
   "resume": "Ørsted (anciennement DONG Energy) est une des principales entreprises du secteur énergétique au Danemark. D'abord exclusivement producteur d'énergie fossile (charbon/pétrole) et majoritairement détenu par l'État danois, le groupe évolue ensuite vers les énergies renouvelables, abandonnant en 2018 les fossiles et prévoyant un investissement supplémentaire de 26 milliards d'euros en 7 ans (2018 à 2025) dans les énergies renouvelables. Ørsted est connu pour avoir ouvert le plus grand parc éolien en mer du monde (en Angleterre).",
   "activites": []
  },
@@ -23,6 +24,10 @@
   "marge_operationnelle": 0.19285999,
   "croissance_ca": 0.726,
   "roe": -0.0065200003,
+  "cours_ref": 150.95,
+  "objectif": 174.0,
+  "recommandation": "buy",
+  "nb_analystes": 25,
   "dette_fp": 0.7677200000000001,
   "per_prev": 15.657397,
   "rendement_div": 0.0,

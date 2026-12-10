@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-10",
+ "wikipedia": {
+  "titre": "Aroundtown",
+  "url": "https://en.wikipedia.org/wiki/Aroundtown",
+  "description_courte": "Luxembourg-based real estate company",
+  "langue": "en",
+  "resume": "Aroundtown SA (former Aroundtown Property Holdings Plc) is a publicly listed real estate company, registered in Luxembourg. It invests in commercial and residential properties in central locations in European cities primarily in Germany and the Netherlands.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "Real Estate Services",
+  "siege": "Luxembourg, Luxembourg",
+  "effectif": 1440,
+  "site": "https://www.aroundtown.de",
+  "dirigeant": "Mr. Barak  Bar-Hen (Co-CEO & COO)",
+  "resume_en": "Aroundtown SA, together with its subsidiaries, operates as a real estate company in Germany, the Netherlands, the United Kingdom, Belgium, and internationally. The company operates through Commercial Portfolio and GCP Portfolio segments. It invests in commercial real estate properties, including hotel, office, retail, logistics, and other properties, as well as in residential real estate properties. The company also engages in financing activities. Aroundtown SA was incorporated in 2004 and is based in Luxembourg, Luxembourg.",
+  "capitalisation": 2213514240,
+  "chiffre_affaires": 1560400000,
+  "ebitda": 955100032,
+  "resultat_net": 265800000,
+  "marge_nette": 0.29531,
+  "marge_operationnelle": 0.59722,
+  "croissance_ca": 0.006,
+  "croissance_bpa": -0.75,
+  "roe": 0.03836,
+  "cours_ref": 1.958,
+  "objectif": 2.56857,
+  "recommandation": "hold",
+  "nb_analystes": 14,
+  "dette_fp": 0.96989,
+  "per": 7.832,
+  "per_prev": 7.2853103,
+  "rendement_div": 0.039682537,
+  "beta": 1.232,
+  "devise_comptes": "EUR"
+ }
+}

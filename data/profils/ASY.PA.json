@@ -4,6 +4,7 @@
   "titre": "Assystem",
   "url": "https://fr.wikipedia.org/wiki/Assystem",
   "description_courte": "groupe spécialisé en ingénierie et gestion de projets d’infrastructures critiques et complexes",
+  "langue": "fr",
   "resume": "Assystem est un groupe spécialisé en ingénierie et gestion de projets d’infrastructures critiques et complexes, pour de grands groupes industriels mondiaux, principalement dans le domaine du nucléaire. La société est cotée à la Bourse de Paris au sein de l'indice CAC Mid & Small.",
   "activites": [
    {
@@ -28,6 +29,10 @@
   "marge_operationnelle": 0.05268,
   "croissance_ca": 0.006,
   "roe": -0.01593,
+  "cours_ref": 38.0,
+  "objectif": 47.5,
+  "recommandation": "buy",
+  "nb_analystes": 3,
   "dette_fp": 0.51042,
   "per_prev": 12.139645,
   "rendement_div": 0.026525198,

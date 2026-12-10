@@ -4,6 +4,7 @@
   "titre": "Vestas",
   "url": "https://fr.wikipedia.org/wiki/Vestas",
   "description_courte": "société d'éoliennes",
+  "langue": "fr",
   "resume": "Vestas Wind Systems A/S, communément appelée Vestas, est une entreprise danoise fabricant d'éoliennes. Elle est cotée à la bourse de Copenhague sous la référence VWS.CO. Vestas a installé plus de 59 909 machines à travers le monde (82 GW) et a réalisé en 2017 un chiffre d'affaires de presque 10 milliards d'euros.",
   "activites": [
    {
@@ -27,7 +28,12 @@
   "marge_nette": 0.05432,
   "marge_operationnelle": 0.079229996,
   "croissance_ca": 0.063,
+  "croissance_bpa": 0.1,
   "roe": 0.29599002,
+  "cours_ref": 162.15,
+  "objectif": 218.71603,
+  "recommandation": "buy",
+  "nb_analystes": 24,
   "dette_fp": 0.8620399999999999,
   "per": 19.372759,
   "per_prev": 13.224877,
