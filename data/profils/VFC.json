@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "VF Corporation",
+  "url": "https://fr.wikipedia.org/wiki/VF_Corporation",
+  "description_courte": "entreprise américaine d'habillement et de chaussures",
+  "langue": "fr",
+  "resume": "VF Corporation est une entreprise américaine de distribution de produits liés à l'habillement. Son siège se trouve à Greensboro en Caroline du Nord, aux États-Unis.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "VF Corporation regroupe des marques présentes essentiellement dans les domaines du jeans, de l'outdoor, et du sportswear, ainsi que dans ceux de la chaussure et de la maroquinerie. Sa cible de clientèle et le positionnement de la plupart de ses produits restent principalement tournés vers des consommateurs jeunes et sportifs, avec des marques de prêt-à-porter généralement situées vers le milieu et le haut de gamme. The North Face et Vans réalisent 75 % du chiffre d'affaires du groupe, et l'achat de la marque Timberland a permis de développer nettement le chiffre d'affaires à partir de 2011."
+   },
+   {
+    "titre": "Marques",
+    "texte": "Les principales marques, parmi les plus de 30 que possède VF Corporation : par ordre alphabétique / entre parenthèses, la date d'acquisition de la marque par VF Corporation"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Apparel Manufacturing",
+  "siege": "Denver, United States",
+  "effectif": 14560,
+  "site": "https://www.vfc.com",
+  "dirigeant": "Mr. Bracken P. Darrell (President, CEO & Director)",
+  "resume_en": "V.F. Corporation, together with its subsidiaries, offers branded apparel, footwear, and accessories for men, women, and children in the Americas, Europe, and the Asia-Pacific. The company operates through two segments: Outdoor and Active. The company provides outdoor apparel, footwear, equipment, accessories; and style-forward and weather-ready footwear, apparel, and accessories under the Timberland, Timberland PRO, and The North Face brands. It also offers youth culture/action sports-inspired and apparel, footwear, and accessories; handbags, luggage, backpacks, totes, and accessories; and backpacks and luggage under the Vans, Kipling, Eastpak, and JanSport brands. In addition, the company provides performance-based footwear; performance merino wool and other natural fibers-based apparel and accessories; performance-based footwear; and high-performance apparel and accessories based on natural fibers under the Smartwool, Napapijri, Icebreaker, and Altra brands. The company sells its products primarily to specialty stores, department stores, national chains, independently operated partnership stores, and mass merchants, as well as sells through direct-to-consumer operations, including retail stores, concession retail stores, and e-commerce sites, and other digital platforms. V.F. Corporation was incorporated in 1899 and is headquartered in Denver, Colorado.",
+  "capitalisation": 7260672512,
+  "chiffre_affaires": 9406346240,
+  "ebitda": 790339008,
+  "resultat_net": 369662016,
+  "marge_nette": 0.039300002,
+  "marge_operationnelle": 0.056160003,
+  "croissance_ca": -0.038,
+  "croissance_bpa": 0.479,
+  "roe": 0.21057,
+  "cours_ref": 18.445,
+  "objectif": 20.54545,
+  "recommandation": "buy",
+  "nb_analystes": 22,
+  "dette_fp": 2.45948,
+  "per": 20.494444,
+  "per_prev": 13.10163,
+  "rendement_div": 0.020033391,
+  "beta": 1.451,
+  "devise_comptes": "USD"
+ }
+}

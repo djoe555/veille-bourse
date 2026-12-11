@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "T. Marzetti Company",
+  "url": "https://en.wikipedia.org/wiki/T._Marzetti_Company",
+  "description_courte": "American food group",
+  "langue": "en",
+  "resume": "The T. Marzetti Company is the Specialty Food Group of the Lancaster Colony Corporation. T. Marzetti produces numerous salad dressings, fruit and vegetable dips, frozen baked goods, and specialty brand items. It is one of the largest food and beverage companies based in Central Ohio. Headquartered in Westerville, Ohio, the T. Marzetti Company was founded by Teresa Marzetti.",
+  "activites": [
+   {
+    "titre": "Products",
+    "texte": "Caviar Condiments Croutons and toppings Desserts and glazes Dips Dressings Egg noodles Frozen breads and rolls Light and reduced-calorie dressings Fresh bread"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Packaged Foods",
+  "siege": "Westerville, United States",
+  "effectif": 3500,
+  "site": "https://www.marzetticompany.com",
+  "dirigeant": "Mr. David A. Ciesinski (President, CEO & Director)",
+  "resume_en": "The Marzetti Company engages in manufacturing and marketing of specialty food products for the retail and foodservice channels in the United States. It operates in two segments, Retail and Foodservice. The Retail segment offers frozen garlic bread under the New York Bakery brand; frozen Parkerhouse style yeast and dinner rolls under the Sister Schubert's brand; salad dressings under the Marzetti, Cardini's, Marzetti Simply, and Girard's brands; vegetable and fruit dips under the Marzetti brand; Japanese barbecue sauces and dips under the Bachan's brand; and croutons and toppings under the New York Bakery, Chatham Village, and Marzetti brands. Its Foodservice segment sells custom-formulated sauces, salad dressings, frozen breads, yeast rolls, and frozen pasta under the Marzetti, Sister Schubert's, and Marzetti Frozen Pasta brands, as well as private labels for chain restaurants. The company sells its products through sales personnel, food brokers, and distributors to retailers and restaurants. The company was formerly known as Lancaster Colony Corporation and changed its name to The Marzetti Company in June 2025. The Marzetti Company was founded in 1896 and is based in Westerville, Ohio.",
+  "capitalisation": 3135554048,
+  "chiffre_affaires": 1917873024,
+  "ebitda": 289996992,
+  "resultat_net": 173420992,
+  "marge_nette": 0.090579994,
+  "marge_operationnelle": 0.11382,
+  "croissance_ca": -0.024,
+  "croissance_bpa": -0.374,
+  "roe": 0.16781999,
+  "cours_ref": 115.1,
+  "objectif": 134.8,
+  "recommandation": "none",
+  "nb_analystes": 5,
+  "dette_fp": 0.21891,
+  "per": 18.445513,
+  "per_prev": 16.321611,
+  "rendement_div": 0.035451565,
+  "beta": 0.316,
+  "devise_comptes": "USD"
+ }
+}

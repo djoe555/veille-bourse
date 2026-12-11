@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Vulcan Materials Company",
+  "url": "https://en.wikipedia.org/wiki/Vulcan_Materials_Company",
+  "description_courte": "American construction materials company",
+  "langue": "en",
+  "resume": "Vulcan Materials Company (NYSE: VMC) is an American company based in Birmingham, Alabama. It is principally engaged in the production, distribution and sale of construction materials. Vulcan is the largest producer of aggregate construction materials, primarily gravel, crushed stone, and sand, and employs approximately 12,000 people at over 400 facilities. Vulcan serves 22 states, the District of Columbia, Mexico, Canada, Bahamas and the U.S. Virgin Islands. Vulcan's Crescent Market project led to construction of a large quarry and deep water seaport on the Yucatán Peninsula of Mexico, just south of Cancún. This quarry supplies Tampa, New Orleans, Houston, and Brownsville, Texas, as well as other Gulf coast seaports, with crushed limestone via large 62,000-ton self-discharging ships.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Building Materials",
+  "siege": "Birmingham, United States",
+  "effectif": 11548,
+  "site": "https://www.vulcanmaterials.com",
+  "dirigeant": "Mr. Ronnie A. Pruitt (CEO & Director)",
+  "resume_en": "Vulcan Materials Company produces and supplies construction aggregates in the United States. It operates through three segments: Aggregates, Asphalt, and Concrete. The company provides crushed stone, sand and gravel, sand, and other aggregates for use in construction and maintenance of highways, streets, and other public works, as well as in the construction of housing and commercial, industrial, and other nonresidential facilities; aggregates that are used as ballast for construction and maintenance of railroad tracks; riprap and jetty stones for use in erosion control along roads and waterways; asphalt mix; asphalt construction paving services; and ready-mixed concrete products. The company was formerly known as Virginia Holdco, Inc. and changed its name to Vulcan Materials Company. Vulcan Materials Company was founded in 1909 and is headquartered in Birmingham, Alabama.",
+  "capitalisation": 37394427904,
+  "chiffre_affaires": 8008900096,
+  "ebitda": 2302599936,
+  "resultat_net": 1104400000,
+  "marge_nette": 0.13775,
+  "marge_operationnelle": 0.19832,
+  "croissance_ca": -0.047,
+  "croissance_bpa": -0.007,
+  "roe": 0.12884,
+  "cours_ref": 291.36,
+  "objectif": 320.56522,
+  "recommandation": "buy",
+  "nb_analystes": 23,
+  "dette_fp": 0.63135,
+  "per": 34.480473,
+  "per_prev": 28.972738,
+  "rendement_div": 0.0072948546,
+  "beta": 0.973,
+  "devise_comptes": "USD"
+ }
+}

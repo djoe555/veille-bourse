@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "TransUnion",
+  "url": "https://fr.wikipedia.org/wiki/TransUnion",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "TransUnion est une entreprise américaine de collecte, de contrôle et de protection de données bancaires basée à Chicago.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Financial Data & Stock Exchanges",
+  "siege": "Chicago, United States",
+  "effectif": 13500,
+  "site": "https://www.transunion.com",
+  "dirigeant": "Mr. Christopher A. Cartwright (President, CEO & Director)",
+  "resume_en": "TransUnion operates as a global consumer credit reporting agency that provides risk and information solutions. The company operates in two segments, U.S. Markets and International. The U.S. Markets segment provides credit reporting, credit marketing, analytics and consulting, identity verification, and authentication and debt recovery solutions for financial services industry; and onboarding and transaction processing products, scoring and analytic products, marketing solutions, fraud and identity management solutions, and customer retention solutions, as well select market-specific solutions for insurance, technology, retail and e-commerce, telecommunications, media, tenant and employment screening, collections, and public sectors. It also offers credit reports, scores, and freezes credit monitoring, identity protection and resolution, and financial management for consumers, as well as helps businesses respond to data breach events through its own websites, as well as channels. The International segment offers credit reports, analytics, technology solutions, and other value-added risk management services; consumer services, which helps consumers to manage their personal finances; credit bureaus; and consumer and business credit reporting, insurance and auto information solutions, and commercial credit information services.",
+  "capitalisation": 14172823552,
+  "chiffre_affaires": 5039099904,
+  "ebitda": 1599699968,
+  "resultat_net": 797900032,
+  "marge_nette": 0.15833999,
+  "marge_operationnelle": 0.19354999,
+  "croissance_ca": 0.122,
+  "croissance_bpa": 0.653,
+  "roe": 0.1696,
+  "cours_ref": 74.32,
+  "objectif": 91.19048,
+  "recommandation": "buy",
+  "nb_analystes": 21,
+  "dette_fp": 1.10495,
+  "per": 18.082724,
+  "per_prev": 14.02333,
+  "rendement_div": 0.006928406,
+  "beta": 1.537,
+  "devise_comptes": "USD"
+ }
+}

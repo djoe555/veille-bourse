@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Healthcare Facilities",
+  "siege": "Toledo, United States",
+  "effectif": 712,
+  "site": "https://www.welltower.com",
+  "dirigeant": "Mr. Shankh S. Mitra (CEO & Director)",
+  "resume_en": "Welltower Inc., an S&P 500 company, is positioned at the center of the silver economy, focusing on rental housing for aging seniors across the United States, United Kingdom, and Canada. Their portfolio of 2,500+ seniors and wellness housing communities are positioned at the intersection of housing and hospitality, creating vibrant communities for mature renters and older adults. They believe our real estate portfolio is unmatched, located in highly attractive micro markets with stunning built environments. Yet, Welltower is an unusual real estate organization as they view themselves as an operating company in a real estate wrapper, driven by highly aligned partnerships and an unconventional culture. Through their disciplined approach to capital allocation powered by their Data Science platform and superior operating results driven by the Welltower Business System - their end-to-end operating platform - they aspire to deliver long-term compounding of per share growth for their existing investors, North Star. Welltower Inc. was incorporated in 1970 in Delaware and is based in Toledo, Ohio.",
+  "capitalisation": 185445564416,
+  "chiffre_affaires": 13793300480,
+  "ebitda": 3694594048,
+  "resultat_net": 1666701952,
+  "marge_nette": 0.12083,
+  "marge_operationnelle": 0.07179,
+  "croissance_ca": 0.384,
+  "croissance_bpa": 0.303,
+  "roe": 0.0392,
+  "cours_ref": 252.785,
+  "objectif": 266.7619,
+  "recommandation": "buy",
+  "nb_analystes": 21,
+  "dette_fp": 0.42494,
+  "per": 107.1123,
+  "per_prev": 84.96975,
+  "rendement_div": 0.012681449,
+  "beta": 0.769,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "TTM Technologies",
+  "url": "https://en.wikipedia.org/wiki/TTM_Technologies",
+  "description_courte": "American printed circuit board manufacturer",
+  "langue": "en",
+  "resume": "TTM Technologies, Inc. is an American printed circuit board (PCB) manufacturer headquartered in Santa Ana, California. Founded in 1998, the company is one of the top five PCB manufacturers in the world and the largest in North America, and the largest supplier of PCBs to the U.S. military. TTM serves customers in industries including aerospace and defense, medical, industrial, automotive, computing, and networking.",
+  "activites": [
+   {
+    "titre": "Operations",
+    "texte": "TTM Technologies manufactures PCBs and radio-frequency and specialty (RF&S) components for industries including aerospace and defense (45% of revenue in 2023); medical and industrial (17%); automotive (16%); data center computing (14%); and networking (8%). The company is one of the world's top five PCB manufacturers by revenue ($2.23 billion in 2023), and the largest PCB manufacturer in North America. As of 2017, TTM was also the largest supplier of PCBs to the U.S. military, primarily as a subcontractor. In 2020, TTM had about 1,600 customers, and its five largest original equipment manufacturer customers (not in order) were Huawei, Lockheed Martin, Northrop Grumman, Raytheon, and Bosch. In 2015, the company's five largest customers were Apple, Cisco, Huawei, Juniper Networks, and Bosch, and in 2010 they were Apple, Cisco, Ericsson, Huawei, and IBM."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Electronic Components",
+  "siege": "Santa Ana, United States",
+  "effectif": 18200,
+  "site": "https://www.ttm.com",
+  "dirigeant": "Dr. Edwin  Roks B.Sc., M.Sc., Ph.D. (President, CEO & Director)",
+  "resume_en": "TTM Technologies, Inc. manufactures and sells mission systems, radio frequency (RF) components, RF microwave/microelectronic assemblies, and printed circuit boards (PCBs) and substrates in the United States, Taiwan, and internationally. It operates in three segments, A&D, Commercial, and RF&S Components. The company offers various engineered systems and RF and microwave assemblies; PCBs and IC substrates, custom assemblies and integrated systems, passive and advanced ceramic RF components, hi-reliability multi-chip modules, and beamforming and switching networks; and design-for-manufacturability, PCB layout design, simulation and testing, quick turnaround (QTA) production, and specialized RF assembly and testing. It also provides multi-mode surveillance and weather avoidance radar systems for fixed- and rotary-wing aircraft, Unmanned Aerial Vehicles, and shipboard platforms; AN/APS-153 multi-mode radar; communications suite within the MH-60R/S multi-mission helicopters; and supports maritime surveillance, counter UAS, and advanced air mobility end markets under MOSAIC brand. In addition, the company offers identification friend; monopulse secondary surveillance radars, and air traffic control systems; wired and wireless communication systems; designs, produces, and tests specialized multi-chip RF modules and components; and manufactures off-the-shelf surface mount microwave components.",
+  "capitalisation": 6416315392,
+  "chiffre_affaires": 3828205056,
+  "ebitda": 585497024,
+  "resultat_net": 268523008,
+  "marge_nette": 0.07014,
+  "marge_operationnelle": 0.11121,
+  "croissance_ca": 0.599,
+  "croissance_bpa": 0.58,
+  "roe": 0.14345,
+  "cours_ref": 60.89,
+  "objectif": 176.2,
+  "recommandation": "none",
+  "nb_analystes": 5,
+  "dette_fp": 0.8775700000000001,
+  "per": 23.24046,
+  "per_prev": 7.304462,
+  "rendement_div": 0.0,
+  "beta": 2.309,
+  "devise_comptes": "USD"
+ }
+}

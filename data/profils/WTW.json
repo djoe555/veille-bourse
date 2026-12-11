@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Willis Towers Watson",
+  "url": "https://en.wikipedia.org/wiki/Willis_Towers_Watson",
+  "description_courte": "Global insurance company",
+  "langue": "en",
+  "resume": "Willis Towers Watson plc, branded as WTW and stylised in its logo as wtw, is a British-American multinational company that provides commercial insurance brokerage services, strategic risk management services (such as contingency planning, security audits, and product tampering plans), employee benefits and compensation management, and actuarial analysis and investment management for pension plans and financial endowments. Insurance brokerage and risk management services account for 40% of the company's revenues, while employee benefit and wealth-related services account for 60% of revenues. The company operates in more than 140 countries. Customers include 95% of FTSE 100 companies, 89% of Fortune 1000 companies, and 91% of Fortune Global 500 companies. The company is the largest administrator among the 200 largest pension plans in the U.K. and one of the largest in Germany. The company is domiciled in Ireland, with its principal executive offices at the Willis Building in London.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance Brokers",
+  "siege": "London, United Kingdom",
+  "effectif": 48100,
+  "site": "https://www.wtwco.com",
+  "dirigeant": "Mr. Carl Aaron Hess CERA, F.S.A. (CEO & Director)",
+  "resume_en": "Willis Towers Watson Public Limited Company operates as an advisory, broking, and solutions company worldwide. The company operates through two segments: Health, Wealth & Career and Risk & Broking. It offers strategy and design consulting, plan management service and support, broking and administration services for health, wellbeing, and other group benefit programs, including medical, dental, disability, life, voluntary benefits, and other coverages; actuarial support, plan design, and administrative services for pension and retirement savings plans; retirement consulting services and solutions; and integrated solutions that consists of investment discretionary management, pension administration, core actuarial, and communication and change management assistance services. The company also provides advice, data, software, and products to address clients' total rewards and talent issues; and risk advice, insurance brokerage, and consulting services in the areas of property and casualty, affinity, risk and analytics, aerospace, construction, global markets direct and facultative, financial, executive and professional risks, credit risk solutions, crisis management, surety, marine, and natural resources. In addition, it offers software and technology, risk and capital management, products and product pricing, financial and regulatory reporting, financial and capital modeling, M&A, outsourcing, and business management services.",
+  "capitalisation": 32527431680,
+  "chiffre_affaires": 10273999872,
+  "ebitda": 2880999936,
+  "resultat_net": 1564000000,
+  "marge_nette": 0.15223,
+  "marge_operationnelle": 0.23923999,
+  "croissance_ca": 0.075,
+  "croissance_bpa": 0.044,
+  "roe": 0.20179,
+  "cours_ref": 352.73,
+  "objectif": 384.1579,
+  "recommandation": "buy",
+  "nb_analystes": 19,
+  "dette_fp": 0.90536,
+  "per": 21.666462,
+  "per_prev": 15.381738,
+  "rendement_div": 0.0027702427,
+  "beta": 0.397,
+  "devise_comptes": "USD"
+ }
+}

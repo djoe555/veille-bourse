@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "UiPath",
+  "url": "https://fr.wikipedia.org/wiki/UiPath",
+  "description_courte": "multinationale technologique roumaine",
+  "langue": "fr",
+  "resume": "UiPath est une multinationale technologique américaine d'origine roumaine, pionnière et l'un des leaders mondiaux de l'automatisation agentique (agentic automation) — une approche combinant agents d'intelligence artificielle, robots logiciels et orchestration pour exécuter et optimiser des processus métier.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Infrastructure",
+  "siege": "New York, United States",
+  "effectif": 3981,
+  "site": "https://www.uipath.com",
+  "dirigeant": "Mr. Daniel Solomon Dines (Co-Founder, CEO, & Executive Chairman of the Board)",
+  "resume_en": "UiPath, Inc. provides an automation platform that offers a range of robotic process automation (RPA) solutions primarily in the United States, Romania, the United Kingdom, the Netherlands, and internationally. It offers the UiPath platform, an integrated enterprise software platform that enables AI agents, robots, people, and models to work together in coordinated workflows. The company's UiPath platform includes the UiPath Maestro process orchestration and process intelligence; UiPath agent builder; RPA and API automation; UiPath intelligent xtraction and processing; UiPath test cloud for testing and quality assurance; UiPath packaged and prebuilt agentic solutions; and centralized governance capabilities that apply across automations, AI agents, and manual tasks. The company has a collaboration with S3NS to drive enterprise business orchestration and agentic AI in a cloud. It serves the financial services, healthcare, manufacturing, retail, and public sectors. The company was founded in 2005 and is headquartered in New York, New York.",
+  "capitalisation": 4848086016,
+  "chiffre_affaires": 1771191040,
+  "ebitda": 249656000,
+  "resultat_net": 260964000,
+  "marge_nette": 0.14734,
+  "marge_operationnelle": 0.12526,
+  "croissance_ca": 0.122,
+  "croissance_bpa": -0.514,
+  "roe": 0.13065,
+  "cours_ref": 9.245,
+  "objectif": 12.62375,
+  "recommandation": "hold",
+  "nb_analystes": 16,
+  "dette_fp": 0.04213,
+  "per": 18.867346,
+  "per_prev": 10.220891,
+  "rendement_div": 0.0,
+  "beta": 1.064,
+  "devise_comptes": "USD"
+ }
+}

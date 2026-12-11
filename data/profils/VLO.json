@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Valero Energy",
+  "url": "https://fr.wikipedia.org/wiki/Valero_Energy",
+  "description_courte": "entreprise américaine",
+  "langue": "fr",
+  "resume": "Valero Energy Corporation (NYSE : VLO) est une entreprise américaine. Elle regroupe Valero, Diamond Shamrock, Ultramar, Shamrock, Beacon et Texaco. En 1984, Diamond Shamrock et six autres entreprises, dont Monsanto, qui ont fabriqué l'agent orange, ont signé un accord à l'amiable avec les associations de vétérans en échange de l'arrêt de toute poursuite. Les fabricants ont versé la somme de 180 millions de dollars à un fonds de compensation. Presque 40 000 des 68 000 vétérans ont reçu entre 256 et 12 800 dollars selon la gravité des cas.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas Refining & Marketing",
+  "siege": "San Antonio, United States",
+  "effectif": 9785,
+  "site": "https://www.valero.com",
+  "dirigeant": "Mr. R. Lane Riggs (CEO, President & Chairman)",
+  "resume_en": "Valero Energy Corporation manufactures, markets, and sells petroleum-based and low-carbon liquid transportation fuels and petrochemical products in the United States, Canada, the United Kingdom, Ireland, Latin America, Mexico, Peru, and internationally. It operates through three segments: Refining, Renewable Diesel, and Ethanol. The company produces California Reformulated Gasoline Blendstock for Oxygenate Blending (CARBOB) and Conventional Blendstock for Oxygenate Blending (CBOB) gasolines, CARB diesel, diesel, jet fuel, heating oil, and asphalt; feedstocks; aromatics; sulfur and residual fuel oil; intermediate oils; and sulfur, sweet, and sour crude oils. It sells its refined products through wholesale rack and bulk markets; and through outlets under the Valero, Beacon, Diamond Shamrock, Shamrock, Ultramar, and Texaco brands. The company also owns and operates renewable diesel and ethanol plants, as well as produces and sells renewable diesel, renewable naphtha, and neat sustainable aviation fuel under the Diamond Green Diesel brand name. In addition, it offers ethanol and various co-products, including dry distillers grains, syrup, and inedible distillers corn oil to animal feed customers. The company was formerly known as Valero Refining and Marketing Company and changed its name to Valero Energy Corporation in August 1997. Valero Energy Corporation was founded in 1980 and is headquartered in San Antonio, Texas.",
+  "capitalisation": 92678873088,
+  "chiffre_affaires": 146528993280,
+  "ebitda": 20747999232,
+  "resultat_net": 12908000256,
+  "marge_nette": 0.08834,
+  "marge_operationnelle": 0.12218001,
+  "croissance_ca": 0.465,
+  "croissance_bpa": 5.768,
+  "roe": 0.46872002,
+  "cours_ref": 332.32,
+  "objectif": 403.72705,
+  "recommandation": "hold",
+  "nb_analystes": 19,
+  "dette_fp": 0.35391,
+  "per": 7.5578804,
+  "per_prev": 6.4877234,
+  "rendement_div": 0.013708158,
+  "beta": 0.608,
+  "devise_comptes": "USD"
+ }
+}

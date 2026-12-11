@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "TransDigm Group",
+  "url": "https://fr.wikipedia.org/wiki/TransDigm_Group",
+  "description_courte": "équipementier aéronautique américain",
+  "langue": "fr",
+  "resume": "TransDigm Group est un équipementier aéronautique américain, spécialisé notamment dans la production de systèmes d'allumage pour moteurs. TransDigm se classait en 2026 au 46e rang mondial pour la production d'armement.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Aerospace & Defense",
+  "siege": "Cleveland, United States",
+  "effectif": 19100,
+  "site": "https://www.transdigm.com",
+  "dirigeant": "Mr. Michael J. Lisman (CEO, President & Director)",
+  "resume_en": "TransDigm Group Incorporated designs, produces, and supplies aircraft components in the United States and internationally. The Power & Control segment offers mechanical/electro-mechanical actuators and controls, ignition systems and engine technology, specialized pumps and valves, power conditioning devices, specialized AC/DC electric motors and generators, batteries and chargers, databus and power controls, sensor products, switches and relay panels, hoists, winches and lifting devices, cargo loading and handling and delivery systems, and electronic components. Its Airframe segment provides engineered latching and locking devices, engineered rods, engineered connectors and elastomer sealing solutions, cockpit security components and systems, cockpit displays, lavatory components, seat belts and safety restraints, engineered and customized interior surfaces and related components, thermal protection and insulation products, lighting and control technology, parachutes, specialized flight, wind tunnel and jet engine testing services and equipment, and testing and instrumentation solutions, as well as engineered audio, radio, and antenna systems. The Non-Aviation segment offers seat belts and safety restraints; mechanical/electromechanical actuators and controls; hydraulic/electromechanical actuators and fuel valves; refueling systems; and turbine controls.",
+  "capitalisation": 70409428992,
+  "chiffre_affaires": 10556999680,
+  "ebitda": 5357000192,
+  "resultat_net": 2048000000,
+  "marge_nette": 0.19958,
+  "marge_operationnelle": 0.46528,
+  "croissance_ca": 0.226,
+  "croissance_bpa": 0.336,
+  "cours_ref": 1289.79,
+  "objectif": 1453.8,
+  "recommandation": "buy",
+  "nb_analystes": 20,
+  "per": 34.33032,
+  "per_prev": 23.027367,
+  "rendement_div": 0.0,
+  "beta": 0.929,
+  "devise_comptes": "USD"
+ }
+}

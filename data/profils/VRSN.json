@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Verisign",
+  "url": "https://fr.wikipedia.org/wiki/Verisign",
+  "description_courte": "entreprise américaine du secteur des noms de domaine sur Internet",
+  "langue": "fr",
+  "resume": "VeriSign, Inc (NASDAQ : VRSN) est une société américaine établie à Reston, dans l’État de Virginie. La société exploite une vaste infrastructure réseau comprenant notamment deux des treize serveurs racines du DNS. Elle gère également le registre officiel pour les domaines de premier niveau génériques .com, .net et .name, les domaines de premier niveau géographiques .cc et .tv, et les systèmes back-end pour les domaines de premier niveau .jobs et .edu. Verisign propose également plusieurs services de sécurité comme le DNS géré, la limitation des attaques par déni de service distribué (DDoS) et la création de rapports sur les cybermenaces. En 2010, Verisign revend son activité Authentification à Symantec pour 1,28 milliard de dollars. L’authentification englobait les services SSL (Secure Socket Layer), les services d’infrastructure à clés publiques (PKI, Public Key Infrastructure), le sceau Verisign Trust (Verisign Trust Seal) et les services de protection des identités (VIP, Verisign Identity Protection). En août de la même année, l’ancien directeur financier de Verisign, Brian Robins, annonce le transfert de la société de son site historique de Mountain View, en Californie, à Dulles, en Virginie du Nord, à compter de 2011. Une décision justifiée par le fait que la société réalise 95 % de son activité sur la côte est des États-Unis.",
+  "activites": [
+   {
+    "titre": "Biens et services",
+    "texte": "Verisign exerce aujourd’hui deux activités : les services qui comprennent l’exploitation de domaines de premier niveau et de l’infrastructure Internet stratégique et les services de renseignements et de disponibilité réseau qui englobent la limitation des attaques par DDoS, le DNS géré et le renseignement sur les cybermenaces. La division de nommage des services représente le cœur de métier de Verisign. Cette division exploite les registres officiels de noms de domaines pour les deux plus importants domaines de premier niveau – à savoir .com et .net. C'est également l’opérateur de registre officiel pour les domaines de premier niveau .name et .gov, et les noms de premier niveau géographiques .cc (îles Coco) et .tv (Tuvalu)."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Infrastructure",
+  "siege": "Reston, United States",
+  "effectif": 926,
+  "site": "https://www.verisign.com",
+  "dirigeant": "Mr. D. James Bidzos (Executive Chairman, CEO & President)",
+  "resume_en": "VeriSign, Inc., together with its subsidiaries, provides internet infrastructure and domain name registry services that enable internet navigation for various recognized domain names worldwide. The company provides root zone maintainer services operating two of thirteen internet root servers; and registration services and authoritative resolution for the .com and .net domains, which support global e-commerce. It also operates directory for .name and .cc; and back-end systems for .edu domain names. The company was incorporated in 1995 and is headquartered in Reston, Virginia.",
+  "capitalisation": 29204525056,
+  "chiffre_affaires": 1731800064,
+  "ebitda": 1205200000,
+  "resultat_net": 849800000,
+  "marge_nette": 0.4907,
+  "marge_operationnelle": 0.68061996,
+  "croissance_ca": 0.057,
+  "croissance_bpa": 0.035,
+  "cours_ref": 325.58,
+  "objectif": 347.4,
+  "recommandation": "buy",
+  "nb_analystes": 5,
+  "per": 34.525978,
+  "per_prev": 29.69856,
+  "rendement_div": 0.009938815,
+  "beta": 0.646,
+  "devise_comptes": "USD"
+ }
+}

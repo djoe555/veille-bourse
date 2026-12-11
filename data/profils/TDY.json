@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Teledyne Technologies",
+  "url": "https://fr.wikipedia.org/wiki/Teledyne_Technologies",
+  "description_courte": "entreprise technologique américaine",
+  "langue": "fr",
+  "resume": "Teledyne Technologies est une entreprise américaine spécialisée dans l'électronique et l'ingénierie. Teledyne Technologies se classait en 2026 au 88e rang mondial pour la production d'armements. Fin 2024, le groupe est constitué de 15 000 salariés",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Scientific & Technical Instruments",
+  "siege": "Thousand Oaks, United States",
+  "effectif": 15800,
+  "site": "https://www.teledyne.com",
+  "dirigeant": "Mr. George C. Bobb III (President, CEO & Director)",
+  "resume_en": "Teledyne Technologies Incorporated provides enabling technologies for industrial growth markets in the United States, Europe, Asia, and internationally. The Digital Imaging segment provides visible spectrum sensors and digital cameras; and infrared, ultraviolet, visible, and X-ray spectrum products, as well as micro-electromechanical systems and semiconductors, such as analog-to-digital and digital-to-analog converters. This segment offers cooled and uncooled infrared or thermal products, including sensors, camera cores, and camera systems; high-resolution, low-dose X-ray sensors, high-power microwave, and high-energy X-ray subsystems; and instruments for the measurement of physical properties and maritime products, as well as develops and manufactures multi-spectrum electro-optic/infrared imaging systems and associated products, such as lasers, optics, radars, CBRNE (chemical, biological, radiological, nuclear, and explosive) detectors, and unmanned air and ground systems. The Instrumentation segment provides monitoring, control, and electronic test and measurement equipment; and power and communications connectivity devices for distributed instrumentation systems and sensor networks.",
+  "capitalisation": 30336157696,
+  "chiffre_affaires": 6519799808,
+  "ebitda": 1656899968,
+  "resultat_net": 1026899968,
+  "marge_nette": 0.1575,
+  "marge_operationnelle": 0.20165001,
+  "croissance_ca": 0.094,
+  "croissance_bpa": 0.252,
+  "roe": 0.09466,
+  "cours_ref": 658.96,
+  "objectif": 769.6923,
+  "recommandation": "none",
+  "nb_analystes": 13,
+  "dette_fp": 0.1821,
+  "per": 29.404732,
+  "per_prev": 23.767967,
+  "rendement_div": 0.0,
+  "beta": 0.874,
+  "devise_comptes": "USD"
+ }
+}

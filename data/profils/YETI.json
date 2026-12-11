@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Yeti Holdings",
+  "url": "https://en.wikipedia.org/wiki/Yeti_Holdings",
+  "description_courte": "American manufacturing company",
+  "langue": "en",
+  "resume": "YETI Holdings, Inc. is an American brand of outdoor recreation products, headquartered in Austin, Texas, specializing in outdoor products such as ice chests, vacuum-insulated stainless-steel drinkware, soft coolers, dry bags, and related accessories.",
+  "activites": [
+   {
+    "titre": "Products",
+    "texte": "The company targets niche markets of high-end hunting and fishing enthusiasts, outdoorsmen, beach goers, and water enthusiasts. YETI sponsored professional outdoors-men and hunting and fishing shows."
+   },
+   {
+    "titre": "Other products",
+    "texte": "YETI also sells drinkware, apparel, bags, and miscellaneous outdoor gear. YETI sells drinkware products under the \"Rambler\" line ranging from 10 ounces to one gallon in size. The company also makes an ice bucket called the \"YETI Tank\"."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Leisure",
+  "siege": "Austin, United States",
+  "effectif": 1390,
+  "site": "https://www.yeti.com",
+  "dirigeant": "Mr. Matthew J. Reintjes (President, CEO & Chairman)",
+  "resume_en": "YETI Holdings, Inc. designs, retails, and distributes outdoor products under the YETI brand name in the United States, Canada, Australia, New Zealand, Europe, and Japan. It offers hard coolers, including the YETI Tundra, YETI Roadie, YETI V Series hard coolers, YETI TANK ice bucket, and YETI Silo 6G water cooler, as well as related accessories comprising locks, dry baskets, beverage holders, and dividers. The company also provides soft cooler bags, such as under the Hopper collection and Daytrip collection; duffel bags, backpacks, luggage, and packing cubes comprising the Panga collection, Crossroads collection, Camino Caryall, SideKick Dry gear case, Cayo collection, and Ranchero collection; cargo and storage solutions that include the LoadOut GoBox, LoadOut bucket, and LoadOut swivel seat names; and outdoor living products, which consist of Trailhead camp chair, Lowlands blanket, Boomer dog bowls, Hondo beach chair, can crusher, and the YETI Fire Pit. In addition, it offers bottles and jugs under the Rambler, Yonder, and Silo collections; cups, mugs, and tumblers under the Rambler collection; Rambler products, including tableware, coffeeware, barware, and containers, as well as insulated bowls and food jars, ceramic-lined mugs and stackable cups, French presses, pitchers, wine chillers, wine tumblers, the beverage bucket, colsters, and cocktail shakers; and cookware.",
+  "capitalisation": 2562687744,
+  "chiffre_affaires": 1957406976,
+  "ebitda": 252952992,
+  "resultat_net": 183768000,
+  "marge_nette": 0.09388,
+  "marge_operationnelle": 0.0999,
+  "croissance_ca": 0.044,
+  "croissance_bpa": 0.25,
+  "roe": 0.273,
+  "cours_ref": 35.235,
+  "objectif": 48.4375,
+  "recommandation": "buy",
+  "nb_analystes": 16,
+  "dette_fp": 0.34840000000000004,
+  "per": 14.5,
+  "per_prev": 10.884776,
+  "rendement_div": 0.0,
+  "beta": 1.655,
+  "devise_comptes": "USD"
+ }
+}

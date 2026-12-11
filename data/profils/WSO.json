@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Watsco",
+  "url": "https://en.wikipedia.org/wiki/Watsco",
+  "description_courte": "American industrial company",
+  "langue": "en",
+  "resume": "Watsco, Inc. is a distributor of air conditioning, heating and refrigeration equipment, and related parts and supplies (HVAC/R) in the United States. Watsco was founded more than 60 years ago as a manufacturer of parts, components, and tools used in the HVAC/R industry. In 1989, the company shifted from manufacturing to distribution, by acquiring Gemaire Distributors Inc., a South Florida-based Rheem distributor.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Industrial Distribution",
+  "siege": "Miami, United States",
+  "effectif": 6950,
+  "site": "https://www.watsco.com",
+  "dirigeant": "Mr. Albert H. Nahmad (Chairman & CEO)",
+  "resume_en": "Watsco, Inc., together with its subsidiaries, engages in the distribution of air conditioning, heating, and refrigeration equipment, and related parts and supplies in the United States, Canada, Latin America, and the Caribbean. It distributes equipment, including residential ducted and ductless air conditioners, such as gas, electric, and oil furnaces; commercial air conditioning and heating equipment systems; and other specialized equipment. The company also offers parts comprising replacement compressors, evaporator coils, motors, and other component parts; and supplies, such as thermostats, insulation materials, refrigerants, ductworks, grills, registers, sheet metals, tools, copper tubing, concrete pads, tapes, adhesives, and other ancillary supplies, as well as plumbing and bathroom remodeling supplies. It serves contractors and dealers that service the replacement and new construction markets for residential and light commercial central air conditioning, heating, and refrigeration systems. Watsco, Inc. was incorporated in 1956 and is headquartered in Miami, Florida.",
+  "capitalisation": 12946298880,
+  "chiffre_affaires": 7436983808,
+  "ebitda": 691705984,
+  "resultat_net": 438664992,
+  "marge_nette": 0.06313,
+  "marge_operationnelle": 0.08695,
+  "croissance_ca": 0.074,
+  "croissance_bpa": -0.053,
+  "roe": 0.16209999,
+  "cours_ref": 313.09,
+  "objectif": 341.0909,
+  "recommandation": "hold",
+  "nb_analystes": 11,
+  "dette_fp": 0.15936,
+  "per": 27.536499,
+  "per_prev": 24.266104,
+  "rendement_div": 0.0411832,
+  "beta": 1.013,
+  "devise_comptes": "USD"
+ }
+}

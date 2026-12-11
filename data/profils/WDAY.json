@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Workday, Inc.",
+  "url": "https://en.wikipedia.org/wiki/Workday,_Inc.",
+  "description_courte": "American financial and corporate software company",
+  "langue": "en",
+  "resume": "Workday, Inc., is an American cloud-based provider of financial management, human capital management, and student information system software. The company was founded by former PeopleSoft executives David Duffield and Aneel Bhusri following Oracle's acquisition of that company in 2005. In October 2012, Workday completed its initial public offering (IPO), which valued the company at $9.5 billion.",
+  "activites": [
+   {
+    "titre": "Business model",
+    "texte": "Workday sells subscriptions to its services. Expenses are booked up front when it signs on a new customer, but the associated revenue is recognized over the life of multiyear agreements. In the first quarter of 2016, Workday announced annual revenue in excess of $1 billion for the first time in fiscal year 2016."
+   },
+   {
+    "titre": "Product",
+    "texte": "Workday provides software to help businesses manage finances and human resources. Key features include: Global workforce and recruitment management with real-time reporting and analytics. Financial management capabilities, including accounting tools, expense tracking, and financial planning insights. Employee self-service, such as with onboarding and time-tracking tasks. In February 2014, Workday acquired the startup Identified and its artificial intelligence Syman to create its Insight Apps line of products. The first products running SYMAN were announced at Workday Rising 2014. In July 2017, Workday CEO Aneel Bhusri announced that the company had decided to open up its platform to developers, partners, and third-party software. As a result, Workday will enter the Platform as a Service (PaaS) market."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Application",
+  "siege": "Pleasanton, United States",
+  "effectif": 20941,
+  "site": "https://www.workday.com",
+  "dirigeant": "Mr. Aneel  Bhusri (Co-Founder, CEO & Executive Chairman of the Board)",
+  "resume_en": "Workday, Inc. provides enterprise cloud applications in the United States and internationally. The company offers a suite of financial management applications to maintain accounting information; manage financial processes, such as payables and receivables; identify real-time financial, operational, and management insights; perform financial consolidation; reduce time-to-close; promote internal control and auditability; and achieve consistency across finance operations. It also provides spend management solutions that help organizations to streamline supplier selection and contract management, build and execute sourcing events, such as requests for proposals, and manage indirect spend; expense management solutions to submit and approve expenses; and a suite of human capital management applications that enables HR teams to hire, onboard, pay, develop, reskill, and provide employee experiences. In addition, the company offers planning applications. Further, it provides supply chain and inventory solutions to healthcare organizations; solutions to manage the end-to-end student and faculty lifecycle; Workday Extend for customers and their developers to build custom applications. The company serves the professional and business services, financial services, healthcare, manufacturing, media, education, government, technology, media, retail, and hospitality industries. It sells its solutions through its direct sales organization.",
+  "capitalisation": 39260483584,
+  "chiffre_affaires": 10428999680,
+  "ebitda": 1707000064,
+  "resultat_net": 1236000000,
+  "marge_nette": 0.11852,
+  "marge_operationnelle": 0.12800999,
+  "croissance_ca": 0.112,
+  "croissance_bpa": 0.021,
+  "roe": 0.16313,
+  "cours_ref": 164.96,
+  "objectif": 200.68568,
+  "recommandation": "buy",
+  "nb_analystes": 37,
+  "dette_fp": 0.98821,
+  "per": 32.408646,
+  "per_prev": 12.538394,
+  "rendement_div": 0.0,
+  "beta": 1.031,
+  "devise_comptes": "USD"
+ }
+}

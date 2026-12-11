@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Vici Properties",
+  "url": "https://fr.wikipedia.org/wiki/Vici_Properties",
+  "description_courte": "fonds d'investissement immobilier spécialisé dans les casinos",
+  "langue": "fr",
+  "resume": "Vici Properties est une société de placement immobilier (REIT) spécialisée dans les propriétés de casino, dont le siège est à New York. Elle a été créée en 2017 en tant que scission de Caesars Entertainment Corporation dans le cadre de sa réorganisation en cas de faillite. Elle possède 53 casinos, hôtels, hippodromes et 4 terrains de golf aux États-Unis et au Canada.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Diversified",
+  "siege": "New York, United States",
+  "effectif": 28,
+  "site": "https://www.viciproperties.com",
+  "dirigeant": "Mr. Edward Baltazar Pitoniak (CEO & Director)",
+  "resume_en": "VICI Properties Inc. is a real estate investment trust that owns one of the largest portfolios of market-leading gaming, hospitality, wellness, entertainment and leisure destinations, including Caesars Palace Las Vegas, MGM Grand and the Venetian Resort Las Vegas. VICI Properties owns 103 experiential assets across a geographically diverse portfolio consisting of 63 gaming properties and 40 other experiential properties across the United States and Canada. The portfolio is comprised of approximately 130 million square feet and features approximately 66,000 hotel rooms and over 700 restaurants, bars, nightclubs and sports books. Its properties are occupied by industry-leading gaming, leisure and hospitality operators under long-term, triple-net lease agreements. VICI Properties has a growing array of real estate and financing partnerships with leading operators in other experiential sectors, including Cabot, Cain, Canyon Ranch, Chelsea Piers, Club Med, Great Wolf Resorts, Homefield, Kalahari Resorts and Lucky Strike Entertainment. VICI Properties also owns four championship golf courses and approximately 33 acres of undeveloped and underdeveloped land adjacent to the Las Vegas Strip. VICI Properties Inc. was established on July 05, 2016, and is based in New York, United States. VICI Properties Inc. was incorporated in Maryland.",
+  "capitalisation": 26503129088,
+  "chiffre_affaires": 4155599872,
+  "ebitda": 3218202112,
+  "resultat_net": 2346212096,
+  "marge_nette": 0.56459,
+  "marge_operationnelle": 0.77351,
+  "croissance_ca": 0.058,
+  "croissance_bpa": -0.563,
+  "roe": 0.08281,
+  "cours_ref": 24.07,
+  "objectif": 29.48958,
+  "recommandation": "buy",
+  "nb_analystes": 24,
+  "dette_fp": 0.6054999999999999,
+  "per": 11.247663,
+  "per_prev": 8.104377,
+  "rendement_div": 0.07579564,
+  "beta": 0.643,
+  "devise_comptes": "USD"
+ }
+}

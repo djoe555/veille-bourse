@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Williams Companies",
+  "url": "https://fr.wikipedia.org/wiki/Williams_Companies",
+  "description_courte": "entreprise énergétique américaine",
+  "langue": "fr",
+  "resume": "Williams Companies (NYSE : WMB) est une société par actions américaine du secteur énergétique. Son siège social est établi à Tulsa (Oklahoma). Elle œuvre principalement dans le domaine de l'exploration, la production, la transformation et le transport du gaz naturel. Elle possède également des intérêts dans le domaine du pétrole et de la production d'électricité. L'entreprise est classée au Fortune 200 et son action ordinaire est une composante des indices S&P 500 et du Dow Jones Utility Average.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas Midstream",
+  "siege": "Tulsa, United States",
+  "effectif": 5987,
+  "site": "https://www.williams.com",
+  "dirigeant": "Mr. Chad J. Zamarin (CEO, President & Director)",
+  "resume_en": "The Williams Companies, Inc., together with its subsidiaries, operates as an energy infrastructure company primarily in the United States. It operates through Transmission, Power & Gulf, Northeast G&P, West, and Gas & NGL Marketing Services segments. The Transmission, Power & Gulf segment comprises Transco, NWP, and Mountain West interstate natural gas pipelines, and their related natural gas storage facilities, as well as natural gas gathering and processing; and crude oil production handling and transportation assets in the Gulf Coast region. The Northeast G&P segment engages in the midstream gathering, processing, and fractionation activities in the Marcellus Shale region primarily in Pennsylvania and New York, and the Utica Shale region of eastern Ohio. The West segment consists of gas gathering, processing, and treating operations in the Rocky Mountain region of Colorado and Wyoming, the Barnett Shale region of north-central Texas, the Eagle Ford Shale region of South Texas, the Haynesville Shale region of northwest Louisiana, the Mid-Continent region that includes the Anadarko and Permian basins, and the DJ Basin of Colorado; and operates natural gas liquid (NGL) fractionation and storage assets in central Kansas near Conway.",
+  "capitalisation": 86864076800,
+  "chiffre_affaires": 12677000192,
+  "ebitda": 7032999936,
+  "resultat_net": 3123000064,
+  "marge_nette": 0.24659,
+  "marge_operationnelle": 0.36633,
+  "croissance_ca": 0.123,
+  "croissance_bpa": 0.059,
+  "roe": 0.18309,
+  "cours_ref": 69.48,
+  "objectif": 87.20833,
+  "recommandation": "strong_buy",
+  "nb_analystes": 24,
+  "dette_fp": 1.57877,
+  "per": 27.462452,
+  "per_prev": 27.47744,
+  "rendement_div": 0.029368058,
+  "beta": 0.656,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Yum! Brands",
+  "url": "https://fr.wikipedia.org/wiki/Yum!_Brands",
+  "description_courte": "entreprise américaine de restauration rapide",
+  "langue": "fr",
+  "resume": "Yum! Brands, ou simplement Yum!, est une multinationale américaine spécialisée dans la restauration rapide. Son siège est basé à Louisville dans le Kentucky. Le groupe est coté à la Bourse de New York. Il contrôle les entreprises Pizza Hut, KFC, Taco Bell et Habit Burger & Grill. Avec une présence dans 136 pays et un chiffre d'affaires de 6,8 milliards de dollars, Yum est en 2022 le deuxième plus important groupe de fast-food, derrière McDonalds et devant Restaurant Brands International (Burger King).",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Restaurants",
+  "siege": "Louisville, United States",
+  "effectif": 49000,
+  "site": "https://www.yum.com",
+  "dirigeant": "Mr. Christopher Lee Turner (CEO & Director)",
+  "resume_en": "Yum! Brands, Inc., together with its subsidiaries, develops, operates, and franchises traditional and non-traditional quick service restaurants in the United States, China, and internationally. The company operates in four segments: KFC Division, Taco Bell Division, Pizza Hut Division, and Habit Burger & Grill Division. It also operates restaurants under the KFC, Pizza Hut, Taco Bell, and Habit Burger & Grill brands, which specialize in chicken, Mexican-style food and pizza categories, made-to-order chargrilled burgers, sandwiches, and other products. The company was formerly known as TRICON Global Restaurants, Inc. and changed its name to Yum! Brands, Inc. in May 2002. Yum! Brands, Inc. was incorporated in 1997 and is headquartered in Louisville, Kentucky.",
+  "capitalisation": 45740781568,
+  "chiffre_affaires": 8796999680,
+  "ebitda": 3060000000,
+  "resultat_net": 3443000064,
+  "marge_nette": 0.39138,
+  "marge_operationnelle": 0.32011002,
+  "croissance_ca": 0.038,
+  "croissance_bpa": 3.199,
+  "cours_ref": 170.51,
+  "objectif": 175.91739,
+  "recommandation": "buy",
+  "nb_analystes": 23,
+  "per": 13.739726,
+  "per_prev": 25.389643,
+  "rendement_div": 0.0044653486,
+  "beta": 0.503,
+  "devise_comptes": "USD"
+ }
+}

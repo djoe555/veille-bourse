@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Wells Fargo",
+  "url": "https://fr.wikipedia.org/wiki/Wells_Fargo",
+  "description_courte": "groupe financier américain",
+  "langue": "fr",
+  "resume": "Wells Fargo & Company est une multinationale américaine de services financiers dont le siège social est situé à San Francisco en Californie. Son actif en fait la troisième banque des États-Unis. Le groupe exerce des activités diverses et possède des filiales au Canada, aux Mariannes du Nord et dans les Caraïbes. Elle est, d'après le Forbes Global 2000 de 2017, la 19e entreprise mondiale.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Banque de détail et commerciale : vente de produits et de services bancaires classiques et spécialisés, crédit hypothécaire, crédit immobilier, crédit à la consommation, assurance. Banque de financement, d'investissement et de marché. Gestion de patrimoine, courtage et gestion de fonds de retraite."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Diversified",
+  "siege": "San Francisco, United States",
+  "effectif": 194369,
+  "site": "https://www.wellsfargo.com",
+  "dirigeant": "Mr. Charles W. Scharf (CEO & Chairman)",
+  "resume_en": "Wells Fargo & Company, a financial services company, provides diversified banking, investment, mortgage, and consumer and commercial finance products and services in the United States and internationally. It operates through four segments: Consumer Banking and Lending; Commercial Banking; Corporate and Investment Banking; and Wealth and Investment Management. The company's financial products and services includes checking and savings accounts, and credit and debit cards, as well as home, auto, personal, and small business lending services. It also provides personalized wealth management, brokerage, financial planning, lending, private banking, trust and fiduciary products and services; and financial solutions to private, family owned and public companies through products and services including banking and credit products across multiple industry sectors and municipalities, secured lending and lease products, and treasury management. In addition, it offers a suite of capital markets, banking, and financial products and services, such as corporate banking, investment banking, treasury management, commercial real estate lending and servicing, equity, and fixed income solutions, as well as sales, trading, and research capabilities services to corporate, commercial real estate, government, and institutional clients. Wells Fargo & Company was founded in 1852 and is headquartered in San Francisco, California.",
+  "capitalisation": 229341380608,
+  "chiffre_affaires": 83112001536,
+  "resultat_net": 21976999936,
+  "marge_nette": 0.2764,
+  "marge_operationnelle": 0.32911,
+  "croissance_ca": 0.004,
+  "croissance_bpa": 0.127,
+  "roe": 0.1291,
+  "cours_ref": 76.39,
+  "objectif": 96.8,
+  "recommandation": "buy",
+  "nb_analystes": 25,
+  "per": 10.715287,
+  "per_prev": 9.561701,
+  "rendement_div": 0.024085406,
+  "beta": 0.917,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "UGI Corporation",
+  "url": "https://en.wikipedia.org/wiki/UGI_Corporation",
+  "description_courte": "American natural gas and electric power distribution company",
+  "langue": "en",
+  "resume": "UGI Corporation (formerly United Gas Improvement Corp.) is a natural gas and electric power distribution company headquartered in King of Prussia, Pennsylvania, with extensive operations in the United States and Europe. UGI owns AmeriGas, the largest propane marketer in the United States. UGI also owns AvantiGas, Antargaz and Flaga in Europe. UGI also operates interstate and intrastate transmission and natural gas storage assets in the Marcellus Shale.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Regulated Gas",
+  "siege": "King of Prussia, United States",
+  "effectif": 9000,
+  "site": "https://www.ugicorp.com",
+  "dirigeant": "Mr. Robert C. Flexon (CEO, President & Director)",
+  "resume_en": "UGI Corporation, together with its subsidiaries, engages in the distribution, storage, transportation, and marketing of energy products and related services in the United States and internationally. The company operates through four segments: Utilities, Midstream & Marketing, UGI International, and AmeriGas Propane. It distributes approximately 752 million gallons of propane to residential, commercial/industrial, motor fuel, agricultural, and wholesale customers. The company also distributes liquefied petroleum gases (LPG) to residential, commercial, industrial, agricultural, wholesale and automobile fuel customers; and provides logistics, storage, and other services to third-party LPG distributors. In addition, it engages in the retail sale of natural gas, liquid fuels, and electricity to approximately 10,500 residential, commercial, and industrial customers. Further, the company distributes natural gas to approximately 700,000 customers in eastern and central Pennsylvania counties through its distribution system of approximately 12,800 miles of gas mains; and supplies electricity to approximately 63,000 customers in northeastern Pennsylvania through 2,700 miles of lines and 14 substations. Additionally, it operates electric generation facilities; natural gas liquefaction, storage, and vaporization facility; propane storage and propane-air mixing stations; and rail transshipment terminals.",
+  "capitalisation": 6887263232,
+  "chiffre_affaires": 7256000000,
+  "ebitda": 1814000000,
+  "resultat_net": 692000000,
+  "marge_nette": 0.095369995,
+  "marge_operationnelle": 0.17337,
+  "croissance_ca": -0.033,
+  "roe": 0.13892001,
+  "cours_ref": 32.1,
+  "objectif": 41.5,
+  "recommandation": "buy",
+  "nb_analystes": 4,
+  "dette_fp": 1.48954,
+  "per": 10.288462,
+  "per_prev": 9.779131,
+  "rendement_div": 0.04608295,
+  "beta": 0.979,
+  "devise_comptes": "USD"
+ }
+}

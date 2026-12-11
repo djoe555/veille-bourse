@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Zions Bancorporation",
+  "url": "https://fr.wikipedia.org/wiki/Zions_Bancorporation",
+  "description_courte": "banque dont le siège social est à Salt Lake City (U.S.A.)",
+  "langue": "fr",
+  "resume": "Zions Bancorporation est une banque nationale américaine dont le siège social est situé à Salt Lake City aux États-Unis. Zions est présente essentiellement dans les états du Sud-Ouest des États-Unis, principalement dans l'Utah, mais aussi dans l'Arizona, le Texas, la Californie, le Colorado et le Nevada. Son réseau gère les enseignes suivantes : Zions Bank, Amegy Bank of Texas, California Bank and Trust, National Bank of Arizona, Nevada State Bank, Vectra Bank Colorado, and the Commerce Bank of Washington. Zions avait le 30 juin 2008, 54,6 milliard de $ d'actif et environ 11 000 employés. La banque est cotée sur l'indice S&P 500.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "Salt Lake City, United States",
+  "effectif": 8996,
+  "site": "https://www.zionsbancorporation.com",
+  "dirigeant": "Mr. Harris Henry Simmons (Chairman & CEO)",
+  "resume_en": "Zions Bancorporation, National Association provides various banking products and related services primarily in the states of Arizona, California, Colorado, Idaho, Nevada, New Mexico, Oregon, Texas, Utah, Washington, and Wyoming. The company operates through Zions Bank, California Bank & Trust, Amegy Bank, National Bank of Arizona, Nevada State Bank, Vectra Bank Colorado, and The Commerce Bank of Washington segments. It offers commercial and small business banking services to small- and medium-sized businesses, such as commercial, industrial, and owner-occupied lending and leasing; municipal and public finance services; depository account and cash management services; commercial and small business cards; merchant processing services; corporate trust services; and correspondent banking and international lending services. The company also provides capital markets and investment banking services, including loan syndications, foreign exchange services, interest rate derivatives, fixed income securities underwriting, mergers and acquisitions advisory services, advisory and capital raising, commercial mortgage-backed security conduit lending, and power and project financing; and commercial real estate lending services consisting of term and construction/land development financing for commercial and residential purposes.",
+  "capitalisation": 8156109824,
+  "chiffre_affaires": 3764000000,
+  "resultat_net": 1192999936,
+  "marge_nette": 0.322,
+  "marge_operationnelle": 0.42294997,
+  "croissance_ca": 0.095,
+  "croissance_bpa": 0.203,
+  "roe": 0.16660999,
+  "cours_ref": 56.27,
+  "objectif": 72.54545,
+  "recommandation": "hold",
+  "nb_analystes": 22,
+  "per": 6.878973,
+  "per_prev": 8.1032,
+  "rendement_div": 0.03214474,
+  "beta": 0.849,
+  "devise_comptes": "USD"
+ }
+}

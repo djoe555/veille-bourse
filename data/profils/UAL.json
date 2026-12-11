@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "United Airlines",
+  "url": "https://fr.wikipedia.org/wiki/United_Airlines",
+  "description_courte": "compagnie aérienne américaine",
+  "langue": "fr",
+  "resume": "United Airlines (Code AITA : UA ; code OACI : UAL) est une compagnie aérienne américaine. Avec 86 852 employés et 1 262 avions, elle est la plus importante compagnie aérienne au monde selon CAPA et Innovata. Elle fait partie du groupe United Continental Holdings, précédemment UAL Corporation, dont le siège est à Chicago. La plateforme de correspondance la plus importante est située sur l'aéroport international O'Hare de Chicago. United Airlines est l'une des compagnies fondatrices de Star Alliance, la plus grande association de compagnies aériennes du monde. Elle dessert plus de 1 000 escales dans 170 pays. United Express est une filiale spécialisée dans les dessertes régionales.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Airlines",
+  "siege": "Chicago, United States",
+  "effectif": 117900,
+  "site": "https://www.united.com",
+  "dirigeant": "Mr. J. Scott Kirby (CEO & Director)",
+  "resume_en": "United Airlines Holdings, Inc., through its subsidiaries, provides air transportation services in the United States, Canada, Atlantic, the Pacific, and Latin America. It transports people and cargo through its mainline and regional fleets. The company also offers ground handling, flight academy, frequent flyer award non-travel redemptions, and maintenance services for third parties. In addition, it provides freight and mail transportation services to commercial businesses, freight forwarders, logistics firms, and national postal services, as well as loyalty programs. The company distributes its products through direct channels, such as the Company's website and the Company's mobile app; and traditional travel agencies, online travel agencies, and other intermediaries. The company was formerly known as United Continental Holdings, Inc. and changed its name to United Airlines Holdings, Inc. in June 2019. United Airlines Holdings, Inc. was incorporated in 1968 and is based in Chicago, Illinois.",
+  "capitalisation": 36713062400,
+  "chiffre_affaires": 65552998400,
+  "ebitda": 7041999872,
+  "resultat_net": 3576999936,
+  "marge_nette": 0.054569997,
+  "marge_operationnelle": 0.06526,
+  "croissance_ca": 0.174,
+  "croissance_bpa": 0.083,
+  "roe": 0.22312,
+  "cours_ref": 113.0,
+  "objectif": 151.52174,
+  "recommandation": "strong_buy",
+  "nb_analystes": 23,
+  "dette_fp": 1.9316200000000001,
+  "per": 10.347985,
+  "per_prev": 9.189876,
+  "rendement_div": 0.0,
+  "beta": 1.348,
+  "devise_comptes": "USD"
+ }
+}

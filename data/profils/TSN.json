@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Tyson Foods",
+  "url": "https://fr.wikipedia.org/wiki/Tyson_Foods",
+  "description_courte": "entreprise agro-alimentaire américaine",
+  "langue": "fr",
+  "resume": "Tyson Foods (NYSE : TSN) est une société agro-alimentaire américaine dont le siège social se trouve à Springdale, Arkansas. Tyson Foods est le premier exportateur de bœuf américain.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Farm Products",
+  "siege": "Springdale, United States",
+  "effectif": 124000,
+  "site": "https://www.tysonfoods.com",
+  "dirigeant": "Mr. Jeffrey K. Schomburger (CEO, President & Director)",
+  "resume_en": "Tyson Foods, Inc., together with its subsidiaries, operates as a food products company worldwide. It operates through four segments: Beef, Pork, Chicken, and Prepared Foods. The company processes live fed cattle and hog; fabricates dressed beef and pork carcasses into primal and sub-primal meat cuts, as well as case ready beef and pork, and fully cooked meats; raises and processes chicken into fresh, frozen, and value-added chicken products, including breaded chicken strips, nuggets, patties, and other ready-to-fix or fully cooked chicken parts; and supplies poultry breeding stock. It also manufactures and markets frozen and refrigerated food products, including ready-to-eat sandwich, flame-grilled hamburger, Philly steak, pepperoni, bacon, breakfast sausage, turkey, lunchmeat, hot dogs, flour and corn tortilla products, appetizers, snacks, prepared meals, ethnic foods, side dishes, meat dishes, breadstick, and processed meats under the Tyson, Jimmy Dean, Hillshire Farm, Ball Park, Wright, Aidells, Gallo Salame, ibp, and State Fair brands.",
+  "capitalisation": 21714014208,
+  "chiffre_affaires": 56419000320,
+  "ebitda": 2839000064,
+  "resultat_net": 453000000,
+  "marge_nette": 0.00803,
+  "marge_operationnelle": 0.02843,
+  "croissance_ca": 0.052,
+  "roe": 0.02632,
+  "cours_ref": 63.025,
+  "objectif": 68.40769,
+  "recommandation": "buy",
+  "nb_analystes": 13,
+  "dette_fp": 0.49117,
+  "per": 49.238285,
+  "per_prev": 13.884024,
+  "rendement_div": 0.03223258,
+  "beta": 0.335,
+  "devise_comptes": "USD"
+ }
+}

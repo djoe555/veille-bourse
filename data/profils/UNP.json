@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Union Pacific",
+  "url": "https://fr.wikipedia.org/wiki/Union_Pacific",
+  "description_courte": "compagnie de chemin de fer de classe 1 aux États-Unis",
+  "langue": "fr",
+  "resume": "L'Union Pacific Railroad Company (sigle de l'AAR: UP), abrégée en Union Pacific, filiale de l'Union Pacific Corporation, est l'une des sept compagnies de chemin de fer de classe I aux États-Unis. Elle a été fondée en 1862. Avec 32 832 miles (soit 52 838 km), c'est celle dont le réseau de lignes principales est le plus étendu. Elle emploie environ 50 000 salariés fin 2007. Il s'agit de l'une des plus grosses compagnies de chemin de fer en Amérique du Nord puisque seul le réseau de la BNSF l'approche en termes de taille. Son siège social se trouve depuis 2004 au 1400, Douglas Street, à Omaha (Nebraska).",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Comme tous les chemins de fer américains, l'Union Pacific transporte surtout des marchandises. Le chiffre d'affaires global s'élève à 10,8 milliards de dollars en 2003 et le résultat net à 966 millions. Les principaux segments de trafic sont : les produits agricoles (céréales) pour 14 % du chiffre d'affaires ; les automobiles (11 %) ; les produits chimiques (14 %) ; le charbon pour 22 % (240 millions de tonnes transportées annuellement) ; les produits industriels, essentiellement matériaux de construction, pour 20 % ; le transport intermodal (conteneurs et remorques routières)."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Railroads",
+  "siege": "Omaha, United States",
+  "effectif": 28658,
+  "site": "https://www.up.com",
+  "dirigeant": "Mr. Vincenzo James Vena (CEO & Director)",
+  "resume_en": "Union Pacific Corporation, through its subsidiary, Union Pacific Railroad Company, operates in the railroad business in the United States. It offers transportation services for grain and grain products, fertilizers, food and refrigerated products, and coal and renewables to grain processors, animal feeders, and ethanol and renewable biofuel producers; and construction products, industrial chemicals, plastics, forest products, specialized products, metals and ores, petroleum, liquid petroleum gases, soda ash, and sand, as well as finished automobiles, automotive parts, and merchandise in intermodal containers. The company was founded in 1862 and is headquartered in Omaha, Nebraska.",
+  "capitalisation": 171167891456,
+  "chiffre_affaires": 26363000832,
+  "ebitda": 13281000448,
+  "resultat_net": 7617999872,
+  "marge_nette": 0.28897,
+  "marge_operationnelle": 0.4075,
+  "croissance_ca": 0.153,
+  "croissance_bpa": 0.159,
+  "roe": 0.38747,
+  "cours_ref": 288.04,
+  "objectif": 332.79166,
+  "recommandation": "buy",
+  "nb_analystes": 24,
+  "dette_fp": 1.41303,
+  "per": 22.46802,
+  "per_prev": 19.921625,
+  "rendement_div": 0.019537564,
+  "beta": 0.842,
+  "devise_comptes": "USD"
+ }
+}

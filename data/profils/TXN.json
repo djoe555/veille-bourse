@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Texas Instruments",
+  "url": "https://fr.wikipedia.org/wiki/Texas_Instruments",
+  "description_courte": "entreprise d'électronique américaine",
+  "langue": "fr",
+  "resume": "Texas Instruments (TI) est une entreprise d'électronique américaine renommée dans le domaine des composants électroniques passifs et des semi-conducteurs fondée en 1941. Originellement nommée Geophysical Service Incorporated (GSI), la société prend son nom actuel en 1951. Son siège est à Dallas, Texas. TI compte plus de 30 000 employés et un catalogue de plus de 80 000 produits, notamment des microcontrôleurs, processeurs, capteurs, connectivité sans fil et calculatrices scientifiques.",
+  "activites": [
+   {
+    "titre": "Produits grand public",
+    "texte": "Texas Instruments commercialise certains produits dérivés, comme les calculatrices électroniques de poche, avec le sigle « TI ». Son logo reprend ces deux lettres en relief sur une carte stylisée du Texas. En 1967, il construit un premier prototype de \"calculateur qui tient dans la main\" et en dépose le brevet le 29 septembre. Leur première calculatrice de poche vendue en France est la TI-2500 Datamath, qui arrive à Paris le 12 octobre 1972. Son prix de 970 francs français est alors équivalent au salaire mensuel d'un instituteur. TI a aussi été actif dans le domaine des jeux éducatifs avec, entre autres, la commercialisation en France à partir de 1979 de La Dictée magique."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Semiconductors",
+  "siege": "Dallas, United States",
+  "effectif": 33000,
+  "site": "https://www.ti.com",
+  "dirigeant": "Mr. Haviv  Ilan (President, CEO & Chairman)",
+  "resume_en": "Texas Instruments Incorporated designs, manufactures, and sells semiconductors to electronics designers and manufacturers in the United States, China, the rest of Asia, Europe, the Middle East, Africa, Japan, and internationally. It operates through Analog and Embedded Processing segments. The Analog segment offers power products to manage power requirements across various voltage levels, including battery-management solutions, DC/DC switching regulators, AC/DC and isolated controllers and converters, power switches, linear regulators, voltage references, multiphase controllers and power stages, and lighting products. This segment also provides signal chain products that sense, condition, and measure real-world signals and convert them into data to be transferred or converted for further processing and control, such as amplifiers, data converters, interface products, motor drives, clocks, and logic and sensing products. The Embedded Processing segment offers microcontrollers, processors, wireless connectivity, and radar products; and applications processors for specific computing activity. It also provides DLP products primarily for use in projecting high-definition images; calculators; and application-specific integrated circuits. Its products are used in various markets, such as industrial, automotive, personal electronics, communications equipment, enterprise systems, calculators, and others.",
+  "capitalisation": 255042420736,
+  "chiffre_affaires": 20765999104,
+  "ebitda": 10712999936,
+  "resultat_net": 7072000000,
+  "marge_nette": 0.34252998,
+  "marge_operationnelle": 0.41091,
+  "croissance_ca": 0.277,
+  "croissance_bpa": 0.77,
+  "roe": 0.39723998,
+  "cours_ref": 279.11,
+  "objectif": 342.2414,
+  "recommandation": "buy",
+  "nb_analystes": 29,
+  "dette_fp": 0.70654,
+  "per": 36.201035,
+  "per_prev": 23.708076,
+  "rendement_div": 0.021053411,
+  "beta": 1.393,
+  "devise_comptes": "USD"
+ }
+}

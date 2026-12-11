@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Thermo Fisher Scientific",
+  "url": "https://fr.wikipedia.org/wiki/Thermo_Fisher_Scientific",
+  "description_courte": "multinationale américaine vendant du matériel scientifique pour des laboratoires",
+  "langue": "fr",
+  "resume": "Thermo Fisher Scientific est une multinationale américaine fournissant du matériel de recherche et d'analyse aux laboratoires. Elle fut créée en 2006 par la fusion de Thermo Electron Corporation avec Fisher Scientific.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Diagnostics & Research",
+  "siege": "Waltham, United States",
+  "effectif": 125000,
+  "site": "https://www.thermofisher.com",
+  "dirigeant": "Mr. Marc N. Casper (Chairman & CEO)",
+  "resume_en": "Thermo Fisher Scientific Inc. provides life sciences solutions, analytical instruments, specialty diagnostics, and laboratory products and biopharma services internationally. It operates through four segments: Life Sciences Solutions, Analytical Instruments, Specialty Diagnostics, and Laboratory Products and Biopharma Services. The Life Sciences Solutions segment includes reagents, instruments, and consumables for biological and medical research; discovery and production of drugs and vaccines; and diagnosis of infections and diseases. Its Analytical Instruments segment provides instruments, consumables, software, and services for pharmaceutical, biotechnology, academic, government, environmental, and other research and industrial markets, as well as clinical laboratories.",
+  "capitalisation": 249175638016,
+  "chiffre_affaires": 47351001088,
+  "ebitda": 12131999744,
+  "resultat_net": 7072000000,
+  "marge_nette": 0.14935,
+  "marge_operationnelle": 0.19062,
+  "croissance_ca": 0.091,
+  "croissance_bpa": 0.087,
+  "roe": 0.13379,
+  "cours_ref": 672.51,
+  "objectif": 761.9696,
+  "recommandation": "strong_buy",
+  "nb_analystes": 27,
+  "dette_fp": 0.75362,
+  "per": 35.46994,
+  "per_prev": 24.205679,
+  "rendement_div": 0.0027304564,
+  "beta": 0.841,
+  "devise_comptes": "USD"
+ }
+}

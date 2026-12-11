@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Xcel Energy",
+  "url": "https://fr.wikipedia.org/wiki/Xcel_Energy",
+  "description_courte": "entreprise américaine de production d'électricité",
+  "langue": "fr",
+  "resume": "Xcel Energy est une entreprise américaine de production d'électricité, basée à Minneapolis au Minnesota.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Regulated Electric",
+  "siege": "Minneapolis, United States",
+  "effectif": 11534,
+  "site": "https://my.xcelenergy.com",
+  "dirigeant": "Mr. Robert C. Frenzel (President, CEO & Chairman)",
+  "resume_en": "Xcel Energy Inc., through its subsidiaries, operates as an electric and natural gas delivery company in the United States. It operates through Regulated Electric Utility and Regulated Natural Gas Utility segments. The company generates, purchases, transmits, distributes, and sells electricity through its energy portfolio, including wind, nuclear, hydroelectric, biomass, and solar power from both owned generation facilities and PPAs, as well as its fossil fuel energy portfolio, such as coal and natural gas; sale and resale of wholesale transmission service; and engages in wholesale commodity and trading operations. It also purchases, transports, stores, distributes, and sells natural gas; develops and leases natural gas pipelines and storage facilities; operates interstate natural gas pipeline; and invests in rental housing projects, energy technology companies, and community solar garden nonregulated assets. It serves electric and natural gas customers in portions of Colorado, Michigan, Minnesota, New Mexico, North Dakota, South Dakota, Texas, and Wisconsin. The company was formerly known as Northern States Power company. Xcel Energy Inc. was incorporated in 1909 and is headquartered in Minneapolis, Minnesota.",
+  "capitalisation": 49180422144,
+  "chiffre_affaires": 14872999936,
+  "ebitda": 6335000064,
+  "resultat_net": 2668999936,
+  "marge_nette": 0.17944999,
+  "marge_operationnelle": 0.21656999,
+  "croissance_ca": 0.066,
+  "croissance_bpa": 0.727,
+  "roe": 0.114350006,
+  "cours_ref": 76.62,
+  "objectif": 90.92105,
+  "recommandation": "strong_buy",
+  "nb_analystes": 19,
+  "dette_fp": 1.6765199999999998,
+  "per": 17.86014,
+  "per_prev": 16.780369,
+  "rendement_div": 0.030141206,
+  "beta": 0.339,
+  "devise_comptes": "USD"
+ }
+}

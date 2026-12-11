@@ -1,0 +1,29 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "Charleston, United States",
+  "effectif": 2812,
+  "site": "https://www.ubsi-inc.com",
+  "dirigeant": "Mr. Richard Matthew Adams Jr., M.D. (CEO & Director)",
+  "resume_en": "United Bankshares, Inc., through its subsidiaries, provides commercial and retail banking products and services in the United States. The company accepts checking, savings, and time and money market accounts; individual retirement accounts; and demand deposits, statement and special savings, and NOW accounts. Its loan products include commercial loans and leases to small to mid-size industrial and commercial companies, as well as automobile dealers, service, retail and wholesale merchants; construction and real estate loans, such as commercial and residential mortgages, and loans secured by owner-occupied real estate; personal, automobiles, boats, recreational vehicles, credit card receivables, commercial, and floor plan loans; and home equity loans. In addition, the company provides credit cards; trust, safe deposit boxes, wire transfers, and other banking products and services; investment and security services; buying and selling federal fund services; automated teller machine services; and internet and automated telephone banking services. Further, it offers community banking services, such as asset management, real property title insurance, financial planning, mortgage banking, and brokerage services, as well as custody of assets, investment management, escrow services, and related fiduciary activities. The company was incorporated in 1982 and is headquartered in Charleston, West Virginia.",
+  "capitalisation": 5650668032,
+  "chiffre_affaires": 1258128000,
+  "resultat_net": 512334016,
+  "marge_nette": 0.40784,
+  "marge_operationnelle": 0.52518004,
+  "croissance_ca": 0.025,
+  "croissance_bpa": 0.022,
+  "roe": 0.0945,
+  "cours_ref": 42.01,
+  "objectif": 51.66667,
+  "recommandation": "none",
+  "nb_analystes": 6,
+  "per": 11.41576,
+  "per_prev": 10.617514,
+  "rendement_div": 0.036018956,
+  "beta": 0.751,
+  "devise_comptes": "USD"
+ }
+}

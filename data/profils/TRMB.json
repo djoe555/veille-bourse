@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Trimble (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Trimble_(entreprise)",
+  "description_courte": "entreprise américaine",
+  "langue": "fr",
+  "resume": "Trimble, anciennement Trimble Navigation Limited, est une entreprise américaine spécialisée dans les logiciels géo-spatiaux tels que les systèmes de positionnement par satellites (GNSS), les télémètres laser, etc. Son siège est à Sunnyvale, en Californie.",
+  "activites": [
+   {
+    "titre": "Autres secteurs",
+    "texte": "Pocket Mobile AB, @Road, Cengea Solutions, Datacom Software Research, Spectra Precision Group, Tripod Data Systems, Advanced Public Safety, Apache Technologies, Acutest Engineering Solutions, Applanix Géo-3D, INPHO, Gatewing, Meridian Systems, NTech Industries, Pacific Crest, Quantm Accubid Systems, QuickPen International, SECO Manufacturing Company, Visual Statement, XYZ Solutions, ThingMagic, Spime, Punch Telematix NV."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Scientific & Technical Instruments",
+  "siege": "Westminster, United States",
+  "effectif": 11500,
+  "site": "https://www.trimble.com",
+  "dirigeant": "Mr. Robert G. Painter (CEO, President & Director)",
+  "resume_en": "Trimble Inc. offers technology solutions and platform that enable office professionals and field workers to connect workflows and industry lifecycles in North America, Europe, the Asia Pacific, and internationally. The company provides architecture and interior design; building information modeling, engineering, and virtual design and construction; and construction and owner software products. It also offers field and office software for estimating and job cost management, and project design and visualization; software for 3D design and data sharing; systems to guide and control construction equipment, such as excavators, bulldozers, wheel loaders, motor graders, and paving equipment; systems to monitor, track, and manage assets, equipment, and workers; and software to facilitate the management of the construction process and for sharing and communication of data in real time. In addition, it provides positioning services comprising VRSNow; CenterPoint RTX; FieldPoint RTX; Rangepoint RTX; ViewPoint RTX; and Trimble xFill services.",
+  "capitalisation": 12294302720,
+  "chiffre_affaires": 3848499968,
+  "ebitda": 883600000,
+  "resultat_net": -157100000,
+  "marge_nette": -0.04082,
+  "marge_operationnelle": 0.17703,
+  "croissance_ca": 0.073,
+  "croissance_bpa": -0.457,
+  "roe": -0.029189998,
+  "cours_ref": 53.63,
+  "objectif": 74.18182,
+  "recommandation": "none",
+  "nb_analystes": 11,
+  "dette_fp": 0.30818999999999996,
+  "per_prev": 13.302675,
+  "rendement_div": 0.0,
+  "beta": 1.359,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "W. R. Berkley Corporation",
+  "url": "https://en.wikipedia.org/wiki/W._R._Berkley_Corporation",
+  "description_courte": "American insurance company",
+  "langue": "en",
+  "resume": "W. R. Berkley Corporation is an American commercial lines property and casualty insurance holding company organized in Delaware and based in Greenwich, Connecticut. The company operates commercial insurance businesses in the United Kingdom, Continental Europe, South America, Canada, Mexico, Scandinavia, Asia and Australia and reinsurance businesses in the United States, United Kingdom, Continental Europe, Australia, the Asia-Pacific region and South Africa. The company is ranked 397th on the Fortune 500.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance - Property & Casualty",
+  "siege": "Greenwich, United States",
+  "effectif": 8804,
+  "site": "https://www.berkley.com",
+  "dirigeant": "Mr. William Robert Berkley Jr. (President, CEO & Chairman)",
+  "resume_en": "W. R. Berkley Corporation, an insurance holding company, operates as a commercial line writer worldwide. The company operates through Insurance and Reinsurance & Monoline Excess segments. The Insurance segment underwrites commercial insurance business, including excess and surplus lines, admitted lines, and specialty personal lines. This segment also provides accident and health insurance and reinsurance products; insurance for commercial risks; casualty and specialty environmental products; insurance coverages for fine arts and jewelry exposures; excess liability and inland marine coverage for small to medium-sized insureds; and commercial general liability, umbrella, professional liability, directors and officers, commercial property, and surety products, as well as products for technology, and life sciences and travel industries.",
+  "capitalisation": 27551610880,
+  "chiffre_affaires": 14866676736,
+  "ebitda": 2513812992,
+  "resultat_net": 1862994048,
+  "marge_nette": 0.12531,
+  "marge_operationnelle": 0.16475001,
+  "croissance_ca": -0.008,
+  "croissance_bpa": -0.109,
+  "roe": 0.19263001,
+  "cours_ref": 74.16,
+  "objectif": 70.88235,
+  "recommandation": "hold",
+  "nb_analystes": 17,
+  "dette_fp": 0.32223,
+  "per": 15.678648,
+  "per_prev": 15.29435,
+  "rendement_div": 0.005023797,
+  "beta": 0.205,
+  "devise_comptes": "USD"
+ }
+}

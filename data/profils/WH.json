@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Wyndham Hotels & Resorts",
+  "url": "https://fr.wikipedia.org/wiki/Wyndham_Hotels_%26_Resorts",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Wyndham Hotels & Resorts est un groupe hôtelier américain fondé en 1981, anciennement détenu par la firme Wyndham Destinations. En décembre 2019, la compagnie a 831 025 chambres dans 9 280 hôtels en Amérique, Europe, Afrique et Asie.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Lodging",
+  "siege": "Parsippany, United States",
+  "effectif": 2000,
+  "site": "https://www.wyndhamhotels.com",
+  "dirigeant": "Mr. Geoffrey A. Ballotti (President, CEO & Director)",
+  "resume_en": "Wyndham Hotels & Resorts, Inc. is the world's largest hotel franchising company by the number of franchised properties, with approximately 8,300 hotels across approximately 100 countries on six continents. Through its network of over 855,000 rooms appealing to the everyday traveler, Wyndham commands a leading presence in the economy and midscale segments of the lodging industry. The Company operates a portfolio of 25 hotel brands, including Super 8, Days Inn, Ramada, Microtel, La Quinta, Baymont, Wingate, AmericInn, ECHO Suites, Registry Collection Hotels, Trademark Collection and Wyndham. Wyndham Hotels & Resorts, Inc. was incorporated in 2017 and is headquartered in Parsippany, New Jersey.",
+  "capitalisation": 5747863552,
+  "chiffre_affaires": 1446000000,
+  "ebitda": 555000000,
+  "resultat_net": 202000000,
+  "marge_nette": 0.1397,
+  "marge_operationnelle": 0.36376,
+  "croissance_ca": 0.073,
+  "croissance_bpa": -0.022,
+  "roe": 0.38185,
+  "cours_ref": 78.845,
+  "objectif": 95.72222,
+  "recommandation": "buy",
+  "nb_analystes": 18,
+  "dette_fp": 5.74105,
+  "per": 28.880953,
+  "per_prev": 14.676674,
+  "rendement_div": 0.021969503,
+  "beta": 0.606,
+  "devise_comptes": "USD"
+ }
+}

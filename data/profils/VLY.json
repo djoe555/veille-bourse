@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Silicon Valley Bank",
+  "url": "https://fr.wikipedia.org/wiki/Silicon_Valley_Bank",
+  "description_courte": "service bancaire américain",
+  "langue": "fr",
+  "resume": "Silicon Valley Bank (SVB) est une ancienne banque commerciale dite sous charte d'État, basée à Santa Clara en Californie. Fondée en 1983, elle est au 31 décembre 2022 la 16e banque des États-Unis en termes d'actifs consolidés, et la plus grande en termes de dépôts dans la Silicon Valley. Elle est considérée comme la banque de référence pour près de la moitié de toutes les start-up technologiques financées par le capital-risque. La banque fait faillite le 10 mars 2023 à la suite d'une panique bancaire dans un contexte de ralentissement économique, d'une hausse des taux d'intérêt menée par la Réserve fédérale américaine (Fed), et d'une inflation mondiale importante. Ses avoirs sont depuis gérés par la Federal Deposit Insurance Corporation (FDIC), l’agence de garantie des dépôts bancaires. La SVB est l'activité principale du SVB Financial Group, la société holding bancaire cotée en Bourse. Le 17 mars 2023, cette société-mère se place volontairement sous la protection du chapitre 11 de la loi américaine sur les faillites. Le SVB Financial Group exerce au moment de la faillite des activités dans 13 États américains supplémentaires ainsi que dans une dizaine de pays et région administrative spéciale (Hong Kong).",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "Morristown, United States",
+  "effectif": 3675,
+  "site": "https://www.valley.com",
+  "dirigeant": "Mr. Ira D. Robbins C.P.A. (President, CEO & Chairman)",
+  "resume_en": "Valley National Bancorp operates as the holding company for Valley National Bank that provides various commercial, private banking, retail, insurance, and wealth management financial services products. The company operates through Consumer Banking, Commercial Banking, and Treasury and Corporate other segments. It offers non-interest bearing, savings, NOW, money market, and time deposit accounts; commercial and industrial, commercial real estate, construction, residential mortgage, and automobile loans; loans secured by the cash surrender value of life insurance; home equity loans and lines of credit; automobile financing; and secured and unsecured other consumer loans. The company also invests in various securities and interest-bearing deposits with other banks; and provides international banking services. In addition, it offers investment services for individuals and small to medium sized businesses; and trusts investment strategies designed for various investment profiles and objectives. Further, the company provides trust services, such as living and testamentary trusts, investment management, custodial and escrow services, and estate administration to individuals; tax credit advisory services; brokerage services; property and casualty, life, health, and title insurance agency services; and health care equipment lending and other commercial equipment leasing services, as well as private banking and management services.",
+  "capitalisation": 6775862784,
+  "chiffre_affaires": 2054973952,
+  "resultat_net": 707198976,
+  "marge_nette": 0.3584,
+  "marge_operationnelle": 0.4708,
+  "croissance_ca": 0.097,
+  "croissance_bpa": 0.296,
+  "roe": 0.094469994,
+  "cours_ref": 12.325,
+  "objectif": 17.03571,
+  "recommandation": "buy",
+  "nb_analystes": 14,
+  "per": 9.781746,
+  "per_prev": 8.060245,
+  "rendement_div": 0.035284683,
+  "beta": 1.102,
+  "devise_comptes": "USD"
+ }
+}

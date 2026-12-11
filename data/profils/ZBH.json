@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Zimmer Biomet",
+  "url": "https://fr.wikipedia.org/wiki/Zimmer_Biomet",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Zimmer Holdings est une entreprise américaine de matériel médical.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Devices",
+  "siege": "Warsaw, United States",
+  "effectif": 17000,
+  "site": "https://www.zimmerbiomet.com",
+  "dirigeant": "Mr. Ivan  Tornos (President, CEO & Chairman of the Board)",
+  "resume_en": "Zimmer Biomet Holdings, Inc., together with its subsidiaries, operates as a medical technology company worldwide. The company designs, manufactures, and markets orthopedic reconstructive products, such as knee and hip products; S.E.T. products, including sports medicine, biologics, foot and ankle, upper extremities, and trauma and CMFT products; sports medicine products for the repair of soft tissue injuries, used in the knee and shoulder; and craniomaxillofacial and thoracic products comprising face and skull reconstruction products, as well as products that fixate and stabilize the bones of the chest to facilitate healing or reconstruction after open-heart surgery, trauma, or for deformities of the chest. It offers technology and data, bone cement, and surgical products; and a suite of integrated digital and robotic technologies that leverage data, data analytics and artificial intelligence. The company's products and solutions are used to treat patients suffering from disorders of, or injuries to, bones, joints, or supporting soft tissues. It serves orthopedic surgeons, neurosurgeons, hospitals, healthcare institutions, stocking distributors, healthcare dealers, and other specialists, as well as agents, healthcare purchasing organizations, or buying groups.",
+  "capitalisation": 20274767872,
+  "chiffre_affaires": 8570399744,
+  "ebitda": 2541299968,
+  "resultat_net": 767400000,
+  "marge_nette": 0.089540005,
+  "marge_operationnelle": 0.16738,
+  "croissance_ca": 0.031,
+  "croissance_bpa": -0.138,
+  "roe": 0.060310002,
+  "cours_ref": 107.13,
+  "objectif": 117.5,
+  "recommandation": "buy",
+  "nb_analystes": 22,
+  "dette_fp": 0.6017199999999999,
+  "per": 27.539845,
+  "per_prev": 11.9463,
+  "rendement_div": 0.009180453,
+  "beta": 0.415,
+  "devise_comptes": "USD"
+ }
+}

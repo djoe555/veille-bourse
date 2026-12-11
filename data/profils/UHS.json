@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Universal Health Services",
+  "url": "https://fr.wikipedia.org/wiki/Universal_Health_Services",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Universal Health Services est une entreprise américaine spécialisée dans la gestion d'établissements médicaux.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Care Facilities",
+  "siege": "King of Prussia, United States",
+  "effectif": 102000,
+  "site": "https://uhs.com",
+  "dirigeant": "Mr. Marc D. Miller (CEO, President & Director)",
+  "resume_en": "Universal Health Services, Inc., through its subsidiaries, owns and operates acute care hospitals, and outpatient and behavioral health care facilities in the United States. It operates through Acute Care Hospital Services and Behavioral Health Care Services segments. The company's hospitals offer general and specialty surgery, internal medicine, obstetrics, emergency room care, radiology, oncology, diagnostic and coronary care, pediatric, pharmacy, and/or behavioral health services. It also provides commercial health insurance services; capital resources; and various management services, including central purchasing, information services, finance and control systems, facilities planning, physician recruitment, administrative personnel management, marketing, and public relations services. Universal Health Services, Inc. was founded in 1978 and is headquartered in King of Prussia, Pennsylvania.",
+  "capitalisation": 10333853696,
+  "chiffre_affaires": 18352594944,
+  "ebitda": 2652158976,
+  "resultat_net": 1461753984,
+  "marge_nette": 0.07965,
+  "marge_operationnelle": 0.108500004,
+  "croissance_ca": 0.053,
+  "croissance_bpa": -0.109,
+  "roe": 0.1974,
+  "cours_ref": 179.245,
+  "objectif": 196.17647,
+  "recommandation": "buy",
+  "nb_analystes": 17,
+  "dette_fp": 0.7977599999999999,
+  "per": 7.7394214,
+  "per_prev": 7.7896333,
+  "rendement_div": 0.0044868197,
+  "beta": 1.078,
+  "devise_comptes": "USD"
+ }
+}

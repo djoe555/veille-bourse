@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "United Rentals",
+  "url": "https://fr.wikipedia.org/wiki/United_Rentals",
+  "description_courte": "entreprise américaine de location de matériel",
+  "langue": "fr",
+  "resume": "United Rentals est une entreprise de location de matériel industriel et de construction notamment de grue.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Rental & Leasing Services",
+  "siege": "Stamford, United States",
+  "effectif": 28600,
+  "site": "https://www.unitedrentals.com",
+  "dirigeant": "Mr. Matthew J. Flannery (President, CEO & Director)",
+  "resume_en": "United Rentals, Inc., through its subsidiaries, operates as an equipment rental company in the United States, Canada, Europe, Australia, and New Zealand. It operates through two segments, General Rentals and Specialty. The General Rentals segment rents general construction and industrial equipment, such as backhoes, skid-steer loaders, forklifts, earthmoving equipment, and material handling equipment; aerial work platforms, including boom and scissor lifts; and general tools and light equipment comprising pressure washers, water pumps, and power tools for construction and industrial companies, manufacturers, utilities, municipalities, homeowners, and government entities. The specialty segment rents trench safety equipment consists of trench shields, aluminum hydraulic shoring systems, slide rails, crossing plates, construction lasers, and line testing equipment for underground work; power and heating, ventilating, and air conditioning equipment, such as portable diesel generators, electrical distribution equipment, and temperature control equipment; fluid solutions equipment for fluid containment, transfer, and treatment; surface protection mats; and mobile storage equipment and modular office space. This segment serves construction companies involved in infrastructure projects, and municipalities and industrial companies.",
+  "capitalisation": 65491341312,
+  "chiffre_affaires": 17496000512,
+  "ebitda": 5040999936,
+  "resultat_net": 2856999936,
+  "marge_nette": 0.16329001,
+  "marge_operationnelle": 0.26252002,
+  "croissance_ca": 0.157,
+  "croissance_bpa": 0.354,
+  "roe": 0.30563998,
+  "cours_ref": 1057.735,
+  "objectif": 1298.0476,
+  "recommandation": "buy",
+  "nb_analystes": 21,
+  "dette_fp": 1.63662,
+  "per": 23.447905,
+  "per_prev": 17.042557,
+  "rendement_div": 0.007341584,
+  "beta": 1.82,
+  "devise_comptes": "USD"
+ }
+}

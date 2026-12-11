@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Vicor Corporation",
+  "url": "https://en.wikipedia.org/wiki/Vicor_Corporation",
+  "description_courte": "Company that designs, manufactures and markets modular power components",
+  "langue": "en",
+  "resume": "Vicor Corporation is a manufacturer of power modules headquartered in Andover, Massachusetts.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Electronic Components",
+  "siege": "Andover, United States",
+  "effectif": 1092,
+  "site": "https://www.vicorpower.com",
+  "dirigeant": "Dr. Patrizio  Vinciarelli Ph.D. (Founder, Chairman, CEO & President)",
+  "resume_en": "Vicor Corporation, together with its subsidiaries, designs, develops, manufactures, and markets modular power components and power systems for converting electrical power for use in electrically powered devices in the United States, Europe, the Asia Pacific, and internationally. The company offers a range of brick-format DC-DC converters; complementary components that provide AC line rectification, input filtering, power factor correction, and transient protection; and input and output voltage, and output power products, as well as sells electrical and mechanical accessories. It also designs, sells, and services custom power system solutions. It serves independent manufacturers of electronic devices, original equipment manufacturers, original design manufacturers, and their contract manufacturers in the aerospace and aviation, defense electronics, satellites, factory automation, instrumentation, test equipment, transportation, telecommunications and networking infrastructure, and vehicle markets. Vicor Corporation was incorporated in 1981 and is headquartered in Andover, Massachusetts.",
+  "capitalisation": 5770420736,
+  "chiffre_affaires": 560699008,
+  "ebitda": 166332992,
+  "resultat_net": 180290000,
+  "marge_nette": 0.32154998,
+  "marge_operationnelle": 0.26081,
+  "croissance_ca": 0.785,
+  "croissance_bpa": 1.111,
+  "roe": 0.23466,
+  "cours_ref": 125.04,
+  "objectif": 353.33334,
+  "recommandation": "strong_buy",
+  "nb_analystes": 3,
+  "dette_fp": 0.0079,
+  "per": 32.647522,
+  "per_prev": 20.59967,
+  "rendement_div": 0.0,
+  "beta": 2.529,
+  "devise_comptes": "USD"
+ }
+}

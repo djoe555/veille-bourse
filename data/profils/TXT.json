@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Bell Textron",
+  "url": "https://fr.wikipedia.org/wiki/Bell_Textron",
+  "description_courte": "constructeur aéronautique américain",
+  "langue": "fr",
+  "resume": "Bell Textron Inc. est une entreprise américaine spécialisée dans la construction d'hélicoptères (et de tiltrotors). Anciennement Bell Helicopter Company, Bell Helicopter Textron et Bell Helicopter, il s'agit de la filiale de Textron centralisant les actifs de la Bell Aircraft Corporation.",
+  "activites": [
+   {
+    "titre": "Liste des produits",
+    "texte": "Établie en 1986, l'usine de Mirabel, Québec assemble la plupart des hélicoptères Bell commerciaux et a livré son 5000e appareil le 12 décembre 2017, son 6000e en mai 2025."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Aerospace & Defense",
+  "siege": "Providence, United States",
+  "effectif": 34000,
+  "site": "https://www.textron.com",
+  "dirigeant": "Ms. Lisa M. Atherton (CEO, President & Director)",
+  "resume_en": "Textron Inc. operates in the aircraft, defense, industrial, and finance businesses worldwide. It operates in six segments: Textron Aviation, Bell, Textron Systems, Industrial, Textron eAviation, and Finance. The Textron Aviation segment manufactures, sells, and services business jets, turboprop and piston engine aircraft, and military trainer and defense aircraft, as well as offers maintenance, inspection, and repair services; commercial parts; and advanced flight training devices. The Bell segment supplies military and commercial helicopters, tiltrotor aircraft, and related spare parts and services. The Textron Systems segment offers unmanned aircraft systems, electronic systems and solutions, advanced marine crafts, piston aircraft engines, live military air-to-air and air-to-ship training, weapons and related components, and armored and specialty vehicles.",
+  "capitalisation": 13873858560,
+  "chiffre_affaires": 15448000512,
+  "ebitda": 1692000000,
+  "resultat_net": 974000000,
+  "marge_nette": 0.062989995,
+  "marge_operationnelle": 0.08344,
+  "croissance_ca": 0.041,
+  "croissance_bpa": 0.191,
+  "roe": 0.1248,
+  "cours_ref": 81.9,
+  "objectif": 101.4,
+  "recommandation": "buy",
+  "nb_analystes": 15,
+  "dette_fp": 0.51861,
+  "per": 14.730216,
+  "per_prev": 12.486832,
+  "rendement_div": 0.0009894867,
+  "beta": 0.881,
+  "devise_comptes": "USD"
+ }
+}

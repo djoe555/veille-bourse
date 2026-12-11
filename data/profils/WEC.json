@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "WEC Energy Group",
+  "url": "https://fr.wikipedia.org/wiki/WEC_Energy_Group",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "WEC Energy Group (anciennement Wisconsin Energy) est une entreprise de production d'électricité et de distribution de gaz basée à Milwaukee. La plupart de sa production électrique vient de centrales thermiques. Wisconsin Energy possède 60 % American Transmission.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "- Production et distribution d'électricité auprès de 1,6 million de clients au Wisconsin et au Michigan à fin 2018. Le groupe développe également une activité de vente de chaleur. - distribution de gaz naturel auprès de 1,5 million de clients ."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Regulated Electric",
+  "siege": "Milwaukee, United States",
+  "effectif": 7000,
+  "site": "https://www.wecenergygroup.com",
+  "dirigeant": "Mr. Scott J. Lauber CPA (Chairman, President & CEO)",
+  "resume_en": "WEC Energy Group, Inc., through its subsidiaries, provides regulated natural gas and electricity, and renewable and nonregulated renewable energy services in the United States. The company operates through Wisconsin, Illinois, Other States, Electric Transmission, and Non-Utility Energy Infrastructure segments. It generates and distributes electricity from coal, natural gas, oil, and nuclear, as well as renewable energy resources, including wind, solar, hydroelectric, and biomass; and distributes and hydroelectric natural gas. The company also owns, maintains, monitors, and operates electric transmission systems; and generates, distributes, and sells steam. As of December 31, 2025, the company operated approximately 35,200 miles of overhead distribution lines and 37,600 miles of underground distribution cables, as well as 420 electric distribution substations and 649,500 line transformers; approximately 47,200 miles of natural gas distribution mains; 1,300 miles of natural gas transmission mains; 2.4 million natural gas lateral services; 510 natural gas distribution and transmission gate stations; and 67.0 billion cubic feet of working gas capacities in underground natural gas storage fields. The company was formerly known as Wisconsin Energy Corporation and changed its name to WEC Energy Group, Inc. in June 2015. WEC Energy Group, Inc. was founded in 1896 and is headquartered in Milwaukee, Wisconsin.",
+  "capitalisation": 38414786560,
+  "chiffre_affaires": 10323999744,
+  "ebitda": 4085199872,
+  "resultat_net": 1809500032,
+  "marge_nette": 0.17527,
+  "marge_operationnelle": 0.2475,
+  "croissance_ca": 0.089,
+  "croissance_bpa": 0.422,
+  "roe": 0.12494001,
+  "cours_ref": 116.765,
+  "objectif": 121.83333,
+  "recommandation": "buy",
+  "nb_analystes": 18,
+  "dette_fp": 1.5438800000000001,
+  "per": 21.23,
+  "per_prev": 19.308968,
+  "rendement_div": 0.03191761,
+  "beta": 0.407,
+  "devise_comptes": "USD"
+ }
+}

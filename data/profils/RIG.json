@@ -1,0 +1,30 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas Drilling",
+  "siege": "Zug, Switzerland",
+  "effectif": 5220,
+  "site": "https://www.deepwater.com",
+  "dirigeant": "Mr. Keelan I. Adamson (President, CEO & Director)",
+  "resume_en": "Transocean Ltd., together with its subsidiaries, provides offshore contract drilling services for oil and gas wells in Switzerland and internationally. The company contracts mobile offshore drilling rigs, related equipment, and work crews to drill oil and gas wells. It also operates a fleet of mobile offshore drilling units, consisting of ultra-deepwater floaters and harsh environment semisubmersibles. It serves integrated energy companies and their affiliates, government-owned or government-controlled energy companies, and other independent energy companies. Transocean Ltd. was founded in 1926 and is based in Zug, Switzerland.",
+  "capitalisation": 9913729024,
+  "chiffre_affaires": 4027000064,
+  "ebitda": 1458000000,
+  "resultat_net": 292000000,
+  "marge_nette": 0.07251,
+  "marge_operationnelle": 0.21704,
+  "croissance_ca": -0.089,
+  "roe": 0.03533,
+  "cours_ref": 4.5582,
+  "objectif": 6.59615,
+  "recommandation": "buy",
+  "nb_analystes": 13,
+  "dette_fp": 0.59357,
+  "per": 10.359546,
+  "per_prev": 16.114117,
+  "rendement_div": 0.0,
+  "beta": 1.503,
+  "devise_comptes": "USD"
+ }
+}

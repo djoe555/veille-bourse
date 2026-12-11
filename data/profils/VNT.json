@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Vontier",
+  "url": "https://en.wikipedia.org/wiki/Vontier",
+  "description_courte": "U.S. information technology company",
+  "langue": "en",
+  "resume": "Vontier Corporation is an industrial manufacturing company headquartered in Raleigh, North Carolina. It owns the brands Gilbarco Veeder-Root, Matco Tools and Teletrac Navman, including subsidiaries Hennessy Industries, Gasboy, and Global Traffic Technologies.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Scientific & Technical Instruments",
+  "siege": "Raleigh, United States",
+  "effectif": 7800,
+  "site": "https://www.vontier.com",
+  "dirigeant": "Mr. Mark D. Morelli (President, CEO & Director)",
+  "resume_en": "Vontier Corporation provides mobility ecosystem solutions worldwide. It operates through three segments: Mobility Technologies, Repair Solutions, and Environmental and Fueling Solutions. The Mobility Technologies segment provides digitally enabled equipment and operating software solutions for mobility ecosystem, such as convenience retail operating platform, point-of-sale and payment solutions, remote diagnostics and site-management tools, workflow automation solutions, data analytics, operating software platform for electric vehicle charging networks, integrated solutions for alternative fuel dispensing, and IoT-based fleet telematics. Its Repair Solutions segment manufactures and distributes aftermarket vehicle repair tools, toolboxes, automotive diagnostic equipment and software through mobile franchise network. The Environmental and Fueling Solutions segment offers environmental monitoring and leak detection systems, forecourt controllers, vapor recovery equipment, and fuel dispenser systems for petroleum under the Gilbarco and Veeder-Root brands. The company markets its products and services to retail and commercial fueling, convenience store, and car wash operators; commercial vehicle repair businesses, fleet owners/operators and electric vehicle charging network operators, as well as direct sales personnel and independent distributors. It serves customers in North America, the Asia Pacific, Europe, and Latin America.",
+  "capitalisation": 5825935872,
+  "chiffre_affaires": 3052699904,
+  "ebitda": 700899968,
+  "resultat_net": 344200000,
+  "marge_nette": 0.112749994,
+  "marge_operationnelle": 0.1936,
+  "croissance_ca": -0.021,
+  "croissance_bpa": 0.043,
+  "roe": 0.2804,
+  "cours_ref": 43.87,
+  "objectif": 48.293,
+  "recommandation": "buy",
+  "nb_analystes": 10,
+  "dette_fp": 1.58923,
+  "per": 17.979507,
+  "per_prev": 11.166998,
+  "rendement_div": 0.0023245004,
+  "beta": 1.021,
+  "devise_comptes": "USD"
+ }
+}

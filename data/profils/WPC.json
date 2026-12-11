@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Diversified",
+  "siege": "New York, United States",
+  "effectif": 199,
+  "site": "https://www.wpcarey.com",
+  "dirigeant": "Mr. Jason E. Fox (CEO, President & Board Member)",
+  "resume_en": "W. P. Carey Inc. ranks among the largest net lease REITs with a well-diversified portfolio of high-quality, operationally critical commercial real estate. It includes 1,748 net lease properties covering approximately 188 million square feet as of June 30, 2026. With offices in New York, London, Amsterdam and Dallas, the company remains focused on investing primarily in single-tenant, industrial, warehouse and retail properties located in the U.S. and Europe, under long-term net leases with built-in rent escalations. W. P. Carey Inc. was incorporated in 1973 in Maryland, USA.",
+  "capitalisation": 15220037632,
+  "chiffre_affaires": 1857138944,
+  "ebitda": 1563559936,
+  "resultat_net": 650960000,
+  "marge_nette": 0.35051998,
+  "marge_operationnelle": 0.55814,
+  "croissance_ca": 0.086,
+  "croissance_bpa": -0.046,
+  "roe": 0.07761,
+  "cours_ref": 66.14,
+  "objectif": 74.21429,
+  "recommandation": "buy",
+  "nb_analystes": 14,
+  "dette_fp": 1.00029,
+  "per": 23.207018,
+  "per_prev": 21.007095,
+  "rendement_div": 0.057344373,
+  "beta": 0.745,
+  "devise_comptes": "USD"
+ }
+}

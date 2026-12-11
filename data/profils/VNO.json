@@ -1,0 +1,29 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Diversified",
+  "siege": "New York, United States",
+  "effectif": 3145,
+  "site": "https://www.vno.com",
+  "dirigeant": "Mr. Steven  Roth (Chairman of the Board & CEO)",
+  "resume_en": "Vornado Realty Trust is a fully integrated real estate investment trust with a 26 million square-foot portfolio of premier New York City office, retail and multifamily assets and the developer of the new PENN DISTRICT. While concentrated in New York, Vornado also owns premier assets in both Chicago and San Francisco. Vornado is a real estate industry leader in sustainability, with 100% of our in-service office buildings LEED certified and over 95% certified LEED Gold or Platinum. Vornado Realty Trust was incorporated in 1946 in Maryland, USA.",
+  "capitalisation": 7512009216,
+  "chiffre_affaires": 1892439040,
+  "ebitda": 785996032,
+  "resultat_net": -52945000,
+  "marge_nette": 0.00484,
+  "marge_operationnelle": 0.11323,
+  "croissance_ca": 0.032,
+  "roe": -0.00349,
+  "cours_ref": 36.885,
+  "objectif": 38.76923,
+  "recommandation": "hold",
+  "nb_analystes": 13,
+  "dette_fp": 1.2316,
+  "per_prev": 153.6875,
+  "rendement_div": 0.020687727,
+  "beta": 1.595,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Viatris",
+  "url": "https://fr.wikipedia.org/wiki/Viatris",
+  "description_courte": "entreprise pharmaceutique américaine",
+  "langue": "fr",
+  "resume": "Viatris Inc. est une entreprise mondiale de soins de santé américaine dont le siège est à Canonsburg, en Pennsylvanie. La société a été formée par la fusion de Mylan et Upjohn le 16 novembre 2020. Le nom de l'entreprise vient des mots latins via, qui signifie chemin, et tris, qui signifie trois, se référant au chemin vers trois objectifs principaux que l'entreprise s'est fixés. Viatris s'est classé 254e dans le classement Fortune 500 2021 des plus grandes entreprises américaines quant au chiffre d'affaires total.",
+  "activites": [
+   {
+    "titre": "Produits",
+    "texte": "La société produit et vend plus 1 400 molécules thérapeutiques approuvées dans son portefeuille. Elle possède des marques : Viagra, Xanax, Lipitor, des génériques, des biosimilaires, des médicaments en vente libre (OTC) et des ingrédients pharmaceutiques actifs. Les produits Viatris couvrent des domaines thérapeutiques comprenant les maladies cardiovasculaires, infectieuses, l'oncologie, l'immunologie, le système nerveux central, l'anesthésie, la santé féminine, le diabète, le métabolisme, la gastro-entérologie, les voies respiratoires, les allergies, et la dermatologie."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Drug Manufacturers - Specialty & Generic",
+  "siege": "Canonsburg, United States",
+  "effectif": 30000,
+  "site": "https://www.viatris.com",
+  "dirigeant": "Mr. Scott Andrew Smith Ph.D. (CEO & Director)",
+  "resume_en": "Viatris Inc., together with its subsidiaries, operates as a healthcare company in North America, Europe, China, Taiwan, Hong Kong, Japan, Australia, New Zealand, rest of Asia, Africa, Latin America, and the Middle East. It operates in four segments: Developed Markets, Greater China, JANZ, and Emerging Markets. The company offers prescription brand drugs, generic drugs, complex generic drugs, and biosimilars. It also provides drugs in various therapeutic areas covering various noncommunicable and infectious diseases, including cardiovascular, CNS and anesthesia, dermatology, diabetes and metabolism, eye care, gastroenterology, immunology, oncology, and respiratory and allergy, as well as support services, such as diagnostic clinics, educational seminars, and digital tools to help patients better manage their health. In addition, the company offers medicines in the form of oral solid doses, injectables, and complex dosage forms to retail and pharmacy establishments, wholesalers and distributors, payers, insurers and governments, and institutions. It distributes its products through pharmaceutical wholesalers/distributors, pharmaceutical retailers, institutional pharmacies, mail-order and e-commerce pharmacies, and specialty pharmacies under the Lyrica, Lipitor, Celebrex, Viagra, Creon, Influvac, Wixela Inhub, EpiPen Auto-Injector, Fraxiparine, Yupelri, Norvasc, Amitiza, Effexor, Lipacreon, Zoloft, Xalabrands, Dymista, Xanax, and Breyna brands.",
+  "capitalisation": 22235490304,
+  "chiffre_affaires": 14726899712,
+  "ebitda": 4376399872,
+  "resultat_net": -607800000,
+  "marge_nette": -0.04127,
+  "marge_operationnelle": 0.11486,
+  "croissance_ca": -0.003,
+  "roe": -0.04206,
+  "cours_ref": 19.395,
+  "objectif": 21.90909,
+  "recommandation": "buy",
+  "nb_analystes": 11,
+  "dette_fp": 0.99224,
+  "per_prev": 6.7836742,
+  "rendement_div": 0.024857586,
+  "beta": 0.842,
+  "devise_comptes": "USD"
+ }
+}

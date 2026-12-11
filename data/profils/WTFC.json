@@ -1,0 +1,46 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Wintrust Financial",
+  "url": "https://en.wikipedia.org/wiki/Wintrust_Financial",
+  "description_courte": "American Financial Holding Company",
+  "langue": "en",
+  "resume": "Wintrust is a financial holding company in the United States that operates 15 chartered community banks in northern Illinois and southern Wisconsin. Wintrust is usually classified as a medium-sized banking institution in the United States and it trades on the Nasdaq Global Select Market with stock symbol WTFC. Wintrust is the second largest banking company in Chicago.",
+  "activites": [
+   {
+    "titre": "Services",
+    "texte": "The company provides traditional retail and commercial banking services, as well as wealth management services, commercial and life insurance premium financing, and certain treasury management services such as data processing of payrolls and billings. In 2015 Wintrust began to expand into equipment financing, both directly through its bank branches and indirectly through dealers."
+   },
+   {
+    "titre": "Subsidiaries",
+    "texte": "Its major non-bank subsidiaries are: Great Lakes Advisors, LLC The Chicago Trust Company First Insurance Funding Tricom, Inc. Wintrust Investments, LLC Wintrust Information Technology Services Company Wintrust Mortgage – a division of Barrington Bank & Trust Company N.A."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "Rosemont, United States",
+  "effectif": 5902,
+  "site": "https://www.wintrust.com",
+  "dirigeant": "Mr. Timothy S. Crane (CEO, President & Director)",
+  "resume_en": "Wintrust Financial Corporation, a financial holding company, provides community-oriented, personal, and commercial banking services in the United States. It operates through three segments: Community Banking, Specialty Finance, and Wealth Management. The Community Banking segment offers non-interest-bearing deposits, non-brokered interest-bearing transaction accounts, and savings and domestic time deposits; home equity, consumer, and real estate loans; safe deposit facilities; and automatic teller machine, online and mobile banking, and other services. This segment also engages in the retail origination of residential mortgages; provision of lending, deposits, and treasury management services to condominium, homeowner, and community associations; and asset-based lending for middle-market companies. In addition, it provides loan and deposit services to mortgage brokerage companies; lending to restaurant franchisees; direct leasing; small business administration loans; commercial mortgages and construction loans; and financial solutions.",
+  "capitalisation": 9038175232,
+  "chiffre_affaires": 2813986048,
+  "resultat_net": 889691008,
+  "marge_nette": 0.32806,
+  "marge_operationnelle": 0.46448,
+  "croissance_ca": 0.082,
+  "croissance_bpa": 0.212,
+  "roe": 0.1288,
+  "cours_ref": 133.93,
+  "objectif": 175.625,
+  "recommandation": "buy",
+  "nb_analystes": 16,
+  "per": 10.270705,
+  "per_prev": 9.437232,
+  "rendement_div": 0.015917672,
+  "beta": 0.862,
+  "devise_comptes": "USD"
+ }
+}

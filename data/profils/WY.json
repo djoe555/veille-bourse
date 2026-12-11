@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Weyerhaeuser",
+  "url": "https://fr.wikipedia.org/wiki/Weyerhaeuser",
+  "description_courte": "entreprise américaine de l'industrie papetière",
+  "langue": "fr",
+  "resume": "Weyerhaeuser est une entreprise américaine du secteur de l'industrie papetière. Son activité principale est la gestion foncière de forêt.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Specialty",
+  "siege": "Seattle, United States",
+  "effectif": 9500,
+  "site": "https://www.weyerhaeuser.com",
+  "dirigeant": "Mr. Devin W. Stockfish Esq., J.D. (President, CEO & Director)",
+  "resume_en": "Weyerhaeuser Company is the world's largest private owners of timberlands and today owns or controls more than 10 million acres of timberlands in the U.S., as well as additional public timberlands managed under long-term licenses in Canada. Weyerhaeuser has been a global leader in sustainability for more than a century and manages 100 percent of its timberlands on a fully sustainable basis in compliance with internationally recognized sustainable forestry standards. Weyerhaeuser is also one of the largest manufacturers of wood products in North America and operates additional business lines around product distribution, climate solutions, real estate, energy and natural resources, among others. In 2025, the company generated 6.9 billion dollar in net sales and employed approximately 9,500 people who serve customers worldwide. Weyerhaeuser Company was founded in 1900 and was incorporated in Washington.",
+  "capitalisation": 14756247552,
+  "chiffre_affaires": 6997000192,
+  "ebitda": 734000000,
+  "resultat_net": 453000000,
+  "marge_nette": 0.06474,
+  "marge_operationnelle": 0.03173,
+  "croissance_ca": 0.084,
+  "croissance_bpa": -0.273,
+  "roe": 0.04814,
+  "cours_ref": 20.485,
+  "objectif": 26.63636,
+  "recommandation": "strong_buy",
+  "nb_analystes": 11,
+  "dette_fp": 0.57312,
+  "per": 33.040325,
+  "per_prev": 47.59858,
+  "rendement_div": 0.042147513,
+  "beta": 0.928,
+  "devise_comptes": "USD"
+ }
+}

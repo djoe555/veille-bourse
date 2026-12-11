@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Toro (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Toro_(entreprise)",
+  "description_courte": "entreprise américaine d'équipement de jardinage",
+  "langue": "fr",
+  "resume": "Toro est une entreprise américaine fabriquant du matériel pour l'entretien du gazon, particulièrement des tondeuses de toutes tailles et en complément du matériel d'arrosage automatique, que ce soit du petit jardin jusqu'au golf ; c'est de nos jours l'un des 3 leaders mondiaux de ce domaine d'activité.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Tools & Accessories",
+  "siege": "Bloomington, United States",
+  "effectif": 9227,
+  "site": "https://www.thetorocompany.com",
+  "dirigeant": "Mr. Edric C. Funk (CEO & Director)",
+  "resume_en": "The Toro Company provides professional turf maintenance equipment and services. It operates through Professional and Residential segments. It offers riding and walking mowers, greens rollers, all-wheel drive articulating tractors, turf sprayer, utility vehicles, aeration, bunker maintenance, and other turf equipment; sprinkler heads, controllers, turf sensors, valves, and operating software; and riding rotary and reel mowers and attachments, infield grooming equipment, multipurpose vehicles, debris management products, all-wheel drive articulating tractors, sidewalk snow and ice solution vehicles, and related attachments and accessories. The company also provides zero-turn radius riding mowers, walk behind and stand-on mowers, turf application and renovation, tree care, horizontal directional drills, and drilling guidance and support equipment; walk and ride trenchers, vacuum excavators, utility locators and inspection systems, pipe rehabilitation, and replacement solutions; drive chucks and sub savers, drill pipe, starter rods and quick connects, bits and blades, rock tools, reamers, and swivels; and snow removal and ice management solutions.",
+  "capitalisation": 9716248576,
+  "chiffre_affaires": 4752999936,
+  "ebitda": 673600000,
+  "resultat_net": 363300000,
+  "marge_nette": 0.07644,
+  "marge_operationnelle": 0.11111,
+  "croissance_ca": 0.084,
+  "croissance_bpa": 0.498,
+  "roe": 0.26447,
+  "cours_ref": 102.64,
+  "objectif": 111.0,
+  "recommandation": "buy",
+  "nb_analystes": 5,
+  "dette_fp": 0.80671,
+  "per": 27.44385,
+  "per_prev": 20.12549,
+  "rendement_div": 0.015239405,
+  "beta": 0.688,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "The Walt Disney Company",
+  "url": "https://fr.wikipedia.org/wiki/The_Walt_Disney_Company",
+  "description_courte": "entreprise américaine de média et de divertissements",
+  "langue": "fr",
+  "resume": "The Walt Disney Company est une entreprise américaine créée en 1923 par Walt Disney sous le nom Disney Brothers Studio. Elle est le second groupe de divertissement au monde en 2025, présent dans l'industrie des médias (journaux, radios, télévision, internet) avec des émissions, des séries télévisées, du cinéma avec des courts-métrages d'animation (dans lesquels figurent de célèbres personnages tels que Mickey Mouse, Donald Duck, Dingo, etc.), des longs métrages d'animation et des films en prises de vues réelles, dans l'industrie du tourisme et de loisirs (parcs d'attractions dont Disneyland et Walt Disney World Resort, hôtels, bateaux de croisière), ainsi que dans les produits dérivés de ses nombreuses productions (jeux et jouets, jeux vidéo, vêtements, etc.). Elle assure aussi la distribution de productions de tiers. La société est rebaptisée « Walt Disney Productions » en 1929, puis « The Walt Disney Company » en 1986 et a été redéclarée le 11 février 1987 dans l'État du Delaware, comme de nombreuses sociétés américaines. Son siège social est situé à Burbank en Californie. La société est à l'origine un studio d'animation fondé par Walt et son frère Roy Oliver Disney au début des années 1920, qui obtient un important succès avec une série lancée en 1928, Mickey Mouse.",
+  "activites": [
+   {
+    "titre": "Organisation de la société",
+    "texte": "La Walt Disney Company est un groupe international diversifié dont le siège social est à Burbank en Californie et qui se décompose en quatre segments : la production de contenus audiovisuels (studios), les médias, les parcs-lieux de loisirs et les produits de consommation. Certains des noms des différentes filiales de la société sont liés à l'histoire des frères Walt et Roy Disney : Hyperion est la rue qui hébergea les premiers grands studios, Buena Vista est la rue qui héberge encore le siège de la société et Lyric Street est une rue où ils construisirent leur maison respective dans les années 1940. L'entreprise est internationale depuis les années 1930. Il est possible d'étudier la présence de la société Disney en se focalisant sur un seul pays, par exemple la France, l'Italie, ou la Russie."
+   },
+   {
+    "titre": "Parcs à thèmes, expérience et produits de consommation",
+    "texte": "Créée en mars 2018, cette division regroupe plusieurs divisions historiques qui deviennent des sous-divisions. ==== Parcs à thèmes et lieux de séjours ==== La division Walt Disney Parks and Resorts gère les complexes de parcs à thèmes et des hôtels de Disneyland Resort et Walt Disney World Resort aux États-Unis et à la suite de l'achat de la majorité des actions d'Euro Disney SCA en 2016 gère le complexe Disneyland Paris en Europe ouvert en 1992. Disney possède aussi 48 % de Hong Kong International Theme Parks, propriétaire et gérant du Hong Kong Disneyland Resort ouvert en septembre 2005 et 43 % de Shanghai Disney Resort ouvert en juin 2016. Le complexe de parcs et hôtels de Tokyo Disney Resort est sous franchise auprès d'Oriental Land Company, société qui acheta entre 2002 et 2010 les Disney Store japonaises."
+   },
+   {
+    "titre": "Autres activités de la société",
+    "texte": "La société Disney est à l'origine de ce qui est appelé aux États-Unis, le Mickey Act, une prolongation de la durée des droits d'auteur afin d'éviter que Mickey, alors âgé de 70 ans, ne rentre dans le domaine public cinq ans plus tard et que Disney n'en perde les droits. Cette décision est en contradiction avec le fait qu'une grande partie des œuvres des studios Disney a utilisé, et souvent déformé, des contes ou romans déjà existants et passés dans le domaine public. Disney possède officiellement un service de lobbying basé à Washington depuis 1990. Exemple d'activité, au travers de Troy D."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Communication Services",
+  "industrie": "Entertainment",
+  "siege": "Burbank, United States",
+  "effectif": 180180,
+  "site": "https://thewaltdisneycompany.com",
+  "dirigeant": "Mr. Joshua W. D'Amaro (CEO & Director)",
+  "resume_en": "The Walt Disney Company operates as an entertainment company in Americas, Europe, and the Asia Pacific. It operates in three segments: Entertainment, Sports, and Experiences. It produces and distributes film and television content under the ABC Television Network, Disney, Freeform, FX, Fox, National Geographic, and Star brand television channels, as well as ABC television stations and A+E television networks; and produces original content under the Disney Branded Television, FX Productions, Lucasfilm, Marvel, National Geographic Studios, Pixar, Searchlight Pictures, Twentieth Century Studios, 20th Television, and Walt Disney Pictures banners. It provides consumer streaming services through Disney+, Disney+ Hotstar, and Hulu; sports-related video streaming content through ESPN, ESPN on ABC, ESPN+ DTC, and Star; sale/licensing of film and episodic content to television and video-on-demand services; theatrical, home entertainment, and music distribution services; DVD and Blu-ray discs, electronic home video licenses, and VOD rental services; staging and licensing of live entertainment events; and post-production services.",
+  "capitalisation": 227253174272,
+  "chiffre_affaires": 102343999488,
+  "ebitda": 22557999104,
+  "resultat_net": 9898999808,
+  "marge_nette": 0.09672,
+  "marge_operationnelle": 0.16565001,
+  "croissance_ca": 0.155,
+  "croissance_bpa": 1.073,
+  "roe": 0.09127,
+  "cours_ref": 133.0499,
+  "objectif": 135.20781,
+  "recommandation": "buy",
+  "nb_analystes": 32,
+  "dette_fp": 0.40340000000000004,
+  "per": 23.632307,
+  "per_prev": 15.503006,
+  "rendement_div": 0.015104599,
+  "beta": 1.353,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Zebra Technologies",
+  "url": "https://fr.wikipedia.org/wiki/Zebra_Technologies",
+  "description_courte": "entreprise",
+  "langue": "fr",
+  "resume": "Zebra Technologies est une entreprise de fabrication de terminaux mobiles, d'imprimantes ainsi que des lecteurs de code-barres et de puces RFID.",
+  "activites": [
+   {
+    "titre": "Portefeuille de produits et services",
+    "texte": "Zebra conçoit et commercialise des terminaux mobiles professionnels, des tablettes durcies, des lecteurs de codes-barres, des imprimantes thermiques et RFID, des consommables certifiés, des dispositifs de localisation, des systèmes de vision industrielle, des kiosques interactifs et des logiciels de gestion des opérations de première ligne. Ses services couvrent notamment la maintenance, la réparation, l'intégration, le déploiement et la gestion du cycle de vue des équipements. Les offres de Zebra sont utilisées dans le commerce de détail et l'e-commerce, le transport et la logistique, l'industrie manufacturière, la santé, l'entreposage, l'hôtellerie, les services publics, les administrations et l'éducation. Les usages incluent la préparation de commandes, la traçabilité des actifs, l'identification des patients, les inventaires, la maintenance, le contrôle qualité et l'encaissement."
+   },
+   {
+    "titre": "Segments d'activité",
+    "texte": "À compter du quatrième trimestre 2025, Zebra présente ses résultats selon deux segments. Le segment Connected Frontline (CF) regroupe principalement les terminaux mobiles, les services, les logiciels métiers ainsi que les solutions interactives issues d'Elo. Le segment Asset Visibility and Automation (AVA) comprend notamment les imprimantes, consommables, capteurs, solutions RFID et de localisation, scanners, systèmes fixes de lecture et solutions de vision industrielle."
+   },
+   {
+    "titre": "Chiffres clés et implantation",
+    "texte": "Au 31 décembre 2025, Zebra employait environ 10 700 personnes dans 57 pays. L'entreprise indiquait s'appuyer sur plus de 10 000 partenaires de distribution et de solutions à l'échelle mondiale. En 2025, l'Amérique du Nord représentait environ 2,695 milliards de dollars de chiffre d'affaires, l'Europe, le Moyen-Orient et l'Afrique 1,724 milliard, l'Asie Pacifique 613 millions et l'Amérique latine 364 millions. Les Etats-Unis et l'Allemagne étaient les seuls pays qui représentaient chacun plus de 10% du chiffre d'affaires consolidé en 2025. Les produits matériels représentaient environ 4,418 milliards de dollars de ventes, contre 978 millions pour les services et logiciels."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Communication Equipment",
+  "siege": "Lincolnshire, United States",
+  "effectif": 10700,
+  "site": "https://www.zebra.com",
+  "dirigeant": "Mr. William J. Burns (CEO & Director)",
+  "resume_en": "Zebra Technologies Corporation, together with its subsidiaries, operates in the automatic identification and data capture solutions industry worldwide. It operates in two segments, Connected Frontline, and Asset Visibility and Automation. The company designs, manufactures, and sells printers that produce labels, wristbands, tickets, receipts, and plastic cards; dye-sublimination thermal card printers that produce images, which are used for personal identification, access control, and financial transactions; radio frequency identification device (RFID) printers that encode data into passive RFID transponders; accessories and options for printers, including carrying cases, vehicle mounts, and battery chargers; stock and customized thermal labels, receipts, ribbons, plastic cards, and RFID tags for printers; and electronic sensors and temperature-monitoring labels. It also provides various maintenance, technical support, repair, and managed and professional services; fixed readers, RFID enabled mobile computers, and RFID sleds; tags, sensors, exciters, middleware software, and application software; and physical inventory management solutions; rugged and enterprise-grade mobile computing products and accessories, as well as real-time location systems and services.",
+  "capitalisation": 14573544448,
+  "chiffre_affaires": 6141000192,
+  "ebitda": 1244000000,
+  "resultat_net": 602000000,
+  "marge_nette": 0.09803,
+  "marge_operationnelle": 0.16528,
+  "croissance_ca": 0.223,
+  "croissance_bpa": 0.741,
+  "roe": 0.16459,
+  "cours_ref": 309.4995,
+  "objectif": 410.86188,
+  "recommandation": "buy",
+  "nb_analystes": 16,
+  "dette_fp": 0.77803,
+  "per": 25.02017,
+  "per_prev": 13.943404,
+  "rendement_div": 0.0,
+  "beta": 1.64,
+  "devise_comptes": "USD"
+ }
+}

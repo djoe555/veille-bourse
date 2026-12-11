@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Teradyne",
+  "url": "https://en.wikipedia.org/wiki/Teradyne",
+  "description_courte": "American technology company",
+  "langue": "en",
+  "resume": "Teradyne, Inc. is an American automatic test equipment (ATE) designer and manufacturer based in North Reading, Massachusetts. Its high-profile customers include Samsung, Qualcomm, Intel, Analog Devices, Texas Instruments and IBM.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Semiconductor Equipment & Materials",
+  "siege": "North Reading, United States",
+  "effectif": 6600,
+  "site": "https://www.teradyne.com",
+  "dirigeant": "Mr. Gregory Stephen Smith (President, CEO & Director)",
+  "resume_en": "Teradyne, Inc. engages in the design, development, manufacture, and sale of automated test systems and robotics products in the United States, Asia Pacific, Europe, the Middle East, and Africa. The company operates through Semiconductor Test, Robotics, and Other segments. The Semiconductor Test segment offers products and services for wafer level and device package testing, and system level testing of semiconductor devices in automotive, industrial, communications, consumer, smartphones, cloud, computer and electronic game, and other applications. This segment also provides FLEX test platform systems; J750 test system to address the volume semiconductor devices, including microcontrollers; Magnum platform that tests memory devices, such as flash memory and DRAM; and ETS platform for semiconductor manufacturers, and assembly and test subcontractors in the analog/mixed signal markets. It serves integrated device manufacturers that integrate the fabrication of silicon wafers into their business; fabless companies that outsource the manufacturing of silicon wafers; foundries; and semiconductor assembly and test providers. The Robotics segment provides collaborative robotic arms and autonomous mobile robots for manufacturing, logistics, and industrial customers.",
+  "capitalisation": 35124944896,
+  "chiffre_affaires": 5000771072,
+  "ebitda": 1764819968,
+  "resultat_net": 1373069056,
+  "marge_nette": 0.27457002,
+  "marge_operationnelle": 0.32512,
+  "croissance_ca": 0.698,
+  "croissance_bpa": 1.893,
+  "roe": 0.42723998,
+  "cours_ref": 224.98,
+  "objectif": 394.0,
+  "recommandation": "buy",
+  "nb_analystes": 16,
+  "dette_fp": 0.03669,
+  "per": 25.85977,
+  "per_prev": 18.68901,
+  "rendement_div": 0.0024120316,
+  "beta": 1.777,
+  "devise_comptes": "USD"
+ }
+}

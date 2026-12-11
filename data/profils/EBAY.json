@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "EBay",
+  "url": "https://fr.wikipedia.org/wiki/EBay",
+  "description_courte": "entreprise et site web américain",
+  "langue": "fr",
+  "resume": "eBay est une entreprise de marché en ligne américaine, connue pour son site web de commerce en ligne créée le 3 septembre 1995 par le Français Pierre Omidyar. Elle est devenue une référence mondiale dans son secteur et un phénomène de société. En 2021, elle compte 185 millions d'utilisateurs actifs dans le monde. Porté par le boom d'Internet et du commerce électronique, le site eBay connaît un grand succès dès ses débuts.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Pour se financer, eBay prélève une commission sur chaque transaction effectuée en échange des services proposés. C'est le vendeur qui paye cette commission ; l'acheteur, lui, n'a aucuns frais supplémentaires à prendre en charge. La société eBay émet une facture une fois par mois. Il existe, pour le site français, quatre façons de payer les frais : par chèque ; par carte de paiement (carte de crédit à paiement unique) ; par prélèvement bancaire automatique ; via PayPal."
+   },
+   {
+    "titre": "Services offerts",
+    "texte": "Toute personne inscrite sur le site eBay de son pays peut participer aux enchères de tous les pays. Il faut être majeur pour s'inscrire. Une fois que l'inscription est validée, c'est-à-dire : pour pouvoir acheter : après vérification de l'adresse électronique indiquée à l'inscription ; pour pouvoir vendre : après vérification de l'identité du membre par courrier postal (justificatif de domicile) ou identification bancaire (par la carte de crédit) ; chaque membre peut : vendre un bien : neuf, dans ce cas les activités commerciales sont soumises à la législation locale du pays ; d'occasion, cela représente la majorité des transactions ; la vente de services, de livres numériques et de certains objets est strictement surveillée, voire interdite selon les pays. Il est indispensable de bien lire les conditions de vente du site."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Internet Retail",
+  "siege": "San Jose, United States",
+  "effectif": 12300,
+  "site": "https://www.ebayinc.com",
+  "dirigeant": "Mr. Jamie J. Iannone (CEO, President & Director)",
+  "resume_en": "eBay Inc., together with its subsidiaries, operates marketplace platforms that connect buyers and sellers in the United States, the United Kingdom, China, Germany, and internationally. Its marketplace platform includes its online marketplace at ebay.com, off-platform businesses, and the eBay suite of mobile apps. The company's platforms enable users to list, sell, buy, and pay various products. The company was founded in 1995 and is headquartered in San Jose, California.",
+  "capitalisation": 45893058560,
+  "chiffre_affaires": 12394000384,
+  "ebitda": 3180000000,
+  "resultat_net": 2102000000,
+  "marge_nette": 0.16936001,
+  "marge_operationnelle": 0.21551001,
+  "croissance_ca": 0.137,
+  "croissance_bpa": -0.181,
+  "roe": 0.46041,
+  "cours_ref": 104.54,
+  "objectif": 127.25926,
+  "recommandation": "buy",
+  "nb_analystes": 27,
+  "dette_fp": 1.63395,
+  "per": 22.825329,
+  "per_prev": 15.17615,
+  "rendement_div": 0.012029186,
+  "beta": 1.295,
+  "devise_comptes": "USD"
+ }
+}

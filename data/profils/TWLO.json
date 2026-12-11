@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Twilio",
+  "url": "https://fr.wikipedia.org/wiki/Twilio",
+  "description_courte": "entreprise du numérique américaine",
+  "langue": "fr",
+  "resume": "Twilio est une entreprise américaine spécialisée dans les communications unifiées via une plateforme cloud. Twilio permet aux développeurs de logiciels de créer et de recevoir des appels téléphoniques, d'envoyer et de recevoir des messages textes et d'effectuer d'autres fonctions de communication à l'aide de ses API de service Web.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Infrastructure",
+  "siege": "San Francisco, United States",
+  "effectif": 5625,
+  "site": "https://www.twilio.com",
+  "dirigeant": "Mr. Khozema Zoher Shipchandler (CEO & Director)",
+  "resume_en": "Twilio Inc., together with its subsidiaries, provides customer engagement platform solutions in the United States and internationally. The company provides various application programming interfaces and software solutions for communications between customers and end users, including messaging, voice, email, video interactions, digital engagement centers, marketing campaigns, and user authentication and identity solutions. It also offers software products to build direct and personalized relationships with their end users, such as Segment, a platform that provides tools to harness the power of contextual data by unifying real-time information collected throughout each customer's journey into a unique profile. Twilio Inc. was incorporated in 2008 and is headquartered in San Francisco, California.",
+  "capitalisation": 25701322752,
+  "chiffre_affaires": 5831461888,
+  "ebitda": 586718016,
+  "resultat_net": 1272651008,
+  "marge_nette": 0.21824,
+  "marge_operationnelle": 0.07678,
+  "croissance_ca": 0.199,
+  "croissance_bpa": 3.348,
+  "roe": 0.14915,
+  "cours_ref": 166.1,
+  "objectif": 264.7986,
+  "recommandation": "buy",
+  "nb_analystes": 29,
+  "dette_fp": 0.11526,
+  "per": 20.157768,
+  "per_prev": 24.240427,
+  "rendement_div": 0.0,
+  "beta": 1.506,
+  "devise_comptes": "USD"
+ }
+}

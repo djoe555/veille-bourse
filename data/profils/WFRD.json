@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Weatherford International",
+  "url": "https://en.wikipedia.org/wiki/Weatherford_International",
+  "description_courte": "American energy company",
+  "langue": "en",
+  "resume": "Weatherford International Corp is an American multinational oilfield service company, headquartered in the US and operating in 75 countries globally across the oil and natural gas producing regions. The company provides technical equipment and services used for drilling, evaluation, completion, production, and intervention on gas and oil wells.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas Equipment & Services",
+  "siege": "Houston, United States",
+  "effectif": 16700,
+  "site": "https://www.weatherford.com",
+  "dirigeant": "Mr. Girishchandra K. Saligram (President, CEO & Director)",
+  "resume_en": "Weatherford International Corp provides equipment and services for the drilling, evaluation, completion, production, and intervention of oil, geothermal, and natural gas wells worldwide. It offers managed pressure drilling; directional drilling, and logging and measurement; services related to rotary-steerable systems, high temperature and high pressure sensors, drilling reamers, and circulation subs; open-hole and cased-hole logging services; wireline and drilling fluids; and intervention and remediation services. The company also provides tubular handling, management, and connection services; cementing products, including plugs, float and stage equipment, and torque-and-drag reduction technology for zonal isolation; completion tools, such as safety valves, production packers, downhole reservoir monitoring, flow control, isolation packers, multistage fracturing systems and sand-control technologies; liner hangers to suspend a casing string in high-temperature and high-pressure wells; and well services.",
+  "capitalisation": 5491073536,
+  "chiffre_affaires": 4688999936,
+  "ebitda": 902000000,
+  "resultat_net": 405000000,
+  "marge_nette": 0.08637,
+  "marge_operationnelle": 0.13158,
+  "croissance_ca": -0.072,
+  "croissance_bpa": 0.482,
+  "roe": 0.23321,
+  "cours_ref": 75.77,
+  "objectif": 112.25,
+  "recommandation": "buy",
+  "nb_analystes": 12,
+  "dette_fp": 0.81727,
+  "per": 12.628333,
+  "per_prev": 11.315491,
+  "rendement_div": 0.013631753,
+  "beta": 0.868,
+  "devise_comptes": "USD"
+ }
+}

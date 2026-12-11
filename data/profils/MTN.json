@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Vail Resorts",
+  "url": "https://fr.wikipedia.org/wiki/Vail_Resorts",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Vail Resorts est une entreprise américaine basée au Colorado, spécialisée dans le tourisme notamment dans les domaines skiables.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Resorts & Casinos",
+  "siege": "Broomfield, United States",
+  "effectif": 6500,
+  "site": "https://www.vailresorts.com",
+  "dirigeant": "Mr. Robert A. Katz (CEO & Executive Chairman)",
+  "resume_en": "Vail Resorts, Inc., together with its subsidiaries, operates mountain resorts and regional ski areas in the United States and internationally. The company operates in three segments: Mountain, Lodging, and Real Estate. The Mountain segment operates destination mountain resorts and regional ski areas. This segment is also involved in ancillary activities, including ski school, dining, and retail/rental operations, as well as real estate brokerage activities. The lodging segment owns and manages various luxury hotels and condominiums under the RockResorts brand; operates other lodging properties and various condominiums; and offers resort ground transportation services. The Real Estate segment owns, develops, and sells real estate properties. Vail Resorts, Inc. was founded in 1962 and is based in Broomfield, Colorado.",
+  "capitalisation": 4754942976,
+  "chiffre_affaires": 2843118080,
+  "ebitda": 730947968,
+  "resultat_net": 126328000,
+  "marge_nette": 0.04443,
+  "marge_operationnelle": 0.14887,
+  "croissance_ca": 0.018,
+  "roe": 0.41142,
+  "cours_ref": 133.12,
+  "objectif": 149.0,
+  "recommandation": "hold",
+  "nb_analystes": 14,
+  "dette_fp": 13.197000000000001,
+  "per": 31.322351,
+  "per_prev": 20.097103,
+  "rendement_div": 0.067318626,
+  "beta": 0.763,
+  "devise_comptes": "USD"
+ }
+}

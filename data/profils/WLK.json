@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Westlake Corporation",
+  "url": "https://en.wikipedia.org/wiki/Westlake_Corporation",
+  "description_courte": "American petrochemical company",
+  "langue": "en",
+  "resume": "Westlake Corporation is an international manufacturer and supplier of petrochemicals, polymers and fabricated building products, which are fundamental to various consumer and industrial markets. The company was founded by Ting Tsung Chao in 1986. it is the largest producer of low-density polyethylene (LDPE) in the US and ranks among the Forbes Global 2000. Westlake Chemical operates in two segments: Olefins and Vinyls, and is also an integrated producer of vinyls, with substantial downstream integration into polyvinyl chloride (PVC) building products. In 2026, it was ranked 388th among Houston-area Fortune 500 companies in the Greater Houston area.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Specialty Chemicals",
+  "siege": "Houston, United States",
+  "effectif": 14600,
+  "site": "https://www.westlake.com",
+  "dirigeant": "Mr. Jean-Marc  Gilson (President, CEO & Director)",
+  "resume_en": "Westlake Corporation manufactures and markets performance and essential materials, and housing and infrastructure products in the United States, Canada, Germany, China, Mexico, Brazil, France, Italy, and internationally. It operates through two segments, Performance and Essential Materials and The Housing and Infrastructure Products. The Performance and Essential Materials segment offers ethylene, polyethylene, chlor-alkali, chlorinated derivative products, ethylene dichloride, vinyl chloride monomer, polyvinyl chloride (PVC), epoxy specialty resins, and base epoxy resins and intermediaries. The Housing and Infrastructure Products segment provides residential PVC sidings; PVC trim and mouldings; architectural stone veneers; windows; PVC decking; polymer composite and cement roof tiles; PVC pipes and fittings for various water, sewer, electrical, and industrial applications; and PVC compounds for various housing, medical, and automobile products. This segment also offers consumer and commercial products, such as landscape edging; industrial, home, and office matting; marine dock edging; and masonry joint controls.",
+  "capitalisation": 7477549568,
+  "chiffre_affaires": 11436999680,
+  "ebitda": 1236000000,
+  "resultat_net": -446000000,
+  "marge_nette": -0.03908,
+  "marge_operationnelle": 0.021329999,
+  "croissance_ca": 0.05,
+  "roe": -0.04198,
+  "cours_ref": 58.47,
+  "objectif": 76.35294,
+  "recommandation": "buy",
+  "nb_analystes": 17,
+  "dette_fp": 0.63884,
+  "per_prev": 38.46053,
+  "rendement_div": 0.03762183,
+  "beta": 0.666,
+  "devise_comptes": "USD"
+ }
+}

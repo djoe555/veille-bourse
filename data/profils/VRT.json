@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Vertiv",
+  "url": "https://fr.wikipedia.org/wiki/Vertiv",
+  "description_courte": "entreprise américaine",
+  "langue": "fr",
+  "resume": "Vertiv est une entreprise américaine qui conçoit et fabrique des équipements d'infrastructure pour les centres de données, notamment des systèmes d'alimentation électrique et de refroidissement. Selon le cabinet d'analystes Dell'Oro Group, Vertiv détient environ 17% du marché mondial des infrastructures physiques de centres de données et partage la première position avec Schneider Electric, tandis qu'Eaton Corporation occupe la troisième place avec environ 9% de parts de marché. Établie à Westerville, dans l’Ohio, Vertiv emploie environ 34 000 personnes dans le monde, opère dans plus de 40 pays et possède de 24 sites de fabrication et d’assemblage. L’entreprise dispose de sièges régionaux à : Neuhausen am Rheinfall, Suisse ; district de Nanshan, Shenzhen, Chine ; Singapour ; Sydney, Australie ; et Thane, Maharashtra Inde.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Les principaux clients de Vertiv incluent des entreprises du secteur technologique telles qu'Alibaba, América Móvil, AT&T, China Mobile, Equinix, Ericsson, Siemens, Telefónica, Tencent, Verizon et Vodafone. L'entreprise opère sur trois marchés finaux : centres de données, réseaux de communication, et environnements commerciaux et industriels. En 2024, l’entreprise a réalisé 56 % de son chiffre d’affaires dans les Amériques ; 22 % en Asie-Pacifique et 22 % en Europe, au Moyen-Orient et en Afrique."
+   },
+   {
+    "titre": "Marques",
+    "texte": "Vertiv fabrique des produits de gestion de l’alimentation AC et DC, des équipements d’appareillage électrique et de jeu de barres, des solutions de refroidissement, des systèmes de rack intégrés, ainsi que des systèmes modulaires et de gestion destinés à la surveillance et au contrôle de l’infrastructure numérique. Les marques Vertiv comprennent : Albér (surveillance des batteries) Avocent (gestion IT) E+I Engineering Group (appareillage électrique, alimentation modulaire, gestion de l’énergie) Energy Labs (solutions thermiques commerciales et industrielles) Geist™ (PDU en rack) Liebert (alimentation AC et thermique) Netsure (alimentation DC) PowerBar (canalisations électriques)"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Electrical Equipment & Parts",
+  "siege": "Westerville, United States",
+  "effectif": 34000,
+  "site": "https://www.vertiv.com",
+  "dirigeant": "Mr. Giordano  Albertazzi (CEO & Director)",
+  "resume_en": "Vertiv Holdings Co designs, manufactures, and services critical digital infrastructure technologies and life cycle services for data centers, communication networks, and commercial and industrial environments in the Americas, the Asia Pacific, Europe, the Middle East, and Africa. The company offers AC and DC power management products, low/medium voltage switchgear, busbar, thermal management products, air cooled and liquid cooled thermal management products, integrated modular solutions, racks, single phase UPS, rack power distribution, rack thermal systems, configurable integrated solutions, energy storage solutions, hardware, and software infrastructure that are integral to the technologies used for various services, including artificial intelligence, e-commerce, online banking, file sharing, video on-demand, energy storage, wireless communications, Internet of Things, and online gaming. It also provides lifecycle management services, predictive analytics, and professional services for deploying, maintaining, and optimizing its products and their related systems; and preventative maintenance, acceptance testing, engineering and consulting, fluid management, performance assessments, remote monitoring, training, spare parts, and critical digital infrastructure software services. The company offers its products primarily under the Vertiv, Liebert, NetSure, Geist, Energy Labs, ERS, Albér, and Avocent brands.",
+  "capitalisation": 66172633088,
+  "chiffre_affaires": 13116600320,
+  "ebitda": 3188199936,
+  "resultat_net": 2098000000,
+  "marge_nette": 0.15995,
+  "marge_operationnelle": 0.21107,
+  "croissance_ca": 0.612,
+  "croissance_bpa": 0.912,
+  "roe": 0.46567002,
+  "cours_ref": 171.85,
+  "objectif": 321.05267,
+  "recommandation": "strong_buy",
+  "nb_analystes": 30,
+  "dette_fp": 0.61012,
+  "per": 32.1215,
+  "per_prev": 17.404524,
+  "rendement_div": 0.0011732958,
+  "beta": 2.164,
+  "devise_comptes": "USD"
+ }
+}

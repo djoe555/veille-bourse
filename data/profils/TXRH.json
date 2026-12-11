@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Restaurants",
+  "siege": "Louisville, United States",
+  "effectif": 101000,
+  "site": "https://www.texasroadhouse.com",
+  "dirigeant": "Mr. Gerald L. Morgan (CEO & Executive Vice Chairman)",
+  "resume_en": "Texas Roadhouse, Inc., together with its subsidiaries, operates casual dining restaurants in the United States and internationally. It operates through Texas Roadhouse, Bubba's 33, and Others segments. The company's restaurants offer seasoned and aged steaks, ribs, seafood, chicken, pork chops, pulled pork, and vegetable plates, as well as an assortment of hamburgers, salads, and sandwiches; and pizza, wings, and various appetizers and dinner entrées. The company also operates and franchises restaurants under the Texas Roadhouse, Bubba's 33, and Jaggers brands. Texas Roadhouse, Inc. was founded in 1993 and is based in Louisville, Kentucky.",
+  "capitalisation": 12593838080,
+  "chiffre_affaires": 6368246784,
+  "ebitda": 722622016,
+  "resultat_net": 419361984,
+  "marge_nette": 0.06585,
+  "marge_operationnelle": 0.077360004,
+  "croissance_ca": 0.095,
+  "croissance_bpa": 0.088,
+  "roe": 0.27767,
+  "cours_ref": 191.905,
+  "objectif": 211.8,
+  "recommandation": "buy",
+  "nb_analystes": 25,
+  "dette_fp": 0.6928799999999999,
+  "per": 30.17374,
+  "per_prev": 25.938683,
+  "rendement_div": 0.015638344,
+  "beta": 0.803,
+  "devise_comptes": "USD"
+ }
+}

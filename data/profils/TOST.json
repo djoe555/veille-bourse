@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Toast, Inc.",
+  "url": "https://en.wikipedia.org/wiki/Toast,_Inc.",
+  "description_courte": "Cloud-based restaurant software company",
+  "langue": "en",
+  "resume": "Toast, Inc. is an American cloud-based restaurant management software company based in Boston, Massachusetts. The company provides an all-in-one point of sale (POS) system built on the Android operating system.",
+  "activites": [
+   {
+    "titre": "Products",
+    "texte": "First launched in 2012, Toast's restaurant management system operates on the Android operating system and includes four devices: Flex (a terminal available in single-screen, guest-facing and kitchen displays), Tap (a three-in-one payment processing device that supports contactless payments), Toast Hub, and receipt printer. The company started supporting reservations in April 2023, entering into competition with OpenTable and Resy."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Infrastructure",
+  "siege": "Boston, United States",
+  "effectif": 6500,
+  "site": "https://www.pos.toasttab.com",
+  "dirigeant": "Mr. Aman  Narang (Co-Founder, CEO & Director)",
+  "resume_en": "Toast, Inc. operates a cloud-based digital technology platform for the restaurant industry in the United States, Ireland, India, and internationally. It offers a platform of software-as-a-service for restaurant operations and point of sale, such as Toast POS; Toast IQ, a conversational artificial intelligence; vendor management; multi-location management; kitchen display system; online ordering and delivery. It offers payroll and team management; inventory and supply chain tools; xtraCHEF by toast, a set of back-office tools for restaurants, including accounts payable automation, inventory management, ingredient price tracking, and recipe costing; financial technology solutions, including integrated payment processing, and restaurant-grade hardware. The company was formerly known as Opti Systems, Inc. and changed its name to Toast, Inc. in May 2012. Toast, Inc. was incorporated in 2011 and is headquartered in Boston, Massachusetts.",
+  "capitalisation": 19353110528,
+  "chiffre_affaires": 7152000000,
+  "ebitda": 573000000,
+  "resultat_net": 550000000,
+  "marge_nette": 0.0769,
+  "marge_operationnelle": 0.073130004,
+  "croissance_ca": 0.213,
+  "croissance_bpa": 0.802,
+  "roe": 0.25575,
+  "cours_ref": 33.31,
+  "objectif": 38.86207,
+  "recommandation": "buy",
+  "nb_analystes": 29,
+  "per": 36.604397,
+  "per_prev": 18.80285,
+  "rendement_div": 0.0,
+  "beta": 1.661,
+  "devise_comptes": "USD"
+ }
+}

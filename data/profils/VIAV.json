@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Viavi Solutions",
+  "url": "https://en.wikipedia.org/wiki/Viavi_Solutions",
+  "description_courte": "U.S. technology company",
+  "langue": "en",
+  "resume": "Viavi Solutions Inc. (stylized VIAVI Solutions), formerly part of JDS Uniphase Corporation (JDSU), is an American network test, measurement and assurance technology company based in Chandler, Arizona. The company manufactures testing and monitoring equipment for networks. It also develops optical technology used for a range of applications including material quality control, currency anti-counterfeiting and 3D motion sensing, including Microsoft's Kinect video game controller. The company was created in August 2015 when JDSU split into Viavi Solutions and Lumentum Holdings.",
+  "activites": [
+   {
+    "titre": "Optical Security and Performance Products (OSP)",
+    "texte": "The OSP segment utilizes optical coating technology for anti-counterfeiting products, and other optics. The anti-counterfeiting products are Optically Variable Pigment (OVP) and the newer Optically Variable Magnetic Pigment (OVMP), colors used in modern currency to create color shifting effects. The group also supports anti-counterfeiting efforts by producing hard to copy labels for pharmaceutical and consumer-electronics products. The group's ChromaFlair color-shifting paint is used by automobile manufacturers. The group's optical thin-film coating technology is used for light sensors; 3D sensors, used with Microsoft's Kinect video game platform; wafer level patterning; linear variable filters, and for coating large scale optics."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Communication Equipment",
+  "siege": "Chandler, United States",
+  "effectif": 4100,
+  "site": "https://www.viavisolutions.com",
+  "dirigeant": "Mr. Oleg  Khaykin (President, CEO & Director)",
+  "resume_en": "Viavi Solutions Inc. engages in the provision of test and measurement and optical technologies for military, aerospace, railway and first responder communications in the Americas, the Asia-Pacific, Europe, the Middle East, and Africa. The company operates in two segments, Network and Service Enablement (NSE) and Optical Security and Performance Products (OSP). The NSE segment provides integrated portfolio of test, monitoring, assurance, and resilient PNT solutions that enable and secure critical infrastructure. This segment also offers instruments, microprobes, and perpetual software licenses that support the development, production, maintenance, and optimization of network systems, as well as repair, calibration, extended warranty, software support, technical assistance, training, and consulting services. The OSP segment leverages its core optical coating technologies and volume manufacturing capability to design, manufacture, and sell technologies for the anti-counterfeiting, 3D sensing, government and aerospace, automotive, and industrial markets. It has a collaboration with Hanyang University to develop a new joint 6G testbed and conduct research focused on digital twin-enabled integrated sensing and communication. The company was formerly known as JDS Uniphase Corporation. Viavi Solutions Inc. was founded in 1923 and is headquartered in Chandler, Arizona.",
+  "capitalisation": 7790813184,
+  "chiffre_affaires": 1688499968,
+  "ebitda": 371000000,
+  "resultat_net": 67000000,
+  "marge_nette": 0.03968,
+  "marge_operationnelle": 0.14883,
+  "croissance_ca": 0.569,
+  "roe": 0.06542,
+  "cours_ref": 31.68,
+  "objectif": 56.0,
+  "recommandation": "strong_buy",
+  "nb_analystes": 7,
+  "dette_fp": 0.52601,
+  "per": 121.84616,
+  "per_prev": 13.618193,
+  "rendement_div": 0.0,
+  "beta": 1.298,
+  "devise_comptes": "USD"
+ }
+}

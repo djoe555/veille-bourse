@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Ventas (company)",
+  "url": "https://en.wikipedia.org/wiki/Ventas_(company)",
+  "description_courte": "American real estate company",
+  "langue": "en",
+  "resume": "Ventas, Inc. is a real estate investment trust specializing in the ownership and management of research, medicine and healthcare facilities in the United States, Canada and the United Kingdom. As of December 2019, the group's portfolio consisted of 1,200 properties divided among nursing homes, medical office buildings, rehabilitation and acute care centres, special care centres, laboratories and research centres and medical-surgical centres for a total value of nearly $25 billion. As of 2019, it is a Fortune 1000 corporation.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Healthcare Facilities",
+  "siege": "Chicago, United States",
+  "effectif": 542,
+  "site": "https://www.ventasreit.com",
+  "dirigeant": "Ms. Debra A. Cafaro J.D. (Chairman & CEO)",
+  "resume_en": "Ventas, Inc. is a company enabling exceptional environments that benefit a large and growing aging population. With approximately 1,500 properties in North America and the United Kingdom, Ventas occupies an essential role in the longevity economy. The Company's growth is fueled by its more than 1000 senior housing communities, which provide valuable services to residents and enable them to thrive in supported environments. Ventas aims to deliver outsized performance by leveraging its operational expertise, data-driven insights from its Ventas OITM platform, extensive relationships and strong financial position. The Ventas portfolio also includes outpatient medical buildings, research centers and healthcare facilities. Ventas, Inc. is based in Illinois, Chicago. Ventas, Inc. was incorporated in 1983 in Maryland.",
+  "capitalisation": 47070269440,
+  "chiffre_affaires": 6741898240,
+  "ebitda": 2465501952,
+  "resultat_net": 262064000,
+  "marge_nette": 0.03887,
+  "marge_operationnelle": 0.14619,
+  "croissance_ca": 0.215,
+  "croissance_bpa": -0.091,
+  "roe": 0.01865,
+  "cours_ref": 89.01,
+  "objectif": 100.18182,
+  "recommandation": "buy",
+  "nb_analystes": 22,
+  "dette_fp": 0.77464,
+  "per": 171.17308,
+  "per_prev": 141.28572,
+  "rendement_div": 0.02314237,
+  "beta": 0.75,
+  "devise_comptes": "USD"
+ }
+}

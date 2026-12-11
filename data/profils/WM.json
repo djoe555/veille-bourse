@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Waste Management",
+  "url": "https://fr.wikipedia.org/wiki/Waste_Management",
+  "description_courte": "entreprise américaine de collecte, de traitement et de recyclage des déchets",
+  "langue": "fr",
+  "resume": "Waste Management est la plus grande entreprise américaine de collecte, de traitement et de recyclage des déchets en Amérique du Nord. Fondée en 1968 la société a son siège social à Houston au Texas. Le réseau de la société comprend 346 stations de transfert, 293 sites d'enfouissement actifs, 146 usines de recyclage, 111 projets de gaz d'enfouissement à usage bénéfique et six usines de production d'électricité indépendantes. Waste Management offre ses services à près de 21 millions de clients résidentiels, industriels, municipaux et commerciaux aux États-Unis, au Canada et Puerto Rico. Avec 26 000 véhicules de collecte et de transfert, l'entreprise possède la plus grande flotte de camions de l'industrie des déchets. Avec son concurrent Republic Services les deux groupes gèrent plus de la moitié de la collecte des ordures aux États-Unis.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Collecte de déchets. Prestations de remblayage, exploitation de 247 remblais de déchets solides et de 5 remblais de déchets dangereux. Triage, compactage et transfert des déchets (activité assurée au travers de 314 stations de transfert). Prestations de recyclage."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Waste Management",
+  "siege": "Houston, United States",
+  "effectif": 60500,
+  "site": "https://www.wm.com",
+  "dirigeant": "Mr. James C. Fish Jr. (CEO & Director)",
+  "resume_en": "Waste Management, Inc., through its subsidiaries, provides environmental solutions to residential, commercial, industrial, and municipal customers in the United States, Canada, Western Europe, and internationally. It offers collection services, including picking up and transporting waste and recyclable materials from where it was generated to a transfer station, recovery facility, or disposal site; owns and operates transfer stations; and owns, develops, and operates landfill gas-to-energy facilities that produce renewable electricity and renewable natural gas. It also operates materials processing and commodities recycling services, including cardboard, paper, glass, metals, plastics, construction and demolition materials, and other recycling commodities are recovered for resale or redirected for other purposes; markets and resells recycling commodities; recycling brokerage services, such as managing the marketing of recyclable materials for third parties; and other strategic business solutions. In addition, the company collects recyclable food and yard waste, as well as markets and sells mulch, compost, soil amendments, and renewable energy; offers remediation and construction, and industrial waste services; and manages and markets fly ash.",
+  "capitalisation": 96116310016,
+  "chiffre_affaires": 26069999616,
+  "ebitda": 7888000000,
+  "resultat_net": 3070000128,
+  "marge_nette": 0.11776,
+  "marge_operationnelle": 0.18913999,
+  "croissance_ca": 0.063,
+  "croissance_bpa": 0.376,
+  "roe": 0.31679,
+  "cours_ref": 241.72,
+  "objectif": 260.26923,
+  "recommandation": "buy",
+  "nb_analystes": 26,
+  "dette_fp": 2.37252,
+  "per": 31.721785,
+  "per_prev": 27.018476,
+  "rendement_div": 0.015095897,
+  "beta": 0.367,
+  "devise_comptes": "USD"
+ }
+}

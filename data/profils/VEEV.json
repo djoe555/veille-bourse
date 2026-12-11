@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Veeva Systems",
+  "url": "https://fr.wikipedia.org/wiki/Veeva_Systems",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Veeva Systems (NYSE : VEEV) est un éditeur américain de solutions dans le cloud. Ses solutions sont spécialisées pour l'industrie pharmaceutique. L'entreprise a été fondée en 2007 à Pleasanton, Californie, où se trouve son siège social. Depuis février 2012, l'entreprise possède un établissement en France. En 2013, la société s’introduit en bourse. Au 21 août 2020, elle comptait une capitalisation boursière de 40 milliards de dollars américains. Le 1er février 2021, Veeva Systems est devenue la première et la plus grande société cotée en bourse à se convertir en PBC.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Health Information Services",
+  "siege": "Pleasanton, United States",
+  "effectif": 7928,
+  "site": "https://www.veeva.com",
+  "dirigeant": "Mr. Peter P. Gassner (Founder, CEO & Director)",
+  "resume_en": "Veeva Systems Inc. provides cloud-based software for the life sciences industry in North America, Europe, the Asia Pacific, the Middle East, Africa, and Latin America. The company offers Veeva Commercial Cloud comprising Veeva Vault CRM Suite for pharmaceutical and biotechnology companies; Veeva Medical that provides source of medical content across multiple channels and geographies; Veeva PromoMats, an end-to-end content and digital asset management solution; and Veeva Crossix, an analytics platform for pharmaceutical brands. It also provides Veeva Data Cloud, such as Veeva OpenData, a customer reference data solution; Veeva Link, which provides deep data; Veeva Compass, which includes de-identified and longitudinal patient data; and Veeva CRM Pulse that provides access and multichannel engagement metrics. In addition, the company offers Veeva Development Cloud consisting of Veeva Clinical Platform, which advances clinical trial execution; Veeva Clinical Data Management that helps sponsors and CROs design and run trials; Veeva Safety, which unifies systems and processes; Veeva RIM that provides regulatory information management capabilities, as well as Veeva Quality Cloud, which is used by the life sciences and consumer products industries; and Veeva Business Consulting services.",
+  "capitalisation": 43898281984,
+  "chiffre_affaires": 3600297984,
+  "ebitda": 1138028032,
+  "resultat_net": 1083078016,
+  "marge_nette": 0.30083,
+  "marge_operationnelle": 0.30446,
+  "croissance_ca": 0.175,
+  "croissance_bpa": 0.3,
+  "roe": 0.1428,
+  "cours_ref": 268.05,
+  "objectif": 319.47644,
+  "recommandation": "buy",
+  "nb_analystes": 28,
+  "dette_fp": 0.0182,
+  "per": 41.365738,
+  "per_prev": 26.0898,
+  "rendement_div": 0.0,
+  "beta": 0.923,
+  "devise_comptes": "USD"
+ }
+}

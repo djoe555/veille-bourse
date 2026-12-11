@@ -1,0 +1,46 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "UMB Financial Corporation",
+  "url": "https://en.wikipedia.org/wiki/UMB_Financial_Corporation",
+  "description_courte": "American financial services and banking company",
+  "langue": "en",
+  "resume": "UMB Financial Corporation is an American financial services company headquartered in Kansas City, Missouri. It offers comprehensive financial services, including deposit solutions like checking and savings accounts, credit services including home mortgages, auto loans, business loans and credit cards, as well as investing and wealth management. UMB serves individuals, companies and institutions across the U.S. and in Ireland. UMB Financial is the parent company of UMB Bank, which ranks as one of America's Best Banks by Forbes and S&P Global Market Intelligence, based on eight financial measures of asset quality, capital adequacy and profitability. UMB operates banking and wealth management centers in Missouri, Arizona, California, Colorado, Illinois, Iowa, Kansas, Minnesota, Nebraska, New Mexico, Oklahoma, Texas, Utah, Wisconsin.",
+  "activites": [
+   {
+    "titre": "Lines of business",
+    "texte": "Accounts Receivable Financing Commercial Banking and Lending Healthcare Services: Health Savings Accounts (HSA) and Flexible Spending Accounts (FSA) Institutional Banking and Lending Personal Banking: Private Wealth Management and Consumer Banking Small Business Banking Transportation Finance"
+   },
+   {
+    "titre": "Subsidiaries",
+    "texte": "Subsidiaries of the holding company and the lead bank, UMB Bank, n.a., include mutual fund and alternative investment services groups, single-purpose companies that deal with brokerage services and insurance, and a registered investment adviser that manages the company's proprietary mutual funds and investment advisory accounts for institutional customers."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "Kansas City, United States",
+  "effectif": 5222,
+  "site": "https://www.umb.com",
+  "dirigeant": "Mr. J. Mariner Kemper (Chairman & CEO)",
+  "resume_en": "UMB Financial Corporation operates as a bank holding company that provides banking services and asset servicing in the United States and internationally. The company operates through three segments: Commercial Banking, Institutional Banking, and Personal Banking. The Commercial Banking segment provides commercial loans and credit cards; commercial real estate financing; letters of credit; loan syndication, and consultative services; various business solutions including asset-based lending, mezzanine debt, and minority equity investment; and treasury management service, such as depository service, account reconciliation, cash management tool, accounts payable and receivable solution, electronic fund transfer and automated payment, controlled disbursement, lockbox service, and remote deposit capture service. The Institutional Banking segment offers banking, fund, asset management, and healthcare services to institutional clients; fund administration and accounting, investor services and transfer agency, alternative investment services, fixed income sales, trading and underwriting, and corporate trust and escrow services, as well as institutional custody services. This segment also provides healthcare payment solutions, including custodial service for health saving accounts and private label, multipurpose debit cards to insurance carriers, third-party administrators, software companies, employers, and financial institutions.",
+  "capitalisation": 8912623616,
+  "chiffre_affaires": 2899446016,
+  "resultat_net": 1009198016,
+  "marge_nette": 0.35608003,
+  "marge_operationnelle": 0.4894,
+  "croissance_ca": 0.13,
+  "croissance_bpa": 0.508,
+  "roe": 0.13498999,
+  "cours_ref": 117.34,
+  "objectif": 160.625,
+  "recommandation": "buy",
+  "nb_analystes": 16,
+  "per": 8.875945,
+  "per_prev": 8.300757,
+  "rendement_div": 0.015111862,
+  "beta": 0.856,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Valvoline",
+  "url": "https://fr.wikipedia.org/wiki/Valvoline",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Valvoline peut faire référence à : Groupe Valvoline, un groupe de dessinateurs fondé par Lorenzo Mattotti à Bologne en 1983. Valvoline (entreprise), une entreprise américaine de services automobiles de détail et fournisseur de services de vidange d'huile basée à Lexington, dans le Kentucky.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Auto & Truck Dealerships",
+  "siege": "Lexington, United States",
+  "effectif": 12400,
+  "site": "https://www.valvoline.com",
+  "dirigeant": "Ms. Lori A. Flees (CEO, President & Director)",
+  "resume_en": "Valvoline Inc. provides automotive preventive maintenance through its retail stores in the United States and Canada. The company offers oil changes; battery, bulb, and wiper replacements; tire rotations; and other manufacturer recommended maintenance services. It also operates and franchises service centers under the Valvoline Instant Oil Change and Valvoline Great Canadian Oil Change names through its Express Care platform. The company serves passenger cars, hybrid electric, medium duty, and battery electric cars. Valvoline Inc. was founded in 1866 and is headquartered in Lexington, Kentucky.",
+  "capitalisation": 4977288704,
+  "chiffre_affaires": 2064300032,
+  "ebitda": 484900000,
+  "resultat_net": 87900000,
+  "marge_nette": 0.04161,
+  "marge_operationnelle": 0.16291,
+  "croissance_ca": 0.221,
+  "croissance_bpa": -0.622,
+  "roe": 0.22959,
+  "cours_ref": 39.01,
+  "objectif": 43.6875,
+  "recommandation": "buy",
+  "nb_analystes": 16,
+  "dette_fp": 5.5971400000000004,
+  "per": 56.53623,
+  "per_prev": 16.506718,
+  "rendement_div": 0.0,
+  "beta": 0.943,
+  "devise_comptes": "USD"
+ }
+}

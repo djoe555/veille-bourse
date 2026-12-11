@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Whirlpool (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Whirlpool_(entreprise)",
+  "description_courte": "entreprise américaine d'électromenagers",
+  "langue": "fr",
+  "resume": "Whirlpool (NYSE : WHR) est une entreprise américaine spécialisée dans la conception, la fabrication et la distribution d'appareils électroménagers. Depuis 2023, la branche Europe de Whirlpool appartient au groupe Turc Arcelik, plus connu sous le nom de la marque Beko. Elle a été dirigée de 2004 à 2019 par Jeff M. Fettig, puis par Marc Robert Bitzer depuis 2019. En 2023, la fusion avec Beko est effective et devient le groupe Beko Europe basé à Istanbul en Turquie.",
+  "activites": [
+   {
+    "titre": "Produits",
+    "texte": "Whirlpool Corporation fabrique et commercialise des appareils électroménagers, notamment des lave-linge, des sèche-linge, des réfrigérateurs, des congélateurs, des fours et des lave-vaisselle. En 2025, la réfrigération représentait 31 % de ses ventes, suivie des appareils de lavage du linge (28 %), des appareils de cuisson (24 %) et des lave-vaisselle et autres produits (17 %). Le groupe propose également du petit électroménager, notamment des robots pâtissiers sous la marque KitchenAid, ainsi que des broyeurs de déchets alimentaires et des distributeurs d'eau chaude instantanée sous la marque InSinkErator. Ses principales marques comprennent Whirlpool, KitchenAid, Maytag, JennAir, Amana, Brastemp et Consul."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Furnishings, Fixtures & Appliances",
+  "siege": "Benton Harbor, United States",
+  "effectif": 41000,
+  "site": "https://www.whirlpoolcorp.com",
+  "dirigeant": "Mr. Marc Robert Bitzer (Chairman & CEO)",
+  "resume_en": "Whirlpool Corporation manufactures and markets home appliances and related products and services in the North America, Latin America, and internationally. The company's principal products include refrigerators, freezers, ice makers, and refrigerator water filters; laundry appliances, and commercial laundry products and related laundry accessories; cooking and other small domestic appliances; and dishwasher appliances and related accessories, as well as mixers. It markets and distributes its products primarily under the Whirlpool, Maytag, KitchenAid, JennAir, Consul, Brastemp, Amana, InSinkErator, affresh, Gladiator, Swash, everydrop, Eslabon de Lujo, and Acros brands. The company sells its products to retailers, distributors, builders, and other manufacturers, as well as directly to consumers. Whirlpool Corporation was founded in 1911 and is headquartered in Benton Harbor, Michigan.",
+  "capitalisation": 1390338048,
+  "chiffre_affaires": 14565000192,
+  "ebitda": 644000000,
+  "resultat_net": -152000000,
+  "marge_nette": -0.00844,
+  "marge_operationnelle": 0.01833,
+  "croissance_ca": -0.088,
+  "roe": -0.03807,
+  "cours_ref": 21.1501,
+  "objectif": 34.63636,
+  "recommandation": "hold",
+  "nb_analystes": 11,
+  "dette_fp": 2.07728,
+  "per_prev": 53.1156,
+  "rendement_div": 0.08784773,
+  "beta": 1.189,
+  "devise_comptes": "USD"
+ }
+}

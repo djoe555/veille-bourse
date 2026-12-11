@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Voya Financial",
+  "url": "https://en.wikipedia.org/wiki/Voya_Financial",
+  "description_courte": "American financial services company",
+  "langue": "en",
+  "resume": "Voya Financial is an American financial, retirement, investment and insurance company based in New York City. Voya began as ING U.S., the United States operating subsidiary of ING Group, which was spun off in 2013 and established independent financial backing through an initial public offering. In April 2014, the company rebranded itself as Voya Financial. Voya's predecessors had first entered the U.S. market in the 1970s by acquiring companies such as Wisconsin National, Midwestern United, Security Life of Denver, Equitable of Iowa, Furman Selz, Northwestern National/ReliaStar, and CitiStreet. Voya Financial returned to the Fortune 500 list in 2024, coming in at #487 with $7.3 billion in revenue.",
+  "activites": [
+   {
+    "titre": "Operations",
+    "texte": "The company's main center for broker-dealer (the ING Financial Partners division) and annuities businesses is located in Des Moines, Iowa. This center was first established in 1997 and employed 400 as of late 2014. On July 31, 2017, Voya entered into an agreement with Cognizant to outsource a broad range of IT services, resulting in layoffs and jobs transferred to Cognizant."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Financial Conglomerates",
+  "siege": "New York, United States",
+  "effectif": 11000,
+  "site": "https://www.voya.com",
+  "dirigeant": "Ms. Heather Hamilton Lavallee (President, CEO & Director)",
+  "resume_en": "Voya Financial, Inc. provides workplace benefits, and savings solutions and technologies in the United States and internationally. The company operates through three segments: Retirement, Investment Management and Employee Benefits. The Retirement segment offers full-service retirement products; recordkeeping services; stable value and fixed general account investment products; non-qualified plan administration services; and tools, guidance, and services to promote the financial well-being and retirement security of employees. This segment also provides wealth management services, such as individual retirement, managed, and brokerage accounts, as well as financial guidance and advisory services. This segment serves corporate, public and private school systems, higher education institutions, hospitals and healthcare facilities, other non-profit organizations, and state and local governments, as well as institutional clients and individual customers. The Employee Benefits segment offers various insurance products comprising stop loss, group life, group disability, whole and term life, critical illness, accident, and hospital indemnity insurance. This segment also provides worksite employee benefits, health account solutions, leave management, benefits administration, health plan enrollment, financial wellness, and decision support products and services to mid-size and large corporate employers and professional associations.",
+  "capitalisation": 7836926976,
+  "chiffre_affaires": 8063000064,
+  "ebitda": 1076999936,
+  "resultat_net": 584000000,
+  "marge_nette": 0.07751,
+  "marge_operationnelle": 0.11931,
+  "croissance_ca": -0.048,
+  "croissance_bpa": 0.161,
+  "roe": 0.09498999,
+  "cours_ref": 87.74,
+  "objectif": 111.0,
+  "recommandation": "buy",
+  "nb_analystes": 12,
+  "dette_fp": 0.79458,
+  "per": 14.083467,
+  "per_prev": 7.745683,
+  "rendement_div": 0.021057349,
+  "beta": 0.814,
+  "devise_comptes": "USD"
+ }
+}

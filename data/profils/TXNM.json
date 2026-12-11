@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Regulated Electric",
+  "siege": "Albuquerque, United States",
+  "effectif": 1755,
+  "site": "https://www.txnmenergy.com",
+  "dirigeant": "Mr. Joseph D. Tarry CPA (President, CEO & Director)",
+  "resume_en": "TXNM Energy, Inc., through its subsidiaries, provides electricity and electric services in the United States. The company engages in the generation, transmission, and distribution of electricity for retail electric customers; and owns and leases communications, office and other equipment, office space, vehicles, energy storage facilities, and real estate. It also provides regulated transmission and distribution services in Texas, as well as owns and leases vehicles, service facilities, and office locations throughout its service territory. It serves residential, commercial, and industrial customers and end-users of electricity in New Mexico and Texas. The company was formerly known as PNM Resources, Inc and changed its name to TXNM Energy, Inc. in August 2024. TXNM Energy, Inc. was founded in 1882 and is based in Albuquerque, New Mexico.",
+  "capitalisation": 6544774144,
+  "chiffre_affaires": 2320058112,
+  "ebitda": 1008348032,
+  "resultat_net": 228583008,
+  "marge_nette": 0.09852,
+  "marge_operationnelle": 0.2182,
+  "croissance_ca": 0.133,
+  "croissance_bpa": 0.232,
+  "roe": 0.0685,
+  "cours_ref": 59.43,
+  "objectif": 60.7,
+  "recommandation": "none",
+  "nb_analystes": 5,
+  "dette_fp": 1.6440700000000001,
+  "per": 29.715,
+  "per_prev": 18.31591,
+  "rendement_div": 0.02847035,
+  "beta": 0.168,
+  "devise_comptes": "USD"
+ }
+}

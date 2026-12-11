@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Care Facilities",
+  "siege": "Dallas, United States",
+  "effectif": 77000,
+  "site": "https://www.tenethealth.com",
+  "dirigeant": "Dr. Saumya  Sutaria M.D. (Chairman & CEO)",
+  "resume_en": "Tenet Healthcare Corporation operates as a diversified healthcare services company in the United States. The company operates through two segments: Hospital Operations and Services, and Ambulatory Care. Its general hospitals offer acute care services, operating and recovery rooms, radiology and respiratory therapy services, clinical laboratories, and pharmacies. The company also provides intensive and critical care, and/or coronary care units; cardiovascular, digestive disease, neurosciences, musculoskeletal, and obstetrics services; outpatient services, including physical therapy; tertiary care services, such as cardiothoracic surgery, complex spinal surgery, neonatal intensive care, and neurosurgery services; pediatric quaternary care services through heart, liver, and kidney transplants programs; and limb salvaging vascular procedure, acute level 1 trauma, intravascular stroke care, minimally invasive cardiac valve replacement, imaging technology, surgical robotic, and telemedicine access services. In addition, it offers a range of procedures and services comprising orthopedics, total joint replacement, and spinal and other musculoskeletal procedures; gastroenterology; pain management; otolaryngology; ophthalmology; and urology. Further, the company operates acute care and specialty hospitals, off-campus emergency departments, imaging centers, urgent care centers, and micro-hospitals, as well as ambulatory surgery centers and surgical hospitals.",
+  "capitalisation": 22696110080,
+  "chiffre_affaires": 22154000384,
+  "ebitda": 5127000064,
+  "resultat_net": 2899000064,
+  "marge_nette": 0.13086,
+  "marge_operationnelle": 0.19116,
+  "croissance_ca": 0.065,
+  "croissance_bpa": 2.215,
+  "roe": 0.41696998,
+  "cours_ref": 285.17,
+  "objectif": 310.54544,
+  "recommandation": "none",
+  "nb_analystes": 22,
+  "dette_fp": 1.38034,
+  "per": 8.482154,
+  "per_prev": 14.045978,
+  "rendement_div": 0.0,
+  "beta": 1.185,
+  "devise_comptes": "USD"
+ }
+}

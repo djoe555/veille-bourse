@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Verizon Communications",
+  "url": "https://fr.wikipedia.org/wiki/Verizon_Communications",
+  "description_courte": "entreprise américaine de télécommunications",
+  "langue": "fr",
+  "resume": "Verizon Communications Inc. /vəˈɹaɪzən kʌˌmjunɪˈkeɪʃənz ɪŋˈkɔɹpɚeɪtɪd/ , anciennement Bell Atlantic Corporation, est une entreprise américaine de télécommunications, présente sur le marché des services mobiles avec Verizon Wireless, dans le fixe aux États-Unis avec Verizon Telecom, sur le marché des entreprises avec Verizon Business et à l'étranger par l'intermédiaire de nombreuses filiales et participations. Son siège social est à New York (État de New York) et son centre d'exploitation principal est basé à Basking Ridge (New Jersey).",
+  "activites": [
+   {
+    "titre": "Services mobiles - Verizon Wireless",
+    "texte": "Verizon Wireless était une coentreprise avec Vodafone. Verizon détient désormais la majorité des actions, après le rachat de la part de Vodafone en 2013 ; Plus important opérateur mobile aux États-Unis sur la base du chiffre d'affaires (38 milliards de dollars US en 2006) et du nombre de clients ; Plus de 115 millions de clients en 2013 (60,7 millions en 2006) ; 75 000 salariés ; Technologies : CDMA et LTE (4G) ; Présent dans 49 des 50 plus importants marchés aux États-Unis ; 61,5 % des clients téléphoniques utilisaient également les services data en 2007 ; 22,3 milliards de messages textuels (SMS) échangés au premier trimestre 2007."
+   },
+   {
+    "titre": "Services aux entreprises - Verizon Business",
+    "texte": "20,7 milliards de dollars US de chiffre d'affaires en 2006 130 000 clients entreprises 31 800 salariés Issu du rachat de MCI par Verizon en janvier 2006 94 % des 500 plus grandes entreprises sont clientes de Verizon Business 321 bureaux dans 75 pays Réseau IP présent dans plus de 2 700 villes dans 150 pays Possède des participations dans 65 câbles sous-marins au niveau mondial 8 infrastructures satellitaires aux États-Unis, Hawaï et Guam Verizon Business devient en 2008 le premier opérateur global à fournir un réseau Ultra Long Haul en Europe"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Communication Services",
+  "industrie": "Telecom Services",
+  "siege": "New York, United States",
+  "effectif": 93300,
+  "site": "https://www.verizon.com",
+  "dirigeant": "Mr. Daniel H. Schulman (Director & CEO)",
+  "resume_en": "Verizon Communications Inc., through its subsidiaries, engages in the provision of communications, technology, information, and streaming products and services to consumers, businesses, and governmental entities worldwide. It operates in two segments, Verizon Consumer Group (Consumer) and Verizon Business Group (Business). The Consumer segment provides wireless services across the wireless networks in the United States under the Verizon and TracFone brands and through wholesale and other arrangements; and fixed wireless access (FWA) broadband through its wireless networks, as well as related equipment and devices, such as smartphones, tablets, smartwatches, and other wireless-enabled connected devices. The segment also offers wireline services in the Mid-Atlantic and Northeastern United States, as well as Washington D.C. through its fiber-optic network, Verizon Fios product portfolio, and a copper-based network. The Business segment provides wireless and wireline communications services and products, including FWA and wireline broadband, advanced communication services, corporate networking, security and managed network, local and long-distance voice, and network access services to deliver various IoT services and products to businesses, government customers, and wireless and wireline carriers in the United States and internationally.",
+  "capitalisation": 199562412032,
+  "chiffre_affaires": 139386994688,
+  "ebitda": 52081999872,
+  "resultat_net": 16419999744,
+  "marge_nette": 0.1178,
+  "marge_operationnelle": 0.23365,
+  "croissance_ca": 0.015,
+  "croissance_bpa": 0.068,
+  "roe": 0.15787,
+  "cours_ref": 48.15,
+  "objectif": 50.0,
+  "recommandation": "buy",
+  "nb_analystes": 22,
+  "dette_fp": 1.8202099999999999,
+  "per": 12.220813,
+  "per_prev": 9.068412,
+  "rendement_div": 0.05859196,
+  "beta": 0.238,
+  "devise_comptes": "USD"
+ }
+}

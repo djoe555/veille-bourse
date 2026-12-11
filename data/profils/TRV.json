@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "The Travelers Companies",
+  "url": "https://fr.wikipedia.org/wiki/The_Travelers_Companies",
+  "description_courte": "entreprise d'assurance américaine",
+  "langue": "fr",
+  "resume": "The Travelers Companies est une entreprise d'assurance américaine. Elle possède des établissements dans tous les États américains, ainsi que des filiales au Royaume-Uni, en Irlande, à Singapour, en Chine, au Canada et au Brésil.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Assurance immobilière et dommages aux entreprises. Assurance immobilière et dommages aux particuliers (automobile, habitation). Assurance dommage aux institutions financières (assurance responsabilité professionnelle, cautionnement des contrats, assurance risques)."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance - Property & Casualty",
+  "siege": "New York, United States",
+  "effectif": 34000,
+  "site": "https://www.travelers.com",
+  "dirigeant": "Mr. Alan David Schnitzer J.D. (Chairman & CEO)",
+  "resume_en": "The Travelers Companies, Inc., through its subsidiaries, provides a range of commercial and personal property, and casualty insurance products and services to businesses, government units, associations, and individuals in the United States, Canada, and internationally. It operates through three segments: Business Insurance, Bond & Specialty Insurance, and Personal Insurance. The Business Insurance segment offers workers' compensation, commercial automobile and property, general liability, commercial multi-peril, employers' liability, public and product liability, professional indemnity, marine, aviation, commercial property and automobile, onshore and offshore energy, construction, terrorism, personal accident, and kidnap and ransom insurance products. This segment operates through select accounts, which serve small businesses; middle accounts that serve mid-sized businesses; national accounts, which serve large companies; and national property and others that serve large and mid-sized customers, commercial trucking industry, and agricultural businesses, as well as markets and distributes its products through brokers, wholesale agents, and program managers. The Bond & Specialty Insurance segment provides surety, fidelity, management and professional liability, and other property and casualty coverages and related risk management services through independent agencies and brokers.",
+  "capitalisation": 78027194368,
+  "chiffre_affaires": 48921001984,
+  "ebitda": 11520000000,
+  "resultat_net": 8272000000,
+  "marge_nette": 0.17031999,
+  "marge_operationnelle": 0.22118999,
+  "croissance_ca": -0.005,
+  "croissance_bpa": 0.097,
+  "roe": 0.27497,
+  "cours_ref": 380.7201,
+  "objectif": 377.54166,
+  "recommandation": "hold",
+  "nb_analystes": 24,
+  "dette_fp": 0.33844,
+  "per": 10.011046,
+  "per_prev": 12.237589,
+  "rendement_div": 0.012026612,
+  "beta": 0.392,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Trex Company, Inc.",
+  "url": "https://en.wikipedia.org/wiki/Trex_Company,_Inc.",
+  "description_courte": "American building materials company",
+  "langue": "en",
+  "resume": "Trex Company, Inc. is a manufacturer of wood-alternative composite decking, residential railing, and other outdoor items made from recycled materials. Its headquarters is in Winchester, Virginia. The company distributes its products through a network of more than 6,700 retail outlets across six continents. Trex composite decking products are made of up to 95% recycled materials. In redirecting more than 300 million pounds of plastic and scrap wood from landfills each year, Trex is one of the largest plastic film recyclers in North America. Since its founding in 1996, the company has diverted more than 5 billion pounds of polyethylene plastic from landfills and waterways.",
+  "activites": [
+   {
+    "titre": "Products",
+    "texte": "The company offers five tiers of composite decking products and provides a variety of residential railing profiles, colors, and materials. Through licensing agreements, Trex-branded complementary items are available for purchase."
+   },
+   {
+    "titre": "Product issues",
+    "texte": "A manufacturing problem at the Trex manufacturing facility in Fernley, Nevada, from 2002 to 2007 led to production of decking boards that were prone to surface flaking. These boards were sold throughout 16 Western states in the U.S. and resulted in a class-action suit against the company. In a settlement approved in 2010, Trex agreed to replace any decking boards, including some resulting labor costs, for decking affected by surface flaking."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Building Products & Equipment",
+  "siege": "Winchester, United States",
+  "effectif": 1839,
+  "site": "https://www.trex.com",
+  "dirigeant": "Mr. Adam Dante Zambanini (CEO, President & Director)",
+  "resume_en": "Trex Company, Inc. manufactures and sells composite decking and railing products in the United States. It offers decking products and accessories that can be used for protection against fading, staining, mold, and scratching, including Trex Transcend, which are decking products that can also be used as cladding; Trex Signature; Trex Transcend Lineage; Trex Select; Trex Enhance; Trex Hideaway fastener collection; and Trex DeckLighting, an outdoor lighting system that includes a post cap, deck rail, riser, a soffit, and a recessed deck lights. The company also offers railing products, such as Trex Signature X-Series Railing, Trex Signature aluminum railing, Trex Transcend Railing, Trex Select Railing, Trex Select T-Rail, Trex Enhance Railing; and fencing products, which includes Trex Seclusions that consists of structural posts, bottom rails, pickets, top rails, and decorative post caps.",
+  "capitalisation": 5405086720,
+  "chiffre_affaires": 1282050944,
+  "ebitda": 320712000,
+  "resultat_net": 178074000,
+  "marge_nette": 0.1389,
+  "marge_operationnelle": 0.19166,
+  "croissance_ca": 0.26,
+  "croissance_bpa": 0.075,
+  "roe": 0.17349,
+  "cours_ref": 54.085,
+  "objectif": 63.31579,
+  "recommandation": "buy",
+  "nb_analystes": 19,
+  "dette_fp": 0.21544,
+  "per": 31.263004,
+  "per_prev": 25.959095,
+  "rendement_div": 0.0,
+  "beta": 1.471,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Timken (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Timken_(entreprise)",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Timken est une entreprise américaine spécialisée dans les roulements mécaniques et la transmission de puissance , basée dans l'Ohio.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Tools & Accessories",
+  "siege": "North Canton, United States",
+  "effectif": 19000,
+  "site": "https://www.timken.com",
+  "dirigeant": "Dr. Lucian  Boldea Ph.D. (CEO, President & Director)",
+  "resume_en": "The Timken Company designs, manufactures, and sells engineered bearings and industrial motion products, and related services in the United States and internationally. The company operates in two segments, Engineered Bearings and Industrial Motion. The Engineered Bearings segment provides various bearing products, including tapered, spherical, and cylindrical roller bearings; plain bearings, metal-polymer bearings, and rod end bearings; radial, angular, and precision ball bearings; thrust and specialty ball bearings; journal bearings; and housed or mounted bearings. This segment serves wind energy, agriculture, construction, food and beverage, metals and mining, automotive and truck, aerospace, rail, and other industries under the Timken, GGB, and Fafnir brands. The Industrial Motion segment offers a portfolio of engineered products, such as industrial drives, automatic lubrication systems, linear motion products and systems, chains, belts, couplings, filtration systems, seals, and industrial clutches and brakes, as well as industrial drivetrain and bearing repairing services. This segment serves a range of industries comprising solar energy, automation, construction, agriculture and turf, passenger rail, marine, aerospace, packaging and logistics, medical, and others under the Philadelphia Gear, Cone Drive, Rollon, Nadella, Groeneveld, BEKA, Diamond, Drives, Timken Belts, Spinea, Des-Case, Lagersmit, Lovejoy, CGI, and PT Tech brands.",
+  "capitalisation": 7461890048,
+  "chiffre_affaires": 4814600192,
+  "ebitda": 862400000,
+  "resultat_net": 283200000,
+  "marge_nette": 0.058819998,
+  "marge_operationnelle": 0.13036999,
+  "croissance_ca": 0.047,
+  "croissance_bpa": 0.354,
+  "roe": 0.092659995,
+  "cours_ref": 108.71,
+  "objectif": 135.69727,
+  "recommandation": "buy",
+  "nb_analystes": 11,
+  "dette_fp": 0.6127,
+  "per": 26.908417,
+  "per_prev": 14.685203,
+  "rendement_div": 0.01347888,
+  "beta": 1.183,
+  "devise_comptes": "USD"
+ }
+}

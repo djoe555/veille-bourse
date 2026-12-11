@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "TechnipFMC",
+  "url": "https://fr.wikipedia.org/wiki/TechnipFMC",
+  "description_courte": "entreprise de l'industrie de l'énergie",
+  "langue": "fr",
+  "resume": "TechnipFMC est une entreprise multinationale du secteur de l'industrie de l'énergie basée au Royaume-Uni. L'entreprise a été formée par la fusion de FMC Technologies, aux États-Unis et de Technip, en France, qui a été annoncée en 2016 et achevée en 2017.",
+  "activites": [
+   {
+    "titre": "Organisation",
+    "texte": "TechnipFMC agit sur trois segments distincts : subsea, Offshore / Onshore et projets de surface. Ces projets comprennent l'exploration offshore de pétrole et de gaz, des plates-formes d'extraction, des raffineries de pétrole brut et des usines de pétrochimie. La société est basée à Londres, et a des sièges opérationnels à Houston et à Paris, où ses prédécesseurs avaient leur siège social. Elle dispose de 37 000 salariés de 126 nationalités et opère dans 48 pays. TechnipFMC est cotée au NYSE et à Euronext Paris, et fait partie des principaux indices boursiers, aux États-Unis, le S&P 500 et, en France, le CAC 40. Le gouvernement français détient 4 % du capital de la société."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas Equipment & Services",
+  "siege": "Newcastle upon Tyne, United Kingdom",
+  "effectif": 21975,
+  "site": "https://www.technipfmc.com",
+  "dirigeant": "Mr. Douglas J. Pferdehirt (CEO & Executive Chairman)",
+  "resume_en": "TechnipFMC plc engages in the oil and natural gas projects, technologies, systems, and services businesses in Europe, Central Asia, North America, Latin America, the Asia Pacific, Africa, the Middle East, and internationally. It operates through two segments, Subsea and Surface Technologies. The Subsea segment engages in design, engineering, procurement, manufacturing, fabrication, installation, and life of field services for subsea systems, subsea field infrastructure, and subsea pipeline systems used in oil and natural gas production and transportation. It provides subsea production systems; subsea processing systems; subsea umbilicals, risers and flowlines; vessels; drilling, installation, and intervention and plug and abandonment; maintenance, asset integrity, and production management; robotics; and subsea studio digital platform. The Surface Technologies segment designs, manufactures, and services products and systems used in land and shallow water exploration and production of oil and natural gas.",
+  "capitalisation": 22758414336,
+  "chiffre_affaires": 10668600320,
+  "ebitda": 2075800064,
+  "resultat_net": 1284300032,
+  "marge_nette": 0.12038,
+  "marge_operationnelle": 0.15639,
+  "croissance_ca": 0.094,
+  "croissance_bpa": 0.4,
+  "roe": 0.38301,
+  "cours_ref": 58.53,
+  "objectif": 75.63636,
+  "recommandation": "buy",
+  "nb_analystes": 22,
+  "dette_fp": 0.38932,
+  "per": 18.120743,
+  "per_prev": 15.375401,
+  "rendement_div": 0.0033123551,
+  "beta": 0.892,
+  "devise_comptes": "USD"
+ }
+}

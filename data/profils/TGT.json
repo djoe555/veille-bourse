@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Target Corporation",
+  "url": "https://fr.wikipedia.org/wiki/Target_Corporation",
+  "description_courte": "chaîne de grande distribution américaine",
+  "langue": "fr",
+  "resume": "Target Corporation (prononcé : [tɑːɡɪt ˈkɔːpəˈɹeɪʃən]; NYSE : TGT), située à Minneapolis dans le Minnesota est une entreprise de grande distribution. Elle est le deuxième plus gros distributeur discount et le cinquième distributeur général aux États-Unis, derrière WalMart, Home Depot, Kroger et Costco. L'entreprise se classe au 33e rang du classement Fortune 500 en 2007. Target opère sur le marché américain, et a quitté le marché canadien en janvier 2015, dont les magasins provenaient de la défunte chaîne canadienne Zellers, après trois ans d'opérations.",
+  "activites": [
+   {
+    "titre": "Filiales",
+    "texte": "L'entreprise Target a son siège sur Nicollet Mall à Minneapolis, près du site des magasins Goodfellows. L'entreprise gère sa principale filiale de distribution, sous le nom de Target. L'entreprise possède plusieurs filiales, dont : Target Financial Services (TFS) ; Target Sourcing Services/The Associated Merchandising Corporation (TSS/AMC) ; Target Commercial Interiors ; Target.com."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Discount Stores",
+  "siege": "Minneapolis, United States",
+  "effectif": 400000,
+  "site": "https://corporate.target.com",
+  "dirigeant": "Mr. Michael J. Fiddelke (CEO & Director)",
+  "resume_en": "Target Corporation operates as a general merchandise retailer in the United States. It offers apparel for women, men, young adults, kids, toddlers, and babies, as well as jewelry, accessories, and shoes; and beauty products, such as skin and bath care, cosmetics, hair care, oral care, deodorant, and shaving products. The company also provides food and beverage products comprising dry and perishable grocery, including snacks, candy, beverages, deli, bakery, meat, produce, and food service; electronics which includes video games and consoles, toys, sporting goods, entertainment, and luggage; bed and bath, home décor, school/office supplies, storage, small appliances, kitchenware, greeting cards, party supplies, furniture, lighting, home improvement, and seasonal merchandise; and household essentials, such as household cleaning, paper products, over-the-counter healthcare, vitamins and supplements, baby gear, and pet supplies. In addition, it sells merchandise through periodic design and creative partnerships, and shop-in-shop experience; and in-store amenities. The company sells its products through its stores; and digital channels, including Target.com. Target Corporation was incorporated in 1902 and is headquartered in Minneapolis, Minnesota.",
+  "capitalisation": 75245740032,
+  "chiffre_affaires": 109501997056,
+  "ebitda": 8871000064,
+  "resultat_net": 4913999872,
+  "marge_nette": 0.04488,
+  "marge_operationnelle": 0.05172,
+  "croissance_ca": 0.071,
+  "croissance_bpa": 0.755,
+  "roe": 0.29018998,
+  "cours_ref": 166.2,
+  "objectif": 172.11429,
+  "recommandation": "hold",
+  "nb_analystes": 35,
+  "dette_fp": 1.0436100000000001,
+  "per": 15.6203,
+  "per_prev": 16.999844,
+  "rendement_div": 0.027759256,
+  "beta": 0.883,
+  "devise_comptes": "USD"
+ }
+}

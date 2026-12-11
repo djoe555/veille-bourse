@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Vertex Pharmaceuticals",
+  "url": "https://fr.wikipedia.org/wiki/Vertex_Pharmaceuticals",
+  "description_courte": "entreprise pharmaceutique américaine",
+  "langue": "fr",
+  "resume": "Vertex Pharmaceuticals, Inc est un laboratoire de biotechnologie international, n°1 mondial des thérapies cellulaires, avec des traitements disponibles notamment dans la mucoviscidose et la drépanocytose. Fondé en 1989 à Cambridge, dans le Massachusetts, aux États-Unis, le siège social monde de Vertex se trouve aujourd’hui dans l’Innovation District de Boston. Son siège international est basé à Londres. Le laboratoire possède des centres de recherche et de développement et des filiales opérationnelles aux États-Unis, en Europe, au Canada, en Australie et en Amérique Latine.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Biotechnology",
+  "siege": "Boston, United States",
+  "effectif": 6400,
+  "site": "https://www.vrtx.com",
+  "dirigeant": "Dr. Reshma  Kewalramani FASN, M.D. (CEO, President & Director)",
+  "resume_en": "Vertex Pharmaceuticals Incorporated operates as a biotechnology company in the United States, Europe, and internationally. The company offers transformative medicines for people with serious diseases with a focus on specialty markets, such as cystic fibrosis (CF), sickle cell disease (SCD), transfusion dependent beta thalassemia (TDT), and acute pain. It markets TRIKAFTA/KAFTRIO for people with CF with at least one F508del mutation for 2 years of age and older; ALYFTREK for the treatment for people with CF 6 years of age and older; SYMDEKO/SYMKEVI for treatment of patients with CF 6 years of age and older; ORKAMBI for CF patients 1 year or older; and KALYDECO for the treatment of patients with 1 month or older who have CF with ivacaftor. The company also develops CASGEVY for the treatment of SCD and TDT; JOURNAVX for the treatment of acute pain in adults; VX-522, a CFTR mRNA therapeutic designed to treat the underlying cause of CF, which is in Phase 1/2 clinical trial; inaxaplin for the treatment of APOL1-mediated kidney disease, which is in single Phase 2 trial; VX-264 for treating Type 1 Diabetes; VX-670 for the treatment of myotonic dystrophy type 1; and VX-407, a small molecule corrector for the treatment of autosomal dominant polycystic kidney disease.",
+  "capitalisation": 133213765632,
+  "chiffre_affaires": 12951600128,
+  "ebitda": 5100800000,
+  "resultat_net": 3975899904,
+  "marge_nette": 0.30698,
+  "marge_operationnelle": 0.37792,
+  "croissance_ca": 0.118,
+  "croissance_bpa": -0.39,
+  "roe": 0.20802,
+  "cours_ref": 525.42,
+  "objectif": 595.7857,
+  "recommandation": "buy",
+  "nb_analystes": 28,
+  "dette_fp": 0.30986,
+  "per": 34.184776,
+  "per_prev": 26.380266,
+  "rendement_div": 0.0,
+  "beta": 0.309,
+  "devise_comptes": "USD"
+ }
+}

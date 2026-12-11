@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Visteon",
+  "url": "https://fr.wikipedia.org/wiki/Visteon",
+  "description_courte": "entreprise",
+  "langue": "fr",
+  "resume": "Visteon est un équipementier automobile américain, spécialisé dans la conception et la fabrication de systèmes de climatisation, d'éclairage et de composants électroniques pour automobiles.",
+  "activites": [
+   {
+    "titre": "Implantations",
+    "texte": "Le siège social du groupe se trouve à Van Buren Township, Michigan. L'entreprise est implantée dans 27 pays. Les sites européens de production sont : Palmela (Portugal) Vladimir (Russie) Námestovo (Slovaquie) Bir El Bey (Tunisie) : ce site dépend de la division européenne du groupe Le site de La Ferté-Bernard (France) a été acheté par AIAC pour créer la société BeLink Solutions en 2018."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Auto Parts",
+  "siege": "Van Buren, United States",
+  "effectif": 10500,
+  "site": "https://www.visteon.com",
+  "dirigeant": "Mr. Sachin S. Lawande (President, CEO & Director)",
+  "resume_en": "Visteon Corporation, an automotive technology company, engages in the design, manufacture, and sale of automotive electronics and connected car solutions for vehicle manufacturers. It provides instrument clusters, including analog gauge clusters for 2-D and 3-D display-based devices; information displays that integrate a range of user interface technologies and graphics management capabilities, such as active privacy, TrueColor enhancement, local dimming, cameras, optics, haptic feedback, and light effects; and infotainment and connected car solutions, including scalable Android infotainment for seamless connectivity, as well as onboard artificial intelligence-based voice assistants with natural language understanding. It offers display audio and embedded infotainment platform that enables third-party developers to create apps through a software development kit and software simulation of the target hardware system; and wired and wireless battery management systems; and power electronics units. In addition, the company provides SmartCore, an automotive-grade, integrated domain controller; SmartCore Runtime, a middleware enabling communication between domains and apps to be shown on any display; and SmartCore Studio, a PC-based configuration tool to generate hypervisor configurations. Further, it offers CognitoAI, an in-house, automotive-grade A.I.",
+  "capitalisation": 2193817600,
+  "chiffre_affaires": 3832000000,
+  "ebitda": 323000000,
+  "resultat_net": 159000000,
+  "marge_nette": 0.041490003,
+  "marge_operationnelle": 0.055320002,
+  "croissance_ca": 0.058,
+  "roe": 0.109189995,
+  "cours_ref": 88.79,
+  "objectif": 107.63636,
+  "recommandation": "buy",
+  "nb_analystes": 11,
+  "dette_fp": 0.30661,
+  "per": 24.19346,
+  "per_prev": 9.035265,
+  "rendement_div": 0.015918136,
+  "beta": 1.202,
+  "devise_comptes": "USD"
+ }
+}

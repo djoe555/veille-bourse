@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Tractor Supply Company",
+  "url": "https://en.wikipedia.org/wiki/Tractor_Supply_Company",
+  "description_courte": "American retail chain",
+  "langue": "en",
+  "resume": "Tractor Supply Company (also known as TSCO or TSC), founded in 1938, is an American chain store that sells home improvement, agriculture, lawn and garden maintenance, livestock, equine and pet care equipment and supplies. It caters to farmers, ranchers, pet owners, and landowners. As of 2026, the company had 2,446 stores. It is based in Brentwood, Tennessee. It is publicly traded on the Nasdaq under the symbol TSCO and is a Fortune 500 company.",
+  "activites": [
+   {
+    "titre": "Products",
+    "texte": "Tractor Supply carries between 15,500 and 20,000 products in store, including work and recreational clothing, lawn and garden tools, home goods, fencing, truck beds, chicken coops, pet food, and feed for farm animals. Around 15 percent of in-store products are unique to each store's region. Online, the company offers thirteen product categories and sells between 125,000 and 150,000 products. In 2020, the livestock and pet products category accounted for 47 percent of the company's sales. Two categories tied for second-highest sales with 21 percent each: hardware, tools, truck and towing products; and seasonal products such as lawn and garden equipment, gifts, and toys. They were followed by clothing and footwear with 7 percent and agricultural products with 4 percent of sales. Tractor Supply's exclusive brands represented 29 percent of their total sales in 2021."
+   },
+   {
+    "titre": "Acquisitions and subsidiaries",
+    "texte": "In 2002, Tractor Supply was part of a group (also including four liquidation firms) that purchased some of the leases of the bankrupt Quality Stores, a Michigan-based company. The company operated over 300 stores in 30 states under the names CT Farm & Country; Country General; Quality Farm & Fleet; County Post; Central Farm and Fleet, and FISCO. In September 2016, Tractor Supply acquired Petsense, a small-box specialty retailer of pet supplies primarily located in small and mid-size communities. In February 2021, the company announced that it would acquire Orscheln Farm & Home for $297 million. The acquisition was approved by the Federal Trade Commission in October 2022 on the condition that 85 of the locations to be acquired would be divested. Tractor Supply sold 73 stores to Bomgaars Supply and 12 stores to Burcheit Enterprises."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Specialty Retail",
+  "siege": "Brentwood, United States",
+  "effectif": 54000,
+  "site": "https://www.tractorsupply.com",
+  "dirigeant": "Mr. Harry A. Lawton III (President, CEO & Director)",
+  "resume_en": "Tractor Supply Company operates as a rural lifestyle retailer in the United States. The company provides various merchandise, including livestock and equine feed and equipment, poultry, fencing, and sprayers and chemicals; companion animal products, such as food, treats, and equipment for dogs, cats, and other small animals, as well as dog wellness products; seasonal and recreation products comprising tractors and riders, lawn and garden, bird feeding, power equipment, and other recreational products; truck, tool, and hardware products, such as truck accessories, trailers, generators, lubricants, batteries, and hardware and tools; and clothing, gift, and décor products consist of clothing, footwear, toys, snacks, and decorative merchandise. It offers its products under the 4health, Paws & Claws, American Farmworks, Producer's Pride, Bit & Bridle, Red Shed, Blue Mountain, Redstone, C.E. Schmidt, Retriever, Country Lane, Ridgecut, Countyline, Royal Wing, Country Tuff, Strive, Dumor, Traveller, Farm Table, Treeline, Groundwork, TSC Tractor Supply Co, Huskee, Untamed, JobSmart, and Impeckable brand names. The company operates its retail stores under the Tractor Supply Company, Petsense by Tractor Supply, and Orscheln Farm and Home names; and operates websites under the TractorSupply.com and Petsense.com names. It sells its products to recreational farmers, ranchers, and others. Tractor Supply Company was founded in 1938 and is based in Brentwood, Tennessee.",
+  "capitalisation": 18476781568,
+  "chiffre_affaires": 15942134784,
+  "ebitda": 1905319040,
+  "resultat_net": 977316992,
+  "marge_nette": 0.061300002,
+  "marge_operationnelle": 0.08701,
+  "croissance_ca": 0.051,
+  "croissance_bpa": -0.121,
+  "roe": 0.37347,
+  "cours_ref": 35.63,
+  "objectif": 37.39286,
+  "recommandation": "buy",
+  "nb_analystes": 28,
+  "dette_fp": 2.52586,
+  "per": 19.155914,
+  "per_prev": 17.318815,
+  "rendement_div": 0.027448714,
+  "beta": 0.427,
+  "devise_comptes": "USD"
+ }
+}

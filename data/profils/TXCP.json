@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Texas Capital Bank",
+  "url": "https://en.wikipedia.org/wiki/Texas_Capital_Bank",
+  "description_courte": "Commercial bank",
+  "langue": "en",
+  "resume": "Texas Capital Bank is a bank headquartered in Dallas, Texas. The bank has branches located in every major city in Texas. Its parent bank holding company is Texas Capital Bancshares. It also operates an online-only banking division, Bask Bank.",
+  "activites": [
+   {
+    "titre": "Services",
+    "texte": "The bank primarily serves clients and operates full-service locations in Austin, Dallas, Fort Worth, Houston, and San Antonio metropolitan areas of Texas. It also has an executive office in New York. As of March 2023, the company held $28.4 billion in assets and had around 2,200 employees. The bank offers many business deposit products and services, as well as other treasury management services and consumer deposit products. The company also provides commercial loans and financing for corporate purposes, and personal wealth management and trust services. It also has an online-only banking division, Bask Bank, with perks focusing on frequent airline fliers. It operates a nonprofit arm called Texas Capital Bank Foundation."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "Dallas, United States",
+  "effectif": 1785,
+  "site": "https://texascapitalbank.com",
+  "dirigeant": "Mr. Robert C. Holmes (Chairman, President & CEO)",
+  "resume_en": "Texas Capital Bancshares, Inc. operates as the bank holding company for Texas Capital Bank, is a full-service financial services firm that delivers customized solutions to businesses, entrepreneurs, and individual customers. The company offers commercial banking; consumer banking; investment banking solutions, including capital markets, mergers and acquisitions, and syndicated finance, as well as financial sponsor coverage, capital solutions, and institutional services; and wealth management services, such as investment management, financial planning, lockbox and insurance, securities-based lending, estate planning, and business succession, as well as philanthropic, trustee and executor, custom credit, and depository services. It also provides deposit accounts, analyzed accounts, commercial card, SBA and business loans, packaged solutions, and merchant services; liquidity and investments, working capital, international trade and payment, and treasury and credit products; and commercial real estate, homebuilder and community, and mortgage finance. In addition, the company offers payables and receivables management; online and mobile banking; term loans and lines of credit, equipment finance and lease, acquisition finance, and asset-based lending; private wealth advisory solutions; and checking and savings accounts, debit and credit cards, and certificates of deposit, as well as ETF and funds management services.",
+  "capitalisation": 3635653632,
+  "chiffre_affaires": 1281588992,
+  "resultat_net": 345849984,
+  "marge_nette": 0.28332,
+  "marge_operationnelle": 0.38341,
+  "croissance_ca": 0.034,
+  "croissance_bpa": 0.046,
+  "roe": 0.10193,
+  "cours_ref": 85.685,
+  "objectif": 106.23077,
+  "recommandation": "hold",
+  "nb_analystes": 13,
+  "per": 11.013495,
+  "per_prev": 10.218087,
+  "rendement_div": 0.004626952,
+  "beta": 0.639,
+  "devise_comptes": "USD"
+ }
+}

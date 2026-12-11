@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "U.S. Bancorp",
+  "url": "https://fr.wikipedia.org/wiki/U.S._Bancorp",
+  "description_courte": "banque américaine",
+  "langue": "fr",
+  "resume": "U.S. Bancorp est en 2020 la 5e plus grande banque des États-Unis. Son siège est à Minneapolis dans le Minnesota. Elle emploie plus de 65 000 personnes.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "Minneapolis, United States",
+  "effectif": 70000,
+  "site": "https://www.usbank.com",
+  "dirigeant": "Ms. Gunjan  Kedia (President, CEO & Chairman)",
+  "resume_en": "U.S. Bancorp, a financial services holding company, provides various financial services to individuals, businesses, institutional organizations, governmental entities, and other financial institutions in the United States. The company operates through Wealth, Corporate, Commercial and Institutional Banking; Consumer and Business Banking; Payment Services; and Treasury and Corporate Support segments. It offers depository services, including checking accounts, savings accounts, and time certificate contracts; and lending services, such as traditional credit products and credit card services, lease financing and import/export trade, agricultural finance, asset-backed lending, and other products. The company also provides cash management, capital markets, and trust and investment management services; and ancillary services comprising capital markets, treasury management, and receivable lock-box collection services to corporate and governmental entity customers. In addition, it offers asset management and fiduciary services for individuals, estates, foundations, business corporations, and charitable organizations; and investment and insurance products to its customers principally within its domestic markets, as well as fund administration services to mutual and other funds. Further, the company provides corporate and purchasing card, and corporate trust services; and credit card services, merchant and ATM processing, mortgage banking, insurance, brokerage and leasing services.",
+  "capitalisation": 82849955840,
+  "chiffre_affaires": 27886000128,
+  "resultat_net": 7999000064,
+  "marge_nette": 0.30010998,
+  "marge_operationnelle": 0.39266998,
+  "croissance_ca": 0.084,
+  "croissance_bpa": 0.102,
+  "roe": 0.12843001,
+  "cours_ref": 53.17,
+  "objectif": 68.61364,
+  "recommandation": "buy",
+  "nb_analystes": 22,
+  "per": 10.3443575,
+  "per_prev": 9.069633,
+  "rendement_div": 0.03931112,
+  "beta": 1.018,
+  "devise_comptes": "USD"
+ }
+}

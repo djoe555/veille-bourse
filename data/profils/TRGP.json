@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Targa Resources",
+  "url": "https://en.wikipedia.org/wiki/Targa_Resources",
+  "description_courte": "Midstream energy company",
+  "langue": "en",
+  "resume": "Targa Resources Corp. is a Fortune 500 company based in Houston, Texas. Targa, a midstream energy infrastructure corporation, is one of the largest infrastructure companies delivering natural gas and natural gas liquids in the United States. Their operations are based largely, though not entirely, on the Gulf Coast, particularly in Texas and Louisiana. Matthew J. Meloy has been Chief Executive Officer since 2020.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas Midstream",
+  "siege": "Houston, United States",
+  "effectif": 3570,
+  "site": "https://www.targaresources.com",
+  "dirigeant": "Mr. Matthew J. Meloy (CEO & Director)",
+  "resume_en": "Targa Resources Corp., together with its subsidiaries, owns, operates, acquires, and develops a portfolio of complementary domestic infrastructure assets in North America. It operates in two segments, Gathering and Processing, and Logistics and Transportation. The company is involved in gathering, compressing, treating, processing, transporting, and selling natural gas; storing, fractionating, treating, transporting, and selling natural gas liquids (NGL) and NGL products, including services to liquefied petroleum gas exporters; and gathering, storing, terminaling, purchasing, and selling crude oil. It is involved in the purchase and resale of NGL products; and sale of propane, as well as provision of related logistics services to multi-state retailers, independent retailers, and other end-users. In addition, the company offers NGL balancing services; and transportation services to refineries and petrochemical companies in the Gulf Coast area, as well as purchases, markets, and resells natural gas. The company also leased and owned railcars, tractors, vacuum trucks and pressurized NGL barges. Targa Resources Corp. was incorporated in 2005 and is headquartered in Houston, Texas.",
+  "capitalisation": 62915276800,
+  "chiffre_affaires": 18188900352,
+  "ebitda": 5824000000,
+  "resultat_net": 2434800128,
+  "marge_nette": 0.13455,
+  "marge_operationnelle": 0.22513,
+  "croissance_ca": 0.349,
+  "croissance_bpa": 0.382,
+  "roe": 0.73421997,
+  "cours_ref": 293.36,
+  "objectif": 342.22223,
+  "recommandation": "strong_buy",
+  "nb_analystes": 18,
+  "dette_fp": 5.01048,
+  "per": 25.96106,
+  "per_prev": 23.76774,
+  "rendement_div": 0.015442132,
+  "beta": 0.773,
+  "devise_comptes": "USD"
+ }
+}

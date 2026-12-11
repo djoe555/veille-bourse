@@ -1,0 +1,29 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Residential",
+  "siege": "Chicago, United States",
+  "effectif": 3011,
+  "site": "https://www.vivmarkresidential.com",
+  "dirigeant": "Mr. Benjamin W. Schall (President, CEO & Member of the Board of Trustees)",
+  "resume_en": "Vivmark Residential focused on building, buying, and managing high-quality apartment communities across major U.S. metro areas. The company owns or held investments in more than 184,000 rental apartments across premier U.S. markets and over 11,100 apartments under construction. Vivmark Residential based in Chicago, Illinois.",
+  "capitalisation": 51345895424,
+  "chiffre_affaires": 3504992000,
+  "ebitda": 2071750016,
+  "resultat_net": -89321000,
+  "marge_nette": -0.02538,
+  "marge_operationnelle": 0.13532,
+  "croissance_ca": 0.551,
+  "roe": -0.0039399997,
+  "cours_ref": 66.27,
+  "objectif": 72.59048,
+  "recommandation": "buy",
+  "nb_analystes": 21,
+  "dette_fp": 0.47605,
+  "per_prev": -346.47357,
+  "rendement_div": 0.010690389,
+  "beta": 0.465,
+  "devise_comptes": "USD"
+ }
+}

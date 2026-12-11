@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "XPO",
+  "url": "https://fr.wikipedia.org/wiki/XPO",
+  "description_courte": "entreprise de transport américaine",
+  "langue": "fr",
+  "resume": "XPO, ou jusqu'en 2022 XPO Logistics, est une entreprise américaine de logistique fondée en 1989. Le siège social de la compagnie est situé à Greenwich dans le Connecticut. Elle compte trois divisions : transport / chaîne d'approvisionnement / air et mer.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Trucking",
+  "siege": "Greenwich, United States",
+  "effectif": 38000,
+  "site": "https://www.xpo.com",
+  "dirigeant": "Mr. Mario A. Harik (CEO & Chairman of the Board)",
+  "resume_en": "XPO, Inc., together with its subsidiaries, provides freight transportation services in the United States, North America, France, the United Kingdom, and rest of Europe. The company operates in two segments, North American Less-Than-Truckload (LTL) and European Transportation. The North American LTL segment provides shippers with geographic density and day-definite domestic and cross-border services to the U.S., Mexico, Canada, and the Caribbean. The European Transportation segment offers dedicated truckload, LTL, truck brokerage, managed transportation, last mile, freight forwarding, and warehousing and multimodal solutions to an extensive base of customers within the consumer, trade, and industrial markets. The company was formerly known as XPO Logistics, Inc. and changed its name to XPO, Inc. in December 2022. The company was founded in 1989 and is based in Greenwich, Connecticut.",
+  "capitalisation": 22540976128,
+  "chiffre_affaires": 8833999872,
+  "ebitda": 1470000000,
+  "resultat_net": 503000000,
+  "marge_nette": 0.056939997,
+  "marge_operationnelle": 0.10629,
+  "croissance_ca": 0.124,
+  "croissance_bpa": 1.25,
+  "roe": 0.26544002,
+  "cours_ref": 193.47,
+  "objectif": 223.04349,
+  "recommandation": "buy",
+  "nb_analystes": 23,
+  "dette_fp": 2.01318,
+  "per": 45.522354,
+  "per_prev": 28.157187,
+  "rendement_div": 0.0,
+  "beta": 1.694,
+  "devise_comptes": "USD"
+ }
+}

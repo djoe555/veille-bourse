@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Western Digital",
+  "url": "https://fr.wikipedia.org/wiki/Western_Digital",
+  "description_courte": "enterprise",
+  "langue": "fr",
+  "resume": "Western Digital Corporation, également désigné par son sigle WD ou WDC, est une société américaine de fabrication de matériel informatique. Elle a été fondée en 1970 et a commencé à concevoir et fabriquer des disques durs en 1988. Western Digital est réputé pour avoir sorti le seul disque dur SATA grand public tournant à 10 000 tr/min : le WD Raptor, suivi par le VelociRaptor.",
+  "activites": [
+   {
+    "titre": "Gammes de produits",
+    "texte": "WD Green : Disque dur pour Ordinateur avec peu de besoin WD Blue : Disque dur pour Ordinateur de bureaux WD Black : Disque dur pour Ordinateur Gaming WD Red : Disque dur pour NAS WD Purple : Disque dur pour Vidéosurveillance WD Gold : Disque dur pour Centre de donnée"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Computer Hardware",
+  "siege": "San Jose, United States",
+  "effectif": 40000,
+  "site": "https://www.westerndigital.com",
+  "dirigeant": "Mr. Tiang Yew  Tan (CEO & Director)",
+  "resume_en": "Western Digital Corporation engages in the development, manufacture, and sale of data storage devices and solutions based on hard disk drive (HDD) technology in the United States, Asia, Europe, the Middle East, and Africa. The company offers internal HDDs, data center drives, data center platforms, external drives, portable drives, NAS for home and office, and accessories. It sells its data storage devices and solutions through its computer sales personnel, dealers, distributors, retailers, and subsidiaries. The company has a collaboration with Open Quantum Design for the development of quantum error correction technology and related systems to advance reliable quantum computing. Western Digital Corporation was founded in 1970 and is headquartered in San Jose, California.",
+  "capitalisation": 112892149760,
+  "chiffre_affaires": 14481999872,
+  "ebitda": 6312000000,
+  "resultat_net": 9912999936,
+  "marge_nette": 0.69196,
+  "marge_operationnelle": 0.40884998,
+  "croissance_ca": 0.555,
+  "croissance_bpa": 0.509,
+  "roe": 1.29596,
+  "cours_ref": 301.59,
+  "objectif": 569.5,
+  "recommandation": "strong_buy",
+  "nb_analystes": 24,
+  "dette_fp": 0.09863,
+  "per": 10.60816,
+  "per_prev": 7.597659,
+  "rendement_div": 0.0018534745,
+  "beta": 2.37,
+  "devise_comptes": "USD"
+ }
+}

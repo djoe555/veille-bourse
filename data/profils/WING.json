@@ -1,0 +1,46 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Wingstop",
+  "url": "https://en.wikipedia.org/wiki/Wingstop",
+  "description_courte": "American restaurant company",
+  "langue": "en",
+  "resume": "Wingstop Inc. is an American international fast food chain that primarily sells Buffalo wings. The restaurant chain was founded in 1994 in Garland, Texas, and began offering franchises in 1997. As of 2026, Wingstop had over 3,000 restaurants around the world. The chain is headquartered in Dallas, Texas. In 2003, the chain was acquired by Gemini Investors, which sold it to Roark Capital Group in 2010. Wingstop went public in 2015.",
+  "activites": [
+   {
+    "titre": "International operations",
+    "texte": "Wingstop opened its first international restaurant in Mexico in 2010. In April 2013, Wingstop announced that they are opening the first store in Southeast Asia, starting in Singapore. In February 2014, Wingstop announced the opening of stores in the Philippines. The first Philippine store opened in June 2014. In the same month, plans were announced for Wingstop to open in Indonesia with 100 stores by 2021. Franchises began opening in London, UK in 2018 and have now grown to 20 locations in the Greater London area. Originally introduced to England by Lemon Pepper Holdings, the majority stakeholder in the franchise is now Sixth Street Partners - the same investment firm that owns the Far West Services franchises on the US West Coast. In 2021, Wingstop made an agreement with JPK Capital to develop 100 Wingstop locations in Canada. The first restaurant in Canada opened in June 2022."
+   },
+   {
+    "titre": "Products",
+    "texte": "Wingstop's menu includes a wide range of chicken products such as bone-in and boneless wings, chicken tenders, and fried chicken sandwiches. There are 13 wing sauces, with some sauces available for limited periods as part of marketing efforts. Sides include fries, fried corn, and veggie sticks (carrots and/or celery). Sauces include ranch, blue cheese, honey mustard, and cheese sauce. The menu also includes chocolate brownies as a dessert option."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Restaurants",
+  "siege": "Dallas, United States",
+  "effectif": 345,
+  "site": "https://www.wingstop.com",
+  "dirigeant": "Mr. Michael J. Skipworth CPA (President, CEO & Director)",
+  "resume_en": "Wingstop Inc., together with its subsidiaries, franchises and operates restaurants under the Wingstop brand in United States, Australia, Bahrain, Kuwait, Puerto Rico, Saudi Arabia, and The Netherlands. Its restaurants provides classic wings, boneless wings, tenders, and hand-sauced-and-tossed in various flavors, as well as chicken sandwiches, fries, and hand-cut carrots and celery that are cooked-to-order. The company was founded in 1994 and is headquartered in Dallas, Texas.",
+  "capitalisation": 4225157888,
+  "chiffre_affaires": 730113984,
+  "ebitda": 236471008,
+  "resultat_net": 117036000,
+  "marge_nette": 0.1603,
+  "marge_operationnelle": 0.28355,
+  "croissance_ca": 0.053,
+  "croissance_bpa": 0.049,
+  "cours_ref": 156.18,
+  "objectif": 184.92,
+  "recommandation": "none",
+  "nb_analystes": 25,
+  "per": 36.57611,
+  "per_prev": 31.166685,
+  "rendement_div": 0.008240654,
+  "beta": 1.709,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Thor Industries",
+  "url": "https://fr.wikipedia.org/wiki/Thor_Industries",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Thor Industries est une entreprise américaine spécialisée dans la construction de camping-cars.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Recreational Vehicles",
+  "siege": "Elkhart, United States",
+  "effectif": 19500,
+  "site": "https://www.thorindustries.com",
+  "dirigeant": "Mr. Robert W. Martin (President, CEO & Director)",
+  "resume_en": "THOR Industries, Inc. manufactures and sells recreational vehicles (RVs), and related parts and accessories in the United States, Germany, rest of Europe, Canada, and internationally. It operates through three segments: North American Towable Recreational Vehicles; North American Motorized Recreational Vehicles; and European Recreational Vehicles. The company offers travel trailers and motorhomes; Class A, Class C and Class B motorhomes; and fifth wheels under the Airstream Classic, Globetrotter, International, Tradewind, Flying Cloud, Caravel, Bambi, World Traveler, Basecamp, Interstate, Atlas, Rangeline, Jay Flight, Jay Feather, Eagle, Pinnacle, Colt, Range Lite, 3X, Prowler, North Trail, Big Horn, Odyssey, Esteem, Emblem, Insignia, Montana, Springdale, Hideout, Sprinter, Arcadia, Bullet, Fuzion, Raptor, Reign, Passport, Sprout, Cougar, Coleman, Kodiak, Aspen Trail, Astoria, Voltage, Colorado, Sunset Trail, Zinger, Redwood, Classic, Sportsmen, Connect, Ridgeway, Durango, Durango Gold, Sportster X, Sienna, Sonic, Stratus, and SportTrek brands.",
+  "capitalisation": 3569346304,
+  "chiffre_affaires": 9344926720,
+  "ebitda": 424888992,
+  "resultat_net": 157310000,
+  "marge_nette": 0.01683,
+  "marge_operationnelle": 0.017,
+  "croissance_ca": -0.11,
+  "croissance_bpa": -0.932,
+  "roe": 0.03621,
+  "cours_ref": 68.935,
+  "objectif": 79.0,
+  "recommandation": "hold",
+  "nb_analystes": 12,
+  "dette_fp": 0.21398,
+  "per": 20.39497,
+  "per_prev": 14.472777,
+  "rendement_div": 0.03036053,
+  "beta": 1.509,
+  "devise_comptes": "USD"
+ }
+}

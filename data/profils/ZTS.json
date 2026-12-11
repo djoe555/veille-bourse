@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Zoetis",
+  "url": "https://fr.wikipedia.org/wiki/Zoetis",
+  "description_courte": "entreprise pharmaceutique vétérinaire américaine",
+  "langue": "fr",
+  "resume": "Zoetis est une entreprise pharmaceutique vétérinaire américaine, qui produit des médicaments vétérinaires, et notamment des vaccins. D'après le magazine Challenges, en janvier 2017, elle est l'entreprise n°1 mondial dans son secteur. Elle est spécialisée dans 8 espèces (bovins allaitants et laitiers, ovins, porcs, volailles, poissons, chats, chiens et chevaux). Elle fait partie des entreprises clientes des fermes à sang sud-américaines, accusées de cruauté envers les animaux.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Drug Manufacturers - Specialty & Generic",
+  "siege": "Parsippany, United States",
+  "effectif": 14500,
+  "site": "https://www.zoetis.com",
+  "dirigeant": "Ms. Kristin C. Peck (CEO & Director)",
+  "resume_en": "Zoetis Inc. engages in the discovery, development, manufacture, and commercialization of medicines, vaccines, diagnostic products and services, biodevices, genetic tests, and precision animal health solutions for the animal health industry in the United States and internationally. The company commercializes products primarily across companion animals comprising dogs, cats, and horses; and species, including livestock, such as cattle, swine, poultry, fish, and sheep. It also offers parasiticides, vaccines, dermatology, anti-infectives, pain and sedation, other pharmaceutical, and animal health diagnostics. In addition, the company provides animal health diagnostics, including point-of-care diagnostic products, instruments and reagents, rapid immunoassay tests, reference laboratory kits and services, and blood glucose monitors; and other non-pharmaceutical products, which include nutritionals, as well as products and services in biodevices, genetic tests, and precision animal health. It markets its products to veterinarians, livestock producers, and pet owners. The company has collaborated with Blacksmith Medicines, Inc. to discover and develop novel antibiotics for animal health. Zoetis Inc. was incorporated in 2012 and is headquartered in Parsippany, New Jersey.",
+  "capitalisation": 33551556608,
+  "chiffre_affaires": 9493999616,
+  "ebitda": 4032000000,
+  "resultat_net": 2507000064,
+  "marge_nette": 0.26406,
+  "marge_operationnelle": 0.37908,
+  "croissance_ca": -0.013,
+  "croissance_bpa": -0.118,
+  "roe": 0.57626,
+  "cours_ref": 82.575,
+  "objectif": 90.07692,
+  "recommandation": "hold",
+  "nb_analystes": 13,
+  "dette_fp": 2.8026,
+  "per": 14.043366,
+  "per_prev": 12.957433,
+  "rendement_div": 0.025543876,
+  "beta": 0.658,
+  "devise_comptes": "USD"
+ }
+}

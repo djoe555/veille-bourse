@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Western Alliance Bancorporation",
+  "url": "https://en.wikipedia.org/wiki/Western_Alliance_Bancorporation",
+  "description_courte": "Bank holding company headquartered in Phoenix",
+  "langue": "en",
+  "resume": "Western Alliance Bancorporation is a regional bank holding company headquartered in Phoenix. It is on the list of largest banks in the United States and is ranked 97th on the Forbes list of America's Best Banks. The company's banking subsidiaries include Alliance Association Bank, a commercial bank specializing in homeowner associations in Arizona; Alliance Bank of Arizona, a retail bank; Bank of Nevada, a retail bank in Clark County, Nevada; Bridge Bank, a commercial bank in the San Francisco Bay Area with loan production offices in nine states; First Independent Bank, a retail bank in western Nevada, and Torrey Pines Bank, a retail bank in Southern California. Western Alliance also owns AmeriHome Mortgage, a mortgage loan company.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "Phoenix, United States",
+  "effectif": 3769,
+  "site": "https://www.westernalliancebancorporation.com",
+  "dirigeant": "Mr. Kenneth A. Vecchione (Chairman, President & CEO)",
+  "resume_en": "Western Alliance Bancorporation operates as the bank holding company for Western Alliance Bank that provides various banking products and related services primarily in Arizona, California, and Nevada. It operates through Commercial and Consumer Related segments. The company offers deposit products, including demand deposit, checking, savings, and money market accounts, as well as fixed-rate and fixed maturity certificates of deposit accounts; treasury management products and services to small and middle-market businesses, specialized banking services to sophisticated commercial institutions and investors; and residential mortgage products and services. It also provides commercial and industrial loan products, such as working capital lines of credit, loans to technology companies, inventory and accounts receivable lines, mortgage warehouse lines, equipment loans and leases, and other commercial loans; commercial real estate loans, which are secured by multifamily residential properties, professional offices, industrial facilities, retail centers, hotels, and other commercial properties; construction and land development loans for single family and multifamily residential projects, industrial/warehouse properties, office buildings, retail centers, medical office facilities, and residential lot developments; and consumer loans.",
+  "capitalisation": 6736936960,
+  "chiffre_affaires": 3563099904,
+  "resultat_net": 987200000,
+  "marge_nette": 0.28065002,
+  "marge_operationnelle": 0.38009,
+  "croissance_ca": 0.089,
+  "croissance_bpa": 0.075,
+  "roe": 0.13153,
+  "cours_ref": 62.64,
+  "objectif": 89.27778,
+  "recommandation": "buy",
+  "nb_analystes": 18,
+  "per": 6.944567,
+  "per_prev": 5.8731093,
+  "rendement_div": 0.026658203,
+  "beta": 1.425,
+  "devise_comptes": "USD"
+ }
+}

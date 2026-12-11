@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Ulta Beauty",
+  "url": "https://fr.wikipedia.org/wiki/Ulta_Beauty",
+  "description_courte": "enterprise",
+  "langue": "fr",
+  "resume": "Ulta Beauty est une entreprise américaine spécialisée dans la distribution de produits de beauté. En mai 2014, l'entreprise a réalisé des ventes évaluées à 713.8 millions de dollars.",
+  "activites": [
+   {
+    "titre": "Implantations",
+    "texte": "Ulta Beauty opère actuellement uniquement aux États-Unis. Au 28 janvier 2023, Ulta exploite 1 355 magasins dans tous les 50 États, dont environ 250 de ces magasins sont situés à l'intérieur de magasins Target. Ulta Beauty possède 168 magasins de détail en Californie, le plus grand nombre dans un État."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Specialty Retail",
+  "siege": "Bolingbrook, United States",
+  "effectif": 21382,
+  "site": "https://www.ulta.com",
+  "dirigeant": "Ms. Kecia L. Steelman (President, CEO & Director)",
+  "resume_en": "Ulta Beauty, Inc. operates as a specialty beauty retailer in the United States, Mexico, and Kuwait. The company offers branded and private label beauty products, including cosmetics, fragrance, haircare, skincare, bath and body products, professional hair products, and salon styling tools through its Ulta Beauty stores, shop-in-shops, Ulta.com website, and its mobile applications. It also provides wellness products. The company was formerly known as ULTA Salon, Cosmetics & Fragrance, Inc. and changed its name to Ulta Beauty, Inc. in January 2017. Ulta Beauty, Inc. was incorporated in 1990 and is based in Bolingbrook, Illinois.",
+  "capitalisation": 27107313664,
+  "chiffre_affaires": 13179385856,
+  "ebitda": 1976659968,
+  "resultat_net": 1230829056,
+  "marge_nette": 0.093389995,
+  "marge_operationnelle": 0.12523,
+  "croissance_ca": 0.078,
+  "croissance_bpa": 0.148,
+  "roe": 0.47666,
+  "cours_ref": 645.625,
+  "objectif": 696.2,
+  "recommandation": "buy",
+  "nb_analystes": 25,
+  "dette_fp": 1.16988,
+  "per": 22.878279,
+  "per_prev": 19.94001,
+  "rendement_div": 0.0,
+  "beta": 0.826,
+  "devise_comptes": "USD"
+ }
+}

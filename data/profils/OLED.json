@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Universal Display Corporation",
+  "url": "https://en.wikipedia.org/wiki/Universal_Display_Corporation",
+  "description_courte": "Developer and manufacturer of OLED technologies",
+  "langue": "en",
+  "resume": "Universal Display Corporation is a developer and manufacturer of organic light emitting diode (OLED) technologies and materials, and it is a provider of services to the display and lighting industries. Founded in 1994, the company currently owns or has license rights to more than 6,500 issued and pending patents worldwide for the commercialization of phosphorescent based OLEDs and also flexible, transparent and stacked OLEDs - for both display and lighting applications. Its phosphorescent OLED technologies and materials are licensed and supplied to companies such as Samsung, LG, AU Optronics CMEL, Pioneer, Panasonic Idemitsu OLED lighting and Konica Minolta. UDC is working with many other companies, including Sony, DuPont and Novaled. In 2009, UDC claimed that \"virtually all AMOLEDs on the market use our technology\". Based in Ewing, New Jersey, with international offices in Ireland, South Korea, Hong Kong, Japan and Taiwan, Universal Display works with a network of organizations, including Princeton University, the University of Southern California, the University of Michigan, and PPG Industries. UDC has been subject to a number of patent disputes. The patents however have been upheld as valid. In November 2025, it was announced UDC had acquired emissive OLED patent assets from the Darmstadt-headquartered science and technology company, Merck KGaA for an undisclosed amount.",
+  "activites": [
+   {
+    "titre": "Products that use UDC technology",
+    "texte": "Apple began using OLED panels in its watches in 2015 and in its laptops in 2016 with the introduction of an OLED touchbar to the MacBook Pro. In 2017, Apple announced the introduction of their tenth anniversary iPhone X with their own optimized OLED display licensed from Universal Display Corporation. All subsequent iPhones have had OLED displays. Apple has also expanded the use of OLED displays into iPads and also future MacBooks The Korea Times claimed that Google's wearable display headset Google Glass would use OLED microdisplays made by Samsung Display, with licensed technology from Universal Display. Sony have announced the 3rd generation of their Heads Up Micro-Displays (HMD) using OLED panels from UDC."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Electronic Components",
+  "siege": "Ewing, United States",
+  "effectif": 469,
+  "site": "https://oled.com",
+  "dirigeant": "Mr. Steven V. Abramson (President, CEO & Director)",
+  "resume_en": "Universal Display Corporation engages in the research, development, and commercialization of organic light emitting diode (OLED) technologies and materials for use in display and solid-state lighting applications. It offers phosphorescent organic light-emitting diode (PHOLED) technologies and materials for displays and lighting products under the UniversalPHOLED brand. The company also offers FOLED that are flexible OLEDs for the fabrication of OLEDs on flexible substrates; and OVJP, an organic vapor jet printing technology. In addition, it provides technology development and support services, including third-party collaboration and support to third parties for the commercialization of their OLED products; and contract research services in the areas of chemical synthesis research, development, and commercialization for non-OLED applications, as well as engages in the intellectual property and technology licensing activities. The company has operations in South Korea, China, Japan, the United States, and internationally. Universal Display Corporation was incorporated in 1985 and is headquartered in Ewing, New Jersey.",
+  "capitalisation": 3374084352,
+  "chiffre_affaires": 627726976,
+  "ebitda": 267256000,
+  "resultat_net": 230592000,
+  "marge_nette": 0.36737,
+  "marge_operationnelle": 0.34623,
+  "croissance_ca": 0.149,
+  "croissance_bpa": 0.87,
+  "roe": 0.13524,
+  "cours_ref": 74.94,
+  "objectif": 109.875,
+  "recommandation": "buy",
+  "nb_analystes": 8,
+  "dette_fp": 0.012849999999999999,
+  "per": 15.231708,
+  "per_prev": 16.411789,
+  "rendement_div": 0.026915116,
+  "beta": 1.472,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Verisk Analytics",
+  "url": "https://fr.wikipedia.org/wiki/Verisk_Analytics",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Verisk Analytics est une entreprise financière américaine, dont le siège social est basé à Jersey City, spécialisée dans la gestion du risque pour les compagnies d'assurances.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Consulting Services",
+  "siege": "Jersey City, United States",
+  "effectif": 8000,
+  "site": "https://www.verisk.com",
+  "dirigeant": "Mr. Lee M. Shavel (CEO, President & Director)",
+  "resume_en": "Verisk Analytics, Inc. engages in the provision of data analytics and technology solutions to the insurance industry in the United States and internationally. The company offers underwriting solutions, including forms, rules, and loss costs services that provides policy language, prospective loss costs, policy writing and rating rules, and underwriting solutions for risk selection and segmentation, pricing, and workflow optimization; underwriting data and analytics solutions, which provides property and auto specific rating, and underwriting information solutions; catastrophe modelling and risk solutions; life insurance solutions for transforming current workflows in life insurance underwriting, claim insights, policy administration, unclaimed property/equity, compliance and fraud detection, and actuarial and portfolio modelling; specialty business solutions, which provides full end-to-end management of insurance and reinsurance business; and international underwriting solutions.",
+  "capitalisation": 27221569536,
+  "chiffre_affaires": 3176699904,
+  "ebitda": 1536800000,
+  "resultat_net": 879200000,
+  "marge_nette": 0.27677,
+  "marge_operationnelle": 0.44967997,
+  "croissance_ca": 0.053,
+  "croissance_bpa": 0.054,
+  "cours_ref": 212.1937,
+  "objectif": 235.63556,
+  "recommandation": "buy",
+  "nb_analystes": 18,
+  "per": 32.15056,
+  "per_prev": 24.385958,
+  "rendement_div": 0.009229022,
+  "beta": 0.649,
+  "devise_comptes": "USD"
+ }
+}

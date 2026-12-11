@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "United Parcel Service",
+  "url": "https://fr.wikipedia.org/wiki/United_Parcel_Service",
+  "description_courte": "entreprise postale américaine",
+  "langue": "fr",
+  "resume": "United Parcel Service (UPS ; NYSE : UPS) est une entreprise postale des États-Unis. Elle est surnommée la Big Brown, par allusion à la couleur de l'uniforme des employés (brun, qui se dit brown /bɹaʊn/ en anglais). Son siège est à Sandy Springs (Géorgie), dans la banlieue d’Atlanta.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Integrated Freight & Logistics",
+  "siege": "Atlanta, United States",
+  "effectif": 460000,
+  "site": "https://www.ups.com",
+  "dirigeant": "Ms. Carol B. Tome (CEO & Director)",
+  "resume_en": "United Parcel Service, Inc., a package delivery and logistics provider, offers transportation and delivery services. It operates through two segments, U.S. Domestic Package and International Package. The U.S. Domestic Package segment offers time-definite delivery services for express letters, documents, packages and palletized freight through air and ground services. The International Package segment provides small package operations in Europe, the Middle East and Africa, Canada and Latin America, and Asia. The company offers a range of guaranteed day- and time-definite international transportation services; day-definite services; cross-border ground package delivery; contract-only, e-commerce solutions for non-urgent, and cross-border shipments; and international service for urgent and palletized shipments. It also provides international air and ocean freight forwarding, contract logistics, customs brokerage and insurance, mail services, healthcare logistics, distribution, and post-sales services. United Parcel Service, Inc. was founded in 1907 and is headquartered in Atlanta, Georgia.",
+  "capitalisation": 94531280896,
+  "chiffre_affaires": 91367997440,
+  "ebitda": 12177999872,
+  "resultat_net": 4422000128,
+  "marge_nette": 0.0484,
+  "marge_operationnelle": 0.09121,
+  "croissance_ca": 0.067,
+  "croissance_bpa": -0.116,
+  "roe": 0.28645,
+  "cours_ref": 111.021355,
+  "objectif": 115.88462,
+  "recommandation": "buy",
+  "nb_analystes": 26,
+  "dette_fp": 2.0311500000000002,
+  "per": 22.428556,
+  "per_prev": 13.742579,
+  "rendement_div": 0.060056757,
+  "beta": 0.917,
+  "devise_comptes": "USD"
+ }
+}

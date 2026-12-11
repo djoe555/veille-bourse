@@ -1,0 +1,29 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas Midstream",
+  "siege": "Midland, United States",
+  "site": "https://www.viperenergy.com",
+  "dirigeant": "Mr. Matthew Kaes Van't Hof (CEO & Director)",
+  "resume_en": "Viper Energy, Inc. owns, acquires, and exploits oil and natural gas properties in North America. It focuses on owning and acquiring mineral and royalty interests in the Permian Basin. Viper Energy, Inc. was formerly known as Viper Energy Partners LP and changed its name to Viper Energy, Inc. in November 2023. Viper Energy, Inc. was founded in 2013 and is based in Midland, Texas. Viper Energy, Inc. operates as a subsidiary of Diamondback Energy, Inc.",
+  "capitalisation": 20788379648,
+  "chiffre_affaires": 2160999936,
+  "ebitda": 2084999936,
+  "resultat_net": 275000000,
+  "marge_nette": 0.12772,
+  "marge_operationnelle": 0.57566,
+  "croissance_ca": 0.498,
+  "roe": 0.05603,
+  "cours_ref": 39.72,
+  "objectif": 55.25,
+  "recommandation": "strong_buy",
+  "nb_analystes": 20,
+  "dette_fp": 0.22852,
+  "per": 32.032257,
+  "per_prev": 15.161232,
+  "rendement_div": 0.0568891,
+  "beta": 0.328,
+  "devise_comptes": "USD"
+ }
+}

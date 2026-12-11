@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "United Therapeutics",
+  "url": "https://fr.wikipedia.org/wiki/United_Therapeutics",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "United Therapeutics est une entreprise dans le domaine des produits pharmaceutiques et des biotechnologies. Spécialisée dans les maladies pulmonaires chroniques, son siège social se trouve à Silver Spring.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Drug Manufacturers - Specialty & Generic",
+  "siege": "Silver Spring, United States",
+  "effectif": 1400,
+  "site": "https://www.unither.com",
+  "dirigeant": "Dr. Martine A. Rothblatt J.D., M.B.A., Ph.D. (Founder, Chairman & CEO)",
+  "resume_en": "United Therapeutics Corporation engages in the development and commercialization of products to address the unmet medical needs of patients with chronic and life-threatening diseases in the United States and internationally. It offers Tyvaso DPI, an inhaled dry powder via pre-filled and single-use cartridges; Nebulized Tyvaso, an inhaled solution via ultrasonic nebulizer; Remodulin (treprostinil) injection to treat patients with pulmonary arterial hypertension to diminish symptoms associated with exercise; Orenitram, a tablet dosage form of treprostinil, to delay disease progression and improve exercise capacity in PAH patients; and Adcirca, an oral PDE-5 inhibitor to enhance the exercise ability in PAH patients. It also markets and sells Unituxin (dinutuximab) injection, a monoclonal antibody for high-risk neuroblastoma; and Remunity Pump, which contains a pump and separate controller for Remodulin. In addition, it is involved in developing RemunityPRO Pump and Ralinepag for the treatment of PAH;and Nebulized Tyvaso, for the treatment of idiopathic pulmonary fibrosis, as well as xenografts, which are development-stage organ products.",
+  "capitalisation": 23465230336,
+  "chiffre_affaires": 3187500032,
+  "ebitda": 1351299968,
+  "resultat_net": 1230800000,
+  "marge_nette": 0.38612998,
+  "marge_operationnelle": 0.39382,
+  "croissance_ca": 0.041,
+  "croissance_bpa": -0.203,
+  "roe": 0.19132,
+  "cours_ref": 550.9728,
+  "objectif": 688.6667,
+  "recommandation": "buy",
+  "nb_analystes": 15,
+  "per": 20.421526,
+  "per_prev": 16.3728,
+  "rendement_div": 0.0,
+  "beta": 0.507,
+  "devise_comptes": "USD"
+ }
+}

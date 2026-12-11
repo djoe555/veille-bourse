@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Tyler Technologies",
+  "url": "https://fr.wikipedia.org/wiki/Tyler_Technologies",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Tyler Technologies est une entreprise américaine spécialisée dans la conception et la gestion de logiciels parapublics et publics.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Application",
+  "siege": "Plano, United States",
+  "effectif": 7972,
+  "site": "https://www.tylertech.com",
+  "dirigeant": "Mr. H. Lynn Moore Jr. (CEO, President & Executive Chairman)",
+  "resume_en": "Tyler Technologies, Inc. provides integrated software and technology management solutions for the public sector in the United States. It operates in two segments, Enterprise Software and Platform Technologies. The company designs, develops, markets, and supports a range of software solutions to serve mission-critical back-office functions. It also offers platform and transformative technology solutions, such as cybersecurity services, including threat detection, response, vulnerability testing, and security training, data and insights, digital solutions, payments, platform technologies, and outdoor recreation solutions; public administration solutions, including civic services, ERP, property and recording, and regulatory; and corrections, courts and justice, and public safety solutions. In addition, the company provides school ERP and student transportation K-12 education solutions; and health and human services solutions comprising environmental health, and disability and benefits. It has a strategic collaboration agreement with Amazon Web Services for cloud hosting services. The company was formerly known as Tyler Corporation and changed its name to Tyler Technologies, Inc. in June 1999. Tyler Technologies, Inc. was founded in 1966 and is based in Plano, Texas.",
+  "capitalisation": 16467400704,
+  "chiffre_affaires": 2481344000,
+  "ebitda": 476884992,
+  "resultat_net": 335296992,
+  "marge_nette": 0.13512999,
+  "marge_operationnelle": 0.15735,
+  "croissance_ca": 0.087,
+  "croissance_bpa": 0.207,
+  "roe": 0.104890004,
+  "cours_ref": 414.175,
+  "objectif": 451.81818,
+  "recommandation": "buy",
+  "nb_analystes": 22,
+  "dette_fp": 0.52155,
+  "per": 51.707237,
+  "per_prev": 26.6314,
+  "rendement_div": 0.0,
+  "beta": 0.705,
+  "devise_comptes": "USD"
+ }
+}

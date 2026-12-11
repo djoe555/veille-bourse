@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "WESCO International",
+  "url": "https://en.wikipedia.org/wiki/WESCO_International",
+  "description_courte": "Holding company",
+  "langue": "en",
+  "resume": "Wesco International, Inc. is a publicly traded American holding company for Wesco Distribution, an electrical distribution and services company based in Pittsburgh, Pennsylvania. Wesco International, Inc. provides electrical, industrial, communications, maintenance, repair, and operating (MRO), original equipment manufacturer (OEM) products, construction materials, and shipping. In 2023, its total revenue was approximately $22 billion. The company employs approximately 20,000 employees and 30,000 suppliers to serve more than 150,000 active customers worldwide. Wesco customers include commercial and industrial businesses, contractors, government agencies, institutions, telecommunications providers, and utilities. Wesco operates ten fully automated distribution centers and 500 branches in North American and international markets.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Industrial Distribution",
+  "siege": "Pittsburgh, United States",
+  "effectif": 21000,
+  "site": "https://www.wesco.com",
+  "dirigeant": "Mr. John J. Engel (Chairman, President & CEO)",
+  "resume_en": "WESCO International, Inc. provides business-to-business distribution, logistics services, and supply chain solutions in the United States, Canada, and internationally. It operates through three segments: Electrical & Electronic Solutions (EES), Communications & Security Solutions (CSS), and Utility & Broadband Solutions (UBS). The EES segment offers electrical equipment and supplies, automation and connected devices, security, lighting, wire and cable, and safety, as well as maintenance, repair, and operating (MRO) products. This segment also offers project execution solutions, direct and indirect manufacturing supply chain optimization programs, lighting and renewables advisory services, and digital and automation solutions. The CSS segment provides data center, network infrastructure, and security solutions. This segment sells products directly to security and network, professional audio/visual, and systems integrators, as well as data communications contractors. It also provides professional A/V, safety, facilities, and energy management solutions. The UBS segment offers products and services to investor-owned utilities, electric power cooperatives and municipalities, service and wireless providers, broadband operators, and contractors.",
+  "capitalisation": 14552765440,
+  "chiffre_affaires": 26040100864,
+  "ebitda": 1714800000,
+  "resultat_net": 795800000,
+  "marge_nette": 0.03036,
+  "marge_operationnelle": 0.05888,
+  "croissance_ca": 0.166,
+  "croissance_bpa": 0.433,
+  "roe": 0.15438,
+  "cours_ref": 299.01,
+  "objectif": 416.54544,
+  "recommandation": "strong_buy",
+  "nb_analystes": 11,
+  "dette_fp": 1.24698,
+  "per": 18.560522,
+  "per_prev": 13.468586,
+  "rendement_div": 0.006554571,
+  "beta": 1.565,
+  "devise_comptes": "USD"
+ }
+}

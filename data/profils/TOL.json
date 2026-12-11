@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Toll Brothers",
+  "url": "https://en.wikipedia.org/wiki/Toll_Brothers",
+  "description_courte": "American home builder company",
+  "langue": "en",
+  "resume": "Toll Brothers, Inc. is an American homebuilding company that builds, markets, and finances for residential and commercial properties in the United States. In 2020, the company was the fifth largest home builder in the United States, based on homebuilding revenue. The company is ranked 411th on the Fortune 500. In 2021, the company sold homes at an average selling price of $844,400. Average prices ranged from $663,700 in the South region to $1,376,800 in the Pacific region.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Residential Construction",
+  "siege": "Fort Washington, United States",
+  "site": "https://www.tollbrothers.com",
+  "dirigeant": "Mr. Karl K. Mistry (CEO & Director)",
+  "resume_en": "Toll Brothers, Inc., together with its subsidiaries, designs, builds, markets, sells, and arranges finance for a range of detached and attached homes in luxury residential communities in the United States. It designs, builds, markets, and sells condominiums through Toll Brothers City Living. The company also develops a range of single-story living and first-floor primary bedroom suite home designs, as well as communities with recreational amenities, such as golf courses, marinas, pool complexes, country clubs, and fitness and recreation centers; and develops, operates, rents apartments and student housing communities. In addition, it provides various interior fit-out options, such as flooring, wall tile, plumbing, cabinets, fixtures, appliances, lighting, and home-automation and security technologies. Further, the company owns and operates architectural, engineering, mortgage, title, land development, insurance, smart home technology, landscaping, lumber distribution, house component assembly, and component manufacturing operations. It serves luxury first-time, move-up, empty-nester, active-adult, and second-home buyers. The company was founded in 1967 and is headquartered in Fort Washington, Pennsylvania.",
+  "capitalisation": 12754312192,
+  "chiffre_affaires": 10969499648,
+  "ebitda": 1639775360,
+  "resultat_net": 1133043968,
+  "marge_nette": 0.10329001,
+  "marge_operationnelle": 0.14287,
+  "croissance_ca": 0.061,
+  "croissance_bpa": -0.102,
+  "roe": 0.13401,
+  "cours_ref": 141.1,
+  "objectif": 159.22221,
+  "recommandation": "buy",
+  "nb_analystes": 18,
+  "dette_fp": 0.33112,
+  "per": 11.817421,
+  "per_prev": 10.7956,
+  "rendement_div": 0.007436286,
+  "beta": 1.281,
+  "devise_comptes": "USD"
+ }
+}

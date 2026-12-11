@@ -1,0 +1,30 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Shell Companies",
+  "siege": "Johnston, United States",
+  "effectif": 21500,
+  "site": "https://www.vylor.com",
+  "dirigeant": "Mr. Charles Victor Magro B.Sc. (Chem), MBA (CEO & Director)",
+  "resume_en": "Vylor Inc. operates as a seed and genetics company. It delivers a pipeline in the industry's elite germplasm and transformative sciences, such as biotechnology and gene editing. The company was founded in 1802 and is based in Johnston, Iowa.",
+  "capitalisation": 45827039232,
+  "chiffre_affaires": 17652000768,
+  "ebitda": 4192999936,
+  "resultat_net": 866000000,
+  "marge_nette": 0.043,
+  "marge_operationnelle": 0.16684,
+  "croissance_ca": -0.061,
+  "roe": 0.03498,
+  "cours_ref": 68.675,
+  "objectif": 84.9375,
+  "recommandation": "buy",
+  "nb_analystes": 16,
+  "dette_fp": 0.30101,
+  "per": 343.375,
+  "per_prev": 26.044333,
+  "rendement_div": 0.009718596,
+  "beta": 0.623,
+  "devise_comptes": "USD"
+ }
+}

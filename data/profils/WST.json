@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "West Pharmaceutical Services",
+  "url": "https://en.wikipedia.org/wiki/West_Pharmaceutical_Services",
+  "description_courte": "American healthcare company",
+  "langue": "en",
+  "resume": "West Pharmaceutical Services, Inc. is a designer and manufacturer of injectable pharmaceutical packaging and delivery systems. Founded in 1923 by Herman O. West and J.R. Wike of Philadelphia, the company is headquartered in Exton, Pennsylvania. In its early years of development, West produced rubber components for packaging injectable drugs, providing a sterile environment for the producers of penicillin and insulin.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Instruments & Supplies",
+  "siege": "Exton, United States",
+  "effectif": 10000,
+  "site": "https://www.westpharma.com",
+  "dirigeant": "Mr. Michel  Lagarde (President, CEO & Director)",
+  "resume_en": "West Pharmaceutical Services, Inc. designs, manufactures, and sells containment and delivery systems for injectable drugs and healthcare products in the Americas, Europe, the Middle East, Africa, and the Asia Pacific. It operates in two segments, Proprietary Products and Contract-Manufactured Products. The Proprietary Products segment offers stoppers and seals for injectable packaging systems; syringe and cartridge components, including custom solutions for the needs of injectable drug applications, as well as administration systems that enhance the safe delivery of drugs through advanced reconstitution, mixing, and transfer technologies; and films, coatings, washing, and vision inspection and sterilization processes and services to enhance the quality of packaging products. This segment also provides drug containment solutions in the form of vials, syringes, and cartridges; and self-injection devices; and a range of integrated solutions, including analytical lab services, pre-approval primary packaging support and engineering development, regulatory expertise, and after-sales technical support. This segment serves biologic, generic, and pharmaceutical drug companies. The Contract-Manufactured Products segment is involved in the design, manufacture, and automated assembly of devices used in surgical, diagnostic, ophthalmic, injectable, and other drug delivery systems, as well as consumer products.",
+  "capitalisation": 25786427392,
+  "chiffre_affaires": 3396699904,
+  "ebitda": 961299968,
+  "resultat_net": 638899968,
+  "marge_nette": 0.18809,
+  "marge_operationnelle": 0.22875,
+  "croissance_ca": 0.087,
+  "croissance_bpa": 0.573,
+  "roe": 0.21226999,
+  "cours_ref": 370.17,
+  "objectif": 465.9375,
+  "recommandation": "strong_buy",
+  "nb_analystes": 16,
+  "dette_fp": 0.10575,
+  "per": 43.14336,
+  "per_prev": 35.615635,
+  "rendement_div": 0.0024108929,
+  "beta": 1.159,
+  "devise_comptes": "USD"
+ }
+}

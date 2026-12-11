@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Tetra Tech",
+  "url": "https://en.wikipedia.org/wiki/Tetra_Tech",
+  "description_courte": "US-based consulting and engineering services firm",
+  "langue": "en",
+  "resume": "Tetra Tech, Inc. is an American consulting and engineering services firm based in Pasadena, California. The company provides consulting, engineering, program management, and construction management services in the areas of water, environment, infrastructure, resource management, energy, and international development.",
+  "activites": [
+   {
+    "titre": "Operations",
+    "texte": "Headquartered in Pasadena, California, Tetra Tech has 30,000 employees in 550 offices worldwide. Its clients include a diverse base of international, U.S. state and local government, U.S. federal government, U.S. commercial, and international clients. No single client, except for U.S. federal government clients, accounted for more than 10 percent of the company's revenue in fiscal 2017. The company is organized in two business groups: Government Services Group (GSG) and Commercial/International Services Group (CIG)."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Engineering & Construction",
+  "siege": "Pasadena, United States",
+  "effectif": 25000,
+  "site": "https://www.tetratech.com",
+  "dirigeant": "Mr. Roger R. Argus (CEO, President & Director)",
+  "resume_en": "Tetra Tech, Inc. provides consulting and engineering services focusing on water, environment, and sustainable infrastructure in the United States and internationally. It operates through two segments, Government Services Group (GSG) and Commercial/International Services Group (CIG). The GSG segment offers consulting and engineering services, including water resources analysis and water management, environmental monitoring, data analytics, government consulting, waste management, and civil infrastructure planning and resilient engineering design for facilities, as well as transportation and local development projects primarily to government clients, including federal, state, and local, as well as international development agencies. It also offers sustainable solutions, such as energy management consulting, and greenhouse gas inventory assessment, certification, reduction, and management services. The CIG segment provides consulting and engineering services, including natural resources, energy, and utilities, as well as sustainable infrastructure master planning and engineering design for facilities; and transportation and local development projects to commercial and international clients, including the commercial and government sectors.",
+  "capitalisation": 9320856576,
+  "chiffre_affaires": 4348338176,
+  "ebitda": 663254976,
+  "resultat_net": 439958016,
+  "marge_nette": 0.10118,
+  "marge_operationnelle": 0.13958,
+  "croissance_ca": -0.009,
+  "croissance_bpa": 0.058,
+  "roe": 0.24054001,
+  "cours_ref": 36.8,
+  "objectif": 42.5,
+  "recommandation": "buy",
+  "nb_analystes": 6,
+  "dette_fp": 0.5863700000000001,
+  "per": 21.775146,
+  "per_prev": 19.534567,
+  "rendement_div": 0.0074355495,
+  "beta": 0.873,
+  "devise_comptes": "USD"
+ }
+}

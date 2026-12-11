@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "US Foods",
+  "url": "https://en.wikipedia.org/wiki/US_Foods",
+  "description_courte": "American foodservice distributor",
+  "langue": "en",
+  "resume": "US Foods Holding Corp. (formerly known as U.S. Foodservice) is an American food service distributor. It is the second-largest food service distributor in the US, after Sysco. The company supplies 250,000 locations including independent restaurants, chain restaurants, healthcare, hospitality, and educational institutions. In 2024, 34% of revenues came from meats and seafoods, 17% of revenues came from dry grocery products, 17% of revenue came from refrigerated and frozen grocery products, 11% of revenues came from dairy, 9% of revenues came from supplies, 6% of revenues came from produce, and 6% of revenues came from beverages. The company is ranked 122nd on the Fortune 500 and 1127th on the Forbes Global 2000.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Food Distribution",
+  "siege": "Rosemont, United States",
+  "effectif": 30000,
+  "site": "https://www.usfoods.com",
+  "dirigeant": "Mr. David E. Flitman (CEO & Chairman of the Board)",
+  "resume_en": "US Foods Holding Corp., together with its subsidiaries, markets, sells, and distributes fresh, frozen, and dry food and non-food products to foodservice customers in the United States. The company also provides MOXe, an all-in-one foodservice business application. Its customers include independently owned single and multi-unit restaurants, regional concepts, national restaurant chains, hospitals, nursing homes, hotels and motels, country clubs, government and military organizations, colleges and universities, and retail locations. The company was formerly known as USF Holding Corp. and changed its name to US Foods Holding Corp. in February 2016. US Foods Holding Corp. was incorporated in 2007 and is headquartered in Rosemont, Illinois.",
+  "capitalisation": 24443731968,
+  "chiffre_affaires": 40343998464,
+  "ebitda": 1898000000,
+  "resultat_net": 793000000,
+  "marge_nette": 0.01966,
+  "marge_operationnelle": 0.03522,
+  "croissance_ca": 0.021,
+  "croissance_bpa": 0.493,
+  "roe": 0.18010001,
+  "cours_ref": 113.855,
+  "objectif": 119.4,
+  "recommandation": "buy",
+  "nb_analystes": 15,
+  "dette_fp": 1.21546,
+  "per": 31.803074,
+  "per_prev": 20.644869,
+  "rendement_div": 0.0,
+  "beta": 0.827,
+  "devise_comptes": "USD"
+ }
+}

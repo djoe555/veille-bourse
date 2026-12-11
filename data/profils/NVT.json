@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "NVent Electric",
+  "url": "https://en.wikipedia.org/wiki/NVent_Electric",
+  "description_courte": "British multinational electrical equipment company",
+  "langue": "en",
+  "resume": "NVent Electric plc (stylized as nVent) is an American-British multinational company providing electrical connection and enclosure products. The company designs, manufactures, markets, and services products used to connect, protect, and manage electrical systems in commercial, industrial, residential, infrastructure, and data center applications. NVent is headquartered in London, with its United States operational office headquartered in Minneapolis, Minnesota, United States.",
+  "activites": [
+   {
+    "titre": "Operations",
+    "texte": "nVent operates primarily through two major business segments: Electrical and Fastening products – including CADDY, ERICO, and ILSCO brands, which offer electrical connectors, grounding and bonding systems, and mechanical fastening products. Enclosures and Protection products – under brands such as HOFFMAN and SCHROFF, offering electrical enclosures, cabinets, and related thermal and safety solutions. The company serves customers across multiple sectors, including industrial automation, data centers, power utilities, renewable energy, telecommunications, and commercial construction. nVent has manufacturing and sales operations in over 30 countries, including facilities in the United States, Germany, the Netherlands, and China."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Electrical Equipment & Parts",
+  "siege": "London, United Kingdom",
+  "effectif": 12000,
+  "site": "https://www.nvent.com",
+  "dirigeant": "Ms. Beth A. Wozniak (CEO & Chairman of the Board)",
+  "resume_en": "nVent Electric plc designs, manufactures, markets, installs, and services electrical connection and protection solutions in the America, Europe, the Middle East, India, Africa, the Asia Pacific, and internationally. It operates in two segments, Systems Protection and Electrical Connections. The company provides solutions to protect electronics, systems, and data in mission critical applications, including data centers. It also offers solutions that connect power and data infrastructure. In addition, the company provides bus systems, cable management, control buildings, liquid and air-cooling solutions, electrical connections, enclosures, equipment protection, power connections, and power management solutions, switchgear systems, as well as tools and test instruments. The company markets its products through electrical distributors, retail, contractors, and original equipment manufacturers under the nVent CADDY, ERICO, HOFFMAN, ILSCO, SCHROFF, and TRACHTE brand names. Its products are used for various applications, such as industrial, commercial and residential, infrastructure, and energy. The company was founded in 1903 and is based in London, the United Kingdom.",
+  "capitalisation": 17719228416,
+  "chiffre_affaires": 5294900224,
+  "ebitda": 1165100032,
+  "resultat_net": 674400000,
+  "marge_nette": 0.12833,
+  "marge_operationnelle": 0.17708999,
+  "croissance_ca": 0.437,
+  "croissance_bpa": 0.654,
+  "roe": 0.17423001,
+  "cours_ref": 109.65,
+  "objectif": 188.72221,
+  "recommandation": "strong_buy",
+  "nb_analystes": 18,
+  "dette_fp": 0.57043,
+  "per": 25.55944,
+  "per_prev": 15.591918,
+  "rendement_div": 0.007605608,
+  "beta": 1.408,
+  "devise_comptes": "USD"
+ }
+}

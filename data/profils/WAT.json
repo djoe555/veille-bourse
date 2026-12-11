@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Waters (société)",
+  "url": "https://fr.wikipedia.org/wiki/Waters_(soci%C3%A9t%C3%A9)",
+  "description_courte": "entreprise étasunienne",
+  "langue": "fr",
+  "resume": "Waters (Waters Corporation) est une société fabricant des instruments scientifiques, des logiciels pour les piloter et des solutions de préparation d'échantillons. Elle fabrique notamment des systèmes de chromatographie en phase liquide ainsi que des appareils de spectrométrie de masse. La société produit notamment le système de chromatographie à ultra-haute performance UPLC. La filiale française de la société est basée à Saint-Quentin-en-Yvelines.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Diagnostics & Research",
+  "siege": "Milford, United States",
+  "effectif": 15000,
+  "site": "https://www.waters.com",
+  "dirigeant": "Dr. Udit  Batra Ph.D. (President, CEO & Director)",
+  "resume_en": "Waters Corporation provides analytical workflow solutions in Asia, the Americas, and Europe. The company operates through two segments, Waters and TA. The company designs, manufactures, sells, and services liquid chromatography, as well as mass spectrometry (MS) technology systems and supports products, including chromatography columns, and other consumable products. It also designs, manufactures, sells, and services thermal analysis, rheometry, and calorimetry instruments for use in predicting the suitability and stability of fine chemicals, pharmaceuticals, water, polymers, metals, and viscous liquids for various industrial, consumer goods, and healthcare products, as well as for life science research; and develops and supplies software-based products that interface with its instruments, as well as other manufacturers' instruments. In addition, the company offers MS technology, which is used in drug discovery and development comprising clinical trial testing, the analysis of proteins in disease processes, nutritional safety analysis, and environmental testing. Its products are used by clinical, pharmaceutical, biochemical, industrial, nutritional safety, environmental, academic, and governmental customers working in research and development, quality assurance, and other laboratory applications. The company was founded in 1958 and is headquartered in Milford, Massachusetts.",
+  "capitalisation": 45422702592,
+  "chiffre_affaires": 5610286080,
+  "ebitda": 1758048000,
+  "resultat_net": 98629000,
+  "marge_nette": 0.01758,
+  "marge_operationnelle": 0.15985,
+  "croissance_ca": 1.209,
+  "croissance_bpa": -0.67,
+  "roe": 0.01119,
+  "cours_ref": 462.15,
+  "objectif": 509.65207,
+  "recommandation": "buy",
+  "nb_analystes": 24,
+  "dette_fp": 0.36067,
+  "per": 193.3682,
+  "per_prev": 28.001234,
+  "rendement_div": 0.0,
+  "beta": 1.13,
+  "devise_comptes": "USD"
+ }
+}

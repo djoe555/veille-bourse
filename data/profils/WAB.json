@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Wabtec",
+  "url": "https://fr.wikipedia.org/wiki/Wabtec",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Wabtec ou Westinghouse Air Brake Technologies Corp est une entreprise américaine de fabrication de trains et de locomotives.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Railroads",
+  "siege": "Pittsburgh, United States",
+  "effectif": 31000,
+  "site": "https://www.wabteccorp.com",
+  "dirigeant": "Mr. Rafael Ottoni Santana (Chairman & CEO)",
+  "resume_en": "Westinghouse Air Brake Technologies Corporation provides locomotives, equipment, systems, and services for the freight rail and passenger transit industries worldwide. It operates in two segments, Freight and Transit. It offers diesel-electric and liquid natural gas-powered locomotives; engines, electric motors, and propulsion systems; and marine and mining products. The company also offers positive train control equipment; electronically controlled pneumatic braking products; railway electronics; signal design and engineering services; distributed locomotive power, and train cruise and remote controls; industrial/mobile Internet of Things hardware and software, edge-to-cloud, on and off-board analytics and rules, and asset performance management solutions; rail and shipper transportation management, and port visibility and optimization solutions; and network optimization solutions. In addition, it provides freight car trucks, braking equipment, and related components; air compressors and dryers, as well as heating, ventilation, and air conditioning (HVAC) systems; heat transfer components and systems; custom engineered burners and combustion systems; rail gear, signaling, and switch products; and turbochargers. Further, it offers freight locomotive overhauls, modernizations, and refurbishment; locomotive and car maintenance; transit locomotive and car overhaul; unit exchange of locomotive components; long-term parts arrangements; and way equipment maintenance services.",
+  "capitalisation": 48014974976,
+  "chiffre_affaires": 12213999616,
+  "ebitda": 2766000128,
+  "resultat_net": 1366000000,
+  "marge_nette": 0.111999996,
+  "marge_operationnelle": 0.18381001,
+  "croissance_ca": 0.081,
+  "croissance_bpa": 0.337,
+  "roe": 0.12236,
+  "cours_ref": 286.14,
+  "objectif": 331.91666,
+  "recommandation": "buy",
+  "nb_analystes": 12,
+  "dette_fp": 0.59609,
+  "per": 35.54534,
+  "per_prev": 22.712824,
+  "rendement_div": 0.0041870694,
+  "beta": 0.908,
+  "devise_comptes": "USD"
+ }
+}
