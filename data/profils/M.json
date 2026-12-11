@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Macy's",
+  "url": "https://fr.wikipedia.org/wiki/Macy%27s",
+  "description_courte": "chaîne de magasins américaine basée à New York",
+  "langue": "fr",
+  "resume": "Macy’s est une chaîne de magasins américaine basée à New York, particulièrement connue pour être le commanditaire d’une parade pour l'Action de grâce (Thanksgiving en anglais) dans les rues de cette ville.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Department Stores",
+  "siege": "New York, United States",
+  "effectif": 90134,
+  "site": "https://www.macysinc.com",
+  "dirigeant": "Mr. Antony F. Spring (CEO & Chairman)",
+  "resume_en": "Macy's, Inc., an omni-channel retail organization, operates stores, websites, and mobile applications in the United States. The company sells various merchandise, such as apparel and accessories for men, women, and kids; cosmetics; home furnishings; and other consumer goods under the Macy's, Bloomingdale's, and Bluemercury brands. It also operates in Dubai, the United Arab Emirates, and Al Zahra, Kuwait under the license agreements. The company was formerly known as Federated Department Stores, Inc. and changed its name to Macy's, Inc. in June 2007. Macy's, Inc. was founded in 1830 and is based in New York, New York.",
+  "capitalisation": 4897815552,
+  "chiffre_affaires": 22794999808,
+  "ebitda": 1354000000,
+  "resultat_net": 756000000,
+  "marge_nette": 0.03317,
+  "marge_operationnelle": 0.03615,
+  "croissance_ca": 0.003,
+  "croissance_bpa": 0.5,
+  "roe": 0.16548,
+  "cours_ref": 18.9,
+  "objectif": 23.2,
+  "recommandation": "hold",
+  "nb_analystes": 10,
+  "dette_fp": 1.03909,
+  "per": 7.0786514,
+  "per_prev": 8.097131,
+  "rendement_div": 0.040116586,
+  "beta": 1.401,
+  "devise_comptes": "USD"
+ }
+}

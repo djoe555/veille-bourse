@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "MACOM Technology Solutions",
+  "url": "https://en.wikipedia.org/wiki/MACOM_Technology_Solutions",
+  "description_courte": "American semiconductor manufacturer",
+  "langue": "en",
+  "resume": "MACOM Technology Solutions, Inc. is an American developer and producer of radio, microwave, and millimeter wave semiconductor devices and components. The company is headquartered in Lowell, Massachusetts, and in 2005 was Lowell's largest private employer. MACOM is certified to the ISO 9001 international quality standard and ISO 14001 environmental standard. The company has design centers and sales offices in North America, Europe, Asia and Australia.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Semiconductors",
+  "siege": "Lowell, United States",
+  "effectif": 2100,
+  "site": "https://www.macom.com",
+  "dirigeant": "Mr. Stephen G. Daly (President, CEO & Chairman)",
+  "resume_en": "MACOM Technology Solutions Holdings, Inc., together with its subsidiaries, provides analog semiconductor solutions for use in wireless and wireline applications across the radio frequency (RF), microwave, millimeter wave, and lightwave spectrum. The company offers a portfolio of standard and custom devices, including integrated circuits, multi-chip modules, diodes, amplifiers, switches and switch limiters, passive and active components, and subsystems. Its semiconductor products are electronic components that are incorporated into electronic systems, such as wireless base stations, optical networks, radar and medical systems, satellite networks, and test and measurement applications. The company serves carrier infrastructure, which comprise long-haul/metro, 5G and 6G infrastructure, satellite communications, and fiber-to-the-X/passive optical network; industrial and defense, including military and commercial radar, RF jammers, electronic countermeasures, and communication data links, as well as multi-market applications, such as industrial, medical, test and measurement, and scientific applications; and data centers. It sells its products through direct sales force, applications engineering staff, independent sales representatives, resellers, and distributors. The company operates in the United States, China, Japan, Singapore, South Korea, Taiwan, and internationally. MACOM Technology Solutions Holdings, Inc. was formerly known as M/A-Com Technology Solutions Holdings, Inc.",
+  "capitalisation": 16680561664,
+  "chiffre_affaires": 1327623040,
+  "ebitda": 368079008,
+  "resultat_net": 335251008,
+  "marge_nette": 0.25252,
+  "marge_operationnelle": 0.23009,
+  "croissance_ca": 0.627,
+  "croissance_bpa": 1.979,
+  "roe": 0.22173999,
+  "cours_ref": 217.23,
+  "objectif": 322.625,
+  "recommandation": "none",
+  "nb_analystes": 16,
+  "dette_fp": 0.26123999999999997,
+  "per": 50.992954,
+  "per_prev": 18.850275,
+  "rendement_div": 0.0,
+  "beta": 1.828,
+  "devise_comptes": "USD"
+ }
+}

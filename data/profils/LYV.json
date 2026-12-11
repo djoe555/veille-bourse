@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Live Nation Entertainment",
+  "url": "https://fr.wikipedia.org/wiki/Live_Nation_Entertainment",
+  "description_courte": "entreprise américaine",
+  "langue": "fr",
+  "resume": "Live Nation Entertainment est une entreprise d'organisation et de promotion de spectacles basée à Beverly Hills en Californie avec des filiales dans plusieurs dizaines de pays. Créée en 2005 à la suite de la scission des activités de Clear Channel sous l'appellation de Live Nation, elle fusionne en 2010 avec Ticketmaster et devient Live Nation Entertainment.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Communication Services",
+  "industrie": "Entertainment",
+  "siege": "Beverly Hills, United States",
+  "effectif": 17700,
+  "site": "https://www.livenationentertainment.com",
+  "dirigeant": "Mr. Michael  Rapino (President, CEO & Director)",
+  "resume_en": "Live Nation Entertainment, Inc. operates as a live entertainment company worldwide. The company operates through Concerts, Ticketing, and Sponsorship & Advertising segments. Its Concerts segment promotes live music events in its owned or operated venues, and in rented third-party venues. This segment operates and manages music venues; produces music festivals; creates associated content; and offers management and other services to artists. The Ticketing segment manages the ticketing operations, including the provision of ticketing software and services to consumers with marketplace for tickets and event information through mobile apps, other websites, and retail outlets, as well as its websites, such as livenation.com and ticketmaster.com; and provides ticket resale services. This segment offers ticketing services for arenas, stadiums, amphitheaters, music clubs, concert promoters, professional sports franchises and leagues, college sports teams, performing arts venues, museums, and theaters. Its Sponsorship & Advertising segment sells international, national, and local sponsorships and placement of advertising, including signage, online advertising, and promotional programs; rich media offering, including advertising related with live streaming and music-related content; and ads through distribution network of venues, events, and websites.",
+  "capitalisation": 45960826880,
+  "chiffre_affaires": 27878426624,
+  "ebitda": 2140209024,
+  "resultat_net": -24401000,
+  "marge_nette": 0.00542,
+  "marge_operationnelle": 0.05145,
+  "croissance_ca": 0.189,
+  "croissance_bpa": 1.312,
+  "roe": 0.21014,
+  "cours_ref": 195.0,
+  "objectif": 204.33333,
+  "recommandation": "buy",
+  "nb_analystes": 24,
+  "dette_fp": 5.10002,
+  "per_prev": 103.53835,
+  "rendement_div": 0.0,
+  "beta": 1.135,
+  "devise_comptes": "USD"
+ }
+}

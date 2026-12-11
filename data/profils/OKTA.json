@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Okta, Inc.",
+  "url": "https://en.wikipedia.org/wiki/Okta,_Inc.",
+  "description_courte": "American information technology company",
+  "langue": "en",
+  "resume": "Okta, Inc. (formerly SaaSure Inc.) is an American identity and access management company based in San Francisco. It provides cloud software that helps companies manage and secure user authentication into applications, and for developers to build identity controls into applications, websites, web services, and devices. It was founded in 2009 and had its initial public offering in 2017, reaching a valuation of over $6 billion.",
+  "activites": [
+   {
+    "titre": "Products and services",
+    "texte": "Okta sells six services, including a single-sign-on service that allows users to log into a variety of systems using a single centralized process; for example, the company claims the ability to log into Gmail, Workday, Salesforce, and Slack with one login. It also offers API authentication services. Okta's services are built on the Amazon Web Services cloud. Okta runs an annual “Oktane” user conference, which in 2018 featured former US President Barack Obama as a keynote speaker."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Infrastructure",
+  "siege": "San Francisco, United States",
+  "effectif": 6366,
+  "site": "https://www.okta.com",
+  "dirigeant": "Mr. Todd  McKinnon (Co-Founder, Chairman & CEO)",
+  "resume_en": "Okta, Inc. operates as an identity partner in the United States and internationally. It offers Single Sign-on to secure access to cloud and on-premises applications from any device; Adaptive MFA for a risk-based layer of security for an organization's cloud, mobile, and web applications; API Access Management, which enables organizations to secure APIs as systems; Access Gateway, which extends the Okta platform to hybrid IT environments; Okta Device Access, which extends Okta platform's secure access management to the device login experience; Universal Directory for a cloud-based system of record. The company also provides Identity Threat Protection; Identity Security Posture Management for security measures and safeguards digital assets; Okta for AI Agents to discover, register, authenticate, govern, and manage AI Agents; Identity Governance and Administration products, including Lifecycle Management, Okta Workflows, Okta Identity Governance, and Cross App Access; Advanced Server Access for continuous and contextual access management to secure cloud infrastructure; and Okta Privileged Access to reduce risk with unified access and governance management.",
+  "capitalisation": 33658841088,
+  "chiffre_affaires": 3164999936,
+  "ebitda": 392000000,
+  "resultat_net": 374000000,
+  "marge_nette": 0.11817,
+  "marge_operationnelle": 0.09984,
+  "croissance_ca": 0.124,
+  "croissance_bpa": 1.792,
+  "roe": 0.05355,
+  "cours_ref": 192.375,
+  "objectif": 226.37643,
+  "recommandation": "buy",
+  "nb_analystes": 42,
+  "dette_fp": 0.007209999999999999,
+  "per": 104.55163,
+  "per_prev": 43.18647,
+  "rendement_div": 0.0,
+  "beta": 0.702,
+  "devise_comptes": "USD"
+ }
+}

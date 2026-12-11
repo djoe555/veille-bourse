@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "The J.M. Smucker Company",
+  "url": "https://fr.wikipedia.org/wiki/The_J.M._Smucker_Company",
+  "description_courte": "fabricant américain de confitures et pâtes à tartiner",
+  "langue": "fr",
+  "resume": "The J.M. Smucker Company est une entreprise agroalimentaire américaine. Elle possède notamment la marque de café Folgers et la marque de beurre de cacahuètes Jif.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Packaged Foods",
+  "siege": "Orrville, United States",
+  "site": "https://www.jmsmucker.com",
+  "dirigeant": "Captain Mark T. Smucker (CEO, President & Chairman)",
+  "resume_en": "The J. M. Smucker Company manufactures and markets branded food and beverage products worldwide. The company operates through five segments: U.S. Retail Coffee, U.S. Retail Frozen Handheld and Spreads, U.S. Retail Pet Foods, Sweet Baked Snacks, and Away From Home. It offers coffee, sweet baked goods, pet snacks, frozen handheld products, peanut butter, cat and dog food, fruit and specialty spreads, cookies, frozen sandwiches and snacks, hot beverages, portion control products, toppings and syrups, baking mixes and ingredients, and flour. The company provides its products under the Folgers, Café Bustelo, Dunkin', Jif, Smucker's, Uncrustables, Meow Mix, Milk-Bone, Pup-Peroni, Canine Carry Outs, Hostess, and 1850 brand names. It sells its products through direct sales and brokers to food retailers, club stores, discount and dollar stores, online retailers, pet specialty stores, distributors, drug stores, military commissaries, mass merchandisers, supermarket chains, national mass retailers, convenience stores, vending channels, and foodservice distributors and operators. The J. M. Smucker Company was founded in 1897 and is headquartered in Orrville, Ohio.",
+  "capitalisation": 14371588096,
+  "chiffre_affaires": 9109999616,
+  "ebitda": 2175200000,
+  "resultat_net": 236900000,
+  "marge_nette": 0.025999999,
+  "marge_operationnelle": 0.17984,
+  "croissance_ca": -0.02,
+  "croissance_bpa": 0.027,
+  "roe": 0.0396,
+  "cours_ref": 134.375,
+  "objectif": 143.8125,
+  "recommandation": "buy",
+  "nb_analystes": 16,
+  "dette_fp": 1.17184,
+  "per": 61.079544,
+  "per_prev": 12.216565,
+  "rendement_div": 0.0336109,
+  "beta": 0.248,
+  "devise_comptes": "USD"
+ }
+}

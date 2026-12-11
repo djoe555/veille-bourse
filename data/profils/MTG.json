@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "MGIC Investment Corporation",
+  "url": "https://en.wikipedia.org/wiki/MGIC_Investment_Corporation",
+  "description_courte": "U.S. financial services company",
+  "langue": "en",
+  "resume": "MGIC Investment Corporation NYSE: MTG (\"MGIC\") is a provider of private mortgage insurance in the United States. The company is headquartered in Milwaukee, Wisconsin. In addition to mortgage insurance, MGIC provides lenders with various underwriting and other services and products related to home mortgage lending. Today, MGIC serves lenders in the United States, Puerto Rico and Guam with obtaining mortgage insurance.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance - Specialty",
+  "siege": "Milwaukee, United States",
+  "effectif": 542,
+  "site": "https://www.mgic.com",
+  "dirigeant": "Mr. Timothy James Mattke C.P.A. (CEO & Director)",
+  "resume_en": "MGIC Investment Corporation, through its subsidiaries, provides private mortgage insurance, other mortgage credit risk management solutions, and ancillary services in the United States, the District of Columbia, Puerto Rico, and Guam. The company offers primary insurance that provides mortgage default protection on individual loans, as well as covers unpaid loan principal, delinquent interest, and various expenses associated with the default and subsequent foreclosure on the mortgage or sale of the underlying property. It also provides contract underwriting services, as well as reinsurance services. The company serves originators of residential mortgage loans, including savings institutions, commercial banks, mortgage brokers, credit unions, mortgage bankers, and other lenders. The company was founded in 1957 and is headquartered in Milwaukee, Wisconsin.",
+  "capitalisation": 5178650112,
+  "chiffre_affaires": 1190196992,
+  "ebitda": 910017024,
+  "resultat_net": 691729984,
+  "marge_nette": 0.58119,
+  "marge_operationnelle": 0.76153,
+  "croissance_ca": -0.018,
+  "croissance_bpa": 0.024,
+  "roe": 0.13807,
+  "cours_ref": 26.03,
+  "objectif": 29.83333,
+  "recommandation": "none",
+  "nb_analystes": 6,
+  "dette_fp": 0.13353,
+  "per": 8.083851,
+  "per_prev": 7.537652,
+  "rendement_div": 0.023855329,
+  "beta": 0.631,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Application",
+  "siege": "Atlanta, United States",
+  "effectif": 3980,
+  "site": "https://www.manh.com",
+  "dirigeant": "Mr. Eric A. Clark (CEO & Director)",
+  "resume_en": "Manhattan Associates, Inc. develops, sells, deploys, services, and maintains software solutions to manage supply chains, inventory, and omni-channel operations. It offers warehouse management solution for managing goods and information across the distribution centers; Manhattan Active Warehouse Management, a cloud native and version less application for the associate; and transportation management solution for helping shippers navigate their way through the demands and meet customer service expectations at the lowest possible freight costs; Manhattan SCALE, a portfolio of logistics execution solution; and Manhattan Active Omni, which offers order management, store inventory and fulfillment, call center, POS, and customer engagement tools for enterprises and stores. The company also provides demand forecasting and replenishment, allocation, and unified business planning; technology platform including Manhattan Active Platform solutions, a cloud-native product designed to provide version-less product access; maintenance services, which offers on-premises software licensees with software upgrades for additional or improved functionality and technological advances; and professional services, such as solutions planning and implementation, and related consulting services.",
+  "capitalisation": 14282354688,
+  "chiffre_affaires": 1156584960,
+  "ebitda": 294152000,
+  "resultat_net": 212944000,
+  "marge_nette": 0.18410999,
+  "marge_operationnelle": 0.24851999,
+  "croissance_ca": 0.11,
+  "croissance_bpa": 0.083,
+  "roe": 0.83514,
+  "cours_ref": 245.985,
+  "objectif": 284.36365,
+  "recommandation": "buy",
+  "nb_analystes": 11,
+  "dette_fp": 0.25776,
+  "per": 70.48281,
+  "per_prev": 39.843887,
+  "rendement_div": 0.0,
+  "beta": 0.821,
+  "devise_comptes": "USD"
+ }
+}

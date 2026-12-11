@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "News Corp",
+  "url": "https://fr.wikipedia.org/wiki/News_Corp",
+  "description_courte": "groupe de presse issu de la scission de la News Corporation",
+  "langue": "fr",
+  "resume": "News Corp est une entreprise américaine de média issue de la scission de News Corporation le 28 juin 2013. Elle regroupe les anciennes activités de presse, alors que l'autre entité résultante de la scission, 21st Century Fox, est spécialisée dans la télévision et le cinéma. News Corp possède plusieurs actifs importants : Dow Jones & Company (éditeur du Wall Street Journal), HarperCollins (l'une des cinq principales maisons d'édition anglophones), News International (The Times, The Sun...), New York Post.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Communication Services",
+  "industrie": "Entertainment",
+  "siege": "New York, United States",
+  "effectif": 21700,
+  "site": "https://www.newscorp.com",
+  "dirigeant": "Mr. Robert J. Thomson (CEO & Director)",
+  "resume_en": "News Corporation, a media and information services company, creates and distributes authoritative and engaging content, and other products and services for consumers and businesses in the United States, Canada, Europe, Australasia, and internationally. It operates through five segments: Dow Jones, Digital Real Estate Services, Book Publishing, News Media, and Other. The company distributes news, data, and business information under The Wall Street Journal, Barron's, MarketWatch, Investor's Business Daily, Dow Jones Risk & Compliance, Dow Jones Energy, Factiva, and Dow Jones Newswires brands through various media channels, including websites, mobile apps, newspapers, newswires, newsletters, magazines, proprietary databases, live journalism, video, and podcasts. It also provides property and property-related services on its websites and mobile apps, such as realestate.com.au, realcommercial.com.au, Flatmates.com.au, and property portals, as well as residential, commercial, and share property websites; mortgage broking offering and property-related data services to the financial sector; and Realtor.com, RealPRO Select, Connections Plus, Listing Toolkit products, RealChoice Selling, and Realtor.com +.",
+  "capitalisation": 15904974848,
+  "chiffre_affaires": 9164999680,
+  "ebitda": 1400000000,
+  "resultat_net": 620000000,
+  "marge_nette": 0.06765,
+  "marge_operationnelle": 0.13202,
+  "croissance_ca": 0.064,
+  "croissance_bpa": 0.463,
+  "roe": 0.08722,
+  "cours_ref": 29.68,
+  "recommandation": "none",
+  "dette_fp": 0.31832,
+  "per": 26.5,
+  "per_prev": 19.650553,
+  "rendement_div": 0.0067613255,
+  "beta": 1.037,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Landstar System",
+  "url": "https://en.wikipedia.org/wiki/Landstar_System",
+  "description_courte": "American transportation services company",
+  "langue": "en",
+  "resume": "Landstar System, Inc. is an American transportation services company specializing in logistics and, more specifically, third-party logistics. Landstar utilizes an extensive network of over 8,800 independent owner-operators, referred to internally as business capacity owners (BCOs), over 1,000 independent freight agents, and over 70,000 vetted carriers. Landstar provides services principally throughout the United States and to a lesser extent in Canada and between the U.S. and Canada, Mexico, and other countries around the world.",
+  "activites": [
+   {
+    "titre": "Operations",
+    "texte": "Landstar System is based in Jacksonville, Florida. The company includes over 8,800 owner-operators in the United States, Canada and Mexico. The business capacity operators (BCOs) are not forced to dispatch like traditional trucking companies. Rather, they can choose their own loads. Landstar has agents in the United States and Canada."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Integrated Freight & Logistics",
+  "siege": "Jacksonville, United States",
+  "effectif": 1300,
+  "site": "https://www.landstar.com",
+  "dirigeant": "Mr. Frank A. Lonegro (President, CEO & Director)",
+  "resume_en": "Landstar System, Inc. provides transportation management solutions in the United States, Canada, Mexico, and internationally. It operates in two segments, Transportation Logistics and Insurance. The Transportation Logistics segment offers a range of transportation services, including truckload, less-than-truckload and other truck transportation, rail intermodal, air cargo, ocean cargo, expedited ground and air delivery of time-critical freight, heavy-haul/specialized, hazardous materials, cold chain/temperature-controlled, U.S.-Canada and U.S.-Mexico cross-border, intra-Mexico, intra-Canada, project cargo, and customs brokerage services, as well as transportation services to other transportation companies, such as third party logistics and less-than-truckload service providers. This segment serves the automotive parts and assemblies, consumer durables, building products, metals, chemicals, foodstuffs, heavy machinery, retail, electronics, military equipment and general commodities industries. The Insurance segment provides risk and claims management services; and reinsures risks of its independent contractors. The company markets its services through a network of agents, third party capacity providers, and employees. Landstar System, Inc. was founded in 1988 and is headquartered in Jacksonville, Florida.",
+  "capitalisation": 5086342656,
+  "chiffre_affaires": 5300818944,
+  "ebitda": 252470000,
+  "resultat_net": 160378000,
+  "marge_nette": 0.03026,
+  "marge_operationnelle": 0.03982,
+  "croissance_ca": 0.253,
+  "croissance_bpa": 1.533,
+  "roe": 0.18663,
+  "cours_ref": 150.89,
+  "objectif": 178.6875,
+  "recommandation": "hold",
+  "nb_analystes": 16,
+  "dette_fp": 0.18289000000000002,
+  "per": 31.968222,
+  "per_prev": 20.107594,
+  "rendement_div": 0.0108530205,
+  "beta": 0.841,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Interactive Brokers",
+  "url": "https://en.wikipedia.org/wiki/Interactive_Brokers",
+  "description_courte": "American financial services firm",
+  "langue": "en",
+  "resume": "Interactive Brokers Group, Inc. (commonly known as Interactive Brokers or IBKR) is an American multinational brokerage and financial services company headquartered in Greenwich, Connecticut. Through its subsidiaries, it provides automated trade execution and custody services for stocks, options, futures, foreign exchange, bonds, funds and other products on electronic markets worldwide. Its services include direct market access, clearing, securities lending, margin lending and prime brokerage. As of June 30, 2026, the company had 5.185 million customer accounts and $930.3 billion in customer equity; customer daily average revenue trades (DARTs) averaged 4.824 million during the second quarter of 2026. It provides access to more than 170 markets and serves customers in more than 200 countries and territories. The company is chaired by its founder, Thomas Peterffy, and has been led by chief executive Milan Galik since 2019. Interactive Brokers ranked 410th on the 2026 Fortune 500. In August 2025, it joined the S&P 500. The company traces its roots to T.P. & Co., a market maker founded by Peterffy in 1978 and renamed Timber Hill Inc. in 1982. The business pioneered the use of fair-value pricing sheets, handheld trading computers and automated algorithmic trading.",
+  "activites": [
+   {
+    "titre": "Operational and trading failures",
+    "texte": "In January 2015, following the Swiss National Bank's removal of its minimum exchange rate against the euro, Interactive Brokers said some customers incurred losses in excess of their deposits and that client deficits it might have to cover were about $120 million. On 20 April 2020, West Texas Intermediate futures for May delivery traded at negative prices. Many Interactive Brokers clients incurred losses exceeding the equity available in their accounts. Following an investigation, in September 2021 the Commodity Futures Trading Commission (CFTC) ordered the company to pay a $1.75 million civil penalty and $82.57 million in customer restitution. The regulator found that Interactive Brokers had received prior warnings about the risk of negative pricing but had not adequately configured its electronic trading and margin systems."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Capital Markets",
+  "siege": "Greenwich, United States",
+  "effectif": 3283,
+  "site": "https://www.interactivebrokers.com",
+  "dirigeant": "Mr. Milan  Galik (President, CEO & Director)",
+  "resume_en": "Interactive Brokers Group, Inc. operates as an automated electronic broker in the United States and internationally. The company engages in the execution, clearance, and settlement of trades in stocks, options, futures, foreign exchange instruments, bonds, precious metals, and cryptocurrencies; and the company provides custody, prime brokerage, securities, and margin lending services. It also offers custody and service accounts for hedge and mutual funds, ETFs, registered investment advisors, proprietary trading groups, introducing brokers, and individual investors. In addition, the company provides trading platforms, including IBKR Trader Workstation, IBKR Desktop, IBKR Mobile, and IBKR Client Portal platform, as well as IBKR GlobalTrader mobile application, and IBKR APIs, builds custom trading applications and automates any part of the trading process. Further, it offers IBKR Pro, IBKR Lite, IBKR Universal Account, insured bank deposit sweep program, investors' marketplace, mutual fund marketplace, bond marketplace, forecast and event contracts, fractional trading, no transaction fee program for exchange-traded funds, overnight trading hours, and karta visa infinite charge card. It serves institutional and individual customers through electronic exchanges and market centers. Interactive Brokers Group, Inc. was founded in 1977 and is headquartered in Greenwich, Connecticut.",
+  "capitalisation": 130377916416,
+  "chiffre_affaires": 7057999872,
+  "resultat_net": 1176999936,
+  "marge_nette": 0.16676001,
+  "marge_operationnelle": 0.77586,
+  "croissance_ca": 0.135,
+  "croissance_bpa": 0.169,
+  "roe": 0.23674,
+  "cours_ref": 76.52,
+  "objectif": 103.225,
+  "recommandation": "buy",
+  "nb_analystes": 16,
+  "dette_fp": 1.54307,
+  "per": 28.340738,
+  "per_prev": 23.15511,
+  "rendement_div": 0.0043320833,
+  "beta": 1.363,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Old Republic International",
+  "url": "https://en.wikipedia.org/wiki/Old_Republic_International",
+  "description_courte": "American property insurance and title insurance company",
+  "langue": "en",
+  "resume": "Old Republic International Corporation is an American property insurance and title insurance company. The company is headquartered in Chicago, Illinois.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance - Property & Casualty",
+  "siege": "Chicago, United States",
+  "effectif": 9500,
+  "site": "https://www.oldrepublic.com",
+  "dirigeant": "Mr. Craig Richard Smiddy (President, CEO & Director)",
+  "resume_en": "Old Republic International Corporation, through its subsidiaries, provides insurance underwriting and related services in the United States and Canada. It operates in two segments, Specialty Insurance and Title Insurance. The Specialty Insurance segment provides lines of coverages, such as accident and health, aviation, commercial auto, commercial multi-peril, commercial property, cyber, environmental, excess and surplus, home and auto warranty, automobile extended warranty, general liability, inland marine, travel accident, and workers' compensation, as well as financial indemnity, including directors and officers, errors and omissions, fidelity, and surety coverages. This segment offers its products to transportation, commercial construction, healthcare, education, retail and wholesale trade, forest products, energy, general manufacturing, and financial services industries. The Title Insurance segment insures against losses arising out of defects, liens and encumbrances affecting the insured title to real estate purchasers and investors. This segment also provides escrow closing and construction disbursement services; and real estate information products; national default management services; and various other services pertaining to real estate transfers and loan transactions. The company was founded in 1923 and is based in Chicago, Illinois.",
+  "capitalisation": 9242203136,
+  "chiffre_affaires": 9718099968,
+  "ebitda": 1359874944,
+  "resultat_net": 1102000000,
+  "marge_nette": 0.113400005,
+  "marge_operationnelle": 0.13659,
+  "croissance_ca": 0.001,
+  "croissance_bpa": -0.108,
+  "roe": 0.17934,
+  "cours_ref": 38.54,
+  "objectif": 43.5,
+  "recommandation": "none",
+  "nb_analystes": 2,
+  "dette_fp": 0.29703,
+  "per": 8.699775,
+  "per_prev": 12.170513,
+  "rendement_div": 0.03202801,
+  "beta": 0.513,
+  "devise_comptes": "USD"
+ }
+}

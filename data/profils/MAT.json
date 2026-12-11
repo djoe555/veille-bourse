@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Mattel",
+  "url": "https://fr.wikipedia.org/wiki/Mattel",
+  "description_courte": "société américaine spécialisée dans les jouets et jeux",
+  "langue": "fr",
+  "resume": "Mattel Inc. est une société américaine spécialisée dans les jouets et jeux, fondée en 1945 par Harold « Matt » Matson, Elliot Handler et Ruth Handler. Elle est le second fabricant mondial derrière Lego. Elle fabrique la plupart de ses jouets en Chine. Mattel est un nom formé de « Matt », surnom de Harold Matson, et du « El » de Elliot Handler. Mattel possède notamment les marques Barbie, Big Jim, Fisher-Price, Hot Wheels et Matchbox, Magic 8 Ball, Les Maîtres de l'univers, Corolle, Polly Pocket et Mega Construx et édite les jeux de société Othello, Scrabble (sauf en Amérique du Nord) et Uno.",
+  "activites": [
+   {
+    "titre": "Acquisitions supplémentaires et expansion du portefeuille de marques",
+    "texte": "Fin 2009, Mattel signe un accord de licence mondial avec la WWE pour produire des figurines et des ensembles de jeu, ainsi que des accessoires comme des ceintures de championnat et des masques, succédant ainsi à Jakks Pacific. La première gamme est lancée en janvier 2010. Fort d'un portefeuille de jouets diversifié, présent sur plus de 50 marchés internationaux et constamment classé numéro 1 des ventes de figurines aux États-Unis, Mattel lance de nombreuses collaborations, notamment avec Ghostbusters. L'accord de partenariat a été prolongé à plusieurs reprises, la dernière fois en 2025. En juillet 2010, Mattel sort de nouvelles franchises de poupées accompagnées d'une web série animée, Monster High. En octobre 2011, Mattel acquiert Hit Entertainment, qui commercialise les émissions de Bob le bricoleur et Thomas et ses amis, au prix de 680 millions US$."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Leisure",
+  "siege": "El Segundo, United States",
+  "effectif": 31000,
+  "site": "https://corporate.mattel.com",
+  "dirigeant": "Mr. Roger J. Lynch (CEO & Chairman)",
+  "resume_en": "Mattel, Inc., a play and family entertainment company, designs, manufactures, markets, and sells toys, games, and other products in North America, Europe, the Middle East, Africa, Latin America, and the Asia Pacific. The company offers dolls and accessories, books, content, and lifestyle products for children under the Barbie, American Girl, Disney Princess, Disney Frozen, Monster High, Polly Pocket, and KPop Demon Hunters brands; die-cast vehicles, tracks, playsets, and accessories for kids, adults, and collectors under the Hot Wheels, Hot Wheels Monster Trucks, Hot Wheels RC, Matchbox, and Matchbox, and Cars brands; and infant, toddler, and preschool products comprising toys, content, live events, and other consumer products under the Fisher-Price, Little People, Thomas & Friends, and Power Wheels brands. It also provides action figures, building sets, games, and other products under the Masters of the Universe, Mattel Brick Shop, MEGA, UNO, Jurassic World, Minecraft, WWE, Toy Story, Star Wars, Pictionary, Skip-Bo, Phase 10, and Blokus brands; and licensor partner brands, including Disney Pixar, Microsoft, NBCUniversal, and WWE. The company sells its products to retailers, including omnichannel retailers, discount and free-standing toy stores, chain stores, department stores, and other retail outlets; wholesalers; and directly to consumers through retail spaces, boutique stores, agents and distributors, and its e-commerce platforms and third-party e-commerce channels.",
+  "capitalisation": 4171154944,
+  "chiffre_affaires": 5560647168,
+  "ebitda": 670670016,
+  "resultat_net": 502612992,
+  "marge_nette": 0.09039,
+  "marge_operationnelle": 0.08728,
+  "croissance_ca": 0.041,
+  "croissance_bpa": 0.398,
+  "roe": 0.21844,
+  "cours_ref": 14.61,
+  "objectif": 17.57692,
+  "recommandation": "buy",
+  "nb_analystes": 13,
+  "dette_fp": 1.1678,
+  "per": 8.64497,
+  "per_prev": 9.880033,
+  "rendement_div": 0.0,
+  "beta": 0.611,
+  "devise_comptes": "USD"
+ }
+}

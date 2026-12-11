@@ -1,0 +1,52 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Medtronic",
+  "url": "https://fr.wikipedia.org/wiki/Medtronic",
+  "description_courte": "entreprise spécialisée dans les technologies médicales",
+  "langue": "fr",
+  "resume": "Medtronic est une entreprise active dans les technologies médicales. L'entreprise est représentée au niveau mondial. Le siège social du groupe se trouve à Dublin en Irlande. Le siège pour l'Europe, le Moyen-Orient et l'Afrique se trouve à Tolochenaz en Suisse. Pour la région Asie/Pacifique, le siège se trouve à Singapour. Geoff Martha est le PDG de la société.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Le chiffre d'affaires de l'entreprise, qui a doublé en dix ans, atteint en 2018 23 milliards de dollars et elle emploie près de 84 000 personnes à travers le monde."
+   },
+   {
+    "titre": "Produits",
+    "texte": "L'entreprise produit des stimulateurs cardiaques, des défibrillateurs, des stents, valves cardiaques, stimulateurs neuronaux, prothèses de remplacement de disques vertébraux, pompes à insuline, injecteurs automatisés, prothèses vasculaires et coronaires."
+   },
+   {
+    "titre": "Activités en France",
+    "texte": "La société Medtronic finance contractuellement — le contrat prévoit le versement d'un pourcentage des actes qui est reversé à Medtronic — la construction et le fonctionnement de salles d'intervention spécialisées dans des centres hospitaliers : CHU de Rouen : salle destinée au traitement des troubles des rythmes cardiaques (financement à hauteur de 800 000 euros) Hôpital Marie-Lannelongue au Plessis-Robinson (financement de 2 millions d'euros) Clinique Pasteur à Toulouse (financement à hauteur de 750 000 euros) Des clauses prévoient également qu'un pourcentage minimum des produits de la marque soit prescrits aux patients parmi les opérations qui sont effectuées, et notamment en ce qui concerne les valves aortiques qui sont posées. Pour certains contrats, des pénalités sont également prévues si des volumes minimum annuels ne sont pas respectés."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Devices",
+  "siege": "Galway, Ireland",
+  "effectif": 90000,
+  "site": "https://www.medtronic.com",
+  "dirigeant": "Mr. Geoffrey Straub Martha (Chairman of the Board & CEO)",
+  "resume_en": "Medtronic plc develops, manufactures, and sells device-based medical therapies to healthcare systems, physicians, clinicians, and patients in the United States, Ireland, and internationally. It operates through three segments: The Cardiovascular Portfolio, Neuroscience Portfolio, and Medical Surgical Portfolio. The Cardiovascular Portfolio segment offers implantable cardiac pacemakers, cardioverter defibrillators, and cardiac resynchronization therapy devices; cardiac ablation products; insertable cardiac monitor systems; TYRX products; and remote monitoring and patient-centered software. It also provides aortic valves, surgical valve replacement and repair products, endovascular stent grafts and accessories, and transcatheter pulmonary valves, left atrial appendage exclusion systems, extracorporeal membrane oxygenation (ECMO) systems and percutaneous coronary intervention products, percutaneous angioplasty balloons, and endovenous products. The Neuroscience Portfolio segment offers medical devices and implants, biologic solutions, spinal cord stimulation and brain modulation systems, implantable drug infusion systems, and interventional products, as well as nerve ablation system under the Accurian name.",
+  "capitalisation": 111123685376,
+  "chiffre_affaires": 37944999936,
+  "ebitda": 10279999488,
+  "resultat_net": 6658999808,
+  "marge_nette": 0.17548999,
+  "marge_operationnelle": 0.19423,
+  "croissance_ca": 0.045,
+  "croissance_bpa": 1.056,
+  "roe": 0.13909,
+  "cours_ref": 90.61,
+  "objectif": 108.0,
+  "recommandation": "buy",
+  "nb_analystes": 26,
+  "dette_fp": 0.57624,
+  "per": 17.560078,
+  "per_prev": 14.367465,
+  "rendement_div": 0.031823743,
+  "beta": 0.566,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Devices",
+  "siege": "Acton, United States",
+  "effectif": 5400,
+  "site": "https://www.insulet.com",
+  "dirigeant": "Ms. Ashley A. McEvoy (CEO, President & Director)",
+  "resume_en": "Insulet Corporation develops, manufactures, and sells insulin delivery systems for people with insulin-dependent diabetes in the United States and internationally. The company offers Omnipod platform products comprising Omnipod 5 automated insulin delivery system, which includes a proprietary AID algorithm embedded in the pod that integrates with a third-party continuous glucose monitor to obtain glucose values through wireless Bluetooth communication; Omnipod DASH insulin management system that features a Bluetooth enabled pod that is controlled by a smartphone-like personal diabetes manager with a color touch screen user interface; and the Omnipod Insulin Management System. It also provides pods for Amgen for use in the Neulasta Onpro kit, which is a delivery system to help reduce the risk of infection after intense chemotherapy. The company sells its products to end-users through the pharmacy channel; and independent distributors. Insulet Corporation was incorporated in 2000 and is headquartered in Acton, Massachusetts.",
+  "capitalisation": 9451110400,
+  "chiffre_affaires": 3189199872,
+  "ebitda": 693299968,
+  "resultat_net": 428700000,
+  "marge_nette": 0.13442001,
+  "marge_operationnelle": 0.18431,
+  "croissance_ca": 0.192,
+  "croissance_bpa": 0.637,
+  "roe": 0.28935,
+  "cours_ref": 136.24,
+  "objectif": 173.69565,
+  "recommandation": "buy",
+  "nb_analystes": 23,
+  "dette_fp": 0.65759,
+  "per": 22.261438,
+  "per_prev": 17.222439,
+  "rendement_div": 0.0,
+  "beta": 1.062,
+  "devise_comptes": "USD"
+ }
+}

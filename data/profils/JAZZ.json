@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Jazz Pharmaceuticals",
+  "url": "https://fr.wikipedia.org/wiki/Jazz_Pharmaceuticals",
+  "description_courte": "entreprise pharmaceutique",
+  "langue": "fr",
+  "resume": "Jazz Pharmaceuticals est une entreprise pharmaceutique créée en 2003 en Californie (États-Unis) et dont le siège social est en Irlande.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Biotechnology",
+  "siege": "Dublin, Ireland",
+  "effectif": 2890,
+  "site": "https://www.jazzpharma.com",
+  "dirigeant": "Ms. Renee D. Gala (President, CEO & Director)",
+  "resume_en": "Jazz Pharmaceuticals plc identifies, develops, and commercializes pharmaceutical products in the United States, Europe, and internationally. The company offers Xywav to treat cataplexy or excessive daytime sleepiness (EDS) with narcolepsy and idiopathic hypersomnia (IH); Epidiolex for seizures associated with Lennox-Gastaut syndrome (LGS), Dravet syndrome (DS), or tuberous sclerosis complex (TSC); Rylaze for the treatment of acute lymphoblastic leukemia or lymphoblastic lymphoma; Enrylaze to treat acute lymphoblastic leukemia and lymphoblastic lymphoma; Zepzelca for the treatment of metastatic small cell lung cancer with disease progression on or after platinum-based chemotherapy; Ziihera to treat HER2-positive biliary tract cancers; Modeyso for the treatment of diffuse midline glioma harboring an H3 K27M mutation; and Defitelio to treat severe veno-occlusive disease. It also develops Zanidatamab in Phase 3 trial to treat HER2-positive gastroesophageal adenocarcinoma (GEA) and biliary tract cancers (BTC); Dordaviprone to treat H3 K27M-mutant diffuse glioma; and Vyxeos for the treatment of newly-diagnosed therapy-related acute myeloid leukemia.",
+  "capitalisation": 15991418880,
+  "chiffre_affaires": 4718185984,
+  "ebitda": 2010866944,
+  "resultat_net": 205952000,
+  "marge_nette": 0.043649998,
+  "marge_operationnelle": 0.27389,
+  "croissance_ca": 0.104,
+  "roe": 0.05054,
+  "cours_ref": 249.13,
+  "objectif": 297.72726,
+  "recommandation": "strong_buy",
+  "nb_analystes": 22,
+  "dette_fp": 1.34668,
+  "per": 72.84503,
+  "per_prev": 9.317695,
+  "rendement_div": 0.0,
+  "beta": 0.319,
+  "devise_comptes": "USD"
+ }
+}

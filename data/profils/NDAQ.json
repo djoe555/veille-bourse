@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "NASDAQ",
+  "url": "https://fr.wikipedia.org/wiki/NASDAQ",
+  "description_courte": "bourse américaine entièrement électronique",
+  "langue": "fr",
+  "resume": "Le NASDAQ — sigle de National Association of Securities Dealers Automated Quotations — est une Bourse de valeurs ouverte en 1971. C'est le deuxième plus important marché d'actions des États-Unis, en volume, juste derrière le New York Stock Exchange (NYSE). Le NASDAQ présente la particularité d’être 100 % électronique, et d’accueillir de nombreuses entreprises du secteur de la technologie. La bourse concurrente, le NYSE fonctionne en partie physiquement et accueille peu d'entreprises technologiques. Certaines rares entreprises, comme Intel, font le choix d’être cotées simultanément sur les deux bourses. L'indice NASDAQ, aussi appelé communément « le NASDAQ », est l'indice boursier qui mesure la performance des entreprises qui y sont inscrites et cotées. Le NASDAQ-100 est un indice qui repose sur les 100 plus grosses entreprises non-financières du Nasdaq. Le NASDAQ appartient au Groupe Nasdaq.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Il cote en 2019 environ 3 200 valeurs, dont beaucoup ont vu leurs cours s'effondrer lorsque leurs paris technologiques ont échoué, sans compter l'éclatement de bulles spéculatives ou conjoncturelles (1995, 2001, 2007…). Les échanges — en continu — se font sur plusieurs serveurs regroupés dans une pièce unique. Les systèmes de cotation du NASDAQ sont abrités par le Joseph R. Hardiman Technology Center, un bâtiment tout en verre dans la zone industrielle de Trumbull, ville du Connecticut. Sa capacité à traiter les échanges en continu vient de serveurs, installés au sous-sol du bâtiment, qui peuvent enregistrer jusqu'à 900 transactions à la seconde. Si les sociétés cotées au NASDAQ sont souvent liées au monde de l'Internet ou de l'informatique, il n'en demeure pas moins que celles-ci peuvent couvrir d'autres secteurs économiques."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Financial Data & Stock Exchanges",
+  "siege": "New York, United States",
+  "effectif": 9593,
+  "site": "https://www.nasdaq.com",
+  "dirigeant": "Ms. Adena T. Friedman (CEO & Chairman)",
+  "resume_en": "Nasdaq, Inc. operates as a technology company that serves capital markets and other industries in the United States and internationally. It operates through three segments: Capital Access Platforms, Financial Technology, and Market Services. The company distributes historical and real-time market data; develops and licenses Nasdaq-branded indices and financial products; provides investor relations intelligence, governance solutions, and sustainability solution products for public and private companies, and organizations, as well as insights and workflow solutions; and operates listing platforms. It also offers Verafin, a cloud-based platform to detect, investigate, and report money laundering and financial frauds; AxiomSL, a risk data management and regulatory reporting solution; cloud-enabled and on-premises surveillance solutions to assist in complying with market rules, regulations, and internal market surveillance policies; Calypso, a platform providing cross-asset, front-to-back trading, treasury, risk, and collateral management solutions; and trade management and colocation services, as well as handles assets comprising cash equities, equity derivatives, currencies, various interest-bearing securities, commodities, energy products, and digital currencies.",
+  "capitalisation": 61928292352,
+  "chiffre_affaires": 5779999744,
+  "ebitda": 3487000064,
+  "resultat_net": 2084000000,
+  "marge_nette": 0.36055002,
+  "marge_operationnelle": 0.48962003,
+  "croissance_ca": 0.126,
+  "croissance_bpa": 0.315,
+  "roe": 0.17334,
+  "cours_ref": 111.59,
+  "objectif": 119.4375,
+  "recommandation": "buy",
+  "nb_analystes": 16,
+  "dette_fp": 0.7743899999999999,
+  "per": 31.522598,
+  "per_prev": 23.492483,
+  "rendement_div": 0.010341446,
+  "beta": 0.938,
+  "devise_comptes": "USD"
+ }
+}

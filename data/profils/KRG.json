@@ -1,0 +1,30 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Retail",
+  "siege": "Indianapolis, United States",
+  "effectif": 228,
+  "site": "https://www.kiterealty.com",
+  "dirigeant": "Mr. John A. Kite (Chairman of the Board of Trustees & CEO)",
+  "resume_en": "Kite Realty Group Trust is a real estate investment trust (REIT) that owns and operates a high-quality portfolio of open-air shopping centers and mixed-use destinations. The Company's portfolio is concentrated in high-growth Sun Belt and select strategic gateway markets. KRG has more than six decades of experience in developing, operating, and investing in real estate, using a disciplined, hands-on approach to enhance portfolio quality and maximize long-term value for all stakeholders. As of September 30, 2026, the Company owned interests in 164 U.S. open-air shopping centers and mixed-use assets, comprising approximately 26.3 million square feet of gross leasable space. Kite Realty Group Trust was incorporated in 1971 in Maryland and based in Indianapolis.",
+  "capitalisation": 5051370496,
+  "chiffre_affaires": 792166976,
+  "ebitda": 469646016,
+  "resultat_net": 340217984,
+  "marge_nette": 0.42948002,
+  "marge_operationnelle": 0.23721,
+  "croissance_ca": -0.072,
+  "roe": 0.11343,
+  "cours_ref": 24.85,
+  "objectif": 27.66667,
+  "recommandation": "hold",
+  "nb_analystes": 9,
+  "dette_fp": 0.98868,
+  "per": 15.434783,
+  "per_prev": 62.125,
+  "rendement_div": 0.04713531,
+  "beta": 0.878,
+  "devise_comptes": "USD"
+ }
+}

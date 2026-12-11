@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "O'Reilly Auto Parts",
+  "url": "https://en.wikipedia.org/wiki/O%27Reilly_Auto_Parts",
+  "description_courte": "American automotive parts company",
+  "langue": "en",
+  "resume": "O'Reilly Automotive, Inc., doing business as O'Reilly Auto Parts, is an American automotive part retailer that provides automotive parts, tools, supplies, equipment, and accessories to professional service providers and do-it-yourself customers. Founded in 1957 by the O'Reilly family, O'Reilly Auto Parts operates more than 6,400 stores in 48 states, Puerto Rico, Mexico, and Canada.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Auto Parts",
+  "siege": "Springfield, United States",
+  "effectif": 96820,
+  "site": "https://www.oreillyauto.com",
+  "dirigeant": "Mr. Gregory L. Henslee (Executive Chairman)",
+  "resume_en": "O'Reilly Automotive, Inc., together with its subsidiaries, operates as a retailer and supplier of automotive aftermarket parts, tools, supplies, equipment, and accessories in the United States, Puerto Rico, Mexico, and Canada. The company offers new and remanufactured automotive hard parts and maintenance items, such as alternators, batteries, brake system components, belts, chassis parts, driveline parts, engine parts, fuel pumps, hoses, starters, temperature control, water pumps, antifreeze, appearance products, engine additives, filters, fluids, lighting products, and oil and wiper blades; and accessories, including floor mats, seat covers, and truck accessories. It also provides auto body paint and related materials, automotive tools, and professional service provider service equipment. In addition, the company offers enhanced services and programs consisting of used oil, oil filter, and battery recycling; battery, wiper, and bulb replacement; battery diagnostic testing; electrical and module testing; check engine light code extraction; loaner tool program; referrals to trusted local repair shops; drum and rotor resurfacing; custom hydraulic hoses; and professional paint shop mixing and related materials. It offers its products to do-it-yourself and professional service providers for domestic and imported automobiles, vans, and trucks.",
+  "capitalisation": 73680199680,
+  "chiffre_affaires": 18988156928,
+  "ebitda": 4263847936,
+  "resultat_net": 2710098944,
+  "marge_nette": 0.14273,
+  "marge_operationnelle": 0.19566,
+  "croissance_ca": 0.088,
+  "croissance_bpa": 0.141,
+  "cours_ref": 91.865,
+  "objectif": 106.40741,
+  "recommandation": "buy",
+  "nb_analystes": 27,
+  "per": 27.922493,
+  "per_prev": 25.053041,
+  "rendement_div": 0.0,
+  "beta": 0.527,
+  "devise_comptes": "USD"
+ }
+}

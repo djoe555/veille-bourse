@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Marriott International",
+  "url": "https://fr.wikipedia.org/wiki/Marriott_International",
+  "description_courte": "groupe hôtelier américain",
+  "langue": "fr",
+  "resume": "Marriott International, Inc. est un groupe hôtelier américain fondé en 1993. Il est spécialisé dans l'hôtellerie de luxe. Le groupe contrôle des marques comme Marriott, Sheraton, St. Regis, Renaissance, W Hotels, Le Méridien, The Ritz-Carlton, Bvlgari et Autograph Collection. En 2022, près de 2 053 établissements hôteliers opèrent sous ses différentes marques. Le groupe réalise 80 % de son chiffre d'affaires en Amérique du Nord. Son siège se trouve à Bethesda dans le Maryland.",
+  "activites": [
+   {
+    "titre": "Marques",
+    "texte": "En 2022, près de 2 053 établissements hôteliers opèrent sous ses différentes marques. Marriott Hotels & Resorts JW Marriott Hotels & Resorts Renaissance Hotels & Resorts AC hotels by Marriott Courtyard by Marriott Residence Inn by Marriott Fairfield Inn by Marriott Marriott Conference Centers TownePlace Suites by Marriott SpringHill Suites by Marriott Marriott Vacation Club Internation (MCVI) (timeshares) Horizons by Marriott Vacation Club (timeshares) The Ritz-Carlton Hotel Company L.L.C. The Ritz-Carlton Club Marriott ExecuStay Marriott Executive Apartments Marriott Grand Residence Club Bulgari Hotels & Resorts (two luxury hotel & resort properties) Sheraton Hotels & Resorts (anciennement Starwood Hotels) Le Méridien (anciennement Starwood Hotels)"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Lodging",
+  "siege": "Bethesda, United States",
+  "effectif": 414000,
+  "site": "https://www.marriott.com",
+  "dirigeant": "Mr. Anthony G. Capuano Jr. (President, CEO & Director)",
+  "resume_en": "Marriott International, Inc. engages in the operation, franchising, and licensing of hotel, residential, timeshare, and other lodging properties in the United States, Canada, Europe, the Middle East, Africa, Greater China, the Asia-Pacific, and internationally. The company operates properties under the JW Marriott, The Ritz-Carlton, The Luxury Collection, W Hotels, St. Regis, EDITION, Bvlgari, Marriott Hotels, Sheraton, Westin, Autograph Collection, Renaissance Hotels, Le Méridien, Delta Hotels by Marriott, MGM Collection with Marriott Bonvoy, Tribute Portfolio, Gaylord Hotels, Design Hotels, Marriott Executive Apartments, Apartments by Marriott Bonvoy, Courtyard by Marriott, Fairfield by Marriott, Residence Inn by Marriott, SpringHill Suites by Marriott, Four Points by Sheraton, TownePlace Suites by Marriott, Aloft Hotels, AC Hotels by Marriott, Moxy Hotels, Element Hotels, Protea Hotels by Marriott, citizenM, City Express by Marriott, and Four Points Flex by Sheraton brands. It also operates residences, timeshares, and yachts. The company was formerly known as New Marriott MI, Inc. and changed its name to Marriott International, Inc. in May 1998. Marriott International, Inc. was founded in 1927 and is headquartered in Bethesda, Maryland.",
+  "capitalisation": 108800753664,
+  "chiffre_affaires": 7581000192,
+  "ebitda": 4940000256,
+  "resultat_net": 2652999936,
+  "marge_nette": 0.34995,
+  "marge_operationnelle": 0.58581,
+  "croissance_ca": 0.113,
+  "croissance_bpa": 0.139,
+  "cours_ref": 422.52,
+  "objectif": 425.23077,
+  "recommandation": "buy",
+  "nb_analystes": 26,
+  "per": 42.12562,
+  "per_prev": 31.210873,
+  "rendement_div": 0.0066462527,
+  "beta": 1.111,
+  "devise_comptes": "USD"
+ }
+}

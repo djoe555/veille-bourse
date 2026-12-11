@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "KeyCorp",
+  "url": "https://fr.wikipedia.org/wiki/KeyCorp",
+  "description_courte": "banque américaine",
+  "langue": "fr",
+  "resume": "KeyCorp est un holding bancaire coté en bourse NYSE. La Société exerce ses activités par l'intermédiaire de sa principale filiale : KeyBank. Son siège social est situé à Cleveland dans l'Ohio aux États-Unis. KeyBank emploie environ 18 000 salariés, gère 156 milliards de dollars d'actifs et possède 985 agences et 1 480 distributeurs automatiques, situés dans l'Alaska, le Colorado, le Connecticut, l'Idaho, l'Indiana, le Kentucky, le Maine, le Michigan, l'état de New York, l'Ohio, l'Oregon, l'Utah, Vermont, et Washington.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "Cleveland, United States",
+  "effectif": 17562,
+  "site": "https://www.key.com",
+  "dirigeant": "Mr. Christopher Marrott Gorman (Chairman, President & CEO)",
+  "resume_en": "KeyCorp operates as the holding company for KeyBank National Association that provides various retail and commercial banking products and services in the United States. It operates in two segments, Consumer Bank and Commercial Bank. The company offers various deposits and investment products; personal finance and financial wellness, lending, student loan refinancing, mortgage and home equity, credit card, treasury, and business advisory; commercial leasing, investment management, consumer finance; and wealth management and investment services for institutional, non-profit, and high-net-worth clients. It also provides lending, cash management, equipment financing, and commercial mortgage loans; and capital market products and services, such as syndicated finance, debt and equity underwriting, fixed income and equity sales and trading, derivatives, foreign exchange, mergers and acquisition, other advisory services, and public finance to large corporate and institutional clients. In addition, the company offers personal and institutional trust custody services, personal financial and planning services, access to mutual funds, treasury services, and international banking services. Further, it provides community development financing, securities underwriting, brokerage, and investment banking services, as well as merchant services. KeyCorp has a strategic partnership with MMG Real Estate Advisors to build an integrated investment sales and financing platform.",
+  "capitalisation": 19060434944,
+  "chiffre_affaires": 7575000064,
+  "resultat_net": 1968999936,
+  "marge_nette": 0.27987,
+  "marge_operationnelle": 0.35525,
+  "croissance_ca": 0.115,
+  "croissance_bpa": 0.244,
+  "roe": 0.11174,
+  "cours_ref": 18.05,
+  "objectif": 24.895,
+  "recommandation": "buy",
+  "nb_analystes": 20,
+  "per": 9.917582,
+  "per_prev": 8.296219,
+  "rendement_div": 0.044845503,
+  "beta": 1.068,
+  "devise_comptes": "USD"
+ }
+}

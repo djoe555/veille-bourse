@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "L3Harris Technologies",
+  "url": "https://fr.wikipedia.org/wiki/L3Harris_Technologies",
+  "description_courte": "entreprise américaine",
+  "langue": "fr",
+  "resume": "L3Harris Technologies est une entreprise américaine de télécommunications, présente notamment dans le secteur de la défense. Elle est née en 2018 de la fusion entre Harris et L3 Technologies. L'entreprise qui employait 47 000 personnes faisait un chiffre d'affaires de 17,8 milliards de dollars en 2021. L3Harris Technologies se classe en 2026 au huitième rang mondial pour la production d'armement.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "L'activité de L3Harris comprend trois secteurs d'activité : Les systèmes de mission intégrée représentant un chiffre d'affaires de 7 milliards de dollars fin 2021 qui comprend : les systèmes de collecte et d'analyse de données, de surveillance et de reconnaissance embarqués à bord d'aéronefs Dans le domaine maritime des systèmes de production d'énergie, d'imagerie, de télécommunications, de collecte de données et de pilotage de drones. Des capteurs infrarouges, de l'imagerie laser, et d'autres types de capteurs. Des systèmes d'armement et des drones de défense pour l'aviation Des simulateurs d'avion et de l'avionique Les systèmes aéroportés et spatiaux, qui représentent un chiffre d'affaires de 6 milliards de dollars fin 2021, comprennent : Des charges utiles, instruments pour satellites de reconnaissance, d'alerte avancée, de navigation (GPS), météorologiques."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Aerospace & Defense",
+  "siege": "Melbourne, United States",
+  "effectif": 45000,
+  "site": "https://www.l3harris.com",
+  "dirigeant": "Mr. Samir B. Mehta (CEO, President & Director)",
+  "resume_en": "L3Harris Technologies, Inc. provides mission-critical solutions for government and commercial customers worldwide. It operates through three segments: Space & Mission Systems (SMS), Communications & Spectrum Dominance (CSD), and Missile Solutions (MSL). The SMS segment integrates satellite and payload capabilities, including missile warning and defense, with maritime, air special missions, and other global defense and civil government programs. Its MSL segment unites propulsion, hypersonic, and other advanced missile technologies. The CSD segment provides tactical radios, software, waveforms, satellite terminals, and end-to-end battlefield systems for the U.S. Department of Defense, international, federal, and state agency customers; broadband communications; integrated vision solutions, such as helmet-mounted integrated night vision goggles with image intensifier tubes and weapon-mounted sights, aiming lasers, and range finders; and public safety radios and system applications and equipment. The company was formerly known as Harris Corporation and changed its name to L3Harris Technologies, Inc. in June 2019. L3Harris Technologies, Inc. was founded in 1895 and is headquartered in Melbourne, Florida.",
+  "capitalisation": 49248231424,
+  "chiffre_affaires": 23332999168,
+  "ebitda": 4240000000,
+  "resultat_net": 2011000064,
+  "marge_nette": 0.0876,
+  "marge_operationnelle": 0.13252,
+  "croissance_ca": 0.071,
+  "croissance_bpa": 0.333,
+  "roe": 0.1003,
+  "cours_ref": 264.49,
+  "objectif": 329.0,
+  "recommandation": "buy",
+  "nb_analystes": 21,
+  "dette_fp": 0.51802,
+  "per": 24.626629,
+  "per_prev": 19.3765,
+  "rendement_div": 0.018676072,
+  "beta": 0.464,
+  "devise_comptes": "USD"
+ }
+}

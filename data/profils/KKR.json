@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "KKR & Co.",
+  "url": "https://en.wikipedia.org/wiki/KKR_%26_Co.",
+  "description_courte": "American investment management firm",
+  "langue": "en",
+  "resume": "KKR & Co. Inc., also known as Kohlberg Kravis Roberts & Co., is an American investment firm that serves institutional investors, wealth investors, family offices, and companies across a variety of industries and markets. KKR operates across three business areas: asset management (public and private credit, private equity, infrastructure, real estate and capital markets), insurance (Global Atlantic) and Strategic Holdings. As of March 31, 2026, KKR had assets under management (AUM) of approximately $758 billion, making it one of the world's largest alternative asset management firms. KKR was founded in 1976 by Jerome Kohlberg Jr., and cousins Henry Kravis and George R. Roberts, all of whom had previously worked together at Bear Stearns, where they completed some of the earliest leveraged buyout transactions. In 2021, Joseph Bae and Scott Nuttall were named co-CEOs of KKR after serving as co-presidents since 2017. KKR is headquartered in New York and has offices in Abu Dhabi, Beijing, Boston, Copenhagen, Dubai, Dublin, Frankfurt, Gurugram, Hong Kong, Houston, London, Luxembourg, Madrid, Menlo Park, Miami, Mumbai, Paris, Riyadh, San Francisco, Seoul, Shanghai, Singapore, Stockholm, Sydney, Tokyo, Toronto, Washington, D.C., and Zurich.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Asset Management",
+  "siege": "New York, United States",
+  "effectif": 5043,
+  "site": "https://www.kkr.com",
+  "dirigeant": "Mr. Joseph Y. Bae (Co-CEO & Director)",
+  "resume_en": "KKR & Co. Inc. is a private equity and real estate investment firm specializing in direct and fund of fund investments. It specializes in acquisitions, leveraged buyouts, management buyouts, credit special situations, growth equity, mature, mezzanine, distressed, turnaround, lower middle market, and middle market investments. The firm considers investments in all industries with a focus on software, cybersecurity, fintech, data and information, security, semiconductors, consumer electronics, internet of things (iot), internet, information services, information technology infrastructure, financial technology, network and cyber security architecture, engineering and operations, content, technology and hardware, energy and infrastructure, real estate, services industry with a focus on business services, intelligence, industry-leading franchises and companies in natural resource, containers and packaging, agriculture, airports, ports, forestry, electric utilities, textiles, apparel and luxury goods, household durables, digital media, insurance, brokerage houses, non-durable goods distribution, supermarket retailing, grocery stores, food, beverage, and tobacco, hospitals, entertainment venues and production companies, publishing, printing services, capital goods, financial services, specialized finance, pipelines, and renewable energy. In energy and infrastructure, it focuses on the upstream oil and gas and equipment, minerals and royalties and services verticals.",
+  "capitalisation": 81361534976,
+  "chiffre_affaires": 23821225984,
+  "resultat_net": 3251504896,
+  "marge_nette": 0.14328,
+  "marge_operationnelle": 0.24966,
+  "croissance_ca": -0.283,
+  "croissance_bpa": 0.322,
+  "roe": 0.06319,
+  "cours_ref": 88.62,
+  "objectif": 121.76545,
+  "recommandation": "buy",
+  "nb_analystes": 22,
+  "dette_fp": 0.7051999999999999,
+  "per": 25.98827,
+  "per_prev": 12.342808,
+  "rendement_div": 0.008752984,
+  "beta": 1.688,
+  "devise_comptes": "USD"
+ }
+}

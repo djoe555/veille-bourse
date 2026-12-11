@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Leidos",
+  "url": "https://fr.wikipedia.org/wiki/Leidos",
+  "description_courte": "société militaire privée américaine",
+  "langue": "fr",
+  "resume": "Leidos, anciennement Science Applications International Corporation (SAIC), est une société militaire privée américaine. La SAIC est réputée pour avoir de nombreuses connexions avec le département de la Défense des États-Unis, ce qui en fait un partenaire privilégié. Le Pentagone se trouve même à quelques rues du bâtiment principal de l'entreprise. Beaucoup d'anciens militaires haut-gradés du Pentagone sont passés par la SAIC ou y finiront leur carrière. Leidos se classait en 2026 au 14e rang mondial pour la production d'armement.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Information Technology Services",
+  "siege": "Reston, United States",
+  "effectif": 50000,
+  "site": "https://www.leidos.com",
+  "dirigeant": "Mr. Thomas A. Bell (CEO & Director)",
+  "resume_en": "Leidos Holdings, Inc., together with its subsidiaries, provides services and solutions for government and commercial customers in the United States and internationally. The National Security & Digital segment provides national security software; services by using artificial intelligence and machine learning to coordinate sea, ground, air, and space to help warfighters; offensive, defensive, and physical cyber operation solutions; intelligence analysis, operational support, logistics operations, security, linguistics, force production, biometrics, chemical, biological, radiological, nuclear, and explosives, energetics, training, and other services; and Digital Modernization and transformation services. The Health & Civil segment offers air traffic control systems; health mission software; managed health services; infrastructure management and operation; logistical operations and information technology support; and life science research and development support services.",
+  "capitalisation": 17300678656,
+  "chiffre_affaires": 17795000320,
+  "ebitda": 2411000064,
+  "resultat_net": 1419000064,
+  "marge_nette": 0.07974,
+  "marge_operationnelle": 0.1184,
+  "croissance_ca": 0.036,
+  "croissance_bpa": 0.163,
+  "roe": 0.28274,
+  "cours_ref": 141.815,
+  "objectif": 154.125,
+  "recommandation": "buy",
+  "nb_analystes": 16,
+  "dette_fp": 1.25627,
+  "per": 12.673369,
+  "per_prev": 11.9975605,
+  "rendement_div": 0.012002791,
+  "beta": 0.571,
+  "devise_comptes": "USD"
+ }
+}

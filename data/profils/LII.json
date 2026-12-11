@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Lennox International",
+  "url": "https://en.wikipedia.org/wiki/Lennox_International",
+  "description_courte": "American climate control product manufacturer",
+  "langue": "en",
+  "resume": "Lennox International Inc. is an American provider of climate control products for the heating, ventilation, and air conditioning (HVAC) and refrigeration markets. Based in Richardson, Texas, the company is 9.8% owned by John W. Norris, III, a descendant of DW Norris, who acquired the company in 1904. The company's largest production facilities are in Saltillo, Mexico, Marshalltown, Iowa, and Orangeburg, South Carolina.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Building Products & Equipment",
+  "siege": "Richardson, United States",
+  "effectif": 5400,
+  "site": "https://www.lennox.com",
+  "dirigeant": "Mr. Alok  Maskara (CEO, President & Director)",
+  "resume_en": "Lennox International Inc., together with its subsidiaries, designs, manufactures, and markets products for the heating, ventilation, air conditioning, and refrigeration markets in the United States, Canada, and internationally. The Home Comfort Solutions segment provides furnaces, air conditioners, heat pumps, packaged heating and cooling systems, indoor air quality equipment, comfort control products, and replacement parts and supplies; residential heating, ventilation, cooling equipment, and air conditioning; and evaporator coils, air handlers, and unit heaters under the Lennox, Dave Lennox Signature Collection, Armstrong Air, Ducane, AirEase, Concord, MagicPak, Advanced Distributor Products, Allied, Elite Series, Supco, Linebacker, Elite series, Merit Series, Comfort Sync, Healthy Climate, Healthy Climate Solutions, iComfort, ComfortSense, and Lennox Stores names. The Building Climate Solutions segment offers unitary heating and air conditioning equipment, controls, installation and service of commercial heating and cooling equipment, variable refrigerant flow commercial, curb, curb adapters, drop box diffusers, HVAC recycling, and salvage service.",
+  "capitalisation": 12372505600,
+  "chiffre_affaires": 5447900160,
+  "ebitda": 1176300032,
+  "resultat_net": 749800000,
+  "marge_nette": 0.13763,
+  "marge_operationnelle": 0.19215,
+  "croissance_ca": 0.102,
+  "croissance_bpa": -0.131,
+  "roe": 0.62824,
+  "cours_ref": 361.68,
+  "objectif": 369.6154,
+  "recommandation": "hold",
+  "nb_analystes": 13,
+  "dette_fp": 1.58296,
+  "per": 16.358208,
+  "per_prev": 15.588492,
+  "rendement_div": 0.015004937,
+  "beta": 1.183,
+  "devise_comptes": "USD"
+ }
+}

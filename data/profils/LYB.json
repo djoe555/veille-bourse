@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "LyondellBasell",
+  "url": "https://fr.wikipedia.org/wiki/LyondellBasell",
+  "description_courte": "entreprise pétrochimique américaine",
+  "langue": "fr",
+  "resume": "LyondellBasell est une multinationale américaine dont le siège se trouve à Houston, Texas, dans la LyondellBasell Tower. Elle se spécialise dans la pétrochimie.",
+  "activites": [
+   {
+    "titre": "Activité en France",
+    "texte": "LyondellBasell est présente en France avec plusieurs filiales, est dirigée par Richard Roudeix notamment : Basell Polyefines France à Berre-l'Étang : 1 265 M€ et 366 salariés en 2017 Lyondell Chimie France à Fos-sur-Mer : 870 M€ de chiffre d'affaires en 2017 et 291 salariés."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Specialty Chemicals",
+  "siege": "Rotterdam, Netherlands",
+  "effectif": 18970,
+  "site": "https://www.lyondellbasell.com",
+  "dirigeant": "Mr. Peter Z. E. Vanacker (CEO & Executive Director)",
+  "resume_en": "LyondellBasell Industries N.V. operates as a chemical company in the United States, Germany, China, Mexico, Italy, Japan, France, Poland, the Netherlands, and internationally. It operates in five segments: Olefins and PolyolefinsAmericas; Olefins and PolyolefinsEurope, Asia, International; Intermediates and Derivatives; Advanced Polymer Solutions; and Technology. The company produces and markets olefins and co-products, such as ethylene, aromatics, propylene and butadiene; polyolefins; polyethylene; polypropylene homopolymers and copolymers; propylene oxide and derivatives; oxyfuels and related products; and intermediate chemicals, such as styrene monomer and acetyls. It also produces and markets compounding and solutions, including polypropylene compounds, engineered plastics, masterbatches, and engineered composites and colors. In addition, it develops and licenses chemical and polyolefin process technologies; and manufactures and sells polyolefin catalysts and serves food packaging, home furnishings, automotive components, and paints and coatings applications. LyondellBasell Industries N.V. was incorporated in 2009 and is headquartered in Rotterdam, the Netherlands.",
+  "capitalisation": 15751606272,
+  "chiffre_affaires": 31964000256,
+  "ebitda": 4228999936,
+  "resultat_net": 1336000000,
+  "marge_nette": 0.040510003,
+  "marge_operationnelle": 0.09192,
+  "croissance_ca": 0.1,
+  "roe": 0.12182,
+  "cours_ref": 48.73,
+  "objectif": 70.72222,
+  "recommandation": "hold",
+  "nb_analystes": 18,
+  "dette_fp": 1.20547,
+  "per": 11.799031,
+  "per_prev": 7.741593,
+  "rendement_div": 0.068253964,
+  "beta": 0.371,
+  "devise_comptes": "USD"
+ }
+}

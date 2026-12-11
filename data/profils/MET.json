@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "MetLife",
+  "url": "https://fr.wikipedia.org/wiki/MetLife",
+  "description_courte": "compagnie d'assurance",
+  "langue": "fr",
+  "resume": "La Metropolitan Life Insurance Company, ou MetLife, est une compagnie d'assurance américaine qui commercialise de l'assurance emprunteur et des garanties de prévoyance pour les particuliers, les professionnels, et les intermédiaires (courtiers). MetLife figure parmi les plus grands fournisseurs mondiaux de l'assurance avec 90 millions de clients dans plus de 60 pays. Grâce à ses filiales, ses partenaires et sociétés affiliées, MetLife détient des positions de premier plan sur le marché aux États-Unis, au Japon, en Amérique latine, du Pacifique région Asie, en Europe et au Moyen-Orient.",
+  "activites": [
+   {
+    "titre": "Produits et services",
+    "texte": "Depuis 2010, MetLife propose une large palette de services à savoir de l'assurance habitation, automobile et vie mais aussi de la rente viagère, plans d'apurement, hypothèques, Commercial mortgage-backed security et dette publique."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance - Life",
+  "siege": "New York, United States",
+  "effectif": 46000,
+  "site": "https://www.metlife.com",
+  "dirigeant": "Mr. Michel Abbas Khalaf (CEO, President & Director)",
+  "resume_en": "MetLife, Inc., a financial services company, provides insurance, annuities, employee benefits, and asset management services worldwide. It operates in six segments: Group Benefits; Retirement and Income Solutions; Asia; Latin America; Europe, the Middle East and Africa; and MetLife Holdings. The company offers life, dental, group short-and long-term disability, paid family and medical leave, individual disability, accidental death and dismemberment, accident and health, vision, and pet insurance, as well as prepaid legal plans; administrative services-only arrangements to employers; and general and separate account, and synthetic guaranteed interest contracts, as well as private floating rate funding agreements. It also provides pension risk transfers, institutional income annuities, structured settlements, and capital markets investment products; and other products and services, such as life insurance products and funding agreements for funding postretirement benefits, as well as company, bank, or trust-owned life insurance used to finance nonqualified benefit programs for executives.",
+  "capitalisation": 56578641920,
+  "chiffre_affaires": 82560000000,
+  "ebitda": 7794999808,
+  "resultat_net": 4974000128,
+  "marge_nette": 0.0621,
+  "marge_operationnelle": 0.08514,
+  "croissance_ca": 0.182,
+  "croissance_bpa": 2.008,
+  "roe": 0.19917,
+  "cours_ref": 90.03,
+  "objectif": 111.70588,
+  "recommandation": "buy",
+  "nb_analystes": 17,
+  "dette_fp": 2.23774,
+  "per": 11.768627,
+  "per_prev": 8.049267,
+  "rendement_div": 0.025319358,
+  "beta": 0.764,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Moody's",
+  "url": "https://fr.wikipedia.org/wiki/Moody%27s",
+  "description_courte": "société d'analyse financière",
+  "langue": "fr",
+  "resume": "Moody's, officiellement Moody's Corporation, est une entreprise spécialisée dans les solutions de gestion des risques et l'analyse financière d'entreprises commerciales ou d'organes gouvernementaux. Moody's est également connue pour ses notations financières standardisées des grandes entreprises en fonction du risque et de la valeur de l'investissement. Elle a 40 % de parts de marché dans le domaine de l'estimation de crédit au niveau mondial. Ses principaux concurrents sont Standard & Poor's (S&P) et Fitch Ratings.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Financial Data & Stock Exchanges",
+  "siege": "New York, United States",
+  "effectif": 15636,
+  "site": "https://www.moodys.com",
+  "dirigeant": "Mr. Robert Scott Fauber (President, CEO & Director)",
+  "resume_en": "Moody's Corporation, together with its subsidiaries, operates as an integrated risk assessment firm in the United States, the rest of the Americas, Europe, the Middle East, Africa, Colombia, and the Asia Pacific. It operates through two segments, Moody's Analytics (MA) and Moody's Investors Service (MIS). The MA segment develops a range of products and services that support the risk management activities of institutional participants in financial markets. This segment also offers credit research, credit models and analytics, economic data and models, and structured finance solutions; data sets on companies and securities; and cloud-based SaaS subscription solutions supporting banking, insurance, and know-your-customer workflows. The MIS segment publishes credit ratings and provides assessment services on various debt obligations, programs and facilities, and entities that issue such obligations, including corporate, financial institution, and governmental obligations, as well as structured finance securities. It also provides ratings, investment research, compliance and third-party risk, supplier risk, trade credit, business intelligence sales and marketing, financial and regulatory reporting, balance sheet management, capital management, credit portfolio management, and model risk and governance solutions; Maxsight, a unified risk platform; lending suite, origination, and monitoring solutions; and property, casualty, and sustainable insurance underwriting solutions.",
+  "capitalisation": 81896267776,
+  "chiffre_affaires": 8176000000,
+  "ebitda": 4048999936,
+  "resultat_net": 2883000064,
+  "marge_nette": 0.35262,
+  "marge_operationnelle": 0.46036997,
+  "croissance_ca": 0.008,
+  "croissance_bpa": 0.178,
+  "roe": 0.76741,
+  "cours_ref": 474.97,
+  "objectif": 557.13635,
+  "recommandation": "buy",
+  "nb_analystes": 22,
+  "dette_fp": 2.23271,
+  "per": 30.643227,
+  "per_prev": 25.546694,
+  "rendement_div": 0.008464076,
+  "beta": 1.292,
+  "devise_comptes": "USD"
+ }
+}

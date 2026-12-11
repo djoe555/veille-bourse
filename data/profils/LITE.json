@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Lumentum",
+  "url": "https://en.wikipedia.org/wiki/Lumentum",
+  "description_courte": "American technology company",
+  "langue": "en",
+  "resume": "Lumentum Holdings Inc. is an American manufacturer of optical and photonic products. It was created in 2015 as a spinoff from JDSU.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Communication Equipment",
+  "siege": "San Jose, United States",
+  "effectif": 13757,
+  "site": "https://www.lumentum.com",
+  "dirigeant": "Mr. Michael E.  Hurlston (President, CEO & Director)",
+  "resume_en": "Lumentum Holdings Inc. manufactures and sells optical and photonic products in the Americas, the Asia-Pacific, Europe, the Middle East, and Africa. It offers component products, including semiconductor laser chips, laser sub-assemblies, line subsystems, and wavelength management systems. The company also offers system products, such as optical modules, optical circuit switches, and industrial lasers, including short-pulse solid-state lasers and kilowatt-class fiber lasers. Its products and solutions are used in cloud, artificial intelligence and machine learning (AI/ML), telecommunications, consumer, and industrial end-market applications. The company was incorporated in 2015 and is headquartered in San Jose, California.",
+  "capitalisation": 49111773184,
+  "chiffre_affaires": 3742799872,
+  "ebitda": 1150300032,
+  "resultat_net": -6578999808,
+  "marge_nette": -1.75777,
+  "marge_operationnelle": 0.23354,
+  "croissance_ca": 1.365,
+  "croissance_bpa": 69.8,
+  "roe": -2.45788,
+  "cours_ref": 541.44,
+  "objectif": 1026.0327,
+  "recommandation": "buy",
+  "nb_analystes": 26,
+  "dette_fp": 0.31278,
+  "per_prev": 13.506746,
+  "rendement_div": 0.0,
+  "beta": 1.759,
+  "devise_comptes": "USD"
+ }
+}

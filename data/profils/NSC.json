@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Norfolk Southern",
+  "url": "https://fr.wikipedia.org/wiki/Norfolk_Southern",
+  "description_courte": "compagnie de chemin de fer de classe 1 en Amérique du Nord.",
+  "langue": "fr",
+  "resume": "Norfolk Southern Railway (NS) est l'une des compagnies de chemin de fer de classe 1 en Amérique du Nord.",
+  "activites": [
+   {
+    "titre": "Activités principales",
+    "texte": "La Norfolk Southern est un important transporteur de charbon dans la moitié Est des États-Unis. Ce charbon, destiné à un usage domestique ou à l'exportation, provient de Pennsylvanie (comtés de Cambria et d'Indiana, vallée de la Monongahela), de Virginie-Occidentale, de Virginie (régions des Appalaches), du Kentucky et du Tennessee. En Pennsylvanie, la NS reçoit également du charbon de la compagnie ferroviaire R.J. Corman Railroad/Pennsylvania Lines à Cresson. La NS transporte aussi du charbon bitumineux extrait en Virginie-Occidentale et destiné à l'export. La Norfolk Southern transporte également des véhicules et des pièces automobiles, ainsi que des conteneurs intermodaux en coopération avec d'autres compagnies ferroviaires américaines. Fin 2003, le transport de houille, de coke et de minerai de fer représentait 23 % du trafic marchandises de la NS."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Railroads",
+  "siege": "Atlanta, United States",
+  "effectif": 19300,
+  "site": "https://www.norfolksouthern.com",
+  "dirigeant": "Mr. Mark R. George (President, CEO & Director)",
+  "resume_en": "Norfolk Southern Corporation, together with its subsidiaries, engages in the rail transportation of raw materials, intermediate products, and finished goods in the United States. The company transports agriculture, forest, and consumer products comprising soybeans, wheat, corn, fertilizers, livestock and poultry feed, food products, food oils, flour, sweeteners, ethanol, lumber and wood products, pulp board and paper products, wood fibers, wood pulp, beverages, and canned goods; chemicals, including sulfur and related chemicals, petroleum products comprising crude oil, chlorine and bleaching compounds, plastics, rubber, industrial chemicals, chemical wastes, sand, and natural gas liquids; metals and construction materials, such as steel, aluminum products, machinery, scrap metals, cement, aggregates, minerals, clay, transportation equipment, and military-related products; and automotive, including finished motor vehicles and automotive parts, as well as coal. It also transports overseas freight through various Atlantic and Gulf Coast ports; and operates an intermodal network. Norfolk Southern Corporation was incorporated in 1980 and is headquartered in Atlanta, Georgia.",
+  "capitalisation": 72169340928,
+  "chiffre_affaires": 12963000320,
+  "ebitda": 5792000000,
+  "resultat_net": 2680999936,
+  "marge_nette": 0.20705,
+  "marge_operationnelle": 0.3368,
+  "croissance_ca": 0.136,
+  "croissance_bpa": 0.067,
+  "roe": 0.16843,
+  "cours_ref": 321.3,
+  "objectif": 358.5,
+  "recommandation": "hold",
+  "nb_analystes": 18,
+  "dette_fp": 1.02493,
+  "per": 26.932102,
+  "per_prev": 22.064852,
+  "rendement_div": 0.0168062,
+  "beta": 1.18,
+  "devise_comptes": "USD"
+ }
+}

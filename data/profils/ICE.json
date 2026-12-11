@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Intercontinental Exchange",
+  "url": "https://en.wikipedia.org/wiki/Intercontinental_Exchange",
+  "description_courte": "American exchange and clearing house company",
+  "langue": "en",
+  "resume": "Intercontinental Exchange, Inc. (ICE) is an American multinational financial services company that operates global financial exchanges, including stock exchanges and futures exchanges, as well as clearing houses, and provides technology and services for mortgage loan origination, closing, and servicing. The company operates three divisions: \"Exchanges\", which operates 13 regulated exchanges and six clearing houses (55% of 2025 net revenues); \"Fixed Income and Data Services\", which provides execution, clearing, and analytics services for trading in fixed income products (24% of 2025 net revenues); and \"Mortgage Technology\", which provides technology for mortgage loan origination, closing, and servicing (21% of 2025 net revenues). Within the company's exchanges division, the company receives transaction revenue from trading in stocks and options on stocks (39% of 2025 exchanges revenue), energy futures contracts and options (27% of 2025 exchanges revenue), interest rate futures and options (7% of 2025 exchanges revenue), agricultural and metals futures and options (3% of 2025 exchanges revenue), OTC energy products (5% of 2025 exchanges revenue), data and connectivity services (13% of 2025 exchanges revenue), and stock exchange listing fees (6% of 2025 exchanges revenue).",
+  "activites": [
+   {
+    "titre": "Operations",
+    "texte": "ICE provides exchange trading and clearing services in a number of different markets. Its main products include: Exchange traded futures and options Agriculture Financials Crude Oil and Refined Electricity Natural Gas/Liquids UK Natural Gas Other Over-the-counter instruments (ICE OTC) Crude Oil and Refined Natural Gas Electricity The company is split into the following subsidiaries: Markets ICE Futures U.S. ICE Futures Europe – one of the world's largest energy futures and options exchanges ICE Futures Singapore ICE Endex ICE OTC Energy ICE Swap Trade & Creditex ICE Bonds Clearing ICE Clear U.S. ICE Clear Europe ICE NGX ICE Clear Singapore ICE Clear Netherlands ICE Clear Credit"
+   },
+   {
+    "titre": "ICE Data Services",
+    "texte": "In June 2016 Intercontinental Exchange introduced the expanded ICE Data Services, which combined exchange data, valuations, analytics, and other software used by the New York Stock Exchange (NYSE), SuperDerivatives and Interactive Data (IDC). ICE originally formed its ICE Data subsidiary in 2003, recognizing the rising demand for exchange data as markets became increasingly automated. ICE continues to invest in its data services to address evolving customer needs driven by regulatory reform, market fragmentation, passive investing and indexation, along with increased demand for data capacity and security, and independent valuations. Their customers include global financial institutions, asset managers, commercial hedging firms, risk managers, corporate issuers and individual investors."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Financial Data & Stock Exchanges",
+  "siege": "Atlanta, United States",
+  "effectif": 12842,
+  "site": "https://www.ice.com",
+  "dirigeant": "Mr. Jeffrey C. Sprecher (Founder, Chairman & CEO)",
+  "resume_en": "Intercontinental Exchange, Inc., together with its subsidiaries, provides technology and data to financial institutions, corporations, and government entities in the United States, the United Kingdom, the European Union, Canada, Asia Pacific, and the Middle East. It operates through three segments: Exchanges, Fixed Income and Data Services, and Mortgage Technology. The Exchanges segment operates regulated marketplace technology for the listing, trading, and clearing of an array of derivatives contracts and financial securities, such as commodities, interest rates, foreign exchange and equities, and corporate and exchange-traded funds, as well as data and connectivity services related to its exchanges and clearing houses. The Fixed Income and Data Services segment provides fixed income pricing, reference data, indices, analytics, and execution services, as well as global CDS clearing and multi-asset class data delivery technology. The Mortgage Technology segment offers a technology platform that provides customers comprehensive and digital workflow tools to address inefficiencies and mitigate risks that exist in the U.S. residential mortgage market life cycle from application through closing, servicing, and the secondary market. The company was founded in 2000 and is headquartered in Atlanta, Georgia.",
+  "capitalisation": 100723056640,
+  "chiffre_affaires": 10912000000,
+  "ebitda": 7001999872,
+  "resultat_net": 4161999872,
+  "marge_nette": 0.38141,
+  "marge_operationnelle": 0.53235,
+  "croissance_ca": 0.147,
+  "croissance_bpa": 0.176,
+  "roe": 0.14399,
+  "cours_ref": 180.23,
+  "objectif": 199.13333,
+  "recommandation": "buy",
+  "nb_analystes": 15,
+  "dette_fp": 0.80025,
+  "per": 24.554495,
+  "per_prev": 20.19259,
+  "rendement_div": 0.01126636,
+  "beta": 0.816,
+  "devise_comptes": "USD"
+ }
+}

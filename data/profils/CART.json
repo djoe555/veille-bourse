@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Internet Retail",
+  "siege": "San Francisco, United States",
+  "effectif": 3600,
+  "site": "https://www.instacart.com",
+  "dirigeant": "Mr. Chris  Rogers (Chairman, CEO & President)",
+  "resume_en": "Maplebear Inc., doing business as Instacart, operates as a technology and enablement partner for the grocery industry in the United States and internationally. The company offers Instacart Marketplace which helps retailers serve customers' needs by supporting fulfillment options, shopping occasions, and categories; Instacart Enterprise platform, an end-to-end technology solution for retailers across all aspects of business; and Instacart Ads, enables brands to learn more about general consumer behavior from discovery to purchase, offering insights about how to optimize advertising spend. It also provides advertising solutions, including sponsored product ads, display ads, coupons, and brand pages; and software-as-a-service. The company's services can be provided through company's mobile application or website. Maplebear Inc., was incorporated in 2012 and is headquartered in San Francisco, California.",
+  "capitalisation": 13426392064,
+  "chiffre_affaires": 4148999936,
+  "ebitda": 634000000,
+  "resultat_net": 475000000,
+  "marge_nette": 0.11665,
+  "marge_operationnelle": 0.14534001,
+  "croissance_ca": 0.166,
+  "croissance_bpa": 0.168,
+  "roe": 0.15568,
+  "cours_ref": 56.74,
+  "objectif": 62.57143,
+  "recommandation": "hold",
+  "nb_analystes": 21,
+  "dette_fp": 0.01325,
+  "per": 29.706808,
+  "per_prev": 11.371517,
+  "rendement_div": 0.0,
+  "beta": 0.677,
+  "devise_comptes": "USD"
+ }
+}

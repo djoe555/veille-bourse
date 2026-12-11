@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Monolithic Power Systems",
+  "url": "https://en.wikipedia.org/wiki/Monolithic_Power_Systems",
+  "description_courte": "U.S. information technology company",
+  "langue": "en",
+  "resume": "Monolithic Power Systems, Inc. is an American, publicly traded company headquartered in West Palm Beach, Florida. It operates in more than 15 locations worldwide. Monolithic Power Systems (MPS) provides power circuits for systems found in cloud computing, telecom infrastructures, automotive, industrial applications and consumer applications.",
+  "activites": [
+   {
+    "titre": "Products",
+    "texte": "Monolithic Power Systems provides digital, analog, and mixed-signal integrated circuits. It offers energy-efficient DC to DC converter ICs that are used to convert and control voltages of various electronic systems, such as portable electronic devices, wireless LAN access points, computers, set top boxes, displays, automobiles, and medical equipment. The company also provides lighting control ICs for backlighting, which are used in systems that provide the light source for LCD panels in notebook computers, LCD monitors, car navigation systems, and LCD televisions. In addition, Monolithic Power Systems supports the electrification of transportation and manufactures class D Audio Amplifier products."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Semiconductors",
+  "siege": "West Palm Beach, United States",
+  "effectif": 4501,
+  "site": "https://www.monolithicpower.com",
+  "dirigeant": "Mr. Michael R. Hsing (Founder, Chairman, President & CEO)",
+  "resume_en": "Monolithic Power Systems, Inc. provides semiconductor-based power electronics solutions in China, Taiwan, South Korea, Southeast Asia, Europe, the United States, Japan, and internationally. The company offers direct current (DC) to DC solutions to convert and control voltages within a range of electronic systems, such as cloud-based and on-premises CPU servers and workstations, AI systems, memory, storage solutions, notebooks, infotainment, power sources, home appliances, network infrastructure, and satellite communications. It also provides alternating current (AC) to DC; driver metal-oxide-semiconductor field-effect transistors; power management integrated circuits (ICs); and current limit switch and lighting control products. The company serves storage and computing, enterprise data, automotive, communications, consumer, and industrial end markets through third-party distributors and value-added resellers. Monolithic Power Systems, Inc. was incorporated in 1997 and is based in West Palm Beach, Florida.",
+  "capitalisation": 63211622400,
+  "chiffre_affaires": 3738391040,
+  "ebitda": 1167911936,
+  "resultat_net": 893246976,
+  "marge_nette": 0.23893999,
+  "marge_operationnelle": 0.29496,
+  "croissance_ca": 0.631,
+  "croissance_bpa": 0.473,
+  "roe": 0.24466999,
+  "cours_ref": 1296.17,
+  "objectif": 1831.3572,
+  "recommandation": "none",
+  "nb_analystes": 14,
+  "dette_fp": 0.005719999999999999,
+  "per": 71.49311,
+  "per_prev": 27.785978,
+  "rendement_div": 0.0058629196,
+  "beta": 1.68,
+  "devise_comptes": "USD"
+ }
+}

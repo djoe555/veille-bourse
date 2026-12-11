@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Iron Mountain (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Iron_Mountain_(entreprise)",
+  "description_courte": "entreprise étasunienne",
+  "langue": "fr",
+  "resume": "Iron Mountain est une entreprise américaine d'archivage de documents et de données informatiques, notamment connue pour son data center installé dans la mine souterraine d'Iron Mountain à Boyers (en Pennsylvanie), un site de stockage souterrain présenté par l'entreprise comme ultra-sécurisé et capable de résister aux explosions atomiques. En 2020, cette société de services de stockage et de gestion de l'information exploitait plus de 1 450 installations de stockage dans plus de 60 pays, avec plus de 4,2 milliards de dollars de revenus déclarés.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Specialty",
+  "siege": "Portsmouth, United States",
+  "effectif": 29400,
+  "site": "https://www.ironmountain.com",
+  "dirigeant": "Mr. William L. Meaney BSc, MEng, MSIA (President, CEO & Director)",
+  "resume_en": "Iron Mountain Incorporated partners with more than 240,000 customers across 61 countries, including approximately 95% of the Fortune 1000. They serve as the trusted guardians of what matters most, helping to unlock what's possible. By connecting physical, digital, and intelligent workflows, lifecycle solutions help organizations realize enterprise value on a scale. From complex challenges across information management and digital transformation to data security, data centers, and asset lifecycle management, the firm empower organizations to navigate an ever-changing landscape to prepare for tomorrow's possibilities. Their longstanding commitment to safety, security, sustainability, and continuous innovation defines everything they do. Iron Mountain Incorporated was founded in 1951 and is incorporated in Delaware and is based in Portsmouth, New Hampshire.",
+  "capitalisation": 30457972736,
+  "chiffre_affaires": 7798994944,
+  "ebitda": 2639223040,
+  "resultat_net": 458504992,
+  "marge_nette": 0.058790002,
+  "marge_operationnelle": 0.20778999,
+  "croissance_ca": 0.135,
+  "croissance_bpa": 0.464,
+  "cours_ref": 102.265,
+  "objectif": 138.72726,
+  "recommandation": "buy",
+  "nb_analystes": 11,
+  "per": 65.55449,
+  "per_prev": 37.652657,
+  "rendement_div": 0.0338326,
+  "beta": 1.224,
+  "devise_comptes": "USD"
+ }
+}

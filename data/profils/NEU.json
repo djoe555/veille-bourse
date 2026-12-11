@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "NewMarket Corporation",
+  "url": "https://en.wikipedia.org/wiki/NewMarket_Corporation",
+  "description_courte": "American chemical company",
+  "langue": "en",
+  "resume": "NewMarket Corporation (NYSE: NEU), is a publicly traded American company that primarily serves the petroleum additives industry. The company is based in Richmond, Virginia, and has operations in North America, Latin America, Europe, the Middle East and Asia Pacific. The company's predecessor, the Albemarle Paper Manufacturing Company, was founded in 1887. NewMarket Corporation employs more than 2,100 employees across its global operations, with an annual revenue of more than $2 billion. The primary business of the company and its subsidiaries is the development, manufacturing, blending and global marketing of fuel and oil additives.",
+  "activites": [
+   {
+    "titre": "Businesses",
+    "texte": "NewMarket Corporation produces lubricant and fuel additives through two subsidiaries: Afton Chemical Corporation and Ethyl Corporation. Two additional subsidiaries, NewMarket Services Corporation and NewMarket Development Corporation, primarily provide operational support. Afton Chemical Corporation Afton Chemical Corporation produces fuel additives and lubricant additives. The company also produces driveline additives and a variety of industrial additives, such as hydraulic lubricants and metalworking fluid components. Afton Chemical has manufacturing locations throughout the United States, as well as in Belgium, England, India, China, Brazil Mexico and Singapore The company also has regional offices in North America, Latin America, Asia Pacific, Europe, India and the Middle East and a R&D technical center for vehicle-based research in Ashland, Virginia."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Specialty Chemicals",
+  "siege": "Richmond, United States",
+  "effectif": 2050,
+  "site": "https://www.newmarket.com",
+  "dirigeant": "Mr. Thomas E. Gottwald (Chairman, President & CEO)",
+  "resume_en": "NewMarket Corporation, through its subsidiaries, primarily engages in the manufacture and sale of petroleum additives. It offers lubricant additives for use in various vehicle and industrial applications, including engine oils, transmission fluids, off-road powertrain and hydraulic systems, gear oils, hydraulic oils, turbine oils, and other applications where metal-to-metal moving parts are utilized; engine oil additives designed for passenger cars, motorcycles, on and off-road heavy duty commercial equipment, locomotives, and engines in ocean-going vessels; driveline additives designed for products, such as transmission fluids, axle fluids, and off-road powertrain fluids; and industrial additives designed for products for industrial applications consisting of hydraulic fluids, greases, industrial gear fluids, and industrial specialty applications comprising turbine oils. The company also provides fuel additives that are used to enhance the oil refining process and the performance of gasoline, diesel, biofuels, and other fuels to industry, government, original equipment manufacturers, and individual customers. In addition, it engages in the marketing of antiknock compounds, as well as contracted manufacturing and related services; and owns and manages a real property in Virginia. The company operates in North America, Latin America, the Asia Pacific, Europe, the Middle East, Africa, India, and internationally.",
+  "capitalisation": 6371297280,
+  "chiffre_affaires": 2768716032,
+  "ebitda": 744126016,
+  "resultat_net": 455404000,
+  "marge_nette": 0.16513,
+  "marge_operationnelle": 0.22301,
+  "croissance_ca": 0.038,
+  "croissance_bpa": 0.265,
+  "roe": 0.25257,
+  "cours_ref": 692.765,
+  "recommandation": "none",
+  "dette_fp": 0.47404,
+  "per": 14.052029,
+  "per_prev": 26.830559,
+  "rendement_div": 0.017322516,
+  "beta": 0.627,
+  "devise_comptes": "USD"
+ }
+}

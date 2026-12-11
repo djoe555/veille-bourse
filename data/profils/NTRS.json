@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Northern Trust",
+  "url": "https://fr.wikipedia.org/wiki/Northern_Trust",
+  "description_courte": "banque américaine",
+  "langue": "fr",
+  "resume": "Northern Trust est une banque privée spécialisée dans la gestion d'actifs, dont le siège social est situé à Chicago dans l'état de l'Illinois aux États-Unis. Northern Trust possède 93 milliards de $ d'actifs en septembre 2011, avec environ 13 000 employés et 85 agences.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Asset Management",
+  "siege": "Chicago, United States",
+  "effectif": 23800,
+  "site": "https://www.northerntrust.com",
+  "dirigeant": "Mr. Michael Gerard O'Grady (Chairman, President & CEO)",
+  "resume_en": "Northern Trust Corporation, a financial holding company, provides wealth management, asset servicing, asset management, and banking solutions for corporations, institutions, families, and individuals. It operates in two segments, Asset Servicing and Wealth Management. The Asset Servicing segment offers asset servicing and related services, including custody, fund administration, investment operations outsourcing, investment management, investment risk and analytics services, employee benefit services, securities lending, foreign exchange, treasury management, brokerage, transition management, banking, and cash management services. It serves corporate and public retirement funds, foundations, endowments, fund managers, insurance companies, sovereign wealth funds, and other institutional investors. The Wealth Management segment offers trust, investment management, custody, and philanthropic services; financial consulting; guardianship and estate administration; family business consulting; family financial education; brokerage; and private and business banking services. This segment also provides global custody, fiduciary services, family office consulting, and technology solutions to high-net-worth individuals and families, business owners, executives, professionals, retirees, and established privately held businesses.",
+  "capitalisation": 27987228672,
+  "chiffre_affaires": 9332200448,
+  "resultat_net": 2365900032,
+  "marge_nette": 0.26002002,
+  "marge_operationnelle": 0.34974,
+  "croissance_ca": 0.121,
+  "croissance_bpa": 0.485,
+  "roe": 0.1844,
+  "cours_ref": 154.525,
+  "objectif": 180.75,
+  "recommandation": "hold",
+  "nb_analystes": 14,
+  "per": 12.119607,
+  "per_prev": 11.839717,
+  "rendement_div": 0.021039128,
+  "beta": 1.202,
+  "devise_comptes": "USD"
+ }
+}

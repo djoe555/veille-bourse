@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "McKesson",
+  "url": "https://fr.wikipedia.org/wiki/McKesson",
+  "description_courte": "entreprise",
+  "langue": "fr",
+  "resume": "McKesson Corporation est une entreprise pharmaceutique et médicale américaine comptant 42 300 employés en 2025.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "McKesson est spécialisé dans les services technologiques de soins de santé ainsi que dans la livraison de produits pharmaceutiques. Au titre de plus grand distributeur pharmaceutique en Amérique du Nord, il distribue chaque jour le tiers des médicaments utilisés dans ce continent. La compagnie fournit plus de 25 000 sites de vente de santé aux américains, dont l'aile pharmaceutique de Wall-Mart. Elle distribue des médicaments à 70 % des hôpitaux américains de plus de 200 lits. De plus, McKesson gère des systèmes informatiques pour remplacer l’utilisation de prescriptions et de dossier médicaux sous format papier. Avec ses racines datant du XIXe siècle, McKesson est la société de services de santé la plus vieille et la plus grande d'Amérique. Elle a même créé le premier réseau de distribution de médicament national."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Distribution",
+  "siege": "Irving, United States",
+  "effectif": 41600,
+  "site": "https://www.mckesson.com",
+  "dirigeant": "Mr. Brian S. Tyler Ph.D. (CEO & Chairman)",
+  "resume_en": "McKesson Corporation provides healthcare services in the United States and internationally. It operates through four segments: North American Pharmaceutical, Oncology & Multispecialty, Prescription Technology Solutions, and Medical-Surgical Solutions. The company distributes branded, generic, specialty, biosimilar and over-the-counter pharmaceutical drugs, and other healthcare-related products; delivers products to retail pharmacies, hospitals, long-term care centers, clinics, and institutions; and provides logistics and distribution services for manufacturers. It also provides consulting, outsourcing, technological, and other services, as well as sells financial, operational, and clinical solutions to pharmacies; gene therapy with InspiroGene, practice consulting, and vaccine distribution services; and technology solutions, as well as research, insights, technologies, and services to improve cancer and specialty care. In addition, the company helps in solving medication access, affordability, and adherence challenges for patients by working across healthcare to connect patients, pharmacies, providers, pharmacy benefit managers, health plans, and biopharma companies.",
+  "capitalisation": 124840411136,
+  "chiffre_affaires": 418790014976,
+  "ebitda": 7302000128,
+  "resultat_net": 4700000256,
+  "marge_nette": 0.01122,
+  "marge_operationnelle": 0.0159,
+  "croissance_ca": 0.076,
+  "croissance_bpa": 0.17,
+  "cours_ref": 1081.275,
+  "objectif": 1174.2858,
+  "recommandation": "buy",
+  "nb_analystes": 14,
+  "per": 28.172876,
+  "per_prev": 20.574263,
+  "rendement_div": 0.0031428954,
+  "beta": 0.257,
+  "devise_comptes": "USD"
+ }
+}

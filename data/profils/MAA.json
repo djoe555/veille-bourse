@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Residential",
+  "siege": "Germantown, United States",
+  "effectif": 2507,
+  "site": "https://www.maac.com",
+  "dirigeant": "Mr. Adrian Bradley Hill C.F.A. (CEO, President & Director)",
+  "resume_en": "Mid-America Apartment Communities, Inc. is a real estate investment trust (REIT) focused on delivering full-cycle and superior investment performance for shareholders through the ownership, management, acquisition, development and redevelopment of quality apartment communities primarily in the Southeast, Southwest and Mid-Atlantic regions of the United States. As of September 30, 2026, MAA had ownership interest in 105,136 apartment units, including communities in development, across 16 states and the District of Columbia. Mid-America Apartment Communities, Inc. was incorporated in 1977 in Tennessee and is based in Germantown, Tennessee.",
+  "capitalisation": 13831958528,
+  "chiffre_affaires": 2224538112,
+  "ebitda": 1236660992,
+  "resultat_net": 383739008,
+  "marge_nette": 0.17427,
+  "marge_operationnelle": 0.26301,
+  "croissance_ca": 0.01,
+  "croissance_bpa": -0.149,
+  "roe": 0.069070004,
+  "cours_ref": 116.31,
+  "objectif": 130.32,
+  "recommandation": "hold",
+  "nb_analystes": 25,
+  "dette_fp": 1.07995,
+  "per": 35.245453,
+  "per_prev": 35.46501,
+  "rendement_div": 0.053073112,
+  "beta": 0.696,
+  "devise_comptes": "USD"
+ }
+}

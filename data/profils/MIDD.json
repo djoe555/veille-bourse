@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Middleby",
+  "url": "https://fr.wikipedia.org/wiki/Middleby",
+  "description_courte": "entreprise américaine de l'Illinois",
+  "langue": "fr",
+  "resume": "Middleby est une entreprise américaine spécialisée dans la production de four et de mobilier de cuisson. Son siège social est situé à Elgin dans l'Illinois.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Industrial Machinery",
+  "siege": "Elgin, United States",
+  "effectif": 8826,
+  "site": "https://www.middleby.com",
+  "dirigeant": "Mr. Timothy J. FitzGerald CPA (CEO & Director)",
+  "resume_en": "The Middleby Corporation operates in the foodservice industry worldwide. The company develops and manufactures a line of solutions used in commercial foodservice and food processing. It offers conveyor, combi, convection, baking, proofing, deck, speed cooking, and hydrovection ovens; ranges, fryers, and rethermalizers; steam cooking, food warming, catering, induction, and countertop cooking equipment; heated cabinets, charbroilers, ventless cooking systems, kitchen ventilation, toasters, griddles, charcoal grills, professional mixers and refrigerators, stainless steel fabrication, custom millwork, blast chillers, coldrooms, ice machines, and frozen dessert equipment; soft serve ice cream, coffee and beverage dispensing, home and professional craft brewing equipment; and fry dispenser, bottle filling and canning equipment, IoT solutions, and controls development and manufacturing. The company was formerly known as Middleby Marshall Oven Company and changed its name to The Middleby Corporation in 1985. The Middleby Corporation was founded in 1888 and is based in Elgin, Illinois.",
+  "capitalisation": 5597751808,
+  "chiffre_affaires": 3350603008,
+  "ebitda": 708702976,
+  "resultat_net": 287761984,
+  "marge_nette": 0.01196,
+  "marge_operationnelle": 0.18181999,
+  "croissance_ca": 0.077,
+  "roe": 0.13482,
+  "cours_ref": 128.52,
+  "objectif": 161.22221,
+  "recommandation": "buy",
+  "nb_analystes": 9,
+  "dette_fp": 1.32581,
+  "per": 27.939133,
+  "per_prev": 15.618507,
+  "rendement_div": 0.0,
+  "beta": 1.25,
+  "devise_comptes": "USD"
+ }
+}

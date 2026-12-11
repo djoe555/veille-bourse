@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "MSC Industrial Direct",
+  "url": "https://en.wikipedia.org/wiki/MSC_Industrial_Direct",
+  "description_courte": "American distributing company",
+  "langue": "en",
+  "resume": "MSC Industrial Direct Co., Inc (MSC), through its subsidiaries, primarily MSC Industrial Supply Co., is one of the largest industrial equipment distributors in the United States, distributing more than 1.5 million metalworking and other industrial products.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Industrial Distribution",
+  "siege": "Melville, United States",
+  "effectif": 6845,
+  "site": "https://www.mscdirect.com",
+  "dirigeant": "Ms. Martina  McIsaac (President, CEO & Director)",
+  "resume_en": "MSC Industrial Direct Co., Inc., together with its subsidiaries, engages in the distribution of metalworking and maintenance, repair, and operations (MRO) products and services in the United States, Canada, Mexico, the United Kingdom, and internationally. The company offers metalworking and MRO products, including cutting tools, abrasives, machining fluids, measuring instruments, machinery and accessories, tooling components, fasteners, flat stock, raw materials, machinery hand and power tools, safety and janitorial supplies, plumbing supplies, materials handling products, power transmission components and electrical supplies, as well as stock-keeping units. It serves individual machine shops, companies, and manufacturers, as well as federal agencies, state governments, and public sector healthcare providers. The company was founded in 1941 and is headquartered in Melville, New York.",
+  "capitalisation": 6463740416,
+  "chiffre_affaires": 4009702912,
+  "ebitda": 474304000,
+  "resultat_net": 222588992,
+  "marge_nette": 0.05551,
+  "marge_operationnelle": 0.093,
+  "croissance_ca": 0.103,
+  "croissance_bpa": -0.154,
+  "roe": 0.15584,
+  "cours_ref": 115.785,
+  "objectif": 135.5,
+  "recommandation": "buy",
+  "nb_analystes": 8,
+  "dette_fp": 0.37048000000000003,
+  "per": 29.09171,
+  "per_prev": 17.524702,
+  "rendement_div": 0.030775996,
+  "beta": 0.82,
+  "devise_comptes": "USD"
+ }
+}

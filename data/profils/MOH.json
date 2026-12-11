@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Molina Healthcare",
+  "url": "https://en.wikipedia.org/wiki/Molina_Healthcare",
+  "description_courte": "American-managed healthcare insurance company",
+  "langue": "en",
+  "resume": "Molina Healthcare, Inc. is an American managed care company headquartered in Long Beach, California. The company provides health insurance to individuals through government programs such as Medicaid and Medicare.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Healthcare Plans",
+  "siege": "Long Beach, United States",
+  "effectif": 19000,
+  "site": "https://www.molinahealthcare.com",
+  "dirigeant": "Mr. Joseph Michael Zubretsky (President, CEO & Director)",
+  "resume_en": "Molina Healthcare, Inc. provides managed healthcare services to low-income families and individuals under the Medicaid and Medicare programs and through the state insurance marketplaces in the United States. It operates through Medicaid, Medicare, Marketplace, and Other segments. The company was founded in 1980 and is headquartered in Long Beach, California.",
+  "capitalisation": 11050739712,
+  "chiffre_affaires": 42080002048,
+  "ebitda": 352000000,
+  "resultat_net": -48000000,
+  "marge_nette": -0.00114,
+  "marge_operationnelle": 0.00637,
+  "croissance_ca": -0.035,
+  "croissance_bpa": -0.515,
+  "roe": -0.0115,
+  "cours_ref": 211.7,
+  "objectif": 222.35294,
+  "recommandation": "hold",
+  "nb_analystes": 17,
+  "dette_fp": 0.9506600000000001,
+  "per_prev": 21.916065,
+  "rendement_div": 0.0,
+  "beta": 0.728,
+  "devise_comptes": "USD"
+ }
+}

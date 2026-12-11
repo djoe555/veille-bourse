@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Motorola Solutions",
+  "url": "https://fr.wikipedia.org/wiki/Motorola_Solutions",
+  "description_courte": "entreprise américaine spécialisée dans les télécommunications",
+  "langue": "fr",
+  "resume": "Motorola Solutions est une entreprise américaine des télécommunications et de capture automatique de données. Elle a été créée en janvier 2011 à la suite de la scission de Motorola. Elle fournit aujourd'hui principalement à des organismes de sécurité publique et à des entreprises commerciales des outils et services de communication tout-terrain (comme des émetteurs-récepteurs radio mobiles utilisés par la police ou sur les chantiers, etc.). Son siège social se trouve au 500 West Monroe Street dans le Heller International Building à Chicago, dans l'Illinois.",
+  "activites": [
+   {
+    "titre": "Produits et services",
+    "texte": "Motorola Solutions produit des systèmes de communication radio émetteur-récepteur, des systèmes radios pour les services de sécurité et de secours, et différents terminaux dédiés aux opérateurs de terrain. La société fournit des solutions logicielles pour les centre de commandement, des outils cartographiques et de surveillance par drones. Elle propose également des caméras piétons, des sirènes d'urgence et des solutions d'analyse vidéo, de logiciels et de matériel de gestion vidéo sur réseau, de caméras de surveillance et de produits de contrôle d'accès. La société assure différents services autour de ces technologies. En France, Motorola Solutions a ainsi été retenue en janvier 2020 comme partenaire de l'opérateur SFR pour le lancement d'une offre de services Push-to-Talk de communications critiques haut débit conforme aux normes 3GPP."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Communication Equipment",
+  "siege": "Chicago, United States",
+  "effectif": 23000,
+  "site": "https://www.motorolasolutions.com",
+  "dirigeant": "Mr. Gregory Q. Brown (Chairman & CEO)",
+  "resume_en": "Motorola Solutions, Inc. provides public safety, government, defense, and enterprise security solutions in the United States, the United Kingdom, Canada, and internationally. It operates in two segments, Products and Systems Integration, and Software and Services. The Products and Systems Integration segment offers a portfolio of infrastructure, devices, accessories, and the implementation and integration of systems, devices, software, and applications for government, including defense, public safety, and enterprise customers who operate private communications systems and video security solutions, as well as manage a mobile workforce. This segment also provides mission critical networks, and video security and access control technologies, including two-way portable and vehicle-mounted radios, video cameras, and accessories; communications network core and central processing software, base stations, consoles, and repeaters; and video analytics, network video management hardware and software, and access control solutions. The Software and Services segment offers public safety and enterprise command center, unified communications applications, mobile video equipment, and video software solutions; repair, technical support, and maintenance services; and monitoring, software updates, and cybersecurity services to government, public safety, and commercial communications networks.",
+  "capitalisation": 89982992384,
+  "chiffre_affaires": 12602999808,
+  "ebitda": 3663000064,
+  "resultat_net": 2084000000,
+  "marge_nette": 0.16535999,
+  "marge_operationnelle": 0.24430999,
+  "croissance_ca": 0.122,
+  "croissance_bpa": -0.081,
+  "roe": 0.7698,
+  "cours_ref": 544.25,
+  "objectif": 553.7,
+  "recommandation": "buy",
+  "nb_analystes": 10,
+  "dette_fp": 3.4559300000000004,
+  "per": 43.997574,
+  "per_prev": 27.840155,
+  "rendement_div": 0.008886279,
+  "beta": 0.825,
+  "devise_comptes": "USD"
+ }
+}

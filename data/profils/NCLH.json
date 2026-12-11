@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Norwegian Cruise Line",
+  "url": "https://fr.wikipedia.org/wiki/Norwegian_Cruise_Line",
+  "description_courte": "compagnie de croisière",
+  "langue": "fr",
+  "resume": "La Norwegian Cruise Line est une compagnie maritime américaine de navires de croisière, basée à Miami en Floride.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Travel Services",
+  "siege": "Miami, United States",
+  "effectif": 44500,
+  "site": "https://www.nclhltd.com",
+  "dirigeant": "Mr. John W. Chidsey III, J.D. (President, CEO & Chairman)",
+  "resume_en": "Norwegian Cruise Line Holdings Ltd., together with its subsidiaries, operates as a cruise company in North America, Europe, the Asia-Pacific, and internationally. It offers itineraries to destinations, such as Europe, Asia, Australia, New Zealand, South America, Africa, Canada, Bermuda, the Caribbean, and Alaska; and inter-island itinerary in Hawaii. The company also provides features, amenities, and activities, including various accommodations, dining venues, bars and lounges, spas, casino and retail shopping areas, and entertainment choices; shore excursions at each port of call, and air transportation and hotel packages for stays before or after a voyage. It offers its products and services under the Norwegian Cruise Line, Oceania Cruises, and Regent Seven Seas Cruises brands. The company was founded in 1966 and is based in Miami, Florida.",
+  "capitalisation": 8859423744,
+  "chiffre_affaires": 10162927616,
+  "ebitda": 2508570880,
+  "resultat_net": 832937984,
+  "marge_nette": 0.08196,
+  "marge_operationnelle": 0.14064999,
+  "croissance_ca": 0.003,
+  "croissance_bpa": 0.243,
+  "roe": 0.31184,
+  "cours_ref": 19.29,
+  "objectif": 19.625,
+  "recommandation": "buy",
+  "nb_analystes": 24,
+  "dette_fp": 5.089580000000001,
+  "per": 10.152632,
+  "per_prev": 13.634051,
+  "rendement_div": 0.0,
+  "beta": 1.943,
+  "devise_comptes": "USD"
+ }
+}

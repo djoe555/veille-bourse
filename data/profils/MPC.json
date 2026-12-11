@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Marathon Petroleum",
+  "url": "https://fr.wikipedia.org/wiki/Marathon_Petroleum",
+  "description_courte": "entreprise américaine spécialisée dans le raffinage, le transport et la vente du pétrole",
+  "langue": "fr",
+  "resume": "Marathon Petroleum Corporation est une entreprise basée aux États-Unis, à Findlay (Ohio). Ses activités sont le raffinage, le transport et la vente du pétrole.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Détentrice de 13 raffineries sur le sol américain, la capacité totale de raffinage de Marathon Petroleum est de 2,9 millions de barils par jour, ce qui en fait le premier raffineur des États-Unis."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas Refining & Marketing",
+  "siege": "Findlay, United States",
+  "effectif": 18500,
+  "site": "https://www.marathonpetroleum.com",
+  "dirigeant": "Ms. Maryann T. Mannen (President, CEO & Chairman of the Board)",
+  "resume_en": "Marathon Petroleum Corporation, together with its subsidiaries, operates as an integrated downstream energy company in the United States. The company operates through three segments: Refining & Marketing; Midstream; and Renewable Diesel. The Refining & Marketing segment refines crude oil and other feedstocks at its refineries in the Gulf Coast, Mid-Continent, and West Coast regions of the United States; and purchases refined products and ethanol for resale and distributes refined products through transportation, storage, distribution, and marketing services. Its refined products include transportation fuels, such as reformulated gasolines and blend-grade gasolines; heavy fuel oil; and asphalt. This segment also manufactures propane and petrochemicals. The company sells refined products to wholesale marketing customers in the United States and internationally, buyers on the spot market, and independent entrepreneurs who operate primarily Marathon branded outlets, as well as through long-term fuel supply contracts to direct dealer locations primarily under the ARCO brand. The Midstream segment gathers, transports, stores, distributes, and markets crude oil and refined products, including renewable diesel and other hydrocarbon-based products through refining logistics assets, pipelines, terminals, towboats, and barges; gathers, processes, and transports natural gas; and transports, fractionates, stores, and markets natural gas liquids.",
+  "capitalisation": 93538492416,
+  "chiffre_affaires": 175398993920,
+  "ebitda": 23747999744,
+  "resultat_net": 14618000384,
+  "marge_nette": 0.08342,
+  "marge_operationnelle": 0.11652,
+  "croissance_ca": 0.609,
+  "croissance_bpa": 4.896,
+  "roe": 0.6046,
+  "cours_ref": 343.535,
+  "objectif": 432.88235,
+  "recommandation": "buy",
+  "nb_analystes": 17,
+  "dette_fp": 1.15416,
+  "per": 6.806717,
+  "per_prev": 6.3265896,
+  "rendement_div": 0.011446439,
+  "beta": 0.571,
+  "devise_comptes": "USD"
+ }
+}

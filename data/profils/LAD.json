@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Lithia Motors",
+  "url": "https://en.wikipedia.org/wiki/Lithia_Motors",
+  "description_courte": "U.S. automotive retailer",
+  "langue": "en",
+  "resume": "Lithia Motors, Inc. (doing business as Lithia & Driveway) is an American nationwide automotive dealership group headquartered in Medford, Oregon. As of 2025, Lithia is the largest automotive retailer in the United States by revenue, ahead of competitors such as AutoNation and Penske Automotive Group. As of December 31, 2024, Lithia operates 459 dealership locations across the United States, Canada, and the United Kingdom. The company employs approximately 30,000 people worldwide. In 2015, Lithia Motors entered the Fortune 500 list at #482, making it one of only three Oregon-based companies to appear on the list. This followed Lithia’s 2014 acquisition of the DCH Auto Group, then one of the ten largest dealer groups in the United States with 27 dealerships. In 2016, Lithia rose to #346 on the Fortune 500 and was recognized among the companies with the largest year-over-year climb. Lithia reached #294 in 2018, and #158 in 2022. As of the 2025 Fortune 500, Lithia ranks #124 overall and #1 in the Automotive Retail category.",
+  "activites": [
+   {
+    "titre": "Product",
+    "texte": "Lithia sells new and used cars of various makes and models. New cars make up 49% of retail auto sales, with used cars making up the other 51%. Additional revenues come from auto repair at the dealerships, financing, and insurance sales. In 2013 Lithia was named No. 9 on Automotive News' list of the 125 largest U.S. dealership groups, with retail new-vehicle sales of 56,960 units in 2012. In used-vehicle sales it also ranks No. 9, with retail used-vehicle sales of 49,067 in 2012. The company received a Global Automotive Shareholder Value Award presented by PwC and Automotive News in 2015, the sixth consecutive year for Lithia, followed by a three-year award in 2016. The awards are given to companies to recognize the highest shareholder returns within one-year and three-year periods among Global Vehicle Manufacturers, Global Automotive Suppliers and U.S. Automotive Retailers categories."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Auto & Truck Dealerships",
+  "siege": "Medford, United States",
+  "effectif": 30000,
+  "site": "https://www.lithia.com",
+  "dirigeant": "Mr. Bryan B. DeBoer (Chairman & CEO)",
+  "resume_en": "Lithia Motors, Inc. operates as an automotive retailer in the United States, the United Kingdom, and Canada. The company operates in two segments, Vehicle Operations and Financing Operations. It offers a range of products and services fulfilling the entire vehicle ownership lifecycle, including new and used vehicles, financing and insurance products, and aftersales automotive repair and maintenance services. The company provides its products and services through a network of physical locations, e-commerce platforms, captive finance solutions, fleet management offerings, and other synergistic adjacencies. Lithia Motors, Inc. was founded in 1946 and is headquartered in Medford, Oregon.",
+  "capitalisation": 6238968832,
+  "chiffre_affaires": 38207201280,
+  "ebitda": 1911600000,
+  "resultat_net": 788400000,
+  "marge_nette": 0.02063,
+  "marge_operationnelle": 0.04086,
+  "croissance_ca": 0.028,
+  "croissance_bpa": 0.535,
+  "roe": 0.11828,
+  "cours_ref": 288.57,
+  "objectif": 387.86667,
+  "recommandation": "buy",
+  "nb_analystes": 15,
+  "dette_fp": 2.54129,
+  "per": 8.5023575,
+  "per_prev": 7.1629987,
+  "rendement_div": 0.0089963935,
+  "beta": 1.271,
+  "devise_comptes": "USD"
+ }
+}

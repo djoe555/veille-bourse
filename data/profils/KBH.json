@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "KB Home",
+  "url": "https://fr.wikipedia.org/wiki/KB_Home",
+  "description_courte": "entreprise",
+  "langue": "fr",
+  "resume": "KB Home (anciennement Kaufman & Broad) est une entreprise américaine spécialisée dans l'immobilier. Fondée en 1957 à Détroit par Donald Bruce Kaufman et Eli Broad, l'entreprise est basée à Westwood. Depuis sa création, l'entreprise aurait construit plus de 550 000 maisons individuelles, notamment pour les primo-acquérants.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Residential Construction",
+  "siege": "Los Angeles, United States",
+  "effectif": 2118,
+  "site": "https://www.kbhome.com",
+  "dirigeant": "Mr. Robert V. McGibney (CEO, President & Director)",
+  "resume_en": "KB Home operates as a homebuilding company in the United States. It builds and sells homes, including attached and detached single-family residential homes, townhomes, and condominiums primarily for first-time, first move-up, second move-up, and active adult homebuyers. The company also provides financial services, such as mortgage banking services, such as residential consumer mortgage loan originations to homebuyers; property and casualty insurance services, as well as earthquake, flood, and personal property insurance products to homebuyers; and title services. It conducts operations in Arizona, California, Colorado, Florida, Idaho, Nevada, North Carolina, Texas, and Washington. The company was formerly known as Kaufman and Broad Home Corporation and changed its name to KB Home in January 2001. KB Home was founded in 1957 and is based in Los Angeles, California.",
+  "capitalisation": 2722170624,
+  "chiffre_affaires": 5180924928,
+  "ebitda": 340932992,
+  "resultat_net": 226430000,
+  "marge_nette": 0.04393,
+  "marge_operationnelle": 0.0579,
+  "croissance_ca": -0.2,
+  "croissance_bpa": -0.347,
+  "roe": 0.05908,
+  "cours_ref": 44.8,
+  "objectif": 50.78571,
+  "recommandation": "hold",
+  "nb_analystes": 14,
+  "dette_fp": 0.56296,
+  "per": 12.947976,
+  "per_prev": 12.49254,
+  "rendement_div": 0.022922637,
+  "beta": 1.34,
+  "devise_comptes": "USD"
+ }
+}

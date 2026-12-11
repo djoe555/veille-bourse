@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Lam Research",
+  "url": "https://fr.wikipedia.org/wiki/Lam_Research",
+  "description_courte": "entreprise américaine",
+  "langue": "fr",
+  "resume": "Lam Research est une entreprise américaine qui fait partie de l'indice NASDAQ-100. Cette entreprise est spécialisée dans la fabrications d'équipements pour l'industrie des semi-conducteurs.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Semiconductor Equipment & Materials",
+  "siege": "Fremont, United States",
+  "effectif": 24300,
+  "site": "https://www.lamresearch.com",
+  "dirigeant": "Mr. Timothy M. Archer (President, CEO & Director)",
+  "resume_en": "Lam Research Corporation designs, manufactures, markets, refurbishes, and services semiconductor processing equipment used in the fabrication of integrated circuits in the United States, China, Korea, Taiwan, Japan, Southeast Asia, and Europe. The company offers ALTUS systems to deposit conformal or selective films for tungsten or molybdenum metallization applications; SABRE electrochemical deposition products for copper interconnect transition, which support copper damascene manufacturing; Striker single-wafer atomic layer deposition products for dielectric film solutions; and VECTOR plasma-enhanced chemical vapor deposition (CVD) products. It also provides Akara, a conductor etch system designed to enhance etch precision, selectivity, and defect control; Argos, Prevos, and Selis, which are selective etch systems used in the fabrication of advanced logic and memory devices that require precise control at nanoscale dimensions; Flex for dielectric etch applications; Vantex, a dielectric etch system that provides RF technology and repeatable wafer-to-wafer performance enabled by Equipment Intelligence solutions; Kiyo for conductor etch applications; Syndion for deep silicon etch; and Versys metal products for metal etch processes. In addition, the company offers Coronus bevel clean products to enhance die yield and Da Vinci, DV-Prime, EOS, and SP series products to address various wafer cleaning applications.",
+  "capitalisation": 223226839040,
+  "chiffre_affaires": 26127935488,
+  "ebitda": 10116395008,
+  "resultat_net": 8449873920,
+  "marge_nette": 0.3234,
+  "marge_operationnelle": 0.36951,
+  "croissance_ca": 0.544,
+  "croissance_bpa": 0.766,
+  "roe": 0.7012,
+  "cours_ref": 178.7,
+  "objectif": 352.06668,
+  "recommandation": "strong_buy",
+  "nb_analystes": 30,
+  "dette_fp": 0.26857,
+  "per": 26.631891,
+  "per_prev": 14.586446,
+  "rendement_div": 0.006240513,
+  "beta": 2.052,
+  "devise_comptes": "USD"
+ }
+}

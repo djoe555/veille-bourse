@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Old Dominion Freight Line",
+  "url": "https://en.wikipedia.org/wiki/Old_Dominion_Freight_Line",
+  "description_courte": "American transportation company",
+  "langue": "en",
+  "resume": "Old Dominion Freight Line, Inc. (ODFL) is an American regional, inter-regional and national less than truckload shipping (LTL) company. In addition to its core LTL services, the company offers expedited, logistics and household moving services. The company has five primary product groups: Domestic, Expedited, People, Global, Household Services and Technology. Global offerings include full container load (FCL) and less-than-container load (LCL) service to the Caribbean, Europe, the Far East, Central America and South America. The company operates more than 5,800 tractors and more than 22,500 trailers.",
+  "activites": [
+   {
+    "titre": "Operations",
+    "texte": "Old Dominion operates in 50 U.S. states, Canada and Puerto Rico, with over 23,000 employees as of July 2023. In July 2023, ODFL operated 256 terminals, referred to by the company as \"service centers.\" Corporate headquarters are located in Thomasville, North Carolina, in the Piedmont Triad region. Old Dominion's core less-than-truckload (LTL) operations are typical of the LTL business model. Customer deliveries and pickups are made during the day, using day cab trucks and smaller trailers, some equipped with liftgates. These \"P&D\" trucks are driven by local drivers, who return to the service center at the end of the business day. At the service center, these small shipments are consolidated onto smaller \"pup\"trailers and transported by night-shift \"linehaul\" drivers to another service center close to the final destination of the freight."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Trucking",
+  "siege": "Thomasville, United States",
+  "effectif": 20182,
+  "site": "https://www.odfl.com",
+  "dirigeant": "Mr. Kevin M. Freeman (President, CEO & Director)",
+  "resume_en": "Old Dominion Freight Line, Inc. operates as a less-than-truckload motor carrier in the United States and North America. The company offers regional, inter-regional, and national less-than-truckload services, as well as expedited transportation services. It also provides various value-added services, including container drayage, truckload brokerage, and supply chain consulting. In addition, the company operates fleet maintenance centers. As of December 31, 2025, it owned and operated 10,184 tractors, 30,824 linehaul trailers, and 14,313 pickup and delivery trailers. Old Dominion Freight Line, Inc. was founded in 1934 and is headquartered in Thomasville, North Carolina.",
+  "capitalisation": 34507558912,
+  "chiffre_affaires": 5786721792,
+  "ebitda": 1881671040,
+  "resultat_net": 1162077952,
+  "marge_nette": 0.20082001,
+  "marge_operationnelle": 0.26173002,
+  "croissance_ca": 0.131,
+  "croissance_bpa": 0.289,
+  "roe": 0.26011,
+  "cours_ref": 167.48,
+  "objectif": 212.19048,
+  "recommandation": "buy",
+  "nb_analystes": 21,
+  "dette_fp": 0.00428,
+  "per": 30.06822,
+  "per_prev": 24.712671,
+  "rendement_div": 0.006814411,
+  "beta": 1.131,
+  "devise_comptes": "USD"
+ }
+}

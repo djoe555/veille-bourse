@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "J. B. Hunt",
+  "url": "https://fr.wikipedia.org/wiki/J._B._Hunt",
+  "description_courte": "entreprise de transport américaine",
+  "langue": "fr",
+  "resume": "J. B. Hunt est une entreprise américaine de transport de marchandises.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Integrated Freight & Logistics",
+  "siege": "Lowell, United States",
+  "effectif": 31750,
+  "site": "https://www.jbhunt.com",
+  "dirigeant": "Ms. Shelley  Simpson (President, CEO & Director)",
+  "resume_en": "J.B. Hunt Transport Services, Inc. provides surface transportation, delivery, and logistic services in the United States. It operates through five segments: Intermodal, Dedicated Contract Services, Integrated Capacity Solutions, Final Mile Services, and Truckload. The JBI segment offers intermodal freight solutions. It operates 124,838 pieces of company-owned trailing equipment; owns and maintains its chassis fleet of 104,474 units; and manages a fleet of 5,880 company-owned tractors, 308 independent contractor trucks, and 8,704 company drivers. The DCS segment designs, develops, and executes supply chain solutions that support various transportation networks. As of December 31, 2025, it operated 11,878 company-owned trucks, 761 customer-owned trucks, and a contractor trucks. It operates 26,767 owned pieces of trailing equipment and 5,218 customer-owned trailers. The ICS segment provides freight brokerage and transportation logistics solutions; flatbed, refrigerated, expedited, and less-than-truckload, as well as dry-van and intermodal solutions; online multimodal marketplace; and logistics management services for customers to outsource their transportation functions. The FMS segment delivers services through 1,085 company-owned trucks, 169 customer-owned trucks, and 39 independent contractor trucks; and 1,091 owned pieces of trailing equipment and 98 customer-owned trailers.",
+  "capitalisation": 20386934784,
+  "chiffre_affaires": 13325219840,
+  "ebitda": 1682820992,
+  "resultat_net": 676073984,
+  "marge_nette": 0.05074,
+  "marge_operationnelle": 0.07205,
+  "croissance_ca": 0.204,
+  "croissance_bpa": 0.034,
+  "roe": 0.18765,
+  "cours_ref": 218.7,
+  "objectif": 278.9565,
+  "recommandation": "buy",
+  "nb_analystes": 23,
+  "dette_fp": 0.39787,
+  "per": 30.375,
+  "per_prev": 22.213848,
+  "rendement_div": 0.00801074,
+  "beta": 1.228,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "MGM Resorts International",
+  "url": "https://fr.wikipedia.org/wiki/MGM_Resorts_International",
+  "description_courte": "groupe de loisirs américain",
+  "langue": "fr",
+  "resume": "MGM Resorts International (anciennement MGM MIRAGE) est un groupe de loisirs américain, dont l'actionnaire majoritaire était l'américain Kirk Kerkorian au travers de sa société Tracinda. Son siège est basé à Las Vegas, dans le Nevada. MGM Resorts possède les plus prestigieux hôtels-casinos de Las Vegas, dont l'hôtel Mandalay Bay, les complexes de loisirs Primm Valley Resorts et Beau Rivage. MGM Mirage a aussi des casinos à Reno (Sylver Legacy et Circus-Circus Reno). Le groupe exploite aussi la franchise MGM Grand à Détroit et à Darwin en Australie. MGM Resorts a construit un CityCenter sur le Las Vegas Strip.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Resorts & Casinos",
+  "siege": "Las Vegas, United States",
+  "effectif": 60000,
+  "site": "https://www.mgmresorts.com",
+  "dirigeant": "Mr. William Joseph Hornbuckle IV (President, CEO & Director)",
+  "resume_en": "MGM Resorts International, through its subsidiaries, operates as a gaming and entertainment company in the United States, China, and internationally. It operates through four segments: Las Vegas Strip Resorts, Regional Operations, MGM China, and MGM Digital. The company operates casino resorts that offer gaming, hotel, convention, dining, entertainment, retail, and other resort amenities, as well as online/digital games through its online platforms. Its casino operations include slots and table games, as well as live dealer, online sports betting, and iGaming through BetMGM. The company's customers include premium gaming customers; leisure and wholesale travel customers; business travelers; and group customers, including conventions, trade associations, and small meetings. The company was formerly known as MGM MIRAGE and changed its name to MGM Resorts International in June 2010. MGM Resorts International was incorporated in 1986 and is based in Las Vegas, Nevada.",
+  "capitalisation": 8361998336,
+  "chiffre_affaires": 17722869760,
+  "ebitda": 2128648960,
+  "resultat_net": 691153024,
+  "marge_nette": 0.03916,
+  "marge_operationnelle": 0.057979997,
+  "croissance_ca": -0.009,
+  "roe": 0.26933,
+  "cours_ref": 33.05,
+  "objectif": 37.84211,
+  "recommandation": "buy",
+  "nb_analystes": 19,
+  "dette_fp": 8.80331,
+  "per": 12.711538,
+  "per_prev": 23.514261,
+  "rendement_div": 0.0,
+  "beta": 1.253,
+  "devise_comptes": "USD"
+ }
+}

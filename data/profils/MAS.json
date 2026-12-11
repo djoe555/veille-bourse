@@ -1,0 +1,46 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Masco",
+  "url": "https://en.wikipedia.org/wiki/Masco",
+  "description_courte": "American manufacturer of home improvement and building products",
+  "langue": "en",
+  "resume": "Masco Corporation is an American manufacturer of products for the home improvement and new home construction markets. Comprising more than 20 companies, the Masco conglomerate operates nearly 60 manufacturing facilities in the United States and over 20 in other parts of the world. Since 1969 it trades on the NYSE. Under the leadership of Richard Manoogian, the company grew exponentially and subsequently joined the Fortune 500 list of largest U.S. corporations. As of 2007, Masco employed approximately 32,500 employees and has approximately 6,000 shareholders. The company is currently ranked at 373 on the Fortune 500. As of December 31, 2007, Masco had a little over ten billion dollars in assets, and the company's total revenue was $11.77 billion. Total sales for the company in 2009 were 7.8 billion. In 2010, the company had worldwide sales of $7.6 billion and approximately 90 manufacturing facilities. As of August 2014, the CEO is Keith J. Allman.",
+  "activites": [
+   {
+    "titre": "Plumbing products",
+    "texte": "Axor BrassCraft Manufacturing Company Brasstech, Inc. Newport Brass Ginger Bristan Delta Faucet Company Peerless (economy) Delta Faucet (mainstream) Brizo (luxury) Kraus (sinks) Hansgrohe SE Heritage Bathrooms Hüppe Masco Canada Ltd. Mirolin Industries Corporation Watkins Manufacturing Company Hot Spring Spas Caldera Spas Endless Pools"
+   },
+   {
+    "titre": "Other specialty products",
+    "texte": "Duraflex Milgard Windows & Doors – SOLD to MI Windows and Doors 2019 VaporTech American Dryer (1952-1985)"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Building Products & Equipment",
+  "siege": "Livonia, United States",
+  "effectif": 18000,
+  "site": "https://masco.com",
+  "dirigeant": "Mr. Jonathon J. Nudi (President, CEO & Director)",
+  "resume_en": "Masco Corporation provides home improvement and building products in North America, Europe, and internationally. The company's Plumbing Products segment offers faucets, showerheads, handheld showers, valves, bath hardware and accessories, bathing units, shower bases and enclosures, shower drains, steam shower systems, water filtration systems, and sinks and kitchen accessories; acrylic tubs, bath and shower enclosures, and shower bases and trays; spas, exercise pools, and aquatic fitness systems and saunas; brass, copper, and composite plumbing system component and other non-decorative plumbing products; water products; and thermoplastic products, extruded plastic profiles, and specialized fabrication products, as well as PEX tubing products. This segment provides its products under the DELTA, BRIZO, PEERLESS, HANSGROHE, AXOR, KRAUS, NEWPORT BRASS, GINGER, WALTEC, BRISTAN, HERITAGE, MIROLIN, HOT SPRING, CALDERA, FREEFLOW SPAS, FANTASY SPAS, AQUATERRA, LIFESMART, ENDLESS POOLS, TYLO, FINNLEO, HELO, BRASSCRAFT, PLUMBSHOP, and MASTER PLUMBER brands, as well as under private label to home center and online retailers, mass merchandisers, wholesalers and distributors, plumbers, building contractors, remodelers, smaller retailers, and consumers and homebuilders.",
+  "capitalisation": 16238868480,
+  "chiffre_affaires": 7667999744,
+  "ebitda": 1450000000,
+  "resultat_net": 925000000,
+  "marge_nette": 0.12076,
+  "marge_operationnelle": 0.16941,
+  "croissance_ca": 0.026,
+  "croissance_bpa": 0.3,
+  "cours_ref": 84.24,
+  "objectif": 83.0,
+  "recommandation": "hold",
+  "nb_analystes": 19,
+  "per": 18.35294,
+  "per_prev": 17.907667,
+  "rendement_div": 0.015369721,
+  "beta": 1.173,
+  "devise_comptes": "USD"
+ }
+}

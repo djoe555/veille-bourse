@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Idexx Laboratories",
+  "url": "https://fr.wikipedia.org/wiki/Idexx_Laboratories",
+  "description_courte": "enterprise",
+  "langue": "fr",
+  "resume": "Idexx Laboratories est une entreprise américaine spécialisée dans les produits et services de diagnostic vétérinaires. C'est un des leaders mondiaux de la conception, du développement et de la commercialisation d'instruments de tests diagnostiques destinés au contrôle de la santé animale et à l'analyse des produits laitiers et de l'eau.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Diagnostics vétérinaires pour animaux de compagnie. Diagnostics vétérinaires pour animaux de rente et volailles. Détection des maladies infectieuses chez les ruminants, les porcs, les volailles et les chevaux. Test des produits laitiers. Analyse de la qualité de l'eau."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Diagnostics & Research",
+  "siege": "Westbrook, United States",
+  "effectif": 11000,
+  "site": "https://www.idexx.com",
+  "dirigeant": "Mr. Michael G. Erickson Ph.D. (CEO, President & Director)",
+  "resume_en": "IDEXX Laboratories, Inc. develops, manufactures, and distributes products for the companion animal veterinary, livestock and poultry, dairy, and water testing industries in the United States and internationally. It operates through three segments: Companion Animal Group; Water Quality Products; and Livestock, Poultry and Dairy. The company offers point-of-care diagnostic solutions, blood and urine chemistry, hematology, immunoassay, urinalysis, cytology/morphology, and coagulation analyzers; and SNAP rapid assays test kits. It also provides commercial reference laboratory diagnostic and consulting services to veterinarians; veterinary consultation, telemedicine, and advisory services, including radiology, dental radiography, cardiology, internal medicine, and ultrasound consulting; Colilert, Colilert-18, and Colisure tests, which detect the presence of total coliforms and E. coli in water; Enterolert, Pseudalert, Filta-Max and Filta-Max xpress, Legiolert, Quanti-Tray products, and Tecta system instruments; UV Viewer Plus, a UV light cabinet which aids in the visual interpretation of fluorescent-based water tests; and veterinary software and services for independent veterinary clinics and corporate groups.",
+  "capitalisation": 56180121600,
+  "chiffre_affaires": 4662220800,
+  "ebitda": 1673122944,
+  "resultat_net": 1182190976,
+  "marge_nette": 0.25357,
+  "marge_operationnelle": 0.32497,
+  "croissance_ca": 0.099,
+  "croissance_bpa": 0.179,
+  "roe": 0.68925005,
+  "cours_ref": 713.07,
+  "objectif": 724.6667,
+  "recommandation": "buy",
+  "nb_analystes": 12,
+  "dette_fp": 0.5205299999999999,
+  "per": 48.05054,
+  "per_prev": 42.211224,
+  "rendement_div": 0.0,
+  "beta": 1.42,
+  "devise_comptes": "USD"
+ }
+}

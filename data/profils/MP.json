@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "MP Materials",
+  "url": "https://en.wikipedia.org/wiki/MP_Materials",
+  "description_courte": "American Rare Earth materials company",
+  "langue": "en",
+  "resume": "MP Materials Corp. is an American rare-earth materials company headquartered in Las Vegas, Nevada. MP Materials owns and operates the Mountain Pass mine, the only operating rare earth mine and processing facility in the United States. MP Materials focuses its production on neodymium-praseodymium (NdPr), a rare-earth material used in high-strength permanent magnets that power the traction motors found in electric vehicles, robotics, wind turbines, drones, and other advanced motion technologies. MP Materials is listed on the New York Stock Exchange under the ticker symbol \"MP\". As of December 2021, JHL Capital Group, QVT Financial and CEO James Litinsky were the company's three largest shareholders, with about 7.7% of the company owned by Shenghe Resources, a Chinese company partly owned by the country's Ministry of Natural Resources. In July 2025, the United States Department of Defense announced a deal that would make it the largest shareholder of MP Materials.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Other Industrial Metals & Mining",
+  "siege": "Las Vegas, United States",
+  "effectif": 998,
+  "site": "https://mpmaterials.com",
+  "dirigeant": "Mr. James Henry Litinsky (Co-Founder, Chairman, President & CEO)",
+  "resume_en": "MP Materials Corp., together with its subsidiaries, produces rare earth materials in the Western Hemisphere. It operates in two segments, Materials and Magnetics. The Materials segment owns and operates the Mountain Pass Rare Earth Mine and Processing facility located near Mountain Pass, San Bernardino County, California. The Magnetics segment produces magnetic precursor products, including NdPr metal; and manufactures NdFeB permanent magnets. MP Materials Corp. was founded in 2017 and is headquartered in Las Vegas, Nevada.",
+  "capitalisation": 6228896768,
+  "chiffre_affaires": 518456992,
+  "ebitda": 62324000,
+  "resultat_net": -39548000,
+  "marge_nette": -0.07628,
+  "marge_operationnelle": -0.12724,
+  "croissance_ca": 1.909,
+  "roe": -0.01668,
+  "cours_ref": 34.9412,
+  "objectif": 64.0,
+  "recommandation": "strong_buy",
+  "nb_analystes": 16,
+  "dette_fp": 0.41613,
+  "per_prev": 111.71532,
+  "rendement_div": 0.0,
+  "beta": 2.108,
+  "devise_comptes": "USD"
+ }
+}

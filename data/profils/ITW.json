@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Illinois Tool Works",
+  "url": "https://en.wikipedia.org/wiki/Illinois_Tool_Works",
+  "description_courte": "American company",
+  "langue": "en",
+  "resume": "Illinois Tool Works Inc. (ITW) is an American Fortune 500 company that produces engineered fasteners and components, equipment and consumable systems, and specialty products. It was founded in 1912 by Byron L. Smith and has built its growth on a \"small-wins strategy\" based on decentralization, simplicity, customer-focused innovation, and acquisitions. As of 2024, ITW employed 44,000 employees in 51 countries and held 20,900 granted and pending patent applications worldwide. The company is based in Glenview, Illinois, a suburb of Chicago.",
+  "activites": [
+   {
+    "titre": "ITW subsidiaries",
+    "texte": "ITW comprises a number of subsidiaries. Notable brands include Hobart, Miller Electric, Paslode, Foster Refrigerator, Brooks Instrument, and Permatex adhesives. In August 2018, U.S. Tax Court Judge Albert G. Lauber determined that ITW owed no tax on over $356 million in repatriated funds from its foreign subsidiaries because the transactions had been sufficiently structured as debt."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Industrial Machinery",
+  "siege": "Glenview, United States",
+  "effectif": 43000,
+  "site": "https://www.itw.com",
+  "dirigeant": "Mr. Christopher A. O'Herlihy (President, CEO & Director)",
+  "resume_en": "Illinois Tool Works Inc. provides industrial products and equipment in North America, Europe, the Middle East, Africa, the Asia Pacific, and South America. It operates through seven segments: Automotive OEM; Food Equipment; Test & Measurement and Electronics; Welding; Polymers & Fluids; Construction Products; and Specialty Products. The Automotive OEM segment offers plastic and metal components, fasteners, and assemblies for automobiles, light trucks, and other industrial uses. The Food Equipment segment provides warewashing, cooking, refrigeration, and food processing equipment; kitchen exhaust, ventilation, and pollution control systems; and food equipment maintenance and repair services. The Test & Measurement and Electronics segment produce and sells test and measurement; and electronic manufacturing and maintenance, repair, and operations solutions. The Welding segment produces arc welding equipment, and metal arc welding consumables and related accessories. The Polymers & Fluids segment produces adhesives, sealants, lubrication and cutting fluids, and fluids and polymers for auto aftermarket maintenance and appearance. The Construction Products segment offers engineered fastening systems and solutions for the residential construction, renovation/remodel, and commercial construction markets. The Specialty Products segment provides beverage packaging equipment and consumables, product coding and marking equipment and consumables, and appliance components and fasteners.",
+  "capitalisation": 78397997056,
+  "chiffre_affaires": 16645999616,
+  "ebitda": 4871000064,
+  "resultat_net": 3228000000,
+  "marge_nette": 0.19392,
+  "marge_operationnelle": 0.26859,
+  "croissance_ca": 0.044,
+  "croissance_bpa": 0.068,
+  "roe": 1.01653,
+  "cours_ref": 275.855,
+  "objectif": 291.835,
+  "recommandation": "hold",
+  "nb_analystes": 14,
+  "dette_fp": 2.98281,
+  "per": 24.60794,
+  "per_prev": 22.334215,
+  "rendement_div": 0.023733603,
+  "beta": 0.925,
+  "devise_comptes": "USD"
+ }
+}

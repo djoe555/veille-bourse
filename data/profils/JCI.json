@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Johnson Controls",
+  "url": "https://fr.wikipedia.org/wiki/Johnson_Controls",
+  "description_courte": "entreprise américaine",
+  "langue": "fr",
+  "resume": "Johnson Controls, Inc. (NYSE : JCI) est une société américaine multi-industrielle qui fabrique, installe et maintient diverses technologies et solutions de pointe pour le bâtiment (systèmes de sécurité, gestion de l'énergie, extinction d'incendie, réfrigération industrielle ou solutions de chauffage, ventilation et climatisation). Son siège social est situé à Milwaukee dans le Wisconsin. En tant qu'équipementier automobile, Johnson Controls est membre de l'association européenne CLEPA. Depuis le 1er septembre 2017, le PDG est Georges Oliver.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "À l'origine développée sur son activité dans les systèmes de climatisation (Warren Johnson est l'une des personnes considérées comme l'inventeur du thermostat en 1883), Johnson Controls est un des principaux équipementiers pour automobiles, avec des activités dans les batteries, les sièges et la sellerie, les habillages intérieurs de véhicules et l'électronique embarquée. Johnson Controls est organisée en trois business units : Automotive Experience, Building Efficiency et Power Solutions."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Building Products & Equipment",
+  "siege": "Cork, Ireland",
+  "effectif": 84000,
+  "site": "https://www.johnsoncontrols.com",
+  "dirigeant": "Mr. Joakim  Weidemanis (CEO & Director)",
+  "resume_en": "Johnson Controls International plc, together with its subsidiaries, engages in engineering, manufacturing, commissioning, and retrofitting building products and systems in the Americas, Europe, the Middle East, Africa, and the Asia-Pacific. The company designs, manufactures, sells, installs, and services heating, ventilating, air conditioning, controls, building management, refrigeration, integrated electronic security, integrated fire detection and suppression systems, and digital solutions. It also provides energy solutions and technical services, including inspection, scheduled maintenance, and repair and replacement of mechanical and control systems, as well as data-driven building solutions. It serves airport, commercial real estate, data centers, federal government, healthcare, higher education, hospitality, industrial and manufacturing, K-12 education, local government, marine and navy, pharmaceutical, public and affordable housing, sports and entertainment, and state government industries. Johnson Controls International plc was incorporated in 1885 and is based in Cork, Ireland.",
+  "capitalisation": 80462774272,
+  "chiffre_affaires": 25666000896,
+  "ebitda": 4510000128,
+  "resultat_net": 2880000000,
+  "marge_nette": 0.11116,
+  "marge_operationnelle": 0.15024,
+  "croissance_ca": 0.104,
+  "croissance_bpa": -0.401,
+  "roe": 0.21729,
+  "cours_ref": 134.06,
+  "objectif": 173.14285,
+  "recommandation": "buy",
+  "nb_analystes": 21,
+  "dette_fp": 0.78074,
+  "per": 28.046022,
+  "per_prev": 18.050114,
+  "rendement_div": 0.011972464,
+  "beta": 1.298,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Healthcare Facilities",
+  "siege": "Hunt Valley, United States",
+  "effectif": 69,
+  "site": "https://www.omegahealthcare.com",
+  "dirigeant": "Mr. Matthew P. Gourmand CPA (CEO, President & Director)",
+  "resume_en": "Omega Healthcare Investors, Inc. is a real estate investment trust that invests in the long-term healthcare industry, primarily in skilled nursing and assisted living facilities. Its portfolio of assets is operated by a diverse group of healthcare companies, predominantly in a triple-net lease structure. The assets span all regions within the US, as well as in the UK and Canada. Omega Healthcare Investors, Inc. is based in Hunt Valley, United States. The firm is incorporated in Maryland.",
+  "capitalisation": 15257616384,
+  "chiffre_affaires": 1259571968,
+  "ebitda": 1118717056,
+  "resultat_net": 745667008,
+  "marge_nette": 0.60481,
+  "marge_operationnelle": 0.62557,
+  "croissance_ca": -0.006,
+  "croissance_bpa": -0.554,
+  "roe": 0.14482,
+  "cours_ref": 47.945,
+  "objectif": 52.36842,
+  "recommandation": "buy",
+  "nb_analystes": 19,
+  "dette_fp": 0.6993,
+  "per": 19.811983,
+  "per_prev": 23.072998,
+  "rendement_div": 0.056627516,
+  "beta": 0.544,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Regulated Electric",
+  "siege": "Oklahoma City, United States",
+  "effectif": 2248,
+  "site": "https://www.oge.com",
+  "dirigeant": "Mr. Robert Sean Trauschke (Chairman, President & CEO)",
+  "resume_en": "OGE Energy Corp., through its subsidiaries, generates, transmits, distributes, and sells electric energy in the United States. It owns and operates coal-fired, natural gas-fired, wind-powered, and solar-powered generating assets. The company also provides retail electric services to approximately 913,000 customers that covers a service area of approximately 30,000 square miles. Additionally, it offers bill payment and electric construction services for residential and business sectors. OGE Energy Corp. was founded in 1902 and is based in Oklahoma City, Oklahoma.",
+  "capitalisation": 10516150272,
+  "chiffre_affaires": 3373100032,
+  "ebitda": 1375200000,
+  "resultat_net": 551900032,
+  "marge_nette": 0.16362,
+  "marge_operationnelle": 0.2552,
+  "croissance_ca": 0.132,
+  "croissance_bpa": 0.333,
+  "roe": 0.110190004,
+  "cours_ref": 50.87,
+  "objectif": 51.75,
+  "recommandation": "hold",
+  "nb_analystes": 12,
+  "dette_fp": 1.1207099999999999,
+  "per": 19.342203,
+  "per_prev": 19.366798,
+  "rendement_div": 0.03334641,
+  "beta": 0.461,
+  "devise_comptes": "USD"
+ }
+}

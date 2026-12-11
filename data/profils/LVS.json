@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Las Vegas Sands",
+  "url": "https://fr.wikipedia.org/wiki/Las_Vegas_Sands",
+  "description_courte": "compagnie de casinos situés principalement à Las Vegas",
+  "langue": "fr",
+  "resume": "Las Vegas Sands (NYSE : LVS) est une compagnie de casinos située principalement à Las Vegas, Nevada. Le groupe était majoritairement détenu par le milliardaire Sheldon Adelson, parts dont sa veuve Miriam a hérité.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Resorts & Casinos",
+  "siege": "Las Vegas, United States",
+  "effectif": 41000,
+  "site": "https://www.sands.com",
+  "dirigeant": "Mr. Patrick  Dumont (Chairman, CEO, President & Treasurer)",
+  "resume_en": "Las Vegas Sands Corp., together with its subsidiaries, owns, develops, and operates integrated resorts in Macao and Singapore. It owns and operates The Venetian Macao Resort Hotel, The Londoner Macao, The Parisian Macao, The Plaza Macao and Four Seasons Hotel Macao, and The Sands Macao in Macao, the People's Republic of China; and Marina Bay Sands in Singapore. The company's integrated resorts feature accommodations, gaming, entertainment and retail malls, convention and exhibition facilities, celebrity chef restaurants, and other amenities. The company was founded in 1988 and is based in Las Vegas, Nevada.",
+  "capitalisation": 23496454144,
+  "chiffre_affaires": 13603999744,
+  "ebitda": 4446000128,
+  "resultat_net": 1612000000,
+  "marge_nette": 0.11849,
+  "marge_operationnelle": 0.22236,
+  "croissance_ca": -0.035,
+  "croissance_bpa": -0.22,
+  "roe": 2.07078,
+  "cours_ref": 37.475,
+  "objectif": 49.14737,
+  "recommandation": "buy",
+  "nb_analystes": 19,
+  "per": 15.421809,
+  "per_prev": 12.222805,
+  "rendement_div": 0.032520324,
+  "beta": 0.729,
+  "devise_comptes": "USD"
+ }
+}

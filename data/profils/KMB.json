@@ -1,0 +1,52 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Kimberly-Clark",
+  "url": "https://fr.wikipedia.org/wiki/Kimberly-Clark",
+  "description_courte": "entreprise américaine",
+  "langue": "fr",
+  "resume": "Kimberly-Clark est une entreprise américaine qui produit principalement des produits de consommation destinés à l'hygiène personnelle et aux soins à partir de papier transformé à l'état de base. Les marques commerciales de la société Kimberly-Clark incluent les mouchoirs Kleenex, les produits d'hygiène féminine Kotex, le papier de toilette Cottonelle, les lingettes humides Wypall, les lingettes de nettoyage scientifique KimWipes et les couches jetables Huggies. Située à Irving, Texas elle emploie environ 43 000 salariés.",
+  "activites": [
+   {
+    "titre": "Secteur d'activité",
+    "texte": "Il est essentiellement fondé sur les produits jetables destinés à la consommation immédiate. Il concerne le marché des produits de l'hygiène personnelle, du bain ainsi que de la maintenance. De nombreuses critiques sont émises, tant sur la pollution qui résulte de la fabrication de ces produits que sur la difficulté du recyclage des produits."
+   },
+   {
+    "titre": "Secteur des produits pour le bain",
+    "texte": "Cottonelle est la marque commerciale des produits pour le bain de KC. La ligne de produits inclut les tampons pour le bain et les lingettes humides jetables. Little Swimmers est une marque commerciale de maillots de bain jetables pour enfants conçue pour protéger du gonflement le revêtement de la couche au contact de l'eau."
+   },
+   {
+    "titre": "Secteur des produits d'entretien ménager et scientifique",
+    "texte": "==== KimWipes ==== Les KimWipes sont des serviettes de tissu utilisées couramment dans les laboratoires. Elles sont composées de papier, silicone, et d'autres substances. Sous l'effet du silicone, le papier peut être rugueux au toucher. Les KimWipes sont utilisées parfois pour nettoyer une variété d'objets, dont les microscopes ou les lentilles. Mais son utilisation est déconseillée dans ces deux derniers cas car la surface de la lentille peut être abimée. Des lingettes spécifiques (lens tissue) sont préférables pour cette utilisation."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Household & Personal Products",
+  "siege": "Dallas, United States",
+  "effectif": 36000,
+  "site": "https://www.kimberly-clark.com",
+  "dirigeant": "Mr. Michael D. Hsu (Chairman & CEO)",
+  "resume_en": "Kimberly-Clark Corporation, together with its subsidiaries, manufactures and markets personal care products in the United States. It operates in two segments, North America and International Personal Care. The North America segment offers disposable diapers, training and youth pants, swimpants, baby wipes, feminine and incontinence care products, reusable underwear, facial and bathroom tissue, paper towels, napkins, wipers, tissue, towels, soaps and sanitizers, and other related products under the Huggies, Pull-Ups, Goodnites, Kotex, Poise, Depend, Kleenex, Scott, Cottonelle, Viva, Wypall, and other brand names. Its International Personal Care segment provides baby and child care, adult care and feminine care, including disposable diapers, training and youth pants, swimpants, baby wipes, feminine and incontinence care products, reusable underwear, and other related products under the Huggies, Kotex, Goodfeel, Intimus, Depend, and other brand names. The company sells its household use products directly to supermarkets, mass merchandisers, drugstores, warehouse clubs, variety and department stores, and other retail outlets, as well as through other distributors and e-commerce. It also sells its professional use products through distributors directly to manufacturing, lodging, office building, food service, and high-volume public facilities, as well as through e-commerce. Kimberly-Clark Corporation was founded in 1872 and is headquartered in Dallas, Texas.",
+  "capitalisation": 65006628864,
+  "chiffre_affaires": 16565999616,
+  "ebitda": 3532999936,
+  "resultat_net": 1747000064,
+  "marge_nette": 0.19931999,
+  "marge_operationnelle": 0.17337,
+  "croissance_ca": -0.004,
+  "croissance_bpa": 3.007,
+  "roe": 0.78379995,
+  "cours_ref": 105.93,
+  "objectif": 118.11765,
+  "recommandation": "buy",
+  "nb_analystes": 17,
+  "dette_fp": 2.11874,
+  "per": 20.449808,
+  "per_prev": 14.890441,
+  "rendement_div": 0.04914715,
+  "beta": 0.272,
+  "devise_comptes": "USD"
+ }
+}

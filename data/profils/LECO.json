@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Lincoln Electric",
+  "url": "https://en.wikipedia.org/wiki/Lincoln_Electric",
+  "description_courte": "American multinational manufacturer of welding products",
+  "langue": "en",
+  "resume": "Lincoln Electric Holdings, Inc. is an American multinational and global manufacturer of welding products, arc welding equipment, welding accessories, plasma and oxy–fuel cutting equipment and robotic welding systems headquartered in Euclid, Ohio. By 2012 it had a network of distributors and sales offices covering more than 160 countries and 42 manufacturing locations in North America, Europe, the Middle East, Asia and Latin America. It also operates manufacturing alliances and joint ventures in 19 countries. It is a member of the Fortune 1000.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Tools & Accessories",
+  "siege": "Cleveland, United States",
+  "effectif": 12000,
+  "site": "https://www.lincolnelectric.com",
+  "dirigeant": "Mr. Steven B. Hedlund (President, CEO & Chairman)",
+  "resume_en": "Lincoln Electric Holdings, Inc., through its subsidiaries, designs, develops, manufactures, and sells welding, cutting, and brazing products in the United States and internationally. It operates in three segments: Americas Welding, International Welding, and The Harris Products Group. The company offers brazing and soldering filler metals, arc welding equipment, plasma and oxyfuel cutting systems, wire feeding systems, fume control equipment, welding accessories, specialty gas regulators, and education solutions; and a portfolio of automated solutions and system integration services for joining, cutting, material handling, module assembly, and end of line testing, as well as is involved in brazing and soldering alloys, and in the retail business. It also provides mobile power solutions, including vehicle-mounted compressors, generators, welders, hydraulics, charger/boosters, and electrified power equipment; automated welding system and solutions; and specialty welding consumables, wear plates, and maintenance and repair services for alloy and wear-resistant products, as well as develops and integrates autonomous guided vehicles and mobile robots, custom assembly and test systems, and proprietary manufacturing execution system software. The company serves general fabrication, oil and gas, power generation, process, automotive and transportation, and construction and infrastructure industries, as well as heavy fabrication, ship building, and maintenance and repair markets.",
+  "capitalisation": 13685466112,
+  "chiffre_affaires": 4641093120,
+  "ebitda": 925598976,
+  "resultat_net": 575268992,
+  "marge_nette": 0.123950005,
+  "marge_operationnelle": 0.17703,
+  "croissance_ca": 0.151,
+  "croissance_bpa": 0.19,
+  "roe": 0.38747,
+  "cours_ref": 252.7,
+  "objectif": 315.9091,
+  "recommandation": "buy",
+  "nb_analystes": 11,
+  "dette_fp": 0.77696,
+  "per": 24.228188,
+  "per_prev": 19.705978,
+  "rendement_div": 0.012528745,
+  "beta": 1.199,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "National Fuel Gas",
+  "url": "https://en.wikipedia.org/wiki/National_Fuel_Gas",
+  "description_courte": "American energy company",
+  "langue": "en",
+  "resume": "National Fuel Gas Company (NYSE: NFG) is a diversified energy company with $8.7 billion in assets distributed among the following five operating segments: Exploration and Production (Seneca Resources Company, LLC), Pipeline and Storage (National Fuel Gas Supply Corporation and Empire Pipeline, Inc.), Gathering (National Fuel Gas Midstream Company, LLC), Utility (National Fuel Gas Distribution Corporation), and Energy Marketing (National Fuel Resources, Inc. - NFR). National Fuel Gas was incorporated in 1902 and is based in Williamsville, New York. The Utility segment sells natural gas or provides natural gas transportation services to more than 756,000 utility customers through a local distribution system located in western New York and northwestern Pennsylvania. National Fuel Gas Distribution of Ohio serves approximately 335,000 customers across16 counties in the Dayton and the greater Miami Valley region. The Pipeline and Storage segment provides interstate natural gas transportation and storage services for affiliated and non-affiliated companies through an integrated system of 2,800 miles of pipeline and 28 underground natural gas storage fields (including 4 storage fields co-owned with nonaffiliated companies).",
+  "activites": [
+   {
+    "titre": "Subsidiaries",
+    "texte": "National Fuel's direct, wholly owned subsidiaries include Horizon Energy Development, Inc.; Horizon LFG, Inc.; Leidy Hub, Inc.; Data-Track Account Services, Inc.; Horizon Power, Inc.; Empire Pipeline, Inc., National Fuel Gas Midstream Company, LLC and Seneca Resources Company, LLC. Highland Field Services, LLC (HFS), a subsidiary of Seneca Resources Company, LLC, was established in 2015 to address the water management needs for Seneca Resources and other oil and gas companies in the Appalachian basin. HFS currently operates multiple facilities in Pennsylvania - a water treatment plant in Kane, Pa. (Sergeant Township, McKean County) and the Clermont Storage Facility in Shippen Township, Cameron County, Pa. and additional facilities in Tioga County, Pa. HFS also manages two EPA approved injection wells in Highland Township, Elk County, Pa."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas Integrated",
+  "siege": "Williamsville, United States",
+  "effectif": 2369,
+  "site": "https://www.nationalfuel.com",
+  "dirigeant": "Mr. David P. Bauer (President, CEO & Director)",
+  "resume_en": "National Fuel Gas Company operates as a diversified energy company. It operates through Integrated Upstream and Gathering, Pipeline and Storage, and Utility segments. The Integrated Upstream and Gathering segment explores for, develops, and produces natural gas and oil. It also builds, owns, and operates gathering facilities in the Appalachian region, as well as provides gathering services to Seneca. The Pipeline and Storage segment provides interstate natural gas transportation services through an integrated gas pipeline system in Pennsylvania and New York; and storage services through its underground natural gas storage fields. This segment also transports and stores natural gas for National Fuel Gas Distribution Corporation, as well as for utilities, industrial companies, and power producers in New York State. The Utility segment sells natural gas to retail customers; and provides natural gas utility services to various customers in Buffalo, Niagara Falls, and Jamestown, New York, as well as in Erie and Sharon, Pennsylvania. National Fuel Gas Company was incorporated in 1902 and is headquartered in Williamsville, New York.",
+  "capitalisation": 6796087808,
+  "chiffre_affaires": 2515222016,
+  "ebitda": 1530358016,
+  "resultat_net": 665443008,
+  "marge_nette": 0.26457,
+  "marge_operationnelle": 0.41597,
+  "croissance_ca": 0.003,
+  "croissance_bpa": -0.127,
+  "roe": 0.18791,
+  "cours_ref": 71.485,
+  "objectif": 87.0,
+  "recommandation": "buy",
+  "nb_analystes": 2,
+  "dette_fp": 1.0106,
+  "per": 10.466325,
+  "per_prev": 10.107787,
+  "rendement_div": 0.030098027,
+  "beta": 0.39,
+  "devise_comptes": "USD"
+ }
+}

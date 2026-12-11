@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Office",
+  "siege": "Los Angeles, United States",
+  "effectif": 241,
+  "site": "https://www.kilroyrealty.com",
+  "dirigeant": "Ms. Angela M. Aman (CEO & Director)",
+  "resume_en": "Kilroy Realty Corporation is a leading U.S. landlord and developer, with operations in the San Francisco Bay Area, Los Angeles, Seattle, San Diego, and Austin. The Company has earned global recognition for sustainability, building operations, innovation, and design. As a pioneer and innovator in the creation of a more sustainable real estate industry, the Company's approach to modern business environments helps drive creativity and productivity for some of the world's leading technology, media, life science, and professional services companies. The Company is a publicly traded real estate investment trust (REIT) and member of the S&P MidCap 400 Index with more than seven decades of experience managing, developing, and acquiring office, life science, and mixed-use projects. As of June 30, 2026, Kilroy's stabilized portfolio totaled approximately 17.1 million square feet of primarily office and life science space that was 77.0% occupied and 81.5% leased. The Company also has 608 residential units in San Diego, with a quarterly average occupancy of 95.6%. Kilroy Realty Corporation was incorporated in 1947 in Maryland. Kilroy Realty Corporation is based in Los Angeles, California.",
+  "capitalisation": 3963686144,
+  "chiffre_affaires": 1086215040,
+  "ebitda": 587731008,
+  "resultat_net": 28478000,
+  "marge_nette": 0.02632,
+  "marge_operationnelle": 0.22860001,
+  "croissance_ca": -0.029,
+  "croissance_bpa": -0.901,
+  "roe": 0.00855,
+  "cours_ref": 33.75,
+  "objectif": 39.57143,
+  "recommandation": "hold",
+  "nb_analystes": 14,
+  "dette_fp": 0.83354,
+  "per": 135.0,
+  "per_prev": 100.74627,
+  "rendement_div": 0.06426659,
+  "beta": 1.183,
+  "devise_comptes": "USD"
+ }
+}

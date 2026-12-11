@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Brandywine Realty Trust",
+  "url": "https://en.wikipedia.org/wiki/Brandywine_Realty_Trust",
+  "description_courte": "American real estate investment firm",
+  "langue": "en",
+  "resume": "Brandywine Realty Trust is a Philadelphia-based real estate investment trust (REIT) that invests in office buildings in Philadelphia, Washington, D.C., and Austin, Texas. As of December 31, 2022, the company owned interests in 72 properties containing 12.8 million net rentable square feet.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Residential",
+  "siege": "Philadelphia, United States",
+  "effectif": 904,
+  "site": "https://www.irtliving.com",
+  "dirigeant": "Mr. Scott F. Schaeffer (CEO & Chairman)",
+  "resume_en": "Independence Realty Trust, Inc., an S&P 400 MidCap Company, is a real estate investment trust that owns and operates multifamily communities across non-gateway U.S. markets. IRT's investment strategy is focused on gaining scale near major employment centers within key amenity rich submarkets that offer good school districts and high-quality retail. IRT's main investment objective is to provide attractive risk-adjusted returns to shareholders through diligent portfolio management, strong operational performance, and a consistent return on capital through distributions and capital appreciation. Independence Realty Trust, Inc. was established in 2009 and is incorporated in Maryland.",
+  "capitalisation": 3571554048,
+  "chiffre_affaires": 671763968,
+  "ebitda": 370307008,
+  "resultat_net": 61737000,
+  "marge_nette": 0.0919,
+  "marge_operationnelle": 0.16666001,
+  "croissance_ca": -0.031,
+  "croissance_bpa": 2.62,
+  "roe": 0.01777,
+  "cours_ref": 14.77,
+  "objectif": 18.30769,
+  "recommandation": "buy",
+  "nb_analystes": 13,
+  "dette_fp": 0.69108,
+  "per": 56.807697,
+  "per_prev": 184.62502,
+  "rendement_div": 0.047732696,
+  "beta": 0.912,
+  "devise_comptes": "USD"
+ }
+}

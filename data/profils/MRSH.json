@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Marsh & McLennan Companies",
+  "url": "https://fr.wikipedia.org/wiki/Marsh_%26_McLennan_Companies",
+  "description_courte": "entreprise américaine de gestion des risques",
+  "langue": "fr",
+  "resume": "Marsh & McLennan Companies (MMC) ou Marsh est une entreprise de gestion des risques, basée aux États-Unis. Marsh & McLennan Companies emploie plus de 83 000 personnes et son chiffre d'affaires dépasse 19 milliards de dollars. Le groupe propose des services dans plus de 130 pays.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Marsh intervient notamment dans le domaine de la gestion des risques pour les acteurs du secteur énergétique. Dans le contexte de la transition énergétique, Marsh développe des solutions spécifiques pour des projets liés à l’hydrogène ou au stockage du dioxyde de carbone (CO₂), en lien avec les objectifs de décarbonation de l’industrie. L’entreprise intervient également sur des problématiques émergentes telles que la cybersécurité ou les perturbations des chaînes d’approvisionnement."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance Brokers",
+  "siege": "New York, United States",
+  "effectif": 95000,
+  "site": "https://www.marsh.com",
+  "dirigeant": "Mr. John Q. Doyle (President, CEO & Director)",
+  "resume_en": "Marsh & McLennan Companies, Inc., a professional services company, provides advisory services and insurance solutions to clients in the areas of risk, strategy, and people worldwide. The company operates through Risk and Insurance Services, and Consulting segments. The Risk and Insurance Services segment offers risk management services, such as risk management, insurance broking, insurance program management, risk consulting, analytical modeling, and alternative risk financing services. This segment also offers insurance and reinsurance broking, strategic advisory and actuarial services, and analytics solutions. It serves businesses, public entities, insurance companies, associations, professional services organizations, and private clients. The Consulting segment provides health, wealth and career advice, solutions and products; and specialized management, strategic, economic, and brand consulting services. Marsh & McLennan Companies, Inc. was founded in 1871 and is headquartered in New York, New York.",
+  "capitalisation": 99605987328,
+  "chiffre_affaires": 28458999808,
+  "ebitda": 7885000192,
+  "resultat_net": 4040999936,
+  "marge_nette": 0.14199,
+  "marge_operationnelle": 0.24497999,
+  "croissance_ca": 0.081,
+  "croissance_bpa": 0.119,
+  "roe": 0.27242002,
+  "cours_ref": 209.47,
+  "objectif": 211.2857,
+  "recommandation": "buy",
+  "nb_analystes": 21,
+  "dette_fp": 1.49779,
+  "per": 25.056221,
+  "per_prev": 18.263681,
+  "rendement_div": 0.018104317,
+  "beta": 0.492,
+  "devise_comptes": "USD"
+ }
+}

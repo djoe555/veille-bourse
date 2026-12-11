@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Jack Henry & Associates",
+  "url": "https://en.wikipedia.org/wiki/Jack_Henry_%26_Associates",
+  "description_courte": "American financial technology company",
+  "langue": "en",
+  "resume": "Jack Henry & Associates, also known as Jack Henry, is an American financial technology company that provides a broad range of technology solutions and payment processing services primarily for community and regional banks and credit unions. Its offerings include core processing platforms, digital and mobile banking products, payment products, and related software and services delivered through on-premises, private-cloud, and public-cloud environments. The company serves approximately 7,200 financial institutions and other corporate entities. Jack Henry stock trades on the NASDAQ exchange under the symbol JKHY, and is a component of the S&P 500.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Information Technology Services",
+  "siege": "Monett, United States",
+  "effectif": 7300,
+  "site": "https://www.jackhenry.com",
+  "dirigeant": "Mr. Gregory R. Adelson (CEO, President & Director)",
+  "resume_en": "Jack Henry & Associates, Inc. operates as a financial technology company that connects people and financial institutions through technology solutions and payment processing services in the United States. It operates through four segments: Core, Payments, Complementary, and Corporate Services. The Core segment provides core information processing platforms to banks and credit unions, which consists of integrated applications required to process deposit, loan, general ledger transactions, and maintain centralized accountholder information. The Payments segment offers secure payment processing tools and services, including ATM, money movement and embedded payment capabilities, remote deposit capture processing, and risk management products and services, as well as debit and credit card processing services, and online and mobile bill pay solutions. The Complementary segment provides software, and hosted processing platforms and services comprising digital/mobile banking, treasury, online account opening, fraud/anti-money laundering, and lending/deposit solutions. The Corporate Services segment offers hardware and other products. It offers specialized financial performance, imaging and payment, information security and risk management, retail delivery, and online and mobile solutions to financial services organizations and corporate entities.",
+  "capitalisation": 10934315008,
+  "chiffre_affaires": 2601147904,
+  "ebitda": 729166016,
+  "resultat_net": 519201984,
+  "marge_nette": 0.1996,
+  "marge_operationnelle": 0.25611,
+  "croissance_ca": 0.088,
+  "croissance_bpa": 0.157,
+  "roe": 0.24302,
+  "cours_ref": 157.06,
+  "objectif": 200.6842,
+  "recommandation": "buy",
+  "nb_analystes": 19,
+  "dette_fp": 0.05749,
+  "per": 21.574175,
+  "per_prev": 19.637753,
+  "rendement_div": 0.014882975,
+  "beta": 0.497,
+  "devise_comptes": "USD"
+ }
+}

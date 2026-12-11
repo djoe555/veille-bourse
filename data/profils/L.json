@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Loews Corporation",
+  "url": "https://fr.wikipedia.org/wiki/Loews_Corporation",
+  "description_courte": "entreprise américaine",
+  "langue": "fr",
+  "resume": "Loews Corporation est une société holding contrôlée par la famille Tisch dont les filiales sont : Loews Hotels Holding Corporation (100 %) dans la gestion d'hôtels ; Texas Gas Transmission, LLC (100 %) dans la gestion d'un système de gazoducs trans-américain ; Bulova Corporation (97 %) un distributeur-vendeur de montres et horloges ; CNA Financial Corporation (90 %) dans les assurances de biens immobiliers et accidents ; Diamond Offshore Drilling, Inc. (54 %) dans le forage pétrolier offshore.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance - Property & Casualty",
+  "siege": "New York, United States",
+  "effectif": 13100,
+  "site": "https://www.loews.com",
+  "dirigeant": "Mr. Benjamin J. Tisch (CEO, President & Director)",
+  "resume_en": "Loews Corporation, through its subsidiaries, provides commercial property and casualty insurance in the United States and internationally. The company offers specialty insurance products, such as management and professional liability and other coverage products; surety and fidelity bonds; professional liability coverages and risk management services to various professional firms, including architects, real estate agents, and accounting and law firms; standard and excess property, marine and boiler, machinery coverages, workers' compensation, general and product liability, commercial auto, umbrella, excess and surplus coverages, specialized loss-sensitive insurance programs, total risk management services relating to claim and information services; directors and officers, errors and omissions, employment practices, fiduciary, fidelity, and cyber coverages, as well as for small and mid-size firms, public and privately held firms, and not-for-profit organizations; and insurance products to serve the health care industry, including professional and general liability, as well as associated casualty coverage to aging services, allied medical facilities, dentists, physicians, nurses, and other medical practitioners.",
+  "capitalisation": 21512720384,
+  "chiffre_affaires": 18781999104,
+  "ebitda": 2956000000,
+  "resultat_net": 1488999936,
+  "marge_nette": 0.07928,
+  "marge_operationnelle": 0.12443,
+  "croissance_ca": 0.019,
+  "croissance_bpa": -0.384,
+  "roe": 0.082100004,
+  "cours_ref": 106.38,
+  "recommandation": "none",
+  "dette_fp": 0.46691000000000005,
+  "per": 14.713693,
+  "per_prev": 36.68276,
+  "rendement_div": 0.0023301332,
+  "beta": 0.487,
+  "devise_comptes": "USD"
+ }
+}

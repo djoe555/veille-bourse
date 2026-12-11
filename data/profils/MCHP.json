@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Microchip Technology",
+  "url": "https://fr.wikipedia.org/wiki/Microchip_Technology",
+  "description_courte": "fabricant de semi-conducteurs fondé en 1989",
+  "langue": "fr",
+  "resume": "Microchip Technology, ou tout simplement Microchip, est un fabricant de semi-conducteurs fondé en 1989, à partir d'une division de General Instrument. Microchip produit les microcontrôleurs PIC, AVR et SAM, des microprocesseurs CORTEX, des FPGA, des composants radiofréquences, des composants de gestion des batteries, des interfaces, des composants analogiques, des circuits d'horloges, des composants USB et ethernet, des circuits PCI, des composants pour l'avionique et les applications spatiales. Le siège social se trouve à Chandler en Arizona. Des unités de production sont situées à Tempe (Arizona) et Gresham (Oregon) et Colorado Springs (Colorado).",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Microcontrôleurs, circuits intégrés de sécurisation et des outils de programmation de microcontrôleurs. Produits d'interface et analogiques. Mémoires, mémoires électriques effaçables et re-programmables FPGA (ex ACTEL) Produits réseaux (PHY, switch, optiques) Produits pour les PC (PCIe)"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Semiconductors",
+  "siege": "Chandler, United States",
+  "effectif": 17900,
+  "site": "https://www.microchip.com",
+  "dirigeant": "Mr. Stephen  Sanghi (CEO, President & Chair of the Board)",
+  "resume_en": "Microchip Technology Incorporated develops, manufactures, and sells smart, connected, and secure embedded control solutions in the Americas, Europe, and Asia. It operates in two segments, Semiconductor Products and Technology Licensing. The company offers general-purpose 8-bit, 16-bit, 32-bit, and 64-bit mixed-signal microcontrollers; 32-bit and 64-bit embedded mixed-signal microprocessors; and specialized mixed-signal microcontrollers for automotive, industrial, computing, communications, lighting, power supplies, motor control, human-machine interface, security, wired connectivity, and wireless connectivity applications. It also provides analog products, including power management, linear, mixed-signal, high voltage, thermal management, discrete diodes and MOSFETs, radio frequency (RF), gate drivers, safety, security, timing, application-specific standard products, USB, Ethernet, wireless, and other interface products; field-programmable gate array (FPGA) products; and application development tools that enable system designers to program mixed-signal microcontroller, FPGA, and microprocessor products. In addition, the company offers memory products consisting of serial electrically erasable programmable read-only memory, serial flash memories, parallel flash memories, serial static random-access memory, and electrically erasable random-access memory for footprint devices.",
+  "capitalisation": 31374491648,
+  "chiffre_affaires": 5603400192,
+  "ebitda": 1866300032,
+  "resultat_net": 726899968,
+  "marge_nette": 0.14957,
+  "marge_operationnelle": 0.21565,
+  "croissance_ca": 0.422,
+  "croissance_bpa": 25.418,
+  "roe": 0.12569,
+  "cours_ref": 57.65,
+  "objectif": 85.08,
+  "recommandation": "strong_buy",
+  "nb_analystes": 25,
+  "dette_fp": 0.83647,
+  "per": 41.775364,
+  "per_prev": 12.93355,
+  "rendement_div": 0.03181818,
+  "beta": 1.897,
+  "devise_comptes": "USD"
+ }
+}

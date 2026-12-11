@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Ingredion",
+  "url": "https://fr.wikipedia.org/wiki/Ingredion",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Ingredion anciennement Corn Products International est une entreprise américaine spécialisée dans la production de matière première alimentaire.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Packaged Foods",
+  "siege": "Westchester, United States",
+  "effectif": 11000,
+  "site": "https://www.ingredion.com",
+  "dirigeant": "Mr. James P. Zallie (Chairman, President & CEO)",
+  "resume_en": "Ingredion Incorporated, together with its subsidiaries, engages in the manufacture and sale of sweeteners, starches, nutrition ingredients, and biomaterial solutions derived from wet milling and processing corn, and other starch-based materials to a range of industries worldwide. The company operates in Texture & Healthful Solutions; Food & Industrial IngredientsLATAM; and Food & Industrial IngredientsU.S./CANADA segments. It offers starch products for use in a range of processed foods; cornstarch; specialty paper starches for enhanced drainage, fiber retention, oil and grease resistance, improved printability, and biochemical oxygen demand control; starches and specialty starches for textile industry; industrial starches are used in the production of construction materials, textiles, adhesives, pharmaceuticals, and cosmetics, as well as in mining and water filtration; and specialty industrial starches for use in biomaterial applications, including biodegradable plastics, fabric softeners and detergents, hair and skin care applications, dusting powders for surgical gloves, and in the production of glass fiber and insulation.",
+  "capitalisation": 5351433728,
+  "chiffre_affaires": 7191000064,
+  "ebitda": 1088000000,
+  "resultat_net": 563000000,
+  "marge_nette": 0.07829,
+  "marge_operationnelle": 0.12043,
+  "croissance_ca": -0.013,
+  "croissance_bpa": -0.146,
+  "roe": 0.12904,
+  "cours_ref": 85.915,
+  "objectif": 108.83333,
+  "recommandation": "hold",
+  "nb_analystes": 6,
+  "dette_fp": 0.38985,
+  "per": 9.830091,
+  "per_prev": 8.453381,
+  "rendement_div": 0.03845704,
+  "beta": 0.64,
+  "devise_comptes": "USD"
+ }
+}

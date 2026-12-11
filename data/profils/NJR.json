@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "New Jersey Resources",
+  "url": "https://en.wikipedia.org/wiki/New_Jersey_Resources",
+  "description_courte": null,
+  "langue": "en",
+  "resume": "New Jersey Resources is an energy services holding company based in Wall Township, New Jersey. It is a Fortune 1000 company, and a member of the Forbes Platinum 400. New Jersey Natural Gas is its principal subsidiary.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Regulated Gas",
+  "siege": "Wall, United States",
+  "effectif": 1382,
+  "site": "https://www.njresources.com",
+  "dirigeant": "Mr. Stephen D. Westhoven (President, CEO & Director)",
+  "resume_en": "New Jersey Resources Corporation, an energy services holding company, distributes natural gas. The company operates through four segments: Natural Gas Distribution, Clean Energy Ventures, Energy Services, and Storage and Transportation. The Natural Gas Distribution segment offers regulated natural gas utility services to residential and commercial customers in Burlington, Middlesex, Monmouth, Morris, Ocean, and Sussex counties in New Jersey; provides capacity and storage management services; and participates in the off-system sales and capacity release markets. The Clean Energy Ventures segment invests in, owns, and operates clean energy projects, including commercial and residential solar installation situated in New Jersey, Rhode Island, New York, Connecticut, Michigan, Indiana, and Pennsylvania. The Energy Services segment maintains and transacts natural gas transportation and storage capacity contracts, as well as provides physical wholesale energy, retail energy and energy management services. The Storage and Transportation segment invests in energy-related ventures. It provides home services and other operations, such as heating, ventilation, and cooling services; sales and installation of appliances; electrical and generator service and installations; and plumbing repair and installation services, as well as holds commercial real estate properties.",
+  "capitalisation": 5605839872,
+  "chiffre_affaires": 2267800064,
+  "ebitda": 768534976,
+  "resultat_net": 368355008,
+  "marge_nette": 0.16243,
+  "marge_operationnelle": 0.24665001,
+  "croissance_ca": 0.114,
+  "croissance_bpa": 0.116,
+  "roe": 0.1469,
+  "cours_ref": 55.095,
+  "objectif": 59.85714,
+  "recommandation": "buy",
+  "nb_analystes": 7,
+  "dette_fp": 1.53426,
+  "per": 15.219614,
+  "per_prev": 15.043455,
+  "rendement_div": 0.035153396,
+  "beta": 0.446,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "NiSource",
+  "url": "https://en.wikipedia.org/wiki/NiSource",
+  "description_courte": "American utility company",
+  "langue": "en",
+  "resume": "NiSource Inc. is one of the largest fully regulated utility companies in the United States, serving approximately 3.5 million natural gas customers and 500,000 electric customers across six states through its local Columbia Gas and NIPSCO brands. The company, based in Merrillville, Indiana, has more than 8,000 employees. As of 2018, NiSource is the sole Indiana-based utility company.",
+  "activites": [
+   {
+    "titre": "Company operations",
+    "texte": "NiSource's natural gas utilities provide domestically produced supplies of natural gas to residential, commercial and industrial customers via nearly 60,000 miles of pipeline and related facilities in six states: Indiana, Kentucky, Maryland, Ohio, Pennsylvania and Virginia. NiSource provides electric energy to nearly 500,000 customers, all located in northern Indiana. NiSource's electric operations include power generation, transmission and local distribution, as well as wholesale and electric transmission transactions. NiSource uses both traditional and renewable generation sources, including natural gas, hydroelectric, wind, and coal generated supplies, providing a total system operating net capability of more than 3,000 megawatts. NiSource has had a climate change policy in place since 2009."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Regulated Gas",
+  "siege": "Merrillville, United States",
+  "effectif": 7668,
+  "site": "https://www.nisource.com",
+  "dirigeant": "Mr. Lloyd M. Yates (President, CEO & Director)",
+  "resume_en": "NiSource Inc., an energy holding company, operates as a regulated natural gas and electric utility company in the United States. It operates in two segments, Columbia Operations and NIPSCO Operations. The company provides natural gas to residential, commercial, and industrial customers through approximately 37,300 miles of distribution main pipeline and the associated individual customer service lines; and 310 miles of transmission main pipeline in Ohio, Pennsylvania, Virginia, Kentucky, and Maryland. It also generates, transmits, and distributes electricity to approximately 0.5 million customers in various counties in the northern part of Indiana, as well as engages in wholesale electric and transmission transactions. It owns and operates steam coal generating stations in Wheatfield and Michigan City; combined cycle gas turbine in West Terre Haute; natural gas generating units in Wheatfield; hydro generating plants in Carroll County and White County; wind generating units in White County; and solar generating units in Sullivan County, Gibson County, Jasper County, and White County. The company was formerly known as NIPSCO Industries, Inc. and changed its name to NiSource Inc. in April 1999. NiSource Inc. was founded in 1847 and is headquartered in Merrillville, Indiana.",
+  "capitalisation": 20894365696,
+  "chiffre_affaires": 6957799936,
+  "ebitda": 3105700096,
+  "resultat_net": 940700032,
+  "marge_nette": 0.13509,
+  "marge_operationnelle": 0.27379,
+  "croissance_ca": 0.06,
+  "croissance_bpa": 0.346,
+  "roe": 0.08713,
+  "cours_ref": 43.56,
+  "objectif": 48.40625,
+  "recommandation": "buy",
+  "nb_analystes": 16,
+  "dette_fp": 1.5310300000000001,
+  "per": 22.33846,
+  "per_prev": 19.284918,
+  "rendement_div": 0.006836828,
+  "beta": 0.529,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "International Paper",
+  "url": "https://fr.wikipedia.org/wiki/International_Paper",
+  "description_courte": "entreprise papetière américaine",
+  "langue": "fr",
+  "resume": "International Paper est une entreprise papetière américaine fondée en 1898 à Corinth, NY. C'est le premier groupe mondial dans le domaine de la production de papier, employant 58 000 personnes.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Packaging & Containers",
+  "siege": "Memphis, United States",
+  "effectif": 62602,
+  "site": "https://www.internationalpaper.com",
+  "dirigeant": "Mr. Andrew K. Silvernail (CEO & Chairman)",
+  "resume_en": "International Paper Company produces and sells renewable fiber-based packaging in North America, Latin America, Europe, South America, and North Africa. It operates through two segments, Packaging Solutions North America and Packaging Solutions EMEA. The company offers linerboard, medium, whitetop, and saturating kraft; and converts containerboard into corrugated boxes, bulk bins, shipping containers and specialty packaging through its converting facilities. Its products support customers in various industries, such as food and beverage, agriculture, industrial manufacturing, personal care pharmaceuticals and consumer goods. The company was founded in 1898 and is headquartered in Memphis, Tennessee.",
+  "capitalisation": 16078733312,
+  "chiffre_affaires": 24177999872,
+  "ebitda": 3974000128,
+  "resultat_net": -3396000000,
+  "marge_nette": -0.14319,
+  "marge_operationnelle": 0.04028,
+  "croissance_ca": -0.004,
+  "roe": -0.22296,
+  "cours_ref": 30.36,
+  "objectif": 38.56695,
+  "recommandation": "buy",
+  "nb_analystes": 10,
+  "dette_fp": 0.7874599999999999,
+  "per_prev": 12.158493,
+  "rendement_div": 0.062648155,
+  "beta": 0.957,
+  "devise_comptes": "USD"
+ }
+}

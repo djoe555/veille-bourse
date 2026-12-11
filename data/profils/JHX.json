@@ -1,0 +1,47 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "James Hardie Industries",
+  "url": "https://en.wikipedia.org/wiki/James_Hardie_Industries",
+  "description_courte": "Irish building materials company",
+  "langue": "en",
+  "resume": "James Hardie Industries plc is an American-Irish global building materials company and the largest global manufacturer of fibre cement products. Headquartered in Ireland, it is cross-listed on the Australian and New York Stock Exchanges. Its management team currently sits in Chicago, Illinois, United States. James Hardie was plagued by several asbestos-related scandals in the 20th century.",
+  "activites": [
+   {
+    "titre": "Listing on Sydney Stock Exchange and asbestos-containing products",
+    "texte": "The company was listed on the Sydney Stock Exchange in 1951. At the time, the company manufactured products out of asbestos cement sheet and other related building material. By the middle of the twentieth century, James Hardie had become the largest manufacturer and distributor of building products, insulation, pipes and brake linings containing asbestos. In Australia, it operated asbestos plants in New South Wales, Queensland, South Australia, Victoria and Western Australia. Working with the products containing asbestos – including asbestos cement – caused people to develop various pleural abnormalities such as asbestosis and malignant mesothelioma. In 1961, it merged its brake lining division with Turner & Newall's Ferodo, taking a 60% shareholding in Hardie-Ferodo. It purchased the remaining 40% in August 1980."
+   },
+   {
+    "titre": "Asbestos-free products",
+    "texte": "By the mid 1980s, James Hardie invented the modern day asbestos-free fibre cement material and had transitioned production entirely to fibre cement, a product consisting largely of Portland cement, sand, and wood fibres."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Building Materials",
+  "siege": "Dublin, Ireland",
+  "effectif": 7500,
+  "site": "https://www.jameshardie.com",
+  "dirigeant": "Mr. Aaron M. Erter (CEO & Executive Director)",
+  "resume_en": "James Hardie Industries plc engages in the manufacture and sale of fiber cement, fiber gypsum, and cement bonded boards in the United States, Australia, Europe, and New Zealand. It operates through four segments: Siding & Trim, Deck, Rail & Accessories, Australia & New Zealand, and Europe. The Siding & Trim segment manufactures fiber cement and PVC siding and trim products, mouldings, interior linings, and accessories under brands such as Hardie, AZEK Exteriors, and Versatex are used in both residential new construction and repair and remodel applications. The Deck, Rail & Accessories segment produces decking, railing, cladding, pergolas, cabanas, and related accessories, including wood-alternative decking and railing solutions offered under the TimberTech, ULTRALOX, and INTEX brands, as well as functional and decorative outdoor accessories, including drink rails, structural mounting posts, lighting systems and gate kits; and adjustable louvered pergola systems through StruXure. The Australia & New Zealand segment manufactures and sells fiber cement products for residential and commercial applications, including exterior cladding, interior wall linings, flooring, eaves and soffits, and façade systems, primarily under the Hardie brand. The Europe segment produces fiber gypsum products and cement-bonded boards under the fermacell brand, and fiber cement products under the Hardie brand, serving residential and commercial repair, remodel, and new construction markets.",
+  "capitalisation": 15088113664,
+  "chiffre_affaires": 5664099840,
+  "ebitda": 1576999936,
+  "resultat_net": 356400000,
+  "marge_nette": 0.062230002,
+  "marge_operationnelle": 0.16507,
+  "croissance_ca": 0.237,
+  "roe": 0.054629996,
+  "cours_ref": 25.94,
+  "objectif": 33.94444,
+  "recommandation": "none",
+  "nb_analystes": 9,
+  "dette_fp": 0.63156,
+  "per": 44.72414,
+  "per_prev": 17.86563,
+  "rendement_div": 0.0,
+  "beta": 1.055,
+  "devise_comptes": "USD"
+ }
+}

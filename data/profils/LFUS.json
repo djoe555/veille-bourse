@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Littelfuse",
+  "url": "https://en.wikipedia.org/wiki/Littelfuse",
+  "description_courte": "American electronic manufacturing company",
+  "langue": "en",
+  "resume": "Littelfuse, Inc. is an American electronics manufacturing company headquartered in Chicago, Illinois. The company primarily produces circuit protection products (fuses) but also manufactures a variety of switches, automotive sensors and, through its subsidiary Zilog, microprocessors. Littelfuse was founded in 1927. In addition to its Chicago, Illinois, world headquarters, Littelfuse has more than 40 sales, distribution, manufacturing and engineering facilities in the Americas, Europe and Asia. Littelfuse is the developer of AutoFuse, the first blade-type automotive fuse.",
+  "activites": [
+   {
+    "titre": "Products",
+    "texte": "Littelfuse designs and manufactures circuit protection products for the electronics, automotive and electrical industries. The company operates between three business unit segments: Electronics, Industrial, and Automotive. Products include: fuses and protectors, suppressors, gas discharge tubes, electronic switches, solenoids, battery management devices, solid-state relays, and protective relays. With the acquisition of Hamlin, Inc. in 2013, Littelfuse expanded its product offering to include sensors for the automotive, industrial and consumer industries."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Electronic Components",
+  "siege": "Rosemont, United States",
+  "effectif": 18000,
+  "site": "https://www.littelfuse.com",
+  "dirigeant": "Dr. Gregory N. Henderson Ph.D. (CEO, President & Director)",
+  "resume_en": "Littelfuse, Inc. designs, manufactures, and sells electronic components, modules, and subassemblies. It operates through three segments: Electronics, Transportation, and Industrial. Its Electronics segment offers fuses and fuse accessories, coefficient resettable fuses, switches and interconnect solutions, polymer electrostatic discharge suppressors, varistors, reed switch based magnetic sensing, and gas discharge tubes; and discrete transient voltage suppressor diodes, TVS diode arrays, protection and switching thyristors, silicon and silicon carbide metal-oxide-semiconductor field effect transistors and diodes, and insulated gate bipolar transistors. This segment serves data center computing and communications infrastructure, industrial controls, building controls, aerospace and defense, appliances, consumer electronics solutions, healthcare solutions, industrial equipment, energy storage, diversified industrials, grid and utility infrastructure, passenger vehicles, and commercial vehicles. Its Transportation segment provides blade, resettable, high-current, and high-voltage fuses; battery cable protectors; circuit breakers, and power distribution modules; and sensor products. This segment serves heavy-duty truck and bus, construction, agriculture, off-road and recreational vehicles, material handling, passenger and commercial vehicles, and marine markets.",
+  "capitalisation": 9272802304,
+  "chiffre_affaires": 2756412928,
+  "ebitda": 637347008,
+  "resultat_net": 37794000,
+  "marge_nette": 0.013710001,
+  "marge_operationnelle": 0.18096,
+  "croissance_ca": 0.227,
+  "croissance_bpa": 0.621,
+  "roe": 0.01401,
+  "cours_ref": 365.02,
+  "objectif": 477.0,
+  "recommandation": "none",
+  "nb_analystes": 6,
+  "dette_fp": 0.26212,
+  "per": 296.76422,
+  "per_prev": 16.125164,
+  "rendement_div": 0.008312212,
+  "beta": 1.494,
+  "devise_comptes": "USD"
+ }
+}

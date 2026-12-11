@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Morningstar",
+  "url": "https://fr.wikipedia.org/wiki/Morningstar",
+  "description_courte": "entreprise de gestion d'actifs",
+  "langue": "fr",
+  "resume": "Morningstar, Inc. est une entreprise américaine de services financiers, spécialisée dans la recherche en investissement, les données financières, les notations, les indices, les logiciels d'analyse et certains services de gestion d'investissement. Fondée en 1984 par Joe Mansueto, elle est basée à Chicago, aux États-Unis.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Morningstar est une entreprise fournissant des informations sur les placements en Amérique du Nord, en Europe, en Australie et en Asie. Ses clients sont des investisseurs, des conseillers financiers, des gestionnaires d'actifs et des fournisseurs de régimes de retraite par exemple. Le périmètre d'étude de Morningstar se fait sur plus de 510 000 offres d'investissement (actions, fonds communs de placement) et il donne des informations en temps réel sur plus de 17 millions d'actions, indices, contrats à terme, options par exemple. En 2020, la société Morningstar conclut un accord pour se porter acquéreur de Sustainalytics, une société basée au Pays-Bas et spécialisée dans la notation des performances environnementales, sociales et de gouvernance (ESG)."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Financial Data & Stock Exchanges",
+  "siege": "Chicago, United States",
+  "effectif": 10973,
+  "site": "https://www.morningstar.com",
+  "dirigeant": "Mr. Kunal  Kapoor C.F.A., CFA (CEO & Director)",
+  "resume_en": "Morningstar, Inc. provides independent investment insights for investors in the United States, Asia, Australia, Canada, Continental Europe, the United Kingdom, and internationally. It operates through five segments: Morningstar Direct Platform, PitchBook, Morningstar Credit, Morningstar Wealth, and Morningstar Retirement. The company offers managed investments, including mutual funds, exchanged traded funds, separate accounts, collective investment trusts, model portfolios, equities, and fixed-income securities; Morningstar Direct, an investment analysis and reporting application; and Morningstar Advisor Workstation, a suite of tools to provide advice to clients. It also provides PitchBook that offers data and research covering the private capital markets comprising venture capital, private equity and credit, bank loans, and merger and acquisition activities through the PitchBook platform; Morningstar Model Portfolios, an advisor service with model portfolios for fee-based financial advisors; Morningstar International Wealth Platform, which offers discretionary asset management services; and Morningstar Investor/Morningstar.com, an individual investor platform and media site. In addition, the company offers credit ratings, research, data, and credit analytics solutions through Morningstar DBRS and Morningstar Credit Analytics agencies.",
+  "capitalisation": 8695395328,
+  "chiffre_affaires": 2621199872,
+  "ebitda": 719400000,
+  "resultat_net": 445500000,
+  "marge_nette": 0.16996,
+  "marge_operationnelle": 0.23527001,
+  "croissance_ca": 0.089,
+  "croissance_bpa": 0.41,
+  "roe": 0.35084,
+  "cours_ref": 234.35,
+  "objectif": 252.66667,
+  "recommandation": "buy",
+  "nb_analystes": 3,
+  "dette_fp": 1.81299,
+  "per": 20.467249,
+  "per_prev": 15.749932,
+  "rendement_div": 0.008443372,
+  "beta": 0.882,
+  "devise_comptes": "USD"
+ }
+}

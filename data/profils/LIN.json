@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Linde (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Linde_(entreprise)",
+  "description_courte": "multinationale d'origine allemande du secteur des gaz liquéfiés",
+  "langue": "fr",
+  "resume": "Linde est un groupe international américano-allemand résultant de la fusion du groupe américain Praxair et du groupe allemand Linde, spécialisés dans les domaines Gaz et Ingénierie, dont le siège est à Dublin (Irlande). Linde est considéré, depuis son rachat de BOC Gases en 2006, comme faisant partie des trois grands groupes présents dans les gaz industriels avec Air liquide et Air Products. Le groupe est souvent mis en parallèle avec Air Liquide, parce qu'ils sont respectivement le 2e et le 1er acteur du marché des gaz industriels et sont tous deux basés en Europe.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Specialty Chemicals",
+  "siege": "Woking, United Kingdom",
+  "effectif": 64512,
+  "site": "https://www.linde.com",
+  "dirigeant": "Mr. Sanjiv  Lamba (CEO & Chairman of the Board)",
+  "resume_en": "Linde plc operates as an industrial gas company worldwide. The company offers atmospheric gases, including oxygen, nitrogen, argon, and rare gases; and process gases, such as hydrogen, helium, carbon dioxide, carbon monoxide, electronic gases, specialty gases, and acetylene. It also engages in the design and construction of turnkey process plants for third-party customers, as well as for its gas businesses, including air separation, hydrogen, synthesis, olefin, and natural gas plants. The company serves the healthcare, chemicals and energy, manufacturing, metals and mining, food and beverage, and electronics industries. It operates in the United States, Brazil, Mexico, Canada, Germany, the United Kingdom, Eastern Europe, China, Australia, South Korea, and India. Linde plc was founded in 1879 and is based in Woking, the United Kingdom.",
+  "capitalisation": 234027139072,
+  "chiffre_affaires": 36238000128,
+  "ebitda": 13818000384,
+  "resultat_net": 7007000064,
+  "marge_nette": 0.19336,
+  "marge_operationnelle": 0.27565,
+  "croissance_ca": 0.092,
+  "croissance_bpa": -0.105,
+  "roe": 0.17723,
+  "cours_ref": 509.77,
+  "objectif": 557.2,
+  "recommandation": "buy",
+  "nb_analystes": 27,
+  "dette_fp": 0.6513500000000001,
+  "per": 34.467205,
+  "per_prev": 26.050062,
+  "rendement_div": 0.012402063,
+  "beta": 0.663,
+  "devise_comptes": "USD"
+ }
+}

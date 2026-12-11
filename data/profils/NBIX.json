@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Neurocrine Biosciences",
+  "url": "https://en.wikipedia.org/wiki/Neurocrine_Biosciences",
+  "description_courte": "American biopharmaceutical company",
+  "langue": "en",
+  "resume": "Neurocrine Biosciences, Inc. is an American biopharmaceutical company founded in 1992. It is headquartered in San Diego, California, and led by CEO Kyle Gano as of October 11, 2024. Neurocrine develops treatments for neurological and endocrine-related diseases and disorders. In 2017, the company's drug valbenazine (Ingrezza) was approved in the US to treat adults with tardive dyskinesia (TD). The company is also developing treatments that are in various stages of clinical research for Parkinson's disease, Tourette syndrome, and congenital adrenal hyperplasia and with a partner for endometriosis and uterine fibroids.",
+  "activites": [
+   {
+    "titre": "Product pipeline",
+    "texte": "Elagolix – gonadotropin-releasing hormone receptor antagonist undergoing FDA review for the treatment of endometriosis and in clinical trials for uterine fibroids Opicapone – A once daily catechol-O-methyl transferase inhibitor in trials for Parkinson's disease NBI-74788 – Corticotropin-releasing factor (CRF) receptor antagonist NBI-1117568 - A drug that stimulates muscarinic receptors and is used to treat schizophrenia."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Drug Manufacturers - Specialty & Generic",
+  "siege": "San Diego, United States",
+  "effectif": 2500,
+  "site": "https://www.neurocrine.com",
+  "dirigeant": "Mr. Kyle W. Gano Ph.D. (President, CEO & Director)",
+  "resume_en": "Neurocrine Biosciences, Inc. discovers, develops, and commercialize pharmaceuticals for neurological, psychiatric, endocrine, and immunological disorders in the United States and internationally. The company's products include INGREZZA for tardive dyskinesia and chorea associated with Huntington's disease; Orilissa tablets for endometriosis; Oriahnn capsules to treat uterine fibroids; and CRENESSITY to treat congenital adrenal hyperplasia, as well as offers products under the name of ALKINDI and Efmody. Its product candidates in clinical development includes NBI-1076986 to treat movement disorders; Osavampator for inadequate response to treatment in major depressive disorder; NBI-1117568 for the treatment of schizophrenia and bipolar mania; NBI-1117567 for the treatment of Alzheimer's disease; NBI 921355 for the treatment of epilepsy; NBIP-01435 for the treatment of congenital adrenal hyperplasia; NBIP-2118 for the treatment of obesity and related metabolic diseases; and NBI-1070770 to treat major depressive disorder; and NBI-1117570, NBI-1117567, NBI-1117569, NBI-1140675, and NBI-1065890 for neuropsychiatric and neurological conditions. The company also has license and collaboration agreements with Nxera Pharma UK Limited; Takeda Pharmaceutical Company Limited; Xenon Pharmaceuticals Inc.; Voyager Therapeutics, Inc.; Sanofi S.A.; Tanabe Pharma Corporation; and AbbVie Inc. The company was incorporated in 1992 and is headquartered in San Diego, California.",
+  "capitalisation": 16719294464,
+  "chiffre_affaires": 3701700096,
+  "ebitda": 1069100032,
+  "resultat_net": 702499968,
+  "marge_nette": 0.18978001,
+  "marge_operationnelle": 0.26623,
+  "croissance_ca": 0.412,
+  "croissance_bpa": -0.039,
+  "roe": 0.20415,
+  "cours_ref": 165.18,
+  "objectif": 209.19286,
+  "recommandation": "strong_buy",
+  "nb_analystes": 28,
+  "dette_fp": 0.11648,
+  "per": 24.507418,
+  "per_prev": 13.430404,
+  "rendement_div": 0.0,
+  "beta": 0.281,
+  "devise_comptes": "USD"
+ }
+}

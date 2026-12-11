@@ -1,0 +1,52 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "NetApp",
+  "url": "https://fr.wikipedia.org/wiki/NetApp",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "NetApp, Inc., auparavant connue sous le nom de Network Appliance, Inc., est une entreprise américaine active dans les domaines du stockage de données, du cloud computing et de la gestion des données. Depuis 2021, son siège social se trouve à San José, dans l'État américain de Californie.",
+  "activites": [
+   {
+    "titre": "Développement de l'activité",
+    "texte": "L'exercice fiscal de NetApp se clôture le dernier jour ouvré du mois d'avril. Le nouvel exercice débute donc le premier jour ouvré du mois de mai. Alors que NetApp réalisait un chiffre d'affaires de 15 millions d'USD lors de l'exercice 1995, le premier milliard a été dépassé en 2004. Au cours de l'exercice 2026 en cours, le chiffre d'affaires a atteint 6,93 milliards d'USD."
+   },
+   {
+    "titre": "Organisation",
+    "texte": "George Kurian est Chief Executive Officer de NetApp et membre du Board of Directors. Il a rejoint NetApp en 2011. Le President de NetApp est César Cernuda. En décembre 2009, Mike Nevens a été nommé Chairman of the Board. NetApp emploie environ 11 700 personnes dans le monde. Environ 500 d'entre elles travaillent en Allemagne pour NetApp Deutschland GmbH, dont le siège est établi à Dornach (Aschheim). La Vice President Area Germany de NetApp Deutschland GmbH est Begoña Jara."
+   },
+   {
+    "titre": "Produits",
+    "texte": "Sous la bannière de l'infrastructure de données intelligente, NetApp propose des solutions de stockage. Son portefeuille comprend des solutions de stockage unifié (« unified storage »), des solutions de stockage SAN, des logiciels et des services. Ses clients dans le monde entier sont des fournisseurs de services et des entreprises telles que T-Systems, SAP, Lockheed, Siemens Healthineers, Oracle, Dreamworks, Computacenter et Mercedes-Benz. Les solutions de stockage NetApp reposent principalement sur le système d'exploitation ONTAP développé en interne, qui offre les mêmes fonctions sur l'ensemble de la gamme. En 2002, NetApp a été le premier constructeur de systèmes de stockage au monde à présenter des systèmes prenant en charge les types de stockage les plus variés : stockage fichier, stockage bloc, stockage objet."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Infrastructure",
+  "siege": "San Jose, United States",
+  "effectif": 11700,
+  "site": "https://www.netapp.com",
+  "dirigeant": "Mr. George  Kurian (CEO & Director)",
+  "resume_en": "NetApp, Inc. develops enterprise software, systems, and services to transform data infrastructures in the United States, Canada, Latin America, Europe, the Middle East, Africa, and the Asia Pacific. It operates through two segments, Hybrid Cloud and Public Cloud. The company offers data management software, such as NetApp ONTAP, ONTAP One, NetApp Snapshot, NetApp SnapCenter Backup Management, NetApp SnapMirror Data Replication, and NetApp SnapLock Data Compliance; and storage infrastructure solutions, including NetApp AFF and ASA A-Series and C-Series, NetApp AFX, NetApp Fabric Attached Storage (FAS), NetApp E/EF series, and NetApp StorageGRID. It also provides cloud storage services comprising Azure NetApp Files, Amazon FSx for NetApp ONTAP, and Google Cloud NetApp Volumes, as well as NetApp Cloud Volumes ONTAP. In addition, the company offers operational services, such as NetApp Data Infrastructure Insights and Instaclustr; and professional and support services include storage-as-a-service (STaaS), strategic consulting, professional, managed, and support services, as well as assessment, design, implementation, migration, and proactive support services to optimize the performance and efficiency of their on-premises and hybrid multicloud storage environments. Further, it offers ransomware protection, data backup and recovery, and disaster recovery.",
+  "capitalisation": 32777500672,
+  "chiffre_affaires": 7985999872,
+  "ebitda": 2240000000,
+  "resultat_net": 1566000000,
+  "marge_nette": 0.19609,
+  "marge_operationnelle": 0.26083001,
+  "croissance_ca": 0.349,
+  "croissance_bpa": 0.503,
+  "roe": 1.18636,
+  "cours_ref": 167.705,
+  "objectif": 205.8,
+  "recommandation": "buy",
+  "nb_analystes": 15,
+  "dette_fp": 1.5314400000000001,
+  "per": 21.390944,
+  "per_prev": 13.28589,
+  "rendement_div": 0.01204052,
+  "beta": 1.551,
+  "devise_comptes": "USD"
+ }
+}

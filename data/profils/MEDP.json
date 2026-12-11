@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Medpace",
+  "url": "https://en.wikipedia.org/wiki/Medpace",
+  "description_courte": "Medical Services Corporation",
+  "langue": "en",
+  "resume": "Medpace Holdings, Inc. is a global clinical research organization (CRO) based in Cincinnati, Ohio, employing approximately 6,500 people. Operating under a full-service model, the company also offers global central laboratory, imaging and ECG core laboratory, and bioanalytical laboratory services, as well as a Phase I unit located on its headquarters and clinical research campus in Cincinnati, Ohio. The company started trading stock as a public firm in 2016.",
+  "activites": [
+   {
+    "titre": "Operations",
+    "texte": "Medpace is a full-service contract research organization that manages Phase 1 through Phase IV clinical development programs for pharmaceutical, biotechnology, and medical device companies. Its services include development-plan and protocol design, project management, regulatory affairs, clinical monitoring, data management and analysis, and post-marketing support. Its principal operating regions are North America, Europe, Latin America, and Asia Pacific."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Diagnostics & Research",
+  "siege": "Cincinnati, United States",
+  "effectif": 6600,
+  "site": "https://www.medpace.com",
+  "dirigeant": "Dr. August James Troendle M.D. (CEO, President & Chairman)",
+  "resume_en": "Medpace Holdings, Inc. provides clinical research-based drug and medical device development services in North America, Europe, Asia, South America, Africa, and Australia. The company offers a suite of services supporting the clinical development process from Phase I to Phase IV in various therapeutic areas. It provides clinical development services to the pharmaceutical, biotechnology, and medical device industries; and development plan design, coordinated central laboratory, project management, regulatory affairs, clinical monitoring, data management and analysis, pharmacovigilance new drug application submissions, and post-marketing clinical support services. In addition, the company offers bio-analytical laboratory services, clinical human pharmacology, imaging services, and electrocardiography reading support for clinical trials. Medpace Holdings, Inc. was founded in 1992 and is based in Cincinnati, Ohio.",
+  "capitalisation": 16766787584,
+  "chiffre_affaires": 2838384896,
+  "ebitda": 634462976,
+  "resultat_net": 517824992,
+  "marge_nette": 0.18244,
+  "marge_operationnelle": 0.2139,
+  "croissance_ca": 0.085,
+  "croissance_bpa": 0.254,
+  "roe": 1.17878,
+  "cours_ref": 599.42,
+  "objectif": 651.46155,
+  "recommandation": "hold",
+  "nb_analystes": 13,
+  "dette_fp": 0.29312,
+  "per": 33.28262,
+  "per_prev": 30.176668,
+  "rendement_div": 0.0,
+  "beta": 1.129,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Biotechnology",
+  "siege": "Pittsburgh, United States",
+  "effectif": 295,
+  "site": "https://www.krystalbio.com",
+  "dirigeant": "Mr. Krish S. Krishnan M.B.A., M.S. (Founder, Chairman, President & CEO)",
+  "resume_en": "Krystal Biotech, Inc., a commercial-stage biotechnology company, discovers, develops, manufactures, and commercializes genetic medicines to treat diseases with high unmet medical needs in the United States. The company commercializes VYJUVEK (beremagene geperpavec-svdt, or B-VEC) for the treatment of dystrophic epidermolysis bullosa (DEB). It also develops KB803 for ocular complications of dystrophic epidermolysis bullosa; KB801 for neurotrophic keratitis; KB407, which is in Phase 1 clinical trials for treating cystic fibrosis; KB111 for Hailey-Hailey disease; KB707 for solid tumors; KB304 for dynamic wrinkles; KB707 that is in Phase 1/2 clinical trials for the treatment of anti-PD-1 relapsed/refractory; KB408, which is in Phase 1 clinical trials for treating Alpha-1 antitrypsin deficiency; and KB301 that is in Phase 2 clinical trials for treating aesthetic skin conditions, as well as in open label study with ophthalmic B-VEC for treating for ocular complications of deb. Krystal Biotech, Inc. was founded in 2016 and is headquartered in Pittsburgh, Pennsylvania.",
+  "capitalisation": 10478099456,
+  "chiffre_affaires": 470024992,
+  "ebitda": 229034000,
+  "resultat_net": 225168000,
+  "marge_nette": 0.47906,
+  "marge_operationnelle": 0.48407,
+  "croissance_ca": 0.302,
+  "croissance_bpa": -0.229,
+  "roe": 0.17499,
+  "cours_ref": 353.59,
+  "objectif": 388.9,
+  "recommandation": "strong_buy",
+  "nb_analystes": 10,
+  "dette_fp": 0.00598,
+  "per": 48.636864,
+  "per_prev": 37.994408,
+  "rendement_div": 0.0,
+  "beta": 0.633,
+  "devise_comptes": "USD"
+ }
+}

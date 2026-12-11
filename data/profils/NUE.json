@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Nucor",
+  "url": "https://fr.wikipedia.org/wiki/Nucor",
+  "description_courte": "entreprise sidérurgique américaine",
+  "langue": "fr",
+  "resume": "Nucor Corporation (NYSE : NUE) est une entreprise sidérurgique américaine. Initialement très diversifiée, elle se spécialise au début des années 1970 dans la sidérurgie et devient l'une des plus grandes entreprises sidérurgiques en développant l'aciérie électrique. Elle affirme être le plus grand recycleur d'acier des États-Unis, recyclant jusqu'à 19 millions de tonnes d'acier par année.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Steel",
+  "siege": "Charlotte, United States",
+  "effectif": 33000,
+  "site": "https://nucor.com",
+  "dirigeant": "Mr. Leon J. Topalian (Chairman of the Board & CEO)",
+  "resume_en": "Nucor Corporation engages in the manufacture and sale of steel and steel products. The company operates in three segments: Steel Mills, Steel Products, and Raw Materials. The Steel Mills segment produces hot-rolled, cold-rolled, and galvanized sheet steel products; plate steel products; wide-flange beams, beam blanks, and H-piling and sheet piling structural steel products; and bar steel products, such as blooms, billets, concrete reinforcing and merchant bars, and engineered special bar quality products. This segment sells its products to steel service centers, fabricators, and manufacturers in the United States, Canada, and Mexico, as well as engages in the steel trading and rebar distribution businesses. The Steel Products segment offers steel joists and joist girders, steel decks, and galvanized torque tubes for use in solar arrays, hollow structural section steel tubing, electrical conduit, fabricated concrete reinforcing steel, cold finished steel, steel fasteners, steel grating and expanded metal, wire and wire mesh, metal building systems, insulated metal panels, steel racking, overhead doors, and utility towers and structures for communications and energy transmission. This segment is also involved in the piling distribution business.",
+  "capitalisation": 56467734528,
+  "chiffre_affaires": 38828998656,
+  "ebitda": 6696000000,
+  "resultat_net": 3583000064,
+  "marge_nette": 0.092609994,
+  "marge_operationnelle": 0.13294,
+  "croissance_ca": 0.32,
+  "croissance_bpa": 1.205,
+  "roe": 0.17583,
+  "cours_ref": 251.03,
+  "objectif": 305.5,
+  "recommandation": "strong_buy",
+  "nb_analystes": 16,
+  "dette_fp": 0.29443,
+  "per": 16.009565,
+  "per_prev": 10.376837,
+  "rendement_div": 0.008856205,
+  "beta": 1.817,
+  "devise_comptes": "USD"
+ }
+}

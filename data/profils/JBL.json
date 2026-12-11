@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Jabil Circuit",
+  "url": "https://fr.wikipedia.org/wiki/Jabil_Circuit",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Jabil Circuit est une entreprise américaine d'Electronics Manufacturing Services. Jabil Circuit conçoit et fabrique des circuits électroniques pour les principaux OEM (original equipment manufacturers). Son siège est situé à St. Petersburg (Floride).",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Electronic Components",
+  "siege": "Saint Petersburg, United States",
+  "effectif": 140000,
+  "site": "https://www.jabil.com",
+  "dirigeant": "Mr. Michael  Dastoor (CEO & Director)",
+  "resume_en": "Jabil Inc. provides engineering, manufacturing, and supply chain solutions worldwide. It operates in three segments: Regulated Industries, Intelligent Infrastructure, and Connected Living and Digital Commerce. The company offers electronic hardware, and embedded software design services for analog, digital, radio frequency, power, sensor, and optical component applications; creates, develops, and connects concepts and specifications that optimize the function, value, and appearance of products for both consumers and manufacturing partners; design of plastic and metal components, enclosures, sub-assemblies, and systems, with advanced modeling and analysis of electronic, electro-mechanical, and optical assemblies; detail design, environmental applications, thermal and tooling management; develop solutions for virtual and/or augmented reality, light detection and ranging, 3D sensing, projection, and imaging; delivering PCBA design with CAD tools; and electrical and mechanical assemblies. The company also offers cloud data center server platforms; medical and consumer health devices; automotive assemblies; a digital commerce ecosystem; and smart controls and security for digital building and utilities. In addition, the company offers systems assembly, test, direct-order fulfillment, and configure-to-order services.",
+  "capitalisation": 23746942976,
+  "chiffre_affaires": 35953999872,
+  "ebitda": 2512999936,
+  "resultat_net": 1042000000,
+  "marge_nette": 0.02898,
+  "marge_operationnelle": 0.05095,
+  "croissance_ca": 0.286,
+  "croissance_bpa": 0.888,
+  "roe": 0.66369003,
+  "cours_ref": 230.61,
+  "objectif": 400.0,
+  "recommandation": "strong_buy",
+  "nb_analystes": 9,
+  "dette_fp": 2.68336,
+  "per": 23.652308,
+  "per_prev": 10.40279,
+  "rendement_div": 0.0013851614,
+  "beta": 1.366,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Illumina",
+  "url": "https://fr.wikipedia.org/wiki/Illumina",
+  "description_courte": "entreprise de biotechnologie spécialisée dans la conception d'appareils de séquençage de type NGS",
+  "langue": "fr",
+  "resume": "Illumina, Inc. est une société américaine constituée en avril 1998, qui développe, fabrique et commercialise des systèmes intégrés pour l'analyse de la variation génétique et la fonction biologique. Grâce à ses technologies, la société fournit une gamme de produits et services qui servent les marchés du séquençage, génotypage et expression génétique. En 2013, cette technologie avait réduit le coût de séquençage de l'ADN à 4 000 dollars, comparé à 1 million de dollars en 2007. Ses clients comprennent des centres de recherche génomique, des sociétés pharmaceutiques, des établissements universitaires, des organismes de recherche clinique et des sociétés de biotechnologie. Ses outils offrent aux chercheurs la possibilité d'effectuer des tests génétiques nécessaires pour extraire l'information médicale des progrès de la génomique et de la protéomique. Son siège social est situé à San Diego aux États-Unis.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Diagnostics & Research",
+  "siege": "San Diego, United States",
+  "effectif": 8600,
+  "site": "https://www.illumina.com",
+  "dirigeant": "Mr. Jacob  Thaysen Ph.D. (CEO, President & Director)",
+  "resume_en": "Illumina, Inc. provides sequencing- and array-based solutions for genetic and genomic analysis in the Americas, Europe, Greater China, the Asia Pacific, the Middle East, and Africa. The company offers sequencing- and array-based instruments and consumables, which include reagents, flow cells, and library preparation; whole-genome sequencing kits, which sequence entire genomes of various size and complexity; and targeted resequencing kits, which sequence exomes, specific genes, and RNA or other genomic regions of interest. It also provides whole-genome sequencing, genotyping, noninvasive prenatal testing, and product support services. The company serves genomic research centers, academic institutions, government laboratories, and hospitals, as well as pharmaceutical, biotechnology, commercial molecular diagnostic laboratories, and consumer genomics companies. The company markets and distributes its products directly to customers, as well as through life-science distributors. The company has a collaboration with Labcorp Holdings Inc. for the development of oncology treatments through applications of sequencing solutions across the healthcare ecosystem; and strategic collaboration with Integrated DNA Technologies to enable a DRAGEN, secondary analysis pipeline for IDT xGena, FFPE and cfDNA next generation sequencing (NGS) library preparation with custom panels, delivering an integrated, end-to-end solution for somatic oncology research.",
+  "capitalisation": 30112235520,
+  "chiffre_affaires": 4538999808,
+  "ebitda": 1142000000,
+  "resultat_net": 895000000,
+  "marge_nette": 0.19718,
+  "marge_operationnelle": 0.19057,
+  "croissance_ca": 0.042,
+  "croissance_bpa": 0.459,
+  "roe": 0.32391998,
+  "cours_ref": 199.155,
+  "objectif": 250.19048,
+  "recommandation": "buy",
+  "nb_analystes": 21,
+  "dette_fp": 0.73545,
+  "per": 34.27797,
+  "per_prev": 32.211758,
+  "rendement_div": 0.0,
+  "beta": 1.465,
+  "devise_comptes": "USD"
+ }
+}

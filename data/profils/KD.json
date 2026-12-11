@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Kyndryl",
+  "url": "https://fr.wikipedia.org/wiki/Kyndryl",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Kyndryl est une société mondiale de services informatiques. L'entreprise de 90 000 personnes est née de la scission en 2021 des services d'infrastructure d'IBM et est cotée à la bourse de New York sous le symbole KD depuis le 4 novembre 2021. Kyndryl conçoit, construit, gère, modernise et sécurise les systèmes d'informations de 4 000 clients dans plus de 60 pays, dont 400 en France. L’activité de l’entreprise se concentre autour de 6 domaines d'activité (practices) mondiaux : Cloud Apps, Data et IA Sécurité et Résilience Core Enterprise et zCloud Réseau et Edge Digital Workplace Kyndryl, dont le siège se trouve à New York, aux États-Unis est dirigé au niveau mondial par : Elly Keinan : Président Martin Schroeter : Président-Directeur général Maria Bartolome Winans : Directrice marketing Le nom Kyndryl évoque une idée de « l'esprit d'un véritable partenariat et d'une véritable croissance ». Le terme est un mot-valise composé de deux parties « Kyn » et « Dryl ». « Kyn » vient de « kinship » en anglais, ou parenté et fait référence à la conviction que les relations avec les personnes - employés, clients et partenaires - sont au cœur de la stratégie de l’entreprise. « Dryl » pour « tendril », signifie vrille et évoque l’idée de croissance et de travail vers le progrès humain, ce qui fait référence au slogan de l’entreprise « The heart of progress ».",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Information Technology Services",
+  "siege": "New York, United States",
+  "effectif": 72000,
+  "site": "https://www.kyndryl.com",
+  "dirigeant": "Mr. Martin J. Schroeter (Chairman & CEO)",
+  "resume_en": "Kyndryl Holdings, Inc. operates as a technology services company and IT infrastructure services provider in the United States, Japan, and internationally. It offers cloud services; core enterprise services; application, data, and artificial intelligence services; digital workplace services; security and resiliency services; and network services and edge services. The company serves financial, healthcare, public, technology, media and telecom, retail, travel and logistics, and automotive manufacturer industries. Kyndryl Holdings, Inc. was incorporated in 2020 and is headquartered in New York, New York.",
+  "capitalisation": 3588719360,
+  "chiffre_affaires": 14897000448,
+  "ebitda": 1335000064,
+  "resultat_net": 78000000,
+  "marge_nette": 0.00524,
+  "marge_operationnelle": 0.041279998,
+  "croissance_ca": -0.019,
+  "croissance_bpa": -0.069,
+  "roe": 0.062030002,
+  "cours_ref": 16.475,
+  "objectif": 17.4,
+  "recommandation": "none",
+  "nb_analystes": 5,
+  "dette_fp": 4.15731,
+  "per": 47.07143,
+  "per_prev": 5.784091,
+  "rendement_div": 0.0,
+  "beta": 1.538,
+  "devise_comptes": "USD"
+ }
+}

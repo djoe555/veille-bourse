@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Building Materials",
+  "siege": "Bismarck, United States",
+  "effectif": 5298,
+  "site": "https://www.kniferiver.com",
+  "dirigeant": "Mr. Brian R. Gray (CEO, President & Director)",
+  "resume_en": "Knife River Corporation, together with its subsidiaries, provides aggregates-based construction materials and contracting services in the United States. The company operates through West, Mountain, Central, and Energy Services segments. It mines, processes, and sells construction aggregates, including crushed stone and sand, and gravel; and produces and sells asphalt and ready-mix concrete. The company also provides contracting services, such as heavy-civil construction, asphalt and concrete paving, and site development and grading. In addition, it sells cement, merchandise, and other building materials and related services; and produces and supplies liquid asphalt for use in asphalt road construction. The company sells its construction materials to public and private-sector customers comprising federal, state, and municipal governments; industrial, commercial, and residential developers, as well as other private parties; and provides its contracting services to public-sector customers for the development and servicing of highways, local roads, bridges, and other public-infrastructure projects. Knife River Corporation was founded in 1917 and is headquartered in Bismarck, North Dakota.",
+  "capitalisation": 3104391424,
+  "chiffre_affaires": 3379383040,
+  "ebitda": 496008000,
+  "resultat_net": 134616000,
+  "marge_nette": 0.03983,
+  "marge_operationnelle": 0.08302,
+  "croissance_ca": 0.06,
+  "croissance_bpa": -0.036,
+  "roe": 0.08028,
+  "cours_ref": 54.69,
+  "objectif": 69.9,
+  "recommandation": "buy",
+  "nb_analystes": 10,
+  "dette_fp": 0.9181,
+  "per": 23.371796,
+  "per_prev": 20.131264,
+  "rendement_div": 0.0,
+  "beta": 0.583,
+  "devise_comptes": "USD"
+ }
+}

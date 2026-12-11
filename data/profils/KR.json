@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Kroger",
+  "url": "https://fr.wikipedia.org/wiki/Kroger",
+  "description_courte": "entreprise de grande distribution américaine",
+  "langue": "fr",
+  "resume": "The Kroger Co. (NYSE : KR) est une entreprise de grande distribution américaine, fondée par Bernard Kroger en 1883 à Cincinnati.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Grocery Stores",
+  "siege": "Cincinnati, United States",
+  "effectif": 400000,
+  "site": "https://www.thekrogerco.com",
+  "dirigeant": "Mr. Gregory S. Foran (CEO & Director)",
+  "resume_en": "The Kroger Co. operates as a food and drug retailer in the United States. The company operates combination food and drug stores, multi-department stores, marketplace stores, and price impact warehouses. Its combination food and drug stores offer natural food and organic sections, pharmacies, general merchandise, pet centers, fresh seafood, and organic produce; and its multi-department stores provide apparel, home fashion and furnishings, outdoor living, electronics, automotive products, and toys. The company's marketplace stores offer full-service grocery, pharmacy, health and beauty care, and perishable goods, as well as general merchandise, including apparel, home goods, and toys; and its price impact warehouse stores provide grocery, and health and beauty care items, as well as meat, dairy, baked goods, and fresh produce items. It also manufactures and processes food products for sale in its supermarkets and online; and sells fuel through its fuel centers. The company sells its products through its stores, fuel centers, and online platforms. The Kroger Co. was founded in 1883 and is based in Cincinnati, Ohio.",
+  "capitalisation": 39556550656,
+  "chiffre_affaires": 150340993024,
+  "ebitda": 10641999872,
+  "resultat_net": 3059000064,
+  "marge_nette": 0.02039,
+  "marge_operationnelle": 0.049489997,
+  "croissance_ca": 0.03,
+  "roe": 0.48894,
+  "cours_ref": 67.85,
+  "objectif": 72.95652,
+  "recommandation": "buy",
+  "nb_analystes": 23,
+  "dette_fp": 4.49701,
+  "per": 13.762677,
+  "per_prev": 12.307073,
+  "rendement_div": 0.02188378,
+  "beta": 0.353,
+  "devise_comptes": "USD"
+ }
+}

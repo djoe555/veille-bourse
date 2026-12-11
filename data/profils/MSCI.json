@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "MSCI",
+  "url": "https://fr.wikipedia.org/wiki/MSCI",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "MSCI (anciennement Morgan Stanley Capital International) est une entreprise de services financiers, publiant notamment les indices boursiers MSCI World, MSCI EAFE et MSCI Emerging Markets.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Financial Data & Stock Exchanges",
+  "siege": "New York, United States",
+  "effectif": 6259,
+  "site": "https://www.msci.com",
+  "dirigeant": "Mr. Henry A. Fernandez (Chairman, CEO & President)",
+  "resume_en": "MSCI Inc., together with its subsidiaries, provides research-based data, analytics, and indexes, supported by advanced technology worldwide. The Index segment provides indexes for use in various areas of the investment process, including indexed financial products, such as ETFs, mutual funds, annuities, futures, options, structured products, and over-the-counter derivatives; performance benchmarking; portfolio construction and rebalancing; and asset allocation, as well as licenses GICS and GICS Direct. The Analytics segment offers risk management, performance attribution and portfolio management content, application, an integrated view of risk and return service, and an analysis of market, credit, liquidity, counterparty, and climate risk across asset classes; managed services, including consolidation of client portfolio data, review and reconciliation of input data and results, and customized reporting; and HedgePlatform to measure, evaluate, and monitor the risk of hedge fund investments. The Sustainability and Climate segment provides products and services that help institutional investors understand how ESG impacts the long-term risk and return of their portfolio and individual security-level investments; and data, ratings, research, and tools to assist investors navigate increasing regulation.",
+  "capitalisation": 45686353920,
+  "chiffre_affaires": 3432358912,
+  "ebitda": 2018498944,
+  "resultat_net": 1383704960,
+  "marge_nette": 0.40313998,
+  "marge_operationnelle": 0.55679,
+  "croissance_ca": 0.124,
+  "croissance_bpa": 0.144,
+  "cours_ref": 638.97,
+  "objectif": 700.55554,
+  "recommandation": "strong_buy",
+  "nb_analystes": 18,
+  "per": 33.506554,
+  "per_prev": 28.49264,
+  "rendement_div": 0.01227894,
+  "beta": 1.17,
+  "devise_comptes": "USD"
+ }
+}

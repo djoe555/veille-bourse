@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Nutanix",
+  "url": "https://fr.wikipedia.org/wiki/Nutanix",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Nutanix est un éditeur de logiciels américain dédié au cloud computing. Il propose des appliances d'infrastructure hyperconvergée basée sur une infrastructure logicielle autorisant des charges de travail applicatives dans tous les environnements (sur site, cloud privé, cloud public, hybride). Nutanix est fondée en 2009 par Dheeraj Pandey, Mohit Aron et Ajeet Singh et est pionnière de l'« hyperconvergence ». Elle propose aujourd'hui des solutions relatives au cloud d'entreprise visant à faciliter la gestion de divers services IT sur une unique plateforme logicielle. En novembre 2020, Nutanix compte plus de 18 000 clients à travers le monde, dont Airbus, Walmart, AT&T, Société générale, Thales ou encore des agences fédérales telles que le FBI.",
+  "activites": [
+   {
+    "titre": "Fonctionnement et produits",
+    "texte": "Nutanix développe et commercialise une plate-forme de cloud privé et hybride s'appuyant sur une architecture dite hyperconvergée. Cette architecture logicielle fait usage de serveurs X86 banalisés et permet d'agréger leurs capacités afin d'offrir simplement les services de stockage, de réseau, de calcul et de sécurité habituellement délivrés par des architectures informatiques traditionnelles complexes dites « 3-tiers » (baies de stockage, switch réseau et serveurs de virtualisations). Les solutions de Nutanix sont disponibles sous forme 100 % logicielle et sont aussi intégrées par certains constructeurs de serveurs (tels que Dell, Fujitsu, Lenovo, HPE par exemple) sous la forme d'applications prêtes à l'emploi. La solution Nutanix se distingue des solutions traditionnelles couplant serveurs et systèmes de stockage SAN/NAS."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Infrastructure",
+  "siege": "San Jose, United States",
+  "effectif": 8350,
+  "site": "https://www.nutanix.com",
+  "dirigeant": "Dr. Rajiv  Ramaswami Ph.D. (CEO & Director)",
+  "resume_en": "Nutanix, Inc. provides a cloud and artificial intelligence platform (AI) in North America, Europe, the Asia Pacific, the Middle East, Latin America, and Africa. It offers hyperconverged infrastructure software (HCI); Nutanix Cloud Platform for building hybrid multicloud infrastructure; Nutanix cloud infrastructure, a distributed HCI for enterprise IT applications, including Nutanix AOS, Nutanix AHV, Nutanix data services for Kubernetes, flow network security, flow virtual networking, Nutanix Cloud Clusters, Nutanix central, and Nutanix prism; and Nutanix Cloud Manager, is a unified management solution, such as NCM Intelligent Operations, NCM Self-Service and Orchestration, NCM Cost Governance, and Nutanix Security Central unifies cloud security operations.",
+  "capitalisation": 12498281472,
+  "chiffre_affaires": 2955368960,
+  "ebitda": 464540000,
+  "resultat_net": 1588390016,
+  "marge_nette": 0.53745997,
+  "marge_operationnelle": 0.13559,
+  "croissance_ca": 0.152,
+  "croissance_bpa": 1.321,
+  "roe": 20.447071,
+  "cours_ref": 45.85,
+  "objectif": 70.26867,
+  "recommandation": "none",
+  "nb_analystes": 15,
+  "dette_fp": 1.89138,
+  "per": 8.868471,
+  "per_prev": 17.070883,
+  "rendement_div": 0.0,
+  "beta": 0.815,
+  "devise_comptes": "USD"
+ }
+}

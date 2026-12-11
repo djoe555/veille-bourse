@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Lennar",
+  "url": "https://fr.wikipedia.org/wiki/Lennar",
+  "description_courte": "entreprise américaine de construction",
+  "langue": "fr",
+  "resume": "Lennar est une entreprise américaine de construction, spécialisée dans la construction d'habitation. Elle est basée à Miami. Lennar est notamment présent dans plusieurs projets de reconversions de bases militaires américaines en quartier résidentiel, comme avec le Mare Island Naval Shipyard, la Marine Corps Air Station El Toro, la March Air Reserve Base, Treasure Island ou encore Bayview.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Residential Construction",
+  "siege": "Miami, United States",
+  "effectif": 12532,
+  "site": "https://www.lennar.com",
+  "dirigeant": "Mr. Stuart A. Miller (Executive Chairman, CEO & President)",
+  "resume_en": "Lennar Corporation, together with its subsidiaries, operates as a homebuilder primarily under the Lennar brand in the United States. It operates through Homebuilding East, Homebuilding Central, Homebuilding South Central, Homebuilding West, Financial Services, Multifamily, and Lennar Other segments. The company's homebuilding operations include the construction and sale of single-family attached and detached homes, as well as the purchase, development, and sale of residential land; and development, construction, and management of multifamily rental properties. It also offers residential mortgage financing, title insurance, and closing services for home buyers and others, as well as originating and selling securitization commercial mortgage loans. In addition, the company is involved in fund investment activities. It primarily serves first-time, move-up, active adult, and luxury homebuyers. The company was founded in 1954 and is based in Miami, Florida.",
+  "capitalisation": 18518153216,
+  "chiffre_affaires": 31973076992,
+  "ebitda": 1982134016,
+  "resultat_net": 1295213056,
+  "marge_nette": 0.04092,
+  "marge_operationnelle": 0.05763,
+  "croissance_ca": -0.087,
+  "croissance_bpa": -0.482,
+  "roe": 0.05962,
+  "cours_ref": 77.84,
+  "objectif": 76.93333,
+  "recommandation": "underperform",
+  "nb_analystes": 15,
+  "dette_fp": 0.28201,
+  "per": 14.854961,
+  "per_prev": 15.373858,
+  "rendement_div": 0.026374785,
+  "beta": 1.381,
+  "devise_comptes": "USD"
+ }
+}

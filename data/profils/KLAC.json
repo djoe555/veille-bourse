@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "KLA Corporation",
+  "url": "https://fr.wikipedia.org/wiki/KLA_Corporation",
+  "description_courte": "entreprise américaine spécialisée dans la conception et fabrication d'équipements de production de semi-conducteurs",
+  "langue": "fr",
+  "resume": "KLA Corporation (anciennement KLA-Tencor) est une entreprise américaine, spécialisée dans la conception et fabrication d'équipements de production de semi-conducteurs, qui fait partie de l'indice NASDAQ-100.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Semiconductor Equipment & Materials",
+  "siege": "Milpitas, United States",
+  "effectif": 17000,
+  "site": "https://www.kla.com",
+  "dirigeant": "Mr. Richard P. Wallace (President, CEO & Executive Director)",
+  "resume_en": "KLA Corporation, together with its subsidiaries, provides process control and process-enabling solutions for manufacturing wafers, reticles/masks, chemicals/materials, integrated circuits (ICs), packaged ICs, and printed circuit boards. It operates through three segments: Semiconductor Process Control; Specialty Semiconductor Process; and PCB and Component Inspection. The company offers inspection and review tools to identify, locate, characterize, review, and analyze defects on various surfaces of patterned and unpatterned wafers; chemical process control equipment; wired and wireless sensor wafers and reticles; wafer defect inspection, review, and metrology systems; reticle inspection and metrology systems; wafer inspection and metrology systems; semiconductor software solutions; KLA Pro systems; and specialty semiconductor manufacturing, benchtop metrology, surface characterization, material strength characterization, and electrical property measurement products. It also provides etch, plasma dicing, deposition and other wafer processing technologies and solutions; direct imaging, inspection, optical shaping, inkjet, and additive printing, as well as computer-aided manufacturing and engineering solutions; and components. In addition, the company offers service programs. It serves semiconductor, and semiconductor-related and electronic device manufacturers. The company operates in China, Taiwan, Korea, North America, Japan, Europe, Israel, and rest of Asia.",
+  "capitalisation": 180401668096,
+  "chiffre_affaires": 14505794560,
+  "ebitda": 6579658752,
+  "resultat_net": 5258318848,
+  "marge_nette": 0.3625,
+  "marge_operationnelle": 0.4264,
+  "croissance_ca": 0.289,
+  "croissance_bpa": 0.388,
+  "roe": 0.91382,
+  "cours_ref": 138.455,
+  "objectif": 212.11539,
+  "recommandation": "buy",
+  "nb_analystes": 26,
+  "dette_fp": 0.91864,
+  "per": 34.78769,
+  "per_prev": 19.472866,
+  "rendement_div": 0.0061651375,
+  "beta": 1.513,
+  "devise_comptes": "USD"
+ }
+}

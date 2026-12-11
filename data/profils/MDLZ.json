@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Mondelez International",
+  "url": "https://fr.wikipedia.org/wiki/Mondelez_International",
+  "description_courte": "(ex-Kraft General Foods) multinationale américaine présente dans le secteur agroalimentaire",
+  "langue": "fr",
+  "resume": "Mondelez International, Inc. ou Mondelēz International est une multinationale américaine, particulièrement présente dans les secteurs du biscuit et du chocolat, dont le siège est à Chicago (Illinois). Elle possède des marques comme Cadbury, Oreo, LU, Toblerone, Côte d'Or, Milka ou encore Pépito ou Tang. Elle est longtemps la filiale alimentaire du consortium Altria, anciennement Philip Morris Industries, sous le nom Kraft Foods, jusqu’au 30 mars 2007, date à laquelle le consortium s'en sépare. Elle prend son nom actuel en 2012, après la scission de ses activités nord-américaines, regroupées au sein d'une entreprise distincte, Kraft Foods Group. L'entreprise est dirigée depuis 2018 par Dirk Van de Put. Le groupe Mondelez annonce fin janvier 2024 une croissance de 14,4 % de ses ventes sur 2023, lui permettant de dégager un bénéfice net de 4,959 milliards de dollars (4,6 milliards d’euros).",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Les activités de Mondelez se répartissent en 2012 entre Europe (39 % du chiffre d'affaires), Amérique du Nord (20 %), Asie-Pacifique et Amérique latine (15 % chaque) et la région Europe de l'Est, Moyen-Orient, Afrique (11 %)."
+   },
+   {
+    "titre": "Marques du groupe",
+    "texte": "La société Mondelez International détient plusieurs dizaines de familles de marques d'envergure internationale et/ou leaders sur leurs marchés respectifs, dont huit génèrent plus d'un milliard de dollars de chiffre d'affaires annuel : Cadbury et Cadbury Dairy Milk, Milka (chocolats), LU, Nabisco et Oreo (biscuits), Tang (boissons en poudre). 52 autres familles dépassent quant à elles les 100 millions annuels, parmi lesquelles Côte d’Or, Toblerone, Chiclets, Hollywood, Halls, Stimorol et le Philadelphia cream cheese."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Confectioners",
+  "siege": "Chicago, United States",
+  "effectif": 91000,
+  "site": "https://www.mondelezinternational.com",
+  "dirigeant": "Mr. Dirk  Van de Put (Chairman & CEO)",
+  "resume_en": "Mondelez International, Inc., through its subsidiaries, manufactures, markets, and sells snack food and beverage products in Latin America, North America, Asia, the Middle East, Africa, and Europe. The company provides biscuits and baked snacks, including cookies, crackers, salted snacks, snack bars, and cakes and pastries; chocolates; and gums and candies, as well as various cheese, grocery, and powdered beverage products. Its brand portfolio includes Oreo, Ritz, LU, CLIF Bar, Tate's Bake Shop biscuits and baked snacks, Cadbury Dairy Milk, Milka, and Toblerone chocolate. It serves supermarket chains, wholesalers, supercenters, club stores, mass merchandisers, distributors, convenience stores, gasoline stations, drug stores, value stores, and other retail food outlets through direct store delivery, company-owned and satellite warehouses, distribution centers, third-party distributors, and other facilities, as well as through independent sales offices and agents. The company also sells products directly to businesses and consumers through e-retail platforms, retailer digital platforms, as well as through its direct-to-consumer websites and social media platforms. Mondelez International, Inc. was formerly known as Kraft Foods Inc. and changed its name to Mondelez International, Inc. in October 2012. The company was incorporated in 2000 and is headquartered in Chicago, Illinois.",
+  "capitalisation": 84039008256,
+  "chiffre_affaires": 39898001408,
+  "ebitda": 7203999744,
+  "resultat_net": 4078000128,
+  "marge_nette": 0.10221,
+  "marge_operationnelle": 0.14567,
+  "croissance_ca": 0.023,
+  "croissance_bpa": 0.789,
+  "roe": 0.15478,
+  "cours_ref": 66.39,
+  "objectif": 70.90909,
+  "recommandation": "buy",
+  "nb_analystes": 22,
+  "dette_fp": 0.83777,
+  "per": 20.746874,
+  "per_prev": 19.742243,
+  "rendement_div": 0.030915214,
+  "beta": 0.342,
+  "devise_comptes": "USD"
+ }
+}

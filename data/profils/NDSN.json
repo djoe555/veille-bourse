@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Nordson Corporation",
+  "url": "https://en.wikipedia.org/wiki/Nordson_Corporation",
+  "description_courte": "American multinational corporation",
+  "langue": "en",
+  "resume": "Nordson Corporation is an American multinational corporation that designs and manufactures dispensing equipment for consumer and industrial adhesives, sealants and coatings. The company also manufactures equipment used in the testing and inspection of electronic components, technology-based systems for curing and surface treatment processes as well as medical devices and component technologies. The company is headquartered in Westlake, Ohio, and has direct operations and sales-support offices in approximately 30 countries.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Industrial Machinery",
+  "siege": "Westlake, United States",
+  "effectif": 8200,
+  "site": "https://www.nordson.com",
+  "dirigeant": "Mr. Sundaram  Nagarajan (President, CEO & Director)",
+  "resume_en": "Nordson Corporation engineers, manufactures, and markets products and systems to dispense, apply, and control adhesives, coatings, polymers, sealants, biomaterials, medical components, and other fluids. The Industrial Precision Solutions segment provides dispensing, coating, and laminating systems for adhesives, lotions, liquids, and fibers to disposable products and roll goods; automated adhesive dispensing systems; components and systems for thermoplastic and biopolymer melt stream; fluid components, such as nozzles, pumps, and filters; smart components that measure and control the flow, quantity and location of dispensed fluid; control systems; and product assembly solutions. It also offers automated and manual dispensing products and systems for cold materials, container coating, liquid finishing, and powder coating, as well as ultraviolet equipment. The Medical and Fluid Solutions segment offers precision manual and semi-automated dispensers, plastic molded syringes, cartridges, tips, and fluid connection components; interventional solutions for engineered shafts and interventional delivery systems, medical tubing, balloons, balloon inflators, nitinol devices, cardiovascular cannula, and biomaterial delivery; medical fluid components; and microplegia myocardial protection devices and related consumables.",
+  "capitalisation": 17946613760,
+  "chiffre_affaires": 2979794944,
+  "ebitda": 957891008,
+  "resultat_net": 555177984,
+  "marge_nette": 0.18631001,
+  "marge_operationnelle": 0.27196,
+  "croissance_ca": 0.103,
+  "croissance_bpa": 0.23,
+  "roe": 0.17763,
+  "cours_ref": 322.205,
+  "objectif": 349.7143,
+  "recommandation": "none",
+  "nb_analystes": 7,
+  "dette_fp": 0.55619,
+  "per": 34.131886,
+  "per_prev": 24.81772,
+  "rendement_div": 0.010337546,
+  "beta": 0.979,
+  "devise_comptes": "USD"
+ }
+}

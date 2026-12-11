@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Incyte",
+  "url": "https://fr.wikipedia.org/wiki/Incyte",
+  "description_courte": "enterprise",
+  "langue": "fr",
+  "resume": "Incyte est une société pharmaceutique américaine basée à Alapocas, au Delaware. L'entreprise a été fondée à Palo Alto, Californie, en 1991 et a été introduite en bourse en 1993. Incyte a développé un médicament, le Jakafi (ruxolitinib), qui a été approuvé par la Food and Drug Administration (FDA) des États-Unis et qui a été prescrit à plusieurs milliers de patients aux États-Unis.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Biotechnology",
+  "siege": "Wilmington, United States",
+  "effectif": 2844,
+  "site": "https://www.incyte.com",
+  "dirigeant": "Mr. William J. Meury (CEO & Director)",
+  "resume_en": "Incyte Corporation, a biopharmaceutical company, engages in the discovery, development, and commercialization of therapeutics in the United States, Europe, Canada, and Japan. The company offers JAKAFI for the treatment of myelofibrosis (MF), polycythemia vera, and steroid-refractory acute graft-versus-host disease; ICLUSIG, a kinase inhibitor to treat chronic myeloid leukemia and Philadelphia-chromosome positive acute lymphoblastic leukemia; MONJUVI/MINJUVI for the treatment of diffuse large B-cell lymphoma and Follicular Lymphoma; NIKTIMVO for the treatment of chronic graft-versus-host disease. It also provides INCA033989 for the treatment of essential thrombocythemia and MF; INCA035784 for the treatment of anti-mutant calreticulin and myeloproliferative neoplasms (MPNs); INCB160058 for the treatment of MPNs; PEMAZYRE, a selective fibroblast growth factor receptor kinase inhibitor for the treatment of unresectable biliary tract cancer, metastatic cholangiocarcinoma, and myeloid/lymphoid neoplasms; ZYNYZ to treat adults with metastatic or recurrent locally advanced Merkel cell carcinoma. The company's clinical stage products include INCB123667 for ovarian cancer; INCB161734 for solid tumors; INCA33890 for cancers; Ruxolitinib cream for atopic dermatitis, hidradenitis suppurativa (HS), and prurigo nodularis; Povorcitinib for HS, nonsegmental vitiligo, prurigo nodularis, and asthma; and INCB00928 for the treatment of fibrodysplasia ossificans progressive.",
+  "capitalisation": 23730178048,
+  "chiffre_affaires": 6010754048,
+  "ebitda": 2035372032,
+  "resultat_net": 403411008,
+  "marge_nette": 0.06711,
+  "marge_operationnelle": 0.32224998,
+  "croissance_ca": 0.14,
+  "roe": 0.078379996,
+  "cours_ref": 116.42,
+  "objectif": 133.56,
+  "recommandation": "buy",
+  "nb_analystes": 25,
+  "dette_fp": 0.0066300000000000005,
+  "per": 58.50251,
+  "per_prev": 13.440422,
+  "rendement_div": 0.0,
+  "beta": 0.777,
+  "devise_comptes": "USD"
+ }
+}

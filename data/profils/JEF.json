@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Jefferies (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Jefferies_(entreprise)",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Jefferies est une banque d'investissement américaine. En novembre 2012, elle fusionne avec Leucadia, son principal actionnaire, dans une opération de 3,6 milliards de dollars. L'entreprise propose des services de conseil financier, de courtage institutionnel, de recherche, ainsi que d'expertise en gestion de patrimoine et d'actifs. Elle intervient notamment en matière de fusions-acquisitions et de restructuration.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Capital Markets",
+  "siege": "New York, United States",
+  "effectif": 7065,
+  "site": "https://www.jefferies.com",
+  "dirigeant": "Mr. Richard Brian Handler (CEO & Director)",
+  "resume_en": "Jefferies Financial Group Inc. operates as an investment banking and capital markets firm in the Americas, Europe, the Middle East, and the Asia-Pacific. It operates in two segments, Investment Banking and Capital Markets, and Asset Management. The company provides investment banking and advisory services for mergers or acquisitions, debt financing, restructurings, and private capital advisory transactions; underwriting and placement services related to corporate debt, municipal debt, mortgage-backed and asset-backed securities, equity and equity-linked securities, and loan syndication services; and corporate lending services. It also offers financing, securities lending, and other prime brokerage services; equities research, sales, and trading services; wealth management services; and online foreign exchange trading services. In addition, the company provides investment-grade distressed debt securities, U.S. and European government and agency securities, municipal bonds, leveraged loans, emerging markets debt, interest rates, and credit index derivative products; and manages and offers services to a diverse group of alternative asset management platforms across a spectrum of investment strategies and asset classes. It serves public companies, private companies, sponsors and owners, institutional investors, and government entities. The company was formerly known as Leucadia National Corporation and changed its name to Jefferies Financial Group Inc. in May 2018.",
+  "capitalisation": 8786814976,
+  "chiffre_affaires": 8514368000,
+  "resultat_net": 856971008,
+  "marge_nette": 0.110010006,
+  "marge_operationnelle": 0.13979,
+  "croissance_ca": 0.085,
+  "croissance_bpa": 0.179,
+  "roe": 0.085939996,
+  "cours_ref": 38.2585,
+  "objectif": 54.66667,
+  "recommandation": "hold",
+  "nb_analystes": 6,
+  "dette_fp": 3.82286,
+  "per": 10.202267,
+  "per_prev": 8.462322,
+  "rendement_div": 0.04133299,
+  "beta": 1.511,
+  "devise_comptes": "USD"
+ }
+}

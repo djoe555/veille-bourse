@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Moderna",
+  "url": "https://fr.wikipedia.org/wiki/Moderna",
+  "description_courte": "société américaine de biotechnologies",
+  "langue": "fr",
+  "resume": "Moderna, Inc. (anciennement ModeRNA Therapeutics jusqu’en 2018) est une société de biotechnologies américaine, fondée en 2010 et basée à Cambridge dans l'État du Massachusetts, qui vise à concevoir des « thérapies protéiniques » fondées sur la technologie dite de l'acide ribonucléique messager (ARN messager). En 2020, elle met au point le MRNA-1273, vaccin contre la maladie à coronavirus 2019 (COVID-19) dont l'efficacité convainc différents pouvoirs publics, dont ceux des États-Unis et de l'Union européenne, d'y avoir recours avec les vaccins d'autres firmes dans le cadre de leurs campagnes de vaccination publiques. Elle est dirigée par l'homme d'affaires français Stéphane Bancel (qui en détient également 5,45 %) depuis 2011.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Biotechnology",
+  "siege": "Cambridge, United States",
+  "effectif": 4700,
+  "site": "https://www.modernatx.com",
+  "dirigeant": "Mr. Stéphane  Bancel M.B.A. (CEO & Director)",
+  "resume_en": "Moderna, Inc., a biotechnology company, provides messenger RNA medicines in the United States, Europe, and internationally. The company's respiratory vaccines include spikevax, mNEXSPIKE, mRESVIA, COVID, RSV, seasonal influenza, combination, and pandemic influenza vaccine; latent vaccines comprise cytomegalovirus, epstein-barr virus, and human immunodeficiency virus vaccines; enteric viruses include norovirus; public health vaccines consist of Zika, Nipah, and Mpox vaccines; and bacterial diseases vaccines, such as lyme vaccines. It also provides oncology therapeutics, such as intismeran autogene, cancer antigen therapy, t-cell engager, and cell therapy enhancer; and rare disease products, including propionic and methylmalonic acidemia, and cystic fibrosis. It has strategic alliances and collaborations with Merck & Co., Inc; Vertex Pharmaceuticals Incorporated; Vertex Pharmaceuticals (Europe) Limited; immatics N.V.; Defense Advanced Research Projects Agency; Biomedical Advanced Research and Development Authority; Institute for Life Changing Medicines; The Bill & Melinda Gates Foundation; and OpenAI. The company was formerly known as Moderna Therapeutics, Inc. and changed its name to Moderna, Inc. in August 2018. Moderna, Inc. was founded in 2010 and is headquartered in Cambridge, Massachusetts.",
+  "capitalisation": 95096037376,
+  "chiffre_affaires": 2524999936,
+  "ebitda": -1783000064,
+  "resultat_net": -2788999936,
+  "marge_nette": -1.10455,
+  "marge_operationnelle": -0.80792,
+  "croissance_ca": 0.292,
+  "roe": -0.34502,
+  "cours_ref": 235.025,
+  "objectif": 166.36842,
+  "recommandation": "hold",
+  "nb_analystes": 19,
+  "dette_fp": 0.6185499999999999,
+  "per_prev": -56.108894,
+  "rendement_div": 0.0,
+  "beta": 1.123,
+  "devise_comptes": "USD"
+ }
+}

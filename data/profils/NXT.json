@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Nextpower",
+  "url": "https://en.wikipedia.org/wiki/Nextpower",
+  "description_courte": "American renewable energy company",
+  "langue": "en",
+  "resume": "Nextpower Inc. (NXT) is a global energy technology provider based in Fremont, California. The company was originally established in 2014 as Nextracker Inc. On November 12, 2025, it rebranded as Nextpower to reflect its transformation from solar tracking to energy technology for utility-scale and distributed generation solar power plants.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Solar",
+  "siege": "Fremont, United States",
+  "effectif": 1993,
+  "site": "https://www.nextpower.com",
+  "dirigeant": "Mr. Daniel S. Shugar (Co-Founder, CEO & Director)",
+  "resume_en": "Nextpower Inc. provides solar and energy technology solutions for utility-scale power plants in the United States and internationally. It offers tracking solutions, including NX Horizon, a solar tracking solution; NX Horizon-XTR, a terrain-following tracker to expand the addressable market for trackers on sites with sloped, uneven, and challenging terrain; NX Horizon Hail Pro adds automatic stowing using weather service information; and NX Horizon Low Carbon, a solar tracker solution with a reduced carbon footprint. The company also provides TrueCapture, an energy yield management system that addresses power production shortfalls; NX Anchor and NX Earth Truss, a solar foundation technology to facilitate solar project development in challenging soil conditions; Truss Driver, an advanced installation equipment; and NX Navigator, which assists solar power plant owners and operators in monitoring, controlling, and protecting their solar projects. It serves engineering, procurement, and construction firms, as well as solar project developers and owners. The company was formerly known as Nextracker Inc. and changed its name to Nextpower Inc. in November 2025. The company was founded in 2013 and is headquartered in Fremont, California.",
+  "capitalisation": 10439079936,
+  "chiffre_affaires": 3834315008,
+  "ebitda": 780313024,
+  "resultat_net": 612646976,
+  "marge_nette": 0.15978,
+  "marge_operationnelle": 0.19278,
+  "croissance_ca": 0.225,
+  "croissance_bpa": 0.113,
+  "roe": 0.26455998,
+  "cours_ref": 68.46,
+  "objectif": 124.62069,
+  "recommandation": "strong_buy",
+  "nb_analystes": 29,
+  "dette_fp": 0.016819999999999998,
+  "per": 17.331646,
+  "per_prev": 12.529833,
+  "rendement_div": 0.0,
+  "beta": 1.946,
+  "devise_comptes": "USD"
+ }
+}

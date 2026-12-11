@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Jacobs Solutions",
+  "url": "https://en.wikipedia.org/wiki/Jacobs_Solutions",
+  "description_courte": "American engineering company",
+  "langue": "en",
+  "resume": "Jacobs Solutions Inc. is an American international technical professional services firm based in Dallas. The company provides engineering, technical, professional, and construction services as well as scientific and specialty consulting for a broad range of clients globally, including companies, organizations, and government agencies. Jacobs has consistently ranked No. 1 on both Engineering News-Record (ENR)'s 2018, 2019, 2020, 2021, 2022, and 2023 Top 500 Design Firms and Trenchless Technology's 2018, 2019, 2020, and 2021 Top 50 Trenchless Engineering Firms. Its worldwide annual revenue was over $12 billion in the 2025 fiscal year, and earnings dropped to $289 million.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Engineering & Construction",
+  "siege": "Dallas, United States",
+  "effectif": 47300,
+  "site": "https://www.jacobs.com",
+  "dirigeant": "Mr. Robert V. Pragada (CEO & Chair of the Board)",
+  "resume_en": "Jacobs Solutions Inc. engages in the infrastructure and advanced facilities, and consulting businesses in the United States, Europe, Canada, India, Asia, Australia, New Zealand, the Middle East, and Africa. The company provides consulting, planning, architecture, design, engineering, and infrastructure delivery services including project, program, and construction management and long-term operation of facilities. It offers consulting services for consumer and manufacturing, defense and security, energy and utilities, financial services, government, health and life sciences, and transport sectors. Jacobs Solutions Inc. was founded in 1947 and is headquartered in Dallas, Texas.",
+  "capitalisation": 17446572032,
+  "chiffre_affaires": 15776850944,
+  "ebitda": 1477520000,
+  "resultat_net": 398692000,
+  "marge_nette": 0.02419,
+  "marge_operationnelle": 0.079569995,
+  "croissance_ca": 0.494,
+  "croissance_bpa": 0.518,
+  "roe": 0.087460004,
+  "cours_ref": 150.205,
+  "objectif": 173.33333,
+  "recommandation": "buy",
+  "nb_analystes": 15,
+  "dette_fp": 1.22021,
+  "per": 44.703873,
+  "per_prev": 15.938071,
+  "rendement_div": 0.009387153,
+  "beta": 0.683,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "Real Estate Services",
+  "siege": "Chicago, United States",
+  "effectif": 113200,
+  "site": "https://www.jll.com",
+  "dirigeant": "Mr. Christian  Ulbrich (Chairman of Global Executive Board, President, Global CEO & Director)",
+  "resume_en": "Jones Lang LaSalle Incorporated operates as a commercial real estate and investment management company. It engages in buying, building, occupying, managing, and investing in office, industrial, hotel, multi-family, retail and data center properties in the Americas, Europe, the Middle East, Africa, and the Asia Pacific. The company also offers agency leasing, tenant representation, property management, advisory, and consulting services; and debt advisory, loan sales and servicing, value and risk advisory, equity and funds placement, merger and acquisition, corporate advisory, and investment sales and advisory services. In addition, it provides on-site real estate management services for office, industrial, retail, multifamily residential, and other properties; cloud-based software solutions; integrated facilities management, space planning, office design, and workplace strategy consulting services; program and project management, implementation and support, managed services, and advisory/consulting services; and investment management services to institutional investors and high-net-worth individuals, as well as designing, building, management, and consulting services to tenants of leased space, owners in self-occupied buildings, and owners of real estate investments.",
+  "capitalisation": 16686655488,
+  "chiffre_affaires": 28204300288,
+  "ebitda": 1808499968,
+  "resultat_net": 1096099968,
+  "marge_nette": 0.03886,
+  "marge_operationnelle": 0.05199,
+  "croissance_ca": 0.118,
+  "croissance_bpa": 0.486,
+  "roe": 0.14482,
+  "cours_ref": 365.3,
+  "objectif": 422.8,
+  "recommandation": "buy",
+  "nb_analystes": 10,
+  "dette_fp": 0.41203,
+  "per": 15.841284,
+  "per_prev": 12.593502,
+  "rendement_div": 0.0,
+  "beta": 1.258,
+  "devise_comptes": "USD"
+ }
+}

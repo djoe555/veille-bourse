@@ -1,0 +1,30 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Scientific & Technical Instruments",
+  "siege": "Santa Rosa, United States",
+  "site": "https://www.keysight.com",
+  "dirigeant": "Mr. Satish C. Dhanasekaran (President, CEO & Director)",
+  "resume_en": "Keysight Technologies, Inc. provides electronic design and test solutions worldwide. The company operates through Communications Solutions Group and Electronic Industrial Solutions Group segments. It offers electronic design and test software, instrumentation, systems, and related services used in the design, simulation, validation, manufacturing, installation, and optimization of communication systems in wireless, data center ecosystem, enterprise, and aerospace, defense, and government end markets. The company also develops and deploys communications products and services; and operates communications networks. In addition, it provides electronic design, test and simulation software, instrumentation, systems, computer-aided engineering solutions, and related services used in the design, simulation, validation, manufacturing, installation, and optimization of electronic equipment in the automotive and energy, semiconductor solutions, and general electronics industries. Further, the company offers product support; technical and application support for hardware, software, and solutions; and professional services, such as installation, training, engineering, optimization of equipment and solution adoption, utilization, and integration services.",
+  "capitalisation": 48968577024,
+  "chiffre_affaires": 7157000192,
+  "ebitda": 2122000000,
+  "resultat_net": 1514000000,
+  "marge_nette": 0.21139999,
+  "marge_operationnelle": 0.23781,
+  "croissance_ca": 0.405,
+  "croissance_bpa": 1.121,
+  "roe": 0.23595,
+  "cours_ref": 288.22,
+  "objectif": 388.16666,
+  "recommandation": "strong_buy",
+  "nb_analystes": 12,
+  "dette_fp": 0.39255,
+  "per": 32.420696,
+  "per_prev": 16.669529,
+  "rendement_div": 0.0,
+  "beta": 1.219,
+  "devise_comptes": "USD"
+ }
+}

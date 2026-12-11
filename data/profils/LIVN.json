@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "LivaNova",
+  "url": "https://en.wikipedia.org/wiki/LivaNova",
+  "description_courte": "Italian-American medical device manufacturer",
+  "langue": "en",
+  "resume": "LivaNova, plc is a medical device manufacturer that is a foreign domiciled company based in the U.K. for tax inversion purposes. With operational headquarters in the United States. The company develops devices used for cardiac surgery and neuromodulation. The company was formed in 2015 by a $2.7B merger between Houston, Texas-based Cyberonics, Inc. and Milan, Italy-based Sorin S.p.a. The company trades on the NASDAQ stock exchange under the ticker symbol \"LIVN\".",
+  "activites": [
+   {
+    "titre": "Business units",
+    "texte": "The new combined company announced in May 2015 that it was focused on three product categories and will operate as three business units. The three units are: neuromodulation, with its operating HQ in Houston; cardiac surgery, with its operating HQ in Italy; cardiac rhythm management, with its operating HQ in France. In 2018, the cardiac rhythm management business unit was sold to focus on the remaining two. In March 2020, LivaNova established Epsy Health, a digital health unit aimed at empowering patients, caregivers and healthcare providers in their journey for the treatment of epilepsy. In December 2020, LivaNova announced the disposal of its heart valve (HV) business, which would later become Corcym. LivaNova provides vagus nerve stimulation products."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Devices",
+  "siege": "Gloucester, United Kingdom",
+  "effectif": 3300,
+  "site": "https://www.livanova.com",
+  "dirigeant": "Mr. Vladimir A. Makatsaria (CEO & Director)",
+  "resume_en": "LivaNova PLC, a medical technology company, designs, develops, manufactures, markets, and sells products, therapies, and services. The company operates in two segments, Cardiopulmonary and Neuromodulation. The Cardiopulmonary segment provides cardiopulmonary products, including heart-lung machines, oxygenators, autotransfusion systems, perfusion tubing systems, cannula, and other related accessories, as well as services related products. The Neuromodulation segment offers VNS Therapy System, an implantable pulse generator and connective lead that stimulates the vagus nerve, surgical equipment to assist with the implant procedure, and equipment and instruction manuals; and devices that deliver neuromodulation therapy for treating drug-resistant epilepsy and depression. This segment also includes the development and clinical testing of aura6000 system for treating obstructive sleep apnea. It serves perfusionists, neurologists, neurosurgeons, hospitals, other healthcare professionals and medical institutions, and healthcare providers. The company sells its medical devices through direct sales representatives, agents, and independent distributors in the United States, the United Kingdom, Germany, France, Italy, the Netherlands, Spain, Belgium, Poland, Sweden, Switzerland, Austria, Norway, Portugal, Finland, Denmark, and internationally. LivaNova PLC was incorporated in 2015 and is headquartered in Gloucester, the United Kingdom.",
+  "capitalisation": 5448636416,
+  "chiffre_affaires": 1506914048,
+  "ebitda": 271267008,
+  "resultat_net": 196063008,
+  "marge_nette": 0.13011,
+  "marge_operationnelle": 0.14296,
+  "croissance_ca": 0.099,
+  "croissance_bpa": -0.782,
+  "roe": 0.15503,
+  "cours_ref": 98.91,
+  "objectif": 106.81818,
+  "recommandation": "buy",
+  "nb_analystes": 11,
+  "dette_fp": 0.26024,
+  "per": 28.340975,
+  "per_prev": 20.911648,
+  "rendement_div": 0.0,
+  "beta": 0.843,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Lear Corporation",
+  "url": "https://fr.wikipedia.org/wiki/Lear_Corporation",
+  "description_courte": "entreprise",
+  "langue": "fr",
+  "resume": "Lear Corporation (NYSE : LEA) est une société américaine spécialisée dans la fabrication et la distribution d'équipements intérieurs automobiles. À la fin de juin 2009, elle était le deuxième fabricant de sièges automobiles au monde. En 2006, elle possédait 242 unités de production dans 33 pays, employait environ 90 000 personnes et avait un chiffre d'affaires de 17,8 milliards USD. Son siège est situé à Southfield au Michigan, États-Unis et son nom apparaît sur la liste Fortune 500.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Auto Parts",
+  "siege": "Southfield, United States",
+  "effectif": 164300,
+  "site": "https://www.lear.com",
+  "dirigeant": "Mr. Raymond E. Scott Jr. (President, CEO & Director)",
+  "resume_en": "Lear Corporation designs, develops, engineers, manufactures, assembles, and supplies automotive seating, and electrical distribution systems and related components for automotive original equipment manufacturers in North America, Europe, Africa, Asia, and South America. Its Seating segment offers seat systems, keyseat components, seat trim covers, and seat mechanisms; and thermal comfort systems, such as seat heating, ventilation, active cooling, pneumatic lumbar and massage products, seat cushioning, and headrests, as well as surface materials, including leather and fabric for light trucks, compact cars, pick-up trucks, and sport utility vehicles. The company's E-Systems segment provides electrical distribution and connection systems that route electrical signals and networks; and manage electrical power within the vehicle for various powertrains. This segment's products comprise wire harnesses, terminals and connectors, engineered components, and junction boxes; electronic system products, including body domain control modules, and high voltage switching and power control systems. It also offers software and connected services, as well as cybersecurity software. The company offers its products and services under the GUILFORD, EAGLE OTTAWA, THAGORA, IGB AUTOMOTIVE, COMFORTFLEX BY LEARTM, LEAR, CONFIGURE+, FLEXAIR, INTU, RENEWKNIT, SOYFOAM, ProTec, and TeXstyle brands. The company was founded in 1917 and is headquartered in Southfield, Michigan.",
+  "capitalisation": 4881815040,
+  "chiffre_affaires": 23793799168,
+  "ebitda": 1694200064,
+  "resultat_net": 584400000,
+  "marge_nette": 0.02456,
+  "marge_operationnelle": 0.04566,
+  "croissance_ca": 0.016,
+  "croissance_bpa": 0.356,
+  "roe": 0.12715,
+  "cours_ref": 101.2992,
+  "objectif": 144.2857,
+  "recommandation": "buy",
+  "nb_analystes": 14,
+  "dette_fp": 0.68219,
+  "per": 8.823973,
+  "per_prev": 6.1089306,
+  "rendement_div": 0.03106091,
+  "beta": 1.307,
+  "devise_comptes": "USD"
+ }
+}

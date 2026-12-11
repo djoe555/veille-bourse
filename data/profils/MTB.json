@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "M&T Bank",
+  "url": "https://fr.wikipedia.org/wiki/M%26T_Bank",
+  "description_courte": "banque américaine",
+  "langue": "fr",
+  "resume": "M&T Bank est une banque dont le siège social est situé à Buffalo dans l'État de New York aux États-Unis. M&T Bank possède 78 milliards de dollars d'actif en septembre 2011, avec environ 13 000 employés et 750 agences situées dans l'État de New York, du Maryland, de Pennsylvanie, de Virginie, de Washington, de Virginie-Occidentale, du Delaware, du New Jersey et de Floride.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "Buffalo, United States",
+  "effectif": 21562,
+  "site": "https://www.mtb.com",
+  "dirigeant": "Mr. Rene F. Jones CPA (Chairman & CEO)",
+  "resume_en": "M&T Bank Corporation operates as a bank holding company for Manufacturers and Traders Trust Company and Wilmington Trust, National Association that provides retail and commercial banking products and services in the United States. The company operates through three segments: Commercial Bank, Retail Bank, and Institutional Services and Wealth Management. It offers a range of credit products and banking services, such as commercial lending and leasing, letters of credits, deposit products, cash management services, commercial real estate loans, and credit facilities secured by various commercial real estate properties to middle-market and large commercial customers. The company also provides customers deposit products, including demand, savings and time accounts, and other services; automobile and recreational finance loans, home equity loans and lines of credit, credit cards, and other loan products, as well as residential mortgage and real estate loans; business loans, cash management, payroll, direct deposit, and merchant credit card services to consumers and small businesses through branch network, telephone banking, internet banking, and automated teller machines.",
+  "capitalisation": 27758147584,
+  "chiffre_affaires": 9464000512,
+  "resultat_net": 2851000064,
+  "marge_nette": 0.31868,
+  "marge_operationnelle": 0.42159998,
+  "croissance_ca": 0.005,
+  "croissance_bpa": 0.046,
+  "roe": 0.106029995,
+  "cours_ref": 193.525,
+  "objectif": 245.9762,
+  "recommandation": "hold",
+  "nb_analystes": 21,
+  "per": 10.111024,
+  "per_prev": 9.181408,
+  "rendement_div": 0.030762922,
+  "beta": 0.647,
+  "devise_comptes": "USD"
+ }
+}

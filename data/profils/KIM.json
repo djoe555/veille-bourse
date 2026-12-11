@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Kimco Realty",
+  "url": "https://fr.wikipedia.org/wiki/Kimco_Realty",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Kimco Realty est une entreprise américaine spécialisée dans la gestion de centres commerciaux.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Retail",
+  "siege": "Jericho, United States",
+  "effectif": 710,
+  "site": "https://www.kimcorealty.com",
+  "dirigeant": "Mr. Conor C. Flynn (Chief Executive Officer)",
+  "resume_en": "Kimco Realty is a real estate investment trust (REIT) and leading owner and operator of high-quality, open-air, grocery-anchored shopping centers and mixed-use properties in the United States. The company's portfolio is strategically concentrated in the first-ring suburbs of the top major metropolitan markets, including high-barrier-to-entry coastal markets and Sun Belt cities. Its tenant mix is focused on essential, necessity-based goods and services that drive multiple shopping trips per week. The company has specialized in shopping center ownership, management, acquisitions, and value-enhancing redevelopment activities for more than 65 years. With a proven commitment to corporate responsibility, Kimco Realty is a recognized industry leader in this area. As of September 30, 2026, the company owned interests in 561 U.S. shopping centers and mixed-use assets comprising 99 million square feet of gross leasable space. Kimco Realty Corporation was incorporated in 1958 in Maryland and is based in Jericho, New York.",
+  "capitalisation": 16768371712,
+  "chiffre_affaires": 2197420032,
+  "ebitda": 1349201024,
+  "resultat_net": 715657024,
+  "marge_nette": 0.34058997,
+  "marge_operationnelle": 0.35092998,
+  "croissance_ca": 0.019,
+  "croissance_bpa": 1.137,
+  "roe": 0.07196,
+  "cours_ref": 25.235,
+  "objectif": 27.30682,
+  "recommandation": "buy",
+  "nb_analystes": 22,
+  "dette_fp": 0.83244,
+  "per": 23.584112,
+  "per_prev": 28.46042,
+  "rendement_div": 0.042408478,
+  "beta": 0.906,
+  "devise_comptes": "USD"
+ }
+}

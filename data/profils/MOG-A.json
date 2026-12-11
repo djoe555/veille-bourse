@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Moog",
+  "url": "https://fr.wikipedia.org/wiki/Moog",
+  "description_courte": "entreprise musicale américaine",
+  "langue": "fr",
+  "resume": "Moog Music Inc. (prononcé en anglais : [moʊɡ]) est une société américaine spécialisée dans la fabrication d'effets et d'instruments de musique électroniques. Basée à Asheville en Caroline du Nord, la compagnie actuelle est la seconde qui porte le nom Moog. Robert Moog quitte la société qu'il avait à l'origine fondée sous le nom de R.A. Moog, après avoir cédé ses parts dans l'entreprise. Dans la foulée il crée en 1978 une nouvelle société, Big Briar, tout d'abord pour fabriquer des thérémines, puis ultérieurement des pédales d'effets appelées Moogerfoogers. Il poursuit également une carrière de conseiller et d'enseignant. Au milieu des années 1980, la société Moog, avec laquelle son fondateur n'a plus aucun lien, cesse toute activité. Bien plus tard, au moment de la mise au point par ses soins d'une version moderne du Minimoog, Robert Moog se met en quête de racheter les droits sur l'exploitation de la marque à son propre nom. C'est chose faite en 2002, Big Briar devient « Moog Music ». Cette renaissance coïncide avec la sortie du Minimoog Voyager.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Aerospace & Defense",
+  "siege": "East Aurora, United States",
+  "effectif": 14000,
+  "site": "https://www.moog.com",
+  "dirigeant": "Mr. Patrick J. Roche (President, CEO & Director)",
+  "resume_en": "Moog Inc. designs, manufactures, and integrates precision motion and fluid controls and controls systems for original equipment manufacturers and end users in the aerospace, defense, and industrial markets in the United States, Germany, and internationally. The company operates through four segments: Space and Defense, Military Aircraft, Commercial Aircraft, and Industrial. Its Space and Defense segment provides critical defense components and motion-control systems used in defense vehicle platforms, missile systems, naval ships and submarines; high-performance components and systems used for space launch vehicles, satellites and spacecraft vehicles. The Military Aircraft segment designs, manufacture and integrate primary and secondary flight controls, mission-critical actuation systems, and products for various military fixed-wing aircraft and rotorcraft for both original equipment manufacturers and aftermarket customers. The Commercial Aircraft segment designs, manufactures, and integrates flight-critical control systems and products for various commercial aircraft including widebody, narrowbody, business jets and regional jets.",
+  "capitalisation": 10496135168,
+  "chiffre_affaires": 4522938880,
+  "ebitda": 643836032,
+  "resultat_net": 419920992,
+  "marge_nette": 0.09284,
+  "marge_operationnelle": 0.11534,
+  "croissance_ca": 0.195,
+  "croissance_bpa": 0.667,
+  "roe": 0.19634001,
+  "cours_ref": 333.092,
+  "objectif": 427.5,
+  "recommandation": "buy",
+  "nb_analystes": 4,
+  "dette_fp": 0.48741,
+  "per": 26.331385,
+  "per_prev": 22.268276,
+  "rendement_div": 0.0036115327,
+  "beta": 1.016,
+  "devise_comptes": "USD"
+ }
+}

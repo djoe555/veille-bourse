@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Kirby Corporation",
+  "url": "https://en.wikipedia.org/wiki/Kirby_Corporation",
+  "description_courte": "American tank barge operator",
+  "langue": "en",
+  "resume": "Kirby Corporation is an American company headquartered in Houston, Texas. It is the largest liquid cargo barge operator in the United States, transporting bulk liquid products by boat. Kirby operates throughout the Mississippi River system, on the Gulf Intracoastal Waterway, along all three American coasts, and in Alaska and Hawaii. Products transported by Kirby include petrochemicals, black oil, refined petroleum products, and agricultural chemical products by tank barge. Kirby also owns and operates eight ocean-going barge and tug units transporting dry-bulk commodities in American coastal trade. Through its diesel engine services segment, Kirby is an after-market service provider for medium- and high-speed diesel engines, reduction gears, and ancillary products for marine and power generation applications. Kirby also serves as a distributor and service provider for high-speed diesel engines, transmissions, pumps and compression products, and manufactures and refurbishes oilfield service equipment, including pressure pumping units, for the land-based pressure pumping and oilfield service markets. Kirby Inland Marine operates the nation's largest fleet of inland tank barges and towing vessels.",
+  "activites": [
+   {
+    "titre": "Subsidiaries",
+    "texte": "The company has a number of subsidiaries: Marine Transportation Kirby Offshore Marine, LLC Kirby Ocean Transport Company Osprey Line, LLC San Jac Marine, LLC Kirby Inland Marine, LP Penn Maritime Distribution and Services United Holdings LLC Stewart & Stevenson LLC Stewart & Stevenson Power Products LLC Stewart & Stevenson Manufacturing Technologies LLC Stewart & Stevenson de las Americas Colombia, Ltda Marine Systems, Inc Engine Systems, Inc United Engines, LLC UE Manufacturing, LLC Thermo King of Houston, LP Thermo King of Dallas, LP Other Kirby Corporate Services, LLC Kirby Terminals, Inc. Kirby Logistics Management Kirby Tankships, Inc. KIM Holdings, Inc. Sabine Transportation Company AFRAM Carriers, Inc. K Equipment, LLC"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Marine Shipping",
+  "siege": "Houston, United States",
+  "effectif": 5233,
+  "site": "https://kirbycorp.com",
+  "dirigeant": "Mr. David W. Grzebinski C.F.A. (CEO & Director)",
+  "resume_en": "Kirby Corporation operates domestic tank barges in the United States. Its Marine Transportation segment provides marine transportation service and towing vessels transporting bulk liquid product, as well as operates tank barges throughout the Mississippi River System, on the Gulf Intracoastal Waterway, and coastwise along three United States coasts, Alaska, and Hawaii. It transports petrochemicals, black oils, refined petroleum products, and agricultural chemicals by tank barges; and operates offshore dry-bulk barges and tugboat units that are involved in the offshore transportation of dry-bulk cargos in the United States coastal trade. It owns and operates 1,105 inland tank barges, approximately 266 inland towboats, 28 coastal tank barges, 24 coastal tugboats, 2 offshore dry-bulk cargo barges, 3 offshore tugboats, and a docking tugboat.",
+  "capitalisation": 6512999936,
+  "chiffre_affaires": 3595480064,
+  "ebitda": 810068992,
+  "resultat_net": 373505984,
+  "marge_nette": 0.10389,
+  "marge_operationnelle": 0.14797,
+  "croissance_ca": 0.122,
+  "croissance_bpa": 0.267,
+  "roe": 0.109910004,
+  "cours_ref": 125.25,
+  "objectif": 171.85715,
+  "recommandation": "strong_buy",
+  "nb_analystes": 7,
+  "dette_fp": 0.36355,
+  "per": 18.021584,
+  "per_prev": 14.653921,
+  "rendement_div": 0.0,
+  "beta": 0.844,
+  "devise_comptes": "USD"
+ }
+}

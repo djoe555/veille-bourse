@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "MasTec",
+  "url": "https://en.wikipedia.org/wiki/MasTec",
+  "description_courte": "Infrastructure and construction company",
+  "langue": "en",
+  "resume": "Mastec, Inc. is an American infrastructure engineering and construction company based in Coral Gables, Florida. The company provides engineering, building, installation, maintenance and upgrade of energy, utility and communications infrastructure. Its customers are primarily in the utility, communications and government industries. The company was founded in March 1994 by Jorge Mas Canosa, father of MasTec's current chief executive officer Jose Mas. The company was listed on the New York Stock Exchange in 1998. MasTec, Inc. is the second largest Hispanic-owned company in the United States with over 20,000 employees in North America.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Engineering & Construction",
+  "siege": "Coral Gables, United States",
+  "effectif": 42000,
+  "site": "https://www.mastec.com",
+  "dirigeant": "Mr. Jose Ramon Mas (CEO & Director)",
+  "resume_en": "MasTec, Inc., an infrastructure engineering and construction company, provides engineering, building, installation, maintenance, and upgrade services for communications, energy, utility, and other infrastructure primarily in the United States and Canada. It operates through five segments: Communications, Clean Energy and Infrastructure, Power Delivery, Pipeline Infrastructure, and Other. The company builds infrastructure for wireless and wireline/fiber communications; clean energy infrastructure comprising renewable energy power generation; pipeline infrastructure, including natural gas, water, carbon capture sequestration, and other product transport; power delivery services, such as electrical and gas transmission, and distribution systems; industrial and heavy civil infrastructure, including roads, bridges, and rail; and water infrastructure. It also installs electrical and other gas distribution and transmission systems, power generation, civil and industrial facilities, pipelines, and fiber optic and other cables, as well as install-to-the-home services. In addition, the company offers maintenance and upgrade support services comprising maintenance of customers' distribution facilities, networks, and infrastructure, including communications, power generation, pipeline, electrical distribution and transmission, and civil and industrial infrastructure; emergency restoration services for natural disasters and accidents; and routine replacements and upgrades to overhauls.",
+  "capitalisation": 13228633088,
+  "chiffre_affaires": 17294491648,
+  "ebitda": 1369611008,
+  "resultat_net": 484236000,
+  "marge_nette": 0.027999999,
+  "marge_operationnelle": 0.048800003,
+  "croissance_ca": 0.299,
+  "croissance_bpa": -0.074,
+  "roe": 0.14533,
+  "cours_ref": 164.73,
+  "objectif": 294.65216,
+  "recommandation": "strong_buy",
+  "nb_analystes": 23,
+  "dette_fp": 1.1203100000000001,
+  "per": 25.579191,
+  "per_prev": 13.340892,
+  "rendement_div": 0.0,
+  "beta": 1.949,
+  "devise_comptes": "USD"
+ }
+}

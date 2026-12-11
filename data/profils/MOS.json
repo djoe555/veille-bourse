@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "The Mosaic Company",
+  "url": "https://fr.wikipedia.org/wiki/The_Mosaic_Company",
+  "description_courte": "entreprise américaine produisant du phosphate et de la potasse",
+  "langue": "fr",
+  "resume": "The Mosaic Company est une entreprise américaine produisant du phosphate et de la potasse. Elle est basée à Plymouth au Minnesota aux États-Unis. Elle est issue de la fusion d'IMC Global et des activités de fertilisations de Cargill.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Agricultural Inputs",
+  "siege": "Tampa, United States",
+  "effectif": 13249,
+  "site": "https://www.mosaicco.com",
+  "dirigeant": "Mr. Bruce M. Bodine Jr. (CEO, President & Director)",
+  "resume_en": "The Mosaic Company, through its subsidiaries, produces and markets concentrated phosphate and potash crop nutrients. It operates in three segments: Phosphates, Potash, and Mosaic Fertilizantes. The company owns and operates mines and production facilities, which produce concentrated phosphate crop nutrients and phosphate-based animal feed ingredients, as well as concentrated phosphate crop nutrients, such as diammonium phosphate, monoammonium phosphate, and MicroEssentials, a value-added ammoniated phosphate product. It also mines, processes, and sells potash to crop nutrient manufacturers, distributors, retailers, and to customers for industrial use; and owns and operates mines, chemical plants, crop nutrient blending and bagging facilities, port terminals and warehouses, which produce and sell concentrated phosphate and potash-based crop nutrients, and phosphate-based animal feed ingredients. In addition, the company produces a double sulfate of potash magnesia product under the K-Mag brand; and purchases phosphate, potash, and nitrogen products to produce blended crop nutrients. Further, it offers triple superphosphate, single superphosphate, and dicalcium phosphate; feed phosphate under the Biofos and Nexfos brands; potash for de-icing and as a water softener regenerant; and phosphogypsum. The company sells its products to wholesale distributors, retail chains, cooperatives, independent retailers, and national accounts through its sales force.",
+  "capitalisation": 6532919808,
+  "chiffre_affaires": 11896399872,
+  "ebitda": 1223900032,
+  "resultat_net": -1122000000,
+  "marge_nette": -0.09431,
+  "marge_operationnelle": -0.00204,
+  "croissance_ca": -0.102,
+  "roe": -0.09042,
+  "cours_ref": 20.55,
+  "objectif": 24.88889,
+  "recommandation": "buy",
+  "nb_analystes": 18,
+  "dette_fp": 0.53371,
+  "per_prev": 16.805141,
+  "rendement_div": 0.042532623,
+  "beta": 0.797,
+  "devise_comptes": "USD"
+ }
+}

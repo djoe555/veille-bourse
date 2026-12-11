@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Lantheus Holdings",
+  "url": "https://en.wikipedia.org/wiki/Lantheus_Holdings",
+  "description_courte": "Radiopharmaceuticals company",
+  "langue": "en",
+  "resume": "Lantheus, headquartered in Bedford & Billerica, Massachusetts, is a company in the radiopharmaceuticals business. It has strategic partnerships with Bayer, Novartis, Regeneron as well as GE Healthcare and Siemens Healthineers. Lantheus Holding, which became a NASDAQ company in 2015, is the parent company of Lantheus Medical Imaging, Inc. (formerly BMS Medical Imaging), Progenics Pharmaceuticals (acquired 2020), Inc. and EXINI Diagnostics AB (est. 1999, acquired 2020). Lantheus has offices in Massachusetts, New Jersey, Canada and Sweden. Brian Markison has served as the company's CEO since March 1, 2024, following the retirement of Mary Anne Heino, who had led Lantheus for the preceding decade. In 2026, Curium and Lantheus has agreed on a merger valued at $8 billion dollars. Lantheus sold it's Evergreen site to Pharmalogic in a strategic deal and EXINI back to its founder.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Drug Manufacturers - Specialty & Generic",
+  "siege": "Bedford, United States",
+  "effectif": 1193,
+  "site": "https://www.lantheus.com",
+  "dirigeant": "Ms. Mary Anne Heino (CEO & Executive Chairperson)",
+  "resume_en": "Lantheus Holdings, Inc. develops, manufactures, and commercializes diagnostic and therapeutic products that assist clinicians in diagnosis and treatment of heart, cancer, and other diseases worldwide. The company offers DEFINITY, an injectable ultrasound enhancing agent used in echocardiography exams; TechneLite, a technetium generator for nuclear medicine procedures; Xenon-133, a radiopharmaceutical gas to assess pulmonary function; Neurolite, an injectable imaging agent to identify the area within the brain where blood flow has been blocked or reduced due to stroke; Cardiolite, an injectable Tc-99m-labeled imaging agent to assess blood flow to the muscle of the heart; and PYLARIFY, an F 18-labelled PSMA-targeted PET imaging agent used for imaging of PSMA positive-lesions in men with prostate cancer. It also provides Automated Bone Scan Index that calculates the disease burden of prostate cancer by detecting and classifying bone scan tracer uptakes as metastatic or benign lesions using an artificial neural network; RELISTOR for opioid-induced constipation; and aPROMISE, an artificial intelligence medical device software; PYLARIFY AI, an medical device software to perform quantitative assessment of PSMA PET/CT images in prostate cancer; and flurpiridaz used to assess blood flow to the heart.",
+  "capitalisation": 6677484032,
+  "chiffre_affaires": 1562211968,
+  "ebitda": 354720000,
+  "resultat_net": 269904992,
+  "marge_nette": 0.17277001,
+  "marge_operationnelle": 0.16881001,
+  "croissance_ca": 0.015,
+  "croissance_bpa": -0.195,
+  "roe": 0.21811001,
+  "cours_ref": 102.1,
+  "objectif": 106.08333,
+  "recommandation": "hold",
+  "nb_analystes": 6,
+  "dette_fp": 0.46048,
+  "per": 25.39801,
+  "per_prev": 15.34473,
+  "rendement_div": 0.0,
+  "beta": 0.03,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "NOV Inc.",
+  "url": "https://en.wikipedia.org/wiki/NOV_Inc.",
+  "description_courte": "U.S. energy company",
+  "langue": "en",
+  "resume": "NOV, formerly National Oilwell Varco, is an American multinational corporation based in Houston, Texas. It is a worldwide provider of equipment and components used in oil and gas drilling and production operations, oilfield services, and supply chain integration services to the upstream oil and gas industry. The company conducts operations in more than 500 locations across six continents, operating through two reporting segments: Energy Equipment and Energy Products and Services.",
+  "activites": [
+   {
+    "titre": "Completion & Production Solutions",
+    "texte": "Completion & Production Solutions provides equipment and technologies for the well completion process and production phase of a well's lifecycle. The segment produces intervention and stimulation equipment for pressure pumping, coiled tubing, and wireline operations; composite piping systems, pressure vessels, and structures; integrated processing, production, and pumping equipment (including artificial lift) for upstream, midstream, and industrial operations; hydrate inhibition and gas processing technologies; subsea and floating production systems, including flexible pipe and subsea water injection technologies; integral and weld-on connectors for conductor strings, surface casing, and liners; and completion tools—including those involved in multistage hydraulic fracturing—liner hanger systems, and subsurface safety valves."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas Equipment & Services",
+  "siege": "Houston, United States",
+  "effectif": 31605,
+  "site": "https://www.nov.com",
+  "dirigeant": "Mr. Jose A. Bayardo (President, CEO & Chairman)",
+  "resume_en": "NOV Inc. designs, constructs, manufactures, and sells systems, components, and products for oil and gas drilling and production, and industrial and renewable energy sectors in the United States and internationally. It operates in two segments, Energy Equipment, and Energy Products and Services. The Energy Products and Services segment offers drill bits and borehole enlargement products; independent drilling and intervention downhole tools equipment; frac plugs, frac sleeves, toe initiation burst port systems, and recyclable setting tools; electric submersible pumps, high viscosity pumps, and surface pumps; tubular coating and inspection services for drill-pipe and other oil country tubular goods; solids control and waste management equipment and services; data and digital solutions; precision-engineered drill pipe and drill-stem equipment; connectors and integral thread solutions, including conductor strings, surface casing, and liners; and composite pipe, tanks, and structures.",
+  "capitalisation": 6041103872,
+  "chiffre_affaires": 8689000448,
+  "ebitda": 980000000,
+  "resultat_net": 143000000,
+  "marge_nette": 0.01646,
+  "marge_operationnelle": 0.07043,
+  "croissance_ca": 0.023,
+  "croissance_bpa": 1.273,
+  "roe": 0.0234,
+  "cours_ref": 16.945,
+  "objectif": 22.1,
+  "recommandation": "buy",
+  "nb_analystes": 20,
+  "dette_fp": 0.36762999999999996,
+  "per": 41.32927,
+  "per_prev": 13.377279,
+  "rendement_div": 0.019425675,
+  "beta": 0.974,
+  "devise_comptes": "USD"
+ }
+}

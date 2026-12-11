@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Kraft Heinz",
+  "url": "https://fr.wikipedia.org/wiki/Kraft_Heinz",
+  "description_courte": "entreprise agroalimentaire américaine",
+  "langue": "fr",
+  "resume": "The Kraft Heinz Company est une entreprise agroalimentaire américaine spécialisée dans la nourriture industrielle. Il est issu de l'acquisition de Kraft Foods par Heinz en 2015. Le groupe contrôle des marques comme Kraft, Heinz, ABC, Capri Sun, Classico, Jell-O, Kool-Aid, Lunchables, Maxwell House, Philadelphia ou Weight Watchers. Les 3/4 de son chiffre d'affaires de Kraft viennent d'Amérique du Nord. Son siège social se compose de deux succursales, l'une est située à Chicago dans l'Illinois (dans l'Aon Center), l'autre à Pittsburgh en Pennsylvanie.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Packaged Foods",
+  "siege": "Pittsburgh, United States",
+  "effectif": 35000,
+  "site": "https://www.kraftheinzcompany.com",
+  "dirigeant": "Mr. Steven A. Cahillane (CEO & Director)",
+  "resume_en": "The Kraft Heinz Company, together with its subsidiaries, manufactures and markets food and beverage products in North America and internationally. Its products include condiments, sauces, dressings, and spreads; cheese, frozen potato products, and other frozen meals; meal kits, frozen snacks, and pickles; dry packaged desserts, refrigerated ready to eat desserts, and other dessert toppings; ready to drink and powdered beverages, and liquid concentrates; American sliced and recipe cheeses; mainstream coffee, coffee pods, and premium coffee; and cold cuts, bacon, and hot dogs. It offers its products under the Kraft, Oscar Mayer, Heinz, Philadelphia, Lunchables, Velveeta, Ore-Ida, Capri Sun, Maxwell House, Kool-Aid, Jell-O, ABC, Master, Quero, Golden Circle, Wattie's, Pudliszki, and Plasmon brands, as well as Bagel Bites, Claussen, A1, and Cool Whip. It sells its products through its own sales organizations, as well as through independent brokers, agents, and distributors to chain, wholesale, cooperative, and independent grocery accounts; convenience, value, and club stores; pharmacies and drug stores; mass merchants; foodservice distributors; institutions, including hotels, restaurants, bakeries, hospitals, health care facilities, and government agencies; and various e-commerce platforms and retailers. The company has a strategic partnership with the National Football League. The company was formerly known as H.J.",
+  "capitalisation": 30205396992,
+  "chiffre_affaires": 24778000384,
+  "ebitda": 5400000000,
+  "resultat_net": -3467000064,
+  "marge_nette": -0.13992,
+  "marge_operationnelle": 0.17681,
+  "croissance_ca": -0.02,
+  "croissance_bpa": -0.117,
+  "roe": -0.08953,
+  "cours_ref": 25.515,
+  "objectif": 25.17647,
+  "recommandation": "hold",
+  "nb_analystes": 17,
+  "dette_fp": 0.49884,
+  "per_prev": 12.468968,
+  "rendement_div": 0.06397441,
+  "beta": 0.086,
+  "devise_comptes": "USD"
+ }
+}

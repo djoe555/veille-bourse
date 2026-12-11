@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Lattice Semiconductor",
+  "url": "https://fr.wikipedia.org/wiki/Lattice_Semiconductor",
+  "description_courte": "fabricant de semi-conducteurs",
+  "langue": "fr",
+  "resume": "Lattice Semiconductor Corporation est un fabricant américain de circuits logiques programmables (FPGA, CPLD et SPLD). Fondée en 1983, la société emploie environ 700 personnes dont 250 au siège à Hillsboro, dans l'Oregon et réalise un chiffre d’affaires annuel d’environ 300 millions de dollars. La société est entrée en bourse en 1989 et est cotée à la bourse NASDAQ sous le symbole LSCC. Jim Anderson est le PDG de Lattice depuis août 2018. Ses principaux concurrents sont Xilinx , Altera et Microsemi (anciennement Actel.)",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Semiconductors",
+  "siege": "Hillsboro, United States",
+  "effectif": 1174,
+  "site": "https://www.latticesemi.com",
+  "dirigeant": "Dr. Fouad G. Tamer Ph.D. (CEO, President & Director)",
+  "resume_en": "Lattice Semiconductor Corporation, together with its subsidiaries, develops and sells semiconductor, silicon-based and silicon-enabling, evaluation boards, and development hardware products in Asia, Europe, and the Americas. It offers field programmable gate arrays (FPGA), which are regular arrays of logic that can be custom-configured by the user through software. The company's products include small FPGA platforms, including Lattice Nexus and Lattice Nexus 2; Lattice Avant, a mid-range FPGA platform; general purpose FPGA, such as Lattice Avant-G, Certus-NX, CertusPro, and Certus-N2; and specialized FPGAs, which includes Lattice Avant-E, Avant-X, SCP, MachXO, iCE, CrossLink,and CrossLinkPlus. It also provides design software that includes Lattice Radiant to deliver tools that enable predictable design convergence; Lattice Propel for creating embedded processor-based designs; develops Lattice Automate for industrial automation and robotics; Lattice mVision forlow power embedded vision; Lattice ORAN for control data security, fronthaul synchronization, and low power hardware acceleration; Lattice sensAI for Edge AI applications; Lattice Sentry for hardware security implementation; and Lattice Drive for automotive system designs and applications.",
+  "capitalisation": 19792128000,
+  "chiffre_affaires": 808803008,
+  "ebitda": 158479008,
+  "resultat_net": 44737000,
+  "marge_nette": 0.05531,
+  "marge_operationnelle": 0.13091,
+  "croissance_ca": 1.183,
+  "croissance_bpa": 2.978,
+  "roe": 0.042129997,
+  "cours_ref": 139.16,
+  "objectif": 156.18768,
+  "recommandation": "strong_buy",
+  "nb_analystes": 13,
+  "dette_fp": 0.6529,
+  "per": 448.90323,
+  "per_prev": 31.707047,
+  "rendement_div": 0.0,
+  "beta": 1.813,
+  "devise_comptes": "USD"
+ }
+}

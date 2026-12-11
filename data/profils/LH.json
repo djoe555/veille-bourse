@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "LabCorp",
+  "url": "https://fr.wikipedia.org/wiki/LabCorp",
+  "description_courte": "entreprise américaine de biologie médicale",
+  "langue": "fr",
+  "resume": "Labcorp est une entreprise américaine spécialisée dans les analyses de biologie médicale. Elle est basée en Caroline du Nord à Burlington.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Diagnostics & Research",
+  "siege": "Burlington, United States",
+  "effectif": 71000,
+  "site": "https://www.labcorp.com",
+  "dirigeant": "Mr. Adam H. Schechter (President, CEO & Chairman)",
+  "resume_en": "Labcorp Holdings Inc. provides laboratory services. It operates in Diagnostics Laboratories and Biopharma Laboratory Services segments. The company offers various tests, such as blood chemistry analyses, urinalyses, blood cell counts, thyroid tests, PAP tests, hemoglobin A1C, PSA, tests for sexually transmitted diseases, vitamin D testing, microbiology cultures and procedures, and alcohol and other substance abuse tests. It also provides specialty testing services comprising gene-based and esoteric testing; advanced tests target specific diseases; services related to anatomic pathology/oncology, cardiovascular disease, coagulation, diagnostic genetics, endocrinology, infectious disease, women's health, pharmacogenetics, parentage and donor testing, occupational testing service, medical drug monitoring services, chronic disease programs, and kidney stone prevention tests; and health and wellness services to employers and managed care organizations. In addition, it offers digital pathology solutions, a pathology platforms that support the digitization, centralized review, and sharing of pathology slides; provider and payer digital platforms, an online applications for providers, MCOs, and ACOs; online and mobile applications that enable patients to check offerings, schedule PSC visits, check-in upon PSC arrival, complete documentation, access tests and test results, and manage their accounts; and Generative AI enabled Test Selection, a generative AI enabled tool.",
+  "capitalisation": 30691164160,
+  "chiffre_affaires": 14594499584,
+  "ebitda": 2344800000,
+  "resultat_net": 1004000000,
+  "marge_nette": 0.06879,
+  "marge_operationnelle": 0.11175,
+  "croissance_ca": 0.069,
+  "croissance_bpa": 0.032,
+  "roe": 0.11437,
+  "cours_ref": 377.97,
+  "objectif": 394.47058,
+  "recommandation": "buy",
+  "nb_analystes": 17,
+  "dette_fp": 0.77255,
+  "per": 30.981148,
+  "per_prev": 19.285591,
+  "rendement_div": 0.0076178387,
+  "beta": 0.816,
+  "devise_comptes": "USD"
+ }
+}

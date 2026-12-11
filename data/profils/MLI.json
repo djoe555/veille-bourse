@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Mueller Industries",
+  "url": "https://en.wikipedia.org/wiki/Mueller_Industries",
+  "description_courte": "American manufacturing company",
+  "langue": "en",
+  "resume": "Mueller Industries is an American manufacturing company that specializes in piping, industrial metals and climate machinery. It was founded in 1917 and is included on the Fortune 1000 list in 2022. The head office of the company is located in Memphis, Tennessee. Mueller Industries, Inc. is a multi-billion dollar revenue company that is publicly traded. The company has operations throughout the United States, Canada, Mexico, China, South Korea, the Middle East and Great Britain. The current CEO of the company is Gregory L. Christopher, appointed in 2009.",
+  "activites": [
+   {
+    "titre": "Products",
+    "texte": "Mueller Industries, Inc. manufactures and sells copper, brass, aluminum, and plastic products in the United States, Canada, Mexico, Great Britain, South Korea and China. It operates in three segments, Plumbing, Industrial Metals & Climate Equipment. The Plumbing & Refrigeration segment offers copper tubes in straight lengths and coils; copper and plastic fittings, line sets, plastic pipes, valves, and related components for use in water distribution systems, heating systems, air-conditioning, and refrigeration applications, as well as for drainage, waste, and vent systems. It also fabricates steel pipe nipples and resells imported brass and plastic plumbing valves, malleable iron fittings, faucets, and plumbing specialty products to plumbing wholesalers and building materials retailers, as well as to distributors of manufactured housing and recreational vehicle industries."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Metal Fabrication",
+  "siege": "Collierville, United States",
+  "effectif": 4832,
+  "site": "https://www.muellerindustries.com",
+  "dirigeant": "Mr. Gregory L. Christopher (Chairman of the Board & CEO)",
+  "resume_en": "Mueller Industries, Inc. manufactures and sells copper, brass, and aluminum products in the United States, the United Kingdom, Canada, Asia and the Middle East, and Mexico. It operates through three segments: Piping Systems, Industrial Metals, and Climate. The Piping Systems segment offers copper tubes, fittings, line sets, and pipe nipples; resells steel pipe, brass and plastic plumbing valves, malleable iron fittings, faucets, and plumbing specialties. This segment sells its products to wholesalers in the plumbing and refrigeration markets, distributors to the manufactured housing and recreational vehicle industries, building material retailers, and air-conditioning original equipment manufacturers (OEMs). The Industrial Metals segment offers brass, bronze, and copper alloy rods; brass rod, bar, and shapes; cold-form aluminum and copper products; high-volume machining of aluminum, steel, brass, and cast-iron impacts and castings for automotive applications; brass and aluminum forgings; brass, aluminum, and stainless steel valves; fluid control solutions; and gas train assembles; specialty copper, copper alloy, and aluminum tube to OEMs in the industrial, construction, plumbing, refrigeration, utility, telecommunication, and electrical transmission and distribution markets, as well as heating, ventilation, and air-conditioning (HVAC) markets.",
+  "capitalisation": 11040402432,
+  "chiffre_affaires": 5001910784,
+  "ebitda": 1110092032,
+  "resultat_net": 863585024,
+  "marge_nette": 0.17265,
+  "marge_operationnelle": 0.20752001,
+  "croissance_ca": 0.316,
+  "croissance_bpa": 0.064,
+  "roe": 0.2626,
+  "cours_ref": 50.65,
+  "objectif": 78.0,
+  "recommandation": "none",
+  "nb_analystes": 2,
+  "dette_fp": 0.00749,
+  "per": 12.98718,
+  "per_prev": 10.892473,
+  "rendement_div": 0.012861099,
+  "beta": 1.018,
+  "devise_comptes": "USD"
+ }
+}

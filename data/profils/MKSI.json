@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "MKS Instruments",
+  "url": "https://fr.wikipedia.org/wiki/MKS_Instruments",
+  "description_courte": "entreprise américaine d'électronique",
+  "langue": "fr",
+  "resume": "MKS Instruments est une entreprise américaine d'électronique.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Scientific & Technical Instruments",
+  "siege": "Andover, United States",
+  "effectif": 10200,
+  "site": "https://www.mks.com",
+  "dirigeant": "Dr. John T. C. Lee Ph.D. (President, CEO & Director)",
+  "resume_en": "MKS Inc. provides foundational technology solutions to semiconductor manufacturing, electronics and packaging, and specialty industrial applications in the United States, China, South Korea, Japan, Taiwan, Singapore, and internationally. The company operates through Vacuum Solutions Division (VSD), Photonics Solutions Division (PSD), and Material Solutions Division (MSD) segments. Its VSD segment provides foundational technology solutions, including pressure measurement and control, flow measurement and control, gas and vapor delivery, gas composition analysis, electronic control technology, reactive gas generation and delivery, power generation and delivery, and fiber optic temperature and position sensing. The PSD segment offers range of solutions, which include lasers, photonics, optics, precision motion control, and vibration control. Its MSD segment develops, process, and manufactures technologies comprising advanced surface modification, electroless and electrolytic plating, and surface finishing for chemistry, equipment, and services markets, as well as high-technology applications. In addition, the company sells its products and services through direct sales, network of independent distributors, and sales representatives, as well as websites, including product catalogs. MKS Inc. was formerly known as MKS Instruments, Inc. and changed its name to MKS Inc. in May 2025. The company was incorporated in 1961 and is based in Andover, Massachusetts.",
+  "capitalisation": 12987695104,
+  "chiffre_affaires": 4771999744,
+  "ebitda": 1248999936,
+  "resultat_net": 602000000,
+  "marge_nette": 0.12615,
+  "marge_operationnelle": 0.18944,
+  "croissance_ca": 0.43,
+  "croissance_bpa": 1.965,
+  "roe": 0.20455,
+  "cours_ref": 192.0675,
+  "objectif": 337.7143,
+  "recommandation": "strong_buy",
+  "nb_analystes": 14,
+  "dette_fp": 1.22185,
+  "per": 23.057323,
+  "per_prev": 9.694093,
+  "rendement_div": 0.005058407,
+  "beta": 2.122,
+  "devise_comptes": "USD"
+ }
+}

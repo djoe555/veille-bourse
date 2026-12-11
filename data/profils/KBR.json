@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "KBR (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/KBR_(entreprise)",
+  "description_courte": "firme d'ingénierie américaine",
+  "langue": "fr",
+  "resume": "KBR, Inc. (auparavant Kellogg Brown & Root LLC) (NYSE : KBR) est une firme d'ingénierie américaine offrant son expertise dans le domaine pétrolier et dans les procédés de synthèse industriels. En 2009, son siège social se trouve à Houston, Texas. Lorsque Halliburton a acquis la société Dresser Industries en 1998, la division ingénierie de Dresser, The M. W. Kellogg Co., a été fusionnée avec la division de construction de Halliburton, Brown & Root, formant ainsi Kellogg Brown & Root. KBR emploie en 2019 environ 37 500 personnes dans le monde entier (y compris dans ses coentreprises), dispose de plusieurs filiales dont KBRwyle, et a des clients dans plus de 75 pays et des activités dans 40 pays. KBR se classait en 2026 au 39e rang mondial pour la production d'armement.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Engineering & Construction",
+  "siege": "Houston, United States",
+  "effectif": 36000,
+  "site": "https://www.kbr.com",
+  "dirigeant": "Mr. Stuart John Baxter Bradie (CEO, President & Chairman)",
+  "resume_en": "KBR, Inc. provides scientific, technology, and engineering solutions to governments and commercial customers worldwide. The company operates through Government Solutions and Sustainable Technology Solutions segments. It offers research and development, advanced prototyping, acquisition support, systems engineering, cyber analytics, space domain awareness, test and evaluation, data analytics and integration, systems integration and program management, global supply chain management, operations readiness and support, and professional advisory services, as well as command, control, communications, computers, intelligence, surveillance, and reconnaissance services to defense, intelligence, space, aviation, and other programs and missions for military and other government agencies. The company also operates portfolio of various proprietary process technologies for ammonia/syngas, chemical/petrochemicals, clean refining, and circular process/circular economy solutions. In addition, it provides synergistic services, including energy security, broad-based energy transition and net-zero carbon emission solutions, high-end engineering, design and program management centered around decarbonization, energy efficiency, and environmental impact and asset optimization, as well as digitally-enabled operating and monitoring solutions. KBR, Inc. was founded in 1901 and is headquartered in Houston, Texas.",
+  "capitalisation": 4679904256,
+  "chiffre_affaires": 7820000256,
+  "ebitda": 695000000,
+  "resultat_net": 437000000,
+  "marge_nette": 0.05652,
+  "marge_operationnelle": 0.0743,
+  "croissance_ca": 0.05,
+  "croissance_bpa": 0.173,
+  "roe": 0.27444,
+  "cours_ref": 37.11,
+  "objectif": 45.14286,
+  "recommandation": "buy",
+  "nb_analystes": 7,
+  "dette_fp": 1.5653899999999998,
+  "per": 10.78779,
+  "per_prev": 9.259259,
+  "rendement_div": 0.01752988,
+  "beta": 0.469,
+  "devise_comptes": "USD"
+ }
+}

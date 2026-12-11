@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Murphy Oil",
+  "url": "https://en.wikipedia.org/wiki/Murphy_Oil",
+  "description_courte": "Company engaged in hydrocarbon exploration",
+  "langue": "en",
+  "resume": "Murphy Oil Corporation is an American energy company engaged in hydrocarbon exploration headquartered in Houston, Texas. The company is ranked 995th on the Fortune 500 and 1970th on the 2023 Forbes Global 2000. As of December 31, 2025, the company had 730 million barrels of oil equivalent (4.5×109 GJ) of estimated proved reserves, of which 37% was petroleum, 58% was natural gas, and 5% was natural gas liquids. The company's developed reserves are in the United States and Canada. The company also has undeveloped reserves in Australia, Brazil, Brunei, Mexico, and Vietnam. In the United States, the company's reserves are primarily in the Eagle Ford Group area of South Texas and in the deepwater Gulf of Mexico. The company's Canadian operations are mostly heavy crude oil projects in the Western Canadian Sedimentary Basin. Murphy's East Coast Canada assets are located offshore Newfoundland in two producing oil fields in the Jeanne d'Arc Basin. The company holds a 6.5% non-operated working interest in Hibernia and 18% non-operated working interest in Terra Nova. Of the company's 2025 production of 188.682 thousand barrels of oil equivalent (1,154,330 GJ) per day, 49% was petroleum, 6% was natural gas liquids, and 45% was natural gas.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas E&P",
+  "siege": "Houston, United States",
+  "effectif": 813,
+  "site": "https://www.murphyoilcorp.com",
+  "dirigeant": "Mr. Eric M. Hambly (President, CEO & Director)",
+  "resume_en": "Murphy Oil Corporation, together with its subsidiaries, operates as an oil and gas exploration and production company in the United States, Canada, Israel, and internationally. It explores for and produces crude oil, natural gas, and natural gas liquids. Murphy Oil Corporation was formerly known as Murphy Corporation and changed its name to Murphy Oil Corporation in 1964. The company was incorporated in 1950 and is headquartered in Houston, Texas.",
+  "capitalisation": 4051058944,
+  "chiffre_affaires": 3120944896,
+  "ebitda": 1898025984,
+  "resultat_net": 469096992,
+  "marge_nette": 0.15001,
+  "marge_operationnelle": 0.21554,
+  "croissance_ca": 0.178,
+  "roe": 0.10205,
+  "cours_ref": 28.26,
+  "objectif": 41.0,
+  "recommandation": "hold",
+  "nb_analystes": 16,
+  "dette_fp": 0.41201,
+  "per": 8.776398,
+  "per_prev": 8.011839,
+  "rendement_div": 0.045334652,
+  "beta": 0.589,
+  "devise_comptes": "USD"
+ }
+}

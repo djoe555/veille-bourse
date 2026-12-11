@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Invesco",
+  "url": "https://fr.wikipedia.org/wiki/Invesco",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Invesco est une entreprise de gestion d'actifs située à Atlanta. Ancien membre de l'indice FTSE 100 à la Bourse de Londres, elle est cotée sur l'indice Russell 1000 du New York Stock Exchange depuis le 3 décembre 2007 et le déménagement de son siège social aux Bermudes. Les encours sous gestion s’élèvent à 812,9 milliards de dollars US au 31 décembre 2016 contre 775,6 milliards de dollars US l'année précédente à la même période. Invesco opère sous différents noms comme AIM, AIM Trimark, Invesco Perpetual, Atlantic Trust, et Powershares.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Asset Management",
+  "siege": "Atlanta, United States",
+  "effectif": 7416,
+  "site": "https://www.invesco.com/corporate/en/home.html",
+  "dirigeant": "Mr. Andrew Ryan Schlossberg (President, CEO & Director)",
+  "resume_en": "Invesco Ltd. is a publicly owned investment manager. The firm provides its services to retail clients, institutional clients, high-net worth clients, public entities, corporations, unions, non-profit organizations, endowments, foundations, pension funds, financial institutions, and sovereign wealth funds. It manages separate client-focused equity and fixed income portfolios. The firm also launches equity, commodity, fixed income, multi-asset, and balanced mutual funds for its clients. It launches equity, fixed income, multi-asset, and balanced exchange-traded funds. The firm also launches and manages private funds. It invests in the public equity and fixed income markets across the globe. The firm prefers to invest between $5 million and $15 million in companies. The firm also invests in alternative markets, such as commodities and currencies. For the equity portion of its portfolio, it invests in growth and value stocks of large-cap, mid-cap, and small-cap companies. For the fixed income portion of its portfolio, the firm invests in convertibles, government bonds, municipal bonds, treasury securities, and cash. It also invests in short term and intermediate term bonds, investment grade and high yield bonds, taxable and tax-free bonds, senior secured loans, and structured securities such as asset-backed securities, mortgage-backed securities, and commercial mortgage-backed securities. The firm employs absolute return, global macro, and long/short strategies.",
+  "capitalisation": 12179346432,
+  "chiffre_affaires": 7135300096,
+  "ebitda": 1603699968,
+  "resultat_net": -316000000,
+  "marge_nette": -0.011030001,
+  "marge_operationnelle": 0.20612,
+  "croissance_ca": 0.142,
+  "croissance_bpa": -0.015,
+  "roe": -0.00579,
+  "cours_ref": 27.71,
+  "objectif": 35.66667,
+  "recommandation": "buy",
+  "nb_analystes": 15,
+  "dette_fp": 0.09401999999999999,
+  "per_prev": 8.414896,
+  "rendement_div": 0.030612245,
+  "beta": 1.613,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Maximus Inc.",
+  "url": "https://en.wikipedia.org/wiki/Maximus_Inc.",
+  "description_courte": "Healthcare, governmental, and business services provider",
+  "langue": "en",
+  "resume": "Maximus Inc. is an American government services company, with operations in countries including the United States, Canada, and the United Kingdom. Maximus provides administration and other services for Medicaid, Medicare, health care reform, welfare-to-work, and student loan servicing, among other government programs. The company is based in Tysons, Virginia, has 39,600 employees and a reported annual revenue of $5.3 billion in fiscal year 2024.",
+  "activites": [
+   {
+    "titre": "Services",
+    "texte": "Maximus is one of the largest providers of government services. The company provides business process management, technology integration and implementation, and consulting services in policy and program areas that include Health and Wellness, Welfare and Safety Net, Citizen Services, and Federal/National Agencies."
+   },
+   {
+    "titre": "Citizen services",
+    "texte": "Governments offer a variety of other services – passports and drivers licensing, disaster and recovery administration, travel assessments, census administration, etc. – for citizens. Maximus’s services in this area have included support for: The Federal Emergency Management Agency (FEMA) The 2020 Census"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Business Services",
+  "siege": "McLean, United States",
+  "effectif": 33700,
+  "site": "https://www.maximus.com",
+  "dirigeant": "Mr. Bruce L. Caswell (President, CEO & Director)",
+  "resume_en": "Maximus, Inc. provides tech-enabled services to government agencies in the United States and internationally. It operates through three segments: U.S. Federal Services, U.S. Services, and Outside the U.S. The company offers clinical services, including independent assessments of benefit eligibility; medical disability examinations; arbitration, appeals support, and payment resolution; eligibility and enrollment, outreach, and other services for federal health and human services programs; and technology solutions comprising automated systems and upgrades, and integration and management of disparate systems and processes. It also provides program operations, contact centers, clinical services, employment services, advanced technology solutions, and related professional services; Accuracy AssistantSM, an AI-enabled accuracy platform, and independent verification and validation services that provide independent technology oversight to help ensure systems meet requirements; specialized services, such as services to assist clients in procurement, business process assessment and design, implementation, quality assurance, policy and procedure reviews, and management of systems and projects; and cost allocation services, as well as audit assistance, and grant and proposal reviews.",
+  "capitalisation": 3371031040,
+  "chiffre_affaires": 5230792192,
+  "ebitda": 715289984,
+  "resultat_net": 392604000,
+  "marge_nette": 0.07506,
+  "marge_operationnelle": 0.11862001,
+  "croissance_ca": -0.013,
+  "croissance_bpa": 0.385,
+  "roe": 0.22407,
+  "cours_ref": 64.155,
+  "objectif": 92.5,
+  "recommandation": "buy",
+  "nb_analystes": 2,
+  "dette_fp": 0.9207,
+  "per": 9.490384,
+  "per_prev": 7.674043,
+  "rendement_div": 0.019610895,
+  "beta": 0.554,
+  "devise_comptes": "USD"
+ }
+}
