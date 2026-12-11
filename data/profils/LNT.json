@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Alliant Energy",
+  "url": "https://en.wikipedia.org/wiki/Alliant_Energy",
+  "description_courte": "Public utility holding company based in Madison, Wisconsin, US",
+  "langue": "en",
+  "resume": "Alliant Energy Corporation is a public utility holding company headquartered in Madison, Wisconsin, providing power in Iowa and Wisconsin.",
+  "activites": [
+   {
+    "titre": "Subsidiaries",
+    "texte": "Interstate Power and Light Company (IPL) is a public utility that generates and distributes electricity and distributes and transports natural gas in Iowa Wisconsin Power and Light Company (WPL) provides similar services as IPL in southern and central Wisconsin Travero, Inc is logistics company providing services including brokerage, trucking, rail, transloading, and warehousing."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Regulated Electric",
+  "siege": "Madison, United States",
+  "effectif": 2948,
+  "site": "https://www.alliantenergy.com",
+  "dirigeant": "Ms. Lisa M. Barton (President, CEO & Director)",
+  "resume_en": "Alliant Energy Corporation operates as a utility holding company that provides regulated electric and natural gas services in the United States. It operates through IPL and WPL segments. The company's IPL segment engages primarily in the generation and distribution of electricity and the distribution and transportation of natural gas to retail customers in select markets in Iowa. This segment also sells electricity to wholesale customers in Minnesota, Illinois and Iowa; and generates and distributes steam for two customers in Cedar Rapids, Iowa. Its WPL segment generates and distributes electricity, and distributes and transports natural gas to retail customers in select markets in Wisconsin; and sells electricity to wholesale customers in Wisconsin. It serves retail customers in the farming, agriculture, industrial manufacturing, chemical, packaging, and food industries, as well as wholesale customers comprising municipalities and rural electric cooperatives. In addition, the company owns and operates a short-line rail freight service in Iowa; a Mississippi River barge, rail, and truck freight terminal in Illinois; freight brokerage services; wind turbine blade recycling services; and a rail-served warehouse in Iowa. Further, it holds interests in a natural gas-fired electric generating unit near Sheboygan Falls, Wisconsin; and a wind farm located in Oklahoma. The company was formerly known as Interstate Energy Corp.",
+  "capitalisation": 18585856000,
+  "chiffre_affaires": 4504000000,
+  "ebitda": 1880999936,
+  "resultat_net": 934000000,
+  "marge_nette": 0.20737,
+  "marge_operationnelle": 0.22225,
+  "croissance_ca": 0.062,
+  "croissance_bpa": 0.395,
+  "roe": 0.12359,
+  "cours_ref": 71.66,
+  "objectif": 77.30769,
+  "recommandation": "buy",
+  "nb_analystes": 13,
+  "dette_fp": 1.60899,
+  "per": 19.961004,
+  "per_prev": 19.442078,
+  "rendement_div": 0.029148849,
+  "beta": 0.491,
+  "devise_comptes": "USD"
+ }
+}

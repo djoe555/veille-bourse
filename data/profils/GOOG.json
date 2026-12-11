@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Alphabet (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Alphabet_(entreprise)",
+  "description_courte": "conglomérat américain",
+  "langue": "fr",
+  "resume": "Alphabet Inc. (prononcé : [ˈælfəbɛt] ) est une entreprise américaine basée en Californie, créée en 2015 sous la forme de conglomérat de sociétés précédemment détenues par la société Google. Selon les fondateurs de Google, le but de cette structure est de décharger la société historique des activités ne représentant pas son cœur de métier, à savoir les services Internet tels que l'indexation de pages, YouTube ou Gmail qui tirent des revenus de la publicité en ligne. Selon l'entreprise, les comptes de Google en ressortent clarifiés et les risques sont désormais répartis entre les filiales. L'atténuation d'abus de position dominante a aussi été évoquée. Alphabet est actuellement dirigée par Sundar Pichai (PDG). Le nom de la société Alphabet a été choisi car il représente le langage, l'innovation la plus importante de l'humanité, qui est au cœur de l'outil de recherche Google, selon les fondateurs. C'est aussi parce que l'alphabet est constitutif de toutes les langues et que Google voulait être accessible pour tout le monde. Larry Page évoque également que le nom de la société représente un jeu de mots avec alpha et bet, qui signifie « pari » en anglais.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Communication Services",
+  "industrie": "Internet Content & Information",
+  "siege": "Mountain View, United States",
+  "effectif": 204757,
+  "site": "https://abc.xyz",
+  "dirigeant": "Mr. Sundar  Pichai (CEO & Director)",
+  "resume_en": "Alphabet Inc. offers various products and platforms in the United States, Europe, the Middle East, Africa, the Asia-Pacific, Canada, and Latin America. It operates through Google Services, Google Cloud, and Other Bets segments. The Google Services segment provides products and services, including ads, Android, Chrome, devices, Gmail, Google Drive, Google Maps, Google Photos, Google Play, Search, and YouTube. It is also involved in the sale of apps and in-app purchases and digital content in Google Play and YouTube; and devices, as well as the provision of YouTube consumer subscription services, such as YouTube TV, YouTube Music and Premium, NFL Sunday Ticket, and Google One. The Google Cloud segment offers consumption-based fees and subscriptions for AI solutions, including AI infrastructure, Vertex AI platform, and Gemini enterprise. It also provides cybersecurity, and data and analytics services; Google Workspace that include cloud-based communication and collaboration tools for enterprises, such as Calendar, Gmail, Docs, Drive, and Meet; and other enterprise services. The Other Bets segment sells transportation and internet services. Alphabet Inc. was incorporated in 1998 and is headquartered in Mountain View, California.",
+  "capitalisation": 3298971877376,
+  "chiffre_affaires": 471097999360,
+  "ebitda": 185515999232,
+  "resultat_net": 235310006272,
+  "marge_nette": 0.50031,
+  "marge_operationnelle": 0.33321,
+  "croissance_ca": 0.247,
+  "croissance_bpa": -0.262,
+  "roe": 0.44286,
+  "cours_ref": 268.34,
+  "objectif": 388.625,
+  "recommandation": "strong_buy",
+  "nb_analystes": 16,
+  "dette_fp": 0.22187,
+  "per": 14.2053995,
+  "per_prev": 17.416544,
+  "rendement_div": 0.0030869737,
+  "beta": 1.197,
+  "devise_comptes": "USD"
+ }
+}

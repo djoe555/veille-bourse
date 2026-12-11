@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Swatch Group",
+  "url": "https://fr.wikipedia.org/wiki/Swatch_Group",
+  "description_courte": "entreprise multinationale sise à Bienne, en Suisse",
+  "langue": "fr",
+  "resume": "Swatch Group est une entreprise multinationale cotée au Swiss Leader Index, étant sorti du Swiss Market Index depuis septembre 2021. Sa raison sociale est inscrite à Neuchâtel en Suisse, alors que son siège administratif principal est situé à Bienne, également en Suisse. C'est la plus importante société d'horlogerie du monde, produisant une grande variété de montres et d'éléments pour la fabrication des montres : avec 160 usines au total, l'entreprise fournit ses concurrents en mouvements horlogers sous sa filiale ETA. En valeur, elle représente 19,6 % des ventes mondiales du secteur en 2015. Elle est née de la fusion en 1983 des deux grands groupes horlogers helvétiques : l'ASUAG, fondé en 1931 (Longines, Rado, etc.) ; et la SSIH, fondé en 1930 (Omega, Tissot, Lemania Watch). À la suite d'une étude stratégique de la société Hayek Engineering, cette nouvelle holding prend tout d'abord le nom de Société de Microélectronique et d'Horlogerie (SMH). Mais devant le succès de la Swatch en plastique, la holding est renommée « The Swatch Group » en 1998. Son fondateur Nicolas Hayek meurt le 28 juin 2010 d'une crise cardiaque, à l'âge de 82 ans. Son fils Nick lui succède. Sa fille Nayla Hayek est élue à l'unanimité la présidente du conseil d’administration de Swatch Group le 30 juin 2010.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Luxury Goods",
+  "siege": "Biel/Bienne, Switzerland",
+  "effectif": 31331,
+  "site": "https://www.swatchgroup.com",
+  "dirigeant": "Mr. Georges Nicolas Hayek Jr. (President of Executive Group Management Board, CEO & Director)",
+  "resume_en": "The Swatch Group AG designs, manufactures, and sells finished watches, jewelry, and watch movements and components in Switzerland, rest of Europe, Greater China, Asia, America, Oceania, and Africa. The company operates through Watches & Jewelry and Electronic Systems segments. The Watches & Jewelry segment designs, produces, and commercializes watches and jewelry. The Electronic Systems segment engages in the design, production, and commercialization of electronic components, as well as sports timing activities. The company is also involved in the provision of assembly, research and development, administration, logistics and distribution, and customer services; and hard material components, microelectronics, watch cases and crowns, miniature low-frequency quartz crystals, thin wires, miniature batteries, watch dials and hands, bracelets, sports timing technology and equipment, precision parts, electronic components assembly, and surface treatment products. In addition, it engages in the patent, retail, communication, real estate, real estate management, finance, reinsurance, and art center businesses. The company offers its watch and jewelry products under the Breguet, Harry Winston, Blancpain, Glashütte Original, Jaquet Droz, Omega, Longines, Rado, Union Glashütte, Tissot, Balmain, Certina, Mido, Hamilton, Swatch, and Flik Flak brands. The Swatch Group AG was founded in 1983 and is headquartered in Biel/Bienne, Switzerland.",
+  "capitalisation": 11137548288,
+  "chiffre_affaires": 6342000128,
+  "ebitda": 495000000,
+  "resultat_net": 9000000,
+  "marge_nette": 0.0014200001,
+  "marge_operationnelle": 0.018760001,
+  "croissance_ca": 0.02,
+  "roe": 0.00207,
+  "cours_ref": 214.2,
+  "objectif": 181.83333,
+  "recommandation": "hold",
+  "nb_analystes": 21,
+  "dette_fp": 0.02053,
+  "per": 1260.0,
+  "per_prev": 27.292917,
+  "rendement_div": 0.020794826,
+  "beta": 0.797,
+  "devise_comptes": "CHF"
+ }
+}

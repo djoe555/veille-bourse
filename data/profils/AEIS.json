@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Advanced Energy",
+  "url": "https://en.wikipedia.org/wiki/Advanced_Energy",
+  "description_courte": "American multinational technology company",
+  "langue": "en",
+  "resume": "Advanced Energy Industries, Inc. is an American multinational technology company headquartered in Denver, Colorado that develops precision power conversion, measurement and control technologies for the manufacture of semiconductors, flat panel displays, data storage products, telecommunications network equipment, industrial coatings, medical devices, solar cells and architectural glass.",
+  "activites": [
+   {
+    "titre": "Products",
+    "texte": "Advanced Energy's Products include high and low voltage power systems, thermal measuring instruments, DC and RF plasma power generators, remote plasma sources, electrostatic products, AC/DC and DC-DC power supplies, and thyristor power controls. The company also offers services globally. Its largest customers are Advanced Semiconductor Materials, Lam Research, Tokyo Electron, and more."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Electrical Equipment & Parts",
+  "siege": "Denver, United States",
+  "effectif": 13000,
+  "site": "https://www.advancedenergy.com",
+  "dirigeant": "Mr. Stephen D. Kelley J.D. (President, CEO & Director)",
+  "resume_en": "Advanced Energy Industries, Inc. provides precision power conversion, measurement, and control solutions in the United States, Asia, Europe, and internationally. The company's plasma power products offer solutions to enable innovation for semiconductor and thin film plasma processes, such as dry etch and deposition. It also provides high and low voltage power products used in a range of applications, such as semiconductor equipment, industrial production, medical and life science equipment, data centers computing, networking, and telecommunications. In addition, the company supplies sensing, controls, and instrumentation products for advanced measurement and calibration of power and temperature. Further, it provides calibration, conversions, upgrades, and refurbishments and used equipment to companies, as well as repair and maintenance services. The company offers its products through direct sales force, direct and indirect sales channels, and distributors, as well as provides warranty and non-warranty repair services. Advanced Energy Industries, Inc. was incorporated in 1981 and is headquartered in Denver, Colorado.",
+  "capitalisation": 8352649728,
+  "chiffre_affaires": 2270899968,
+  "ebitda": 444500000,
+  "resultat_net": 290100000,
+  "marge_nette": 0.12717,
+  "marge_operationnelle": 0.16725,
+  "croissance_ca": 0.503,
+  "croissance_bpa": 1.32,
+  "roe": 0.20021,
+  "cours_ref": 206.33,
+  "objectif": 380.66666,
+  "recommandation": "strong_buy",
+  "nb_analystes": 12,
+  "dette_fp": 0.87509,
+  "per": 29.560173,
+  "per_prev": 11.508511,
+  "rendement_div": 0.0018963638,
+  "beta": 1.365,
+  "devise_comptes": "USD"
+ }
+}

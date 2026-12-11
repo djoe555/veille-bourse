@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Alcoa",
+  "url": "https://fr.wikipedia.org/wiki/Alcoa",
+  "description_courte": "enterprise",
+  "langue": "fr",
+  "resume": "Alcoa, abréviation de « Aluminum Company of America », (NYSE : AA) est une entreprise américaine, l'un des cinq principaux producteurs d'aluminium au monde. Son siège opérationnel est situé à Pittsburgh aux États-Unis. En 2006, l'entreprise est présente dans quarante-trois pays et emploie 127 000 personnes. Fin 2015, elle est présente dans trente pays et emploie 60 000 personnes.",
+  "activites": [
+   {
+    "titre": "Filiales",
+    "texte": "AFL Automotive est une filiale de production de pièces pour l'automobile. Installée au Mexique, elle employait 29 000 personnes en 2002. Le 13 mars 2003, Alcoa annonce la suppression de 4 250 postes pour la fin juillet 2003."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Aluminum",
+  "siege": "Pittsburgh, United States",
+  "effectif": 14900,
+  "site": "https://www.alcoa.com",
+  "dirigeant": "Mr. William F. Oplinger (President, CEO & Director)",
+  "resume_en": "Alcoa Corporation, together with its subsidiaries, engages in the bauxite mining, alumina refining, aluminum production, and energy generation business in Australia, Brazil, Canada, Iceland, Norway, Spain, the United States, and internationally. The company operates through two segments: Alumina and Aluminum. It operates bauxite and other aluminous ores mining and processes bauxite into alumina for sale to aluminum smelter customers and customers who process it into industrial chemical products through supply contracts to third parties, as well as aluminum smelting and casting businesses. The company also offers aluminium powder and scrap and primary aluminum in the form of commodity grade ingot and value-add ingot to customers that produce products for transportation, building and construction, packaging, wire, and other industrial markets. In addition, it provides energy that generates and sells electricity in the wholesale market to traders, large industrial consumers, distribution companies, and other generation companies. The company was formerly known as Alcoa Upstream Corporation and changed its name to Alcoa Corporation in May 2016. The company was founded in 1886 and is headquartered in Pittsburgh, Pennsylvania.",
+  "capitalisation": 9228386304,
+  "chiffre_affaires": 14311999488,
+  "ebitda": 2859000064,
+  "resultat_net": 1526000000,
+  "marge_nette": 0.106759995,
+  "marge_operationnelle": 0.15274,
+  "croissance_ca": 0.237,
+  "croissance_bpa": 1.057,
+  "roe": 0.20577998,
+  "cours_ref": 34.96,
+  "objectif": 53.28462,
+  "recommandation": "buy",
+  "nb_analystes": 13,
+  "dette_fp": 0.58484,
+  "per": 5.8756304,
+  "per_prev": 6.992182,
+  "rendement_div": 0.010961907,
+  "beta": 1.842,
+  "devise_comptes": "USD"
+ }
+}

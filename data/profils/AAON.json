@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "AAON",
+  "url": "https://en.wikipedia.org/wiki/AAON",
+  "description_courte": "HVAC manufacturing company",
+  "langue": "en",
+  "resume": "AAON, Inc. manufactures heating, ventilation, and air conditioning equipment for commercial and industrial indoor environments. AAON is headquartered in Tulsa, Oklahoma and has manufacturing facilities in Longview, TX, Parkville, MO, and Redmond, OR. AAON employs approximately 4,000 people worldwide and has annual sales in excess of $880 million.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Building Products & Equipment",
+  "siege": "Tulsa, United States",
+  "effectif": 5897,
+  "site": "https://www.aaon.com",
+  "dirigeant": "Dr. Matthew J. Tobolski Ph.D., SE (President, CEO & Director)",
+  "resume_en": "AAON, Inc., together with its subsidiaries, engages in engineering, manufacturing, marketing, and selling air conditioning and heating equipment in the United States and Canada. The company operates through three segments: AAON Oklahoma, AAON Coil Products, and BASX. It offers rooftop units, data center cooling solutions, cleanroom systems, packaged outdoor mechanical rooms, air handling units, makeup air units, energy recovery units, condensing units, geothermal/water-source heat pumps, coils, and controls. The company markets and sells its products to retail, manufacturing, educational, lodging, supermarket, data centers, medical and pharmaceutical, and other commercial industries. It sells its products through a network of independent manufacturer representative organizations and internal sales force, as well as online. AAON, Inc. was incorporated in 1987 and is headquartered in Tulsa, Oklahoma.",
+  "capitalisation": 6818827264,
+  "chiffre_affaires": 2266298880,
+  "ebitda": 373584992,
+  "resultat_net": 204564992,
+  "marge_nette": 0.09026,
+  "marge_operationnelle": 0.12327,
+  "croissance_ca": 0.841,
+  "croissance_bpa": 1.243,
+  "roe": 0.21004,
+  "cours_ref": 82.69,
+  "objectif": 111.25,
+  "recommandation": "strong_buy",
+  "nb_analystes": 4,
+  "dette_fp": 0.37493000000000004,
+  "per": 33.889343,
+  "per_prev": 21.103378,
+  "rendement_div": 0.0044469154,
+  "beta": 1.383,
+  "devise_comptes": "USD"
+ }
+}

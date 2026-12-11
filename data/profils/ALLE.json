@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Allegion",
+  "url": "https://fr.wikipedia.org/wiki/Allegion",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Allegion est une entreprise américaine de serrurerie et de produits de sécurité. Elle est issue de la scission de Ingersoll Rand en 2013.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Security & Protection Services",
+  "siege": "Dublin, Ireland",
+  "effectif": 13300,
+  "site": "https://www.allegion.com",
+  "dirigeant": "Mr. John H. Stone (President, CEO & Director)",
+  "resume_en": "Allegion plc engages in the provision of security products and solutions worldwide. It is operating through two segments: Allegion Americas and Allegion International. The company offers door controls, door control system, and exit devices; doors, glass and door systems, and accessories; electronic security products and access control systems, including time, attendance, and workforce productivity; and locks, locksets, portable locks, and key systems. It also provides services and software, such as inspection, maintenance, and repair services for its automatic entrance solutions; software as a service, including access control, platform integration, and workforce management solutions; and ongoing aftermarket services, and design and installation offerings. In addition, the company sells its products and solutions to end-users in commercial, institutional, and residential facilities, including education, healthcare, government, hospitality, retail, commercial office, and single and multi-family residential markets under the CISA, Interflex, LCN, Schlage, SimonsVoss, and Von Duprin brands. It sells its products and solutions through distribution and retail channels, such as specialty distribution, e-commerce, and wholesalers, as well as through various retail channels comprising do-it-yourself home improvement centers, online and e-commerce platforms, and small specialty showroom outlets. Allegion plc was incorporated in 2013 and is based in Dublin, Ireland.",
+  "capitalisation": 15424075776,
+  "chiffre_affaires": 4390900224,
+  "ebitda": 1099000064,
+  "resultat_net": 691100032,
+  "marge_nette": 0.15739,
+  "marge_operationnelle": 0.21795,
+  "croissance_ca": 0.096,
+  "croissance_bpa": 0.188,
+  "roe": 0.33556998,
+  "cours_ref": 182.92,
+  "objectif": 195.63635,
+  "recommandation": "buy",
+  "nb_analystes": 11,
+  "dette_fp": 1.02394,
+  "per": 23.037783,
+  "per_prev": 18.090633,
+  "rendement_div": 0.011450989,
+  "beta": 0.808,
+  "devise_comptes": "USD"
+ }
+}

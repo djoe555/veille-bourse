@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Atlas Copco",
+  "url": "https://fr.wikipedia.org/wiki/Atlas_Copco",
+  "description_courte": "multinationale industrielle ayant son siège en Suède",
+  "langue": "fr",
+  "resume": "Atlas Copco est un groupe industriel suédois présent dans : l'air comprimé et les compresseurs industriels, les matériaux de construction, les outils industriels et les systèmes d'assemblage et d'enlèvement de matières pneumatiques, et électriques.",
+  "activites": [
+   {
+    "titre": "Produits",
+    "texte": "Le groupe est organisé en quatre secteurs d'activité : Compresseurs Industriels : Compressor Technique Solutions de vide : Vacuum Technique Outillage industriel : Industrial Technique Construction : Power Technique. En 2016, son chiffre d'affaires s'est élevé à environ 9 milliards d'euros. Le Groupe emploie près de 34 000 personnes dans le monde. Il dispose de sites de production dans 20 pays, tandis que ses réseaux de vente et de services couvrent plus de 180 pays."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Industrial Machinery",
+  "siege": "Nacka, Sweden",
+  "effectif": 57147,
+  "site": "https://www.atlascopcogroup.com",
+  "dirigeant": "Mr. Vagner  Rego (President, CEO & Director)",
+  "resume_en": "Atlas Copco AB (publ) provides compressed air and gas, air treatment systems, vacuum, industrial power tools and assembly systems, machine vision, and power and flow solutions in North America, South America, Europe, Africa, the Middle East, Asia, and Oceania. It operates through Compressor Technique, Vacuum Technique, Industrial Technique, and Power Technique segments. The company offers piston compressors, oil-free tooth and scroll compressors, rotary screw compressors, oil-free blowers, oil-free centrifugal compressors, gas and process compressors, air and gas treatment equipment, expanders and pumps, and medical air solutions. It also provides oil-sealed rotary vane, dry, and liquid ring vacuum pumps; turbomolecular and cryogenic pumps; abatement and integrated systems; industrial assembly tools and solutions; self-pierce riveting solutions; adhesive dispensing and flow drill fastening equipment; material removal tools, and drills and other pneumatic products; machine vision solutions; construction and demolition tools; mobile compressors, generators, and energy storage systems; and industrial flow, portable power, portable flow, and portable air products, as well as specialty rental services. The company serves the semiconductor and flat panel, industrial manufacturing, civil engineering, demolition, exploration drilling, automotive, off-highway vehicle producers, electronics, aerospace, energy, food, pharmaceutical, textile, and other industries.",
+  "capitalisation": 892145565696,
+  "chiffre_affaires": 176215998464,
+  "ebitda": 43897999360,
+  "resultat_net": 27658000384,
+  "marge_nette": 0.15696,
+  "marge_operationnelle": 0.21008,
+  "croissance_ca": 0.151,
+  "croissance_bpa": 0.153,
+  "roe": 0.24542,
+  "cours_ref": 182.8,
+  "objectif": 227.73685,
+  "recommandation": "buy",
+  "nb_analystes": 19,
+  "dette_fp": 0.3154,
+  "per": 32.070175,
+  "per_prev": 28.517942,
+  "rendement_div": 0.01579363,
+  "beta": 1.05,
+  "devise_comptes": "SEK"
+ }
+}

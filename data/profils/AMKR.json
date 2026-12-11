@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Amkor Technology",
+  "url": "https://en.wikipedia.org/wiki/Amkor_Technology",
+  "description_courte": "American semiconductor company",
+  "langue": "en",
+  "resume": "Amkor Technology, Inc. is an American semiconductor product packaging and test services provider. The company has been headquartered in Arizona since 2005, when it was moved from West Chester, Pennsylvania, also in the United States. The company's Arizona headquarters was originally in Chandler, then later moved to Tempe. The company was founded in 1968 and, as of 2022, has approximately 31,000 employees worldwide and a reported $7.1 billion in sales. With factories in China, Japan, Korea, Malaysia, Philippines, Portugal, Taiwan and Vietnam, Amkor is a major player in the semiconductor industry. It designs, packages and tests integrated circuits (ICs) for chip manufacturers.",
+  "activites": [
+   {
+    "titre": "Products",
+    "texte": "Amkor's designs, packages and tests semiconductors for other companies. The company's offers include RF-antenna designs incorporated directly into or onto a chip, CMOS imaging sensors or flip chip packaging with copper pillar bumps. Amkor also offers wire bonding of semiconductors to packages as well as a technology to prevent edge gaps and cracks on semiconductor packaging called \"Edge Protection\"."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Semiconductor Equipment & Materials",
+  "siege": "Tempe, United States",
+  "effectif": 30800,
+  "site": "https://amkor.com",
+  "dirigeant": "Mr. Kevin K. Engel (CEO, President & Director)",
+  "resume_en": "Amkor Technology, Inc. provides outsourced semiconductor packaging and test services in the United States, Japan, Europe, and the Asia Pacific. It offers turnkey packaging and test services, including semiconductor wafer bump, wafer probe, wafer back-grind, package design, packaging, burn-in, system-level and final test, and drop shipment services; flip chip scale package products for smartphones, tablets, and other mobile consumer electronic devices; flip chip stacked chip scale packages that are used to stack memory digital baseband, and as applications processors in mobile devices; flip-chip ball grid array packages for various networking, storage, computing, automotive, and consumer applications; and memory products for system memory or platform data storage. The company provides wafer-level CSP packages for power management, transceivers, sensors, wireless charging, codecs, and specialty silicon; wafer-level fan-out packages used in power management, transceivers, radar, and specialty silicon; silicon wafer integrated fan-out technology that replaces a laminate substrate with a thinner structure; leadframe packages for electronic devices and mixed-signal applications; and substrate-based wirebond packages used to connect a die to a substrate.",
+  "capitalisation": 7429349376,
+  "chiffre_affaires": 7461268992,
+  "ebitda": 1412280064,
+  "resultat_net": 619478016,
+  "marge_nette": 0.08303001,
+  "marge_operationnelle": 0.09508,
+  "croissance_ca": 0.002,
+  "croissance_bpa": 0.49,
+  "roe": 0.13559,
+  "cours_ref": 29.98,
+  "objectif": 64.6,
+  "recommandation": "buy",
+  "nb_analystes": 10,
+  "dette_fp": 0.5608299999999999,
+  "per": 12.08871,
+  "per_prev": 10.843775,
+  "rendement_div": 0.010427725,
+  "beta": 2.412,
+  "devise_comptes": "USD"
+ }
+}

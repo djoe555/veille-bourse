@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Abbott Laboratories",
+  "url": "https://en.wikipedia.org/wiki/Abbott_Laboratories",
+  "description_courte": "American global medical devices and health care products company",
+  "langue": "en",
+  "resume": "Abbott Laboratories, commonly known as Abbott, is an American multinational medical devices and health care company founded in Chicago with headquarters in Abbott Park, Illinois. The company produces pharmaceuticals for sale outside the United States (13% of 2024 revenues), diagnostic products (20% of 2024 revenues), nutritional products (22% of 2024 revenues), and medical devices (45% of 2024 revenues). Abbott operates in over 160 countries and sources from at least 62 suppliers worldwide. Abbott's products include Pedialyte, Similac, BinaxNOW, Ensure, Glucerna, ZonePerfect, FreeStyle Libre, i-STAT and MitraClip. The company is ranked 107th on the Fortune 500 and 144th on the Forbes Global 2000.",
+  "activites": [
+   {
+    "titre": "Operation Headwaters",
+    "texte": "In October 2003, Abbott Laboratories and two of its units agreed to pay a total of $600 million in the first combined civil settlement and criminal conviction for offering kickbacks to agents of \"Operation Headwaters\", an undercover investigation by the FBI."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Devices",
+  "siege": "Abbott Park, United States",
+  "effectif": 122000,
+  "site": "https://www.abbott.com",
+  "dirigeant": "Mr. Robert B. Ford (Executive Chairman & CEO)",
+  "resume_en": "Abbott Laboratories, together with its subsidiaries, discovers, develops, manufactures, and sells health care products worldwide. It operates in four segments: Established Pharmaceutical Products, Diagnostic Products, Nutritional Products, and Medical Devices. The company offers generic pharmaceuticals for the treatment of pancreatic exocrine insufficiency, irritable bowel syndrome or biliary spasm, intrahepatic cholestasis or depressive symptoms, gynecological disorder, hormone replacement therapy, dyslipidemia, hypertension, hypothyroidism, hypertriglyceridemia, Ménière's disease and vestibular vertigo, pain, fever, inflammation, and migraine, as well as provides anti-infective clarithromycin, influenza vaccine, and products to regulate physiological rhythm of the colon. It also provides laboratory and transfusion medicine systems in the areas of immunoassay, clinical chemistry, hematology, and transfusion serology testing; molecular diagnostics polymerase chain reaction instrument systems that automate the extraction, purification, and preparation of DNA and RNA from patient samples, and detect and measure infectious agents; point of care systems; cartridges for testing blood gas, chemistry, electrolytes, coagulation, and immunoassay; rapid diagnostics lateral flow testing products; molecular point-of-care testing for HIV, SARS-CoV-2, influenza A and B, RSV, and strep A; cardiometabolic test systems; and drug and alcohol test.",
+  "capitalisation": 178701746176,
+  "chiffre_affaires": 48228999168,
+  "ebitda": 11457999872,
+  "resultat_net": 4677000192,
+  "marge_nette": 0.09747,
+  "marge_operationnelle": 0.15648,
+  "croissance_ca": 0.145,
+  "croissance_bpa": -0.436,
+  "roe": 0.09137999,
+  "cours_ref": 103.18,
+  "objectif": 119.24654,
+  "recommandation": "buy",
+  "nb_analystes": 26,
+  "dette_fp": 0.60899,
+  "per": 38.5,
+  "per_prev": 17.398783,
+  "rendement_div": 0.023981728,
+  "beta": 0.53,
+  "devise_comptes": "USD"
+ }
+}

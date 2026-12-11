@@ -1,0 +1,36 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Apollo Global Management",
+  "url": "https://fr.wikipedia.org/wiki/Apollo_Global_Management",
+  "description_courte": "entreprise",
+  "langue": "fr",
+  "resume": "Apollo Global Management est une société de gestion alternative américaine. La société investit des fonds pour le compte de fonds de pension, de dotations financières et de fonds souverains, ainsi que d'autres investisseurs institutionnels et individuels.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Asset Management",
+  "siege": "New York, United States",
+  "effectif": 6140,
+  "site": "https://www.apollo.com/institutional/homepage",
+  "dirigeant": "Mr. Marc Jeffrey Rowan (Co-Founder, CEO & Chairman of the Board)",
+  "resume_en": "Apollo Global Management, Inc. is a private equity firm specializing in investments in credit, private equity, infrastructure, secondaries and real estate markets. The firm prefers to invest in private and public markets. The firm's private equity investments include traditional buyouts, recapitalization, distressed buyouts and debt investments in real estate, corporate partner buyouts, distressed asset, corporate carve-outs, middle market, growth capital, venture capital, turnaround, bridge, PIPES, corporate restructuring, special situation, acquisition, and industry consolidation transactions. For credit strategies, the firm focuses on investing in multi-sector credit, semi-liquid credit, direct lending, first lien, unitranche, whole loans and private credit. The firm provides its services to endowment and sovereign wealth funds, as well as other institutional and individual investors. It manages client focused portfolios. The firm launches and manages hedge funds for its clients. It also manages real estate funds and private equity funds for its clients. The firm invests in the fixed income and alternative investment markets across the globe. Its fixed income investments include income-oriented senior loans, bonds, collateralized loan obligations, structured credit, opportunistic credit, non-performing loans, distressed debt, mezzanine debt, and value oriented fixed income securities.",
+  "capitalisation": 66270150656,
+  "chiffre_affaires": 30493999104,
+  "resultat_net": -851000000,
+  "marge_nette": -0.0301,
+  "marge_operationnelle": 0.092209995,
+  "croissance_ca": -0.523,
+  "roe": 0.018860001,
+  "cours_ref": 112.24,
+  "objectif": 146.33333,
+  "recommandation": "buy",
+  "nb_analystes": 21,
+  "dette_fp": 1.24196,
+  "per_prev": 10.595686,
+  "rendement_div": 0.01845353,
+  "beta": 1.457,
+  "devise_comptes": "USD"
+ }
+}

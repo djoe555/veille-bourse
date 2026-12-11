@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Bentley Systems",
+  "url": "https://fr.wikipedia.org/wiki/Bentley_Systems",
+  "description_courte": "entreprise américaine de logiciels pour les travaux publics",
+  "langue": "fr",
+  "resume": "Bentley Systems est une entreprise américaine qui développe et vend des logiciels et des services pour la conception, la construction et l'exploitation d'infrastructures. Les logiciels se destinent aux marchés du bâtiment, du génie civil, des exploitations minières et du géospatial. Le but principal est d'assister les ingénieurs dans le design, l'ingénierie, la construction et l'exploitation de toutes infrastructures tels que les routes, chemins de fer, ponts, bâtiments, usines, centrales électriques, réseaux de services publics, mines, etc. Bentley Systems réinvestit en moyenne 20% de ses revenus dans la recherche et le développement. Le siège se situe à Exton, en Pennsylvanie, mais l'entreprise possède des bureaux dans plus de 50 pays. En 2021, Bentley Systems a réalisé un chiffre d'affaires d'un milliard de dollars dans 186 pays.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Application",
+  "siege": "Exton, United States",
+  "effectif": 5800,
+  "site": "https://www.bentley.com",
+  "dirigeant": "Mr. Nicholas H. Cumins (CEO & Director)",
+  "resume_en": "Bentley Systems, Incorporated, together with its subsidiaries, provides infrastructure engineering software solutions in the Americas, Europe, the Middle East, Africa, and the Asia-Pacific. The company offers open modeling applications, such as MicroStation, OpenBridge, OpenBuildings, OpenFlows, OpenPlant, OpenRail, OpenRoads, OpenSite and OpenSite+, OpenTower, OpenTunnel, and OpenUtilities; and open simulation applications, including ADINA, AutoPIPE, LEGION, OpenPaths, Power Line Systems, RAM, SACS, SPIDA, and STAAD; and geoprofessional applications for modeling and simulation of near and deep subsurface conditions, including AGS, Central, GeoStudio, Imago, Leapfrog, MX Deposit, Oasis montaj, OpenGround, and PLAXIS. It also provides infrastructure cloud applications, such as ProjectWise, SYNCHRO, and AssetWise, as well as Cesium and iTwin platform that enables users to create and curate cloud native digital representations of physical infrastructure assets consisting of iTwin Capture, iTwin Engage, iTwin Experience, and iTwin IoT platforms. The company serves civil, structural, geotechnical, subsurface, process engineers, architects, geospatial professionals, city and regional planners, contractors, fabricators, and operations and maintenance engineers. Bentley Systems, Incorporated was incorporated in 1984 and is headquartered in Exton, Pennsylvania.",
+  "capitalisation": 12315284480,
+  "chiffre_affaires": 1647997056,
+  "ebitda": 497455008,
+  "resultat_net": 322572992,
+  "marge_nette": 0.19570999,
+  "marge_operationnelle": 0.26395,
+  "croissance_ca": 0.122,
+  "croissance_bpa": 0.612,
+  "roe": 0.26026,
+  "cours_ref": 40.72,
+  "objectif": 51.2,
+  "recommandation": "none",
+  "nb_analystes": 15,
+  "dette_fp": 0.9404699999999999,
+  "per": 40.316833,
+  "per_prev": 25.840187,
+  "rendement_div": 0.0067210756,
+  "beta": 0.941,
+  "devise_comptes": "USD"
+ }
+}

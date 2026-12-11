@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "AptarGroup",
+  "url": "https://en.wikipedia.org/wiki/AptarGroup",
+  "description_courte": "Pharmaceutical Packaging Firm",
+  "langue": "en",
+  "resume": "AptarGroup, Inc., also known as Aptar, is a United States–based global manufacturer of consumer dispensing packaging and drug delivery devices. The group has manufacturing operations in 18 countries.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Instruments & Supplies",
+  "siege": "Crystal Lake, United States",
+  "effectif": 14000,
+  "site": "https://www.aptar.com",
+  "dirigeant": "Mr. Gael  Touya (CEO, President & Director)",
+  "resume_en": "AptarGroup, Inc. designs and manufactures drug delivery, consumer product dispensing, and active material science solutions and services for the pharmaceutical, fragrance, facial skincare, color cosmetics, personal care, home care, and food and beverage markets. The company operates through three segments: Pharma, Beauty, and Closures. It provides dispensing pumps used to dispense sprays, liquids, or lotions from non-pressurized containers; fine-mist pumps for pharmaceutical and fragrance applications; and lotion pumps for viscous formulations, as well as closures, such as dispensing and non-dispensing solutions that enable product delivery without removal of the cap and used across various consumer end markets. The company also offers aerosol valves used in pressurized containers and continuous spray and metered-dose valves for pharmaceutical, personal care, and household applications; elastomeric primary packaging components; active material science solutions; and digital health solutions. The company primarily sells its products and services in Asia, Europe, Latin America, and North America. AptarGroup, Inc. was incorporated in 1992 and is headquartered in Crystal Lake, Illinois.",
+  "capitalisation": 8764160000,
+  "chiffre_affaires": 3991230976,
+  "ebitda": 801390976,
+  "resultat_net": 267192992,
+  "marge_nette": 0.06695,
+  "marge_operationnelle": 0.12375,
+  "croissance_ca": 0.06,
+  "croissance_bpa": -0.734,
+  "roe": 0.09788,
+  "cours_ref": 138.26,
+  "objectif": 165.25,
+  "recommandation": "buy",
+  "nb_analystes": 8,
+  "dette_fp": 0.53298,
+  "per": 33.72195,
+  "per_prev": 22.294174,
+  "rendement_div": 0.013636363,
+  "beta": 0.301,
+  "devise_comptes": "USD"
+ }
+}

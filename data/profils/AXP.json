@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "American Express",
+  "url": "https://fr.wikipedia.org/wiki/American_Express",
+  "description_courte": "entreprise multinationale américaine de services financiers",
+  "langue": "fr",
+  "resume": "American Express Company (aussi abrégé en Amex ou AmEx) est une entreprise américaine fondée à Buffalo dans l'état de New-York en 1850 et spécialisée dans les moyens de paiement, notamment les cartes de paiement ainsi que les chèques de voyage. Elle est le quatrième réseau mondial de cartes de paiement, en nombre, très largement derrière les cartes Visa (25 %), Mastercard (17%) et le chinois UnionPay (56% ). Créée en 1850, elle était à l’origine une entreprise de messagerie et de transport de fonds issue de la fusion de trois entreprises : Wells, Fargo et Butterfield.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Selon les données du rapport Form 10-K (page 48) en date du 6 février 2026 fourni par la société au service fédéral \" Securities and Exchange Commission\" établi à Washington , le nombre total de cartes de crédit diffusé par American Express pour l'année 2025 est de 152,8 millions et la dépense moyenne annuelle par carte est de 25 453 dollars. Dans sa délibération SAN-2025-011 du 25 novembre 2025, la Commission Nationale Informatique et Libertés (C.N.I.L) signalait que la société American Express Carte France (A.E.C.F.) déclarait avoir 848 000 clients et titulaires de compte en ligne au 31 décembre 2024."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Credit Services",
+  "siege": "New York, United States",
+  "effectif": 76800,
+  "site": "https://www.americanexpress.com",
+  "dirigeant": "Mr. Stephen Joseph Squeri (Chairman & CEO)",
+  "resume_en": "American Express Company, together with its subsidiaries, operates as an integrated payments company in the United States, Europe, the Middle East and Africa, the Asia Pacific, Australia, New Zealand, Latin America, Canada, the Caribbean, and internationally. It operates through four segments: U.S. Consumer Services, Commercial Services, International Card Services, and Global Merchant and Network Services. The company offers credit and charge cards and complementary products and services, including travel, dining, and lifestyle and expense management products and services; and banking and other payment and financing products and services, including deposits and non-card lending. It also provides merchant acquisition and processing, servicing and settlement, fraud prevention, and point-of-sale marketing and information products and services, as well as network services. The company offers its products and services to consumers, small businesses, mid-sized companies, and large corporations through mobile and online applications, affiliate marketing, customer referral programs, third-party service providers and business partners, in-house sales teams, direct mail, telephone, and direct response advertising. American Express Company was founded in 1850 and is headquartered in New York, New York.",
+  "capitalisation": 202627399680,
+  "chiffre_affaires": 72851996672,
+  "resultat_net": 12092000256,
+  "marge_nette": 0.16823,
+  "marge_operationnelle": 0.19356,
+  "croissance_ca": 0.113,
+  "croissance_bpa": 0.309,
+  "roe": 0.35933998,
+  "cours_ref": 302.18,
+  "objectif": 364.33167,
+  "recommandation": "buy",
+  "nb_analystes": 24,
+  "dette_fp": 1.6757300000000002,
+  "per": 16.94784,
+  "per_prev": 14.955697,
+  "rendement_div": 0.011773387,
+  "beta": 1.072,
+  "devise_comptes": "USD"
+ }
+}

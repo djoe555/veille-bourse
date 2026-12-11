@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "3M",
+  "url": "https://fr.wikipedia.org/wiki/3M",
+  "description_courte": "entreprise américaine",
+  "langue": "fr",
+  "resume": "3M Company (NYSE : MMM), auparavant Minnesota Mining and Manufacturing Company (jusqu'en 2002), est un conglomérat américain basé à Saint Paul (Minnesota). Pour le grand public, la société est connue pour quelques-unes de ses marques comme Scotch, créée dans les années 1920, ou Post-it, lancée dans les années 1980.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "3M conçoit et fabrique une grande diversité de produits et de solutions qui sont destinés à cinq grands marchés. 3M organise sa stratégie d'innovation autour de 46 plateformes technologiques allant des adhésifs aux abrasifs en passant par les capteurs et les matériaux électroniques."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Conglomerates",
+  "siege": "Saint Paul, United States",
+  "effectif": 60500,
+  "site": "https://www.3m.com",
+  "dirigeant": "Mr. William M. Brown (CEO & Chairman)",
+  "resume_en": "3M Company provides diversified technology services in the America, the Asia Pacific, Europe, the Middle East, Africa, and internationally. It operates through three segments: Safety and Industrial, Transportation and Electronics, and Consumer. The Safety and Industrial segment provides industrial abrasives and finishing for metalworking applications; autobody repair solutions; industrial specialty products, such as personal hygiene products, masking, and packaging materials; electrical products and materials for construction and maintenance, power distribution, and electrical original equipment manufacturers; structural adhesives and tapes; respiratory, hearing, eye, and fall protection solutions; and natural and color-coated mineral granules for shingles. The Transportation and Electronics segment provides ceramic solutions; attachment and bonding, films, sound, and temperature management for transportation vehicles; format graphic films for advertising and fleet signage; reflective signage for highway and vehicle safety; light management films and electronics assembly solutions; chip packaging and interconnection solutions; semiconductor production materials; and data center solutions.",
+  "capitalisation": 95315943424,
+  "chiffre_affaires": 25247000576,
+  "ebitda": 6497999872,
+  "resultat_net": 3536000000,
+  "marge_nette": 0.14006,
+  "marge_operationnelle": 0.20086001,
+  "croissance_ca": 0.01,
+  "croissance_bpa": 0.697,
+  "roe": 0.7297,
+  "cours_ref": 184.46,
+  "objectif": 193.89647,
+  "recommandation": "buy",
+  "nb_analystes": 17,
+  "dette_fp": 3.0350200000000003,
+  "per": 27.531345,
+  "per_prev": 18.601547,
+  "rendement_div": 0.01592902,
+  "beta": 1.021,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Assa Abloy",
+  "url": "https://en.wikipedia.org/wiki/Assa_Abloy",
+  "description_courte": "Swedish physical security conglomerate",
+  "langue": "en",
+  "resume": "Assa Abloy AB is a Swedish company that sells products and services related to locks, doors, gates, and entrance automation, as well as controlling access and confirming identities with keys, cards, tags, mobile, and biometric identity verification systems. The company was formed in 1994, when Assa AB was separated from Swedish security firm Securitas AB. Shortly thereafter, Assa AB merged with the Finnish high security lock manufacturer Abloy Oy (based in Joensuu, a then subsidiary of the Finnish company Wärtsilä). The company was introduced to the Stockholm Stock Exchange later the same year. Assa Abloy has since made over 300 acquisitions including Yale, Chubb Locks, Medeco in the United States, Mul-T-Lock in Israel and Fichet-Bauche in France. Its two largest shareholders are Investment AB Latour and Melker Schörling AB.",
+  "activites": [
+   {
+    "titre": "Cooperation with colleges and universities",
+    "texte": "The company is a Corporate Partner in the Stockholm School of Economics partner program for companies that contribute financially to the college and works closely with regard to research and education."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Security & Protection Services",
+  "siege": "Stockholm, Sweden",
+  "effectif": 65000,
+  "site": "https://www.assaabloy.com",
+  "dirigeant": "Mr. Nico  Delvaux (President, CEO & Head of the Global Technologies of Asia Pacific Division)",
+  "resume_en": "ASSA ABLOY AB (publ) provides door opening and access products for the institutional, commercial, and residential markets. It operates through Europe, the Middle East, India, and Africa (EMEIA); North and South America (Americas); Asia and Oceania (Asia Pacific); Global Technologies; and Entrance Systems divisions. The company offers digital access solutions, such as electronic access control ecosystem, wireless and keyed access solutions, and standalone access and electrochemical solutions; swing, revolving, and sliding doors; hinges, lever handles, mortise lockcases, euro profile cylinders, panic exit devices, door closers, floor springs, pull handles, and general hardware; wooden and steel doors; and security entrance control and loading dock equipment. It also provides repair and maintenance, and digital services; building specification; and educational program and training services. In addition, the company's technology platforms for hi-tech door and entrance environments include Aperio, CLIQ, Hi-O, Incedo, and Seos. Further, it provides Openings Studio, a building information modeling software that integrates with design software to create and visualize openings for door, frame, and hardware specifications. The company offers its products under the ASSA ABLOY, Yale, ABLOY, Vachette, TESA, Kwikset, Baldwin, Weiser, Sargent, Curries, Norton Rixson, Papaiz, Odis, Philips, PanPan, Gateman, Lockwood, and HID brands.",
+  "chiffre_affaires": 154087997440,
+  "ebitda": 29930999808,
+  "resultat_net": 16958999552,
+  "marge_nette": 0.11006,
+  "marge_operationnelle": 0.16790001,
+  "croissance_ca": 0.069,
+  "croissance_bpa": 0.136,
+  "roe": 0.15272,
+  "cours_ref": 392.8,
+  "objectif": 422.4762,
+  "recommandation": "buy",
+  "nb_analystes": 21,
+  "dette_fp": 0.55409,
+  "per": 25.244215,
+  "per_prev": 21.042189,
+  "rendement_div": 0.015936255,
+  "beta": 0.825,
+  "devise_comptes": "SEK"
+ }
+}

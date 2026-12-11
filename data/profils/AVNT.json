@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Avient Corporation",
+  "url": "https://en.wikipedia.org/wiki/Avient_Corporation",
+  "description_courte": "US manufacturer of specialized polymers",
+  "langue": "en",
+  "resume": "Avient Corporation is a global materials solutions company headquartered in Avon Lake, Ohio, United States, employing approximately 9,000 people worldwide. Its products include colorants, advanced composites, functional additives and engineered materials.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Specialty Chemicals",
+  "siege": "Avon Lake, United States",
+  "effectif": 9000,
+  "site": "https://www.avient.com",
+  "dirigeant": "Mr. Michael J. Frank (President, CEO & Director)",
+  "resume_en": "Avient Corporation operates as a formulator of material solutions in the United States, Canada, Mexico, Europe, South America, and Asia. The company operates in two segments, Color, Additives and Inks; and Specialty Engineered Materials. The Color, Additives and Inks segment offers custom color and additive concentrates in solid and liquid form for thermoplastics, dispersions for thermosets, and specialty inks; custom-formulated liquid system, such as polyester, vinyl, natural rubber and latex, polyurethane, and silicone; and proprietary inks. The company products are used in medical and pharmaceutical devices, food packaging, personal care and cosmetics, transportation, building products, wire and cable, recreational and athletic apparel, construction and filtration, outdoor furniture, healthcare, textiles and appliances, and industrial markets. The Specialty Engineered Materials segment provides specialty polymer formulations, services, and solutions for designers, assemblers, and processors of thermoplastic materials. It sells its products through direct sales personnel, distributors, and commissioned sales agents. The company was formerly known as PolyOne Corporation and changed its name to Avient Corporation in June 2020. Avient Corporation was founded in 1885 and is headquartered in Avon Lake, Ohio.",
+  "capitalisation": 3929474560,
+  "chiffre_affaires": 3416199936,
+  "ebitda": 608899968,
+  "resultat_net": 180100000,
+  "marge_nette": 0.05272,
+  "marge_operationnelle": 0.122329995,
+  "croissance_ca": 0.105,
+  "croissance_bpa": 0.293,
+  "roe": 0.074990004,
+  "cours_ref": 42.83,
+  "objectif": 53.125,
+  "recommandation": "none",
+  "nb_analystes": 8,
+  "dette_fp": 0.7395499999999999,
+  "per": 22.307293,
+  "per_prev": 11.743964,
+  "rendement_div": 0.02425579,
+  "beta": 1.207,
+  "devise_comptes": "USD"
+ }
+}

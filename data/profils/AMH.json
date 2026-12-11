@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "American Homes 4 Rent",
+  "url": "https://en.wikipedia.org/wiki/American_Homes_4_Rent",
+  "description_courte": "American real estate investment firm",
+  "langue": "en",
+  "resume": "American Homes 4 Rent, doing business as AMH, is a real estate investment trust based in Las Vegas, Nevada, that invests in single-family rental homes. As of December 31, 2019, the company owned 52,552 homes in 22 states. Its largest concentrations are in Atlanta (9.3% of total homes), Dallas-Fort Worth (8.4% of total homes), and Charlotte, North Carolina (7.2% of total homes).",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Residential",
+  "siege": "Las Vegas, United States",
+  "effectif": 1598,
+  "site": "https://www.amh.com",
+  "dirigeant": "Mr. Bryan  Smith (CEO & Trustee)",
+  "resume_en": "American Homes 4 Rent is a leading large-scale integrated owner, operator and developer of single-family rental homes. The firm is an internally managed real estate investment trust focused on developing, renovating, leasing and managing homes as rental properties. As of September 30, 2026, the firm owned over 61,000 single-family properties in the Southeast, Midwest, Southwest and Mountain West regions of the United States. American Homes 4 Rent was established on October 19, 2012 and incorporated in Maryland and is based in Las Vegas, United States.",
+  "capitalisation": 13411125248,
+  "chiffre_affaires": 1895188992,
+  "ebitda": 986588992,
+  "resultat_net": 446055008,
+  "marge_nette": 0.24349001,
+  "marge_operationnelle": 0.25397,
+  "croissance_ca": 0.041,
+  "croissance_bpa": -0.149,
+  "roe": 0.06883,
+  "cours_ref": 32.9,
+  "objectif": 36.88636,
+  "recommandation": "buy",
+  "nb_analystes": 22,
+  "dette_fp": 0.70306,
+  "per": 26.967215,
+  "per_prev": 44.07234,
+  "rendement_div": 0.04244997,
+  "beta": 0.747,
+  "devise_comptes": "USD"
+ }
+}

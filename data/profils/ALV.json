@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Autoliv",
+  "url": "https://fr.wikipedia.org/wiki/Autoliv",
+  "description_courte": "entreprise",
+  "langue": "fr",
+  "resume": "Autoliv est une société suédoise, qui a son siège à Stockholm (Suède), fabricant des équipements de sécurité passive et de sécurité active pour l'automobile. Autoliv est le premier fabricant mondial d'airbags et de ceintures de sécurité.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Les sites en France sont : Paris, Pont-de-Buis, Cergy-Pontoise, Survilliers (ancienne Cartoucherie française de Survilliers), Gournay-en-Bray, Saint-Étienne-du-Rouvray, Valentigney et Chiré-en-Montreuil."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Auto Parts",
+  "siege": "Stockholm, Sweden",
+  "effectif": 56028,
+  "site": "https://www.autoliv.com",
+  "dirigeant": "Mr. Mikael  Bratt (President, CEO, Member of Research Advisory Board & Director)",
+  "resume_en": "Autoliv, Inc., through its subsidiaries, develops, manufactures, and supplies passive safety systems to the automotive industry in the Americas, Europe, China, and Asia. The company offers passive safety systems, such as modules and components for frontal-impact airbag protection systems, side-impact airbag protection systems, pedestrian protection systems, steering wheels, inflator technologies, battery cut-off switches, and seatbelts. It also develops and manufactures mobility safety solutions, including passive safety systems for commercial vehicles; and safety solutions for riders of motorcycles and bikes. The company primarily serves car manufacturers. Autoliv, Inc. was founded in 1953 and is based in Stockholm, Sweden.",
+  "capitalisation": 8590399488,
+  "chiffre_affaires": 11066000384,
+  "ebitda": 1567000064,
+  "resultat_net": 623000000,
+  "marge_nette": 0.0563,
+  "marge_operationnelle": 0.1022,
+  "croissance_ca": -0.005,
+  "croissance_bpa": -0.066,
+  "roe": 0.24816,
+  "cours_ref": 119.3,
+  "objectif": 130.9375,
+  "recommandation": "buy",
+  "nb_analystes": 16,
+  "dette_fp": 0.8453400000000001,
+  "per": 14.3389435,
+  "per_prev": 10.398663,
+  "rendement_div": 0.028672654,
+  "beta": 1.346,
+  "devise_comptes": "USD"
+ }
+}

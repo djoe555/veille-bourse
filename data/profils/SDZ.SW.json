@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Sandoz",
+  "url": "https://fr.wikipedia.org/wiki/Sandoz",
+  "description_courte": "entreprise pharmaceutique",
+  "langue": "fr",
+  "resume": "Sandoz est une entreprise pharmaceutique suisse fondée en 1886 à Bâle par Alfred Kern et Edouard Sandoz. Elle est plus connue pour être à l'origine du LSD, découvert de manière accidentelle en 1938. En 1996, la société a fusionné avec Ciba-Geigy pour former Novartis. Elle est redevenue indépendante (spin off) le 4 octobre 2023.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Drug Manufacturers - Specialty & Generic",
+  "siege": "Basel, Switzerland",
+  "effectif": 20000,
+  "site": "https://www.sandoz.com",
+  "dirigeant": "Mr. Richard  Saynor (Chief Executive Officer)",
+  "resume_en": "Sandoz Group AG develops, manufactures, and markets generic and biosimilars worldwide. The company covers therapeutic areas, including cardiovascular, central nervous system, oncology, infectious diseases, pain and respiratory, supportive care, rare diseases, diabetes, immunology, endocrinology, neurology, osteoporosis, nephrology, hematology, and ophthalmology. It also provides a portfolio of active pharmaceutical ingredients and finished dosage forms. The company has a strategic collaboration with Shanghai Henlius Biotech, Inc. to broaden patient access to biosimilar medicines. Sandoz Group AG was founded in 1886 and is headquartered in Basel, Switzerland.",
+  "capitalisation": 35861561344,
+  "chiffre_affaires": 11676000256,
+  "ebitda": 1567000064,
+  "resultat_net": 646000000,
+  "marge_nette": 0.05533,
+  "marge_operationnelle": 0.09267,
+  "croissance_ca": 0.099,
+  "croissance_bpa": -0.713,
+  "roe": 0.07249,
+  "cours_ref": 82.88,
+  "objectif": 88.91329,
+  "recommandation": "buy",
+  "nb_analystes": 17,
+  "dette_fp": 0.68915,
+  "per": 70.83761,
+  "per_prev": 21.75276,
+  "rendement_div": 0.012006187,
+  "beta": 0.435,
+  "devise_comptes": "USD"
+ }
+}

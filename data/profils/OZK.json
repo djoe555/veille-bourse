@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Bank OZK",
+  "url": "https://en.wikipedia.org/wiki/Bank_OZK",
+  "description_courte": "Regional bank headquartered in Little Rock",
+  "langue": "en",
+  "resume": "Bank OZK (formerly Bank of the Ozarks) is a regional bank headquartered in Little Rock, Arkansas. Bank OZK conducts banking operations in 265 offices in six states including Arkansas, Georgia, Florida, North Carolina, Texas, and Tennessee and had $40.8 billion in total assets as of December 31, 2025.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "Little Rock, United States",
+  "effectif": 3257,
+  "site": "https://www.ozk.com",
+  "dirigeant": "Mr. George G. Gleason II (Chairman & CEO)",
+  "resume_en": "Bank OZK operates as a full-service Arkansas state-chartered bank that provides retail and commercial banking services. The company provides deposit services, including non-interest-bearing checking, interest bearing transaction, business sweep, savings, money market, individual retirement, and other accounts, as well as time and reciprocal deposits. It offers trust and wealth services, such as personal trusts, custodial accounts, investment management accounts, and retirement accounts; corporate trust services that include trustee, paying agent and registered transfer agent services, and other related services; and treasury management services, which include automated clearing house, wire transfer, current and prior day transaction reporting, wholesale lockbox, remote deposit capture, automated credit line transfer, reconciliation, positive pay, commercial card, and other services, as well as zero balance and investment sweep accounts. In addition, the company provides real estate, consumer, small business, indirect recreational vehicle and marine, equipment, agricultural, commercial and industrial, government guaranteed, lines of credit, homebuilder, and housing loans; lender and structured, business aviation, and subscription financing services; and mortgage and other lending products. The company was formerly known as Bank of the Ozarks and changed its name to Bank OZK in July 2018. Bank OZK was founded in 1903 and is headquartered in Little Rock, Arkansas.",
+  "capitalisation": 4775648256,
+  "chiffre_affaires": 1542131968,
+  "resultat_net": 658873024,
+  "marge_nette": 0.43773997,
+  "marge_operationnelle": 0.56251997,
+  "croissance_ca": -0.025,
+  "croissance_bpa": -0.057,
+  "roe": 0.11028,
+  "cours_ref": 44.31,
+  "objectif": 54.77778,
+  "recommandation": "hold",
+  "nb_analystes": 9,
+  "per": 7.434564,
+  "per_prev": 7.31205,
+  "rendement_div": 0.041095894,
+  "beta": 0.906,
+  "devise_comptes": "USD"
+ }
+}

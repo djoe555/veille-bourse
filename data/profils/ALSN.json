@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Allison Transmission",
+  "url": "https://en.wikipedia.org/wiki/Allison_Transmission",
+  "description_courte": "American manufacturer of commercial duty automatic transmissions",
+  "langue": "en",
+  "resume": "Allison Transmission Holdings, Inc. is an American manufacturer of commercial duty automatic transmissions and hybrid propulsion systems. Allison products are specified by over 250 vehicle manufacturers and are used in many market sectors, including bus, refuse, fire, construction, distribution, military, and specialty applications. With headquarters in Indianapolis, Indiana, Allison Transmission has a presence in more than 150 countries and manufacturing facilities in Indianapolis, Chennai, India, and Szentgotthárd, Hungary.",
+  "activites": [
+   {
+    "titre": "Products",
+    "texte": "Allison markets its transmissions by vocational series according to the intended use; for example, the Tractor Series is sold for and installed in Class 8 tractors, while the Motorhome Series is marketed to manufacturers of recreational vehicles. A transmission is given a designation specific to the vocational series, but is otherwise identical mechanically to other transmissions sold for other vocational series; for example, the Bus Series B210 / B220 / B295 transmissions are also sold with identical gearing as: Collectively, these are grouped into the 1000/2000 Series transmission family; transmissions within a family share the same basic dimensions, power input capabilities, and weight. Allison transmission families include the 1000/2000 Series, 3000 Series, 4000 Series, 5000 Series, 6000 Series, 8000 Series, 9000 Series, and Tractor Series."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Auto Parts",
+  "siege": "Indianapolis, United States",
+  "effectif": 4000,
+  "site": "https://www.allisontransmission.com",
+  "dirigeant": "Mr. David S. Graziosi CPA (Chairman, President & CEO)",
+  "resume_en": "Allison Transmission Holdings, Inc., together with its subsidiaries, designs, manufactures, and sells fully automatic transmissions for medium- and heavy-duty commercial vehicles and medium- and heavy-tactical U.S. defense vehicles, and electrified propulsion systems worldwide. It offers transmissions for various applications, including distribution, refuse, construction, fire, and emergency on-highway trucks; school and transit buses; motor homes; energy, mining, and construction of off-highway vehicles and equipment; and wheeled and tracked defense vehicles. The company also provides its transmissions and electric propulsion solutions under the Allison Transmission brand name; and remanufactured transmissions under the ReTran brand name. In addition, it sells branded replacement parts, support equipment, aluminum die cast components, and other products necessary to service the installed base of vehicles utilizing its solutions, as well as defense kits, engineering services, and extended transmission coverage services to various original equipment manufacturers, distributors, and the U.S. government. The company was formerly known as Clutch Holdings, Inc. Allison Transmission Holdings, Inc. was founded in 1915 and is headquartered in Indianapolis, Indiana.",
+  "capitalisation": 10103296000,
+  "chiffre_affaires": 5242999808,
+  "ebitda": 1320000000,
+  "resultat_net": 583000000,
+  "marge_nette": 0.1112,
+  "marge_operationnelle": 0.19931,
+  "croissance_ca": 1.214,
+  "croissance_bpa": 0.411,
+  "roe": 0.29737,
+  "cours_ref": 123.01,
+  "objectif": 142.7,
+  "recommandation": "none",
+  "nb_analystes": 10,
+  "dette_fp": 1.9668299999999999,
+  "per": 17.750362,
+  "per_prev": 10.605673,
+  "rendement_div": 0.008794939,
+  "beta": 1.006,
+  "devise_comptes": "USD"
+ }
+}

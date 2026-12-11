@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Aerospace & Defense",
+  "siege": "Stockholm, Sweden",
+  "effectif": 30649,
+  "site": "https://www.saab.com",
+  "dirigeant": "Mr. Micael  Johansson B.Sc. (President, CEO & Director)",
+  "resume_en": "Saab AB (publ) provides products, services, and solutions for military defense, aviation, and civil security markets in Sweden, the United States, the United Kingdom, Germany, Australia, and internationally. The company operates through Aeronautics, Dynamics, Surveillance, Kockums, and Combitech segments. The Aeronautics segment engages in the manufacture of aerial systems; development of military aviation technology; and conducting of studies of manned and unmanned aircraft for new systems and further development of existing products. Its Dynamics segment offers combat weapons, missile systems, systems for training and simulation, and signature management systems for armed forces in the civil and defense markets. The Surveillance segment provides airborne, ground-based and naval radar, electronic warfare, combat systems, and C4I solutions. Its Kockums segment develops, delivers, and maintains submarines with the Stirling system for air independent propulsion, surface combatants, mine hunting systems, autonomous vessels, torpedoes, and unmanned underwater vehicles. The Combitech segment offers services in systems development, systems integration, information security, systems security, communications, mechanics, technical product information, and logistics, as well as technology consultancy services. Saab AB (publ) was founded in 1937 and is headquartered in Stockholm, Sweden.",
+  "capitalisation": 381107437568,
+  "chiffre_affaires": 92867002368,
+  "ebitda": 11569999872,
+  "resultat_net": 7528000000,
+  "marge_nette": 0.08106,
+  "marge_operationnelle": 0.1025,
+  "croissance_ca": 0.295,
+  "croissance_bpa": 0.452,
+  "roe": 0.16302,
+  "cours_ref": 707.0,
+  "objectif": 660.5625,
+  "recommandation": "hold",
+  "nb_analystes": 16,
+  "dette_fp": 0.3446,
+  "per": 50.826744,
+  "per_prev": 71.055275,
+  "rendement_div": 0.0033268644,
+  "beta": 0.046,
+  "devise_comptes": "SEK"
+ }
+}

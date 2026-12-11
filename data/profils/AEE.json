@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Ameren",
+  "url": "https://fr.wikipedia.org/wiki/Ameren",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Ameren Corporation est une compagnie d’électricité américaine créée le 31 décembre 1997 par la fusion de l'Union Electric Company du Missouri et de la société voisine, la Central Illinois Public Service Company de Springfield dans l'Illinois. C'est désormais une holding de plusieurs sociétés du secteur de l'énergie. La société est basée à Saint-Louis dans le Missouri, et assure l'approvisionnement en électricité pour 2,4 millions de clients, ainsi que la fourniture de gaz naturel pour 900 000 consommateurs. Ameren est une holding regroupant : Ameren Missouri Ameren Illinois Ameren Transmission Company La filiale Ameren Missouri est propriétaire du barrage Bagnell sur la rivière Osage, qui forme le lac des Ozark. Ameren Missouri est responsable de la gestion des niveaux d'eau du lac, conformément à la réglementation fédérale. La société a fait l'objet de controverses du fait de ses impacts environnementaux.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Regulated Electric",
+  "siege": "Saint Louis, United States",
+  "effectif": 8913,
+  "site": "https://www.amereninvestors.com",
+  "dirigeant": "Mr. Martin J. Lyons Jr. (President, CEO & Chairman of the Board)",
+  "resume_en": "Ameren Corporation, together with its subsidiaries, operates as a public utility holding company in the United States. The company operates through four segments: Ameren Missouri, Ameren Illinois Electric Distribution, Ameren Illinois Natural Gas, and Ameren Transmission. It engages in the rate-regulated electric generation, transmission, and distribution business and natural gas transmission and distribution business. The company also generates electricity through coal, nuclear, and natural gas, as well as renewable energy, including hydroelectric, wind, methane gas, and solar energy centers. It serves residential, commercial, and industrial customers. Ameren Corporation was founded in 1881 and is headquartered in Saint Louis, Missouri.",
+  "capitalisation": 30219421696,
+  "chiffre_affaires": 8584000000,
+  "ebitda": 4001999872,
+  "resultat_net": 1599000064,
+  "marge_nette": 0.18628,
+  "marge_operationnelle": 0.28588,
+  "croissance_ca": 0.067,
+  "croissance_bpa": 0.03,
+  "roe": 0.11775,
+  "cours_ref": 109.12,
+  "objectif": 119.48333,
+  "recommandation": "buy",
+  "nb_analystes": 18,
+  "dette_fp": 1.57038,
+  "per": 18.977392,
+  "per_prev": 18.732565,
+  "rendement_div": 0.026775215,
+  "beta": 0.41,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Aflac",
+  "url": "https://fr.wikipedia.org/wiki/Aflac",
+  "description_courte": "entreprise américaine d'assurances-vie et de complémentaires santé",
+  "langue": "fr",
+  "resume": "Aflac (NYSE : AFL, TSE : 8686) est une entreprise américaine basée à Columbus, en Géorgie, et qui vend des assurances-vie et des complémentaires santé aux États-Unis et au Japon. Depuis 1999, la compagnie Aflac est beaucoup plus reconnue en raison du succès rencontré par une bonne stratégie marketing comprenant la création d'une mascotte: un canard blanc (ressemblant à une oie), qui figure désormais dans son logo et est présent dans toutes ses campagnes publicitaires, notamment Aflac a sponsorisé la voiture 99 de Carl Edwards en NASCAR de 2008 à 2014 . Le titre est coté en bourse NYSE - Main Market.- SP 500",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance - Life",
+  "siege": "Columbus, United States",
+  "effectif": 12716,
+  "site": "https://www.aflac.com",
+  "dirigeant": "Mr. Daniel Paul Amos (Chairman & CEO)",
+  "resume_en": "Aflac Incorporated, through its subsidiaries, provides supplemental health and life insurance products. It operates in two segments, Aflac Japan and Aflac U.S. The Aflac Japan segment offers cancer, medical, nursing care, whole life, and GIFT insurance products, as well as WAYS and child endowment, and Tsumitasu insurance products in Japan. Its Aflac U.S. segment provides accident, disability, cancer, critical illness, hospital indemnity, dental, vision, and life insurance products in the United States. The company also provides hearing, final expense, pet, Medicare supplement, supplemental dental and vision, short-term disability, and absence management insurance products, as well as cafeteria plans. It sells its products to individuals, families, and business owners through individual, independent corporate, and affiliated corporate agencies; banks; independent associates/career agents; and brokers. Aflac Incorporated was founded in 1955 and is headquartered in Columbus, Georgia.",
+  "capitalisation": 59239088128,
+  "chiffre_affaires": 16600000512,
+  "ebitda": 4584999936,
+  "resultat_net": 3526000128,
+  "marge_nette": 0.21240999,
+  "marge_operationnelle": 0.27392,
+  "croissance_ca": -0.31,
+  "croissance_bpa": -0.802,
+  "roe": 0.12165,
+  "cours_ref": 119.77,
+  "objectif": 121.26667,
+  "recommandation": "hold",
+  "nb_analystes": 15,
+  "dette_fp": 0.54233,
+  "per": 17.561583,
+  "per_prev": 15.454153,
+  "rendement_div": 0.019352768,
+  "beta": 0.54,
+  "devise_comptes": "USD"
+ }
+}

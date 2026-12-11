@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "AGCO",
+  "url": "https://fr.wikipedia.org/wiki/AGCO",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "AGCO est une entreprise américaine de fabrication et de distribution de matériels agricoles, fondée en 1990. Son siège social est situé à Duluth, dans l'État de Géorgie, (États-Unis). Le président de son conseil d'administration est actuellement Éric Hansotia (revenus 2009 : 4 905 351 $). La firme a ouvert en 2013 une seconde usine en France, située à Beauvais, où elle assemble les cabines pour les tracteurs Massey Ferguson, puis un troisième site (annexe du précédent) a été ouvert le 11 octobre 2018, également en Picardie avec un bâtiment de 30 000 m2 sur l’ancien site Nestlé, ce qui en fait d'AGCO le 1er employeur privé du département de l'Oise. Un autre site est à l'étude en 2019 (sur le site de l’usine Froneri). Principales marques : AGCO Challenger Fella Fendt Laverda Massey Ferguson Sunflower Valtra Sparex Lely",
+  "activites": [
+   {
+    "titre": "Activité en France",
+    "texte": "Le site d'AGCO Parts à Ennery en Lorraine (57365) est l'entrepôt principal du groupe pour la distribution de pièces détachées sur la zone Europe/Moyen-Orient. Ce site réapprovisionne aussi les entrepôts satellites de la branche AGCO Parts situés en Suède, Finlande, Pologne, Royaume-Uni, Espagne, Italie, Allemagne, Turquie, Afrique du Sud, Chine, Brésil et États-Unis ."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Farm & Heavy Construction Machinery",
+  "siege": "Duluth, United States",
+  "effectif": 22000,
+  "site": "https://www.agcocorp.com",
+  "dirigeant": "Mr. Eric P. Hansotia (Chairman, President & CEO)",
+  "resume_en": "AGCO Corporation manufactures and distributes agricultural equipment and replacement parts worldwide. It offers horsepower tractors for row crop production, soil cultivation, planting, land leveling, seeding, and commercial hay operations; utility tractors for small- and medium-sized farms, as well as for dairy, livestock, orchards, and vineyards; and compact tractors for small farms, specialty agricultural industries, landscaping, equestrian, and residential uses. The company also provides grain storage bins and related drying and handling equipment systems; seed-processing systems; swine and poultry feed storage and delivery systems; ventilation and watering systems; and egg production systems and broiler production equipment. In addition, it offers round and rectangular balers, loader wagons, self-propelled windrowers, forage harvesters, disc mowers, spreaders, rakes, tedders, and mower conditioners for harvesting and packaging vegetative feeds used in cattle, dairy, horse, and renewable fuel industries. Further, the company provides implements, including disc harrows leveling seed beds and mixing chemicals with the soils; heavy tillage to break up soil and mix crop residue into topsoil; field cultivators that prepare smooth seed bed and destroy weeds; drills for small grain seeding; planters and other planting equipment; and loaders.",
+  "capitalisation": 6619279872,
+  "chiffre_affaires": 10135300096,
+  "ebitda": 972200000,
+  "resultat_net": 279400000,
+  "marge_nette": 0.02757,
+  "marge_operationnelle": 0.06274,
+  "croissance_ca": -0.086,
+  "croissance_bpa": -0.818,
+  "roe": 0.059120003,
+  "cours_ref": 96.0,
+  "objectif": 124.33333,
+  "recommandation": "buy",
+  "nb_analystes": 15,
+  "dette_fp": 0.6549299999999999,
+  "per": 25.806452,
+  "per_prev": 13.448259,
+  "rendement_div": 0.0118557215,
+  "beta": 1.093,
+  "devise_comptes": "USD"
+ }
+}

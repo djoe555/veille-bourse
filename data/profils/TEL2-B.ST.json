@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Communication Services",
+  "industrie": "Telecom Services",
+  "siege": "Kista, Sweden",
+  "effectif": 3711,
+  "site": "https://www.tele2.com",
+  "dirigeant": "Mr. Nicholas  Hogberg (President & CEO)",
+  "resume_en": "Tele2 AB (publ) provides fixed and mobile connectivity and entertainment services in Sweden, Lithuania, Latvia, and Estonia. The company offers handset related data services, linear and streaming services, mobile telephony and data, fixed broadband and telephony, switch and contact center, cloud services, IT services, network services, workplace, video and collaboration, united communications, and security services. It also provides data network services, including dark fiber, dedicated wavelength, ethernet and IP VPN, and internet services; and unified communications comprising service provider, mobile virtual network operator, and carrier SIP-interconnect services. In addition, the company offers single and dual IMSI solutions for consumer and IoT applications; on-demand roaming services, such as subscription management, data plan management, real time charging, eSIM delivery, SIM management, and set up services; routing and termination solutions for international voice traffic; application-2-person messaging services; and value-added services comprising shortcodes and long numbers for businesses to have 2-way communication with their customers. Tele2 AB (publ) was formerly known as NetCom AB and changed its name to Tele2 AB (publ) in February 2001. The company was incorporated in 1990 and is headquartered in Kista, Sweden.",
+  "capitalisation": 113459380224,
+  "chiffre_affaires": 30279000064,
+  "ebitda": 12083000320,
+  "resultat_net": 10225999872,
+  "marge_nette": 0.33796,
+  "marge_operationnelle": 0.24654,
+  "croissance_ca": 0.022,
+  "croissance_bpa": 0.092,
+  "roe": 0.45128,
+  "cours_ref": 163.35,
+  "objectif": 170.0158,
+  "recommandation": "hold",
+  "nb_analystes": 19,
+  "dette_fp": 1.27922,
+  "per": 11.312327,
+  "per_prev": 24.712557,
+  "rendement_div": 0.06416132,
+  "beta": 0.379,
+  "devise_comptes": "SEK"
+ }
+}

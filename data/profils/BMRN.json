@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "BioMarin Pharmaceutical",
+  "url": "https://fr.wikipedia.org/wiki/BioMarin_Pharmaceutical",
+  "description_courte": "enterprise",
+  "langue": "fr",
+  "resume": "BioMarin Pharmaceutical est une entreprise de biotechnologie américaine produisant notamment la tétrahydrobioptérine et l'amifampridine. Elle est basée à Novato en Californie.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Biotechnology",
+  "siege": "San Rafael, United States",
+  "effectif": 3221,
+  "site": "https://www.biomarin.com",
+  "dirigeant": "Mr. Alexander  Hardy (President, CEO & Director)",
+  "resume_en": "BioMarin Pharmaceutical Inc., a biotechnology company, engages in the development and commercialization of therapies for life-threatening rare diseases and medical conditions in the United States, Europe, Latin America, the Middle East, the Asia Pacific, and internationally. The company's products include VIMIZIM, an enzyme replacement therapy for the treatment of mucopolysaccharidosis (MPS) IV type A, a lysosomal storage disorder; VOXZOGO, a once daily injection analog of c-type natriuretic peptide (CNP) for the treatment of achondroplasia; NAGLAZYME, a recombinant form of N- acetylgalactosamine 4-sulfatase for patients with MPS VI; and PALYNZIQ, a PEGylated recombinant phenylalanine (Phe) ammonia lyase enzyme delivered through subcutaneous injection to reduce blood Phe concentrations. It also develops BRINEURA, a recombinant human tripeptidyl peptidase 1 for the treatment of patients with ceroid lipofuscinosis type 2, a form of Batten disease; ALDURAZYME, a purified protein designed to be identical to a naturally occurring form of the human enzyme alpha-L-iduronidase; and KUVAN, a proprietary synthetic oral form of 6R-BH4 that is used to treat patients with phenylketonuria, an inherited metabolic disease. The company's products under development include BMN 333, a longer-acting CNP for the treatment of multiple growth disorders, such as achondroplasia and hypochondroplasia; and BMN 351, an oligonucleotide for the treatment of duchenne muscular dystrophy.",
+  "capitalisation": 12903944192,
+  "chiffre_affaires": 3655127040,
+  "ebitda": 854987008,
+  "resultat_net": -19115000,
+  "marge_nette": -0.0052300002,
+  "marge_operationnelle": 0.16344999,
+  "croissance_ca": 0.32,
+  "roe": -0.0031,
+  "cours_ref": 66.62,
+  "objectif": 89.47963,
+  "recommandation": "buy",
+  "nb_analystes": 27,
+  "dette_fp": 0.66979,
+  "per_prev": 10.583709,
+  "rendement_div": 0.0,
+  "beta": 0.184,
+  "devise_comptes": "USD"
+ }
+}

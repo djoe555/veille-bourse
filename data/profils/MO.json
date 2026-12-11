@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Altria",
+  "url": "https://fr.wikipedia.org/wiki/Altria",
+  "description_courte": "entreprise américaine",
+  "langue": "fr",
+  "resume": "Altria (anciennement Philip Morris Companies Inc.) est une multinationale américaine, dont le titre faisait partie de l’indice Dow Jones jusqu’en février 2008. Le groupe, initialement fabricant des cigarettes Philip Morris et Marlboro dans le monde entier, a vu sa voilure réduite en 2008 après la séparation de sa filiale Philip Morris International. Son activité manufacturière dans le tabac est désormais limitée aux États-Unis. Il n'est également plus présent dans l'agroalimentaire depuis 2007, Kraft Foods (Mondelēz International depuis 2012), étant dorénavant indépendant. La dénomination Altria est apparue officiellement le 27 janvier 2003 afin de remplacer le nom du conglomérat financier Philip Morris Companies, Inc, pour lui donner un sens large pour représenter les activités de production alimentaire du groupe, sens non connoté à la fabrication des cigarettes Marlboro, qui sont l’origine de la société.",
+  "activites": [
+   {
+    "titre": "Secteurs d'activité",
+    "texte": "Le groupe est présent principalement dans l'industrie du tabac (uniquement aux États-Unis depuis la séparation de Philip Morris International) avec les filiales Philip Morris USA, John Middleton, U.S. Smokeless Tobacco Company."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Tobacco",
+  "siege": "Richmond, United States",
+  "effectif": 5900,
+  "site": "https://www.altria.com",
+  "dirigeant": "Mr. Salvatore  Mancuso (CEO & Director)",
+  "resume_en": "Altria Group, Inc., through its subsidiaries, manufactures and sells smokeable and oral tobacco products in the United States. It offers cigarettes primarily under the Marlboro brand; large cigars and pipe tobacco under the Black & Mild brand; moist smokeless tobacco and oral tobacco products under the Copenhagen, Skoal, Red Seal, and Husky brands; oral nicotine pouches under the on! brand; and e-vapor products under the NJOY ACE brand. The company sells its products to distributors, as well as large retail organizations, such as chain stores. Altria Group, Inc. was founded in 1822 and is headquartered in Richmond, Virginia.",
+  "capitalisation": 128616939520,
+  "chiffre_affaires": 20633999360,
+  "ebitda": 12862999552,
+  "resultat_net": 8096000000,
+  "marge_nette": 0.39333,
+  "marge_operationnelle": 0.61244,
+  "croissance_ca": 0.036,
+  "croissance_bpa": 0.067,
+  "cours_ref": 77.32,
+  "objectif": 74.42857,
+  "recommandation": "hold",
+  "nb_analystes": 7,
+  "per": 15.942268,
+  "per_prev": 13.001404,
+  "rendement_div": 0.054607943,
+  "beta": 0.469,
+  "devise_comptes": "USD"
+ }
+}

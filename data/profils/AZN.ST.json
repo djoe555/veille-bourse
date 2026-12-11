@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "AstraZeneca",
+  "url": "https://fr.wikipedia.org/wiki/AstraZeneca",
+  "description_courte": "entreprise britannique",
+  "langue": "fr",
+  "resume": "AstraZeneca est un groupe pharmaceutique suédo-britannique, né de la fusion en avril 1999 du suédois Astra et du britannique Zeneca et dirigé par le Français Pascal Soriot depuis 2012.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Drug Manufacturers - General",
+  "siege": "Cambridge, United Kingdom",
+  "effectif": 96100,
+  "site": "https://www.astrazeneca.com",
+  "dirigeant": "Mr. Pascal Claude Roland Soriot D.V.M., M.B.A. (CEO & Executive Director)",
+  "resume_en": "AstraZeneca PLC, a biopharmaceutical company, focuses on the discovery, development, manufacture, and commercialization of prescription medicines. The company offers Imjudo, Datroway, Iressa, Tagrisso, Imfinzi, Lynparza, Calquence, Enhertu, Orpathys, Truqap, Zoladex, Faslodex, Crestor, Andexxa, Onglyza, Symlin, XIGDUO XR, Atacand, Atacand HCT, Atacand Plus, Farxiga/Forxiga, Plendil, Modip, Splendil, Munobal, Flodil, Tenormin, Tenormine, Prenormine, Atenol, Zestril, Brilinta/Brilique, Komboglyze, Qtern, Wainua, Byetta, Lokelma, Seloken ZOK, Toprol-XL, Betaloc ZOK, XIGDUO, Accolate, Accoleit, Vanticon, Bricanyl Respules, Eklira Genuair/Tudorza/Bretaris, Pulmicort Turbuhaler, Symbicort Turbuhaler, Airsupra, Bricanyl Turbuhaler, Fasenra, Rhinocort, Tezspire, Bevespi Aerosphere, Daliresp/Daxas, Oxis Turbuhaler, Saphnelo, Breztri Aerosphere, Duaklir Genuair, Pulmicort Respules, and Symbicort pMDI. It also provides Beyfortus, Kavigale, Evusheld, Fluenz/FluMist, Synagis, Kanuma, Ultomiris, Koselugo, Voydeya, Soliris, Strensiq, Nexium, and other medicines. The company offers its products for ocology, cardiovascular, renal and metabolism, respiratory & immunology, vaccines and immune, and therapies for rare diseases. It serves primary and specialty care physicians through distributors and local representative offices in the United Kingdom, USA, rest of Europe, Asia, Africa, and Australasia.",
+  "capitalisation": 2968469897216,
+  "chiffre_affaires": 62384001024,
+  "ebitda": 21280000000,
+  "resultat_net": 11029999616,
+  "marge_nette": 0.17681,
+  "marge_operationnelle": 0.25803,
+  "croissance_ca": 0.067,
+  "croissance_bpa": 0.235,
+  "roe": 0.22568001,
+  "cours_ref": 1914.0,
+  "objectif": 2157.4185,
+  "recommandation": "strong_buy",
+  "nb_analystes": 3,
+  "dette_fp": 0.66247,
+  "per": 28.58423,
+  "per_prev": 170.03252,
+  "rendement_div": 0.0016705457,
+  "beta": 0.16,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "BXP, Inc.",
+  "url": "https://en.wikipedia.org/wiki/BXP,_Inc.",
+  "description_courte": "Real estate company",
+  "langue": "en",
+  "resume": "BXP, Inc. (formerly Boston Properties, Inc.) is a publicly traded real estate investment trust which invests in premier workplaces in Boston, Los Angeles, New York City, San Francisco, Seattle, and Washington, D.C. As of December 31, 2023, the company owned or had interests in 188 commercial real estate properties, aggregating approximately 53.3 million net rentable square feet.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Office",
+  "siege": "Boston, United States",
+  "effectif": 826,
+  "site": "https://www.bxp.com",
+  "dirigeant": "Mr. Owen David Thomas (CEO & Chairman of the Board)",
+  "resume_en": "BXP, Inc. is the largest publicly traded developer, owner, and manager of premier workplaces in the United States. It is concentrated in six dynamic gateway markets - Boston, Los Angeles, New York, San Francisco, Seattle, and Washington, DC. BXP has delivered places that power progress for our clients and communities for more than 55 years. BXP is a fully integrated real estate company, organized as a real estate investment trust (REIT). As of June 30, 2026, including properties owned by joint ventures, BXP's portfolio totals 50.6 million square feet and 162 properties, including six properties under construction/redevelopment. BXP's portfolio consists of 141 office properties, 13 retail properties, seven residential properties (including four residential properties under construction) and one hotel. BXP is well known for its in-house building management expertise and responsiveness to clients' needs. BXP holds a superior track record of developing premium Central Business District (CBD) office buildings, successful mixed-use complexes, suburban office centers and build-to-suit projects for a diverse array of creditworthy clients. BXP actively works to promote its growth and operations in a sustainable and responsible manner. BXP, Inc. was incorporated in 1970 in Delaware and is based in Massachusetts, Boston.",
+  "capitalisation": 11237686272,
+  "chiffre_affaires": 3235976960,
+  "ebitda": 1658919040,
+  "resultat_net": 532956000,
+  "marge_nette": 0.16469999,
+  "marge_operationnelle": 0.22659999,
+  "croissance_ca": 0.053,
+  "roe": 0.08957,
+  "cours_ref": 62.21,
+  "objectif": 72.35,
+  "recommandation": "buy",
+  "nb_analystes": 20,
+  "dette_fp": 2.22013,
+  "per": 18.62575,
+  "per_prev": 33.52735,
+  "rendement_div": 0.044261776,
+  "beta": 1.029,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Ametek",
+  "url": "https://fr.wikipedia.org/wiki/Ametek",
+  "description_courte": "entreprise américaine de fabrication d'instruments électroniques et d'appareils électromécaniques",
+  "langue": "fr",
+  "resume": "Ametek, Inc. (typographié AMETEK) est une entreprise américaine de fabrication d'instruments électroniques et d'appareils électromécaniques.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Industrial Machinery",
+  "siege": "Berwyn, United States",
+  "effectif": 22500,
+  "site": "https://www.ametek.com",
+  "dirigeant": "Mr. David A. Zapico (Chairman of the Board & CEO)",
+  "resume_en": "AMETEK, Inc. manufactures and sells electronic instruments (EIG) and electromechanical (EMG) devices in the United States and internationally. It operates through EIG and EMG segments. The company offers advanced instruments for the process, aerospace, power, and industrial markets; process and analytical instruments for the oil and gas, petrochemical, pharmaceutical, semiconductor, automation, and food and beverage industries; instruments to the laboratory equipment, ultra-precision manufacturing, medical, and test and measurement markets; power quality monitoring and metering devices, uninterruptible power supplies, programmable power and electromagnetic compatibility test equipment, and gas turbines sensors; dashboard instruments for heavy trucks and other vehicles; instrumentation and controls for food and beverage industries; and aircraft and engine sensors, embedded computing, monitoring, power supplies, fuel and fluid measurement, and data acquisition systems for aerospace and defense industry.",
+  "capitalisation": 51463544832,
+  "chiffre_affaires": 8191587840,
+  "ebitda": 2610917888,
+  "resultat_net": 1631154048,
+  "marge_nette": 0.19913,
+  "marge_operationnelle": 0.26591,
+  "croissance_ca": 0.173,
+  "croissance_bpa": 0.156,
+  "roe": 0.1468,
+  "cours_ref": 224.42,
+  "objectif": 286.05264,
+  "recommandation": "buy",
+  "nb_analystes": 19,
+  "dette_fp": 0.59564,
+  "per": 31.653032,
+  "per_prev": 23.21451,
+  "rendement_div": 0.0056132358,
+  "beta": 0.97,
+  "devise_comptes": "USD"
+ }
+}

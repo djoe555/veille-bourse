@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Avantor",
+  "url": "https://en.wikipedia.org/wiki/Avantor",
+  "description_courte": "U.S. chemical company",
+  "langue": "en",
+  "resume": "Avantor, Inc. is an American biotechnology, chemicals, and pharmaceutical company headquartered in Radnor, Pennsylvania. Established in 1904 as J.T. Baker, the company changed its name to Avantor in 2010. Avantor went public in 2019 and is now listed on the New York Stock Exchange under the symbol “AVTR”.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Instruments & Supplies",
+  "siege": "Radnor, United States",
+  "effectif": 13500,
+  "site": "https://www.avantorsciences.com",
+  "dirigeant": "Mr. Emmanuel  Ligner (President, CEO & Director)",
+  "resume_en": "Avantor, Inc. engages in the provision of mission-critical products and services to customers in the biopharma, healthcare, education and government, advanced technologies, and applied materials industries in the Americas, Europe, Asia, the Middle East, and Africa. The company offers materials and consumables, such as purity chemicals and reagents, lab products and supplies, formulated silicone materials, customized excipients, customized single-use assemblies, process chromatography resins and columns, analytical sample prep kits, education and microbiology products, clinical trial kits, and fluid handling tips. It also provides equipment and instrumentation products, including filtration systems, virus inactivation systems, incubators, analytical instruments, evaporators, ultra-low-temperature freezers, biological safety cabinets, peristaltic pumps, and critical environment supplies. In addition, the company offers services and specialty procurements comprising onsite lab and production, equipment, procurement and sourcing, and biopharmaceutical material scale-up and development services. Further, it provides scientific research support services, such as DNA extraction, bioreactor servicing, clinical and biorepository, compound management, cleanroom control, monitoring, maintenance, and sanitization services. The company was founded in 1904 and is headquartered in Radnor, Pennsylvania.",
+  "capitalisation": 9168141312,
+  "chiffre_affaires": 6635599872,
+  "ebitda": 947600000,
+  "resultat_net": 337200000,
+  "marge_nette": 0.050819997,
+  "marge_operationnelle": 0.079629995,
+  "croissance_ca": 0.046,
+  "roe": 0.05913,
+  "cours_ref": 13.53,
+  "objectif": 16.67857,
+  "recommandation": "hold",
+  "nb_analystes": 14,
+  "dette_fp": 0.63123,
+  "per": 27.612244,
+  "per_prev": 15.254351,
+  "rendement_div": 0.0,
+  "beta": 0.957,
+  "devise_comptes": "USD"
+ }
+}

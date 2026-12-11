@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Groupe Schindler",
+  "url": "https://fr.wikipedia.org/wiki/Groupe_Schindler",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Le groupe Schindler est une entreprise industrielle suisse. Fondé en Suisse en 1874, le groupe est le leader mondial des escaliers mécaniques et trottoirs roulants, et le second pour les ascenseurs. La société déclare être implantée dans plus de cent pays sur tous les continents avec plus de 67 300 salariés en décembre 2025.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Industrial Machinery",
+  "siege": "Hergiswil, Switzerland",
+  "effectif": 68153,
+  "site": "https://group.schindler.com",
+  "dirigeant": "Ms. Carla D. F. De Geyseleer (Chief Financial Officer & Deputy CEO)",
+  "resume_en": "Schindler Holding AG engages in the production, installation, maintenance, and modernization of elevators, escalators, and moving walks worldwide. It offers Schindler PORT, a transit management system; CleanMobility solutions; Schindler R.I.S.E, a robotic installation system; Schindler MetaCore which enables buildings to be repurposed and their functionality to be reconfigured; Schindler CLIMB Lift, a self-climbing system; Schindler X8; Digital Twin; and BuildingMinds, a cloud based SaaS platform that lets users monitor the performance of a real estate portfolio. In addition, the company provides digital services; and Building Information Modeling which provides traceability and insights throughout the project life cycle, including planning, design, construction, operation, and maintenance. The company was founded in 1874 and is headquartered in Hergiswil, Switzerland.",
+  "capitalisation": 31167143936,
+  "chiffre_affaires": 10954000384,
+  "ebitda": 1594499968,
+  "resultat_net": 1071000000,
+  "marge_nette": 0.097770005,
+  "marge_operationnelle": 0.13055,
+  "croissance_ca": 0.062,
+  "croissance_bpa": 0.191,
+  "roe": 0.22989,
+  "cours_ref": 287.5,
+  "objectif": 301.66666,
+  "recommandation": "hold",
+  "nb_analystes": 12,
+  "per": 29.396729,
+  "per_prev": 24.978409,
+  "rendement_div": 0.0,
+  "beta": 0.779,
+  "devise_comptes": "CHF"
+ }
+}

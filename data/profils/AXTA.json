@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Axalta",
+  "url": "https://en.wikipedia.org/wiki/Axalta",
+  "description_courte": "Coatings company headquartered in Philadelphia",
+  "langue": "en",
+  "resume": "Axalta Coating Systems Ltd., also known as simply Axalta, is an American company specializing in coatings in a wide variety of industrial applications, materials and sectors, including automotive paints. The company is based in Philadelphia, Pennsylvania, and incorporated in Bermuda. Axalta develops and manufactures coatings for light and commercial vehicles, industrial, and refinish applications. The firm does business in 130 countries, has nearly 13,000 employees, and has more than 100,000 customers. Axalta traces its origins to the German firm Herberts Gmbh, which began in 1866 coating carriages before moving to automotive painting. Through later mergers the company became DuPont Performance Coatings (DPC), part of the American DuPont chemical empire, and was rebranded as Axalta Coating Systems after being purchased by The Carlyle Group in 2013. Axalta went public on the New York Stock Exchange in November 2014 and since then has become fully independent. Carlyle Group exited their last ownership stake in Axalta in 2015. The company was the sponsor of four-time NASCAR champion Jeff Gordon and the No. 24 Hendrick Motorsports car, a relationship which dated back to Gordon's first NASCAR Cup Series race in 1992. Axalta currently sponsors William Byron in the No. 24 car.",
+  "activites": [
+   {
+    "titre": "Products",
+    "texte": "Among Axalta's oldest products are Standox and Spies Hecker. Cromax, a water-based product, and the industrial paints Nap-Gard, a powder coating for oil and gas pipeline companies, and Voltatex for electrical insulation, were introduced in the 1990s. Other products made by Axalta include Abcite thermoplastic powder coatings, Alesta thermoplastic and thermosetting powder coatings, AquaEC water based electrocoating, Audurra abrasives and tools for vehicle bodywork in Australia, Europe and Korea, Centari three component Acrylic Enamel topcoat, Challenger affordable compact refinishing system for bodyshops, Harmonized Coating Technologies light vehicle OEM coatings, Imron for industrial vehicle application, and Nason finishing system for time and budget limited automotive refinishers."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Specialty Chemicals",
+  "siege": "Philadelphia, United States",
+  "effectif": 12100,
+  "site": "https://www.axalta.com",
+  "dirigeant": "Mr. Chrishan Anthon Sebastian Villavarayan (CEO, President & Director)",
+  "resume_en": "Axalta Coating Systems Ltd., through its subsidiaries, manufactures, markets, and distributes high-performance coatings systems in North America, Europe, the Middle East, Africa, the Asia Pacific, and Latin America. The company operates through two segments, Performance Coatings and Mobility Coatings. It also offers water and solvent-borne products and systems to repair damaged vehicles for independent body shops, multi-shop operators, and original equipment manufacturers (OEM) dealership body shops. In addition, the company provides functional and decorative liquid, and powder coatings for building materials, cabinet, wood and luxury vinyl flooring, and furniture applications under the Imron Industrial, Tufcote Industrial, Corlar Industrial, Strenex Industrial, PercoTop, Voltatex, AquaEC, Durapon, Hydropon, UNRIVALED, Ceranamel, Alesta, Teodur, Nap-Gard, Abcite, and Plascoat brands. Further, it develops and supplies electrocoat, primer, the basecoat, and clearcoat products for OEMs of light and commercial vehicles; and coatings systems for various commercial applications, including HDT, MDT, bus, rail, motorcycles, marine and aviation, trailers, recreational vehicles, and personal sport vehicles under the Imron, Imron Elite, Centari, Rival, Corlar epoxy undercoats, and AquaEC brands.",
+  "capitalisation": 7936793088,
+  "chiffre_affaires": 5173000192,
+  "ebitda": 909000000,
+  "resultat_net": 334000000,
+  "marge_nette": 0.064569995,
+  "marge_operationnelle": 0.12933,
+  "croissance_ca": 0.018,
+  "croissance_bpa": -0.137,
+  "roe": 0.13424,
+  "cours_ref": 37.08,
+  "objectif": 39.88235,
+  "recommandation": "buy",
+  "nb_analystes": 17,
+  "dette_fp": 1.12341,
+  "per": 23.769234,
+  "per_prev": 13.858989,
+  "rendement_div": 0.0,
+  "beta": 1.206,
+  "devise_comptes": "USD"
+ }
+}

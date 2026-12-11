@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Ares Management",
+  "url": "https://fr.wikipedia.org/wiki/Ares_Management",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Ares Management Corporation est une société d'investissement alternatif américaine. Fondée en 1997 la société a son siège à Los Angeles avec des bureaux en Amérique du Nord, en Europe et en Asie. Au 30 septembre 2025, Ares avait 596 milliards de dollars d'actifs sous gestion et comptait 4 270 employés à travers le monde.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Asset Management",
+  "siege": "Los Angeles, United States",
+  "effectif": 4393,
+  "site": "https://www.ares.com",
+  "dirigeant": "Mr. Michael J. Arougheti (Co-Founder, Partner, CEO & Director)",
+  "resume_en": "Ares Management Corporation operates as an alternative asset manager. Its Direct Lending Group segment provides financing solutions to small-to-medium sized companies. The company's Private Equity Group segment specializes in early venture, turnaround, mid venture, late venture, recapitalization, growth capital, middle market, mezzanine, distressed and growth buyouts. The firm seeks to invest in healthcare, services, energy, industrials and consumer. The firm seeks to takes majority, minority and shared-control investments primarily in under-capitalized companies in North America, Europe, Asia Pacific, Southeast Asia and Australia. Its Real Estate Group segment invests in new developments and the repositioning of assets, with a focus on control or majority-control investments; and originates and invests in a range of self-originated financing opportunities for middle-market owners and operators of commercial real estate. The firm prefers to invest between $1 million and $500 million in companies having EBITDA between $10 million and $250 million and debt investment value between $10 million and $100 million. Ares Management Corporation was founded in 1997 and is based in Los Angeles, California with additional offices in North America, Europe and Asia.",
+  "capitalisation": 42573385728,
+  "chiffre_affaires": 4980667904,
+  "resultat_net": 281732000,
+  "marge_nette": 0.086899996,
+  "marge_operationnelle": 0.07182,
+  "croissance_ca": -0.187,
+  "croissance_bpa": -0.819,
+  "roe": 0.11063,
+  "cours_ref": 128.25,
+  "objectif": 148.19048,
+  "recommandation": "buy",
+  "nb_analystes": 21,
+  "dette_fp": 1.67167,
+  "per": 105.12295,
+  "per_prev": 18.324465,
+  "rendement_div": 0.03844724,
+  "beta": 1.466,
+  "devise_comptes": "USD"
+ }
+}

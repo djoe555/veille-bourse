@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Acuity Brands",
+  "url": "https://en.wikipedia.org/wiki/Acuity_Brands",
+  "description_courte": "Industrial company",
+  "langue": "en",
+  "resume": "Acuity Inc. is an industrial technology company headquartered in Atlanta, Georgia, with operations throughout North America and in Europe and Asia. As of 2024 the company has approximately 12,000 employees and recorded net sales of $3.84 billion for the fiscal year. In terms of market share, Acuity Brands is the largest lighting manufacturer in North America.",
+  "activites": [
+   {
+    "titre": "Products",
+    "texte": "The firm's products include luminaires, lighting controls, building system controllers, prismatic skylights, drivers, power supplies and integrated systems for indoor and outdoor applications in commercial, industrial, institutional, infrastructure and residential spaces. They include recessed, surface, suspended, downlight, decorative, track and emergency indoor luminaires as well as outdoor lighting for street and roadway, parking, flood, landscape, site, area and underwater applications. It also provides digital networked lighting, building management and IoT. modular wiring, LED drivers, photo controls, occupancy sensors, dimming panels, relay panels, integrated lighting control systems, and products and services related to networked technology, building automation and building analytics."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Electrical Equipment & Parts",
+  "siege": "Atlanta, United States",
+  "effectif": 13900,
+  "site": "https://www.acuityinc.com",
+  "dirigeant": "Mr. Neil M. Ashe (Chairman, President & CEO)",
+  "resume_en": "Acuity Inc. provides lighting, lighting controls, building management system, and an audio, video, and control platform in the United States and internationally. It operates through Acuity Brands Lighting (ABL) and Acuity Intelligent Spaces (AIS) segments. The ABL segment provides lighting solutions and luminaires with advanced electronics under the Aculux, American Electric Lighting, Cyclone, Dark to Light, eldoLED, Eureka, Fresco, Gotham, Holophane, Hydrel, IOTA, Juno, Lithonia Lighting, Luminis, Mark Architectural Lighting, Nightingale, nLight, Peerless, RELOC Wiring Solutions, and SensorSwitch brand names. This segment serves electrical distributors, consumer retailers, large corporate accounts, and original equipment manufacturer customers. The AIS segment offers Distech Controls intelligent Building Management Systems (BMS), such as products for controlling heating, ventilation, air conditioning, lighting, shades, refrigeration, and building access that prioritize end-user outcomes; Q-SYS, a full-stack audio, video, and control platform, and QSC Audio, an audio technology for live entertainers and sound reinforcement professionals. This segment serves retail stores, airports, universities, enterprise campuses, sports venues, themed entertainment, and hospitality sectors through system integrators. It offers its products and solutions under the Atrius, Distech Controls, and QSC brands. Acuity Inc. was formerly known as Acuity Brands, Inc.",
+  "capitalisation": 9171758080,
+  "chiffre_affaires": 4641800192,
+  "ebitda": 838800000,
+  "resultat_net": 531300000,
+  "marge_nette": 0.11446,
+  "marge_operationnelle": 0.14701,
+  "croissance_ca": 0.029,
+  "croissance_bpa": 0.557,
+  "roe": 0.18645,
+  "cours_ref": 308.86,
+  "objectif": 370.16666,
+  "recommandation": "buy",
+  "nb_analystes": 6,
+  "dette_fp": 0.27196000000000004,
+  "per": 18.019836,
+  "per_prev": 13.233075,
+  "rendement_div": 0.0023457014,
+  "beta": 1.234,
+  "devise_comptes": "USD"
+ }
+}

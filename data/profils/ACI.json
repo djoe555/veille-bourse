@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Albertsons",
+  "url": "https://fr.wikipedia.org/wiki/Albertsons",
+  "description_courte": "entreprise américaine de grande distribution",
+  "langue": "fr",
+  "resume": "Albertsons est une entreprise américaine de grande distribution qui opère des supermarchés dans l’Ouest des États-Unis.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Grocery Stores",
+  "siege": "Boise, United States",
+  "effectif": 270000,
+  "site": "https://www.albertsonscompanies.com",
+  "dirigeant": "Ms. Susan D. Morris (CEO & Director)",
+  "resume_en": "Albertsons Companies, Inc., through its subsidiaries, operates in the food and drug retail industry in the United States. The company's food and drug retail stores offer grocery products, general merchandise, health and beauty care products, pharmacy, vaccines, fuel, and other items and services. It also operates stores under various banners, including Albertsons, Safeway, Vons, Pavilions, Randalls, Tom Thumb, Carrs, Jewel-Osco, ACME, Shaw's, Star Market, United Supermarkets, Market Street, Haggen, Kings Food Markets, and Balducci's Food Lovers Market; and in-store pharmacies and branded coffee shops, fuel centers, distribution centers, and manufacturing facilities, as well as various digital platforms. Albertsons Companies, Inc. was founded in 1860 and is headquartered in Boise, Idaho.",
+  "capitalisation": 5664608256,
+  "chiffre_affaires": 83212197888,
+  "ebitda": 3424000000,
+  "resultat_net": -51300000,
+  "marge_nette": -0.00062,
+  "marge_operationnelle": 0.01887,
+  "croissance_ca": -0.001,
+  "croissance_bpa": -0.646,
+  "roe": -0.022739999,
+  "cours_ref": 12.04,
+  "objectif": 14.11765,
+  "recommandation": "hold",
+  "nb_analystes": 17,
+  "dette_fp": 11.107470000000001,
+  "per_prev": 7.2834625,
+  "rendement_div": 0.051364366,
+  "beta": 0.243,
+  "devise_comptes": "USD"
+ }
+}

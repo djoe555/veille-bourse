@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "AT&T",
+  "url": "https://fr.wikipedia.org/wiki/AT%26T",
+  "description_courte": "entreprise américaine de télécommunication",
+  "langue": "fr",
+  "resume": "AT&T Inc. est le plus grand fournisseur de services téléphoniques locaux et longues distances et de xDSL des États-Unis et le 2e opérateur de services mobiles. Le siège social mondial d'AT&T est basé à Dallas, au Texas. Anciennement SBC Communications, Inc., la compagnie a abandonné son nom commercial pour prendre la célèbre appellation AT&T et le symbole T sur le marché boursier (pour « téléphone ») après son acquisition d'AT&T Corporation en 2005. Elle était, d'après le Forbes Global 2000 de 2017, la onzième entreprise mondiale. Sa filiale AT&T Mobility est l'un des 2 plus gros fournisseurs de téléphonie mobile aux États-Unis (avec Verizon Wireless). Depuis l'éclatement de l'American Telephone and Telegraph Company en 1984, la plupart des compagnies en ont profité pour se développer (les Baby Bells) et fusionner en trois principaux groupes américains de télécommunications : Verizon, AT&T Inc et Qwest (devenu CenturyLink en 2010). Ces groupes ont été formés à partir d'anciennes composantes de l'American Telephone and Telegraph Company. Pour la nouvelle AT&T, cela inclut principalement certaines Bell Operating Companies et la division longue distance.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Communication Services",
+  "industrie": "Telecom Services",
+  "siege": "Dallas, United States",
+  "effectif": 133030,
+  "site": "https://www.att.com",
+  "dirigeant": "Mr. John T. Stankey (CEO, President & Chairman)",
+  "resume_en": "AT&T Inc. provides telecommunications and technology services worldwide. It operates through two segments, Communications and Latin America. The Communications segment offers wireless voice and data communications services; and sells handsets, wireless data cards, wireless computing devices, carrying cases/protective covers, and wireless chargers through its own company-owned stores, agents, and third-party retail stores. It also provides AT&T Dedicated Internet, fiber ethernet and broadband, fixed wireless, and hosted and managed professional services; and copper-based voice and data, Virtual Private Networks (VPN), wholesale, outsourcing, and IP, as well as customer premises equipment for multinational corporations, small and mid-sized businesses, governmental, and wholesale customers. In addition, this segment offers broadband services, including fiber connections, legacy telephony voice communication services, and other VoIP services and equipment to residential customers. This segment markets its communications services and products under the AT&T, AT&T Business, Cricket, AT&T PREPAID, AT&T Fiber, and AT&T Internet Air brand names. Its Latin America segment provides postpaid and prepaid wireless services in Mexico under the AT&T and Unefon brand names, as well as sells smartphones through its stores, agents and third-party retail stores. The company was formerly known as SBC Communications Inc. and changed its name to AT&T Inc. in 2005. AT&T Inc.",
+  "capitalisation": 151368564736,
+  "chiffre_affaires": 128852000768,
+  "ebitda": 45940998144,
+  "resultat_net": 13093999616,
+  "marge_nette": 0.101940006,
+  "marge_operationnelle": 0.22593,
+  "croissance_ca": 0.053,
+  "croissance_bpa": -0.904,
+  "roe": 0.11613,
+  "cours_ref": 22.47,
+  "objectif": 27.26087,
+  "recommandation": "buy",
+  "nb_analystes": 23,
+  "dette_fp": 1.44768,
+  "per": 12.016043,
+  "per_prev": 8.675139,
+  "rendement_div": 0.049708914,
+  "beta": 0.461,
+  "devise_comptes": "USD"
+ }
+}

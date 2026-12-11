@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Ball Corporation",
+  "url": "https://fr.wikipedia.org/wiki/Ball_Corporation",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Ball Corporation est une entreprise américaine d'emballage basée dans le Colorado. Elle est spécialisée dans l'emballage métallique comme les cannettes ou ceux des aérosols. Ball Corporation se classait en 2023 au 54e rang mondial pour la production d'armement.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Packaging & Containers",
+  "siege": "Westminster, United States",
+  "effectif": 16000,
+  "site": "https://www.ball.com",
+  "dirigeant": "Mr. Ronald J. Lewis (CEO & Director)",
+  "resume_en": "Ball Corporation supplies aluminum packaging products for the beverage, personal care, and household products industries in the United States, Brazil, and internationally. The company manufactures and sells aluminum beverage containers to fillers of carbonated soft drinks, beer, energy drinks, and other beverages. It manufactures and sells extruded aluminum aerosol containers, recloseable aluminum bottles, aluminum cups, and aluminum slugs. The company was founded in 1880 and is headquartered in Westminster, Colorado.",
+  "capitalisation": 16650850304,
+  "chiffre_affaires": 15134999552,
+  "ebitda": 2096000000,
+  "resultat_net": 529000000,
+  "marge_nette": 0.035150003,
+  "marge_operationnelle": 0.0958,
+  "croissance_ca": 0.239,
+  "roe": 0.094890006,
+  "cours_ref": 63.97,
+  "objectif": 73.0,
+  "recommandation": "buy",
+  "nb_analystes": 13,
+  "dette_fp": 1.33084,
+  "per": 32.47208,
+  "per_prev": 14.289577,
+  "rendement_div": 0.012206286,
+  "beta": 0.939,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Engineering & Construction",
+  "siege": "Stockholm, Sweden",
+  "effectif": 26493,
+  "site": "https://www.skanska.com/group",
+  "dirigeant": "Mr. Anders  Danielsson (President & CEO)",
+  "resume_en": "Skanska AB (publ) operates as a construction and project development company in the Nordics, Europe, and the United States. It operates through four segments: Construction, Residential Development, Commercial Property Development, and Investment Properties. The Construction segment builds social infrastructure, including schools, hospitals, healthcare, and judicial buildings; mass transit comprising rails, subways, and airports; highways, bridges, and tunnels; data centers and advanced tech manufacturing buildings/facilities; energy; defense-related buildings and infrastructure; offices, manufacturing, and other commercial buildings; and residential multifamily buildings. Its Residential Development segment develops and builds single and multifamily homes. The Commercial Property Development segment initiates, develops, leases, and divests in offices, life-science, and logistics and commercial warehouses, as well as residential rental properties. Its Investment Properties segment invests and manages office properties. The company was formerly known as Skånska Cementgjuteriet and changed its name to Skanska AB (publ) in December 1983. Skanska AB (publ) was founded in 1887 and is headquartered in Stockholm, Sweden.",
+  "capitalisation": 128677675008,
+  "chiffre_affaires": 178254004224,
+  "ebitda": 9303000064,
+  "resultat_net": 6830000128,
+  "marge_nette": 0.03832,
+  "marge_operationnelle": 0.041490003,
+  "croissance_ca": 0.097,
+  "croissance_bpa": 0.187,
+  "roe": 0.11013,
+  "cours_ref": 311.0,
+  "objectif": 297.75,
+  "recommandation": "buy",
+  "nb_analystes": 8,
+  "dette_fp": 0.24328,
+  "per": 18.905775,
+  "per_prev": 18.446026,
+  "rendement_div": 0.026645768,
+  "beta": 0.768,
+  "devise_comptes": "SEK"
+ }
+}

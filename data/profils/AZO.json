@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "AutoZone",
+  "url": "https://en.wikipedia.org/wiki/AutoZone",
+  "description_courte": "American automotive parts company",
+  "langue": "en",
+  "resume": "AutoZone, Inc., doing business as AutoZone (and formerly known as Auto Shack from 1979 to 1987), is an American retailer of aftermarket automotive parts and accessories – the largest in the United States. Founded in 1979, AutoZone has 7,140 stores across the United States, Mexico, Puerto Rico, Brazil, and the US Virgin Islands. The company is based in Memphis, Tennessee.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Auto Parts",
+  "siege": "Memphis, United States",
+  "effectif": 79200,
+  "site": "https://www.autozone.com",
+  "dirigeant": "Mr. Philip B. Daniele III (CEO, President & Director)",
+  "resume_en": "AutoZone, Inc. operates as a retailer and distributor of automotive replacement parts and accessories in the Americas. The company offers a product line for cars, sport utility vehicles, vans, and light duty trucks, including new and remanufactured automotive hard parts, maintenance items, accessories, and non-automotive products. It also provides failure products, such as A/C compressors, batteries and accessories, bearings, belts and hoses, calipers, chassis, clutches, CV axles, engines, fuel pumps, fuses, ignition, lighting, mufflers, radiators, starters and alternators, thermostats, tire repair, and water pumps. In addition, the company offers maintenance products, including antifreeze and windshield washer fluid; brake drums, rotors, shoes, and pads; chemicals, including brake and power steering fluid, and oil and fuel additives; oil and transmission fluid; oil, cabin, air, fuel, and transmission filters; oxygen sensors; paint and accessories; refrigerant and accessories; shock absorbers and struts; spark plugs and wires; and windshield wipers. Further, it provides air fresheners, cell phone accessories, drinks and snacks, floor mats and seat covers, interior and exterior accessories, mirrors, performance products protectants and cleaners, sealants and adhesives, steering wheel covers, tools, towing, vehicle entertainment systems, and wash and wax.",
+  "capitalisation": 50384105472,
+  "chiffre_affaires": 20671459328,
+  "ebitda": 4418037248,
+  "resultat_net": 2657713920,
+  "marge_nette": 0.12857,
+  "marge_operationnelle": 0.17952,
+  "croissance_ca": 0.072,
+  "croissance_bpa": 0.208,
+  "cours_ref": 3162.05,
+  "objectif": 3631.36,
+  "recommandation": "buy",
+  "nb_analystes": 25,
+  "per": 19.878355,
+  "per_prev": 16.762394,
+  "rendement_div": 0.0,
+  "beta": 0.361,
+  "devise_comptes": "USD"
+ }
+}

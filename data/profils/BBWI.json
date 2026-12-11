@@ -1,0 +1,46 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Bath & Body Works (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Bath_%26_Body_Works_(entreprise)",
+  "description_courte": "groupe américain",
+  "langue": "fr",
+  "resume": "Bath & Body Works, Inc., anciennement Limited Brands ou The Limited, Inc., est un groupe américain basé à Columbus, dans l'Ohio. En 2009, il annonçait 9,04 milliards de dollars américains de revenus pour l'année fiscale précédente. Elle détient l'enseigne américaine du même nom, Bath & Body Works. En mars 2021, Limited Brands a annoncé son intention de scinder Victoria's Secret pour en faire une société cotée en bourse indépendante, puis d'adopter le nom de son enseigne principale, Bath & Body Works. Le 3 août 2021, la scission est effective.",
+  "activites": [
+   {
+    "titre": "Marques",
+    "texte": "Limited Brands revend actuellement les marques suivantes : Bath & Body Works The White Barn Candle Company"
+   },
+   {
+    "titre": "Marques revendues",
+    "texte": "Lane Bryant : vendu en 2001 à Charming Shoppes Abercrombie & Fitch : rachetée par The Limited en 1988 et introduite en bourse sous le symbole NYSE : ANF en 1996 Lerner : vendu et devenu New York and Company The Limited Too : scindée en 1999 et rebaptisée JusticeGalyan's T ; a fusionné avec Victoria's Secret BeautyExpress le 15 mai 2007, Limited Brands a vendu une participation de 75 % dans Express à Golden Gate Capital Partners. The Limited : le 3 août 2007, Limited Brands a transféré 75 % de la propriété de sa chaîne phare The Limited à la société de rachat Sun Capital Partners ; en 2010, Sun Capital a racheté les actions restantes. La Senza : vendue à Regent en janvier 2019 Victoria's Secret : le 3 août 2021, le détaillant basé à Columbus s'est officiellement séparé en sa propre société."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Specialty Retail",
+  "siege": "Columbus, United States",
+  "effectif": 9071,
+  "site": "https://bbwinc.com",
+  "dirigeant": "Mr. Daniel  Heaf (CEO & Director)",
+  "resume_en": "Bath & Body Works, Inc. operates as a specialty retailer of personal care and home fragrance products. The company offers body and home fragrances, including 3-wick candles, home fragrance diffusers, fine fragrance mists, eau de parfum, body wash, hand soaps, body lotions, and body creams, as well as sanitizer and other products. It sells its products under the Bath & Body Works and other brand names through retail stores and e-commerce sites in the United States and Canada, as well as through international stores operated by partners under the franchise, license, and wholesale arrangements. The company was formerly known as L Brands, Inc. and changed its name to Bath & Body Works, Inc. in August 2021. Bath & Body Works, Inc. was founded in 1963 and is headquartered in Columbus, Ohio.",
+  "capitalisation": 3149370112,
+  "chiffre_affaires": 7192999936,
+  "ebitda": 1271000064,
+  "resultat_net": 742000000,
+  "marge_nette": 0.10316,
+  "marge_operationnelle": 0.14333001,
+  "croissance_ca": -0.011,
+  "croissance_bpa": -0.489,
+  "cours_ref": 15.92,
+  "objectif": 23.2,
+  "recommandation": "hold",
+  "nb_analystes": 15,
+  "per": 4.3977904,
+  "per_prev": 5.9678664,
+  "rendement_div": 0.04733728,
+  "beta": 1.369,
+  "devise_comptes": "USD"
+ }
+}

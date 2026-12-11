@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Paper & Paper Products",
+  "siege": "Sundsvall, Sweden",
+  "effectif": 3380,
+  "site": "https://www.sca.com",
+  "dirigeant": "Mr. Ulf  Larsson B.Sc., BSc Forestry (President, CEO & Director)",
+  "resume_en": "Svenska Cellulosa Aktiebolaget SCA (publ) operates in the forest business in Sweden, Germany, the United States, the United Kingdom, the rest of Europe, Asia, and internationally. It operates in five segments: Forest, Wood, Pulp, Containerboard, and Renewable Energy. The company offers various sawn wood products; wood solutions for industrial buildings comprising construction timber, outer panels, dimensionally planed timber, laths, base rafters, planks, and shaped timber products; wood solutions for merchants, including joists, battens, untreated and painted outer panels, as well as pressure-impregnated wood products; logistics services consisting of marine and land transportation services, such as forwarding services using RoRo vessels, container express, and road and rail; and wood pellets. It also provides pulp products comprising bleached softwood kraft pulp and chemical thermomechanical pulp; packaging paper/kraftliner products for consumer durables, electronics, hazardous goods, industrial products, fruit and vegetables, and frozen food; refined and unrefined solid biofuels, and liquid biofuels; and green products, such as tall oil, turpentine, district heating, and green electricity. In addition, the company engages in the management and harvesting of forest land, which includes the provision of hunting and fishing privileges; sourcing and transporting of timber; and wind power operations. It exports its products.",
+  "capitalisation": 75361345536,
+  "chiffre_affaires": 23338000384,
+  "ebitda": 3180000000,
+  "resultat_net": 2160000000,
+  "marge_nette": 0.09255,
+  "marge_operationnelle": 0.04756,
+  "croissance_ca": 0.082,
+  "croissance_bpa": -0.072,
+  "roe": 0.02095,
+  "cours_ref": 107.3,
+  "objectif": 125.35714,
+  "recommandation": "hold",
+  "nb_analystes": 14,
+  "dette_fp": 0.15124,
+  "per": 35.18033,
+  "per_prev": 16.20846,
+  "rendement_div": 0.02764977,
+  "beta": 0.401,
+  "devise_comptes": "SEK"
+ }
+}

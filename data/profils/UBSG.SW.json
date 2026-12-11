@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "UBS",
+  "url": "https://fr.wikipedia.org/wiki/UBS",
+  "description_courte": "banque suisse internationale",
+  "langue": "fr",
+  "resume": "UBS Group AG est un groupe bancaire international suisse, premier gestionnaire de fortune au monde, présent dans plus de 50 pays. Au 31 décembre 2024, UBS gérait environ 6 087 milliards de dollars d’actifs, soit près de 5 112 milliards de francs suisses. Elle demeure ainsi la première banque de gestion de fortune au monde en termes d’actifs sous gestion. UBS est présente dans l’ensemble des grands centres financiers mondiaux. À New York, Londres et Hong Kong, elle opère notamment des activités de banque d’investissement, tandis que Zurich, Genève, Singapour, Tokyo et Dubaï constituent des pôles majeurs pour ses activités de gestion de fortune. Stamford reste un centre stratégique pour les marchés de capitaux, en particulier pour les opérations de trading et de gestion de risques. À la suite de l’acquisition de Credit Suisse finalisée en 2023, UBS est devenue la première banque de gestion de fortune au monde. Le groupe emploie environ 108 648 collaborateurs à temps plein à travers plus de 50 pays (au 31 décembre 2024). En raison de sa taille, de son rayonnement mondial et de son interconnexion avec le système financier international, le Conseil de stabilité financière (Financial Stability Board) classe UBS comme une banque d’importance systémique mondiale (G-SIB), soumise à des exigences prudentielles renforcées.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Diversified",
+  "siege": "Zurich, Switzerland",
+  "effectif": 97593,
+  "site": "https://www.ubs.com",
+  "dirigeant": "Mr. Sergio P. Ermotti (Group CEO & President of the Group Executive Board)",
+  "resume_en": "UBS Group AG operates as a wealth manager and bank worldwide. It operates through five segments: Global Wealth Management, Personal & Corporate Banking, Asset Management, Investment Bank, and Non-Core and Legacy. The Global Wealth Management segment offers financial services, advice, and solutions; investment management, estate planning, and corporate advice services; and wealth management and banking products and services to private wealth and institutional customers. Its Personal & Corporate Banking segment provides banking, retirement, financing, investments, and strategic transactions to private, corporate, and institutional customers through its branch network and digital channels in Switzerland. The Asset Management segment offers diversified asset management services. Its Investment Bank segment provides equities, foreign exchange, precious metals, research, advisory, and capital markets services to institutional, corporate, financial sponsor, and Global Wealth Management customers, as well as focused rates and credit platform. The company also offers lending products, such as securities-based lending, mortgages, structured products, and tailored solutions; collateralized lending residential and commercial real estate, primarily against securities, residential and commercial real estate, other real assets (such as ships and aircraft), private market and hedge fund interest; and unsecured lending.",
+  "capitalisation": 111846744064,
+  "chiffre_affaires": 54562000896,
+  "resultat_net": 9729000448,
+  "marge_nette": 0.17830999,
+  "marge_operationnelle": 0.31797,
+  "croissance_ca": 0.119,
+  "croissance_bpa": 0.112,
+  "roe": 0.1091,
+  "cours_ref": 36.91,
+  "objectif": 45.48471,
+  "recommandation": "buy",
+  "nb_analystes": 17,
+  "per": 15.443514,
+  "per_prev": 10.10195,
+  "rendement_div": 0.029131358,
+  "beta": 0.843,
+  "devise_comptes": "USD"
+ }
+}

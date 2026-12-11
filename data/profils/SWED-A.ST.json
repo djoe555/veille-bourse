@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Swedbank",
+  "url": "https://fr.wikipedia.org/wiki/Swedbank",
+  "description_courte": "groupe bancaire suédois",
+  "langue": "fr",
+  "resume": "Swedbank AB (ou anciennement FöreningsSparbanken) est une banque basée à Stockholm en Suède et présente aussi en Estonie, en Lituanie, en Lettonie et en Ukraine. Elle dessert 8,8 millions de clients individuels et 441.000 entreprises. Swedbank compte 750 agences en Suède. La banque emploie 16 000 personnes à travers ses activités en Suède et à l'étranger. Swedbank est cotée au OMX Stockholm 30. Swedbank est l'une des principales banques de Suède, avec Nordea, Handelsbanken et SEB (Skandinaviska Enskilda Banken).",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "Sundbyberg, Sweden",
+  "effectif": 17235,
+  "site": "https://www.swedbank.com",
+  "dirigeant": "Mr. Jens  Henriksson (President & CEO)",
+  "resume_en": "Swedbank AB (publ) provides banking products and services to private and corporate customers in Sweden, Estonia, Latvia, Lithuania, Norway, the United States, Finland, Denmark, Luxembourg, and China. It operates through Swedish Banking; Baltic Banking; Corporates and Institutions; and Premium and Private Banking segments. The company offers saving and investment solutions, such as savings accounts, mutual funds and insurance savings, pension savings, institutional asset management, and other savings and investment products; financing solutions, including private residential lending, consumer financing, corporate lending, leasing, and other financing products, as well as trade finance and factoring services; and payment and card services, which include current accounts, cash management, cash handling, debit and credit cards, and card acquiring, as well as domestic, international, mobile, document, and other payment products. It also provides trading and capital market products, such as equity trading, structured products, corporate finance, custody services, fixed income and currency trading, and other capital market products; other services, including administrative services, treasury operations, real estate brokerage and management services, legal services, and safe deposit boxes; and private banking services.",
+  "capitalisation": 446564204544,
+  "chiffre_affaires": 70371000320,
+  "resultat_net": 30947999744,
+  "marge_nette": 0.43993,
+  "marge_operationnelle": 0.56987,
+  "croissance_ca": 0.068,
+  "croissance_bpa": -0.031,
+  "roe": 0.14273,
+  "cours_ref": 397.4,
+  "objectif": 417.5625,
+  "recommandation": "hold",
+  "nb_analystes": 16,
+  "per": 14.578136,
+  "per_prev": 15.621069,
+  "rendement_div": 0.04985373,
+  "beta": 0.531,
+  "devise_comptes": "SEK"
+ }
+}

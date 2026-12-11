@@ -1,0 +1,28 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Mortgage",
+  "siege": "Bethesda, United States",
+  "effectif": 54,
+  "site": "https://www.agnc.com",
+  "dirigeant": "Mr. Peter J. Federico (President, CEO & Director and Chief Investment Officer)",
+  "resume_en": "AGNC Investment Corp. provides private capital to housing market in the United States. It invests in residential mortgage pass-through securities and collateralized mortgage obligations for which the principal and interest payments are guaranteed by the United States government-sponsored enterprise or by the United States government agency. The company qualifies as a real estate investment trust for federal income tax purposes. It generally would not be subject to federal or state corporate income taxes if it distributes at least 90% of its taxable income to its stockholders. The company was formerly known as American Capital Agency Corp. and changed its name to AGNC Investment Corp. in September 2016. AGNC Investment Corp. was incorporated in 2008 and is headquartered in Bethesda, Maryland.",
+  "capitalisation": 10114017280,
+  "chiffre_affaires": 236000000,
+  "resultat_net": -76000000,
+  "marge_nette": 0.43644002,
+  "marge_operationnelle": 0.43644002,
+  "roe": 0.00895,
+  "cours_ref": 7.94,
+  "objectif": 9.44444,
+  "recommandation": "hold",
+  "nb_analystes": 9,
+  "dette_fp": 8.42258,
+  "per": 397.0,
+  "per_prev": 5.488353,
+  "rendement_div": 0.18508998,
+  "beta": 1.38,
+  "devise_comptes": "USD"
+ }
+}

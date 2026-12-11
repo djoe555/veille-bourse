@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Amphenol",
+  "url": "https://fr.wikipedia.org/wiki/Amphenol",
+  "description_courte": "entreprise américaine",
+  "langue": "fr",
+  "resume": "Amphenol Corporation est un fabricant américain de connecteurs, de câbles et de systèmes d'interconnexion. Amphenol se classait en 2026 au 72e rang mondial pour la production d'armement.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "En 2010, les recettes d'Amphenol se sont établies à 3,55 milliards de dollars. L'entreprise vend des produits à destination des différents marchés de l'électronique y compris militaire, aérospatiale, industrielle, informatique, automobile, des télécommunications ainsi que dans le domaine de la large bande audio professionnelle. Plus de 60 sites de production liés à l'entreprise sont répartis à travers le monde. Son actuel président est R. Adam Norwitt. Le siège d'Amphenol est situé à Wallingford, Connecticut. La plus grande division de Amphenol est Amphenol Aerospace (anciennement Bendix Corporation) à Sidney, New York. C'est le lieu de naissance du connecteur cylindrique D38999. Une autre division de Amphenol, lancée en décembre 2006, est spécialisée dans la distribution d'assemblages de câbles standard via leur espace e-commerce."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Electronic Components",
+  "siege": "Wallingford, United States",
+  "effectif": 170000,
+  "site": "https://www.amphenol.com",
+  "dirigeant": "Mr. Richard Adam Norwitt J.D. (President, CEO & Chairman)",
+  "resume_en": "Amphenol Corporation, together with its subsidiaries, designs, manufactures, and markets electrical, electronic, and fiber optic connectors in the United States, China, and internationally. It operates through three segments: Communications Solutions, Harsh Environment Solutions, and Interconnect and Sensor Systems. The company offers connectors and connector systems, including high speed, radio frequency, power, fiber optic and other interconnect products; busbars and power distribution systems; power interconnect products; and other products. It also provides value-add products, such as backplane interconnect systems, cable assemblies and harnesses, and cable management products; and other products comprising flexible and rigid printed circuit boards, hinges, other mechanical, and production related products. In addition, the company offers consumer device, network infrastructure, and other antennas; coaxial, power, and specialty cables; and sensors and sensor-based products. It sells its products through its sales force, independent representatives, and a network of electronics distributors to original equipment manufacturers, electronic manufacturing services companies, original design manufacturers, and service providers in the automotive, commercial aerospace, communications networks, defense, industrial, information technology and data communications, mobile devices markets. Additionally, the company provides telecommunication and IT networking solutions.",
+  "capitalisation": 180898086912,
+  "chiffre_affaires": 33046900736,
+  "ebitda": 10917799936,
+  "resultat_net": 5932000256,
+  "marge_nette": 0.17950001,
+  "marge_operationnelle": 0.28728,
+  "croissance_ca": 0.651,
+  "croissance_bpa": 0.612,
+  "roe": 0.40078,
+  "cours_ref": 73.26,
+  "objectif": 105.78947,
+  "recommandation": "strong_buy",
+  "nb_analystes": 19,
+  "dette_fp": 1.0347,
+  "per": 33.452053,
+  "per_prev": 19.990995,
+  "rendement_div": 0.0064666322,
+  "beta": 1.272,
+  "devise_comptes": "USD"
+ }
+}

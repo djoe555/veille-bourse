@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Airbnb",
+  "url": "https://fr.wikipedia.org/wiki/Airbnb",
+  "description_courte": "plateforme communautaire de location et de réservation de logements de particuliers",
+  "langue": "fr",
+  "resume": "Airbnb est une multinationale américaine fondée en 2008 par Brian Chesky, Joe Gebbia et Nathan Blecharczyk. Elle met en relation des particuliers, des entreprises hôtelières (gîtes, chambres d'hôtes et d'hôtel), et des investisseurs en immobiliers locatifs. Airbnb est présent en 2020 dans plus de 100 000 villes, sur tous les continents. Le groupe est coté à la bourse de New York. Son siège est à San Francisco, en Californie.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Travel Services",
+  "siege": "San Francisco, United States",
+  "effectif": 8200,
+  "site": "https://www.airbnb.com",
+  "dirigeant": "Mr. Brian  Chesky (Co-Founder, CEO & Chairman of the Board)",
+  "resume_en": "Airbnb, Inc., together with its subsidiaries, operates a platform for stays, experiences, and services worldwide. The company's marketplace connects hosts and guests online or through mobile devices to book spaces, experiences, and services. It also offers gift cards. The company was formerly known as AirBed & Breakfast, Inc. and changed its name to Airbnb, Inc. in November 2010. Airbnb, Inc. was founded in 2007 and is headquartered in San Francisco, California.",
+  "capitalisation": 109842341888,
+  "chiffre_affaires": 13932999680,
+  "ebitda": 3148999936,
+  "resultat_net": 3207000064,
+  "marge_nette": 0.23017,
+  "marge_operationnelle": 0.22493,
+  "croissance_ca": 0.189,
+  "croissance_bpa": 0.427,
+  "roe": 0.35788,
+  "cours_ref": 184.07,
+  "objectif": 206.9295,
+  "recommandation": "buy",
+  "nb_analystes": 40,
+  "dette_fp": 0.27008,
+  "per": 34.861744,
+  "per_prev": 29.035551,
+  "rendement_div": 0.0,
+  "beta": 1.228,
+  "devise_comptes": "USD"
+ }
+}

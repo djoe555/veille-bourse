@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "APA Corporation",
+  "url": "https://fr.wikipedia.org/wiki/APA_Corporation",
+  "description_courte": "compagnie pétrolière américaine",
+  "langue": "fr",
+  "resume": "APA Corporation ou Apache Corporation (NYSE : APA) est une compagnie pétrolière américaine qui exploite des gisements de pétrole et de gaz naturel dans plusieurs pays : États-Unis, Argentine, Australie, Canada, Égypte et Royaume-Uni (en mer du Nord). Son siège social est situé à Houston au Texas. Ses réserves prouvées à la fin de 2009 s'élevaient à environ 2,37 milliards équivalent barils de pétrole (moitié pétrole, moitié gaz naturel).",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas E&P",
+  "siege": "Houston, United States",
+  "effectif": 1791,
+  "site": "https://www.apacorp.com",
+  "dirigeant": "Mr. John J. Christmann IV (CEO & Director)",
+  "resume_en": "APA Corporation, an independent energy company, explores for, develops, and produces natural gas, crude oil, and natural gas liquids. The company has oil and gas operations in the United States, Egypt, and North Sea. It also has exploration and appraisal activities in Suriname, as well as holds interests in projects located in Uruguay and internationally. APA Corporation was incorporated in 1954 and is headquartered in Houston, Texas.",
+  "capitalisation": 14632247296,
+  "chiffre_affaires": 9237000192,
+  "ebitda": 6370999808,
+  "resultat_net": 2169999872,
+  "marge_nette": 0.23492001,
+  "marge_operationnelle": 0.43315,
+  "croissance_ca": 0.315,
+  "croissance_bpa": 2.509,
+  "roe": 0.33321998,
+  "cours_ref": 43.58,
+  "objectif": 50.03704,
+  "recommandation": "hold",
+  "nb_analystes": 27,
+  "dette_fp": 0.42234,
+  "per": 7.0861793,
+  "per_prev": 7.435287,
+  "rendement_div": 0.022276677,
+  "beta": 0.324,
+  "devise_comptes": "USD"
+ }
+}

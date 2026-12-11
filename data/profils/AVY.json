@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Avery Dennison",
+  "url": "https://fr.wikipedia.org/wiki/Avery_Dennison",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Avery Dennison Corporation (NYSE : AVY) est une société américaine active sur les cinq continents qui fait partie du Forbes 500. Elle fabrique des produits auto-adhésifs (comme des étiquettes autocollantes), du matériel de bureau et divers produits en papier ainsi que du matériel de marquage pour la grande distribution. C'est R. Stanton Avery qui fonda Avery en 1935. Avery Dennison Corporation fut créée en 1990 par la fusion d'Avery et Dennison (Dennison avait été fondée en 1844 par Aaron Lufkin Dennison. Le logo d'Avery Dennison a été créé par le célèbre graphiste américain, Saul Bass. En 2019, Avery Dennison a annoncé l'acquisition de la division des transpondeurs de Smartrac pour un prix d'achat de 225 millions d'euros. L’acquisition créera une plate-forme générant des revenus de plus de 450 millions de dollars.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "La société est organisée en trois segments: Le segment des produits auto-adhésifs, fabrication et vente de rouleaux de matière première, films graphiques, produits rétro-réfléchisants pour les routes, polymères spéciaux et films extrudés. Le segment des produits pour le bureau et la grande consommation fabrique et vend divers produits pour le bureau et les privés comme des étiquettes, des classeurs et des instruments d'écriture. Le service distribution et information produit et vend des systèmes de marquage des prix, des imprimantes d'étiquettes autocollantes pour la production de code barres, des étiquettes en textile, des étiquettes imprimées ainsi que les fournitures et équipements y relatifs."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Packaging & Containers",
+  "siege": "Mentor, United States",
+  "effectif": 35000,
+  "site": "https://www.averydennison.com",
+  "dirigeant": "Mr. Deon M. Stander (President, CEO & Director)",
+  "resume_en": "Avery Dennison Corporation operates as a materials science and digital identification solutions company in the North America, Europe, the Middle East, North Africa, Asia, and Latin America. It offers pressure-sensitive label materials, which consist of papers, plastic films, and metal foils; performance tapes products, including mechanical fasteners, which are precision-extruded and injection-molded plastic devices; and other pressure-sensitive adhesive-based materials and converted products under the Fasson, JAC, and Avery Dennison brands. The company provides graphics and reflective products that include films and other products for the architectural, commercial sign, digital printing, and other related market segments; durable cast and reflective films to the construction, automotive, and fleet transportation markets; sign shops, commercial printers, and designers for pressure-sensitive materials; reflective films for traffic and safety applications; and pressure-sensitive vinyl and specialty materials for digital imaging, screen printing, and sign cutting applications under the Avery Dennison and Mactac brand names.",
+  "capitalisation": 13568651264,
+  "chiffre_affaires": 9364100096,
+  "ebitda": 1499100032,
+  "resultat_net": 708300032,
+  "marge_nette": 0.07564,
+  "marge_operationnelle": 0.12762,
+  "croissance_ca": 0.052,
+  "croissance_bpa": 0.051,
+  "roe": 0.30798,
+  "cours_ref": 179.69,
+  "objectif": 204.5,
+  "recommandation": "buy",
+  "nb_analystes": 10,
+  "dette_fp": 1.51549,
+  "per": 19.44697,
+  "per_prev": 16.226559,
+  "rendement_div": 0.021009315,
+  "beta": 0.753,
+  "devise_comptes": "USD"
+ }
+}

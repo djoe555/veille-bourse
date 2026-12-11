@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Assurant",
+  "url": "https://fr.wikipedia.org/wiki/Assurant",
+  "description_courte": "entreprise américaine",
+  "langue": "fr",
+  "resume": "Assurant est une entreprise américaine d'assurance. Elle est issue de la filiale américaine de Fortis",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance - Property & Casualty",
+  "siege": "Atlanta, United States",
+  "effectif": 14800,
+  "site": "https://www.assurant.com",
+  "dirigeant": "Mr. Keith Warner Demmings (President, CEO & Director)",
+  "resume_en": "Assurant, Inc. provides protection services to connected devices, homes, and automobiles in North America, Latin America, Europe, and the Asia Pacific. It operates through Global Lifestyle and Global Housing segments. The Global Lifestyle segment offers mobile device solutions, and extended service contracts and related services for consumer electronics and appliances, and credit and other insurance products; and vehicle protection, commercial equipment protection, and other related services. The Global Housing segment provides lender-placed homeowners, manufactured housing, and flood insurance; renters insurance and other products; and voluntary manufactured housing, and condominium and homeowners insurance products. The company was formerly known as Fortis, Inc. and changed its name to Assurant, Inc. in February 2004. Assurant, Inc. was founded in 1892 and is headquartered in Atlanta, Georgia.",
+  "capitalisation": 15004152832,
+  "chiffre_affaires": 13754200064,
+  "ebitda": 1760800000,
+  "resultat_net": 1064400000,
+  "marge_nette": 0.07802,
+  "marge_operationnelle": 0.108109996,
+  "croissance_ca": 0.092,
+  "croissance_bpa": 0.062,
+  "roe": 0.18265,
+  "cours_ref": 305.79,
+  "objectif": 356.33334,
+  "recommandation": "strong_buy",
+  "nb_analystes": 6,
+  "dette_fp": 0.36861,
+  "per": 14.424056,
+  "per_prev": 12.501569,
+  "rendement_div": 0.011238107,
+  "beta": 0.47,
+  "devise_comptes": "USD"
+ }
+}

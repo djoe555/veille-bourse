@@ -1,0 +1,35 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "American Airlines",
+  "url": "https://fr.wikipedia.org/wiki/American_Airlines",
+  "description_courte": "compagnie aérienne américaine",
+  "langue": "fr",
+  "resume": "American Airlines (code AITA : AA ; code OACI : AAL) est une compagnie aérienne américaine. Elle exploite des vols intérieurs et internationaux depuis ses nombreux hubs (plates-formes) basés aux États-Unis. Elle dessert, avec sa filiale régionale American Eagle, plus de 350 destinations dans plus de 50 pays et territoires avec plus de 6 700 vols quotidiens. Elle est contrôlée par AMR Corporation dont le siège social se trouve à Fort Worth, aux États-Unis dans l'état du Texas. En 2019, elle est au 68e rang du Fortune 500. American Airlines est membre fondateur de l'alliance Oneworld. En 2013, American Airlines et US Airways fusionnent et forment la plus grande compagnie aérienne au monde. Titre qu'elle détient encore en 2025.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Airlines",
+  "siege": "Fort Worth, United States",
+  "effectif": 141100,
+  "site": "https://www.aa.com",
+  "dirigeant": "Mr. Robert D. Isom Jr. (CEO, President & Director)",
+  "resume_en": "American Airlines Group Inc., through its subsidiaries, operates as a network air carrier in the United States, Latin America, Atlantic, and Pacific. The company provides scheduled air transportation services for passengers and cargo through its hubs in Charlotte, Chicago, Dallas/Fort Worth, Los Angeles, Miami, New York, Philadelphia, Phoenix, and Washington, D.C., as well as through partner gateways in London, Doha, Madrid, Seattle/Tacoma, Sydney, and Tokyo. It also operates a mainline fleet of 1,013 aircraft. The company was formerly known as AMR Corporation and changed its name to American Airlines Group Inc. in December 2013. American Airlines Group Inc. was founded in 1926 and is headquartered in Fort Worth, Texas.",
+  "capitalisation": 7832149504,
+  "chiffre_affaires": 60980998144,
+  "ebitda": 3400999936,
+  "resultat_net": -481000000,
+  "marge_nette": -0.00789,
+  "marge_operationnelle": 0.0184,
+  "croissance_ca": 0.193,
+  "cours_ref": 11.82,
+  "objectif": 15.61304,
+  "recommandation": "buy",
+  "nb_analystes": 23,
+  "per_prev": 10.632556,
+  "rendement_div": 0.0,
+  "beta": 1.422,
+  "devise_comptes": "USD"
+ }
+}

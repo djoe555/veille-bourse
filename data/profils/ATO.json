@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Atmos Energy",
+  "url": "https://en.wikipedia.org/wiki/Atmos_Energy",
+  "description_courte": "American energy company",
+  "langue": "en",
+  "resume": "Atmos Energy Corporation, headquartered in Dallas, Texas, is one of the United States' largest natural-gas-only distributors, serving about three million natural gas distribution customers in over 1,400 communities in nine states from the Blue Ridge Mountains in the East to the Rocky Mountains in the West. Atmos Energy also manages company-owned natural gas pipeline and storage assets, including one of the largest intrastate natural gas pipeline systems in Texas.",
+  "activites": [
+   {
+    "titre": "Non-Utility Operations",
+    "texte": "Atmos Pipeline - Texas Atmos Pipeline - Texas is an intrastate natural gas transmission pipeline network which is connected to three major Texas market centers at Waha, Carthage, and Katy. The Atmos Pipeline - Texas Pipeline infrastructure is located at or near existing, new and proposed gas production fields including the Barnett Shale in north Texas and the Bossier Sand in east Texas. Atmos Pipeline - Texas' system includes approximately 6,000 miles of transmission pipelines within the state of Texas. The Atmos Pipeline - Texas system transports gas to the largest local distribution company in the state of Texas along with other smaller utilities, industrial end-users, independent power plants, and other pipelines."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Regulated Gas",
+  "siege": "Dallas, United States",
+  "effectif": 5526,
+  "site": "https://www.atmosenergy.com",
+  "dirigeant": "Mr. John K. Akers (CEO, President & Director)",
+  "resume_en": "Atmos Energy Corporation, together with its subsidiaries, engages in the regulated natural gas distribution, and pipeline and storage businesses in the United States. It operates through two segments, Distribution, and Pipeline and Storage. The Distribution segment is involved in the regulated natural gas distribution and related sales operations in eight states. This segment distributes natural gas to approximately 3.4 million residential, commercial, public authority, and industrial customers; and owned 77,000 miles of underground distribution and transmission mains. The Pipeline and Storage segment engages in the pipeline and storage operations. This segment transports natural gas for third parties and manages five underground storage facilities in Texas; provides ancillary services customary to the pipeline industry, including parking arrangements, lending, and inventory sales; and owned 5,700 miles of gas transmission lines. Atmos Energy Corporation was founded in 1906 and is based in Dallas, Texas.",
+  "capitalisation": 28624330752,
+  "chiffre_affaires": 4980252160,
+  "ebitda": 2686289920,
+  "resultat_net": 1426130048,
+  "marge_nette": 0.28643999,
+  "marge_operationnelle": 0.37879002,
+  "croissance_ca": 0.08,
+  "croissance_bpa": 0.092,
+  "roe": 0.098409995,
+  "cours_ref": 168.17,
+  "objectif": 183.90909,
+  "recommandation": "hold",
+  "nb_analystes": 11,
+  "dette_fp": 0.70524,
+  "per": 19.80801,
+  "per_prev": 17.130976,
+  "rendement_div": 0.023582125,
+  "beta": 0.546,
+  "devise_comptes": "USD"
+ }
+}

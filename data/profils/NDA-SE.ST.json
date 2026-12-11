@@ -1,0 +1,29 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "Helsinki, Finland",
+  "effectif": 28376,
+  "site": "https://www.nordea.com",
+  "dirigeant": "Mr. Frank  Vang-Jensen (President & Group CEO)",
+  "resume_en": "Nordea Bank Abp offers banking products and services for individuals, families, and businesses in Sweden, Finland, Norway, Denmark, and internationally. It operates through Personal Banking, Business Banking, Large Corporates & Institutions, and Asset & Wealth Management segments. The company provides various financial services to customers through mobile banking, over the phone, online meetings, and branch offices. It also offers payments, cash management, cards, working capital management, and cards and finance solutions. In addition, the company provides financing, payment, investment banking, capital market products, and securities services; and investment, savings, and risk management solutions. Further, it offers savings products and asset management, including investment funds, discretionary management, portfolio advice, and equity trading and pension accounts; and asset-based financing through leasing, hire purchase, factoring, and sales to finance partners, such as dealers, vendors and retailers, as well as life insurance and pension products and services. The company was founded in 1820 and is headquartered in Helsinki, Finland.",
+  "capitalisation": 597130936320,
+  "chiffre_affaires": 11582999552,
+  "resultat_net": 4670000128,
+  "marge_nette": 0.40318,
+  "marge_operationnelle": 0.52784,
+  "croissance_ca": -0.014,
+  "croissance_bpa": -0.028,
+  "roe": 0.1487,
+  "cours_ref": 175.95,
+  "objectif": 205.68678,
+  "recommandation": "buy",
+  "nb_analystes": 10,
+  "per": 11.761363,
+  "per_prev": 128.43065,
+  "rendement_div": 0.0071803364,
+  "beta": 0.7,
+  "devise_comptes": "EUR"
+ }
+}

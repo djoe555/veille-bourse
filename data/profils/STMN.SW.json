@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Straumann",
+  "url": "https://fr.wikipedia.org/wiki/Straumann",
+  "description_courte": "entreprise",
+  "langue": "fr",
+  "resume": "Straumann Group est une entreprise suisse spécialisée dans la production d'instruments et de composants pour la chirurgie dentaire. Elle est l’un des leaders mondiaux dans son domaine et occupe plus de 11 000 personnes. Le siège de l’entreprise est à Bâle (BS).",
+  "activites": [
+   {
+    "titre": "1970–1998 : L'affirmation dans le secteur Medtech",
+    "texte": "Entre 1970 et 1990, Straumann devient un fabricant leader d'implants d'ostéosynthèse tout en développant sa division dentaire. 1974 : Les premiers implants dentaires sont développés à l'Institut Straumann et subissent des tests cliniques réussis à l'Université de Berne. 1980 : Sous l'égide du Dr. Fritz Straumann et du professeur André Schroeder, l'International Team for Implantology (ITI) est fondée. C'est également le début de l'expansion géographique avec une filiale en Allemagne. 1990 : Un rachat par les cadres (MBO) de la division ostéosynthèse conduit à la création de Stratec (devenu par la suite Synthes) en tant qu'entité séparée. Thomas Straumann, petit-fils du fondateur, prend la tête de la partie restante de l'entreprise, qui ne compte alors que 25 employés et se consacre exclusivement aux implants dentaires. C'est la naissance du Straumann Group tel qu'il existe aujourd'hui."
+   },
+   {
+    "titre": "Marques et filiales",
+    "texte": "Le Straumann Group possède une combinaison de marques et partenaires qui façonne l’innovation en dentisterie : Straumann, basée en Suisse et aux États-Unis. Anthogyr, basée en France; ClearCorrect, basée aux États-Unis; Dental Wings, basée au Canada; Medentika, basée en Allemagne; Neodent, basée au Brésil; Equinox, basée en Inde; Createch, basée en Espagne; DentalMonitoring, basée en France. Les principaux sites de production du groupe pour les composants et instruments d'implants se trouvent au Brésil, en Allemagne, en Inde, en Suisse et aux États-Unis, tandis que les prothèses CADCAM sont usinées au Brésil, en Chine, en Allemagne, au Japon et aux États-Unis. Les biomatériaux sont produits en Suède, les équipements numériques au Canada et en Allemagne, et les aligneurs transparents aux États-Unis."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Instruments & Supplies",
+  "siege": "Basel, Switzerland",
+  "effectif": 11582,
+  "site": "https://www.straumann.com",
+  "dirigeant": "Mr. Christopher  Norbye (Chief Executive Officer)",
+  "resume_en": "Straumann Holding AG provides tooth replacement and orthodontic solutions in Switzerland, the United States, China, Germany, Brazil, Japan, France, and internationally. It operates through Sales Europe, Middle East and Africa; Sales North America; Sales Asia Pacific; Sales Latin America; and Operations segments. The company offers dental implants, instruments, CADCAM prosthetics, orthodontic and clear aligners, biomaterials, and digital equipment and solutions for use in tooth correction, replacement, and restoration, as well as to prevent tooth loss. It also provides implant systems, components, and related instruments, as well as healing components, materials and surfaces, surgical sets and instruments, and guided surgery and navigation products; prosthetics, including angled solutions, connections, components, and molar solutions; intra-oral and lab scanners, milling machines, dynamic navigation systems, and 3D printers; consumables, such as blocks, discs, resins, titanium bases, and abutment blanks, as well as scan bodies, analogs, and sleeves; online education; and dentists and dental labs solutions. In addition, the company offers regenerative solutions for tooth preservation, implant-site management, and implant preservation; scanner hardware, software licenses, sterile-packaged products, customer training, and other products; and logistics and supply chain services.",
+  "capitalisation": 17579450368,
+  "chiffre_affaires": 2636663040,
+  "ebitda": 750603008,
+  "resultat_net": 369176000,
+  "marge_nette": 0.14002,
+  "marge_operationnelle": 0.24701999,
+  "croissance_ca": 0.023,
+  "croissance_bpa": 0.058,
+  "roe": 0.17048,
+  "cours_ref": 110.25,
+  "objectif": 118.21053,
+  "recommandation": "buy",
+  "nb_analystes": 19,
+  "dette_fp": 0.20764,
+  "per": 47.727272,
+  "per_prev": 28.39314,
+  "rendement_div": 0.009009009,
+  "beta": 1.312,
+  "devise_comptes": "CHF"
+ }
+}

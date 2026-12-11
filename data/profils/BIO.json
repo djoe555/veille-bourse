@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Bio-Rad Laboratories",
+  "url": "https://en.wikipedia.org/wiki/Bio-Rad_Laboratories",
+  "description_courte": "American biotechnology firm",
+  "langue": "en",
+  "resume": "Bio-Rad Laboratories, Inc. is an American developer and manufacturer of specialized technological products for the life science research and clinical diagnostics markets. The company was founded in 1952 in Berkeley, California, by husband and wife team David and Alice Schwartz, both graduates of the University of California, Berkeley. Bio-Rad is based in Hercules, California, and has operations worldwide.",
+  "activites": [
+   {
+    "titre": "Business segments",
+    "texte": "Bio-Rad's life science products primarily include instruments, software, consumables, reagents, and content for the areas of cell biology, gene expression, protein purification, protein quantitation, drug discovery and manufacture, food safety, and science education. These products are based on technologies to separate, purify, identify, analyze, and amplify biological materials such as antibodies, proteins, nucleic acids, cells, and bacteria. Bio-Rad's diagnostic products and systems use a range of technologies and provide clinical information in the blood transfusion, diabetes monitoring, autoimmune, and infectious disease testing markets. These products are used to support the diagnosis, monitoring, and treatment of diseases and other medical conditions."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Devices",
+  "siege": "Hercules, United States",
+  "effectif": 7450,
+  "site": "https://bio-rad.com",
+  "dirigeant": "Mr. Norman D. Schwartz (Chairman & CEO)",
+  "resume_en": "Bio-Rad Laboratories, Inc. develops, manufactures, and distributes life science research and clinical diagnostic products in the United States, Europe, Asia, Canada, Latin America, and internationally. It operates through two segments, Life Science and Clinical Diagnostics. The Life Science segment develops, manufactures, and markets instruments, systems, reagents, and consumables to separate, purify, characterize, and quantify biological materials, including cells, proteins, and nucleic acids used in research and biopharmaceutical laboratory environments, as well as for biopharmaceutical manufacturing, quality control process, food safety, and science education applications. This segment serves universities and medical schools, industrial research organizations, government agencies, pharmaceutical manufacturers, biotechnology companies, food producers, and testing laboratories. Its Clinical Diagnostics segment designs, manufactures, markets, and supports diagnostic test systems, informatics systems, test kits, and specialized quality controls for clinical, hospital, diagnostic reference, and transfusion and physician office laboratories, as well as software. The company offers its products through its direct commercial organization, as well as through distributors, agents, brokers, and resellers. Bio-Rad Laboratories, Inc. was founded in 1952 and is headquartered in Hercules, California.",
+  "capitalisation": 9439423488,
+  "chiffre_affaires": 2592699904,
+  "ebitda": 410900000,
+  "resultat_net": 1022899968,
+  "marge_nette": 0.39453,
+  "marge_operationnelle": 0.094569996,
+  "croissance_ca": 0.005,
+  "roe": 0.14267,
+  "cours_ref": 351.0,
+  "objectif": 380.0,
+  "recommandation": "buy",
+  "nb_analystes": 4,
+  "dette_fp": 0.17931999999999998,
+  "per": 9.325186,
+  "per_prev": 34.70094,
+  "rendement_div": 0.0,
+  "beta": 1.048,
+  "devise_comptes": "USD"
+ }
+}

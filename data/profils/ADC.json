@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Retail",
+  "siege": "Royal Oak, United States",
+  "effectif": 90,
+  "site": "https://www.agreerealty.com",
+  "dirigeant": "Mr. Joel N. Agree J.D. (President, CEO & Director)",
+  "resume_en": "Agree Realty Corporation is a publicly traded real estate investment trust. The Firm is Rethinking Retail through the acquisition and development of properties net leased to industry-leading, omni-channel retail tenants. As of September 30, 2026, the Company owned and operated a portfolio of 2,888 properties, located in all 50 states and containing approximately 61.1 million square feet of gross leasable area. Agree Realty Corporation was incorporated in 1971 and is based in Royal Oak, United States.",
+  "capitalisation": 9396215808,
+  "chiffre_affaires": 810280000,
+  "ebitda": 703372992,
+  "resultat_net": 233248000,
+  "marge_nette": 0.29754,
+  "marge_operationnelle": 0.48338002,
+  "croissance_ca": 0.167,
+  "croissance_bpa": 0.178,
+  "roe": 0.03773,
+  "cours_ref": 72.03,
+  "objectif": 78.33333,
+  "recommandation": "buy",
+  "nb_analystes": 18,
+  "dette_fp": 0.53868,
+  "per": 37.128864,
+  "per_prev": 35.891712,
+  "rendement_div": 0.043592915,
+  "beta": 0.364,
+  "devise_comptes": "USD"
+ }
+}

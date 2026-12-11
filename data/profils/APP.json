@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "AppLovin",
+  "url": "https://en.wikipedia.org/wiki/AppLovin",
+  "description_courte": "American mobile technology company",
+  "langue": "en",
+  "resume": "AppLovin Corporation is an American mobile technology advertising company headquartered in Palo Alto, California. Founded in 2012, the company provides end to end advertising solutions for businesses to reach, monetize and grow their audiences.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Communication Services",
+  "industrie": "Advertising Agencies",
+  "siege": "Palo Alto, United States",
+  "effectif": 876,
+  "site": "https://www.applovin.com",
+  "dirigeant": "Mr. Adam Arash Foroughi (Co-Founder, CEO & Director)",
+  "resume_en": "AppLovin Corporation provides end-to-end artificial intelligence-powered advertising solutions for businesses in the United States and internationally. It operates through two segments, Advertising and Apps. The company offers Axon Ads Manager, a suite of marketing solutions that enables developers to automate, optimize, and manage marketing efforts; MAX, an in-app bidding technology that optimizes the value of a publisher's advertising inventory by running a real-time competitive auction; Adjust, a measurement and analytics marketing platform; and Wurl, a connected TV platform, which distributes streaming video for content companies, provides advertising and publishing solutions. It serves individuals, small and independent businesses, enterprises, advertisers and advertising networks, mobile app publishers, and indie studio developers. The company was incorporated in 2011 and is headquartered in Palo Alto, California.",
+  "capitalisation": 145241653248,
+  "chiffre_affaires": 7608893952,
+  "ebitda": 6043955200,
+  "resultat_net": 5013246976,
+  "marge_nette": 0.65887,
+  "marge_operationnelle": 0.77782995,
+  "croissance_ca": 0.555,
+  "croissance_bpa": 0.755,
+  "roe": 2.1008599,
+  "cours_ref": 438.37,
+  "objectif": 466.43668,
+  "recommandation": "buy",
+  "nb_analystes": 33,
+  "dette_fp": 1.06592,
+  "per": 29.519865,
+  "per_prev": 20.898806,
+  "rendement_div": 0.0,
+  "beta": 2.212,
+  "devise_comptes": "USD"
+ }
+}

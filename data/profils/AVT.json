@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Avnet",
+  "url": "https://fr.wikipedia.org/wiki/Avnet",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Avnet est une entreprise américaine de distribution de matériel électronique. Son siège social est situé à Phoenix en Arizona.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Electronics & Computer Distribution",
+  "siege": "Tempe, United States",
+  "effectif": 15040,
+  "site": "https://www.avnet.com",
+  "dirigeant": "Mr. Philip R. Gallagher (CEO, President of Electronic Components, Member of Executive Board & Director)",
+  "resume_en": "Avnet, Inc., engages in the distribution of electronic component technology in the Americas, Europe, the Middle East, Africa, and Asia/Pacific. The company operates through two segments, Electronic Components and Farnell. It markets, sells, and distributes semiconductors; interconnect, passive, and electromechanical components; and other integrated and embedded components from electronic component manufacturers. The company also offers design support that provides engineers with technical design solutions; engineering and technical resources to support product design, bill of materials development, and technical education and training; and supply chain solutions which provides support, warehousing, and logistics services to original equipment manufacturers, electronic manufacturing service providers, and electronic component manufacturers. In addition, it provides embedded solutions, such as technical design, integration, and assembly of embedded products, systems, and solutions, as well as embedded display solutions comprising touch and passive displays; and develops and produces standard board and industrial subsystems, and application-specific devices that enable it to produce systems tailored to specific customer requirements. The company serves various markets, such as engineering, product prototyping, integration, and other value-added services in the medical, telecommunications, industrial, and digital editing.",
+  "capitalisation": 6076336640,
+  "chiffre_affaires": 32452091904,
+  "ebitda": 1291661952,
+  "resultat_net": 564816000,
+  "marge_nette": 0.0174,
+  "marge_operationnelle": 0.03736,
+  "croissance_ca": 0.817,
+  "croissance_bpa": 4.377,
+  "roe": 0.111490004,
+  "cours_ref": 73.89,
+  "objectif": 111.25,
+  "recommandation": "none",
+  "nb_analystes": 4,
+  "dette_fp": 0.83719,
+  "per": 10.914328,
+  "per_prev": 5.043686,
+  "rendement_div": 0.018579092,
+  "beta": 1.152,
+  "devise_comptes": "USD"
+ }
+}

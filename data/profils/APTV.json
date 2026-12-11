@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Aptiv",
+  "url": "https://fr.wikipedia.org/wiki/Aptiv",
+  "description_courte": "entreprise américaine spécialisée dans la fabrication d'équipements automobiles",
+  "langue": "fr",
+  "resume": "Aptiv, anciennement Delphi, est une entreprise américaine spécialisée dans la conception et la fabrication d'équipements pour l'automobile issue d'une scission de General Motors le 20 mai 1999. Son siège se situe dans la ville de Troy (Michigan).",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Delphi est l'un des plus gros fabricants de son secteur et emploie, en 2018, environ 143 000 employés à travers le monde (185 000 en 2005) dont 18 900 aux États-Unis (50 000 en 2005). Le groupe travaille sur 167 sites qu'il possède à travers le monde, participe à 41 coentreprises, 53 centrales d'achat et 33 centres techniques dans 38 pays. En France, ses principaux concurrents sont Bosch et Valeo. Ses principales productions sont : Produits associés aux architectures électriques et électroniques : connecteurs, câblages, harnais, systèmes électriques et dispositifs de distribution sécurisée de charge haute-tension pour véhicules hybrides Dispositifs de sécurité et électroniques : modules de commande de carrosserie, dispositifs de réception, systèmes de connectivité et d'info-divertissement, produits électroniques pour véhicules hybrides, produits électroniques de sécurité active et passiv…"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Auto Parts",
+  "siege": "Schaffhausen, Switzerland",
+  "effectif": 140000,
+  "site": "https://www.aptiv.com",
+  "dirigeant": "Mr. Kevin P. Clark (Chairman, CEO & President of Intelligent Systems)",
+  "resume_en": "Aptiv PLC, an industrial technology company, provides hardware and software solutions to support automotive and other industries in North America, Europe, the Middle East, Africa, the Asia Pacific, and South America. It operates through three segments: Advanced Safety and User Experience, Engineered Components, and Electrical Distribution Systems. The company offers active safety, user experience and smart vehicle compute, and software products for vehicle safety and security, including intelligent sensors, compute platforms, and software tools and services. It also provides connection systems, interconnects, and cable management and protection solutions for the distribution of power, signal, and data. Aptiv PLC was incorporated in 2011 and is based in Schaffhausen, Switzerland.",
+  "capitalisation": 7261166592,
+  "chiffre_affaires": 20590000128,
+  "ebitda": 3204999936,
+  "resultat_net": 1155000064,
+  "marge_nette": 0.03735,
+  "marge_operationnelle": 0.10787,
+  "croissance_ca": 0.023,
+  "roe": 0.12696,
+  "cours_ref": 35.87,
+  "objectif": 55.94737,
+  "recommandation": "buy",
+  "nb_analystes": 19,
+  "dette_fp": 0.6480400000000001,
+  "per": 10.019553,
+  "per_prev": 5.9508305,
+  "rendement_div": 0.0,
+  "beta": 1.326,
+  "devise_comptes": "USD"
+ }
+}

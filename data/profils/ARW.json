@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Arrow Electronics",
+  "url": "https://fr.wikipedia.org/wiki/Arrow_Electronics",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Arrow Electronics NYSE : ARW est une entreprise américaine classée dans Fortune 500 établie depuis 2011 à Englewood (Colorado) (auparavant basée à Melville (État de New York). Cette entreprise est spécialisée dans la distribution de composants électroniques et de solutions informatiques. Elle revendique d’être le canal de distribution de plus 1 200 fournisseurs et 100 000 équipements industriels originaux dans un réseau global de plus de 345 sites desservant plus de 80 pays. Arrow Electronics est 230ème sur la liste Forbes des meilleurs employeurs pour les femmes.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Electronics & Computer Distribution",
+  "siege": "Centennial, United States",
+  "effectif": 22230,
+  "site": "https://www.arrow.com",
+  "dirigeant": "Mr. William F. Austen (Interim CEO & Director)",
+  "resume_en": "Arrow Electronics, Inc. sources and engineers technology for manufacturers, service providers, and users of enterprise computing solutions in the Americas, Europe, the Middle East, Africa, and the Asia Pacific. It operates in two segments, Global Components and Global Enterprise Computing Solutions. The Global Components segment markets and distributes electronic components, including semiconductor products and related services; interconnect, passive, and electromechanical products comprising capacitors, resistors, potentiometers, power supplies, relays, switches, and connectors; and computing and memory products, as well as other products and services. Its Global Enterprise Computing Solutions segment offers computing solutions, such as datacenter, cloud, security, and analytics solutions, as well as engineering and integration support, warehousing and logistics, marketing resources, and authorized hardware and software training services. The company serves original equipment manufacturers, value-added resellers, managed service providers, contract manufacturers, and other commercial customers. Arrow Electronics, Inc. was founded in 1935 and is based in Centennial, Colorado.",
+  "capitalisation": 8718137344,
+  "chiffre_affaires": 38929952768,
+  "ebitda": 1692544000,
+  "resultat_net": 1020796032,
+  "marge_nette": 0.02622,
+  "marge_operationnelle": 0.039839998,
+  "croissance_ca": 0.39,
+  "croissance_bpa": 1.952,
+  "roe": 0.14864,
+  "cours_ref": 172.44,
+  "objectif": 216.25,
+  "recommandation": "none",
+  "nb_analystes": 4,
+  "dette_fp": 0.37897,
+  "per": 8.748859,
+  "per_prev": 6.396143,
+  "rendement_div": 0.0,
+  "beta": 1.25,
+  "devise_comptes": "USD"
+ }
+}

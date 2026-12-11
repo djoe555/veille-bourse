@@ -1,0 +1,30 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Asset Management",
+  "siege": "Stockholm, Sweden",
+  "effectif": 21260,
+  "site": "https://www.investorab.com",
+  "dirigeant": "Mr. Christian  Cederholm (President, CEO, Director & Member of Management Board)",
+  "resume_en": "Investor AB (publ) is a private equity firm specializing in mature, middle market, buyouts and growth capital investments. For core investments, the firm invests in health care, financial services, IT and fintech sectors, life sciences, mathematics, data, materials science, AI, quantum technology and considers investments in listed companies in leading minority positions. The firm seeks to invest globally. For its operating investments, the firm seeks to focus on medium-sized to large companies headquartered in Northern Europe. It prefers to invests in North Africa, Sub-Saharan Africa, Asia-Pacific, Channel Island, Greenland, The Faroe Islands, Finland, Iceland, Ireland, Jan Mayen, Svalbard, Sweden, Isle of Man, Estonia, Latvia, Lithuania, Great Lakes, Mountain, Latin America and Caribbean region. It seeks to invest between $200 million and $700 million. The firm considers majority or minority investments in both listed and unlisted companies. It acquires controlling interest or minority position with significant influence in its portfolio companies within operating investments. For financial investments, it acquires minority ownership in financial holdings for shorter horizon. The firm seeks to exit its private equity investments between three years and seven years. The firm seeks to take board membership in its portfolio companies. Investor AB (publ) was founded in 1916 and is based in Stockholm, Sweden.",
+  "capitalisation": 1227324260352,
+  "chiffre_affaires": 282392985600,
+  "ebitda": 225571749888,
+  "resultat_net": 214713008128,
+  "marge_nette": 0.76032996,
+  "marge_operationnelle": 0.78941,
+  "croissance_ca": -0.608,
+  "croissance_bpa": -0.801,
+  "roe": 0.21471001,
+  "cours_ref": 400.6,
+  "objectif": 416.0,
+  "recommandation": "none",
+  "nb_analystes": 4,
+  "dette_fp": 0.11574999999999999,
+  "per": 5.603581,
+  "rendement_div": 0.013688584,
+  "beta": 0.808,
+  "devise_comptes": "SEK"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Amgen",
+  "url": "https://fr.wikipedia.org/wiki/Amgen",
+  "description_courte": "entreprise américaine spécialisée dans les biotechnologies médicales",
+  "langue": "fr",
+  "resume": "Amgen Inc (Applied Molecular Genetics) est une entreprise américaine leader mondial de l'industrie des biotechnologies médicales. Son siège est situé à Thousand Oaks en Californie. Amgen est cotée au NASDAQ depuis 1983 et ses activités s'étendent aux États-Unis, au Canada, en Europe, en Australie, en Nouvelle-Zélande au Japon, au Brésil, en Chine. Le siège européen de l'entreprise est situé à Zug en Suisse.",
+  "activites": [
+   {
+    "titre": "Produits",
+    "texte": "Epogen (époétine, traitement de l'anémie). Aranesp (darbepoétine alpha, traitement de l'anémie). Sensipar, Mimpara (cinacalcet, traitement de l'hyperparathyroïdie secondaire). Enbrel (étanercept, traitement du psoriasis et de la polyarthrite rhumatoïde). Kineret (anakinra, traitement de la polyarthrite rhumatoïde). Neupogen (filgrastim, facteur de croissance pour le traitement de la neutropénie). Neulasta (pegfilgrastim, facteur de croissance pour le traitement de la neutropénie). Nplate (romiplostim, facteur de croissance pour le traitement de la thrombopénie). Vectibix (panitumumab, traitement du cancer colorectal métastatique). Prolia (denosumab, traitement de l'ostéoporose). XGEVA (denosumab, traitement des métastases osseuses). Kyprolis (carfilzomib, traitement du myélome multiple)."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Drug Manufacturers - General",
+  "siege": "Thousand Oaks, United States",
+  "effectif": 31500,
+  "site": "https://www.amgen.com",
+  "dirigeant": "Mr. Robert A. Bradway (Chairman & CEO)",
+  "resume_en": "Amgen Inc. discovers, develops, manufactures, and delivers human therapeutics worldwide. The company's principal products include Enbrel for the treatment of rheumatoid arthritis, plaque psoriasis, and psoriatic arthritis; Otezla for the treatment of adult patients with plaque psoriasis, psoriatic arthritis, and oral ulcers associated with Behçet's disease; Prolia to treat postmenopausal women with osteoporosis; XGEVA for skeletal-related events prevention; Repatha, which reduces the risks of myocardial infarction, stroke, and coronary revascularization; Nplate for the treatment of patients with immune thrombocytopenia; KYPROLIS to treat patients with relapsed or refractory multiple myeloma; Aranesp to treat a lower-than-normal number of red blood cells and anemia; EVENITY for the treatment of osteoporosis in postmenopausal for women; Vectibix to treat patients with wild-type RAS metastatic colorectal cancer; BLINCYTO for the treatment of patients with acute lymphoblastic leukemia; TEPEZZA to treat thyroid eye disease; and KRYSTEXXA for the treatment of chronic refractory gout. It also markets other products, including PROLIA, REPATHA, OTEZLA, ENBREL, EVENITY, XGEVA, TEPEZZA, BLINCYTO, NPLATE, TEZSPIRE, KYPROLIS, ARANESP, KRYSTEXXA AND VECTIBIX, MVASI, PAVBLU, UPLIZNA, IMDELLTRA/IMDYLLTRA, AMJEVITA/AMGEVITA, TAVNEOS, NEULASTA, LUMAKRAS/LUMYKRAS, RAVICTI, PARSABIV, AIMOVIG, WEZLANA/WEZENLA, AND PROCYSBI.",
+  "capitalisation": 255131729920,
+  "chiffre_affaires": 38903001088,
+  "ebitda": 17632000000,
+  "resultat_net": 9390999552,
+  "marge_nette": 0.24139999,
+  "marge_operationnelle": 0.34120998,
+  "croissance_ca": 0.085,
+  "croissance_bpa": 0.194,
+  "roe": 0.78353,
+  "cours_ref": 471.67,
+  "objectif": 445.0457,
+  "recommandation": "hold",
+  "nb_analystes": 30,
+  "dette_fp": 3.76303,
+  "per": 27.892963,
+  "per_prev": 18.73548,
+  "rendement_div": 0.020625828,
+  "beta": 0.417,
+  "devise_comptes": "USD"
+ }
+}

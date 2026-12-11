@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "SEB",
+  "url": "https://fr.wikipedia.org/wiki/SEB",
+  "description_courte": "marque française à l’origine du nom du groupe SEB",
+  "langue": "fr",
+  "resume": "SEB, acronyme de « Société d’Emboutissage de Bourgogne », est une marque française à l’origine du nom du groupe SEB, le leader mondial du petit équipement domestique.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "Stockholm, Sweden",
+  "effectif": 18413,
+  "site": "https://sebgroup.com",
+  "dirigeant": "Mr. Jonas Arthur Ahlstrom (COO, Acting President & CEO)",
+  "resume_en": "Skandinaviska Enskilda Banken AB (publ) provides corporate, retail, investment, and private banking services. It operates through Corporate & Investment Banking, Business & Retail Banking, Wealth & Asset Management, and Baltic segments. The company offers core banking products comprising loans, leasing, cards, and payment-related products; life insurance and pension solutions; capital market products consisting of trading and issues on financial markets; fund management; treasury services; structured financing solutions for commercial real estate, infrastructure projects, and shipping; investment banking services, including advisory, execution, and financing solutions for mergers and acquisitions, equities, leveraged finance, and debt capital markets; execution, advisory, and research for fixed income, currencies, and commodities; trade finance and asset solutions; and post-trade services, including sub-custody and global custody services. It also provides cash management products, including liquidity and integration services; venture capital; investor services; markets and trading services, such as equities, fixed income, commodities, foreign exchange, trading, sustainable financial products, prime brokerage, and derivatives clearing; trade and supply chain financing, including trade and export finance, and receivables and supply chain finance; private wealth management services; as well as invests in funds, equities, fixed income, commodities, and private equity.",
+  "capitalisation": 395800281088,
+  "chiffre_affaires": 74522001408,
+  "resultat_net": 30968000512,
+  "marge_nette": 0.41556,
+  "marge_operationnelle": 0.52913,
+  "croissance_ca": -0.001,
+  "croissance_bpa": -0.005,
+  "roe": 0.13537,
+  "cours_ref": 203.6,
+  "objectif": 224.3125,
+  "recommandation": "hold",
+  "nb_analystes": 16,
+  "per": 12.821159,
+  "per_prev": 12.8942375,
+  "rendement_div": 0.04032258,
+  "beta": 0.432,
+  "devise_comptes": "SEK"
+ }
+}

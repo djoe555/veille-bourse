@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance - Reinsurance",
+  "siege": "Zurich, Switzerland",
+  "effectif": 13806,
+  "site": "https://www.swissre.com",
+  "dirigeant": "Mr. Alexander Andreas M. Berger (Group Chief Executive Officer)",
+  "resume_en": "Swiss Re AG, together with its subsidiaries, provides reinsurance, insurance, other insurance-based forms of risk transfer, and other insurance-related services worldwide. The company operates through Property & Casualty Reinsurance, Life & Health Reinsurance, and Corporate Solutions segments. The Property & Casualty Reinsurance segment underwrites property reinsurance, including property, credit, surety and political, engineering and project, aviation, marine, agriculture, renewable energy, retakaful, and facultative reinsurance solutions; and casualty reinsurance, such as liability, motor, worker's compensation, personal accident, management and professional liability, cyber, and facultative reinsurance solutions. Its Life & Health Reinsurance segment underwrites life and health insurance products. The Corporate Solutions segment offers standard risk transfer covers and multi-line programs to customized solutions. It serves stock and mutual insurance companies, public sector and governmental entities, mid-sized and large corporations, and individuals. The company was founded in 1863 and is headquartered in Zurich, Switzerland.",
+  "capitalisation": 43810304000,
+  "chiffre_affaires": 41585000448,
+  "ebitda": 6631249920,
+  "resultat_net": 4738999808,
+  "marge_nette": 0.117419995,
+  "marge_operationnelle": 0.15787,
+  "croissance_ca": -0.024,
+  "croissance_bpa": -0.051,
+  "roe": 0.19808,
+  "cours_ref": 148.55,
+  "objectif": 131.60432,
+  "recommandation": "underperform",
+  "nb_analystes": 16,
+  "dette_fp": 0.36290999999999995,
+  "per": 11.400615,
+  "per_prev": 11.679924,
+  "rendement_div": 0.0,
+  "beta": 0.297,
+  "devise_comptes": "USD"
+ }
+}

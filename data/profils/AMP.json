@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Ameriprise Financial",
+  "url": "https://fr.wikipedia.org/wiki/Ameriprise_Financial",
+  "description_courte": "entreprise financière américaine",
+  "langue": "fr",
+  "resume": "Ameriprise Financial est une entreprise américaine ayant son siège social, le Ameriprise Financial Center dans la ville de Minneapolis en Minnesota. Ameriprise Financial est spécialisé dans les prestations de services d'investissement : gestion de fortune assurance gestion d'actifs Investors Diversified Services (I.D.S.) est créée en 1894. En 1984, American Express rachète I.D.S., puis s'en sépare en 2005, auquel moment la société est renommée Ameriprise Financial.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Asset Management",
+  "siege": "Minneapolis, United States",
+  "effectif": 13600,
+  "site": "https://www.ameriprise.com",
+  "dirigeant": "Mr. James M. Cracchiolo CPA (Chairman & CEO)",
+  "resume_en": "Ameriprise Financial, Inc., together with its subsidiaries, operates as a diversified financial services company in the United States and internationally. The company offers financial planning and advice services to individual and institutional clients. It operates through Advice & Wealth Management, Asset Management, Retirement & Protection Solutions, Corporate & Other segments. The Advice & Wealth Management segment provides financial planning and advice; brokerage products and services for retail and institutional clients; discretionary and non-discretionary investment advisory accounts; mutual funds; insurance and annuities products; cash management and banking products; and face-amount certificates. The Asset Management segment offers investment management, advice, and products to retail, high net worth, and institutional clients through third-party financial institutions, advisor network, direct retail, and its institutional sales force under the Columbia Threadneedle Investments brand name. Its products include U.S. mutual funds and their non-U.S. equivalents, exchange-traded funds, variable product funds underlying insurance, and annuity separate accounts; and institutional asset management products, such as traditional asset classes, separately managed accounts, individually managed accounts, collateralized loan obligations, hedge funds, collective funds, and property and infrastructure funds.",
+  "capitalisation": 41238528000,
+  "chiffre_affaires": 20137000960,
+  "resultat_net": 4161999872,
+  "marge_nette": 0.20668,
+  "marge_operationnelle": 0.34916002,
+  "croissance_ca": 0.061,
+  "croissance_bpa": 0.32,
+  "roe": 0.71976,
+  "cours_ref": 475.03,
+  "objectif": 542.7273,
+  "recommandation": "hold",
+  "nb_analystes": 11,
+  "dette_fp": 0.7647700000000001,
+  "per": 10.6988735,
+  "per_prev": 9.213838,
+  "rendement_div": 0.013466639,
+  "beta": 1.098,
+  "devise_comptes": "USD"
+ }
+}

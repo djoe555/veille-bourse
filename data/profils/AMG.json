@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Affiliated Managers Group",
+  "url": "https://en.wikipedia.org/wiki/Affiliated_Managers_Group",
+  "description_courte": "American Investment Company",
+  "langue": "en",
+  "resume": "Affiliated Managers Group, Inc. (AMG) is an American financial services firm founded in 1993 and headquartered in West Palm Beach, Florida. The company's stock trades on the New York Stock Exchange under the symbol AMG, and is listed on the S&P 400 for mid-size American firms. AMG operates as a strategic partner to independent investment management firms globally, with equity stakes in a number of partner-owned traditional investment managers, hedge funds, and specialized private equity firms which it calls “Affiliates.” The company has principal offices in West Palm Beach, Florida; Prides Crossing, Massachusetts; Stamford, Connecticut; and London, United Kingdom. The company was founded in December 1993 by William J. Nutt in Boston, Massachusetts, as a privately owned company with initial backing from TA Associates; its initial public offering on the New York Stock Exchange occurred in November 1997. Today, AMG's Affiliates manage $651 billion in assets in aggregate. AMG's strategy is to generate value by investing in an array of independent firms and supporting their long-term growth, through an approach in which significant equity ownership is retained by the management partners of each Affiliate, and each Affiliate operates and invests autonomously from AMG and from other Affiliates.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Asset Management",
+  "siege": "West Palm Beach, United States",
+  "effectif": 5600,
+  "site": "https://www.amg.com",
+  "dirigeant": "Mr. Jay C. Horgen (President, CEO & Director)",
+  "resume_en": "Affiliated Managers Group, Inc., through its affiliates, operates as an investment management company providing investment management services to mutual funds, institutional clients,retails and high net worth individuals in the United States. It provides advisory or sub-advisory services to mutual funds. These funds are distributed to retail, high net worth and institutional clients directly and through intermediaries, including independent investment advisors, retirement plan sponsors, broker-dealers, major fund marketplaces, and bank trust departments. The company also offers investment products in various investment styles in the institutional distribution channel, including small, small/mid, mid, and large capitalization value and growth equity, and emerging markets. In addition, it offers quantitative, alternative, and fixed income products, and manages assets for foundations and endowments, defined benefit, and defined contribution plans for corporations and municipalities. Affiliated Managers Group provides investment management or customized investment counseling and fiduciary services. Affiliated Managers Group, Inc. was formed in 1993 and is based in West Palm Beach, Florida with additional offices in Prides Crossing, Massachusetts; Stamford, Connecticut; London, United Kingdom; Dubai, United Arab Emirates; Sydney, Australia; Hong Kong; Tokyo, Japan, Zurich, Switzerland and Delaware.",
+  "capitalisation": 9827407872,
+  "chiffre_affaires": 2337400064,
+  "ebitda": 657299968,
+  "resultat_net": 817200000,
+  "marge_nette": 0.34962,
+  "marge_operationnelle": 0.20822,
+  "croissance_ca": 0.127,
+  "croissance_bpa": -0.033,
+  "roe": 0.23599,
+  "cours_ref": 398.05,
+  "objectif": 480.14285,
+  "recommandation": "strong_buy",
+  "nb_analystes": 7,
+  "dette_fp": 0.8458,
+  "per": 14.070342,
+  "per_prev": 8.685424,
+  "rendement_div": 9.670011e-05,
+  "beta": 1.048,
+  "devise_comptes": "USD"
+ }
+}

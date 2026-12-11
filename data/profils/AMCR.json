@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Amcor",
+  "url": "https://fr.wikipedia.org/wiki/Amcor",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Amcor Limited est une entreprisee d'emballage qui développe et produit des emballages souples, des conteneurs rigides, des cartons spéciaux, des fermetures et des services pour aliments, boissons, produits pharmaceutiques, appareils médicaux, soins domestiques et personnels, et des autres produits. Amcor est cotée à la principale Bourse australienne, L'Australian Securities Exchange (ASX: AMC) et a son siège administratif à Southbank, Victoria, Australie. Le siège social de la société est situé à Zurich, en Suisse. Amcor est inclus dans plusieurs indices boursiers internationaux, notamment le Dow Jones Sustainability Index, le CDP Climate Disclosure Leadership Index (Australie), le MSCI Global Sustainability Index, le Ethibel Excellence Investment Register et le FTSE4Good Index Series. Au 30 juin 2017, la société employait 35 211 personnes et avait généré plus de 9 milliards de dollars de chiffre d'affaires avec des opérations dans quelque 200 sites dans plus de 40 pays.",
+  "activites": [
+   {
+    "titre": "Produits",
+    "texte": "Amcor développe et produit des emballages pour collations et confiseries, fromages et yaourts, produits frais, boissons et aliments pour les animaux domestiques, et conteneurs en plastique rigide pour les marques des secteurs des aliments, des boissons, des produits pharmaceutiques et des soins personnels et à domicile. L'emballage pharmaceutique mondial de la société répond aux exigences de doses unitaires, de sécurité, de respect des brevets, de lutte contre la contrefaçon et de durabilité. Les cartons spéciaux d'Amcor fabriqués de matières plastiques sont utilisés pour une variété de marchés finaux, y compris les produits pharmaceutiques, les soins de santé, les aliments, les spiritueux et les vins, les produits personnels et les soins à domicile. Amcor développe et fabrique également des fermetures de vins et spiritueux."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Packaging & Containers",
+  "siege": "Zurich, Switzerland",
+  "effectif": 75000,
+  "site": "https://www.amcor.com",
+  "dirigeant": "Mr. Peter  Konieczny Dip Eng, MBA, MSc Mech Eng (CEO & Director)",
+  "resume_en": "Amcor plc, together with its subsidiaries, develops and produces packaging solutions for nutrition, health, beauty, and wellness categories in Europe, North America, Latin America, and the Asia Pacific. Its products include apparel, applicators, bags and bulk bags, bottles and vials, building materials, canisters and jerrycans, drinking cups, films and laminates, jars, lids, tapes and adhesives, trays, tubes, wipes packaging solutions, and miscellaneous and accessories, as well as tubs and pots. The company's Global Flexible Packaging Solutions segment develops and supplies flexible packaging; and supplies polymer resin, aluminum, and fiber based flexible packaging solutions. Its Global Rigid Packaging Solutions segment manufactures rigid packaging containers, closures, dispensing and pharma delivery devices, and related products. The company sells its products through its direct sales force. Amcor plc was incorporated in 1926 and is headquartered in Zurich, Switzerland.",
+  "capitalisation": 19670007808,
+  "chiffre_affaires": 23889999872,
+  "ebitda": 3480999936,
+  "resultat_net": 1086000000,
+  "marge_nette": 0.04546,
+  "marge_operationnelle": 0.08686,
+  "croissance_ca": 0.067,
+  "croissance_bpa": -0.081,
+  "roe": 0.092530005,
+  "cours_ref": 42.59,
+  "objectif": 49.2325,
+  "recommandation": "buy",
+  "nb_analystes": 12,
+  "dette_fp": 1.3398599999999998,
+  "per": 18.200855,
+  "per_prev": 10.226083,
+  "rendement_div": 0.05950752,
+  "beta": 0.544,
+  "devise_comptes": "USD"
+ }
+}

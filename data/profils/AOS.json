@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "A. O. Smith",
+  "url": "https://en.wikipedia.org/wiki/A._O._Smith",
+  "description_courte": "American manufacturer",
+  "langue": "en",
+  "resume": "A. O. Smith Corporation is an American manufacturer of both residential and commercial water heaters and boilers, and the largest manufacturer and marketer of water heaters in North America. It also supplies water treatment and purification products in the Asian market. The company has 27 locations worldwide, including five manufacturing facilities in North America, as well as plants in Bengaluru in India, Nanjing in China and Veldhoven in The Netherlands. In the past, A. O. Smith has had numerous other product lines, including for defense. Smith ranked 74th among United States corporations in the value of World War II military production contracts. A. O. Smith is headquartered in Milwaukee, Wisconsin. The Ashland City, Tennessee location is home of the world's largest water-heater factory.",
+  "activites": [
+   {
+    "titre": "Brands and subsidiaries",
+    "texte": "A. O. Smith operates under the following brand names around the world: A. O. Smith (United States, Canada, China, Europe, Turkey, India and Vietnam), Aquasana, GSW (Canada), John Wood (Canada), State Water Heaters, American Water Heaters, Reliance Water Heaters, Lochinvar Corporation, Takagi, Giant Factories Inc. and U.S. Craftmaster Water Heaters."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Industrial Machinery",
+  "siege": "Milwaukee, United States",
+  "effectif": 11500,
+  "site": "https://www.aosmith.com",
+  "dirigeant": "Mr. Stephen M. Shafer (President, CEO & Chairman)",
+  "resume_en": "A. O. Smith Corporation manufactures and markets residential and commercial gas and electric water heaters, boilers, heat pumps, tanks, and water treatment products in North America, China, Europe, and India. The company offers water heaters for residences, restaurants, hotels, office buildings, laundries, car washes, and small businesses; boilers for hospitals, schools, hotels, homes, apartments, and condominiums, and other large commercial buildings; and water treatment products comprising point-of-entry water softeners, well water solutions, and whole-home water filtration products, and point-of-use carbon and reverse osmosis products for residences, restaurants, hotels, and offices. It also provides commercial water treatment and filtration products; expansion tanks, commercial solar water heating systems, swimming pool and spa heaters, and related products and parts; and electric wall-hung, gas tankless, combi-boiler, and heat pump and solar water heaters. The company offers its products under the A. O. Smith, State, Lochinvar, Hague, Water-Right, Master Water, Atlantic Filter, Impact, and Water Tec brands. It distributes its products through independent wholesale plumbing distributors, as well as to retail channels consisting of hardware and home center chains, and manufacturer representative firms, as well as offers Aquasana branded products directly to consumers through e-commerce channels; and A. O.",
+  "capitalisation": 8540635648,
+  "chiffre_affaires": 3802899968,
+  "ebitda": 785699968,
+  "resultat_net": 494600000,
+  "marge_nette": 0.13006,
+  "marge_operationnelle": 0.18168,
+  "croissance_ca": -0.002,
+  "croissance_bpa": -0.011,
+  "roe": 0.26971,
+  "cours_ref": 63.58,
+  "objectif": 66.8,
+  "recommandation": "hold",
+  "nb_analystes": 10,
+  "dette_fp": 0.39219000000000004,
+  "per": 18.011332,
+  "per_prev": 16.8234,
+  "rendement_div": 0.021994807,
+  "beta": 1.009,
+  "devise_comptes": "USD"
+ }
+}

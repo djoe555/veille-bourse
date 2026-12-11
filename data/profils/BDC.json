@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Belden Incorporated",
+  "url": "https://en.wikipedia.org/wiki/Belden_Incorporated",
+  "description_courte": "American technology company",
+  "langue": "en",
+  "resume": "Belden Inc. is an American multinational company that designs, manufactures, and distributes networking, connectivity, cable, and security products. Headquartered in St. Louis, Missouri, the company is publicly traded on the New York Stock Exchange under the ticker symbol BDC and is a component of the S&P 400. Belden serves industrial automation, enterprise, smart-building, and broadband markets.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Communication Equipment",
+  "siege": "Saint Louis, United States",
+  "effectif": 8000,
+  "site": "https://www.belden.com",
+  "dirigeant": "Dr. Ashish  Chand (President, CEO & Director)",
+  "resume_en": "Belden Inc. provides connection solutions to bring data infrastructure into alignment to unlock new possibilities for its customers. The company provides copper cable and connectivity solutions, fiber cable and connectivity solutions, interconnect panels, racks and enclosures, and signal extension and matrix switching systems for use in local area networks, data centers, access control, 5G, fiber to the home, and building automation applications. It also provides power, cooling, and airflow management products for mission-critical data center operations; and end-to-end fiber and copper network systems. It also serves commercial real estate, education, financial institutions, stadiums and venues, military installations, and broadband and wireless service providers, as well as data centers, government, healthcare, and hospitality sectors. In addition, the company offers network digitization and automation solutions; and products and solutions covering various aspects of data handling, including acquisition, transmission, orchestration, and management for applications in discrete automation, process automation, energy, and mass transit. It sells its products to distributors, end-users, installers, and original equipment manufacturers (OEMs). It operates in the Americas, Europe, the Middle East, Africa, and the Asia-Pacific. The company was formerly known as Belden CDT Inc. and changed its name to Belden Inc. in May 2007. Belden Inc.",
+  "capitalisation": 3957313280,
+  "chiffre_affaires": 3132605952,
+  "ebitda": 434823008,
+  "resultat_net": 176100992,
+  "marge_nette": 0.056220002,
+  "marge_operationnelle": 0.08566,
+  "croissance_ca": 0.383,
+  "roe": 0.13371,
+  "cours_ref": 101.21,
+  "objectif": 145.0,
+  "recommandation": "strong_buy",
+  "nb_analystes": 6,
+  "dette_fp": 2.29359,
+  "per": 23.42824,
+  "per_prev": 10.0945425,
+  "rendement_div": 0.0018674136,
+  "beta": 1.161,
+  "devise_comptes": "USD"
+ }
+}

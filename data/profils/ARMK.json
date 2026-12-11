@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Aramark",
+  "url": "https://fr.wikipedia.org/wiki/Aramark",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Aramark Corporation est une société offrant aux entreprises et au public des services dans le domaine de la restauration, gestion de parc immobilier, réception, uniformes et vêtements de travail. Le siège de l'entreprise se trouve à Philadelphie aux États-Unis, elle emploie environ 250 000 personnes dans 18 pays. La société est 215e au classement Forbes 500 de 2006.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Business Services",
+  "siege": "Philadelphia, United States",
+  "effectif": 285250,
+  "site": "https://www.aramark.com",
+  "dirigeant": "Mr. John J. Zillmer (CEO & Director)",
+  "resume_en": "Aramark provides food and facilities services to education, healthcare, business and industry, sports, leisure, and corrections clients in the United States and internationally. The company operates through the Food and Support Services United States and Food and Support Services International segments. It offers food-related managed services, including dining, catering, food service management, and convenience-oriented retail services; non-clinical food and food-related support services, such as patient food and nutrition, retail food, environmental services, and procurement services; and plant operations and maintenance, custodial/housekeeping, energy management, grounds keeping, and capital project management services. The company also provides on-site restaurants, catering, convenience stores, and executive dining services; beverage and vending services; and facility management services comprising landscaping, transportation, capital program management, payment services, and other facility consulting services relating to building operations. In addition, it offers concessions, banquet, and catering services; retail services and merchandise sale, recreational, and lodging services; and facility management services at sports, entertainment, and recreational facilities. Further, the company offers correctional food; and operates commissaries, laundry facilities, and property rooms. The company was formerly known as ARAMARK Holdings Corporation.",
+  "capitalisation": 15223388160,
+  "chiffre_affaires": 20090009600,
+  "ebitda": 1483650048,
+  "resultat_net": 433707008,
+  "marge_nette": 0.02159,
+  "marge_operationnelle": 0.04729,
+  "croissance_ca": 0.048,
+  "croissance_bpa": 0.586,
+  "roe": 0.12975,
+  "cours_ref": 57.79,
+  "objectif": 67.34375,
+  "recommandation": "strong_buy",
+  "nb_analystes": 16,
+  "dette_fp": 1.55511,
+  "per": 35.67284,
+  "per_prev": 17.586893,
+  "rendement_div": 0.008123201,
+  "beta": 1.129,
+  "devise_comptes": "USD"
+ }
+}

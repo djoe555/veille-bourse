@@ -1,0 +1,30 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Scientific & Technical Instruments",
+  "siege": "Stockholm, Sweden",
+  "effectif": 16117,
+  "site": "https://www.hexagon.com",
+  "dirigeant": "Mr. Anders  Svensson (President & CEO)",
+  "resume_en": "Hexagon AB (publ) provides geospatial and industrial enterprise solutions worldwide. It operates in Manufacturing Intelligence, Geosystems, Autonomous Solutions and Octave segments. The company provides autonomy and perception, enterprise software for farms, GNSS positioning, and machine control; airborne and mobile mapping, geospatial content, laser scanning, ERIDAA imagin, lucaid, and M.app enterprise; and asset lifecycle information management, design and visualization, engineering and schematics, enterprise project performance, operations and maintenance, OT/ICS cyber security, and smart digital reality, as well as procurement, fabrication, and construction services. It offers automated measurement systems, CAD/CAM and production software, CAE software, coordinate measuring machines, metrology software, portable measuring systems, quality assurance software, and service and support services. In addition, the company provides evaluation, planning and design; drill and blast; load and haul; mine survey and monitoring; processing; reclamation; operational safety; autonomous operations; and multi-senor technology insights services.",
+  "capitalisation": 278504210432,
+  "chiffre_affaires": 5540800000,
+  "ebitda": 1536300032,
+  "resultat_net": 2619000064,
+  "marge_nette": 0.1849,
+  "marge_operationnelle": 0.24334,
+  "croissance_ca": 0.076,
+  "roe": 0.32772,
+  "cours_ref": 103.75,
+  "objectif": 111.82671,
+  "recommandation": "buy",
+  "nb_analystes": 16,
+  "dette_fp": 0.39606,
+  "per": 10.323383,
+  "per_prev": 19.465292,
+  "rendement_div": 0.00131209,
+  "beta": 0.843,
+  "devise_comptes": "EUR"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Alaska Air Group",
+  "url": "https://en.wikipedia.org/wiki/Alaska_Air_Group",
+  "description_courte": "U.S. airline holding company",
+  "langue": "en",
+  "resume": "Alaska Air Group, Inc. is an American airline holding company based in SeaTac, Washington, United States. The group owns two mainline carriers, Alaska Airlines and Hawaiian Airlines, along with a regional airline, Horizon Air. Alaska Airlines in turn wholly owns an aircraft ground handling company, McGee Air Services.",
+  "activites": [
+   {
+    "titre": "Business trends",
+    "texte": "The key trends for Alaska Air Group are shown below (as at year ending December 31):"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Airlines",
+  "siege": "Seattle, United States",
+  "effectif": 31787,
+  "site": "https://www.alaskaair.com",
+  "dirigeant": "Mr. Benito  Minicucci (President, CEO & Director and CEO of Alaska Airlines)",
+  "resume_en": "Alaska Air Group, Inc., through its subsidiaries, operates airlines. It operates through three segments: Alaska Airlines, Hawaiian Airlines, and Regional. The company offers scheduled air transportation services on Boeing jet aircraft for passengers and cargo; and Horizon's and other third-party carriers scheduled air transportation services. It operates in the United States, Canada, Mexico, Costa Rica, Guatemala, Belize, the Bahamas, the South Pacific, Australia, New Zealand, and Asia. Alaska Air Group, Inc. was founded in 1932 and is based in Seattle, Washington.",
+  "capitalisation": 3953940736,
+  "chiffre_affaires": 15304999936,
+  "ebitda": 617000000,
+  "resultat_net": -395000000,
+  "marge_nette": -0.025810001,
+  "marge_operationnelle": -0.00849,
+  "croissance_ca": 0.144,
+  "roe": -0.10451,
+  "cours_ref": 35.06,
+  "objectif": 52.875,
+  "recommandation": "strong_buy",
+  "nb_analystes": 16,
+  "dette_fp": 2.1300299999999996,
+  "per_prev": 13.862913,
+  "rendement_div": 0.0,
+  "beta": 1.389,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Align Technology",
+  "url": "https://fr.wikipedia.org/wiki/Align_Technology",
+  "description_courte": "enterprise",
+  "langue": "fr",
+  "resume": "Align Technology est une entreprise américaine spécialisée dans la conception et la fabrication de dispositifs d'orthodontie. Elle détient notamment la marque Invisalign. Align Technology est coté à la Bourse de New York. Son siège est à San José en Californie.",
+  "activites": [
+   {
+    "titre": "Produits",
+    "texte": "Aligneurs transparents (88,9%) : vendus sous la marque Invisalign ; Scanners intra-oraux (11,1%) : marque iTero. Le groupe propose parallèlement des prestations de services de scanner."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Instruments & Supplies",
+  "siege": "Tempe, United States",
+  "effectif": 20180,
+  "site": "https://www.aligntech.com",
+  "dirigeant": "Mr. Joseph M. Hogan (President, CEO & Director)",
+  "resume_en": "Align Technology, Inc. provides Invisalign clear aligners, Vivera retainers, and iTero intraoral scanners and services in the United States, Switzerland, and internationally. The company's Clear Aligner segment offers Invisalign comprehensive package to treat adults and teens malocclusion and features, and orthodontic needs of teenage or younger patients; and Invisalign First Phase I and Invisalign First Comprehensive Phase 2 package for younger patients between the ages of six and ten years with a mixture of primary/baby and permanent teeth. This segment also provides Invisalign express, Invisalign lite, and Invisalign moderate; Invisalign Go, Invisalign Go express, and Invisalign Go Plus; retention products, Invisalign training, adjusting tools used by dental professionals during treatment, ancillary Invisalign accessory products, and other oral health products; Invisalign Professional Whitening system; Invisalign Palatal Expander, a 3D printed orthodontic device; and 3D printing solutions. Its Imaging Systems and CAD/CAM Services segment offers iTero intraoral scanning system, a single hardware platform for restorative or orthodontic procedures; exocad, a computer-aided design and computer-aided manufacturing software; orthodontist software for digital records storage, orthodontic diagnosis, and fabrication of printed models and retainers; and restorative software for general practitioner dentists, prosthodontists, periodontists, and oral surgeons.",
+  "capitalisation": 10217803776,
+  "chiffre_affaires": 4158603008,
+  "ebitda": 962401984,
+  "resultat_net": 491868992,
+  "marge_nette": 0.11828,
+  "marge_operationnelle": 0.19643,
+  "croissance_ca": 0.019,
+  "croissance_bpa": 1.436,
+  "roe": 0.119049996,
+  "cours_ref": 144.96,
+  "objectif": 185.7857,
+  "recommandation": "buy",
+  "nb_analystes": 14,
+  "dette_fp": 0.03402,
+  "per": 22.614666,
+  "per_prev": 11.7970295,
+  "rendement_div": 0.0,
+  "beta": 1.684,
+  "devise_comptes": "USD"
+ }
+}

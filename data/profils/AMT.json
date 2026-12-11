@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "American Tower",
+  "url": "https://fr.wikipedia.org/wiki/American_Tower",
+  "description_courte": "entreprise américaine",
+  "langue": "fr",
+  "resume": "American Tower est une entreprise américaine assurant la gestion des infrastructures mobiles pour le compte des opérateurs mobiles (un type d’entreprise appelé TowerCo).",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Specialty",
+  "siege": "Boston, United States",
+  "effectif": 4866,
+  "site": "https://www.americantower.com",
+  "dirigeant": "Mr. Steven O. Vondran J.D. (President, CEO & Director)",
+  "resume_en": "American Tower Corporation one of the largest global REITs, is a leading independent owner, operator and developer of multitenant communications real estate with a portfolio of over 147,000 communications sites and a highly interconnected footprint of U.S. data center facilities. American Tower Corporation was incorporated in 1995 in Delaware and is based in Massachusetts, Boston.",
+  "capitalisation": 87196827648,
+  "chiffre_affaires": 11009500160,
+  "ebitda": 7076599808,
+  "resultat_net": 3313499904,
+  "marge_nette": 0.30097,
+  "marge_operationnelle": 0.45494,
+  "croissance_ca": 0.025,
+  "croissance_bpa": -0.099,
+  "roe": 0.32959998,
+  "cours_ref": 188.02,
+  "objectif": 217.125,
+  "recommandation": "strong_buy",
+  "nb_analystes": 24,
+  "dette_fp": 4.63814,
+  "per": 26.296503,
+  "per_prev": 26.885735,
+  "rendement_div": 0.037083663,
+  "beta": 0.835,
+  "devise_comptes": "USD"
+ }
+}

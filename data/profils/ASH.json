@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Ashland Global",
+  "url": "https://en.wikipedia.org/wiki/Ashland_Global",
+  "description_courte": "American chemical company",
+  "langue": "en",
+  "resume": "Ashland, Inc., is an American chemical company headquartered in Wilmington, Delaware. The company began as an oil refinery in the city of Ashland, Kentucky, in 1924, before moving to Wilmington in 1994. The company has five wholly owned divisions, which include Chemical Intermediates and Solvents, composites, industrial specialties, personal and home care, pharmaceuticals, food and beverage, and agriculture. Until 2017, the company was the primary manufacturer of Valvoline.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Specialty Chemicals",
+  "siege": "Wilmington, United States",
+  "effectif": 2800,
+  "site": "https://www.ashland.com",
+  "dirigeant": "Mr. Guillermo  Novo (Chairman & CEO)",
+  "resume_en": "Ashland Inc. provides additives and specialty ingredients in the North and Latin America, Europe, Asia Pacific, and internationally. It operates through Life Sciences, Personal Care, Specialty Additives, and Intermediates segments. The Life Sciences segment offers pharmaceutical solutions, including controlled release polymers, disintegrants, tablet coatings, thickeners, solubilizers, and tablet binders; and nutrition solutions, such as thickeners, stabilizers, emulsifiers, and additives; agricultural chemicals; diagnostic films; and fine chemicals. Its Personal Care segment provides a range of natural, nature-derived, biodegradable, and performance ingredients; solutions for toothpastes, mouth washes and rinses, denture cleaning, and care for teeth; and household supplies nature-derived rheology ingredients, biodegradable surface wetting agents, performance encapsulates, and specialty polymers. The Specialty Additives segment offers rheology modifiers, foam control agents, surfactants and wetting agents, pH neutralizers, advanced ceramics used in catalytic converters, environmental filters, ingredients for the manufacturing of ceramic capacitors, plasma display panels and solar cells, ingredients for textile printing, thermoplastic metals, and alloys for welding. Its Intermediates segment produces 1,4 butanediol and related derivatives, including n-methylpyrrolidone.",
+  "capitalisation": 3289468160,
+  "chiffre_affaires": 1863000064,
+  "ebitda": 357000000,
+  "resultat_net": 25000000,
+  "marge_nette": 0.00215,
+  "marge_operationnelle": 0.095010005,
+  "croissance_ca": 0.044,
+  "roe": 0.0133299995,
+  "cours_ref": 71.64,
+  "objectif": 75.85714,
+  "recommandation": "hold",
+  "nb_analystes": 7,
+  "dette_fp": 0.7965399999999999,
+  "per": 130.25455,
+  "per_prev": 14.56986,
+  "rendement_div": 0.022958482,
+  "beta": 0.373,
+  "devise_comptes": "USD"
+ }
+}

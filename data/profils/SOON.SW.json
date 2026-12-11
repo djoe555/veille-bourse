@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Sonova",
+  "url": "https://fr.wikipedia.org/wiki/Sonova",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Sonova (Sonova Holding AG) - jusqu'au 31 juillet 2007 Phonak (Phonak Holding AG) - est une société suisse spécialisée dans le domaine de l'audition et des systèmes de communication sans fil. Son siège est basé à Stäfa, en Suisse. Sonova développe et commercialise des solutions auditives sur deux segments : les aides auditives et les implants cochléaires. Le groupe opère grâce à ses marques commerciales Phonak, Hansaton, Unitron, Advanced Bionics et Connect Hearing. Le 1er août 2007 Phonak AG a officiellement changé son nom pour Sonova Holding AG.",
+  "activites": [
+   {
+    "titre": "Marques du groupe",
+    "texte": "Phonak Hansaton Unitron Advanced Bionics Connect Hearing Group (avec Connect Hearing, entre autres, les marques Audition Santé, Boots Hearingcare, Hearing Planet, Lapperre et Triton Hearing appartiennent aussi au groupe)"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Devices",
+  "siege": "Stäfa, Switzerland",
+  "effectif": 18837,
+  "site": "https://www.sonova.com",
+  "dirigeant": "Mr. Eric  Bernard (Chief Executive Officer)",
+  "resume_en": "Sonova Holding AG manufactures and sells hearing care solutions for children and adults in Switzerland, the United States, rest of the Americas, Europe, the Middle East, Africa, and the Asia Pacific. It operates through Hearing Instruments, Cochlear Implants, and Lifestyle-Aligned segments. The Hearing Instruments segment engages in the design, development, manufacture, distribution, and service of hearing instruments and related products, as well as wireless headsets, speech-enhanced hearables, and audiophile headphones under the Phonak, Unitron, Hansaton, and Sennheiser brand names; and audiological care services under the AudioNova, Audition Santé, Boots Hearingcare, Connect Hearing, Geers, Hansaton, Lapperre, Schoonenberg, and Triton Hearing brands. The Cochlear Implants segment is involved in the design, development, manufacture, distribution, and service of hearing instruments and related products under the Advanced Bionics brand. The Lifestyle-Aligned segment designs connected solutions and integrating AI and digital capabilities. It sells its products directly to end consumers through its own store network; wholesales to independent audiologists, third party retail chains, and multinational and government customers; and provides hearing care services through a network of stores and clinics. The company was formerly known as Phonak Holding AG and changed its name to Sonova Holding AG in August 2007.",
+  "capitalisation": 17671952384,
+  "chiffre_affaires": 3721299968,
+  "ebitda": 892700032,
+  "resultat_net": 638899968,
+  "marge_nette": 0.13259,
+  "marge_operationnelle": 0.20629999,
+  "croissance_ca": 0.067,
+  "croissance_bpa": 0.336,
+  "roe": 0.24524,
+  "cours_ref": 296.8,
+  "objectif": 290.78946,
+  "recommandation": "hold",
+  "nb_analystes": 19,
+  "dette_fp": 0.6250800000000001,
+  "per": 30.10142,
+  "per_prev": 23.134579,
+  "rendement_div": 0.015761232,
+  "beta": 1.027,
+  "devise_comptes": "CHF"
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Albemarle (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Albemarle_(entreprise)",
+  "description_courte": "entreprise chimique américaine",
+  "langue": "fr",
+  "resume": "Albemarle Corporation est une entreprise chimique américaine, basée à Charlotte en Caroline du Nord, issue d'une scission en 1994 d'Ethyl Corporation. Elle possède 3 divisions : Lithium (68% des revenus en 2022), Brome (19% en 2022) et catalyseurs (12% des revenus 2022). En 2020, Albemarle était le plus gros fournisseur mondial de lithium pour les batteries de véhicules électriques.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Specialty Chemicals",
+  "siege": "Charlotte, United States",
+  "effectif": 7800,
+  "site": "https://www.albemarle.com",
+  "dirigeant": "Mr. Jerry Kent Masters Jr. (Chairman & CEO)",
+  "resume_en": "Albemarle Corporation provides energy storage solutions worldwide. It operates through three segments: Energy Storage, Specialties, and Ketjen. The Energy Storage segment offers lithium compounds, including lithium carbonate, lithium hydroxide, and lithium chloride for use in lithium batteries used in consumer electronics and electric vehicles; power grids and solar panels; high-performance greases; and specialty glass used in consumer appliances and electronics. The Specialties segment provides bromine and highly specialized lithium solutions for various industries, such as energy, mobility, connectivity, and health comprising fire safety compounds; bromine-based specialty chemical products, including elemental bromine, alkyl bromides, inorganic bromides, brominated powdered activated carbon, and various bromine fine chemicals; lithium specialties, such as butyllithium and lithium aluminum hydride; cesium products for the chemical and pharmaceutical industries; and zirconium, barium, and titanium products for pyrotechnical applications, including airbag initiators. This segment also provides organic synthesis processes in the areas of steroid chemistry and vitamins, and various life science applications, as well as intermediates for the pharmaceutical industry; technical services, including handling and use of reactive lithium products; and recycling services for lithium-containing by-products.",
+  "capitalisation": 9223650304,
+  "chiffre_affaires": 6153171968,
+  "ebitda": 1696167936,
+  "resultat_net": 514880992,
+  "marge_nette": 0.11078,
+  "marge_operationnelle": 0.17072001,
+  "croissance_ca": 0.188,
+  "roe": 0.07047,
+  "cours_ref": 78.16,
+  "objectif": 134.93237,
+  "recommandation": "buy",
+  "nb_analystes": 21,
+  "dette_fp": 0.18467,
+  "per": 18.833735,
+  "per_prev": 11.095874,
+  "rendement_div": 0.019855818,
+  "beta": 1.369,
+  "devise_comptes": "USD"
+ }
+}

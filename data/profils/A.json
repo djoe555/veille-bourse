@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Agilent Technologies",
+  "url": "https://fr.wikipedia.org/wiki/Agilent_Technologies",
+  "description_courte": "société qui développe et industrialise des instruments de mesure",
+  "langue": "fr",
+  "resume": "Agilent Technologies (souvent abrégé : « Agilent ») est une société qui développe et industrialise des instruments de mesure. Son siège se trouve à Santa Clara en Californie. Agilent a été formée par la scission le 28 juillet 1999 de Hewlett-Packard, Agilent reprenant à son compte l'activité historique d'instrumentation de Hewlett-Packard, tandis que le nom Hewlett-Packard était conservé par l'activité informatique.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Diagnostics & Research",
+  "siege": "Santa Clara, United States",
+  "effectif": 18000,
+  "site": "https://www.agilent.com",
+  "dirigeant": "Mr. Padraig  McDonnell (CEO, President & Director)",
+  "resume_en": "Agilent Technologies, Inc. provides application focused solutions to the life sciences, diagnostics, and applied chemical markets worldwide. The company operates through three segments: Life Sciences and Diagnostics Markets, Agilent CrossLab, and Applied Markets. The Life Sciences and Diagnostics Markets segment offers liquid chromatography systems and components; and liquid chromatography mass spectrometry systems. This segment is also involved in the genomics, contract development and manufacturing organization, pathology, companion diagnostics, and biomolecular analysis businesses. The Agilent CrossLab segment provides various services, including repairs, parts, maintenance, installations, training, compliance support, software as a service, asset management, consulting, and other custom services. This segment also offers consumables, including gas chromatography and liquid chromatography columns, sample preparation products, custom chemistries, and various laboratory supplies; software and informatics solutions comprising software for instrument control, data acquisition, data analysis, secure storage of results, and laboratory information and workflow management; and OpenLab laboratory software, an open software platform that enables customers to capture, analyze, and share scientific data throughout the lab and across the enterprise.",
+  "capitalisation": 49783062528,
+  "chiffre_affaires": 7551000064,
+  "ebitda": 1978000000,
+  "resultat_net": 1456999936,
+  "marge_nette": 0.19295,
+  "marge_operationnelle": 0.2258,
+  "croissance_ca": 0.096,
+  "croissance_bpa": 0.042,
+  "roe": 0.20031999,
+  "cours_ref": 176.63,
+  "objectif": 201.13048,
+  "recommandation": "buy",
+  "nb_analystes": 21,
+  "dette_fp": 0.46759,
+  "per": 34.29709,
+  "per_prev": 23.42312,
+  "rendement_div": 0.0,
+  "beta": 1.211,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Zurich Insurance Group",
+  "url": "https://fr.wikipedia.org/wiki/Zurich_Insurance_Group",
+  "description_courte": "groupe suisse d'assurances",
+  "langue": "fr",
+  "resume": "Zurich Insurance Group, communément appelée Zurich, est une compagnie d'assurance suisse dont le siège social est situé à Zurich. Zurich Insurance Group est la plus grande compagnie d'assurance en Suisse. En 2013, Zurich était la 75e plus grande entreprise mondiale cotée en bourse selon le classement Global 2000 de Forbes et figurait à la 94e place dans le classement des 100 plus grandes marques de Interbrandsen en 2011. Zurich Insurance Group est une compagnie d'assurance mondiale dont l'organisation s'articule autour de trois grandes divisions : General Insurance, Global Life et Farmers. La société compte environ 60 000 collaborateurs sur plus de 170 pays et territoires dans le monde. Zurich Insurance Group est cotée à la SIX Swiss Exchange. En 2012 les capitaux propres du groupe s'élèvent à 34,494 milliards de dollars.",
+  "activites": [
+   {
+    "titre": "Produits",
+    "texte": "Zurich Insurance Group propose des produits et des services d'assurance-vie et non-vie aux particuliers, aux petites et moyennes entreprises et aux grandes entreprises internationales, notamment des solutions d'assurance automobile, habitation, responsabilité civile, vie et maladies graves, ainsi que des plans d'épargne et de placement, de prévoyance et de retraite, pour n'en nommer que quelques-uns."
+   },
+   {
+    "titre": "Domaines d'activité",
+    "texte": "Zurich est une compagnie d'assurance mondialement renommée qui occupe une place importante dans les plus grands marchés d'assurance mondiaux. L'entreprise propose ses services à des clients répartis sur plus de 170 pays, avec des activités importantes en Europe, en Amérique du Nord, en Asie-Pacifique et en Amérique latine."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance - Diversified",
+  "siege": "Zurich, Switzerland",
+  "effectif": 65000,
+  "site": "https://www.zurich.com",
+  "dirigeant": "Mr. Mario  Greco (Group CEO & Member of Executive Committee)",
+  "resume_en": "Zurich Insurance Group AG provides insurance products and related services in Europe, the Middle East, Africa, North America, Latin America, and the Asia Pacific. It operates through Property & Casualty Regions, Life Regions, and Farmers segments. The company offers car and motor, home, travel, general liability, life and critical illness, and other insurance products; and saving and investment, and pension and retirement planning products. It also provides property, casualty, energy and engineering lines, and marine; management liability, financial institutions, and professional indemnity; and cyber, accident and health, and credit lines and surety insurance products, as well as non-claims and ancillary services to the farmers exchanges. In addition, it offers employee benefit insurance products; and climate resilience, risk engineering, captive, cyber resilience, and reinsurance services. It serves individuals, small businesses, mid-sized and large companies, and multinational corporations. The company sells its products through agents, brokers, and bank distribution channels. Zurich Insurance Group AG was founded in 1872 and is based in Zurich, Switzerland.",
+  "capitalisation": 97329012736,
+  "chiffre_affaires": 76972998656,
+  "ebitda": 11377000448,
+  "resultat_net": 7222000128,
+  "marge_nette": 0.093830004,
+  "marge_operationnelle": 0.1466,
+  "croissance_ca": 0.113,
+  "croissance_bpa": 0.102,
+  "roe": 0.25695,
+  "cours_ref": 651.6,
+  "objectif": 645.1351,
+  "recommandation": "hold",
+  "nb_analystes": 16,
+  "dette_fp": 0.46415999999999996,
+  "per": 16.62669,
+  "per_prev": 14.743749,
+  "rendement_div": 0.057046138,
+  "beta": 0.253,
+  "devise_comptes": "USD"
+ }
+}

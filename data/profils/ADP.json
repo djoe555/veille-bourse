@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Automatic Data Processing",
+  "url": "https://fr.wikipedia.org/wiki/Automatic_Data_Processing",
+  "description_courte": "entreprise américaine de solutions de ressources humaines",
+  "langue": "fr",
+  "resume": "ADP Inc. est un fournisseur américain de solutions d’externalisation professionnelles.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Les principaux domaines d'activité d'ADP sont relatifs à la gestion du capital humain (HCM): Paie : gestion de la paie, de l'administration du personnel, des déclarations sociales, de l'épargne salariale, des engagements. Temps et Activités : planning absences/présences, déclarations et contrôle de la présence avec des badgeuses, auto-déclaratif du collaborateur. Ressources Humaines : Gestion des talents (performance et évaluation, formation, développement des compétences), Pilotage social (tableaux de bord RH, pilotage de la masse salariale, décisionnel RH), Communication RH (bilan social individuel, enquête collaborateurs, solutions mobiles). Mais aussi des solutions numériques avec : ADP Digiposte et Bureau Virtuel RH."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Application",
+  "siege": "Roseland, United States",
+  "effectif": 67000,
+  "site": "https://www.adp.com",
+  "dirigeant": "Ms. Maria  Black (President, CEO & DIrector)",
+  "resume_en": "Automatic Data Processing, Inc. provides cloud-based human capital management (HCM) solutions worldwide. It operates in two segments, Employer Services and Professional Employer Organization (PEO). The Employer Services segment offers strategic, cloud-based platforms, and human resources (HR) outsourcing solutions. This segment's offerings include RUN Powered by ADP, a software platform for small business payroll, HR, and compliance; ADP Workforce Now, a HCM solution used across mid-sized and large businesses to manage employees; and ADP Lyric HCM, a solution for HR management, payroll, workforce management, talent, and data analytics. Its PEO Services segment provides HR outsourcing solutions under ADP TotalSource name to businesses through a co-employment model. This segment also provides guidance, user-friendly technology, comprehensive employee benefits, and a risk management, safety, and workers' compensation program. The company was founded in 1949 and is headquartered in Roseland, New Jersey.",
+  "capitalisation": 124893986816,
+  "chiffre_affaires": 22262900736,
+  "ebitda": 6547400192,
+  "resultat_net": 4525700096,
+  "marge_nette": 0.20327999,
+  "marge_operationnelle": 0.2674,
+  "croissance_ca": 0.061,
+  "croissance_bpa": 0.137,
+  "roe": 0.78942,
+  "cours_ref": 316.38,
+  "objectif": 311.70587,
+  "recommandation": "hold",
+  "nb_analystes": 17,
+  "dette_fp": 1.09764,
+  "per": 28.528404,
+  "per_prev": 23.396511,
+  "rendement_div": 0.02112523,
+  "beta": 0.755,
+  "devise_comptes": "USD"
+ }
+}

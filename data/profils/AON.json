@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Aon (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Aon_(entreprise)",
+  "description_courte": "multinationale britannique",
+  "langue": "fr",
+  "resume": "Aon, officiellement Aon plc (NYSE : AON), est une multinationale britannique, acteur majeur dans les domaines de la gestion des risques, du courtage d'assurance et de réassurance, du conseil en ressources humaines, du management et de la souscription d’assurances spécialisées. Son siège est situé à Londres. Aon possède également un centre décisionnel important à Chicago, situé dans l'Aon Center. La société regroupe dans le monde 50 000 salariés et cinq cents bureaux dans plus de 120 pays. Le nom « aon » signifie « unité » en gaélique.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance Brokers",
+  "siege": "Dublin, Ireland",
+  "effectif": 60000,
+  "site": "https://www.aon.com",
+  "dirigeant": "Mr. Gregory Clarence Case (CEO & Executive Director)",
+  "resume_en": "Aon plc operates as a professional services company in the United States, rest of the Americas, the United Kingdom, Ireland, rest of Europe, the Middle East, Africa, and the Asia Pacific. It operates through two segments, Risk Capital and Human Capital. The company offers commercial risk solutions comprising retail and insurance brokerage, specialty solutions, global risk consulting, captives management, and affinity programs; health solutions, such as consulting and brokerage, consumer benefits, and talent advisory services; and wealth solutions, including retirement consulting and investments. It also provides treaty and facultative reinsurance; strategy and technology group solutions; insurance-linked securities, capital raising, strategic advice, restructuring, and merger and acquisition services; and risk management products and solutions, capital market solutions, and corporate finance advisory services. In addition, the company offers strategic design advice and actuarial services; pension risk transfer and integrated pension administration; and investment advisory services on developing and maintaining investment programs across various plan types, including defined benefit plans, defined contribution plans, master trusts, and pooled employer plans for corporations, public pensions, endowments, and foundations. Aon plc was incorporated in 1979 and is headquartered in Dublin, Ireland.",
+  "capitalisation": 68208533504,
+  "chiffre_affaires": 17681000448,
+  "ebitda": 5970999808,
+  "resultat_net": 3932000000,
+  "marge_nette": 0.22239,
+  "marge_operationnelle": 0.28805,
+  "croissance_ca": 0.026,
+  "croissance_bpa": 0.057,
+  "roe": 0.43375,
+  "cours_ref": 321.5,
+  "objectif": 370.89474,
+  "recommandation": "buy",
+  "nb_analystes": 19,
+  "dette_fp": 2.83332,
+  "per": 17.597153,
+  "per_prev": 15.898376,
+  "rendement_div": 0.009400529,
+  "beta": 0.584,
+  "devise_comptes": "USD"
+ }
+}

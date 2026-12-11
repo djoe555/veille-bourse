@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Akamai Technologies",
+  "url": "https://fr.wikipedia.org/wiki/Akamai_Technologies",
+  "description_courte": "entreprise américaine offrant un réseau de serveurs de cache web",
+  "langue": "fr",
+  "resume": "Akamai Technologies, Inc. (NASDAQ : AKAM) est une société américaine spécialisée dans la mise à disposition de serveurs de cache pour les entreprises. La mise en cache de contenu Web permet une économie de débit Internet. Le siège social d'Akamai se trouve à Cambridge (Massachusetts), et sa filiale française est basée à Paris.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Infrastructure",
+  "siege": "Cambridge, United States",
+  "effectif": 11832,
+  "site": "https://www.akamai.com",
+  "dirigeant": "Dr. F. Thomson Leighton (Co-Founder, CEO, President & Director)",
+  "resume_en": "Akamai Technologies, Inc. engages in the provision of security, delivery, and cloud computing solutions in the United States and internationally. It offers security solutions that include web application and application programming interfaces (API) protection solutions, which protect web, API, and mobile app traffic from attacks; Bot & Abuse portfolio, which provides solutions to help customers protect against threats; full account lifecycle protections including the ability to defend against account takeover and opening abuse, adversarial bot protection, protection against credential stuffing, inventory scalping, and hoarding; and solutions designed to stop persistent scrapers from stealing content; API security, which discovers, audits, and monitors API; and microservice and application component protection that analyzes and protects application traffic that moves between application components. The company also offers cloud computing services, which include compute, storage, and cloud native and networking services; and Akamai App Platform, provides ready-to-run templates that address challenges in deploying, managing and scaling Kubernetes clusters at scale.",
+  "capitalisation": 15568096256,
+  "chiffre_affaires": 4390164992,
+  "ebitda": 1034856000,
+  "resultat_net": 387899008,
+  "marge_nette": 0.088360004,
+  "marge_operationnelle": 0.104899995,
+  "croissance_ca": 0.064,
+  "croissance_bpa": -0.206,
+  "roe": 0.07852,
+  "cours_ref": 107.94,
+  "objectif": 131.87318,
+  "recommandation": "buy",
+  "nb_analystes": 22,
+  "dette_fp": 1.83511,
+  "per": 42.000004,
+  "per_prev": 15.599258,
+  "rendement_div": 0.0,
+  "beta": 0.65,
+  "devise_comptes": "USD"
+ }
+}

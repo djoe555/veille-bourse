@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Becton Dickinson",
+  "url": "https://fr.wikipedia.org/wiki/Becton_Dickinson",
+  "description_courte": "entreprise américaine de matériel médical",
+  "langue": "fr",
+  "resume": "Becton, Dickinson and Company (BD) est une entreprise américaine qui produit et vend du matériel médical. Créée en 1897 et ayant son siège à Franklin Lakes, au New Jersey, BD est présent dans près de 50 pays et emploie plus de 70 000 personnes. Pendant l’année fiscale 2009, 60 % des ventes de BD provenaient des marchés en dehors des États-Unis. Parmi les clients de l’entreprise, on trouve principalement des hôpitaux, des laboratoires et des chercheurs. BD a été une des premières entreprises à vendre des seringues aux États-Unis. Ce fut également un pionnier de la production d’aiguille hypodermique. Aujourd’hui, l’activité de BD est découpée en trois segments : BD Medical, BD Diagnostics et BD Biosciences.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Instruments & Supplies",
+  "siege": "Franklin Lakes, United States",
+  "effectif": 62000,
+  "site": "https://bd.com",
+  "dirigeant": "Mr. Thomas E. Polen Jr. (President, CEO & Chairman)",
+  "resume_en": "Becton, Dickinson and Company develops, manufactures, and sells medical supplies, devices, laboratory equipment, and diagnostic products for healthcare institutions, physicians, clinical laboratories, reference laboratories, pharmaceutical industry, and the general public worldwide. It operates through Medical Essentials, Connected Care, BioPharma Systems, and Interventional segments. The company provides peripheral intravenous (IV) and advanced peripheral catheters, central lines, acute dialysis catheters, vascular access technology, vascular care and preparation products, needle-free IV connectors and extensions sets, closed-system drug transfer devices, hazardous drug detections, hypodermic syringes and needles, anesthesia needles and trays, enteral syringes, and sharps disposal systems; IV medication safety and infusion therapy delivery systems, medication compounding workflow system, automated medication dispensing and supply management systems, informatics and analytics and pharmacy automation system, and medication inventory optimization and tracking system; hemodynamic monitoring system; and prefillable drug delivery systems.",
+  "capitalisation": 55657414656,
+  "chiffre_affaires": 19456999424,
+  "ebitda": 5449999872,
+  "resultat_net": 1416000000,
+  "marge_nette": 0.05885,
+  "marge_operationnelle": 0.16508,
+  "croissance_ca": 0.054,
+  "croissance_bpa": 0.486,
+  "roe": 0.056560002,
+  "cours_ref": 205.3,
+  "objectif": 228.46667,
+  "recommandation": "buy",
+  "nb_analystes": 15,
+  "dette_fp": 0.6839799999999999,
+  "per": 40.573124,
+  "per_prev": 14.384477,
+  "rendement_div": 0.019957233,
+  "beta": 0.243,
+  "devise_comptes": "USD"
+ }
+}

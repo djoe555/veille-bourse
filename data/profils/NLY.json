@@ -1,0 +1,36 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Annaly Capital Management",
+  "url": "https://en.wikipedia.org/wiki/Annaly_Capital_Management",
+  "description_courte": "American real estate investment firm",
+  "langue": "en",
+  "resume": "Annaly Capital Management, Inc. is one of the largest mortgage real estate investment trusts. It is organized in Maryland with its principal office in New York City. The company borrows money, primarily via short term repurchase agreements, and reinvests the proceeds in asset-backed securities. As of December 31, 2023, 88% of the company's assets were mortgage-backed securities issued by either Fannie Mae or Freddie Mac. The company generates profits from the net interest spread between the interest earned from its assets and its borrowing costs, which is amplified from the use of leverage. As of December 31, 2019, the company had a GAAP leverage ratio of 6.8:1. As of December 31, 2023, the weighted average days to maturity of its repurchase agreements was 44 days. The company is ranked 857th on the Fortune 1000. The company is named after Annaly, Ireland, which was ruled by the ancestors of the company's founder.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Mortgage",
+  "siege": "New York, United States",
+  "effectif": 212,
+  "site": "https://www.annaly.com",
+  "dirigeant": "Mr. David L. Finkelstein C.F.A. (CEO, Co-Chief investment Officer & Director)",
+  "resume_en": "Annaly Capital Management, Inc., a diversified capital manager, engages in the residential mortgage finance business. The company invests in agency mortgage-backed securities collateralized by residential mortgages; non-agency residential whole loans and securitized products within the residential and commercial markets; mortgage servicing rights; agency commercial mortgage-backed securities; to-be-announced forward contracts; residential mortgage-backed securities; residential mortgage loans; and agency or private label credit risk transfer securities. It has elected to be taxed as a real estate investment trust (REIT). As a REIT, it is not subject to federal income tax to the extent that it distributes its taxable income to its shareholders. Annaly Capital Management, Inc. was incorporated in 1996 and is based in New York, New York.",
+  "capitalisation": 13826994176,
+  "chiffre_affaires": 1391623040,
+  "resultat_net": 951680000,
+  "marge_nette": 0.8027,
+  "marge_operationnelle": 0.79653,
+  "roe": 0.073520005,
+  "cours_ref": 17.55,
+  "objectif": 21.09091,
+  "recommandation": "buy",
+  "nb_analystes": 11,
+  "dette_fp": 8.02613,
+  "per": 12.187499,
+  "per_prev": 5.618067,
+  "rendement_div": 0.1674365,
+  "beta": 1.303,
+  "devise_comptes": "USD"
+ }
+}

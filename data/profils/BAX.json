@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Baxter International",
+  "url": "https://fr.wikipedia.org/wiki/Baxter_International",
+  "description_courte": "entreprise pharmaceutique américaine",
+  "langue": "fr",
+  "resume": "Baxter International est une entreprise pharmaceutique américaine basée à Deerfield, Illinois. Celle-ci fut créée en 1931.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Instruments & Supplies",
+  "siege": "Deerfield, United States",
+  "effectif": 37500,
+  "site": "https://www.baxter.com",
+  "dirigeant": "Mr. Andrew P. Hider (CEO, Pres., Interim Group Pres. of Medical Products & Therapies and Director)",
+  "resume_en": "Baxter International Inc., through its subsidiaries, provides a portfolio of healthcare products in the United States. The company operates through three segments: Medical Products & Therapies, Healthcare Systems & Technologies, and Pharmaceuticals. It offers sterile intravenous (IV) solutions; infusion systems and devices; parenteral nutrition therapies; inhaled anesthetics; generic injectable pharmaceuticals; surgical hemostat and sealant products; advanced surgical equipment; smart bed systems; patient monitoring and diagnostic technologies; and respiratory health devices, as well as advanced equipment for the surgical space comprising operating room integration technologies, precision positioning devices, and other accessories. The company also provides specialty injectable pharmaceuticals, inhaled anesthetics, and drug compounding services. Its products are used in hospitals, nursing homes, rehabilitation centers, ambulatory surgery centers, doctors' offices, kidney dialysis centers, and patients at home under physician supervision. The company sells its products through direct sales force, independent distributors, drug wholesalers, and specialty pharmacy or other alternate site providers. It operates in Eastern Europe, the Middle East, Africa, Latin America, Asia, Western Europe, Canada, Japan, Australia, and New Zealand. Baxter International Inc. was incorporated in 1931 and is headquartered in Deerfield, Illinois.",
+  "capitalisation": 12990613504,
+  "chiffre_affaires": 11610999808,
+  "ebitda": 1832999936,
+  "resultat_net": -619000000,
+  "marge_nette": -0.06227,
+  "marge_operationnelle": 0.075619996,
+  "croissance_ca": 0.05,
+  "roe": -0.09044,
+  "cours_ref": 25.11,
+  "objectif": 27.25,
+  "recommandation": "none",
+  "nb_analystes": 12,
+  "dette_fp": 1.36015,
+  "per_prev": 12.275667,
+  "rendement_div": 0.0015438055,
+  "beta": 0.603,
+  "devise_comptes": "USD"
+ }
+}

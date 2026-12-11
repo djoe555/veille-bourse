@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Alexandria Real Estate Equities",
+  "url": "https://en.wikipedia.org/wiki/Alexandria_Real_Estate_Equities",
+  "description_courte": "American real estate company",
+  "langue": "en",
+  "resume": "Alexandria Real Estate Equities, Inc. is a real estate investment trust based in Pasadena, California that invests in office buildings and laboratories leased to tenants in the life science and technology industries. Properties are generally located near universities to attract tenants. The company owns several major technology/biotechnology office campuses including the 740,972 square foot Alexandria Center for Life Science in Manhattan, and the 2,365,487 square foot Alexandria Center at Kendall Square and the 1,181,635 square foot Technology Square (Cambridge, Massachusetts) in the Boston area. The company is dependent on the life sciences industry and funding for research by the United States Government. The company also has a venture capital arm, Alexandria Venture Investments, which invests in life sciences firms. The company is named after Alexandria, Egypt because of that city's connection to science.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Healthcare Facilities",
+  "siege": "Pasadena, United States",
+  "effectif": 514,
+  "site": "https://www.are.com",
+  "dirigeant": "Mr. Peter M. Moglia (CEO & Chief Investment Officer)",
+  "resume_en": "Alexandria Real Estate Equities, Inc., is a mission-driven life science REIT. The firm is pioneered the life science real estate niche. The firm is the preeminent and longest-tenured owner, operator and developer of collaborative Megacampus ecosystems in AAA life science and advanced technology innovation cluster locations, including Greater Boston, the San Francisco Bay Area, San Diego, Seattle, Maryland, Research Triangle and New York City. Alexandria Real Estate Equities, Inc. was established on 5th January 1994 and was incorporated in Maryland.",
+  "capitalisation": 6522316288,
+  "chiffre_affaires": 2759439104,
+  "ebitda": 1698887936,
+  "resultat_net": -1433259008,
+  "marge_nette": -0.51811004,
+  "marge_operationnelle": 0.17783001,
+  "croissance_ca": -0.108,
+  "roe": -0.062470004,
+  "cours_ref": 37.45,
+  "objectif": 44.21429,
+  "recommandation": "hold",
+  "nb_analystes": 14,
+  "dette_fp": 0.7194499999999999,
+  "per_prev": -34.3578,
+  "rendement_div": 0.07551128,
+  "beta": 1.143,
+  "devise_comptes": "USD"
+ }
+}

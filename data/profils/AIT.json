@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Applied Industrial Technologies",
+  "url": "https://en.wikipedia.org/wiki/Applied_Industrial_Technologies",
+  "description_courte": "American industrial supply company",
+  "langue": "en",
+  "resume": "Applied Industrial Technologies, Inc. (AIT) is a public, global company based in the U.S. and focused on the distribution of bearings, power transmission products, engineered fluid power components and systems, specialty flow control products, and other industrial supplies. AIT provides engineering, design and system integration for industrial and fluid power applications, as well as customized mechanical, fabricated rubber, fluid power, and flow control shop services.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Industrial Distribution",
+  "siege": "Cleveland, United States",
+  "effectif": 6800,
+  "site": "https://www.applied.com",
+  "dirigeant": "Mr. Neil A. Schrimsher (President, CEO & Director)",
+  "resume_en": "Applied Industrial Technologies, Inc. distributes industrial motion, fluid power, flow control, automation technologies, and related maintenance supplies in the United States, Canada, Mexico, Australia, New Zealand, Singapore, and Costa Rica. It operates in two segments, Service Center and Engineered Solutions. The Service Center segment distributes industrial bearings, power transmission, fluid power components and systems, specialty flow control, and advanced factory automation solutions, as well as general maintenance products; and motors, belting, drives, couplings, pumps, linear motion, hydraulic and pneumatic components, filtration supplies, hoses, and other related supplies. It also installs, modifies, and repairs conveyor belts and rubber linings, as well as hose assemblies. The Engineered Solutions segment is involved in distributing, engineering, designing, integrating, and repairing hydraulic and pneumatic fluid power technologies, engineered flow control products and services, and automation technologies; and provision of fluid power and industrial flow control products. Its fluid power products and solutions are used in off-highway mobile equipment, stationary industrial equipment and machines, marine and offshore equipment, factory automation, food processing equipment, packaging operations, and downstream energy process systems.",
+  "capitalisation": 10315848704,
+  "chiffre_affaires": 5058333184,
+  "ebitda": 629470976,
+  "resultat_net": 424120992,
+  "marge_nette": 0.083850004,
+  "marge_operationnelle": 0.11148,
+  "croissance_ca": 0.076,
+  "croissance_bpa": 0.129,
+  "roe": 0.22511,
+  "cours_ref": 282.51,
+  "objectif": 380.0,
+  "recommandation": "none",
+  "nb_analystes": 6,
+  "dette_fp": 0.14981999999999998,
+  "per": 24.673365,
+  "per_prev": 21.337614,
+  "rendement_div": 0.0067166192,
+  "beta": 0.859,
+  "devise_comptes": "USD"
+ }
+}

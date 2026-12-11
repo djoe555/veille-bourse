@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Telia",
+  "url": "https://fr.wikipedia.org/wiki/Telia",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Telia Company (OMX : TELIA), anciennement TeliaSonera, est l'opérateur de téléphonie historique suédois et finlandais.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "TeliaSonera produit et commercialise des services grand public tels que l'ADSL, la téléphonie mobile (GSM et 3G) et des services d'accès à l'Internet. Elle offre également des services d'interconnexion Internet pour de nombreux fournisseurs d'accès à Internet européens. Présence fin 2015 Filiales : Azerbaïdjan Danemark Estonie Finlande Géorgie Kazakhstan Lettonie Lituanie Moldavie Norvège Suède Tadjikistan Ouzbékistan Entreprises associées : Turquie (part dans le capital de Turkcell : 38 %) Russie (part dans le capital de MegaFon : 25,2 %)"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Communication Services",
+  "industrie": "Telecom Services",
+  "siege": "Solna, Sweden",
+  "effectif": 14094,
+  "site": "https://www.teliacompany.com",
+  "dirigeant": "Mr. Patrik  Hofbauer (CEO & President)",
+  "resume_en": "Telia Company AB (publ) provides communication services to businesses, individuals, families, and communities in Sweden, Finland, Norway, Denmark, Lithuania, Estonia, and Latvia. It offers mobile, broadband, television, and fixed-line services; and networking, cloud and security, mobility, enterprise mobile network, contact center, managed mobility services, collaboration solutions, and telephony. The company also offers Internet of Things (IoT), broadband services via mobile network and fiber, LAN and WiFi, SD-WAN, mobile LAN, dedicated private networks, and data analysis services, as well as colocation solutions. In addition, it provides smart public transport, and smart utilities, as well as transport and logistics solutions comprising connected vehicle, GPS positioning, and fleet management services. It also provides data communication and security solutions to individuals and companies. The company markets its products and services under the Telia, Telia Cygate, TV4, Halebop, Fello, MTV, Phonero, Onecall, MyCall, Ezys, and Diil brand names for transport and logistics, forestry, healthcare and community, agriculture, and energy and mining, as well as manufacturing industries. Telia Company AB (publ) was formerly known as TeliaSonera AB (publ) and changed its name to Telia Company AB (publ) in April 2016. The company was founded in 1853 and is based in Solna, Sweden.",
+  "capitalisation": 197470535680,
+  "chiffre_affaires": 83280003072,
+  "ebitda": 27122999296,
+  "resultat_net": 5288999936,
+  "marge_nette": 0.06351,
+  "marge_operationnelle": 0.13061,
+  "croissance_ca": 0.073,
+  "croissance_bpa": 0.149,
+  "roe": 0.10375,
+  "cours_ref": 50.22,
+  "objectif": 49.074,
+  "recommandation": "hold",
+  "nb_analystes": 20,
+  "dette_fp": 1.5161600000000002,
+  "per": 37.2,
+  "per_prev": 25.753845,
+  "rendement_div": 0.040610142,
+  "beta": 0.23,
+  "devise_comptes": "SEK"
+ }
+}

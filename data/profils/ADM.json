@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Archer Daniels Midland",
+  "url": "https://fr.wikipedia.org/wiki/Archer_Daniels_Midland",
+  "description_courte": "entreprise agro-industrielle américaine",
+  "langue": "fr",
+  "resume": "Archer Daniels Midland (NYSE : ADM), fondée en 1923, est une multinationale américaine œuvrant dans l'agro-industrie et le négoce de matières premières. Elle possède 300 usines à travers le monde. Le groupe a réalisé un chiffre d'affaires de 64,66 milliards de dollars (USD) en 2020. Le siège d'ADM est situé dans la tour 77 West Wacker Drive à Chicago. ADM fait partie des « ABCD », c'est-à-dire des quatre plus grosses entreprises de négoce de céréales au monde : les trois autres sont Bunge, Cargill et le groupe Louis-Dreyfus.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Les produits d'ADM comprennent des huiles et des tourteaux de soja, de coton, de tournesol, de canola, d'arachides, de lin, de palmiste et d'huile de diacylglycérols, ainsi que du germe de maïs, des granulés de gluten de maïs, du sirop, de l'amidon, du glucose, du dextrose, du dextrose cristallin, édulcorants au maïs à haute teneur en fructose, chocolat, éthanol et farine de blé. Les utilisations finales sont la consommation humaine, animale et les additifs pour le carburant."
+   },
+   {
+    "titre": "Services agricoles",
+    "texte": "Le secteur des services agricoles d'ADM utilise son silo à grains américain, son réseau de transport mondial et ses opérations portuaires pour acheter, stocker, nettoyer et transporter des produits agricoles, tels que les oléagineux, le maïs, le blé, le sorgo, l'avoine, le riz et l'orge, et revend ces produits, principalement en tant qu'ingrédients pour l'alimentation humaine et animale, mais également comme matière première pour la transformation agricole (biocarburants)."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Farm Products",
+  "siege": "Chicago, United States",
+  "effectif": 40798,
+  "site": "https://www.adm.com",
+  "dirigeant": "Mr. Juan Ricardo Luciano (Chairman, CEO & President)",
+  "resume_en": "Archer-Daniels-Midland Company provides human and animal nutrition ingredients and solutions in the United States, Switzerland, the Cayman Islands, Brazil, Mexico, Canada, the United Kingdom, Germany, and internationally. It operates in three segments: Ag Services and Oilseeds; Carbohydrate Solutions; and Nutrition. The company engages in the origination, merchandising, transportation, and storage of agricultural raw materials, as well as the crushing and processing of oilseeds, including soybeans and soft seeds, such as cottonseed, sunflower seed, canola, rapeseed, and flaxseed; produces and markets vegetable oils and oilseed protein meals used by food, feed, energy, and industrial customers; sale of crude and partially refined vegetable oils; supplies peanuts and peanut-derived ingredients; and manufactures cotton cellulose pulp. It is also involved in the grain sourcing, handling, and multimodal transportation network supporting import, export, and distribution activities; structured trade finance activities; corn and wheat wet and dry milling and related processing activities; production of distillers' grains, corn gluten feed, and corn gluten meal for use as animal feed ingredients; and carbon capture and sequestration and other emissions-reduction initiatives.",
+  "capitalisation": 30011465728,
+  "chiffre_affaires": 84062003200,
+  "ebitda": 3540000000,
+  "resultat_net": 2483000064,
+  "marge_nette": 0.02954,
+  "marge_operationnelle": 0.02912,
+  "croissance_ca": 0.096,
+  "croissance_bpa": 6.71,
+  "roe": 0.10639,
+  "cours_ref": 63.06,
+  "objectif": 76.2,
+  "recommandation": "hold",
+  "nb_analystes": 10,
+  "dette_fp": 0.41662999999999994,
+  "per": 12.316407,
+  "per_prev": 11.029876,
+  "rendement_div": 0.032465495,
+  "beta": 0.653,
+  "devise_comptes": "USD"
+ }
+}

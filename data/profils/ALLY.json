@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Ally Financial",
+  "url": "https://fr.wikipedia.org/wiki/Ally_Financial",
+  "description_courte": "entreprise américaine de services financiers",
+  "langue": "fr",
+  "resume": "Ally Financial, anciennement GMAC (General Motors Acceptance Corporation), est une entreprise américaine spécialisée dans les services financiers, offrant des prêts immobiliers, des hypothèques, de l'assurance habitation et automobile, des prêts pour véhicules et des lignes de crédit pour financer l'inventaire des concessionnaires. Détenue entièrement par General Motors auparavant, elle est une société par actions publique en 2008. Faisant affaire dans environ 40 pays de par le monde, elle a fourni du financement à 75 % des 6 450 concessionnaires GM en 2008. En 2007 et en 2008, GMAC a accumulé des pertes de 8 milliards de dollars. Le 24 décembre 2008, la Fed a accepté sa conversion en holding bancaire, ce qui lui donnera le droit de recevoir des milliards de dollars américains d'aide, notamment grâce au Plan Paulson, lui permettant ainsi de survivre aux conséquences de la crise financière de 2008.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Credit Services",
+  "siege": "Detroit, United States",
+  "effectif": 10300,
+  "site": "https://www.ally.com",
+  "dirigeant": "Mr. Michael G. Rhodes (CEO & Director)",
+  "resume_en": "Ally Financial Inc., a digital financial-services company, provides various digital financial products and services in the United States and Canada. The company operates through Automotive Finance operations, Insurance operations, and Corporate Finance operations. It offers automotive financing services, including providing retail installment sales contracts, loans and operating leases, term loans to dealers, financing dealer floorplans and other lines of credit to dealers, warehouse lines to automotive retailers, and fleet financing; and financing services to companies and municipalities for the purchase or lease of vehicles, and vehicle-remarketing services. The company also provides consumer finance protection and insurance products through the automotive dealer channel, and commercial insurance products directly to dealers; VSCs, VMCs, and GAP products; and underwrite select commercial insurance coverages, which primarily insure dealers' vehicle inventory. In addition, it provides senior secured asset-based and leveraged cash flow loans to middle-market companies; leveraged loans; commercial real estate product to serve companies in the nursing facilities, senior housing, and medical office buildings; and treasury activities, such as management of the cash and corporate investment securities and loan portfolios, short- and long-term debt, retail and brokered deposit liabilities, derivative instruments, original issue discount, and equity investments.",
+  "capitalisation": 10665628672,
+  "chiffre_affaires": 7996000256,
+  "resultat_net": 1359000064,
+  "marge_nette": 0.18621999,
+  "marge_operationnelle": 0.23637,
+  "croissance_ca": 0.05,
+  "croissance_bpa": 0.102,
+  "roe": 0.098979995,
+  "cours_ref": 35.55,
+  "objectif": 46.455,
+  "recommandation": "buy",
+  "nb_analystes": 20,
+  "per": 8.4241705,
+  "per_prev": 5.932554,
+  "rendement_div": 0.03247632,
+  "beta": 1.138,
+  "devise_comptes": "USD"
+ }
+}

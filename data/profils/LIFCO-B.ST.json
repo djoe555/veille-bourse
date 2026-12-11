@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Conglomerates",
+  "siege": "Enköping, Sweden",
+  "effectif": 8166,
+  "site": "https://www.lifco.se",
+  "dirigeant": "Mr. Per  Waldemarson (CEO, President & Director)",
+  "resume_en": "Lifco AB (publ) engages in the dental, demolition and tools, and systems solutions businesses in Sweden, Norway, Finland, Germany, rest of Europe, the United Kingdom, Asia, Australia, Italy, North America, and internationally. It is involved in the distribution of dental equipment, such as denture attachments, disinfectants, saliva ejectors, bite registration and dental impression materials, bonding agents, and other consumables, as well as develops and sells medical record systems. The company also operates dental laboratory; and offers technical and software services. In addition, it develops, manufactures, and sells demolition robots, forest machines, crane and excavator attachments to heavy machine manufacturing, construction, forestry, nuclear, cement, and process industries. Further, the company offers machinery and equipment for electrical installations and electricity production, electrical equipment, equipment for recycling of various materials, and interiors for service vehicles.",
+  "capitalisation": 130995978240,
+  "chiffre_affaires": 29821999104,
+  "ebitda": 7318000128,
+  "resultat_net": 3936999936,
+  "marge_nette": 0.13202,
+  "marge_operationnelle": 0.19009,
+  "croissance_ca": 0.083,
+  "croissance_bpa": 0.097,
+  "roe": 0.19468,
+  "cours_ref": 288.4,
+  "objectif": 318.1111,
+  "recommandation": "buy",
+  "nb_analystes": 9,
+  "dette_fp": 0.49628,
+  "per": 33.30254,
+  "per_prev": 36.14035,
+  "rendement_div": 0.0092719775,
+  "beta": 1.136,
+  "devise_comptes": "SEK"
+ }
+}

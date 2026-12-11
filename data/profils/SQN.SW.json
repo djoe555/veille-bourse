@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Swissquote",
+  "url": "https://fr.wikipedia.org/wiki/Swissquote",
+  "description_courte": "groupe bancaire suisse",
+  "langue": "fr",
+  "resume": "Swissquote Group Holding SA est un groupe bancaire suisse actif dans le trading en ligne, les services d’investissement et les services bancaires. Le groupe propose également des services à destination des gérants de fortune indépendants et des institutions financières. Le siège du groupe se trouve à Gland, en Suisse. La société possède également des bureaux à Zurich, Londres, Dubaï, Hong Kong, Malte, Chypre, Bucarest, Singapour, Luxembourg et Le Cap avec plus de 1 448 personnes en 2025. Depuis le 29 mai 2000, les actions du Groupe sont cotées à la SIX Swiss Exchange sous le symbole \"SQN\".",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Capital Markets",
+  "siege": "Gland, Switzerland",
+  "effectif": 1300,
+  "site": "https://www.swissquote.com",
+  "dirigeant": "Mr. Marc  Burki (Co-Founder & CEO)",
+  "resume_en": "Swissquote Group Holding SA provides online financial services to retail investors, affluent investors, and professional and institutional customers in Switzerland and internationally. It operates through Securities Trading and Leveraged Forex segments. The company operates an online bank that accepts multi-currency deposits/withdrawals, including crypto assets and precious metals. It also offers securities trading services, such as custody services by means of tools to trade in real time in a palette of asset classes and access a set of investment, decision making, risk monitoring, and margin lending services to retail, affluent, and high-net-worth individuals; corporate and family offices; fund managers; asset managers; and brokers and banks. In addition, the company provides access to over-the-counter trading of foreign exchange and contracts-for-differences. Further, it offers securities, forex, CFDs, cryptocurrencies, and thematic trading; portfolio solutions, sustainable investing, and savings plans; debit cards, online payments, eMortgages, and loans. The company was founded in 1996 and is headquartered in Gland, Switzerland.",
+  "capitalisation": 4841224704,
+  "chiffre_affaires": 769459008,
+  "resultat_net": 361798080,
+  "marge_nette": 0.4702,
+  "marge_operationnelle": 0.46275002,
+  "croissance_ca": 0.023,
+  "croissance_bpa": -0.029,
+  "roe": 0.27981,
+  "cours_ref": 32.3,
+  "objectif": 45.73636,
+  "recommandation": "buy",
+  "nb_analystes": 11,
+  "dette_fp": 0.23190000000000002,
+  "per": 13.458332,
+  "per_prev": 13.3607435,
+  "rendement_div": 0.022410661,
+  "beta": 1.124,
+  "devise_comptes": "CHF"
+ }
+}

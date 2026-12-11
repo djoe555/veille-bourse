@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Target Healthcare REIT",
+  "url": "https://en.wikipedia.org/wiki/Target_Healthcare_REIT",
+  "description_courte": "British company",
+  "langue": "en",
+  "resume": "Target Healthcare REIT is a British property investment company which invests in healthcare properties and holds a large portfolio of care homes. It is structured as a real estate investment trust (REIT) and is listed on the London Stock Exchange and is a constituent of the FTSE 250 Index.",
+  "activites": [
+   {
+    "titre": "Operations",
+    "texte": "The company specialises in healthcare. Its portfolio was valued at £0.8 billion as at 30 June 2026. The company reported, in May 2022, that it had accumulated a portfolio of 95 care homes. The company is one of a small number of UK Real Estate Investment Trusts which have been launched in the UK and the only one specialising in care homes. The UK market is much less developed than that in the US; analysts at S&P Global Ratings have suggested that the UK REIT market \"needs to grow a lot bigger\" and involve \"greater specialization\"."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Healthcare Facilities",
+  "siege": "Irvine, United States",
+  "effectif": 121,
+  "site": "https://www.americanhealthcarereit.com",
+  "dirigeant": "Mr. Jeffrey T. Hanson (CEO & Chairman)",
+  "resume_en": "American Healthcare REIT, Inc., a Maryland-based self-managed REIT, owns and operates a diversified portfolio of clinical healthcare real estate across the U.S., U.K., and the Isle of Man. Its focus includes senior housing, skilled nursing facilities (SNFs), outpatient medical (OM) buildings, and other healthcare-related properties. The company utilizes a fully integrated management platform and operates senior housing under the RIDEA structure. In addition to owning and operating properties, it has originated and acquired secured loans and may pursue other real estate-related investments opportunistically. The REIT seeks income-generating assets and selectively develops healthcare properties. It has elected to be taxed as a REIT under the U.S. Internal Revenue Code and intends to maintain compliance with REIT requirements. American Healthcare REIT, Inc. is based in Irvine, United States.",
+  "capitalisation": 14228115456,
+  "chiffre_affaires": 2673643008,
+  "ebitda": 496651008,
+  "resultat_net": 96308000,
+  "marge_nette": 0.03602,
+  "marge_operationnelle": 0.06752,
+  "croissance_ca": 0.294,
+  "croissance_bpa": -0.576,
+  "roe": 0.02329,
+  "cours_ref": 61.31,
+  "objectif": 68.25,
+  "recommandation": "strong_buy",
+  "nb_analystes": 16,
+  "dette_fp": 0.26897,
+  "per": 125.12245,
+  "per_prev": 68.12222,
+  "rendement_div": 0.016366612,
+  "beta": 0.686,
+  "devise_comptes": "USD"
+ }
+}

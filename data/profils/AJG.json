@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Arthur J. Gallagher & Co.",
+  "url": "https://en.wikipedia.org/wiki/Arthur_J._Gallagher_%26_Co.",
+  "description_courte": "American insurance brokerage",
+  "langue": "en",
+  "resume": "Arthur J. Gallagher & Co. (Gallagher) is an American insurance brokerage and risk management services company based in Rolling Meadows, Illinois, a suburb of Chicago. The company was founded in 1927 and provides insurance brokerage services and risk management services, the latter of which primarily includes the processing of workers compensation and automobile insurance claims. The company is ranked 367th on the Fortune 500 and 192nd on the Forbes Global 2000. Founded in 1927, the company ranks among the world's largest insurance brokers.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance Brokers",
+  "siege": "Rolling Meadows, United States",
+  "effectif": 69041,
+  "site": "https://www.ajg.com",
+  "dirigeant": "Mr. J. Patrick Gallagher Jr. (Chairman & CEO)",
+  "resume_en": "Arthur J. Gallagher & Co., together with its subsidiaries, provides insurance and reinsurance brokerage, consulting, and third-party property/casualty claims settlement and administration services to entities and individuals worldwide. The company operates in Brokerage and Risk Management segments. Its Brokerage segment offers retail and wholesale insurance and reinsurance brokerage services; assists retail brokers and other non-affiliated brokers in the placement of specialized and hard-to-place insurance; and acts as a brokerage wholesaler, managing general agent, and managing general underwriter for distributing specialized insurance coverages to underwriting enterprises. This segment performs activities, including marketing, underwriting, issuing policies, collecting premiums, appointing and supervising other agents, paying claims, and negotiating reinsurance; and offers services in the areas of insurance and reinsurance placement, risk of loss management, and management of employer sponsored benefit programs. The Risk Management segment provides contract claim settlement and administration services; and claims management, loss control consulting, and insurance property appraisal services. The company offers its services through a network of correspondent brokers and consultants. It serves commercial, industrial, public, religious, and nonprofit entities, as well as underwriting enterprises.",
+  "capitalisation": 71450042368,
+  "chiffre_affaires": 15768000512,
+  "ebitda": 4604000256,
+  "resultat_net": 1699000064,
+  "marge_nette": 0.10775,
+  "marge_operationnelle": 0.20605,
+  "croissance_ca": 0.209,
+  "croissance_bpa": 0.49,
+  "roe": 0.072119996,
+  "cours_ref": 278.65,
+  "objectif": 301.0,
+  "recommandation": "buy",
+  "nb_analystes": 19,
+  "dette_fp": 0.56038,
+  "per": 42.54198,
+  "per_prev": 18.836458,
+  "rendement_div": 0.00969163,
+  "beta": 0.445,
+  "devise_comptes": "USD"
+ }
+}

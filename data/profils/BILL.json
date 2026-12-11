@@ -1,0 +1,30 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Application",
+  "siege": "San Jose, United States",
+  "effectif": 1683,
+  "site": "https://www.bill.com",
+  "dirigeant": "Mr. Rene A. Lacerte (Founder, CEO & Chairperson of the Board)",
+  "resume_en": "BILL Holdings, Inc. provides financial operations platform for small and midsize businesses worldwide. The company offers cloud-based payments, accounts payable, accounts receivable, and spend and expense management solutions. It also provides BILL Spend and Expense, a spend and expense management suite that provides a solution for businesses to have charge cards, build and monitor budgets, manage payments, and eliminate the need for manual expense reports. In addition, the company offers onboarding implementation support, and ongoing support and training services. Additionally, it provides payment services, including ACH, card, real-time, and cross-border payments, as well as checks and pay by card services; lending and deposit products; and value-added services. The company's artificial intelligence enabled financial software platform provides connections between suppliers and clients. It serves accounting firms, financial institutions, and software provider companies. The company was formerly known as Bill.com Holdings, Inc. and changed its name to BILL Holdings, Inc. in February 2023. BILL Holdings, Inc. was incorporated in 2006 and is headquartered in San Jose, California.",
+  "capitalisation": 5309144064,
+  "chiffre_affaires": 1692483968,
+  "ebitda": 189452992,
+  "resultat_net": 51974000,
+  "marge_nette": 0.03071,
+  "marge_operationnelle": 0.06194,
+  "croissance_ca": 0.125,
+  "roe": 0.01447,
+  "cours_ref": 61.7,
+  "objectif": 63.90385,
+  "recommandation": "hold",
+  "nb_analystes": 13,
+  "dette_fp": 0.57074,
+  "per": 118.653854,
+  "per_prev": 13.270872,
+  "rendement_div": 0.0,
+  "beta": 0.966,
+  "devise_comptes": "USD"
+ }
+}

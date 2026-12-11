@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "AutoNation",
+  "url": "https://en.wikipedia.org/wiki/AutoNation",
+  "description_courte": "American automotive retailer",
+  "langue": "en",
+  "resume": "AutoNation, Inc. is an American automotive retailer based in Fort Lauderdale, Florida, which provides new and pre-owned vehicles and associated services in the United States. The company was founded by Wayne Huizenga in 1996, starting with twelve AutoNation locations, and now has more than 300 retail outlets. AutoNation continued growing by acquiring other companies in the car rental business such as National Car Rental, Spirit Rent-A-Car, Value Rent-A-Car, Snappy Car Rental and more. In 2011, AutoNation was the first auto retailer in the United States to sell a total of eight million vehicles.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Auto & Truck Dealerships",
+  "siege": "Fort Lauderdale, United States",
+  "effectif": 24800,
+  "site": "https://www.autonation.com",
+  "dirigeant": "Mr. Michael M. Manley (CEO & Director)",
+  "resume_en": "AutoNation, Inc., through its subsidiaries, operates as an automotive retailer in the United States. The company operates through four segments: Domestic, Import, Premium Luxury, and AutoNation Finance. It offers a range of automotive products and services, including new and used vehicles; and parts and services, such as automotive repair and maintenance, and wholesale parts and collision services. The company also provides automotive finance and insurance products comprising vehicle services and other protection products; and indirect financing, as well as arranges finance for vehicle purchases through third-party finance sources. It owns and operates new vehicle franchises from stores located in metropolitan markets in the Sunbelt region, as well as AutoNation-branded collision centers, AutoNation USA used vehicle stores, AutoNation-branded automotive auction operations, and parts distribution centers. The company was formerly known as Republic Industries, Inc. and changed its name to AutoNation, Inc. in 1999. AutoNation, Inc. was incorporated in 1980 and is headquartered in Fort Lauderdale, Florida.",
+  "capitalisation": 5730492928,
+  "chiffre_affaires": 27421399040,
+  "ebitda": 1487299968,
+  "resultat_net": 721900032,
+  "marge_nette": 0.02633,
+  "marge_operationnelle": 0.04506,
+  "croissance_ca": -0.004,
+  "croissance_bpa": -0.138,
+  "roe": 0.30221,
+  "cours_ref": 179.17,
+  "objectif": 213.66667,
+  "recommandation": "buy",
+  "nb_analystes": 12,
+  "dette_fp": 5.016290000000001,
+  "per": 8.467391,
+  "per_prev": 7.692357,
+  "rendement_div": 0.0,
+  "beta": 0.81,
+  "devise_comptes": "USD"
+ }
+}

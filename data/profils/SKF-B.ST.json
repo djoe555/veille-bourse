@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Tools & Accessories",
+  "siege": "Gothenburg, Sweden",
+  "effectif": 29108,
+  "site": "https://www.skf.com",
+  "dirigeant": "Mr. Rickard  Gustafson (President, CEO & Director)",
+  "resume_en": "AB SKF (publ) designs, manufactures, and sells bearings and units, seals, lubrication systems, condition monitoring, and services worldwide. It operates in two segments, Industrial and Automotive. The company offers rolling, mounted and housings, super-precision, slewing, plain, magnetic, and thin section bearings; industrial and automotive seals; lubricants, manual lubrication tools, lubricators, automatic lubrication systems, and lubrication system components; maintenance products, such as hydraulic, mechanical, and alignment tools, as well as heaters; belts, pulleys, chains, sprockets, bushings and hubs, couplings, and bolts and tightening systems; condition monitoring systems; test and measuring equipment, such as waviness and roundness analyzers, noise and vibration testers, and grease test rigs, as well as calibration with traceability, machine training and support, and upgrades and refurbishment services; and vehicle aftermarket products.",
+  "capitalisation": 117480579072,
+  "chiffre_affaires": 91306999808,
+  "ebitda": 11472000000,
+  "resultat_net": 5550000128,
+  "marge_nette": 0.05238,
+  "marge_operationnelle": 0.09734,
+  "croissance_ca": 0.055,
+  "croissance_bpa": 0.266,
+  "roe": 0.098170005,
+  "cours_ref": 258.0,
+  "objectif": 281.83676,
+  "recommandation": "hold",
+  "nb_analystes": 18,
+  "dette_fp": 0.32420000000000004,
+  "per": 19.739862,
+  "per_prev": 14.38127,
+  "rendement_div": 0.029422931,
+  "beta": 0.896,
+  "devise_comptes": "SEK"
+ }
+}

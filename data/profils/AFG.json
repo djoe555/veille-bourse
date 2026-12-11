@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "American Financial Group",
+  "url": "https://en.wikipedia.org/wiki/American_Financial_Group",
+  "description_courte": "American insurance and investments company",
+  "langue": "en",
+  "resume": "American Financial Group, Inc. is an American financial services holding company headquartered in Cincinnati, Ohio. Its primary businesses are insurance and investments.",
+  "activites": [
+   {
+    "titre": "Lines of business",
+    "texte": "American Financial Group's major insurance division operates as Great American Insurance, founded in 1872, and focuses on property and casualty insurance services. Other affiliates and subsidiaries include Great American Custom, Mid-Continent Group, National Interstate, and Republic Indemnity. Insurance specialties also include equine, trucking, executive liability, fidelity and crime, and agribusiness. Great American Financial Resources is a wholly owned subsidiary of American Financial Group and supplies a range of annuities, life insurance products and supplemental insurances to individuals and enterprises. The parent company, AFG, is owned principally by the family of financier Carl Lindner, Jr., who bought the company in 1973 and served as its chairman until his death in 2011. The senior Lindner's sons, Carl H. Lindner III and S. Craig Lindner serve as co-chief executive officer."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance - Property & Casualty",
+  "siege": "Cincinnati, United States",
+  "effectif": 8500,
+  "site": "https://www.afginc.com",
+  "dirigeant": "Mr. Stephen Craig Lindner (Co-CEO & Director)",
+  "resume_en": "American Financial Group, Inc., an insurance holding company, provides property and casualty insurance products in the United States. It operates through Property and Casualty Insurance and Other segments. The company offers property and transportation insurance products, such as physical damage and liability coverage for buses and trucks, other specialty transportation niches, inland and ocean marine, agricultural-related products, and other commercial property coverages; specialty casualty insurance, including primarily excess and surplus, executive and professional liability, general liability, umbrella and excess liability, and specialty coverage in targeted markets, as well as customized programs for small to mid-sized businesses and workers compensation insurance; and specialty financial insurance products comprising risk management insurance programs for lending and leasing institutions, fidelity and surety products, and trade credit insurance. It sells its property and casualty insurance products through independent insurance agents and brokers. American Financial Group, Inc. was formerly known as American Financial Group Holdings Inc and changed its name to American Financial Group, Inc. in July 1997. The company was founded in 1872 and is headquartered in Cincinnati, Ohio.",
+  "capitalisation": 12491430912,
+  "chiffre_affaires": 8303000064,
+  "ebitda": 1507000064,
+  "resultat_net": 1020000000,
+  "marge_nette": 0.12285,
+  "marge_operationnelle": 0.1703,
+  "croissance_ca": 0.109,
+  "croissance_bpa": 0.319,
+  "roe": 0.21570998,
+  "cours_ref": 150.94,
+  "objectif": 161.33333,
+  "recommandation": "buy",
+  "nb_analystes": 6,
+  "dette_fp": 0.43326,
+  "per": 12.311583,
+  "per_prev": 12.357657,
+  "rendement_div": 0.023667082,
+  "beta": 0.514,
+  "devise_comptes": "USD"
+ }
+}

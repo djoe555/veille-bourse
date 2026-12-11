@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Swiss Prime Site",
+  "url": "https://en.wikipedia.org/wiki/Swiss_Prime_Site",
+  "description_courte": "Swiss property investment company",
+  "langue": "en",
+  "resume": "Swiss Prime Site AG is one of the largest listed real estate companies in Europe. The fair value of the real estate under management is around CHF 27 billion. The portfolio of the company's own real estate has a value of around CHF 13 billion and consists primarily of commercial and retail properties in the most important Swiss metropolitan regions of the Central Plateau. In addition to the real estate investments, Swiss Prime Site Solutions makes up the real estate asset management segment with assets under management of around CHF 14 billion.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "Real Estate - Diversified",
+  "siege": "Zug, Switzerland",
+  "effectif": 189,
+  "site": "https://sps.swiss",
+  "dirigeant": "Dr. Marcel  Kucher (CEO & Member of the Executive Board)",
+  "resume_en": "Swiss Prime Site AG, through its subsidiaries, operates as a real estate company in Switzerland. It operates through Real Estate, Asset management, and Corporate & Shared Services segments. The company purchases, develops, sells, and leases properties, as well as financing activities. It is also involved in the funds, asset management, and investment advisory businesses. The company was founded in 1999 and is headquartered in Zug, Switzerland.",
+  "capitalisation": 10767366144,
+  "chiffre_affaires": 559705984,
+  "ebitda": 430728000,
+  "resultat_net": 410732000,
+  "marge_nette": 0.73384005,
+  "marge_operationnelle": 0.76195997,
+  "croissance_ca": -0.001,
+  "croissance_bpa": 0.147,
+  "roe": 0.059359998,
+  "cours_ref": 134.2,
+  "objectif": 134.85715,
+  "recommandation": "buy",
+  "nb_analystes": 7,
+  "dette_fp": 0.8721099999999999,
+  "per": 26.365421,
+  "per_prev": 31.06424,
+  "rendement_div": 0.026276277,
+  "devise_comptes": "CHF"
+ }
+}

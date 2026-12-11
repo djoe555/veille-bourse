@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Farm & Heavy Construction Machinery",
+  "siege": "Gothenburg, Sweden",
+  "effectif": 89535,
+  "site": "https://www.volvogroup.com",
+  "dirigeant": "Mr. Martin  Lundstedt M.Sc. (CEO, President, Member of the Group Executive Board & Director)",
+  "resume_en": "AB Volvo (publ), together with its subsidiaries, manufactures and sells trucks, buses, construction equipment, and marine and industrial engines in Europe, North America, South America, Asia, Africa, and Oceania. The company operates through Industrial Operations - Trucks, Industrial Operations - Construction Equipment, Industrial Operations - Buses, Industrial Operations - Volvo Penta, Industrial Operations - Group Functions & Other, and Financial Services segments. The company offers heavy-duty trucks for long-haulage and construction work, and light-duty trucks for distribution purposes under the Volvo, Renault Trucks, Mack, Eicher, and Dongfeng Trucks brands; and city and intercity buses, coaches, and chassis under the Prevost and Volvo Bus brands. It also provides haulers, wheel loaders, excavators, road construction machines, and compact equipment under the Volvo, SDLG, and Rokbak brands. In addition, the company offers engines and power solutions for industrial off-highway applications and power generation, as well as for leisure boats, yachts, and commercial vessels under the Volvo Penta brand. Further, it provides customer support agreements, machine control systems, attachments, financing, and leasing; and insurance, rentals, spare parts, repairs, preventive maintenance, uptime and service agreements, and assistance services. It serves customers primarily in the transportation, infrastructure, construction, marine, industrial, and public transportation industries.",
+  "capitalisation": 683239866368,
+  "chiffre_affaires": 480366985216,
+  "ebitda": 58197999616,
+  "resultat_net": 39068000256,
+  "marge_nette": 0.08133,
+  "marge_operationnelle": 0.10557,
+  "croissance_ca": 0.08,
+  "croissance_bpa": 0.426,
+  "roe": 0.21511,
+  "cours_ref": 336.0,
+  "objectif": 359.05,
+  "recommandation": "buy",
+  "nb_analystes": 20,
+  "dette_fp": 1.40869,
+  "per": 17.49089,
+  "per_prev": 13.493976,
+  "rendement_div": 0.024882903,
+  "beta": 0.984,
+  "devise_comptes": "SEK"
+ }
+}

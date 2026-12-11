@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Swiss Life",
+  "url": "https://fr.wikipedia.org/wiki/Swiss_Life",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Swiss Life, anciennement Schweizerische Lebensversicherungs- und Rentenanstalt (Rentenanstalt en version courte, Société suisse d’Assurances générales sur la vie humaine en français), est le plus grand groupe d’assurance-vie de Suisse. Son siège social est à Zurich. Le groupe figure parmi les premiers assureurs de la branche vie en Allemagne, en France et au Luxembourg. Swiss Life emploie 11 000 salariés (2024) pour un chiffre d’affaires de 20,9 milliards de CHF (chiffres 2024). Il est coté au SMI à la Bourse de Zurich.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance - Diversified",
+  "siege": "Zurich, Switzerland",
+  "effectif": 10000,
+  "site": "https://www.swisslife.com",
+  "dirigeant": "Mr. Matthias  Aellig (Group CEO & Member of Corporate Executive Board)",
+  "resume_en": "Swiss Life Holding AG provides life, pensions, and financial solutions for private and corporate clients. It operates through Switzerland, France, Germany, International, Asset Managers, and Other segments. The company offers a various life, pension, health, annuity, and investment-type policies to groups and individuals, as well as disability coverage. It also provides property and casualty, liability and motor, accident, health, and payment protection insurance products. In addition, the company manages assets and provides advisory services. Further, it engages in the private equity, information technology, real estate, finance, banking, reinsurance, brokering, and investment funds businesses. Additionally, the company distributes its products through its sales force and distribution partners. It provides its products under the Swiss Life Select, Tecis, Horbach, Proventus, and Chase de Vere brands. The company also operates in the United Kingdom and Luxembourg. Swiss Life Holding AG was founded in 1857 and is headquartered in Zurich, Switzerland.",
+  "capitalisation": 26788552704,
+  "chiffre_affaires": 11905999872,
+  "ebitda": 2007000064,
+  "resultat_net": 1288999936,
+  "marge_nette": 0.10852,
+  "marge_operationnelle": 0.16622,
+  "croissance_ca": 0.034,
+  "croissance_bpa": 0.119,
+  "roe": 0.19368,
+  "cours_ref": 958.6,
+  "objectif": 903.4,
+  "recommandation": "hold",
+  "nb_analystes": 11,
+  "dette_fp": 2.57891,
+  "per": 20.875437,
+  "per_prev": 18.713886,
+  "rendement_div": 0.03728294,
+  "beta": 0.543,
+  "devise_comptes": "CHF"
+ }
+}

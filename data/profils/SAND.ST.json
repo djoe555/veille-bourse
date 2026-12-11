@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Sandvik",
+  "url": "https://fr.wikipedia.org/wiki/Sandvik",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Sandvik est une société industrielle suédoise fondée en 1862 par Göran Fredrik Göransson à Sandviken. Sandvik est un des premiers fabricants mondiaux de machines-outils et d'outils industriels : Machines et équipements d'exploitation minière et de construction, semi-remorques de forage, outils de perforation des roches, excavateurs, engins de levage. Outils de coupe et systèmes d'outillage, par exemple outils de tournage, alésoirs carbure et fraiseuses. Aciers inoxydables de pointe, alliages spéciaux et titane, par exemple tubes, feuillards, fils et barres. Produits pour fours et systèmes de chauffe.",
+  "activites": [
+   {
+    "titre": "Organisation",
+    "texte": "Le groupe Sandvik est composé de 4 domaines d'activité indépendantes : Sandvik Manufacturing and Machining Solutions Sandvik Mining and Rock Solutions Sandvik Rock Processing Solutions Sandvik Materials Technology En 2022, Sandvik materials technology devient une entité indépendante sous le nom Alleima."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Industrial Machinery",
+  "siege": "Stockholm, Sweden",
+  "effectif": 42831,
+  "site": "https://www.home.sandvik",
+  "dirigeant": "Mr. Stefan  Widing (President, CEO & Director)",
+  "resume_en": "Sandvik AB (publ), an engineering company, provides products and solutions for mining and rock excavation, metal cutting, and materials technology worldwide. The company offers mining and rock excavation equipment, including drill rigs and bolters, underground loaders and trucks, mechanical cutting equipment, rock tools and rock drills, and mining automation; rock processing equipment, such as crushers, screens, hydraulic breakers, demolition tools, and breaker booms. It provides cutting tools and tooling systems, and digital solutions and software; metal powder for additive manufacturing, and products made from controlled expansion alloys; and tungsten powders, as well as recycling services of secondary tungsten raw materials. It serves aerospace, automotive, mining, general engineering, infrastructure, and other industries. Sandvik AB (publ) was founded in 1862 and is headquartered in Stockholm, Sweden.",
+  "capitalisation": 417835941888,
+  "chiffre_affaires": 137624993792,
+  "ebitda": 32203999232,
+  "resultat_net": 19082999808,
+  "marge_nette": 0.13866,
+  "marge_operationnelle": 0.19026,
+  "croissance_ca": 0.291,
+  "croissance_bpa": 0.631,
+  "roe": 0.19024,
+  "cours_ref": 333.1,
+  "objectif": 395.0,
+  "recommandation": "buy",
+  "nb_analystes": 20,
+  "dette_fp": 0.39811,
+  "per": 21.900066,
+  "per_prev": 24.492647,
+  "rendement_div": 0.01741149,
+  "beta": 1.35,
+  "devise_comptes": "SEK"
+ }
+}

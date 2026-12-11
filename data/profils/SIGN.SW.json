@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "SIG Sauer",
+  "url": "https://fr.wikipedia.org/wiki/SIG_Sauer",
+  "description_courte": "fabricant allemand d'armes",
+  "langue": "fr",
+  "resume": "SIG Sauer, anciennement SIGARMS, est le représentant aux États-Unis de la société de manufacture d’armes à feu Swiss Arms, pour la distribution et commercialisation de leurs armes.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Packaging & Containers",
+  "siege": "Neuhausen am Rheinfall, Switzerland",
+  "effectif": 9700,
+  "site": "https://www.sig.biz",
+  "dirigeant": "Ms. Ann-Kristin  Erkens (CEO, CFO & Member of Executive Board)",
+  "resume_en": "SIG Group AG provides aseptic carton packaging systems and solutions for beverage and food products primarily in Europe, India, the Middle East, Africa, the Asia Pacific, and the Americas. The company provides carton, bag-in-box, and spouted pouch packaging solutions; filling lines and other related equipment, packaging material, and after-sales services; carton sleeves, closures, and barrier film and fitments; and commodity hedging products. It operates in China, the United States, Germany, India, Brazil, the Netherlands, Australia, Austria, Mexico, Russia, Saudi Arabia, South Korea, Switzerland, Taiwan, Thailand, Spain, and the United Arab Emirates. The company was formerly known as SIG Combibloc Group AG and changed its name to SIG Group AG in April 2022. SIG Group AG was founded in 1853 and is headquartered in Neuhausen am Rheinfall, Switzerland.",
+  "capitalisation": 5857549312,
+  "chiffre_affaires": 3229700096,
+  "ebitda": 669400000,
+  "resultat_net": -43900000,
+  "marge_nette": -0.01359,
+  "marge_operationnelle": 0.13003999,
+  "croissance_ca": -0.012,
+  "croissance_bpa": 0.47,
+  "roe": -0.015369999,
+  "cours_ref": 15.33,
+  "objectif": 17.22485,
+  "recommandation": "buy",
+  "nb_analystes": 13,
+  "dette_fp": 0.8407899999999999,
+  "per_prev": 19.631176,
+  "rendement_div": 0.0,
+  "beta": 0.736,
+  "devise_comptes": "EUR"
+ }
+}

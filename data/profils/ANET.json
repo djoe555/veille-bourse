@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Arista Networks",
+  "url": "https://fr.wikipedia.org/wiki/Arista_Networks",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Arista Networks (anciennement Arastra) est un fabricant de matériel de réseau informatique siégeant à Santa Clara (Californie). La société conçoit et vend des commutateurs réseau pour fournir des solutions de software-defined networking (SDN) pour les datacenters, le cloud computing, les superordinateurs et environnements de transactions à haute fréquence. Les produits d'Arista comprennent une gamme de commutateurs réseau (switch) 10/40/100 Gigabit Ethernet à faible latence dits cut through, y compris le 7124SX, qui était le commutateur le plus rapide au monde sur connecteurs optiques SFP+ jusqu'en septembre 2012, avec sa latence inférieure à 500 ns. Arista a son propre système d'exploitation réseau basé sur Linux, EOS (Extensible OS), qui fonctionne sur tous ses produits.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Computer Hardware",
+  "siege": "Santa Clara, United States",
+  "effectif": 5115,
+  "site": "https://www.arista.com",
+  "dirigeant": "Ms. Jayshree V. Ullal (CEO & Chairperson)",
+  "resume_en": "Arista Networks, Inc. engages in the development, marketing, and sale of data-driven, client to cloud networking solutions for AI, data center, campus, and routing environments in the Americas, Europe, the Middle East, Africa, and the Asia-Pacific. Its cloud networking solutions consist of Extensible Operating System (EOS), a publish-subscribe state-sharing networking operating system offered in combination with a set of network applications. The company offers data center, cloud and AI networking, cognitive adjacencies, and cognitive network software and services. It also provides post contract customer support services, such as technical support, hardware repair and replacement parts beyond standard warranty, bug fixes, patches, and upgrade services. The company serves a range of industries comprising internet companies, cloud service providers, financial services organizations, government agencies, media and entertainment, healthcare, oil and gas, education, manufacturing, industrial, and others. It markets and sells its products through distributors, system integrators, value-added resellers, and original equipment manufacturer partners, as well as through its direct sales force. Arista Networks, Inc. was formerly known as Arastra, Inc. and changed its name to Arista Networks, Inc. in October 2008. The company was incorporated in 2004 and is headquartered in Santa Clara, California.",
+  "capitalisation": 237608091648,
+  "chiffre_affaires": 11890100224,
+  "ebitda": 5304200192,
+  "resultat_net": 4752000000,
+  "marge_nette": 0.39966,
+  "marge_operationnelle": 0.43827,
+  "croissance_ca": 0.585,
+  "croissance_bpa": 0.821,
+  "roe": 0.33519,
+  "cours_ref": 188.07,
+  "objectif": 249.30179,
+  "recommandation": "strong_buy",
+  "nb_analystes": 29,
+  "per": 50.420914,
+  "per_prev": 31.152891,
+  "rendement_div": 0.0,
+  "beta": 1.601,
+  "devise_comptes": "USD"
+ }
+}

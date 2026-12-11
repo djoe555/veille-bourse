@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Temenos (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Temenos_(entreprise)",
+  "description_courte": "entreprise informatique suisse",
+  "langue": "fr",
+  "resume": "Temenos Group AG, anciennement Temenos Systems, est une entreprise informatique suisse spécialisée dans les applications bancaires. Basée à Genève, le principal produit de Temenos est Temenos Corebanking (anciennement nommé T24).",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Application",
+  "siege": "Lancy, Switzerland",
+  "effectif": 5039,
+  "site": "https://www.temenos.com",
+  "dirigeant": "Mr. Panagiotis  Spiliopoulos CEFA (Chief Executive Officer)",
+  "resume_en": "Temenos AG develops, markets, and sells integrated banking software systems to banking and other financial services institutions in North America, Europe, the Middle East and Africa, Latin America, and the Asia-Pacific. It operates through two segments, The Product and Service. The Product segment is primarily engaged in marketing, licensing and maintaining the Group's software solutions, including software development fees for requested functionality, as well as providing hosting and subscription arrangements. The Services segment represents various implementation tasks, such as consulting and training. It also offers retail and business; corporate and commercial; and wealth management solutions. The company was formerly known as Temenos Group AG and changed its name to Temenos AG in May 2018. Temenos AG was founded in 1993 and is headquartered in Lancy, Switzerland.",
+  "capitalisation": 4722691072,
+  "chiffre_affaires": 1141580032,
+  "ebitda": 322255008,
+  "resultat_net": 212838000,
+  "marge_nette": 0.18643999,
+  "marge_operationnelle": 0.26409,
+  "croissance_ca": 0.131,
+  "croissance_bpa": 0.415,
+  "roe": 0.43058,
+  "cours_ref": 70.15,
+  "objectif": 87.26705,
+  "recommandation": "buy",
+  "nb_analystes": 15,
+  "dette_fp": 1.71624,
+  "per": 28.060001,
+  "per_prev": 16.330883,
+  "rendement_div": 0.0,
+  "beta": 0.492,
+  "devise_comptes": "USD"
+ }
+}

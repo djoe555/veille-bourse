@@ -1,0 +1,52 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Accenture",
+  "url": "https://fr.wikipedia.org/wiki/Accenture",
+  "description_courte": "multinationale sise à Dublin, en Irlande",
+  "langue": "fr",
+  "resume": "Accenture est une entreprise de conseil comptant plus de 733 000 salariés dans 49 pays. L'Américaine Julie Sweet dirige l'entreprise depuis septembre 2019.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Sans organigramme, Accenture est organisé de façon matricielle, avec d'un côté les secteurs d'activité client (« Operating groups ») et de l'autre les métiers (« Businesses »)."
+   },
+   {
+    "titre": "4 Services",
+    "texte": "En 2020, Accenture s'organise autour de 4 secteurs d'activités qui ont chacun un directeur exécutif : Accenture Strategy & Consulting : Conseil stratégique et conseil en management spécifique à une industrie Accenture Song (ex Accenture Interactive) : Conseil spécialisé dans l'expérience client et la publicité numérique Accenture Technology : Conseil en technologie depuis la création de la vision technologique jusqu'à sa mise en œuvre et sa maintenance Accenture Technology représente en 2021 60% des activités d'Accenture monde Recherche & Développement : Animation d'un réseau global de 7 laboratoires en intelligence artificielle, cyber-sécurité, applications, partage d'une vision annuelle de la technologie. La France a un laboratoire à Sophia-Antipolis."
+   },
+   {
+    "titre": "Activité de lobbying",
+    "texte": "==== En France ==== Pour l'année 2017, Accenture déclare à la Haute Autorité pour la transparence de la vie publique exercer des activités de lobbying en France pour un montant qui n'excède pas 200 000 euros. ==== Auprès des institutions de l'Union européenne ==== Accenture est inscrit depuis 2009 au registre de transparence des représentants d'intérêts auprès de la Commission européenne. Elle déclare en 2017 pour cette activité des dépenses annuelles d'un montant compris entre 400 000 et 500 000 euros."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Information Technology Services",
+  "siege": "Dublin, Ireland",
+  "effectif": 814000,
+  "site": "https://www.accenture.com",
+  "dirigeant": "Ms. Julie T. Spellman Sweet J.D. (CEO & Chairman)",
+  "resume_en": "Accenture plc provides consulting and managed services in the Americas, Europe, the Middle East, Africa, and the Asia Pacific. It offers artificial intelligence and data; cloud consulting; cybersecurity consulting; digital engineering and manufacturing; ecosystem partners; emerging technology; finance and risk management consulting; infrastructure and capital projects; digital learning; supply chain consulting; technology consulting; sustainability consulting; and metaverse solutions, as well as customer services. The company also provides proprietary assets and platforms, such as GenWizard, SynOps and reinvention.AI to clients. It serves aerospace and defense, automotive, banking, capital markets, chemicals, communications and media, consumer goods and services, energy, health, high tech, industrial, insurance, life sciences, natural resources, private equity, public service, retail, software and platforms, travel, and utilities industries. Accenture plc was founded in 1951 and is based in Dublin, Ireland.",
+  "capitalisation": 141806534656,
+  "chiffre_affaires": 74183442432,
+  "ebitda": 13419352064,
+  "resultat_net": 8367055872,
+  "marge_nette": 0.11279,
+  "marge_operationnelle": 0.16419001,
+  "croissance_ca": 0.062,
+  "croissance_bpa": 0.464,
+  "roe": 0.26025,
+  "cours_ref": 240.05,
+  "objectif": 244.9236,
+  "recommandation": "buy",
+  "nb_analystes": 25,
+  "dette_fp": 0.40283,
+  "per": 18.296494,
+  "per_prev": 15.13102,
+  "rendement_div": 0.027082479,
+  "beta": 1.017,
+  "devise_comptes": "USD"
+ }
+}

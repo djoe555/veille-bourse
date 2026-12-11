@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "AECOM",
+  "url": "https://en.wikipedia.org/wiki/AECOM",
+  "description_courte": "American engineering firm",
+  "langue": "en",
+  "resume": "AECOM (, ay-ee-KOM; formerly AECOM Technology Corporation) is an American multinational infrastructure consulting firm headquartered in Dallas, Texas. The company's official name from 1990 to 2015 was AECOM Technology Corporation, and is now AECOM. The company is listed on the New York Stock Exchange (NYSE) under the ticker symbol ACM. As of 2023, AECOM had approximately 51,000 employees, and was number 291 on the 2023 Fortune 500 list.",
+  "activites": [
+   {
+    "titre": "Services",
+    "texte": "AECOM provides Archaeology, Architecture & Design, Urban Planning, Landscape Architecture, Asset Management, Construction, Cost Management, Decommissioning & Closure, Economics, Engineering, Environmental Services, International Development, IT & Cyber Security, Operations & Maintenance, Planning & Consulting, Program Management/Construction Management, Risk Management & Resilience and Technical Services."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Engineering & Construction",
+  "siege": "Dallas, United States",
+  "effectif": 52000,
+  "site": "https://aecom.com",
+  "dirigeant": "Mr. W. Troy Rudd (Chairman & CEO)",
+  "resume_en": "AECOM, together with its subsidiaries, provides professional infrastructure consulting services for governments, businesses, and organizations internationally. The company operates in three segments: Americas, International, and AECOM Capital. The company offers advisory, planning, consulting, architectural and engineering design, construction and program management services, and investment and development services to public and private clients in major end markets such as transportation, facilities, water, environmental, and energy. It is also involved in the investment and development of real estate projects. The company was formerly known as AECOM Technology Corporation and changed its name to AECOM in January 2015. AECOM was incorporated in 1980 and is headquartered in Dallas, Texas.",
+  "capitalisation": 10543102976,
+  "chiffre_affaires": 15096370176,
+  "ebitda": 958419008,
+  "resultat_net": 368782016,
+  "marge_nette": 0.01947,
+  "marge_operationnelle": 0.04919,
+  "croissance_ca": -0.071,
+  "croissance_bpa": 0.083,
+  "roe": 0.15922,
+  "cours_ref": 81.85,
+  "objectif": 96.79167,
+  "recommandation": "buy",
+  "nb_analystes": 12,
+  "dette_fp": 1.33877,
+  "per": 29.981684,
+  "per_prev": 11.554402,
+  "rendement_div": 0.014479215,
+  "beta": 0.788,
+  "devise_comptes": "USD"
+ }
+}

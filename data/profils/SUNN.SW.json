@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Sunrise (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Sunrise_(entreprise)",
+  "description_courte": "société de télécommunications suisse",
+  "langue": "fr",
+  "resume": "Sunrise GmbH (anciennement Sunrise Communications Group AG, puis Sunrise UPC GmbH) est une entreprise de télécommunications suisse appartenant au groupe Liberty Global. Elle est le deuxième opérateur de téléphonie mobile en Suisse, avec 25,9 % de parts de marché (fin 2016), derrière Swisscom (57,7 %) mais devant Salt (16,3 %). Elle a été détenue jusqu'en 2015 par CVC Capital Partners, qui l'a acquise auprès du danois TDC en octobre 2010. Elle est connue pour son offre en téléphonie fixe, en fourniture d'accès à Internet et depuis sa fusion avec diAx en téléphonie mobile.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "À présent, plus de 3 millions de clients privés et d'affaires utilisent ses prestations de service dans les domaines de la téléphonie mobile, du réseau fixe et d'Internet. Son réseau hybride basé sur la technologie GSM, EDGE, UMTS, HSPA+ et 4G/LTE fournit à plus de 99 % de la population des services de téléphonie mobile et permet un taux de transmission pouvant atteindre 100 Mbit/s. Un réseau en fibre optique haute performance de plus de 7 500 kilomètres permet à Sunrise d'offrir une gamme de services vocaux et de données. Sunrise dispose également de marques alternatives, telles que Yallo, Lebara et Swype. Le siège juridique de Sunrise se situe à Zurich. Sunrise est également implantée à Berne, Bussigny (Vaud), Bienne, Manno (Tessin) et à Genève. En 2019, Sunrise emploie 1 978 employés en équivalent plein temps, dont 137 apprentis en Suisse."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Communication Services",
+  "industrie": "Telecom Services",
+  "siege": "Opfikon, Switzerland",
+  "effectif": 2850,
+  "site": "https://www.sunrise.ch",
+  "dirigeant": "Mr. André Reinhard Krause (Chief Executive Officer)",
+  "resume_en": "Sunrise Communications AG, together with its subsidiaries, provides telecommunications services in Switzerland. It operates in three segments: Residential Customers; Business Customers and Wholesale; and Infrastructure and Support Functions. The company offers mobile services comprising prepaid and postpaid voice, SMS and data, and international calling and roaming services; broadband, TV, and fixed-line telephony services; and device-as-a-service, as well as sells third-party mobile phones, tablets, and other hardware and accessories. It also operates the MySports, which broadcasts Swiss National League ice-hockey games and North American National Hockey League games; and The Sunrise TV Shop, which consolidates streaming subscriptions. In addition, the company offers Sunrise Pay, a payment method involving paying through the phone bill or deducting payment from the prepaid balance; Sunrise Protect, a comprehensive security solution; Identity Protect, which safeguards personal and sensitive information; Device Protect, which combines antivirus protection and parental controls to a secure environment for browsing, banking, and online shopping; Sunrise Moments, a customer loyalty programme that gives access to pre-sales, fast-lane entry, and discounted tickets; travel and cyber insurance; home security products; property management; carrier and internet protocol television; and mobile private networks, mobile Internet of Things, and cloud services.",
+  "capitalisation": 2803819008,
+  "chiffre_affaires": 2956499968,
+  "ebitda": 908899968,
+  "resultat_net": -113900000,
+  "marge_nette": -0.03853,
+  "marge_operationnelle": 0.040760003,
+  "croissance_ca": -0.012,
+  "roe": -0.0279,
+  "cours_ref": 38.2,
+  "objectif": 45.41417,
+  "recommandation": "hold",
+  "nb_analystes": 12,
+  "dette_fp": 1.54457,
+  "per_prev": 21.679417,
+  "rendement_div": 0.088053554,
+  "beta": 0.892,
+  "devise_comptes": "CHF"
+ }
+}

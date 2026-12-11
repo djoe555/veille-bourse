@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "BJ's Wholesale Club",
+  "url": "https://en.wikipedia.org/wiki/BJ%27s_Wholesale_Club",
+  "description_courte": "American membership-only warehouse club chain",
+  "langue": "en",
+  "resume": "BJ's Wholesale Club Holdings, Inc., commonly referred as BJ's, is an American regional membership-only warehouse club chain based in Marlborough, Massachusetts, largely operating in the eastern United States as well as Texas. Its major competitors are Costco Wholesale and Sam's Club.",
+  "activites": [
+   {
+    "titre": "Operations",
+    "texte": "Many of these business operations are located at the club locations. BJ's Wholesale Club 250 locations BJ's Gas Station 186 locations BJ's Car Wash 1 location in construction"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Discount Stores",
+  "siege": "Marlborough, United States",
+  "effectif": 35000,
+  "site": "https://www.bjs.com",
+  "dirigeant": "Mr. Robert W. Eddy (President, CEO & Chairman)",
+  "resume_en": "BJ's Wholesale Club Holdings, Inc., together with its subsidiaries, operates membership warehouse clubs on the eastern half of the United States. The company offers groceries, fresh food, general merchandise, gasoline, and other ancillary services. It sells its products through its clubs; the BJs.com website; and its mobile app. The company was formerly known as Beacon Holding Inc. and changed its name to BJ's Wholesale Club Holdings, Inc. in February 2018. BJ's Wholesale Club Holdings, Inc. was founded in 1984 and is headquartered in Marlborough, Massachusetts.",
+  "capitalisation": 13036612608,
+  "chiffre_affaires": 23746957312,
+  "ebitda": 1023153024,
+  "resultat_net": 661955968,
+  "marge_nette": 0.027880002,
+  "marge_operationnelle": 0.02999,
+  "croissance_ca": 0.175,
+  "croissance_bpa": 0.504,
+  "roe": 0.28897,
+  "cours_ref": 103.23,
+  "objectif": 110.80952,
+  "recommandation": "buy",
+  "nb_analystes": 21,
+  "dette_fp": 1.10167,
+  "per": 20.083658,
+  "per_prev": 20.524212,
+  "rendement_div": 0.0,
+  "beta": 0.167,
+  "devise_comptes": "USD"
+ }
+}

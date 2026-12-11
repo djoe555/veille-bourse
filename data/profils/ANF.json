@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Abercrombie & Fitch",
+  "url": "https://fr.wikipedia.org/wiki/Abercrombie_%26_Fitch",
+  "description_courte": "entreprise américaine de prêt-à-porter",
+  "langue": "fr",
+  "resume": "Abercrombie & Fitch est une entreprise américaine de prêt-à-porter basée dans l'Ohio et fondée en 1892 par deux hommes, David Thomas Abercrombie et Ezra Hasbrouck Fitch. Elle cible principalement les adolescents et jeunes adultes. En 2011, le groupe possédait un millier de magasins répartis dans une dizaine de pays environ. Ses trois marques sont Abercrombie & Fitch, Hollister Co. et Gilly Hicks. Le groupe comprenait aussi la marque Ruehl No.925 qui a fermé tous ses magasins au début de l'année 2010.",
+  "activites": [
+   {
+    "titre": "Magasins et marques",
+    "texte": "L'extérieur des magasins est généralement caractérisé par une façade comportant des moulures et des vitrines masquées par des persiennes. L'intérieur est baigné dans une semi-obscurité, les articles proposés à la vente sont éclairés grâce à des plafonniers et des spots. Afin de créer une ambiance jeune et dynamique, de la dance est diffusée à des niveaux pouvant atteindre 90 décibels, niveau comparable aux nuisances des engins de construction et nuisible pour les capacités auditives. La compagnie gère plus de 1 000 magasins, répartis entre ses quatre marques. La marque Abercrombie & Fitch possède plus de 300 magasins aux États-Unis. Les magasins Abercrombie & Fitch sont généralement établis sur des surfaces allant de 560 à 3 300 m2. Le groupe annonce l'ouverture de nouveaux magasins Abercrombie & Fitch dans plusieurs endroits du monde."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Apparel Retail",
+  "siege": "New Albany, United States",
+  "effectif": 6600,
+  "site": "https://corporate.abercrombie.com",
+  "dirigeant": "Ms. Fran  Horowitz (CEO & Director)",
+  "resume_en": "Abercrombie & Fitch Co., through its subsidiaries, operates as an omnichannel retailer in the Americas, Europe, the Middle East, Africa, and the Asia-Pacific. It offers an assortment of apparel, personal care products, and accessories for men, women, and kids under the Abercrombie & Fitch, abercrombie kids, Your Personal Best, Hollister, and Gilly Hicks brands. The company sells products through its stores, various wholesale, franchise, and licensing arrangements, as well as e-commerce platforms. Abercrombie & Fitch Co. was founded in 1892 and is headquartered in New Albany, Ohio.",
+  "capitalisation": 7436158976,
+  "chiffre_affaires": 5485752832,
+  "ebitda": 988625984,
+  "resultat_net": 587339008,
+  "marge_nette": 0.10707,
+  "marge_operationnelle": 0.14930001,
+  "croissance_ca": 0.112,
+  "croissance_bpa": 0.619,
+  "roe": 0.42720002,
+  "cours_ref": 178.24,
+  "objectif": 189.63635,
+  "recommandation": "buy",
+  "nb_analystes": 11,
+  "dette_fp": 0.87398,
+  "per": 13.689708,
+  "per_prev": 13.291406,
+  "rendement_div": 0.0,
+  "beta": 0.94,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Antero Resources",
+  "url": "https://en.wikipedia.org/wiki/Antero_Resources",
+  "description_courte": "American energy company",
+  "langue": "en",
+  "resume": "Antero Resources Corporation is an American company engaged in hydrocarbon exploration. It is organized in Delaware and headquartered in Denver, Colorado. The company's reserves are entirely in the Appalachian Basin (92% were in the Marcellus Shale and 8% were in the Utica Shale) and are extracted using hydraulic fracturing. As of December 31, 2021, the company had 17,729 billion cubic feet (502 billion cubic meters) of estimated proved reserves, of which 61% was natural gas, 21% was ethane, 17% was natural gas liquids, and 1% was petroleum. The company is ranked 672nd on the Fortune 500.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas E&P",
+  "siege": "Denver, United States",
+  "effectif": 632,
+  "site": "https://www.anteroresources.com",
+  "dirigeant": "Mr. Michael N. Kennedy (CEO, President & Director)",
+  "resume_en": "Antero Resources Corporation, an independent oil and natural gas company, engages in the development, production, exploration, and acquisition of natural gas, natural gas liquids (NGLs), and oil properties in the United States. It operates in three segments: Exploration and Production; Marketing; and Equity Method Investment in Antero Midstream. As of December 31, 2025, the company had approximately 537,000 net acres in the Appalachian Basin; and approximately 168,000 net acres in the Upper Devonian Shale. Its gathering and compression systems also comprise 731 miles of gas gathering pipelines in the Appalachian Basin. The company was formerly known as Antero Resources Appalachian Corporation and changed its name to Antero Resources Corporation in June 2013. Antero Resources Corporation was incorporated in 2002 and is headquartered in Denver, Colorado.",
+  "capitalisation": 11075324928,
+  "chiffre_affaires": 5981195776,
+  "ebitda": 2631474944,
+  "resultat_net": 1374695936,
+  "marge_nette": 0.22984,
+  "marge_operationnelle": 0.29318002,
+  "croissance_ca": 0.171,
+  "croissance_bpa": 3.958,
+  "roe": 0.17386,
+  "cours_ref": 36.06,
+  "objectif": 49.70833,
+  "recommandation": "buy",
+  "nb_analystes": 24,
+  "dette_fp": 0.53845,
+  "per": 8.1399555,
+  "per_prev": 8.266035,
+  "rendement_div": 0.0,
+  "beta": 0.52,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Semiconductors",
+  "siege": "Manchester, United States",
+  "effectif": 4250,
+  "site": "https://www.allegromicro.com",
+  "dirigeant": "Mr. Michael C. Doogue (President, CEO & Director)",
+  "resume_en": "Allegro MicroSystems, Inc., together with its subsidiaries, designs, develops, manufactures, and markets sensor integrated circuits (ICs) and application-specific power ICs for sensing, motion control, and power management functions of complex electromechanical or power conversion systems. Its products include magnetic sensor ICs, such as position, speed, and electric current sensor ICs; and power ICs comprising motor driver ICs, such as regulator, power management ICs, and LED driver ICs, and isolated gate drivers. The company sells its products to original equipment manufacturers and distributors primarily in the automotive and industrial markets through its direct sales force, third party distributors, independent sales representatives, and consignment. The company serves automotive and industrial markets, including advanced industrial markets such as AI data centers, robotics, and energy infrastructure sectors. It operates in the United States, rest of the Americas, Europe, Japan, Greater China, South Korea, and other Asian markets. The company was founded in 1990 and is headquartered in Manchester, New Hampshire.",
+  "capitalisation": 5414544384,
+  "chiffre_affaires": 1008524032,
+  "ebitda": 164711008,
+  "resultat_net": 30939000,
+  "marge_nette": 0.03068,
+  "marge_operationnelle": 0.09503999,
+  "croissance_ca": 0.292,
+  "croissance_bpa": 3.0,
+  "roe": 0.03197,
+  "cours_ref": 29.035,
+  "objectif": 47.64286,
+  "recommandation": "none",
+  "nb_analystes": 14,
+  "dette_fp": 0.30193000000000003,
+  "per": 181.46875,
+  "per_prev": 18.889711,
+  "rendement_div": 0.0,
+  "beta": 2.04,
+  "devise_comptes": "USD"
+ }
+}

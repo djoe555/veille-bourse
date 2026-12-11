@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Epiroc",
+  "url": "https://fr.wikipedia.org/wiki/Epiroc",
+  "description_courte": "fabricant suédois d'équipements miniers et d'infrastructures",
+  "langue": "fr",
+  "resume": "Epiroc AB est un fabricant suédois d'équipements miniers et d'infrastructures. Son siège social est situé à Stockholm, et ses usines de fabrication en Suède, aux États-Unis, au Canada, en Australie, en Chine, en Inde, au Japon et en Allemagne.",
+  "activites": [
+   {
+    "titre": "Produits et services",
+    "texte": "Epiroc propose une gamme de produits d'appareils de forage, d'outils de forage de roche, de camions et de chargeurs, d'équipements de forage ascendant, d'accessoires d'excavatrice, d'équipement d'excavation de roche, d'outils de renforcement de roche et de système de ventilation de mine souterraine et de contrats de service liés à la maintenance de l'équipement."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Farm & Heavy Construction Machinery",
+  "siege": "Nacka, Sweden",
+  "effectif": 19902,
+  "site": "https://www.epirocgroup.com",
+  "dirigeant": "Ms. Helena  Hedblom M.Sc. (CEO, President & Director)",
+  "resume_en": "Epiroc AB (publ), together with its subsidiaries, develops and produces equipment for use in surface and underground applications in North America, South America, Europe, Africa, the Middle East, Asia, Australia, and India. It operates in two segments, Equipment & Service, and Tools & Attachments. The Equipment & Service segment offers equipment and solutions for rock drilling, rock excavation, rock reinforcement, loading and haulage, and ventilation systems; drilling equipment for exploration, and water and energy; and related spare parts and services for the mining and infrastructure industries. This segment also provides digital solutions, such as connectivity, collision avoidance systems, automation, and mine planning, as well as electrification. Its Tools & Attachments segment offers rock drilling tools, including tophammer, COPROD, down-the hole, rotary and raiseboring; drill string components comprising bits, rods, pipes, shanks, hammers, and other products; rock reinforcement tools, such as rock bolts, mesh, and accessories; and exploration drilling tools. This segment also provides hydraulic breakers, shears and pulverizers, concrete cutters and busters, quick couplers and thumbs, drum cutters, excavator grapples, excavator magnets, and crusher and screening buckets; ground engaging tools, including teeth, lip shrouds, and protective shrouds; and digital solutions for monitoring, optimization, loss detection and analytics.",
+  "capitalisation": 278471376896,
+  "chiffre_affaires": 63917998080,
+  "ebitda": 15367000064,
+  "resultat_net": 9301000192,
+  "marge_nette": 0.14551,
+  "marge_operationnelle": 0.20883,
+  "croissance_ca": 0.101,
+  "croissance_bpa": 0.235,
+  "roe": 0.21014999,
+  "cours_ref": 230.2,
+  "objectif": 278.3684,
+  "recommandation": "buy",
+  "nb_analystes": 19,
+  "dette_fp": 0.39561,
+  "per": 29.32484,
+  "per_prev": 27.502987,
+  "rendement_div": 0.015993265,
+  "beta": 1.23,
+  "devise_comptes": "SEK"
+ }
+}

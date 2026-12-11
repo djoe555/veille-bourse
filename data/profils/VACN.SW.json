@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "VAT Group",
+  "url": "https://en.wikipedia.org/wiki/VAT_Group",
+  "description_courte": "Swiss company",
+  "langue": "en",
+  "resume": "VAT Group AG (hereinafter VAT, commercial register entry: VAT Vakuumventile AG) is an internationally active Swiss company for high-performance vacuum valves that has been listed on the SIX Swiss Exchange since 2016. VAT is headquartered in Haag in the canton of St.Gallen (Switzerland). It has representatives in 29 countries and production sites in Haag, Penang (Malaysia) and Arad (Romania). VAT generated net sales of CHF 942 million in 2024 and an EBITDA margin of 31.2. The most important export regions are Asia with 67%, the USA with 19% and EMEA with 14% of net sales. The VAT Group employed end of 2024 about 3,200 people worldwide (full-time equivalents), about 50% of whom work in Switzerland.",
+  "activites": [
+   {
+    "titre": "Business segments",
+    "texte": "VAT reports in two segments: Valves (82% of Group turnover in 2024) and Global Service (18% of Group turnover in 2024)."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Industrial Machinery",
+  "siege": "Solothurn, Switzerland",
+  "effectif": 3959,
+  "site": "https://www.vatgroup.com",
+  "dirigeant": "Mr. Urs  Gantner (Chief Executive Officer)",
+  "resume_en": "VAT Group AG, together with its subsidiaries, engages in the development, manufacture, and sale of vacuum and gas inlet valves, multi-valve modules, motion components, and edge-welded metal bellows. It operates in two segments, Valves and Global Service. The Valves segment offers vacuum valves for the semiconductor, displays, photovoltaics, and vacuum coating industries, as well as for the industrial and research sectors. The Global Service segment provides spare parts, repairs, and upgrades, as well as support services. The company offers vacuum isolation, gate, angle, inline, check, cylinder, and all-metal valves; vacuum pendulum and butterfly valves; 3 position, multi-value, and vacuum control valves; vacuum transfer valves and doors; pressure relief/venting, gas dosing, and fast closing/beam stopper valves; and flange connections, bellows, and vacuum modules. It has operations in Switzerland, rest of Europe, the United States, Japan, Korea, Singapore, China, rest of Asia, and internationally. VAT Group AG was founded in 1965 and is headquartered in Solothurn, Switzerland.",
+  "capitalisation": 13949603840,
+  "chiffre_affaires": 1027444992,
+  "ebitda": 270025984,
+  "resultat_net": 207495008,
+  "marge_nette": 0.20195,
+  "marge_operationnelle": 0.21813999,
+  "croissance_ca": -0.083,
+  "croissance_bpa": -0.065,
+  "roe": 0.30087,
+  "cours_ref": 465.5,
+  "objectif": 690.05884,
+  "recommandation": "buy",
+  "nb_analystes": 17,
+  "dette_fp": 0.5794400000000001,
+  "per": 67.366135,
+  "per_prev": 24.799421,
+  "rendement_div": 0.0147120645,
+  "beta": 1.545,
+  "devise_comptes": "CHF"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Arch Capital Group",
+  "url": "https://en.wikipedia.org/wiki/Arch_Capital_Group",
+  "description_courte": "Bermuda based insurance company",
+  "langue": "en",
+  "resume": "Arch Capital Group Ltd. (Arch Capital or ACGL) is a Bermuda exempted public company which writes insurance, reinsurance and mortgage insurance on a worldwide basis, with a focus on specialty lines, the segment of the insurance industry where the more difficult and unusual risks are written. The company is headquartered in Bermuda and operates globally in 60 offices in North America, Europe, Asia and Australia.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance - Diversified",
+  "siege": "Pembroke, Bermuda",
+  "effectif": 8000,
+  "site": "https://www.archgroup.com",
+  "dirigeant": "Mr. Nicolas Alain Emmanuel Papadopoulo (CEO & Director)",
+  "resume_en": "Arch Capital Group Ltd., together with its subsidiaries, provides insurance, reinsurance, and mortgage insurance products in the United States, Canada, Bermuda, the United Kingdom, Europe, and Australia. The company operates through three segments: Insurance, Reinsurance, and Mortgage. The Insurance segment offers commercial automobile; commercial multiperil; financial and professional line liability; admitted, excess, and surplus casualty lines; property and short-tail specialty; workers compensation; and casualty insurance. Its Reinsurance segment provides reinsurance products for casualty; marine and aviation; property catastrophe; property excluding property catastrophe; and other specialty products. The Mortgage segment offers U.S. primary mortgage insurance business written predominantly on loans sold to the Federal National Mortgage Association and Federal Home Loan Mortgage Corporation; reinsurance and underwriting services related to the U.S. credit-risk transfer business and other U.S. mortgage reinsurance transactions; and international mortgage insurance and reinsurance business covering loans. It markets its products through a group of licensed independent retail and wholesale brokers. The company was formerly known as Risk Capital Holdings, Inc. Arch Capital Group Ltd. was founded in 1995 and is headquartered in Pembroke, Bermuda.",
+  "capitalisation": 33311008768,
+  "chiffre_affaires": 18777999360,
+  "ebitda": 5224999936,
+  "resultat_net": 4336999936,
+  "marge_nette": 0.23309,
+  "marge_operationnelle": 0.27096,
+  "croissance_ca": -0.089,
+  "croissance_bpa": -0.157,
+  "roe": 0.18741,
+  "cours_ref": 102.33,
+  "objectif": 114.26316,
+  "recommandation": "buy",
+  "nb_analystes": 19,
+  "dette_fp": 0.18641,
+  "per": 8.570353,
+  "per_prev": 10.253948,
+  "rendement_div": 0.0,
+  "beta": 0.189,
+  "devise_comptes": "USD"
+ }
+}

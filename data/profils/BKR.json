@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Baker Hughes",
+  "url": "https://fr.wikipedia.org/wiki/Baker_Hughes",
+  "description_courte": "entreprise",
+  "langue": "fr",
+  "resume": "Baker Hughes est une entreprise parapétrolière américaine basée à Houston. Elle est spécialisée notamment dans les forages horizontaux et les produits chimiques nécessaires à la fracturation hydraulique.",
+  "activites": [
+   {
+    "titre": "Implantations",
+    "texte": "En France, elle dispose d'une usine à Condé-sur-Noireau dans le Calvados, à Fougerolles en Haute-Saone (Lufkin Gears France) et une au Creusot en Saône et Loire."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas Equipment & Services",
+  "siege": "Houston, United States",
+  "effectif": 65600,
+  "site": "https://www.bakerhughes.com",
+  "dirigeant": "Mr. Lorenzo  Simonelli (Chairman, President & CEO)",
+  "resume_en": "Baker Hughes Company provides a portfolio of technologies and services to energy and industrial value chain. Its Oilfield Services & Equipment segment designs and manufactures exploration, appraisal, development, production, rejuvenation, and decommissioning products and related services for onshore and offshore oilfield operations. This segment also provides drilling services, drill bits, and drilling and completions fluids; completions, intervention, measurements, pressure pumping, and wireline services; artificial lift systems, and oilfield and industrial chemicals; subsea projects and services, flexible pipe systems, and surface pressure control systems; and integrated well services and solutions. It serves oil and natural gas companies; the United States and international independent oil and natural gas companies; national or state-owned oil companies; engineering, procurement, and construction contractors; geothermal companies; and other oilfield service companies.",
+  "capitalisation": 46396628992,
+  "chiffre_affaires": 28739999744,
+  "ebitda": 5020000256,
+  "resultat_net": 2897999872,
+  "marge_nette": 0.100839995,
+  "marge_operationnelle": 0.12196,
+  "croissance_ca": 0.145,
+  "croissance_bpa": -0.328,
+  "roe": 0.15063,
+  "cours_ref": 46.72,
+  "objectif": 69.29167,
+  "recommandation": "buy",
+  "nb_analystes": 24,
+  "dette_fp": 0.8882800000000001,
+  "per": 15.891156,
+  "per_prev": 16.663815,
+  "rendement_div": 0.018883415,
+  "beta": 1.095,
+  "devise_comptes": "USD"
+ }
+}

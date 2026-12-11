@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Applied Materials",
+  "url": "https://fr.wikipedia.org/wiki/Applied_Materials",
+  "description_courte": "entreprise américaine",
+  "langue": "fr",
+  "resume": "Applied Materials (AMAT) est un équipementier majeur dans l'industrie des semi-conducteurs. Son siège est situé à Santa Clara, en Californie aux États-Unis.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Applied Materials se concentrait jusqu'à peu à la fabrication de machines automatisées permettant la réalisation d'opération de métallurgie (dépôts et gravure) sur des tranches de silicium (silicon wafers) de diamètres variables (actuellement 150, 200 et 300 mm). Les procédés utilisés sont le PVD (Physical Vapor Deposition), le CVD (Chemical Vapor Deposition) ainsi que la gravure (Etch) et le CMP (Chemical Mechanical Polishing). L'inspection par microscope électronique (SEM), l'implantation ionique font aussi partie des domaines de compétence de la compagnie. Les produits phares de la compagnie furent dans les années 1980, la fameuse Precision 5000 (alias P5000) puis l'Endura qui a révolutionné le process PVD en intégrant plusieurs chambres sur un bâti (Mainframe) dont la fiabilité a fait sa réputation. La Centura quant à elle a pris la place de la P5000 pour les procédés CVD."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Semiconductor Equipment & Materials",
+  "siege": "Santa Clara, United States",
+  "effectif": 41500,
+  "site": "https://www.appliedmaterials.com",
+  "dirigeant": "Mr. Gary E. Dickerson (President, CEO & Executive Director)",
+  "resume_en": "Applied Materials, Inc. provides materials engineering solutions, equipment, services, and software to the semiconductor and related industries in the United States, China, Korea, Taiwan, Japan, Southeast Asia, Europe, and internationally. The company operates through Semiconductor Systems and Applied Global Services (AGS) segments. The Semiconductor Systems segment includes semiconductor capital equipment to enable materials engineering steps, including etch, rapid thermal processing, deposition, chemical mechanical planarization, metrology and inspection, wafer packaging, and ion implantation. The AGS segment offers integrated solutions to optimize equipment and fab performance and productivity comprising spares, upgrades, services, and 200 millimeter and other equipment and factory automation software for semiconductor and other products. It serves manufacturers of semiconductor wafers and chips, and other electronic devices. Applied Materials, Inc. was incorporated in 1967 and is headquartered in Santa Clara, California.",
+  "capitalisation": 235619074048,
+  "chiffre_affaires": 34446000128,
+  "ebitda": 11918999552,
+  "resultat_net": 10087999488,
+  "marge_nette": 0.29286,
+  "marge_operationnelle": 0.32944,
+  "croissance_ca": 0.531,
+  "croissance_bpa": 0.431,
+  "roe": 0.4337,
+  "cours_ref": 296.9,
+  "objectif": 555.5714,
+  "recommandation": "strong_buy",
+  "nb_analystes": 35,
+  "dette_fp": 0.25021,
+  "per": 25.076014,
+  "per_prev": 11.906156,
+  "rendement_div": 0.0,
+  "beta": 1.711,
+  "devise_comptes": "USD"
+ }
+}

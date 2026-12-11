@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "EQT",
+  "url": "https://fr.wikipedia.org/wiki/EQT",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "EQT est une compagnie américaine pétrolière et d'extraction de gaz naturel basée à Pittsburgh.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Asset Management",
+  "siege": "Stockholm, Sweden",
+  "effectif": 1895,
+  "site": "https://www.eqtgroup.com",
+  "dirigeant": "Mr. Per  Franzén (CEO & Managing Partner)",
+  "resume_en": "EQT AB (publ) is a global private equity & venture capital firm specializing in private capital and real asset segments. The firm seeks to invest in seed, startup, turnaround, middle market, mature, early venture, emerging growth, mid venture, late venture, distressed/vulture, loan, secondary (direct) investments. The firm seeks to invest through growth, buyout and recapitalization in companies. It also invests in green fund & fintech investments. The firm prefers to invest in financial services, engineering services, healthcare, IT services & software, business services, consumer, advanced manufacturing sectors, education, consumer goods, energy, oil and gas, commercial printing, diversified support services, environmental and facilities services, office services and supplies, automobile manufacturers, motorcycle manufacturers, consumer electronics, home furnishings, homebuilding, household appliances, housewares and specialties, leisure products, textiles, apparel and luxury goods, medical equipment, medical instruments, communications equipment, communication services, and security and alarm services, industrials and TMT sectors.",
+  "capitalisation": 351474712576,
+  "chiffre_affaires": 2969400064,
+  "ebitda": 1701699968,
+  "resultat_net": 1044800000,
+  "marge_nette": 0.35186002,
+  "marge_operationnelle": 0.45113,
+  "croissance_ca": 0.265,
+  "croissance_bpa": 0.932,
+  "roe": 0.13895,
+  "cours_ref": 282.1,
+  "objectif": 367.3893,
+  "recommandation": "buy",
+  "nb_analystes": 15,
+  "dette_fp": 0.34006000000000003,
+  "per": 28.992807,
+  "per_prev": 19.335161,
+  "rendement_div": 0.0015634518,
+  "beta": 1.459,
+  "devise_comptes": "EUR"
+ }
+}

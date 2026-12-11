@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas Midstream",
+  "siege": "Denver, United States",
+  "effectif": 632,
+  "site": "https://www.anteromidstream.com",
+  "dirigeant": "Mr. Michael N. Kennedy (President, CEO & Director)",
+  "resume_en": "Antero Midstream Corporation owns, operates, and develops midstream energy assets in the Appalachian Basin. It operates in two segments, Gathering and Processing, and Water Handling. The gathering and processing segment includes a network of gathering pipelines and compressor stations that collect and process natural gas and NGLs from Antero Resources' wells in West Virginia and Ohio. The Water Handling segment delivers water from sources, including the Ohio River, local reservoirs, and various regional waterways; other fluid handling services, which include transfer and disposal; uses water handling systems to transport flowback and produced water; and buried pipelines, surface pipelines, and water storage facilities, as well as pumping stations and blending facilities. Antero Midstream Corporation was founded in 2002 and is headquartered in Denver, Colorado.",
+  "capitalisation": 9886201856,
+  "chiffre_affaires": 1350034944,
+  "ebitda": 967737024,
+  "resultat_net": 675817024,
+  "marge_nette": 0.501,
+  "marge_operationnelle": 0.54774,
+  "croissance_ca": 0.12,
+  "croissance_bpa": 2.417,
+  "roe": 0.31605,
+  "cours_ref": 20.93,
+  "objectif": 23.42857,
+  "recommandation": "none",
+  "nb_analystes": 7,
+  "dette_fp": 1.44677,
+  "per": 14.534722,
+  "per_prev": 12.953256,
+  "rendement_div": 0.042056076,
+  "beta": 0.694,
+  "devise_comptes": "USD"
+ }
+}

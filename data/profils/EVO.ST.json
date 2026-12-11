@@ -1,0 +1,52 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Evolution 2",
+  "url": "https://fr.wikipedia.org/wiki/Evolution_2",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Evolution 2 est une entreprise privée française fondée en 1987 proposant des services d'apprentissage du ski et de sports d'aventure au sein d'un réseau Evolution 2 d'entreprises locales implantées sur les lieux de pratique (stations de ski…).",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Les sports d'hiver enseignés sont les suivants : Les sports d'été enseignés sont les suivants : 650 moniteurs diplômés d'état enseignent ces pratiques. Ainsi, les moniteurs de ski possèdent le diplôme d'État commun à tous les moniteurs de ski en France, quelle que soit l'école où ils enseignent."
+   },
+   {
+    "titre": "Implantations",
+    "texte": "Evolution 2 est implantée dans les stations de sports d'hiver suivantes : Alpes : Pyrénées : Saint-Lary-Soulan Massif central : Super-Besse ainsi qu'à : et à Marrakech et au Portugal"
+   },
+   {
+    "titre": "Organisation d'évènements",
+    "texte": "Evolution 2 organise régulièrement des compétitions tels le Raid enduro tarentaise, les Grands Prix Rafting Evolution 2, des courses de VTT, les courses de pirogues et de stand up des fêtes de Bayonne. Son implication est très forte dans l'organisation des compétitions de ski et snowboard freeride en France. Evolution 2 organise les French Freeride Series qui regroupent l'ensemble des compétitions françaises du Free World Tour Qualifier Europe , le circuit de qualification européen pour le Freeride World Tour qui regroupe les tout meilleurs mondiaux de chaque spécialité. En 2014, Evolution 2 a par ailleurs créé les championnats de France de ski et de snowboard freeride qu'elle organise chaque année."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Gambling",
+  "siege": "Stockholm, Sweden",
+  "effectif": 17020,
+  "site": "https://www.evolution.com",
+  "dirigeant": "Mr. Jens  von Bahr (Co-Founder, Chairman & President)",
+  "resume_en": "Evolution AB (publ) develops, produces, markets, and licenses live casino and slots solutions to gaming operators in Europe, Asia, North America, Latin America, and internationally. It offers casino and live games shows under the Evolution and Ezugi brands; online casino under the NetEnt brand name; and casino games and software comprising jackpot system, a smart spins bonus management application, and tournaments gamification under the Red Tiger brand. It also provides slots titles and game mechanics under the Big Time Gaming brand; online casino platform and games under the Nolimit City brand name; HD spinning gaming wheels under the DigiWheel brand; and B2B social streaming games under the Livespins brand name. The company was formerly known as Evolution Gaming Group AB (publ). Evolution AB (publ) was founded in 2006 and is headquartered in Stockholm, Sweden.",
+  "capitalisation": 157332307968,
+  "chiffre_affaires": 2071159040,
+  "ebitda": 1250439040,
+  "resultat_net": 1053449024,
+  "marge_nette": 0.50863,
+  "marge_operationnelle": 0.56966,
+  "croissance_ca": 0.037,
+  "croissance_bpa": 0.032,
+  "roe": 0.28372,
+  "cours_ref": 882.6,
+  "objectif": 810.877,
+  "recommandation": "hold",
+  "nb_analystes": 17,
+  "dette_fp": 0.03031,
+  "per": 14.966931,
+  "per_prev": 12.307907,
+  "rendement_div": 0.0,
+  "beta": 0.56,
+  "devise_comptes": "EUR"
+ }
+}

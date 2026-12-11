@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Handelsbanken",
+  "url": "https://fr.wikipedia.org/wiki/Handelsbanken",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Svenska Handelsbanken est l'une des plus importantes banques des pays nordiques. La banque à aujourd'hui environ 10 000 employés, 452 agences en Suède, 54 au Danemark, 44 en Finlande, 34 en Norvège et 60 au Royaume-Uni.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Diversified",
+  "siege": "Stockholm, Sweden",
+  "effectif": 11726,
+  "site": "https://www.handelsbanken.se",
+  "dirigeant": "Mr. Michael  Green (President & Group CEO)",
+  "resume_en": "Svenska Handelsbanken AB (publ) provides various banking products and services for private and corporate customers primarily in Sweden, the United Kingdom, Norway, the Netherlands, and internationally. The company offers personal and corporate banking, and financial institutions. It provides green loans, pension, advisory, investment and other financing services. In addition, the company's financial services, includes asset management, transaction banking, corporate finance, financing, markets, trade finance, market information and research services to large corporations; trading and execution. Further, it provides cash management, and securities finance solutions; and various corporate banking services to small and medium-sized companies and large corporates, as well as digital and private banking services. Svenska Handelsbanken AB (publ) was incorporated in 1871 and is headquartered in Stockholm, Sweden.",
+  "capitalisation": 314046578688,
+  "chiffre_affaires": 54896001024,
+  "resultat_net": 23520000000,
+  "marge_nette": 0.42455003,
+  "marge_operationnelle": 0.52833,
+  "croissance_ca": -0.021,
+  "croissance_bpa": -0.043,
+  "roe": 0.12124,
+  "cours_ref": 156.65,
+  "objectif": 146.3125,
+  "recommandation": "underperform",
+  "nb_analystes": 16,
+  "per": 13.264182,
+  "per_prev": 13.729184,
+  "rendement_div": 0.049875315,
+  "beta": 0.477,
+  "devise_comptes": "SEK"
+ }
+}

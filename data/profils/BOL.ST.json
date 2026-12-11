@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Boliden AB",
+  "url": "https://fr.wikipedia.org/wiki/Boliden_AB",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Boliden est une entreprise minière suédoise. Boliden est le 3e producteur européen de zinc et de cuivre. Le groupe développe également des activités de fonderie, de raffinage et de recyclage des métaux. Par ailleurs, Boliden produit de l'or, de l'argent et du plomb. À fin 2017, le groupe dispose de 6 mines implantées en Suède (3), en Finlande (2) et en Irlande et de 5 sites de production situés en Suède (2), en Finlande (2), et en Norvège.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Other Industrial Metals & Mining",
+  "siege": "Stockholm, Sweden",
+  "effectif": 8000,
+  "site": "https://www.boliden.com",
+  "dirigeant": "Mr. Mikael  Staffas M.Sc., MBA (President & CEO)",
+  "resume_en": "Boliden AB (publ) engages in the extracting, producing, and recycling of base metals in Sweden, Finland, other Nordic region, Germany, the United Kingdom, Europe, North America, and internationally. The company operates through Business Area Mines and Business Area Smelters segments. It explores copper, zinc, nickel, lead, gold, silver, cobalt, sulphuric acid, tellurium, platinum, palladium, rhodium, iridium, ruthenium, and osmium deposits. The company operates the Aitik, the Boliden Area, and Garpenberg mines in Sweden; the Tara mine in Ireland; the Kevitsa mines in Finland; the Somincor mine in Portugal; Kokkola smelters in Finland; Odda zinc smelters in Norway; the Rönnskär smelter in Sweden; Harjavalta copper smelters in Finland; and the Bergsöe lead smelter in Sweden. It sells its metals primarily to industrial customers. The company was founded in 1924 and is headquartered in Stockholm, Sweden.",
+  "capitalisation": 126817640448,
+  "chiffre_affaires": 112128000000,
+  "ebitda": 28746999808,
+  "resultat_net": 14268999680,
+  "marge_nette": 0.12726,
+  "marge_operationnelle": 0.16985,
+  "croissance_ca": 0.386,
+  "croissance_bpa": 0.696,
+  "roe": 0.18025999,
+  "cours_ref": 446.6,
+  "objectif": 565.6667,
+  "recommandation": "buy",
+  "nb_analystes": 15,
+  "dette_fp": 0.27542,
+  "per": 8.631619,
+  "per_prev": 8.577729,
+  "rendement_div": 0.024006983,
+  "beta": 1.17,
+  "devise_comptes": "SEK"
+ }
+}

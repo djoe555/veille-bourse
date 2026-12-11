@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Air Products",
+  "url": "https://fr.wikipedia.org/wiki/Air_Products",
+  "description_courte": "entreprise industrielle américaine",
+  "langue": "fr",
+  "resume": "Air Products, sous sa forme longue Air Products and Chemicals, est un groupe industriel américain d'envergure internationale, spécialiste des gaz industriels et médicaux. Son siège se trouve aux États-Unis à Allentown en Pennsylvanie dans la région de la vallée de Lehigh où il est l'un des principaux employeurs. Air Products est le troisième groupe mondial dans le secteur des gaz industriels à la suite du rachat de BOC Gases en 2006 puis Praxair en 2018 par Linde d'une part et Airgas en 2016 par Air Liquide d'autre part. Air Products est deux à trois fois plus petit que ces deux groupes quant au chiffre d'affaires.",
+  "activites": [
+   {
+    "titre": "Métiers",
+    "texte": "Les activités de Air Products se partagent entre : la production de gaz industriels (96 % du chiffres d'affaires), les équipements (4 % du chiffres d'affaires), Air Products produit différents types de gaz industriels et de produits associés : gaz de l'air (azote, oxygène, argon) pour 46 % de son chiffre d'affaires, gaz de procédés (hydrogène, hélium, dioxyde de carbone, monoxyde de carbone) et de synthèse (mélange d'hydrogène et de monoxyde de carbone) pour 26 % de son chiffre d'affaires, gaz de spécialité. En 2024, le groupe est le premier fournisseur mondial d'hydrogène. Il a investi plus de 15 milliards de dollars dans plusieurs grands projets d’hydrogène à faible teneur en carbone. Il est également un leader mondial dans la fourniture de technologies et d'équipements pour le traitement du gaz naturel liquéfié. Il est un acteur majeur de la production d'hélium."
+   },
+   {
+    "titre": "Implantation en France",
+    "texte": "En France, Air Products emploie 400 personnes à Saint-Quentin-Fallavier près de Lyon, à Beauvais (Oise) et à Strasbourg (Bas-Rhin). Son siège est situé à Aubervilliers, en Seine-Saint-Denis. En juin 2015, le site de Saint-Quentin-Fallavier est l'objet d'un attentat."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Specialty Chemicals",
+  "siege": "Allentown, United States",
+  "effectif": 19404,
+  "site": "https://www.airproducts.com",
+  "dirigeant": "Mr. Eduardo F. Menezes (CEO & Director)",
+  "resume_en": "Air Products and Chemicals, Inc., an industrial gases company, provides industrial gases, related equipment, and applications to the energy, environmental, and other markets in the Americas, Asia, Europe, the Middle East, India, and internationally. The company produces and sells atmospheric gases, including oxygen, nitrogen, and argon; process gases, such as hydrogen, helium, carbon dioxide, carbon monoxide, and syngas; and specialty gases through on-site gases supply mode or merchant gases supply mode. It also designs, manufactures, and sells equipment for air separation, hydrocarbon recovery and purification, and liquid helium and liquid hydrogen transport and storage; manufactures turboexpanders and other precision rotating equipment; and fabricates helium and hydrogen transport and storage containers. In addition, the company provides cryogenic nitrogen plant, on-site gas generation, cryogenic oxygen plant, PSA hydrogen purification, and membrane separators and systems; and develops, engineers, builds, owns, and operates some of the hydrogen projects, as well as provides air products express services, industrial gas plant services, syngas solutions, and air products smart technology.",
+  "capitalisation": 66324774912,
+  "chiffre_affaires": 12990900224,
+  "ebitda": 4682500096,
+  "resultat_net": 532100000,
+  "marge_nette": 0.040960003,
+  "marge_operationnelle": 0.24329,
+  "croissance_ca": 0.123,
+  "croissance_bpa": 130.054,
+  "roe": 0.03191,
+  "cours_ref": 297.83,
+  "objectif": 345.9091,
+  "recommandation": "buy",
+  "nb_analystes": 22,
+  "dette_fp": 1.07656,
+  "per": 124.61505,
+  "per_prev": 19.166403,
+  "rendement_div": 0.023364184,
+  "beta": 0.66,
+  "devise_comptes": "USD"
+ }
+}

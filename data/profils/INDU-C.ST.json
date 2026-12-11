@@ -1,0 +1,28 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Asset Management",
+  "siege": "Stockholm, Sweden",
+  "effectif": 15,
+  "site": "https://www.industrivarden.se/en-GB",
+  "dirigeant": "Ms. Helena  Stjernholm (President, CEO & Director)",
+  "resume_en": "AB Industrivärden is a publicly owned investment manager. The firm invests in the public equity markets of Nordic region. It employs fundamental analysis, with a focus on factors like long term return potential, proven business model, balance between risk and return, and attractive valuation to create its portfolio. AB Industrivärden was founded in 1944 and is based in Stockholm, Sweden.",
+  "capitalisation": 225019428864,
+  "chiffre_affaires": 54248001536,
+  "ebitda": 54127001600,
+  "resultat_net": 53819998208,
+  "marge_nette": 0.99211,
+  "marge_operationnelle": 0.99766,
+  "roe": 0.27234,
+  "cours_ref": 521.0,
+  "objectif": 485.0,
+  "recommandation": "underperform",
+  "nb_analystes": 2,
+  "dette_fp": 0.028210000000000002,
+  "per": 4.141824,
+  "rendement_div": 0.01641651,
+  "beta": 0.895,
+  "devise_comptes": "SEK"
+ }
+}

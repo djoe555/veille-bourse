@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Sika (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Sika_(entreprise)",
+  "description_courte": "entreprise suisse",
+  "langue": "fr",
+  "resume": "Sika est une entreprise suisse qui produit des matériaux de construction. Active au niveau mondial dans les secteurs des spécialités chimiques, elle est fournisseur dans les domaines de l'étanchéité, du collage, de l'insonorisation, du renforcement et de la protection d'ossatures. Sika est représentée dans 94 pays avec plus de 170 sites de production et de vente.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Specialty Chemicals",
+  "siege": "Baar, Switzerland",
+  "effectif": 33700,
+  "site": "https://www.sika.com",
+  "dirigeant": "Mr. Thomas  Hasler Executive MBA, M.B.A. (Chief Executive Officer)",
+  "resume_en": "Sika AG, a specialty chemicals company, develops, produces, and sells systems and products for bonding, sealing, damping, reinforcing, and protecting in the building sector and motor vehicle industry worldwide. It offers admixtures and additives for concrete, cement, and mortar production;waterproofing solutions, such as flexible membrane systems, liquid-applied membranes, joint waterproofing systems, waterproofing mortars, and injection resins under the SikaProof brand for commercial and residential basements, tunnels, bridges, and water retaining structures; and flat roofing systems, including both flexible sheet and liquid-applied membranes under the Sika Sarnafil brand, as well as vapor control layers, adhesives, insulation, fixation, roof drainage, and accessories. The company also provides adhesives and grouts, systems for under-tile waterproofing, sound reduction, decorative finishes, and exterior insulation finishing systems; flooring solutions, such as synthetic resin and cementitious systems for industrial and commercial settings; and sealants, adhesives, spray foams, and tapes for commercial, industrial, residential, and infrastructure construction projects. It serves automobile and commercial vehicle assembly, industrial lamination, renewable energy, home appliances, and advanced resins industries. The company was founded in 1910 and is headquartered in Baar, Switzerland.",
+  "capitalisation": 29841700864,
+  "chiffre_affaires": 11335000064,
+  "ebitda": 1964199936,
+  "resultat_net": 1061100032,
+  "marge_nette": 0.09361,
+  "marge_operationnelle": 0.13645001,
+  "croissance_ca": 0.076,
+  "cours_ref": 186.0,
+  "objectif": 209.36842,
+  "recommandation": "buy",
+  "nb_analystes": 19,
+  "dette_fp": 0.8915500000000001,
+  "per": 28.703703,
+  "per_prev": 22.452732,
+  "rendement_div": 0.0,
+  "beta": 1.235,
+  "devise_comptes": "CHF"
+ }
+}

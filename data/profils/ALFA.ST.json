@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Alfa Laval",
+  "url": "https://fr.wikipedia.org/wiki/Alfa_Laval",
+  "description_courte": "entreprise suédoise spécialisée dans l'échange thermique, la séparation et le transfert de fluides",
+  "langue": "fr",
+  "resume": "Alfa Laval est une entreprise suédoise spécialisée dans l'échange thermique, la séparation et le transfert de fluides. Fondée en 1883 par Gustaf de Laval et Oscar Lamm, elle a marqué l'histoire de la technologie des échangeurs de chaleur. Alfa Laval est présente aussi bien dans la vente d'équipements individuels (échangeurs de chaleur, aéroréfrigérants, condenseurs, évaporateurs) que dans la vente de chaînes complètes. Son siège social est situé à Lund, en Suède. La société est implantée dans près de 100 pays et emploie 18 000 collaborateurs. Elle réinvestit 2,5 % de ses 3,8 milliards d'euros de chiffre d'affaires dans la Recherche et développement. En France, elle est implantée en région lyonnaise, à Saint-Priest, et emploie désormais 900 personnes, ainsi qu'à Nevers (Alfa Laval Spiral), à Chalon-sur-saône (Alfa Laval Packinox) et au Fontanil-Cornillon en banlieue Grenobloise (Alfa Laval Vicarb).",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Industrial Machinery",
+  "siege": "Lund, Sweden",
+  "effectif": 25010,
+  "site": "https://www.alfalaval.com",
+  "dirigeant": "Mr. Tom  Erixon LL.B, MBA (President & CEO)",
+  "resume_en": "Alfa Laval AB (publ) provides heat transfer, separation, and fluid handling products and solutions worldwide. The company operates through three divisions: Energy, Food & Pharma, and Ocean. It offers ballast water management systems; oil/gas-fired steam and composite steam boilers, exhaust gas economizers, electric steam boilers, and exhaust gas steam boilers; and exhaust gas cleaning products, as well as decanters and separators. The company also provides sensing and control, cleaning validation, and condition monitoring automation products; hygienic fittings, hygienic tubes, ultrapure fittings, and ultrapure tubes; agitators, tank mixers, and powder mixers; and centrifugal pumps, circumferential piston pumps, rotary lobe pumps, twin screws, three screw pumps, gear pumps, and reciprocating pumps. In addition, it offers rotary jet heads, rotary spray heads, wall mounted cleaning devices for tank cleaning, and static spray balls; and tank covers and accessories, as well as valves. Further, the company provides plate heat exchangers, air cooled heat exchangers, scraped surface heat exchangers, and tubular heat exchangers. It serves energy and utilities, home and personal care, food, dairy and beverage, marine and transportation, pharma and biotech, and water and wastewater industries. Alfa Laval AB (publ) was founded in 1883 and is headquartered in Lund, Sweden.",
+  "capitalisation": 221460234240,
+  "chiffre_affaires": 71778000896,
+  "ebitda": 14044000256,
+  "resultat_net": 8141000192,
+  "marge_nette": 0.11342,
+  "marge_operationnelle": 0.16632,
+  "croissance_ca": 0.078,
+  "croissance_bpa": -0.024,
+  "roe": 0.17719999,
+  "cours_ref": 535.8,
+  "objectif": 594.55554,
+  "recommandation": "buy",
+  "nb_analystes": 18,
+  "dette_fp": 0.4203,
+  "per": 27.184172,
+  "per_prev": 24.421148,
+  "rendement_div": 0.01629254,
+  "beta": 0.746,
+  "devise_comptes": "SEK"
+ }
+}
