@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Brixmor Property Group",
+  "url": "https://en.wikipedia.org/wiki/Brixmor_Property_Group",
+  "description_courte": "American real estate trust",
+  "langue": "en",
+  "resume": "Brixmor Property Group is a publicly traded real estate investment trust that invests in shopping centers. As of December 31, 2024, the company owned 363 shopping centers containing 64 million square feet of retail space. The company's largest markets are Florida (14.0% of revenues), Texas (11.9% of revenues), and California (11.7% of revenues). The company's largest tenants are TJX Companies (3.3% of revenues), Kroger (2.3% of revenues), and Burlington (2.1% of revenues).",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Retail",
+  "siege": "New York, United States",
+  "effectif": 462,
+  "site": "https://www.brixmor.com",
+  "dirigeant": "Mr. Brian T. Finnegan (CEO, President & Director)",
+  "resume_en": "Brixmor Property Group Inc. owns and operates a high-quality, national portfolio of open-air shopping centers. The Company's 345 retail centers comprise approximately 62 million square feet of prime retail space in established trade areas. Brixmor's properties reflect their vision (to be the center of the communities we serve) and are home to a diverse mix of thriving national, regional and local retailers. Brixmor is a valued partner to a broad range of retailers, including The TJX Companies, The Kroger Co., Publix Super Markets and Ross Stores. Brixmor Property Group Inc. was established on May 27, 2011 and is based in New York, United States.",
+  "capitalisation": 9166276608,
+  "chiffre_affaires": 1422365952,
+  "ebitda": 942750016,
+  "resultat_net": 425144000,
+  "marge_nette": 0.2996,
+  "marge_operationnelle": 0.37544,
+  "croissance_ca": 0.055,
+  "croissance_bpa": -0.086,
+  "roe": 0.14191,
+  "cours_ref": 29.87,
+  "objectif": 33.65625,
+  "recommandation": "buy",
+  "nb_analystes": 16,
+  "dette_fp": 1.7628700000000002,
+  "per": 21.644928,
+  "per_prev": 27.487646,
+  "rendement_div": 0.040567283,
+  "beta": 0.914,
+  "devise_comptes": "USD"
+ }
+}

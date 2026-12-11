@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "CMS Energy",
+  "url": "https://en.wikipedia.org/wiki/CMS_Energy",
+  "description_courte": "Electric and gas company in Jackson, Michigan, US",
+  "langue": "en",
+  "resume": "CMS Energy Corporation is an American energy company based in Jackson, Michigan, that is focused principally on utility operations in Michigan. Its principal business is Consumers Energy, a public utility that provides electricity and natural gas to more than 6 million of Michigan's 10 million residents. Its non-utility businesses are focused primarily on domestic independent power production. Consumers Energy has operated since 1886. NorthStar Clean Energy's primary businesses are independent power production and natural gas transmission.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Regulated Electric",
+  "siege": "Jackson, United States",
+  "effectif": 8350,
+  "site": "https://www.cmsenergy.com",
+  "dirigeant": "Mr. Garrick J. Rochow (President, CEO & Director)",
+  "resume_en": "CMS Energy Corporation operates as an energy company primarily in Michigan. The company operates through three segments: Electric Utility; Gas Utility; and NorthStar Clean Energy. The Electric Utility segment is involved in the generation, purchase, distribution, and sale of electricity. This segment generates electricity through coal, wind, gas, renewable energy, oil, and nuclear sources. Its distribution system comprises 263 miles of high-voltage distribution overhead lines; 4 miles of high-voltage distribution underground lines; 4,619 miles of high-voltage distribution overhead lines; 18 miles of high-voltage distribution underground lines; 82,854 miles of electric distribution overhead lines; 10,027 miles of underground distribution lines; and 1,102 substations. The Gas Utility segment engages in the purchase, transmission, storage, distribution, and sale of natural gas, which includes 2,337 miles of transmission lines; 14 gas storage fields; 28,433 miles of distribution mains; and 8 compressor stations. The NorthStar Clean Energy segment is involved in the independent power production and marketing, including the development and operation of renewable generation. The company serves 1.9 million electric and 1.8 million gas customers, including residential, commercial, and diversified industrial customers. The company was incorporated in 1987 and is headquartered in Jackson, Michigan.",
+  "capitalisation": 22047883264,
+  "chiffre_affaires": 8974999552,
+  "ebitda": 3120000000,
+  "resultat_net": 862000000,
+  "marge_nette": 0.09716,
+  "marge_operationnelle": 0.21837999,
+  "croissance_ca": 0.08,
+  "croissance_bpa": -0.579,
+  "roe": 0.05313,
+  "cours_ref": 70.3,
+  "objectif": 74.96154,
+  "recommandation": "buy",
+  "nb_analystes": 13,
+  "dette_fp": 1.9628,
+  "per": 25.197134,
+  "per_prev": 16.94029,
+  "rendement_div": 0.031993754,
+  "beta": 0.291,
+  "devise_comptes": "USD"
+ }
+}

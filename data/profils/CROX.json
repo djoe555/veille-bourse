@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Crocs",
+  "url": "https://fr.wikipedia.org/wiki/Crocs",
+  "description_courte": "entreprise américaine de fabrication de chaussures",
+  "langue": "fr",
+  "resume": "Crocs Inc. est une entreprise américaine de fabrication de chaussures créée en 2002 et, par extension, un type de chaussures. La société est cotée en bourse depuis 2006. L'entreprise Crocs a aussitôt réussi le positionnement sur le segment premium (prix élevés + faible coût de fabrication = forte rentabilité).",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Les chaussures Crocs sont faites en matière plastique (une mousse d'éthylène-acétate de vinyle) et sont originellement conçues pour être portées à la plage ou en bateau. Elles ont été inventées par les Québécois Marie-Claude de Billy et Andrew Reddyhoff, ingénieurs en chimie. C’est en retournant sur le sol natal de sa femme après un long séjour aux États-Unis, que l’homme décide d’expérimenter un composite de son invention. En 2003, ils décident de vendre leur invention à des intérêts américains après avoir rencontré les acheteurs dans une foire commerciale au Colorado. En 2013, après une période de finances difficile, pour essayer de la faire sortir d'une mauvaise posture, le rachat de la marque fut tenté par Blackstone. Depuis, ces chaussures ont connu un grand succès au-delà de ces activités et elles sont désormais portées dans toutes sortes d'activités quotidiennes."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Footwear & Accessories",
+  "siege": "Broomfield, United States",
+  "effectif": 8010,
+  "site": "https://www.crocs.com",
+  "dirigeant": "Mr. Andrew  Rees (CEO & Director)",
+  "resume_en": "Crocs, Inc. together with its subsidiaries, designs, develops, manufactures, markets, distributes, and sells casual lifestyle footwear and accessories for men, women, and kids under the Crocs and HEYDUDE Brands in the United States and internationally. The company offers various footwear products, including clogs, sandals, loafers, classics, fuzz, platforms, boots, sandals, slides, slippers, sneakers, flip flops, and flats, as well as totes, backpacks, belt bags, socks, bag charms, cases, attachments, cartoon characters products, and touchland and other accessories. It sells its products through wholesalers, retail stores, e-commerce sites, third-party marketplaces, outlet stores, and kiosks/store-in-store locations. Crocs, Inc. was founded in 1999 and is headquartered in Broomfield, Colorado.",
+  "capitalisation": 7026566656,
+  "chiffre_affaires": 4101147904,
+  "ebitda": 947067008,
+  "resultat_net": 664363008,
+  "marge_nette": 0.16198999,
+  "marge_operationnelle": 0.21098,
+  "croissance_ca": 0.046,
+  "croissance_bpa": 0.674,
+  "roe": 0.49063998,
+  "cours_ref": 153.67,
+  "objectif": 166.75,
+  "recommandation": "buy",
+  "nb_analystes": 12,
+  "dette_fp": 1.23651,
+  "per": 11.615269,
+  "per_prev": 9.545331,
+  "rendement_div": 0.0,
+  "beta": 1.457,
+  "devise_comptes": "USD"
+ }
+}

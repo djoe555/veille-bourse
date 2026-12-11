@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Delta Air Lines",
+  "url": "https://fr.wikipedia.org/wiki/Delta_Air_Lines",
+  "description_courte": "compagnie aérienne états-unienne",
+  "langue": "fr",
+  "resume": "Delta Air Lines (Code AITA : DL ; code OACI : DAL) est une compagnie aérienne américaine opérant sur des vols réguliers aux États-Unis et dans le monde. Delta, dont le siège est à Atlanta, est régie par les lois du Delaware. Ayant fusionné depuis le 29 octobre 2008 avec Northwest Airlines, Delta est l'une des principales compagnies au monde, avec 95 000 employés, desservant 375 destinations dans 66 pays. Son chiffre d'affaires est de 55 milliards de dollars USD, ce qui en fait la première compagnie au monde par chiffre d’affaires (2022). La compagnie possède également la deuxième plus grande flotte au monde avec 951 avions . Delta, en service intérieur et international, compagnie aérienne, Delta Shuttle, Delta Connection, Delta SkyTeam ainsi que ses partenaires à travers le monde effectuent chaque jour 7 615 vols vers 496 aéroports dans 88 pays. La compagnie a de multiples hubs, dont Atlanta est le plus important en nombre de passagers et de vols. Ses autres hubs sont Los Angeles, New York JFK, New York LaGuardia, Détroit, Minneapolis, Boston, Seattle et Salt Lake City. En 2021, Delta Air Lines était la compagnie aérienne qui a accueilli le plus de passagers au monde avec 260 millions de passagers.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Airlines",
+  "siege": "Atlanta, United States",
+  "effectif": 100000,
+  "site": "https://www.delta.com",
+  "dirigeant": "Mr. Edward H. Bastian (CEO & Director)",
+  "resume_en": "Delta Air Lines, Inc. provides scheduled air transportation for passengers and cargo in the United States and internationally. The company operates through two segments, Airline and Refinery. Its domestic network centered on core hubs in Atlanta, Detroit, Minneapolis-St. Paul, and Salt Lake City, as well as coastal hub positions in Boston, Los Angeles, New York-LaGuardia, New York-JFK, and Seattle; and international network centered on hubs and market presence in Amsterdam, Bogota, Lima, Mexico City, London-Heathrow, Paris-Charles de Gaulle, Santiago (Chile), Sao Paulo, Seoul-Incheon, and Tokyo. It also provides aircraft maintenance and engineering support, repair, and overhaul services; and vacation packages. The company operates through a fleet of approximately 1,314 aircraft. Delta Air Lines, Inc. was founded in 1924 and is headquartered in Atlanta, Georgia.",
+  "capitalisation": 52738260992,
+  "chiffre_affaires": 71799996416,
+  "ebitda": 7506999808,
+  "resultat_net": 3288999936,
+  "marge_nette": 0.04581,
+  "marge_operationnelle": 0.07294,
+  "croissance_ca": 0.211,
+  "croissance_bpa": -0.47,
+  "roe": 0.15913999,
+  "cours_ref": 80.16,
+  "objectif": 102.15,
+  "recommandation": "strong_buy",
+  "nb_analystes": 24,
+  "dette_fp": 0.8854900000000001,
+  "per": 15.686889,
+  "per_prev": 10.731096,
+  "rendement_div": 0.009800341,
+  "beta": 1.393,
+  "devise_comptes": "USD"
+ }
+}

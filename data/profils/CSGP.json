@@ -1,0 +1,47 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "CoStar Group",
+  "url": "https://en.wikipedia.org/wiki/CoStar_Group",
+  "description_courte": "American technology company",
+  "langue": "en",
+  "resume": "CoStar Group, Inc. is an American provider of information, analytics, and marketing services to the commercial property industry in North America and Europe. Founded in 1987 by Andrew C. Florance and based in Arlington, Virginia, the company operates the CoStar online database and news website and several online marketplaces, including Apartments.com and Homes.com.",
+  "activites": [
+   {
+    "titre": "Other activities",
+    "texte": "In 2019, CoStar Group announced that Oxford Economics would provide the economic data and forecasts used in its products. In 2022, Business Insider reported that over 29 then-current and former employees had claimed to have been excessively monitored and micromanaged – including with unscheduled check-in video calls made by the company's IT department – as well as being publicly berated and arbitrarily fired in some cases. The company made efforts to take down criticism of itself on various social media platforms. CoStar Group denied the allegations, contending that the discontent had stemmed from the company's high expectations."
+   },
+   {
+    "titre": "Business",
+    "texte": "CoStar Group provides commercial real estate information, analytics, and online marketplaces for real estate transactions. Its research services include online services and research for the rental home and hotel industry. As of March 2026, its subsidiaries include:"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "Real Estate Services",
+  "siege": "Arlington, United States",
+  "effectif": 8441,
+  "site": "https://www.costargroup.com",
+  "dirigeant": "Mr. Andrew C. Florance (President, Founder, CEO & Director)",
+  "resume_en": "CoStar Group, Inc. provides information, analytics, and online marketplace services to real estate and related business communities in the United States, Australia, Canada, Europe, the Asia Pacific, and Latin America. It offers CoStar Property that provides inventory of office, industrial, retail, multifamily, hospitality, and student housing, and land properties; CoStar Leasing, a data on lease transactions and tools to manage user-entered lease data; CoStar Sales, a database of commercial real estate sales transactions; CoStar Owners provides detailed portfolio information; CoStar Markets to view and report on market and submarket trends; and CoStar Tenant that provides tenant information. The company also provides hospitality benchmarking that allows hotels to measure performance against competitors; Debt Solutions, a tool for lenders to manage loan portfolios and risk; and real estate and lease management technology solutions, such as lease administration, lease accounting, and transaction management services. In addition, it offers Apartamentos.com, an apartment marketing sites; LoopNet.com, a commercial property marketing sites; Homes.com, a home for sale listings site; Ten-X, an online auction platform for commercial real estate; Land.com, a marketplace for rural land sales; and BizBuySell.com, a marketplace for operating businesses and franchises for sale.",
+  "capitalisation": 12943192064,
+  "chiffre_affaires": 3673999872,
+  "ebitda": 558000000,
+  "resultat_net": 179000000,
+  "marge_nette": 0.048720002,
+  "marge_operationnelle": 0.0577,
+  "croissance_ca": 0.141,
+  "roe": 0.02155,
+  "cours_ref": 32.17,
+  "objectif": 35.66667,
+  "recommandation": "buy",
+  "nb_analystes": 21,
+  "dette_fp": 0.14665,
+  "per": 74.81395,
+  "per_prev": 18.21868,
+  "rendement_div": 0.0,
+  "beta": 0.731,
+  "devise_comptes": "USD"
+ }
+}

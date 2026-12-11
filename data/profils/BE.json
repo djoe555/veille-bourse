@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Bloom Energy",
+  "url": "https://fr.wikipedia.org/wiki/Bloom_Energy",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Bloom Energy est une société de services énergétiques américaine qui installe des piles à combustible à oxydes solides dans les locaux d'entreprises tierces puis leur vend l'électricité que ces piles génèrent. Fondée par un chercheur d'origine indienne qui travaillait au départ sur la production d'oxygène sur Mars, la société, basée dans la Silicon Valley, en Californie, a révélé le 24 février 2010 des détails concernant son principal produit, la Bloom Box, une pile à combustible sans platine.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Electrical Equipment & Parts",
+  "siege": "San Jose, United States",
+  "effectif": 2214,
+  "site": "https://www.bloomenergy.com",
+  "dirigeant": "Dr. K. R. Sridhar Ph.D. (Co-Founder, CEO & Chairman)",
+  "resume_en": "Bloom Energy Corporation designs, manufactures, sells, and installs solid oxide fuel cell systems for on-site power generation in the United States and internationally. It offers Bloom Energy Server, an energy server platform to convert fuel, such as natural gas, biogas, hydrogen, or a blend of these fuels, into electricity through a non-combustion electrochemical process. The company also provides Bloom Electrolyzer for producing hydrogen. It sells its products through direct and indirect sales channels to utilities, data centers, retail, healthcare, education, telecom, manufacturing, and other industries. The company was formerly known as Ion America Corp. and changed its name to Bloom Energy Corporation in 2006. Bloom Energy Corporation was incorporated in 2001 and is headquartered in San Jose, California.",
+  "capitalisation": 53309857792,
+  "chiffre_affaires": 3829938944,
+  "ebitda": 602988032,
+  "resultat_net": 518305984,
+  "marge_nette": 0.13533,
+  "marge_operationnelle": 0.14333999,
+  "croissance_ca": 1.381,
+  "roe": 0.39609,
+  "cours_ref": 180.31,
+  "objectif": 278.73077,
+  "recommandation": "buy",
+  "nb_analystes": 26,
+  "dette_fp": 1.41948,
+  "per": 102.44886,
+  "per_prev": 33.677246,
+  "rendement_div": 0.0,
+  "beta": 3.616,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Bright Horizon Energy",
+  "url": "https://en.wikipedia.org/wiki/Bright_Horizon_Energy",
+  "description_courte": "Energy company",
+  "langue": "en",
+  "resume": "Bright Horizon Energy (formerly Black Hills Corporation) is an American diversified energy company that is an electric and gas utility in South Dakota, Montana, Wyoming, Colorado, Arkansas, Kansas, Nebraska, and Iowa. The company sells power throughout the American West. The company is based in Rapid City, South Dakota.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Regulated Gas",
+  "siege": "Rapid City, United States",
+  "effectif": 2795,
+  "site": "https://ir.brighthorizonenergy.com",
+  "dirigeant": "Mr. Brian B. Bird (President, CEO & Director)",
+  "resume_en": "Bright Horizon Energy Corporation, through its subsidiaries, operates as an electric and natural gas utility company in the United States. It operates through the Electric Utilities and Gas Utilities segments. The Electric Utilities segment engages in the generation, transmission, and distribution of electricity to electric utility customers in Colorado, Montana, South Dakota, and Wyoming; ownership and operation of 1,386 megawatts of generation capacity, and 9,478 miles of electric transmission and distribution lines; sale of excess power to other utilities and marketing companies; and ownership and operation of non-regulated power generation and mining assets. Its Gas Utilities segment is involved in the distribution of natural gas to approximately 1,138,000 natural gas utility customers in Arkansas, Colorado, Iowa, Kansas, Nebraska, and Wyoming; ownership and operation of 4,581 miles of intrastate gas transmission pipelines; 44,840 miles of gas distribution mains and service lines; seven natural gas storage sites; and approximately 50,000 horsepower of compression and 494 miles of gathering lines.",
+  "capitalisation": 10548318208,
+  "chiffre_affaires": 2335099904,
+  "ebitda": 866600000,
+  "resultat_net": 315200000,
+  "marge_nette": 0.13498001,
+  "marge_operationnelle": 0.24282,
+  "croissance_ca": 0.083,
+  "croissance_bpa": 0.585,
+  "roe": 0.08266,
+  "cours_ref": 77.15,
+  "objectif": 92.35,
+  "recommandation": "strong_buy",
+  "nb_analystes": 10,
+  "dette_fp": 1.1077299999999999,
+  "per": 18.909315,
+  "per_prev": 16.89241,
+  "rendement_div": 0.03543708,
+  "beta": 0.623,
+  "devise_comptes": "USD"
+ }
+}

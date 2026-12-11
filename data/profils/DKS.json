@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Dick's Sporting Goods",
+  "url": "https://fr.wikipedia.org/wiki/Dick%27s_Sporting_Goods",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Dick's Sporting Goods est une entreprise américaine de distribution d'articles de sport. Fondée en 1948, elle a son siège à Coraopolis, en Pennsylvanie.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Specialty Retail",
+  "siege": "Coraopolis, United States",
+  "effectif": 31600,
+  "site": "https://www.dickssportinggoods.com",
+  "dirigeant": "Ms. Lauren R. Hobart (President, CEO & Director)",
+  "resume_en": "DICK'S Sporting Goods, Inc., together with its subsidiaries, operates as an omni-channel sporting goods retailer primarily in the United States. It provides hardlines, including sporting goods equipment, fitness equipment, golf equipment, and fishing gear products; and apparel. The company also offers footwear and accessories, such as athletic shoes for running, walking, tennis, fitness and cross training, basketball, and hiking; and specialty footwear comprising casual footwear and a complete line of cleats for team sports. In addition, it owns and operates Sporting Goods, Golf Galaxy, Public Lands, Moosejaw, and Going Going Gone! specialty concept stores; and DICK'S House of Sport and Golf Galaxy Performance Center, as well as GameChanger, a youth sports mobile app for live streaming, scheduling, communications, and scorekeeping. Further, the company owns and operates Foot Locker, which includes Foot Locker, Kids Foot Locker, Champs Sports, WSS and atmos banners. It offers its products online, as well as through its mobile apps. The company was formerly known as Dick'S Clothing and Sporting Goods, Inc. and changed its name to DICK'S Sporting Goods, Inc. in April 1999. DICK'S Sporting Goods, Inc. was incorporated in 1948 and is headquartered in Coraopolis, Pennsylvania.",
+  "capitalisation": 10831277056,
+  "chiffre_affaires": 22110840832,
+  "ebitda": 2286725120,
+  "resultat_net": 924835968,
+  "marge_nette": 0.04183,
+  "marge_operationnelle": 0.07411,
+  "croissance_ca": 0.232,
+  "croissance_bpa": 1.174,
+  "roe": 0.17753,
+  "cours_ref": 130.07,
+  "objectif": 167.068,
+  "recommandation": "buy",
+  "nb_analystes": 25,
+  "dette_fp": 1.83117,
+  "per": 12.665044,
+  "per_prev": 9.879423,
+  "rendement_div": 0.035533756,
+  "beta": 1.067,
+  "devise_comptes": "USD"
+ }
+}

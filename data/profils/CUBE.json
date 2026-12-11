@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Industrial",
+  "siege": "Malvern, United States",
+  "effectif": 3121,
+  "site": "https://www.cubesmart.com",
+  "dirigeant": "Mr. Christopher P. Marr (CEO, President & Trustee)",
+  "resume_en": "CubeSmart is a self-administered and self-managed real estate investment trust. The Company's self-storage properties are designed to offer affordable, easily accessible and, in most locations, climate-controlled storage space for residential and commercial customers. CubeSmart was incorporated in 2004 in Maryland and is based in Malvern, Pennsylvania.",
+  "capitalisation": 9803463680,
+  "chiffre_affaires": 1147726976,
+  "ebitda": 709136000,
+  "resultat_net": 345521984,
+  "marge_nette": 0.30105,
+  "marge_operationnelle": 0.40959,
+  "croissance_ca": 0.031,
+  "croissance_bpa": 0.162,
+  "roe": 0.12781,
+  "cours_ref": 43.69,
+  "objectif": 46.05882,
+  "recommandation": "buy",
+  "nb_analystes": 17,
+  "dette_fp": 1.42245,
+  "per": 28.74342,
+  "per_prev": 26.628716,
+  "rendement_div": 0.047833934,
+  "beta": 0.949,
+  "devise_comptes": "USD"
+ }
+}

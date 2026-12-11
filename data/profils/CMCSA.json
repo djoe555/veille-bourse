@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Comcast",
+  "url": "https://fr.wikipedia.org/wiki/Comcast",
+  "description_courte": "groupe de médias américain",
+  "langue": "fr",
+  "resume": "Comcast Corporation est une grande entreprise américaine principalement présente dans les télécommunications et les médias. Le groupe est le premier câblo-opérateur et fournisseur d'accès à internet américain. Il détient également la chaine CNBC, le groupe britannique Sky ainsi que les studios Dreamworks Animation et NBC Universal. Comcast est coté à la bourse de New York. Son siège est situé à Philadelphie, en Pennsylvanie.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Communication Services",
+  "industrie": "Telecom Services",
+  "siege": "Philadelphia, United States",
+  "effectif": 179000,
+  "site": "https://corporate.comcast.com",
+  "dirigeant": "Mr. Brian L. Roberts (Chairman & Co-CEO)",
+  "resume_en": "Comcast Corporation operates as a media and technology company worldwide. The company operates through Residential Connectivity & Platforms, Business Services Connectivity, Media, Studios, and Theme Parks segments. Its Residential Connectivity & Platforms segment provides residential broadband and wireless connectivity services, residential and business video services, sky-branded entertainment television networks, and advertising. The Business Services Connectivity segment offers connectivity services for small business locations, which include broadband, wireline voice, and wireless services; and ethernet network services for medium-sized customers and larger enterprises. Its Media segment operates NBCUniversal's national and regional cable networks; the NBC and Telemundo broadcast networks and owned local broadcast television stations; and Peacock, a direct-to-consumer streaming services. The company also operates international television networks comprising the Sky Sports networks, as well as other digital properties. Its Studios segment operates NBCUniversal and Sky film and television studio production and distribution operations. The Theme Parks segment operates Universal theme parks in Orlando, Florida; Hollywood, California; Osaka, Japan; and Beijing, China. It also offers a consolidated streaming platforms under the Philadelphia Flyers and the Xfinity Mobile Arena in Philadelphia, Pennsylvania; and Xumo.",
+  "capitalisation": 93320445952,
+  "chiffre_affaires": 123005001728,
+  "ebitda": 33540999168,
+  "resultat_net": 11315999744,
+  "marge_nette": 0.092,
+  "marge_operationnelle": 0.14716,
+  "croissance_ca": -0.061,
+  "croissance_bpa": 0.078,
+  "roe": 0.11432,
+  "cours_ref": 26.28,
+  "objectif": 28.36957,
+  "recommandation": "hold",
+  "nb_analystes": 23,
+  "dette_fp": 0.9428,
+  "per": 8.316456,
+  "per_prev": 7.446025,
+  "rendement_div": 0.048582997,
+  "beta": 0.66,
+  "devise_comptes": "USD"
+ }
+}

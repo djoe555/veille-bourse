@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Copart",
+  "url": "https://en.wikipedia.org/wiki/Copart",
+  "description_courte": "American automotive auction company",
+  "langue": "en",
+  "resume": "Copart, Inc. is a multinational provider of online vehicle auction and remarketing services to automotive resellers such as insurance, rental car, fleet, and finance companies in 11 countries: the US, Canada, the UK, Germany, Ireland, Brazil, Spain, UAE, Bahrain, Oman, and Finland. Headquartered in Dallas, Texas, Copart has more than 200 physical locations, where it houses more than 10,000 acres of vehicle inventory. Copart sells used, wholesale and repairable vehicles in weekly and bi-weekly online auctions to buyers ranging from consumers to automotive businesses. Copart provides vehicle sellers with a range of services to process and sell repairable and clean title vehicles over the internet, using its patented virtual auction technology, named VB3, as well as others of its auction-related brands. Copart is a public company traded on the NASDAQ under the ticker symbol CPRT and has been named to Fortune's 2020 Future 50 companies, 100 Fastest-Growing Companies, and the Fortune 500 list.",
+  "activites": [
+   {
+    "titre": "Products and operations",
+    "texte": "Copart's brands include BID4U, CashForCars.com, CrashedToys, DRIVE Auto Auctions, and National Powersport Auctions (NPA). Copart also sells additional services such as providing sale pricing estimates for salvage vehicles, providing transport to and from storage lots for vehicles being sold in its platforms, and assisting with vehicle title processing. Copart derives the largest part, over 80%, of its revenue from service fees collected for use of its online auction platform. The majority of the remainder of revenue comes from the sale of vehicles it actually takes ownership of and then resells. The company has reported that approximately 88% of its service fee revenue and 63% of its vehicle sales revenue come from within the United States, with the remainder of revenue coming from outside the United States."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Business Services",
+  "siege": "Dallas, United States",
+  "effectif": 21000,
+  "site": "https://www.copart.com",
+  "dirigeant": "Mr. A. Jayson Adair (Executive Chairman & CEO)",
+  "resume_en": "Copart, Inc. provides online auctions and vehicle remarketing services in the United States, the United Kingdom, Germany, Brazil, Canada, the United Arab Emirates, Spain, Finland, Oman, the Republic of Ireland, and Bahrain. The company provides a range of services to process and sell vehicles over the internet through its virtual bidding third generation internet auction-style sales technology. It offers services, such as online seller access; salvage estimation; estimating; end-of-life vehicle processing; transportation; vehicle inspection stations; on-demand reporting; title processing and express; loan payoff; flexible vehicle processing programs; buy it now and make an offer; sales process; and dealer services. In addition, the company provides IntelliSeller, an automated tool that leverages its vehicle and sales data to assist its sellers in making vital auction decisions; BluCar to sell vehicles of financial institutions, fleet, and rental car companies; CashForCars.com, CashForCars.ca, CashForCars.de, CashForCars.co.uk, and Cash-for-cars.ie; and national powersport auctions services, which include services through live and online auction platforms to dealers, financial institutions, and original equipment manufacturers.",
+  "capitalisation": 29597777920,
+  "chiffre_affaires": 4722122752,
+  "ebitda": 1824035968,
+  "resultat_net": 1407548032,
+  "marge_nette": 0.29808,
+  "marge_operationnelle": 0.3396,
+  "croissance_ca": 0.048,
+  "croissance_bpa": -0.146,
+  "roe": 0.15275,
+  "cours_ref": 31.95,
+  "objectif": 38.45455,
+  "recommandation": "buy",
+  "nb_analystes": 11,
+  "dette_fp": 0.01539,
+  "per": 21.442953,
+  "per_prev": 18.075356,
+  "rendement_div": 0.0,
+  "beta": 0.968,
+  "devise_comptes": "USD"
+ }
+}

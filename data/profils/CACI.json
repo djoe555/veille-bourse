@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Information Technology Services",
+  "siege": "Reston, United States",
+  "effectif": 27000,
+  "site": "https://www.caci.com",
+  "dirigeant": "Mr. John S. Mengucci (President, CEO & Director)",
+  "resume_en": "CACI International Inc, through its subsidiaries, provides expertise and technology solutions in the United States, the United Kingdom, continental Europe, and internationally. The company offers command, control, communications, and intelligence technology and networks; software-defined signals intelligence and electronic warfare solutions; and digital solutions, such as enterprise and agency-unique applications, enterprise infrastructure, and business processes. It also develops and deploys technologies to conduct offensive and defensive operations, defend critical infrastructure, and maintain information dominance against cyber threats; designs, implements, protects, and manages secure enterprise IT solutions for federal agencies; and designs and develops differentiated technology across the radio-frequency spectrum for intelligence, surveillance, reconnaissance, and electronic warfare, as well as build specialized photonics, waveforms, and technology to enable secure communications across the battlefield. In addition, the company provides mission and engineering support services, including platform integration, modernization and sustainment, system engineering, naval architecture, training and simulation services, and logistics engineering; and technology, people, and systems that sense, process, and deliver information to and from space along with the protection of these vital space assets using both offensive and defensive capabilities.",
+  "capitalisation": 16070040576,
+  "chiffre_affaires": 9754753024,
+  "ebitda": 1249235968,
+  "resultat_net": 541364992,
+  "marge_nette": 0.0555,
+  "marge_operationnelle": 0.1003,
+  "croissance_ca": 0.082,
+  "croissance_bpa": 0.037,
+  "roe": 0.12514,
+  "cours_ref": 723.49,
+  "objectif": 749.5333,
+  "recommandation": "strong_buy",
+  "nb_analystes": 15,
+  "dette_fp": 1.1419199999999998,
+  "per": 29.797775,
+  "per_prev": 18.8936,
+  "rendement_div": 0.0,
+  "beta": 0.559,
+  "devise_comptes": "USD"
+ }
+}

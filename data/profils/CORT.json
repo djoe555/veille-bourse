@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Corcept Therapeutics",
+  "url": "https://en.wikipedia.org/wiki/Corcept_Therapeutics",
+  "description_courte": "American pharmaceutical company",
+  "langue": "en",
+  "resume": "Corcept Therapeutics Inc. is a pharmaceutical company engaged in the discovery, development and commercialization of drugs for the treatment of severe metabolic, psychiatric and oncologic disorders. Corcept has focused on the adverse effects of excess cortisol, studying new compounds that may mitigate those effects. Its executive team is headed by CEO, president and director Joseph K. Belanoff, MD.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Biotechnology",
+  "siege": "Redwood City, United States",
+  "effectif": 730,
+  "site": "https://www.corcept.com",
+  "dirigeant": "Dr. Joseph K. Belanoff M.D. (Co-Founder, President, CEO & Director)",
+  "resume_en": "Corcept Therapeutics Incorporated, a biopharmaceutical company, engages in the discovery and development of medications to treat severe endocrinologic, oncologic, metabolic, and neurologic disorders in the United States. The company offers Korlym, an oral medication for the treatment of hyperglycemia secondary to hypercortisolism in adult patients with endogenous Cushing's syndrome who have type 2 diabetes mellitus or glucose intolerance and have failed surgery or are not candidates for surgery. It also develops relacorilant, a selective cortisol modulator for patients with hypercortisolism; a selective cortisol modulator miricorilant, which is in Phase 1b trial for metabolic dysfunction-associated steatohepatitis; and a portfolio of proprietary selective cortisol modulators, such as relacorilant, nenocorilant, miricorilant, and dazucorilant for the treatment of Lou Gehrig's disease. The company was incorporated in 1998 and is headquartered in Redwood City, California.",
+  "capitalisation": 7557047296,
+  "chiffre_affaires": 963646976,
+  "ebitda": 113138000,
+  "resultat_net": 159363008,
+  "marge_nette": 0.16841,
+  "marge_operationnelle": 0.11509,
+  "croissance_ca": 0.64,
+  "croissance_bpa": 5.313,
+  "roe": 0.22146,
+  "cours_ref": 69.05,
+  "objectif": 142.6,
+  "recommandation": "buy",
+  "nb_analystes": 5,
+  "dette_fp": 0.010780000000000001,
+  "per": 51.917294,
+  "per_prev": 13.856197,
+  "rendement_div": 0.0,
+  "beta": 0.623,
+  "devise_comptes": "USD"
+ }
+}

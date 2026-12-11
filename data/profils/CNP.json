@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "CenterPoint Energy",
+  "url": "https://fr.wikipedia.org/wiki/CenterPoint_Energy",
+  "description_courte": "entreprise énergétique américaine",
+  "langue": "fr",
+  "resume": "CenterPoint Energy (NYSE : CNP), est une société par actions américaine du secteur énergétique qui produit, transporte et distribue de l'électricité. Elle transporte et distribue également du gaz. CenterPoint Energy est présent dans les États de l'Arkansas, de la Louisiane, du Minnesota, du Mississippi, de l'Oklahoma et du Texas.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Regulated Electric",
+  "siege": "Houston, United States",
+  "effectif": 8794,
+  "site": "https://www.centerpointenergy.com",
+  "dirigeant": "Mr. Jason P. Wells CPA (President, CEO & Chairman)",
+  "resume_en": "CenterPoint Energy, Inc. operates as a public utility holding company in the United States. The company operates through Electric; Natural Gas; and Corporate and Other segments. The Electric segment provides electric transmission and distribution services to electric customers and electric generation assets, as well as optimizes assets in the wholesale power market in Indiana Electric's service territory. The Natural Gas segment engages in the intrastate natural gas sales, and natural gas transportation and distribution for residential, commercial, and industrial customers in Indiana, Minnesota, Ohio, and Texas; permanent pipeline connections through interconnects with various interstate and intrastate pipeline companies; and provides home appliance maintenance and repair services to customers in Minnesota and home repair protection plans to natural gas customers in Indiana, Mississippi, Ohio, and Texas through a third party. As of December 31, 2025, it served approximately 2,859,313 metered customers; owned 355 substations with transformer capacity of 81,692 megavolt amperes; and owned and operated approximately 208 miles of intrastate pipeline in Louisiana and Texas. The company was founded in 1866 and is headquartered in Houston, Texas.",
+  "capitalisation": 27277496320,
+  "chiffre_affaires": 9822999552,
+  "ebitda": 4072999936,
+  "resultat_net": 1155000064,
+  "marge_nette": 0.117580004,
+  "marge_operationnelle": 0.24249001,
+  "croissance_ca": 0.102,
+  "croissance_bpa": 0.114,
+  "roe": 0.10142,
+  "cours_ref": 41.15,
+  "objectif": 44.18421,
+  "recommandation": "buy",
+  "nb_analystes": 19,
+  "dette_fp": 2.12085,
+  "per": 23.649426,
+  "per_prev": 19.688524,
+  "rendement_div": 0.02204649,
+  "beta": 0.436,
+  "devise_comptes": "USD"
+ }
+}

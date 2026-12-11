@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "DoorDash",
+  "url": "https://fr.wikipedia.org/wiki/DoorDash",
+  "description_courte": "entreprise américaine",
+  "langue": "fr",
+  "resume": "DoorDash est une entreprise américaine spécialisée dans la livraison de nourriture.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Internet Retail",
+  "siege": "San Francisco, United States",
+  "effectif": 31400,
+  "site": "https://www.doordash.com",
+  "dirigeant": "Mr. Tony  Xu (Co-Founder, CEO & Chair)",
+  "resume_en": "DoorDash, Inc., together with its subsidiaries, operates a commerce platform that connects merchants, consumers, and dashers in the United States and internationally. The company operates DoorDash Marketplace, Wolt Marketplace, and Deliveroo Marketplace, which provide various services, such as customer acquisition, demand generation, order fulfillment, merchandising, payment processing, and customer support. It also offers consumer membership programs, DashPass, Wolt+, and Deliveroo Plus; advertising as a value-added service through its marketplaces; and white-label delivery fulfillment services, as well as services that help merchants establish online ordering, build branded mobile apps, manage reservations and in-store dining, manage consumer relationships, enable tableside order and pay, and improve customer support. The company was formerly known as Palo Alto Delivery Inc. and changed its name to DoorDash, Inc. in 2015. DoorDash, Inc. was founded in 2013 and is headquartered in San Francisco, California.",
+  "capitalisation": 72537743360,
+  "chiffre_affaires": 17061000192,
+  "ebitda": 1710000000,
+  "resultat_net": 1063000000,
+  "marge_nette": 0.06231,
+  "marge_operationnelle": 0.06184,
+  "croissance_ca": 0.34,
+  "croissance_bpa": 0.916,
+  "roe": 0.104770005,
+  "cours_ref": 166.38,
+  "objectif": 248.71436,
+  "recommandation": "strong_buy",
+  "nb_analystes": 39,
+  "dette_fp": 0.30745,
+  "per": 69.037346,
+  "per_prev": 21.816008,
+  "rendement_div": 0.0,
+  "beta": 1.97,
+  "devise_comptes": "USD"
+ }
+}

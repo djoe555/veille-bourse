@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Crown Castle",
+  "url": "https://fr.wikipedia.org/wiki/Crown_Castle",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Crown Castle est une entreprise américaine assurant la gestion des infrastructures mobiles pour le compte des opérateurs mobiles.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Specialty",
+  "siege": "Houston, United States",
+  "effectif": 1500,
+  "site": "https://www.crowncastle.com",
+  "dirigeant": "Mr. Christian H. Hillabrant (CEO, President & Director)",
+  "resume_en": "Crown Castle owns, operates and leases approximately 40,000 cell towers across the U.S. This nationwide portfolio serves as the foundation of wireless connectivity that provides cities and communities access to essential data, technology and wireless service  bringing information, ideas, innovations and the connectivity of modern life to help people and businesses thrive. Crown Castle Inc. was established in 1994 and was incorporated in Delaware.",
+  "capitalisation": 36667969536,
+  "chiffre_affaires": 4084000000,
+  "ebitda": 2646000128,
+  "resultat_net": 1080000000,
+  "marge_nette": 0.20127001,
+  "marge_operationnelle": 0.47821,
+  "croissance_ca": -0.072,
+  "croissance_bpa": -0.105,
+  "cours_ref": 86.18,
+  "objectif": 94.01818,
+  "recommandation": "buy",
+  "nb_analystes": 22,
+  "per": 34.610443,
+  "per_prev": 29.250048,
+  "rendement_div": 0.04870502,
+  "beta": 0.909,
+  "devise_comptes": "USD"
+ }
+}

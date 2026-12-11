@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Duolingo",
+  "url": "https://en.wikipedia.org/wiki/Duolingo",
+  "description_courte": "American educational technology company",
+  "langue": "en",
+  "resume": "Duolingo, Inc. is an American educational technology company that produces learning apps and provides language certification. Duolingo offers courses on 42 languages, ranging from English, French, and Spanish to less commonly studied languages such as Hawaiian, Scottish Gaelic, and Navajo, and even constructed languages such as Esperanto, Klingon and High Valyrian It also offers courses on music, math, and chess. The learning method incorporates gamification to motivate users with points, rewards and interactive lessons featuring spaced repetition. The app promotes short, daily lessons for consistent, phased practice. Duolingo also offers the Duolingo English Test, an online language assessment, and Duolingo ABC, a literacy app designed for children. The company follows a freemium model, where some content is provided for free with advertising, and users can pay for ad-free services which provide additional features.",
+  "activites": [
+   {
+    "titre": "Business model",
+    "texte": "Duolingo operates on a freemium business model, offering free access to its learning platforms with ads. Revenue is primarily generated through subscriptions, which remove ads, and provide other perks like unlimited energy (formerly hearts) and generative AI. The app also generates income from in-app purchases of virtual currency (Gems) and power-ups that enhance the learning experience. Another key revenue stream is the Duolingo English Test (DET), a low-cost English proficiency test. In April 2020, it passed one million paid subscribers; it reached 2.9 million in March 2022, and 4.8 million at the end of March 2023. As of June 2025, Duolingo has 10.9 million paying subscribers. Duolingo had revenue of $531 million in 2023, compared to $250.77 million in 2021, $36 million in 2018, $13 million in 2017, and $1 million in 2016."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Application",
+  "siege": "Pittsburgh, United States",
+  "effectif": 900,
+  "site": "https://www.duolingo.com",
+  "dirigeant": "Dr. Luis Alfonso von Ahn Arellano Ph.D. (Co-Founder, Chairman of the Board, President & CEO)",
+  "resume_en": "Duolingo, Inc. operates as a mobile learning platform in the United States, the United Kingdom, and internationally. The company offers 250 language courses, including Spanish, English, French, German, Italian, Portuguese, Japanese, and Chinese through its Duolingo app. It also provides a digital English language proficiency assessment exam. The company was incorporated in 2011 and is headquartered in Pittsburgh, Pennsylvania.",
+  "capitalisation": 7434821632,
+  "chiffre_affaires": 1182296064,
+  "ebitda": 166504000,
+  "resultat_net": 145736992,
+  "marge_nette": 0.12327,
+  "marge_operationnelle": 0.12685001,
+  "croissance_ca": 0.137,
+  "croissance_bpa": -0.909,
+  "roe": 0.104499996,
+  "cours_ref": 157.59,
+  "objectif": 155.03833,
+  "recommandation": "hold",
+  "nb_analystes": 18,
+  "dette_fp": 0.05684,
+  "per": 52.182117,
+  "per_prev": 20.441677,
+  "rendement_div": 0.0,
+  "beta": 0.961,
+  "devise_comptes": "USD"
+ }
+}

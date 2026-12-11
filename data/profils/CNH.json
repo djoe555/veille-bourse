@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "CNH Industrial",
+  "url": "https://fr.wikipedia.org/wiki/CNH_Industrial",
+  "description_courte": "constructeur de véhicules utilitaires, machines agricoles et engins de chantier",
+  "langue": "fr",
+  "resume": "CNH Industrial NV est une holding de droit néerlandais, née de la fusion de FIAT Industrial et de sa filiale américaine CNH Global le 29 septembre 2013. Cette structure regroupe, comme FIAT Industrial précédemment, les activités de construction de machines agricoles et engins de chantier New Holland et Case IH. Son siège social est installé à Basildon Angleterre, elle est cotée à Milan et à New York. Ses principaux concurrents sont les fabricants d'engins agricoles et de BTP américains Caterpillar, John Deere, japonais Komatsu, anglais JCB, allemands Claas, Fendt...",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "En 2014, les différentes filiales du groupe sont : Case IH, fabricant de machines agricoles américain depuis 1842. Ses principales marques sont Case, International Harvester et David Brown aujourd'hui abandonnées au profit de Case IH. Case Construction Equipment, fabricant d'engins de chantier pour les travaux publics créé à Racine (Wisconsin) en 1842. New Holland Agriculture, fabricant de machines agricoles (tracteurs, moissonneuses-batteuses). L'entreprise a été créée en 1895 à New Holland en Pennsylvanie. New Holland Construction, fabricant d'engins de chantier pour les TP. Il a opéré la fusion des marques FIAT Kobelco, O&K, New Holland, FIAT MMT et FIAT-Allis. Steyr, fabricant autrichien de tracteurs. Steyr est issu de l'Österreichische Waffenfabriksgesellschaft créée en 1864. Steyr a commencé la fabrication de tracteurs en 1947 et a été racheté par l'américain Case en 1996."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Farm & Heavy Construction Machinery",
+  "siege": "Basildon, United Kingdom",
+  "effectif": 34197,
+  "site": "https://www.cnh.com",
+  "dirigeant": "Mr. Gerrit Andreas Marx Ph.D. (CEO, Head of Agriculture & Executive Director)",
+  "resume_en": "CNH Industrial N.V., an equipment company, engages in the develops, manufacture, and sale agricultural and construction equipment in North America, Europe, the Middle East, Africa, South America, and the Asia Pacific. The company operates through three segments: Agriculture, Construction, and Financial Services. The Agriculture segment develops, manufactures, distributes, and supports agriculture equipment, implements, and precision agriculture solutions, such as tractors, harvesters, hay and forage equipment, seeding and planting equipment, and self-propelled sprayers under Case IH, New Holland, STEYR, and Raven brands. The Construction segment develops, manufactures, distributes, and supports construction equipment comprising excavators, crawler dozers, graders, wheel loaders, backhoe loaders, skid steer loaders, and compact track loaders under the New Holland Construction, Case Construction, and Eurocomach brands. The Financial Services segment provides and administers financing to end-use customers for the purchase of new and used agricultural and construction equipment and components, as well as revolving charge account financing and other financial services under the Banco CNH brand. This segment also offers wholesale financing to CNH dealers and distributors, as well as trade receivables factoring services. CNH Industrial N.V. was founded in 1842 and is headquartered in Basildon, the United Kingdom.",
+  "capitalisation": 18338766848,
+  "chiffre_affaires": 18140000256,
+  "ebitda": 1094000000,
+  "resultat_net": 261000000,
+  "marge_nette": 0.01439,
+  "marge_operationnelle": 0.03467,
+  "croissance_ca": -0.01,
+  "croissance_bpa": -0.667,
+  "roe": 0.03498,
+  "cours_ref": 11.42,
+  "objectif": 14.89944,
+  "recommandation": "buy",
+  "nb_analystes": 18,
+  "dette_fp": 3.28744,
+  "per": 54.380955,
+  "per_prev": 16.819841,
+  "rendement_div": 0.008291874,
+  "beta": 1.257,
+  "devise_comptes": "USD"
+ }
+}

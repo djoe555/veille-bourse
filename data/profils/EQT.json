@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "EQT",
+  "url": "https://fr.wikipedia.org/wiki/EQT",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "EQT est une compagnie américaine pétrolière et d'extraction de gaz naturel basée à Pittsburgh.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas E&P",
+  "siege": "Canonsburg, United States",
+  "effectif": 1523,
+  "site": "https://www.eqt.com",
+  "dirigeant": "Mr. Toby Z. Rice (President, CEO & Director)",
+  "resume_en": "EQT Corporation engages in the exploration, production, gathering, and transmission of hydrocarbons and natural gas. The company sells natural gas, natural gas liquids, and oil to marketers, utilities, and industrial customers located in the Appalachian Basin. It also provides marketing services and contractual pipeline capacity management services, as well as engages in risk management and hedging activities. In addition, it owns and operates propane storage and distribution terminals. The company was formerly known as Equitable Resources Inc. and changed its name to EQT Corporation in February 2009. EQT Corporation was founded in 1888 and is headquartered in Canonsburg, Pennsylvania.",
+  "capitalisation": 31859232768,
+  "chiffre_affaires": 9149624320,
+  "ebitda": 6649274880,
+  "resultat_net": 2654444032,
+  "marge_nette": 0.29012,
+  "marge_operationnelle": 0.43689,
+  "croissance_ca": -0.081,
+  "croissance_bpa": -0.17,
+  "roe": 0.104890004,
+  "cours_ref": 50.93,
+  "objectif": 65.66667,
+  "recommandation": "buy",
+  "nb_analystes": 24,
+  "dette_fp": 0.19134,
+  "per": 12.068721,
+  "per_prev": 15.758581,
+  "rendement_div": 0.012913325,
+  "beta": 0.689,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Dolby",
+  "url": "https://fr.wikipedia.org/wiki/Dolby",
+  "description_courte": "société américaine créée en 1965, spécialisée dans la réduction du bruit de fond et le codage et la compression audio",
+  "langue": "fr",
+  "resume": "Dolby Laboratories, Inc (NYSE : DLB), ou simplement Dolby dans le langage courant, est une société américaine créée en Angleterre par Ray Dolby en 1965, qui est spécialisée dans la réduction du bruit de fond et le codage et la compression audio AC-3. Dolby franchise aussi ses technologies pour les fabricants d'électronique. Cette entreprise a déménagé son siège social à San Francisco en 1976.",
+  "activites": [
+   {
+    "titre": "Diversification de l'activité",
+    "texte": "Avec l'avènement du cinéma numérique, et donc la suppression des différents codages audiophoniques à la projection, la société Dolby a diversifié son activité et commercialise désormais des serveurs sous la marque Dolby Digital Cinema. Elle a également développé sa propre technologie de projection en relief, Dolby 3D Digital Cinema"
+   },
+   {
+    "titre": "Principaux produits",
+    "texte": "De nombreux processeurs de son, équipent les salles de cinéma: CP45 CP50 (octobre 1976) CP55 (février 1985) CP65 (août 1991) CP100 (février 1975) CP200 (mai 1980) CP500 (octobre 1995) CP650 CP750 CP850 CP950 CP950A DA10 (juin 1992)"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Business Services",
+  "siege": "San Francisco, United States",
+  "effectif": 2000,
+  "site": "https://www.dolby.com",
+  "dirigeant": "Mr. Marc  Whitten (President, CEO & Director)",
+  "resume_en": "Dolby Laboratories, Inc. engages in the design and manufacture of audio, imaging, accessibility, and other hardware and software solutions for television, broadcast, and live entertainment industries in the United States and internationally. The company develops and licenses its audio technologies, such as AAC, HE-AAC, and extended HE-AAC, a digital audio codec solution; AVC, a digital video codec used in STBs, mobile devices, cameras, and broadcast television services and other products; and Dolby Atmos and Dolby Vision include encoding technologies that artists use to create more compelling and immersive audio and video experiences. It also provides DD+, an advanced surround sound audio codec technology; Dolby AC-4, an audio codec that uses cutting edge compression; and HEVC, a digital video codec that compresses video. In addition, the company offers Dolby Cinemas, a premium large format cinemas that deliver a Dolby branded premium cinema offering with Dolby Vision, Dolby Atmos, and a Dolby theater design; Dolby.io, a SaaS product of immersive, interactive, and social experiences with real-time engagement for live events, especially sports; and digital cinema servers, cinema processors, amplifiers, loudspeakers, and audio and imaging hardware and software products for the cinema, television, broadcast, communication, and entertainment industries.",
+  "capitalisation": 5201427968,
+  "chiffre_affaires": 1420866944,
+  "ebitda": 414992992,
+  "resultat_net": 257736992,
+  "marge_nette": 0.18139,
+  "marge_operationnelle": 0.22521,
+  "croissance_ca": 0.217,
+  "croissance_bpa": 0.692,
+  "roe": 0.09897,
+  "cours_ref": 55.53,
+  "objectif": 71.66667,
+  "recommandation": "buy",
+  "nb_analystes": 3,
+  "dette_fp": 0.01753,
+  "per": 20.643122,
+  "per_prev": 12.240254,
+  "rendement_div": 0.02646741,
+  "beta": 0.789,
+  "devise_comptes": "USD"
+ }
+}

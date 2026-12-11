@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Brown & Brown",
+  "url": "https://fr.wikipedia.org/wiki/Brown_%26_Brown",
+  "description_courte": "entreprise de courtage",
+  "langue": "fr",
+  "resume": "Brown & Brown est une entreprise américaine de courtage en assurance. Elle est basée à Tampa en Floride.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance Brokers",
+  "siege": "Daytona Beach, United States",
+  "effectif": 22888,
+  "site": "https://www.bbrown.com",
+  "dirigeant": "Mr. J. Powell Brown C.P.C.U. (CEO, President & Director)",
+  "resume_en": "Brown & Brown, Inc. markets and sells insurance products and services in the United States, the United Kingdom, and internationally. It operates through Retail and Specialty Distribution segments. The Retail segment provides property and casualty insurance products, employee benefits insurance products, personal insurance products, specialties insurance products, risk management strategies, loss control surveys and analysis, consulting, and claims processing services. This segment also offers non-insurance services and products through automobile and recreational vehicle dealer services businesses. It serves commercial, public and quasi-public entities, professionals, and individual customers. The Specialty Distribution segment comprises wholesale brokerage and specialty businesses. This segment offers professional liability and related package insurance products for dentistry, legal, eyecare, financial services, physicians, and real estate title professionals, as well as supplementary insurance products related to weddings, events, medical facilities, and cyber liabilities. This segment also provides public entity-related and specialty programs through a network of independent agents, as well as program management services for insurance carrier partners. In addition, the company's wholesale brokerage businesses underwrite and place excess and surplus commercial and personal lines insurance through independent agents and brokers.",
+  "capitalisation": 24462272512,
+  "chiffre_affaires": 6814000128,
+  "ebitda": 2352999936,
+  "resultat_net": 1202000000,
+  "marge_nette": 0.17875,
+  "marge_operationnelle": 0.26841998,
+  "croissance_ca": 0.097,
+  "croissance_bpa": -0.01,
+  "roe": 0.09797,
+  "cours_ref": 73.75,
+  "objectif": 76.0,
+  "recommandation": "buy",
+  "nb_analystes": 18,
+  "dette_fp": 0.64241,
+  "per": 24.022802,
+  "per_prev": 15.537372,
+  "rendement_div": 0.00882353,
+  "beta": 0.483,
+  "devise_comptes": "USD"
+ }
+}

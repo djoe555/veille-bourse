@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Clorox",
+  "url": "https://fr.wikipedia.org/wiki/Clorox",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "The Clorox Company est une entreprise américaine de produits d'entretien basée à Oakland aux États-Unis.",
+  "activites": [
+   {
+    "titre": "Produits d'entretien de la maison et de soin du linge",
+    "texte": "Liquides vaisselle, détergents, détachants, eaux de javel, nettoyants pour toilettes Clorox®, Formula 409®, Liquid-Plumr®, Pine-Sol®, S.O.S®, Tilex®, Green Works®, CloroxPro?, Dispatch®, Clorox Healthcare®, Hidden Valley®, KC Masterpiece®"
+   },
+   {
+    "titre": "Produits à usage domestique",
+    "texte": "Charbon de bois Kingsford et Match Light, litières pour chats Fresh Step®, Scoop Away® et Ever Clean® et sacs en plastique Glad®."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Household & Personal Products",
+  "siege": "Oakland, United States",
+  "effectif": 9200,
+  "site": "https://www.thecloroxcompany.com",
+  "dirigeant": "Ms. Linda J. Rendle (CEO & Chairman)",
+  "resume_en": "The Clorox Company manufactures and markets consumer and professional products worldwide. It operates through four segments: Health and Wellness, Household, Lifestyle, and International. The company home care cleaning and disinfecting products and laundry additives, skin sanitization and cleaning products, professional cleaning and disinfecting products, and professional food service products under the Clorox, Clorox2, Pine-Sol, Scentiva, Tilex, Liquid-Plumr, Formula 409, Purell, GOJO, CloroxPro, Clorox Healthcare, Hidden Valley, Poett, Clorinda, and Chux brands. It also provides bags and wraps, cat litter, and grilling products under the Glad, Fresh Step, Scoop Away, Kingsford, and Ever Clean brands; and dressings, dips, seasonings, sauces, water-filtration products, and natural personal care products under the Brita and Burt's Bees brands. The company sells its products through mass retailers; grocery outlets; warehouse clubs; dollar stores; home hardware centers; drug, pet, and military stores; third-party and owned e-commerce channels; distributors; and other retail outlets through direct sales force. The company was founded in 1913 and is headquartered in Oakland, California.",
+  "capitalisation": 13613332480,
+  "chiffre_affaires": 7196000256,
+  "ebitda": 1296999936,
+  "resultat_net": 677000000,
+  "marge_nette": 0.09408,
+  "marge_operationnelle": 0.14286,
+  "croissance_ca": 0.333,
+  "croissance_bpa": 1.138,
+  "roe": 5.34363,
+  "cours_ref": 112.37,
+  "objectif": 101.3125,
+  "recommandation": "hold",
+  "nb_analystes": 16,
+  "dette_fp": 46.2314,
+  "per": 20.210432,
+  "per_prev": 18.205296,
+  "rendement_div": 0.04332695,
+  "beta": 0.48,
+  "devise_comptes": "USD"
+ }
+}

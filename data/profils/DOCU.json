@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "DocuSign",
+  "url": "https://fr.wikipedia.org/wiki/DocuSign",
+  "description_courte": "entreprise",
+  "langue": "fr",
+  "resume": "Docusign est une société informatique américaine basée à San Francisco créée en 2003, spécialisée dans la signature électronique des documents et la gestion des transactions numériques.",
+  "activites": [
+   {
+    "titre": "Produits",
+    "texte": "Les fonctionnalités proposées par Docusign incluent notamment des services d’authentification, de gestion de l’identité des utilisateurs et d’automatisation des processus."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Application",
+  "siege": "San Francisco, United States",
+  "effectif": 7044,
+  "site": "https://www.docusign.com",
+  "dirigeant": "Mr. Allan C. Thygesen (President, CEO & Director)",
+  "resume_en": "DocuSign, Inc. provides electronic signature solution in the United States and internationally. The company offers AI-powered intelligent agreement management (IAM) platform to optimize the gain intelligence and automation across the entire agreement lifecycle; and provides e-signature solution that enables sending and signing of agreements on various devices; Contract Lifecycle Management (CLM), which automates workflows across the entire agreement process; and Document Generation streamlines the process of generating new, custom agreements. It also provides Identify, a signer-identification option for checking government-issued IDs; Standards-Based Signatures, which support signatures that involve digital certificates; Monitor that uses advanced analytics; Notary which enables notaries public to conduct remote online notarization transactions; and Web Forms. In addition, the company offers Real Estate for eSignature that provides a way for brokers and agents to manage the entire real estate transaction digitally. eSignature and CLM are Federal Risk and Authorization Management Program (FedRAMP), an authorized version of DocuSign eSignature for U.S. federal government agencies; and life sciences modules that support compliance with the electronic signature practices. The company sells its products through direct and partner-assisted sales, and digital self-service purchasing. DocuSign, Inc. was incorporated in 2003 and is headquartered in San Francisco, California.",
+  "capitalisation": 15427609600,
+  "chiffre_affaires": 3439747072,
+  "ebitda": 497303008,
+  "resultat_net": 356832992,
+  "marge_nette": 0.10374,
+  "marge_operationnelle": 0.13262999,
+  "croissance_ca": 0.096,
+  "croissance_bpa": 0.425,
+  "roe": 0.19528,
+  "cours_ref": 83.27,
+  "objectif": 85.8,
+  "recommandation": "hold",
+  "nb_analystes": 15,
+  "dette_fp": 0.12105,
+  "per": 46.005524,
+  "per_prev": 16.025356,
+  "rendement_div": 0.0,
+  "beta": 0.793,
+  "devise_comptes": "USD"
+ }
+}

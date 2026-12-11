@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Doximity",
+  "url": "https://en.wikipedia.org/wiki/Doximity",
+  "description_courte": "U.S. information technology company",
+  "langue": "en",
+  "resume": "Doximity is an online networking service for medical professionals. Launched in 2010, the platform offers its members curated medical news, telehealth tools, and case collaboration.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Health Information Services",
+  "siege": "San Francisco, United States",
+  "effectif": 880,
+  "site": "https://www.doximity.com",
+  "dirigeant": "Mr. Jeffrey A. Tangney (Co-Founder, CEO & Chairperson)",
+  "resume_en": "Doximity, Inc. operates a digital platform for medical professionals in the United States. Its Doximity platform includes a personalized newsfeed that presents clinical and professional content to members, which offers medical articles, clinical trials or research results in an easy-to-consume video format, professional updates and accomplishments of their peers and colleagues, clinical discussions, Op-Med articles for publication, and sponsored content from pharmaceutical manufacturers and health systems. The company also offers workflow tools, including Ask, a HIPAA-compliant AI assistant, to access and apply evidence-based medical information within clinical workflows; Scribe, a HIPAA-compliant, AI-powered clinical documentation tool; Telehealth tools for hospitals and health systems; and AMiON, an on-call scheduling tool. The company primarily serves physicians, nurse practitioners, physician assistants, medical students, pharmaceutical manufacturers, and healthcare systems. The company was formerly known as 3MD Communications, Inc. and changed its name to Doximity, Inc. in June 2010. Doximity, Inc. was incorporated in 2010 and is headquartered in San Francisco, California.",
+  "capitalisation": 5214908416,
+  "chiffre_affaires": 661580032,
+  "ebitda": 187648000,
+  "resultat_net": 139716000,
+  "marge_nette": 0.21119,
+  "marge_operationnelle": 0.27115,
+  "croissance_ca": 0.036,
+  "croissance_bpa": -0.419,
+  "roe": 0.13806,
+  "cours_ref": 29.23,
+  "objectif": 31.77778,
+  "recommandation": "none",
+  "nb_analystes": 18,
+  "dette_fp": 0.00985,
+  "per": 40.59722,
+  "per_prev": 18.853685,
+  "rendement_div": 0.0,
+  "beta": 1.313,
+  "devise_comptes": "USD"
+ }
+}

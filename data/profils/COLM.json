@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Columbia Sportswear Company",
+  "url": "https://fr.wikipedia.org/wiki/Columbia_Sportswear_Company",
+  "description_courte": "entreprise d'habillement sportif",
+  "langue": "fr",
+  "resume": "Columbia Sportswear Company est une entreprise américaine de vêtements de sport et de loisirs éco-conçus.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Apparel Manufacturing",
+  "siege": "Portland, United States",
+  "effectif": 9620,
+  "site": "https://www.columbia.com",
+  "dirigeant": "Mr. Timothy P. Boyle (CEO & Chairman)",
+  "resume_en": "Columbia Sportswear Company, together with its subsidiaries, engages in the design, development, marketing, and distribution of outdoor, active, and lifestyle products in the United States, Latin America, the Asia Pacific, Europe, the Middle East, Africa, and Canada. It provides apparel, accessories, and equipment for hiking, trail running, snow, fishing, hunting, and outdoor activities. The company also offers footwear products that include hiking boots; trail running shoes; rugged cold weather boots; sandals and shoes for use in water activities; and footwear for lifestyle wear. It serves its products through wholesale distribution channel comprising small independently operated specialty outdoor and sporting goods stores, sporting goods chains, department store chains, internet retailers, and international distributors, as well as through direct-to-consumer distribution channel, including a network of branded, outlet, temporary clearance and employee retail stores, brand-specific e-commerce sites, and shop-in-shop retail locations. It sells its products under the Columbia, Mountain Hardwear, PRANA, and SOREL brands. Columbia Sportswear Company was founded in 1938 and is headquartered in Portland, Oregon.",
+  "capitalisation": 3515216384,
+  "chiffre_affaires": 3426184960,
+  "ebitda": 300004000,
+  "resultat_net": 238768000,
+  "marge_nette": 0.06969,
+  "marge_operationnelle": 0.071279995,
+  "croissance_ca": 0.02,
+  "croissance_bpa": 0.747,
+  "roe": 0.14525,
+  "cours_ref": 69.79,
+  "objectif": 75.16667,
+  "recommandation": "none",
+  "nb_analystes": 6,
+  "dette_fp": 0.28076,
+  "per": 15.40618,
+  "per_prev": 16.017166,
+  "rendement_div": 0.016738737,
+  "beta": 0.807,
+  "devise_comptes": "USD"
+ }
+}

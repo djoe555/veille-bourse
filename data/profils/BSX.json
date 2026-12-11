@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Boston Scientific",
+  "url": "https://fr.wikipedia.org/wiki/Boston_Scientific",
+  "description_courte": "fabricant multinational américain de dispositifs médicaux",
+  "langue": "fr",
+  "resume": "Boston Scientific Corporation est une entreprise américaine spécialisée dans le matériel médical créée en 1979, basée à Natick, commercialisant ses produits dans le monde entier.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Devices",
+  "siege": "Marlborough, United States",
+  "effectif": 59000,
+  "site": "https://www.bostonscientific.com",
+  "dirigeant": "Mr. Michael F. Mahoney (Chairman, President & CEO)",
+  "resume_en": "Boston Scientific Corporation develops, manufactures, and markets medical devices for use in various interventional medical specialties worldwide. The company operates in two segments, MedSurg and Cardiovascular. It offers devices to diagnose and treat a range of gastrointestinal conditions, such as resolution clips, biliary stent systems, stents and electrocautery enhanced delivery systems, SpyGlass, single-use scopes used for diagnostic and therapeutic procedures in the pancreaticobiliary system, in endoscopic retrograde cholangiopancreatography procedures, and single-use duodenoscopes, as well as endoluminal surgery and infection prevention products; devices to treat urological conditions, including ureteral stents, catheters, baskets, guidewires, urinary and bowel dysfunction, sheaths, balloons, single-use digital flexible ureteroscopes, holmium laser systems, penile implants, artificial urinary sphincter, laser system, and hydrogel systems; and devices to treat neurological movement disorders and manage chronic pain, such as spinal cord stimulator systems, radiofrequency ablation, and intraosseous nerve ablation and deep brain stimulation systems.",
+  "capitalisation": 61921501184,
+  "chiffre_affaires": 21070000128,
+  "ebitda": 5569999872,
+  "resultat_net": 3502000128,
+  "marge_nette": 0.16621,
+  "marge_operationnelle": 0.19639,
+  "croissance_ca": 0.014,
+  "croissance_bpa": -0.215,
+  "roe": 0.14116,
+  "cours_ref": 42.72,
+  "objectif": 49.88429,
+  "recommandation": "buy",
+  "nb_analystes": 28,
+  "dette_fp": 0.46198999999999996,
+  "per": 18.573914,
+  "per_prev": 13.6507,
+  "rendement_div": 0.0,
+  "beta": 0.556,
+  "devise_comptes": "USD"
+ }
+}

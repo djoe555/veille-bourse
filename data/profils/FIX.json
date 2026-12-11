@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Comfort Systems USA",
+  "url": "https://en.wikipedia.org/wiki/Comfort_Systems_USA",
+  "description_courte": "American HVAC company",
+  "langue": "en",
+  "resume": "Comfort Systems USA, Inc. is an American company that provides mechanical and electrical contracting services, primarily HVAC, plumbing, piping and controls, off-site construction, monitoring and fire protection, and installation and servicing of electrical systems. The company is registered in Delaware and headquartered in Houston, Texas. It has 47 operating units with 178 locations in 136 cities in the United States. It is ranked 520th on the Fortune 500. In 2024, the company was ranked 6th by Engineering News-Record on its list of the top 600 specialty contractors. In 2024, 56.7% of revenue was from installation services in newly constructed facilities and 43.3% was from renovation, expansion, maintenance, repair and replacement services in existing buildings.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Engineering & Construction",
+  "siege": "Houston, United States",
+  "effectif": 22700,
+  "site": "https://comfortsystemsusa.com",
+  "dirigeant": "Mr. Brian E. Lane (CEO & Director)",
+  "resume_en": "Comfort Systems USA, Inc., together with its subsidiaries, provides mechanical and electrical installation, renovation, maintenance, repair, and replacement services for the mechanical and electrical services industry in the United States. The company operates through two segments: Mechanical and Electrical. It offers heating, ventilation, and air conditioning systems, as well as plumbing, electrical, piping and controls, off-site construction, monitoring, and fire protection. The company is also involved in the design, engineering, integration, installation, and start-up of mechanical, electrical, and plumbing (MEP) and related systems in new buildings; and renovation, expansion, maintenance, monitoring, repair, and replacement of systems in existing buildings. In addition, it provides remote monitoring of power usage, temperature, pressure, humidity and air flow for MEP and other building systems. The company serves building owners and developers, general contractors, architects, consulting engineers, and property managers in the commercial, industrial, and institutional markets. Comfort Systems USA, Inc. was founded in 1917 and is headquartered in Houston, Texas.",
+  "capitalisation": 37735444480,
+  "chiffre_affaires": 12543356928,
+  "ebitda": 2272187904,
+  "resultat_net": 1631830016,
+  "marge_nette": 0.1301,
+  "marge_operationnelle": 0.16780001,
+  "croissance_ca": 0.537,
+  "croissance_bpa": 0.686,
+  "roe": 0.58608,
+  "cours_ref": 1078.59,
+  "objectif": 1694.75,
+  "recommandation": "buy",
+  "nb_analystes": 12,
+  "dette_fp": 0.11227000000000001,
+  "per": 23.310783,
+  "per_prev": 16.05433,
+  "rendement_div": 0.0025864744,
+  "beta": 1.66,
+  "devise_comptes": "USD"
+ }
+}

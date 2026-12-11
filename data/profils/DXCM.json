@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Dexcom",
+  "url": "https://en.wikipedia.org/wiki/Dexcom",
+  "description_courte": "American healthcare company",
+  "langue": "en",
+  "resume": "Dexcom, Inc. is an American multinational healthcare company that develops, manufactures, produces and distributes a line of continuous glucose monitoring (CGM) systems for diabetes management. It operates internationally with global headquarters and R&D center in San Diego, California, U.S., and manufacturing facilities in Mesa, Arizona, U.S.; Batu Kawan, Malaysia; and Athenry, County Galway, Ireland.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Devices",
+  "siege": "San Diego, United States",
+  "effectif": 11000,
+  "site": "https://www.dexcom.com",
+  "dirigeant": "Mr. Jacob Steven Leach (President, CEO & Director)",
+  "resume_en": "DexCom, Inc., a medical device company, focuses on the design, development, and commercialization of continuous glucose monitoring (CGM) systems for the management of diabetes and metabolic health in the United States and internationally. The company offers Dexcom G7 and G7 15 Day, an integrated continuous glucose monitoring system; Dexcom G6, a CGM system; Dexcom ONE+ to replace fingerstick blood glucose testing for diabetes treatment decisions; Stelo, a biosensor designed for adults with prediabetes and Type 2 diabetes who do not use insulin; Dexcom Share, a remote monitoring system; and Dexcom Follow application. It markets its products directly to endocrinologists, physicians, and diabetes educators. The company was incorporated in 1999 and is headquartered in San Diego, California.",
+  "capitalisation": 28374106112,
+  "chiffre_affaires": 5104399872,
+  "ebitda": 1498800000,
+  "resultat_net": 991000000,
+  "marge_nette": 0.19415002,
+  "marge_operationnelle": 0.23975,
+  "croissance_ca": 0.112,
+  "croissance_bpa": 0.026,
+  "roe": 0.37669998,
+  "cours_ref": 76.08,
+  "objectif": 97.26923,
+  "recommandation": "strong_buy",
+  "nb_analystes": 26,
+  "dette_fp": 0.54938,
+  "per": 29.952757,
+  "per_prev": 24.228142,
+  "rendement_div": 0.0,
+  "beta": 1.423,
+  "devise_comptes": "USD"
+ }
+}

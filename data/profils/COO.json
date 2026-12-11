@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "The Cooper Companies",
+  "url": "https://fr.wikipedia.org/wiki/The_Cooper_Companies",
+  "description_courte": "entreprise américaine de matériel médical",
+  "langue": "fr",
+  "resume": "The Cooper Companies est une entreprise américaine de matériel médical spécialisé dans l'ophtalmologie notamment les lentilles de contact.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Instruments & Supplies",
+  "siege": "San Ramon, United States",
+  "effectif": 15000,
+  "site": "https://www.coopercos.com",
+  "dirigeant": "Mr. Brian G. Andrews (Executive VP, CFO & Principal Accounting Officer)",
+  "resume_en": "The Cooper Companies, Inc., together with its subsidiaries, develops, manufactures, and markets contact lens wearers. The company operates in two segments, CooperVision and CooperSurgical. The CooperVision segment offers spherical, toric, and multifocal contact lenses that address vision challenges, such as astigmatism, presbyopia, and myopia. Its CooperSurgical segment focuses on family and women's health care, which provides fertility products and services, medical devices, and contraception, as well as cryostorage, such as cord blood and cord tissue storage. This segment offers Paragard, a hormone-free intrauterine device; and fertility consumables and equipment, donor gamete services, and genomic services, including genetic testing. The company sells its products to distributors, group purchasing organizations, eye care and health care professionals, including independent practices, corporate retailers, hospitals and clinics, and authorized resellers. The Cooper Companies, Inc. was founded in 1958 and is headquartered in San Ramon, California.",
+  "capitalisation": 11508198400,
+  "chiffre_affaires": 4246299904,
+  "ebitda": 967999936,
+  "resultat_net": 596600000,
+  "marge_nette": 0.14050001,
+  "marge_operationnelle": 0.13829,
+  "croissance_ca": 0.009,
+  "croissance_bpa": 0.382,
+  "roe": 0.0722,
+  "cours_ref": 60.52,
+  "objectif": 65.73333,
+  "recommandation": "hold",
+  "nb_analystes": 15,
+  "dette_fp": 0.36601999999999996,
+  "per": 19.459808,
+  "per_prev": 12.336292,
+  "rendement_div": 0.0,
+  "beta": 0.798,
+  "devise_comptes": "USD"
+ }
+}

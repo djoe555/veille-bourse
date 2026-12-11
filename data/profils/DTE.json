@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "DTE Energy",
+  "url": "https://fr.wikipedia.org/wiki/DTE_Energy",
+  "description_courte": "entreprise énergétique américaine",
+  "langue": "fr",
+  "resume": "DTE Energy est une société de production d'électricité implantée aux États-Unis. Son siège social est situé à Détroit dans le Michigan. Son nom provient de Detroit Edison.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "DTE Electric Company : Production, l'achat, distribution et vente d'électricité. DTE Gas Company : Achat, stockage, transport, distribution et vente du gaz naturel..."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Regulated Electric",
+  "siege": "Detroit, United States",
+  "effectif": 9490,
+  "site": "https://www.dteenergy.com",
+  "dirigeant": "Ms. Joi M. Harris (President, CEO & Director)",
+  "resume_en": "DTE Energy Company engages in energy-related businesses and services. The company operates through four segments: Electric, Gas, DTE Vantage, and Energy Trading. The company's Electric segment generates, purchases, distributes, and sells electricity to approximately 2.3 million residential, commercial, and industrial customers in southeastern Michigan. It generates electricity through coal-fired plants, natural gas plant, hydroelectric pumped storage, and nuclear plants, as well as wind and solar assets. This segment owns and operates 702 distribution substations with a capacity of approximately 37,870,000 kilovolt-amperes (kVA) and approximately 4,56,900 line transformers with a capacity of approximately 33,770,000 kVA. The company's Gas segment purchases, stores, transports, distributes, and sells natural gas to approximately 1.4 million residential, commercial, and industrial customers throughout Michigan; and sells storage and transportation capacity. This segment has approximately 21,000 miles of distribution mains; 1,242,000 service pipelines; and 1,361,000 active meters, as well as owns approximately 2,000 miles of transmission pipelines. Its DTE Vantage segment offers metallurgical and petroleum coke to steel and other industries; and power generation, steam production, chilled water production, and wastewater treatment services, as well as compressed air supply to industrial customers.",
+  "capitalisation": 28253974528,
+  "chiffre_affaires": 16664999936,
+  "ebitda": 3592000000,
+  "resultat_net": 1364999936,
+  "marge_nette": 0.08209,
+  "marge_operationnelle": 0.13765,
+  "croissance_ca": 0.057,
+  "croissance_bpa": 0.119,
+  "roe": 0.11017,
+  "cours_ref": 135.73,
+  "objectif": 152.10715,
+  "recommandation": "buy",
+  "nb_analystes": 14,
+  "dette_fp": 2.27149,
+  "per": 20.913713,
+  "per_prev": 16.92835,
+  "rendement_div": 0.034014598,
+  "beta": 0.347,
+  "devise_comptes": "USD"
+ }
+}

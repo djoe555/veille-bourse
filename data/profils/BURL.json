@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Burlington Stores (off-price retailer)",
+  "url": "https://en.wikipedia.org/wiki/Burlington_Stores_(off-price_retailer)",
+  "description_courte": "American off-price retail store chain",
+  "langue": "en",
+  "resume": "Burlington Stores, formerly known as Burlington Coat Factory, is an American national off-price retailer, a division of Burlington Coat Factory Warehouse Corporation with more than 1,330 stores in 47 states and Puerto Rico. Its corporate headquarters is located in Burlington, New Jersey, with plans to relocate to Philadelphia, Pennsylvania, in 2029. In 2007, it was acquired by Bain Capital in a transaction, and in 2008, Tom Kingsbury became president and CEO. The company went public again in 2013. Burlington is the third largest off-price retailer after TJX and Ross Stores.",
+  "activites": [
+   {
+    "titre": "Business issues",
+    "texte": "Under investigation from animal welfare organization Humane Society of the United States, Burlington Coat Factory has been accused of labeling real fur products as \"faux fur\". The company agreed to pull the false advertisements after an undercover investigation revealed \"faux fur\" as actually made from the pelts of animals killed in China. Coats sold by stores such as Burlington Coat Factory have also been found to contain hair of raccoon dog. From 1981 until 2009, Burlington Coat Factory's logo was supplemented with the tag \"Not Affiliated with Burlington Industries.\" When Burlington Coat Factory settled a trademark dispute with fabric maker Burlington Industries in 1981, Burlington Coat Factory agreed to say in advertising that the two companies were not affiliated."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Apparel Retail",
+  "siege": "Burlington, United States",
+  "effectif": 17495,
+  "site": "https://www.burlington.com",
+  "dirigeant": "Mr. Michael B. O'Sullivan (CEO & Director)",
+  "resume_en": "Burlington Stores, Inc. operates as a retailer of branded merchandise in the United States and Puerto Rico. The company offers fashion-focused merchandise, including women's ready-to-wear apparel, menswear, youth apparel, footwear, accessories, home furnishings, toys, gifts, and coats, as well as baby and beauty merchandise products. It operates stores under the Burlington Stores, and Cohoes Fashions brands in Washington D.C. and Puerto Rico. The company was founded in 1972 and is headquartered in Burlington, New Jersey.",
+  "capitalisation": 13363452928,
+  "chiffre_affaires": 12435013632,
+  "ebitda": 1437483008,
+  "resultat_net": 715176000,
+  "marge_nette": 0.05751,
+  "marge_operationnelle": 0.08108,
+  "croissance_ca": 0.084,
+  "croissance_bpa": 0.025,
+  "roe": 0.39946,
+  "cours_ref": 213.71,
+  "objectif": 327.82352,
+  "recommandation": "buy",
+  "nb_analystes": 17,
+  "dette_fp": 2.88262,
+  "per": 19.806303,
+  "per_prev": 16.328749,
+  "rendement_div": 0.0,
+  "beta": 1.491,
+  "devise_comptes": "USD"
+ }
+}

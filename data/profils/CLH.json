@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Clean Harbors",
+  "url": "https://en.wikipedia.org/wiki/Clean_Harbors",
+  "description_courte": "American environmental company",
+  "langue": "en",
+  "resume": "Clean Harbors, Inc., headquartered in Norwell, Massachusetts, is a provider of waste management and industrial services for commercial customers, specializing in the collection, transportation, treatment, and disposal of hazardous waste, but also offering services for non-hazardous waste. The company has 870 operating locations in 630 properties in the U.S. and Canada including a network of over 100 waste disposal facilities such as incinerators, landfills (seven hazardous waste landfills and two non-hazardous waste landfills), treatment, storage and disposal facilities. It also owns Safety-Kleen, the largest re-refiner and recycler of used oil in North America. In 2024, the company received 91% of its revenues in the United States and 9% of its revenues in Canada. In 2024, the company's revenues primarily came from the following industries: chemical industry (15%), manufacturing (14%), refineries (13%), automotive industry (8%), utilities (6%), base and blended oils (5%), oil and gas industry (5%), transportation (4%), government (4%) and retail (3%). The company is ranked 586th on the Fortune 500.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Waste Management",
+  "siege": "Norwell, United States",
+  "effectif": 22155,
+  "site": "https://www.cleanharbors.com",
+  "dirigeant": "Mr. Eric W. Gerstenberg (Co-CEO, Co-President & Director)",
+  "resume_en": "Clean Harbors, Inc. provides environmental and industrial services in the United States and Canada. The company operates through two segments: Environmental Services and Safety-Kleen Sustainability Solutions. The Environmental Services segment collects, transports, treats, recycles, and disposes hazardous and non-hazardous waste, such as resource recovery, physical treatment, incineration, landfill disposal, wastewater treatment, lab chemicals disposal, and explosives management services; and offers CleanPack services, including collection, identification, categorization, specialized packaging, transportation, and disposal of laboratory chemicals and household hazardous waste. This segment also provides industrial maintenance and specialty industrial services; and utilizes specialty equipment and resources that perform field services.",
+  "capitalisation": 14795465728,
+  "chiffre_affaires": 6563686912,
+  "ebitda": 1341208064,
+  "resultat_net": 528355008,
+  "marge_nette": 0.0805,
+  "marge_operationnelle": 0.13375,
+  "croissance_ca": 0.207,
+  "croissance_bpa": 0.778,
+  "roe": 0.17931,
+  "cours_ref": 280.59,
+  "objectif": 366.46667,
+  "recommandation": "strong_buy",
+  "nb_analystes": 15,
+  "dette_fp": 1.07725,
+  "per": 28.399797,
+  "per_prev": 28.874144,
+  "rendement_div": 0.0,
+  "beta": 0.861,
+  "devise_comptes": "USD"
+ }
+}

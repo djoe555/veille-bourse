@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "CVS Health",
+  "url": "https://fr.wikipedia.org/wiki/CVS_Health",
+  "description_courte": "chaîne américaine de pharmacies, produits cosmétiques et soins",
+  "langue": "fr",
+  "resume": "CVS Caremark Corporation (NYSE : CVS) est une importante chaîne américaine de pharmacies, produits cosmétiques et soins, la plus importante du pays, devant Walgreens. Initialement, ses initiales signifiaient Consumer Value Store.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Le groupe se divise en trois branches : CVS pharmacy, qui gère les points de vente de médicaments CVS Caremark Pharmacy Services, filiale de gestion des prestations pharmaceutiques, comme le renouvellement de prescriptions MinuteClinic, qui fournit des services de cliniques de détail CSV Health totalise plus de 7 000 points de vente dans 41 États américains ."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Healthcare Plans",
+  "siege": "Woonsocket, United States",
+  "effectif": 219000,
+  "site": "https://www.cvshealth.com",
+  "dirigeant": "Mr. J. David Joyner CEBS (CEO, President & Chairman)",
+  "resume_en": "CVS Health Corporation provides health solutions in the United States. The Health Care Benefits segment offers traditional, voluntary, and consumer-directed health insurance products and related services, including medical, pharmacy, dental, and behavioral health plans; medical management capabilities; Medicare Advantage and Medicare Supplement plans; prescription drug plans (PDPs); and Medicaid health care management services. It serves employer groups, individuals, college students, part-time and hourly workers, health plans, health care providers, governmental units, government-sponsored plans, labor groups, and expatriates. The Health Services segment offers pharmacy benefit management solutions, including plan design and administration, formulary management, retail pharmacy network management, specialty and mail-order pharmacy, clinical services, disease management, medical spend management services, and pharmacy and other administrative services. It serves employers, insurance companies, unions, government employee groups, health plans, PDPs, Medicaid managed care plans, CMS, plans offered on public health insurance exchanges, and other sponsors of health benefit plans. The Pharmacy & Consumer Wellness segment sells prescription and over-the-counter drugs, consumer health and beauty products, personal care products, and other general merchandise products.",
+  "capitalisation": 104980856832,
+  "chiffre_affaires": 418157985792,
+  "ebitda": 17294000128,
+  "resultat_net": 11036999680,
+  "marge_nette": 0.02639,
+  "marge_operationnelle": 0.030550001,
+  "croissance_ca": 0.054,
+  "roe": 0.14364,
+  "cours_ref": 82.05,
+  "objectif": 109.19077,
+  "recommandation": "strong_buy",
+  "nb_analystes": 26,
+  "dette_fp": 0.93318,
+  "per": 9.58528,
+  "per_prev": 9.425758,
+  "rendement_div": 0.031757403,
+  "beta": 0.603,
+  "devise_comptes": "USD"
+ }
+}

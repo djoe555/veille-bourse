@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Cousins Properties",
+  "url": "https://en.wikipedia.org/wiki/Cousins_Properties",
+  "description_courte": "American real estate company",
+  "langue": "en",
+  "resume": "Cousins Properties Incorporated is an American publicly traded real estate investment trust (REIT) that invests in office buildings in Atlanta, Charlotte, Austin, Phoenix, Tampa, and Chapel Hill, North Carolina. The company has developed notable properties including CNN Center, Omni Coliseum, 191 Peachtree Tower, and Emory Point in Atlanta. As of December 31, 2024, the company owned wholly or through joint ventures 42 properties comprising 20.6 million square feet of office space and 467,000 square feet of other space.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Office",
+  "siege": "Atlanta, United States",
+  "effectif": 351,
+  "site": "https://www.cousins.com",
+  "dirigeant": "Mr. Michael Colin Connolly (President, CEO & Director)",
+  "resume_en": "Cousins Properties Incorporated is a fully integrated, self-administered, and self-managed real estate investment trust (REIT). The Company is acting through its operating partnership, Cousins Properties LP, primarily invests in Class A office buildings located in high-growth Sun Belt markets. Founded in 1958, Cousins creates shareholder value through its extensive expertise in the development, acquisition, leasing, and management of high-quality real estate assets. The Company has a comprehensive strategy based on a simple platform, trophy assets, and opportunistic investments. Cousins Properties was founded in 1958 and is incorporated in Georgia.",
+  "capitalisation": 4792252928,
+  "chiffre_affaires": 1037121024,
+  "ebitda": 660894976,
+  "resultat_net": 14835000,
+  "marge_nette": 0.0143,
+  "marge_operationnelle": 0.23141001,
+  "croissance_ca": 0.048,
+  "croissance_bpa": 1.014,
+  "roe": 0.00332,
+  "cours_ref": 29.11,
+  "objectif": 33.54545,
+  "recommandation": "strong_buy",
+  "nb_analystes": 11,
+  "dette_fp": 0.81813,
+  "per": 323.44443,
+  "per_prev": 63.282608,
+  "rendement_div": 0.043039676,
+  "beta": 1.14,
+  "devise_comptes": "USD"
+ }
+}

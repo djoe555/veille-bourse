@@ -1,0 +1,29 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "Tacoma, United States",
+  "effectif": 6005,
+  "site": "https://www.columbiabankingsystem.com",
+  "dirigeant": "Mr. Clinton E. Stein C.P.A. (President, CEO & Chairman of the Board)",
+  "resume_en": "Columbia Banking System, Inc. operates as the bank holding company for Columbia Bank that provides banking, private banking, mortgage, and other financial services in the United States. The company offers deposit products, including business, non-interest-bearing checking, interest-bearing checking and savings, money market, insured cash sweep and other investment sweep solutions, and certificates of deposit. It also provides commercial lending products, such as commercial lines of credit and term loans, accounts receivable and inventory financing, international trade finance, commercial property loans, multifamily loans, equipment loans, commercial equipment leases, real estate construction loans, permanent financing, small business administration program financing, and capital markets services. In addition, the company offers wealth management, comprising financial planning, investment, trust, insurance, and private banking solutions, as well as treasury management, which includes digital and mobile banking solutions, ACH, wires, positive pay, remote deposit capture, integrated payments, integrated receivables, lockbox, cash vault, real-time payments, commercial card, foreign exchange, trade and supply chain finance, international banking related products, and merchant services. Further, it provides residential real estate loans and consumer loans. The company serves corporate, institutional, small business, and individual customers in the United States.",
+  "capitalisation": 7421117952,
+  "chiffre_affaires": 2655000064,
+  "resultat_net": 833000000,
+  "marge_nette": 0.3145,
+  "marge_operationnelle": 0.51525,
+  "croissance_ca": 0.293,
+  "croissance_bpa": 0.95,
+  "roe": 0.11231,
+  "cours_ref": 26.24,
+  "objectif": 33.93333,
+  "recommandation": "buy",
+  "nb_analystes": 15,
+  "per": 8.955631,
+  "per_prev": 7.8368125,
+  "rendement_div": 0.054814816,
+  "beta": 0.695,
+  "devise_comptes": "USD"
+ }
+}

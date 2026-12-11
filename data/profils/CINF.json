@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Cincinnati Financial",
+  "url": "https://en.wikipedia.org/wiki/Cincinnati_Financial",
+  "description_courte": "American insurance company",
+  "langue": "en",
+  "resume": "Cincinnati Financial Corporation offers property and casualty insurance, its main business, through The Cincinnati Insurance Company, The Cincinnati Indemnity Company and The Cincinnati Casualty Company. The company has 1.01% of the domestic property and casualty insurance premiums, which ranks it as the 20th largest insurance company by market share in the U.S. The Cincinnati Insurance Company was founded in 1950 by four agents, including brothers John Jack Schiff and Robert Cleveland Schiff, Chester T Field and Harry M Turner. The Cincinnati Life Insurance Company markets life and disability income insurance and annuities. CFC Investment Company supports the insurance subsidiaries and their independent agent representatives through commercial leasing and financing activities. CinFin Capital Management Company provides asset management services to institutions, corporations and individuals. In 2001, SFAS 133 adjustments were included with realized capital gains or losses rather than investment income. The impact on nine-month 2001 earnings was an after-tax gain of $1.3 million. Prior period 2001 results were restated on this basis. In 2008, Cincinnati began writing excess and surplus lines insurance under a new subsidiary called the Cincinnati Specialty Underwriters Insurance Company.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance - Property & Casualty",
+  "siege": "Fairfield, United States",
+  "effectif": 5705,
+  "site": "https://www.cinfin.com",
+  "dirigeant": "Mr. Stephen Michael Spray (President, CEO & Director)",
+  "resume_en": "Cincinnati Financial Corporation provides property casualty insurance products in the United States. The company operates through five segments: Commercial Lines Insurance, Personal Lines Insurance, Excess and Surplus Lines Insurance, Life Insurance, and Investments. The Commercial Lines Insurance segment offers coverage for commercial casualty and property, commercial auto, and workers' compensation. This segment also provides contract and commercial surety bonds, and fidelity bonds; management liability; and machinery and equipment insurance products. The Personal Lines Insurance segment offers personal auto; homeowner; and other personal lines insurance, such as dwelling fire, inland marine, personal umbrella liability, and watercraft coverages. The Excess and Surplus Lines Insurance segment offers commercial casualty insurance that covers businesses for third-party liability from accidents occurring on their premises or arising out of their operations, such as injuries sustained from products, as well as other coverages comprising miscellaneous errors and omissions, professional liability, and excess liability; and commercial property insurance, which insures buildings, inventory, equipment, and business income from loss or damage due to various causes, such as fire, wind, hail, water, theft, and vandalism. The Life Insurance segment provides term life insurance; universal life insurance; and worksite and whole life insurance products, as well as annuities.",
+  "capitalisation": 27733174272,
+  "chiffre_affaires": 13274999808,
+  "ebitda": 3508000000,
+  "resultat_net": 2664000000,
+  "marge_nette": 0.20068,
+  "marge_operationnelle": 0.25213,
+  "croissance_ca": -0.182,
+  "croissance_bpa": -0.584,
+  "roe": 0.16867,
+  "cours_ref": 180.66,
+  "objectif": 192.83333,
+  "recommandation": "none",
+  "nb_analystes": 6,
+  "dette_fp": 0.05407,
+  "per": 10.602113,
+  "per_prev": 19.58043,
+  "rendement_div": 0.019888967,
+  "beta": 0.464,
+  "devise_comptes": "USD"
+ }
+}

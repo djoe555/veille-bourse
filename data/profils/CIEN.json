@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Ciena",
+  "url": "https://en.wikipedia.org/wiki/Ciena",
+  "description_courte": "American telecommunications company",
+  "langue": "en",
+  "resume": "Ciena Corporation is an American optical networking systems and software company based in Hanover, Maryland. The company reported revenues of $4.8 billion and more than 9,000 employees, as of November 2025. Gary Smith has been president and chief executive officer (CEO) since 2003. Customers include AT&T, Deutsche Telekom, KT Corporation and Verizon Communications.",
+  "activites": [
+   {
+    "titre": "Operations in India",
+    "texte": "Ciena opened a campus in Gurgaon, India, in 2006. The campus focuses on research and development, and was further expanded in 2018 to begin manufacturing products for local markets. There were approximately 1,500 employees on site, representing 20 percent of the company's global workforce, as of May 2018. Ciena and Sify partnered in mid 2018 to increase the information and communications technology company's network capacity from 100G to 400G. Ciena's converged packet optical products support big data analysis, cloud computing, and the Internet of things across 40 of Sify's data centers in India. In 2019, Bharti Airtel used Ciena equipment to build a 130,000 km photonic control plane network, connecting more than 4,000 locations in India."
+   },
+   {
+    "titre": "Products",
+    "texte": "Ciena develops and markets equipment, software and services, primarily for the telecommunications industry and large cloud service firms. Their products and services support the transport and management of voice and data traffic on communications networks."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Communication Equipment",
+  "siege": "Fulton, United States",
+  "effectif": 8898,
+  "site": "https://www.ciena.com",
+  "dirigeant": "Mr. Gary B. Smith (CEO, President & Director)",
+  "resume_en": "Ciena Corporation, a network technology company, provides hardware, software, and services for various network operators in the Americas, Europe, the Middle East, Africa, the Asia Pacific, Japan, and India. It operates through Networking Platforms, Platform Software and Services, Blue Planet Automation Software and Services, and Global Services segments. The Networking Platforms segment consists optical networking, routing, and switching products and services. This segment products include the 6500 Packet-Optical Platform, Waveserver modular interconnect system, the 6500 Reconfigurable Line System, and coherent pluggable transceivers; and the 3000 family of service delivery platforms and the 5000 family of service aggregation, as well as the 8100 Coherent Routing platforms and virtualization software. The Platform Software and Services segment offers navigator network control suite; and software subscription services, consulting, network migration and integration, installation and upgrade support services, and technical support solutions. The Blue Planet Automation Software and Services segment inventory management, orchestration, route optimization and analysis, and unified assurance and analytics software; and sells subscription, installation, support, consulting, and design services related to the Blue Planet automation platform. The Global Services segment provides services for advisory and enablement, implementation, and maintenance, support, and learning activities.",
+  "capitalisation": 33122217984,
+  "chiffre_affaires": 6020894208,
+  "ebitda": 1025539008,
+  "resultat_net": 654409984,
+  "marge_nette": 0.10869,
+  "marge_operationnelle": 0.14125,
+  "croissance_ca": 0.37,
+  "croissance_bpa": 4.229,
+  "roe": 0.22396,
+  "cours_ref": 233.57,
+  "objectif": 467.2907,
+  "recommandation": "buy",
+  "nb_analystes": 20,
+  "dette_fp": 1.07496,
+  "per": 53.571102,
+  "per_prev": 19.670992,
+  "rendement_div": 0.0,
+  "beta": 1.393,
+  "devise_comptes": "USD"
+ }
+}

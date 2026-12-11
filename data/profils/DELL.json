@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Dell Technologies",
+  "url": "https://en.wikipedia.org/wiki/Dell_Technologies",
+  "description_courte": "American multinational technology company",
+  "langue": "en",
+  "resume": "Dell Technologies Inc. is an American multinational technology company that has been headquartered in Round Rock, Texas, since 1994. It was formed as a result of the September 2016 merger of Dell Inc. and EMC Corporation. Dell Technologies ranked 44th on the 2025 Fortune 500 rankings of the largest United States corporations based on its 2024 revenue; its products include personal computers, servers, monitors, computer software, computer security and network security, as well as information security services.",
+  "activites": [
+   {
+    "titre": "Business",
+    "texte": "Dell Technologies has products and services in the field of scale-out architecture, converged infrastructure, private cloud computing, and edge computing. Dell operates under two divisions: Dell Inc., which includes the Client Solutions Group (55.3% of fiscal 2024 revenues), which produces desktop PCs, notebooks, tablets, and peripherals, such as monitors, printers, and projectors Dell EMC, which includes the Infrastructure Solutions Group (38.3% of fiscal 2024 revenues), which produces servers, storage, and networking"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Computer Hardware",
+  "siege": "Round Rock, United States",
+  "effectif": 97000,
+  "site": "https://www.dell.com",
+  "dirigeant": "Mr. Michael Saul Dell (Chairman & CEO)",
+  "resume_en": "Dell Technologies Inc. designs, develops, manufactures, markets, sells, and supports various comprehensive and integrated solutions, products, and services in the Americas, Europe, the Middle East, Asia, and internationally. The company operates through Infrastructure Solutions Group (ISG) and Client Solutions Group (CSG) segments. The ISG segment provides modern and traditional storage solutions, including all-flash, purpose-built, hyper-converged infrastructure, software-defined storage, and general-purpose and AI-optimized servers. This segment also offers networking products and services comprising wide area network infrastructure, data center and edge networking switches, and cables and optics that help its business customers to transform and modernize their infrastructure and complementing its server and storage solutions; and software, peripherals, and services, including consulting and support, and deployment. The CSG segment provides notebooks, desktops, and workstations and branded peripherals that include displays, docking stations, keyboards, mice, webcam and audio devices, and third-party software and peripherals; and configuration, and extended warranties services. The company is involved in originating, collecting, and servicing customer financing arrangements and offers payment and consumption solutions and services, such utility, subscription, as-a-service, leases, and loans, as well as fixed-term leases and loans.",
+  "capitalisation": 240057384960,
+  "chiffre_affaires": 179129008128,
+  "ebitda": 23050000384,
+  "resultat_net": 15502999552,
+  "marge_nette": 0.08655,
+  "marge_operationnelle": 0.11321,
+  "croissance_ca": 1.034,
+  "croissance_bpa": 2.868,
+  "cours_ref": 329.99,
+  "objectif": 477.24,
+  "recommandation": "buy",
+  "nb_analystes": 25,
+  "per": 13.591021,
+  "per_prev": 9.438766,
+  "rendement_div": 0.0014830088,
+  "beta": 1.509,
+  "devise_comptes": "USD"
+ }
+}

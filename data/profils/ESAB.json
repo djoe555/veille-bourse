@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "ESAB",
+  "url": "https://en.wikipedia.org/wiki/ESAB",
+  "description_courte": "American-Swedish industrial company",
+  "langue": "en",
+  "resume": "ESAB, Elektriska Svetsnings-Aktiebolaget (English: Electric Welding Limited company), is an American-Swedish industrial company. The ultimate parent company of ESAB is ESAB Corporation, a New York Stock Exchange listed (Ticker: ESAB) with its principal executive office in North Bethesda, Maryland, U.S. ESAB products includes a fabrication technology arm, which includes welding, cutting, gas control, PPE, software, and robotic equipment and a separate gas control portfolio focused on healthcare, industrial, and specialty gas control solutions.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Metal Fabrication",
+  "siege": "North Bethesda, United States",
+  "effectif": 10300,
+  "site": "https://www.esabcorporation.com",
+  "dirigeant": "Mr. Shyam P. Kambeyanda (President, CEO & Director)",
+  "resume_en": "ESAB Corporation engages in the formulation, development, manufacture, and supply of consumable products and equipment for use in cutting, joining, automated welding, and gas control equipment. It offers its products through independent distributors and direct salespeople. It operates in Europe, Asia Pacific, South America, and the Middle East. ESAB Corporation was founded in 1904 and is headquartered in North Bethesda, Maryland.",
+  "capitalisation": 4637724672,
+  "chiffre_affaires": 3098731008,
+  "ebitda": 577801984,
+  "resultat_net": 170508000,
+  "marge_nette": 0.05053,
+  "marge_operationnelle": 0.14831,
+  "croissance_ca": 0.133,
+  "croissance_bpa": -0.356,
+  "roe": 0.07624,
+  "cours_ref": 74.59,
+  "objectif": 114.45455,
+  "recommandation": "strong_buy",
+  "nb_analystes": 11,
+  "dette_fp": 0.94686,
+  "per": 26.830935,
+  "per_prev": 12.031304,
+  "rendement_div": 0.005525556,
+  "beta": 1.053,
+  "devise_comptes": "USD"
+ }
+}

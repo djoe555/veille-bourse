@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Colgate-Palmolive",
+  "url": "https://fr.wikipedia.org/wiki/Colgate-Palmolive",
+  "description_courte": "entreprise américaine spécialisée dans la fabrication et la commercialisation de produits d'entretien et d'hygiène du corps",
+  "langue": "fr",
+  "resume": "Colgate-Palmolive Company est une multinationale américaine spécialisée dans la fabrication et la commercialisation de produits d'entretien et d'hygiène du corps tels que des détergents, savons, dentifrices et brosses à dents. Son siège est basé à New York.",
+  "activites": [
+   {
+    "titre": "Marques du groupe",
+    "texte": "L'entreprise commercialise une vaste gamme de produits : Hygiène bucco-dentaire : Colgate, elmex, méridol ; Hygiène personnelle : Palmolive, Sanex, Mennen, Tahiti (gel douche) ; Entretien ménager : Palmolive, La Croix (javel), Paic, Soupline (adoucissant), Soft and Gentle, Ajax ; Aliments pour animaux : Hill's (produits vétérinaires), Catit, Zoē."
+   },
+   {
+    "titre": "Organisation",
+    "texte": "Colgate-Palmolive possède de nombreux sites de production dans plus de 200 pays, mais elle est cotée dans seulement deux d'entre eux, les États-Unis et l'Inde. Le siège social de la compagnie est établi à New York. Le siège européen de la compagnie est établi à Therwil, en Suisse."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Household & Personal Products",
+  "siege": "New York, United States",
+  "effectif": 33600,
+  "site": "https://www.colgatepalmolive.com",
+  "dirigeant": "Mr. Noel R. Wallace (Chairman, CEO & President)",
+  "resume_en": "Colgate-Palmolive Company, together with its subsidiaries, manufactures and sells consumer products in the United States and internationally. It operates through two segments: Oral, Personal and Home Care; and Pet Nutrition. The Oral, Personal and Home Care segment offers toothpaste, toothbrushes, mouthwash, bar and liquid hand soaps, shower gels, shampoos, conditioners, deodorants and antiperspirants, skin health products, dishwashing detergents, fabric conditioners, household cleaners, and other related items. This segment markets and sells its products under the Colgate, Palmolive, Darlie, elmex, hello, meridol, Sorriso, Tom's of Maine, EltaMD, Filorga, Irish Spring, Lady Speed Stick, PCA SKIN, Protex, Sanex, Softsoap, Speed Stick, Ajax, Axion, Fabuloso, Murphy, Soupline, and Suavitel brands to a range of traditional and eCommerce retailers, wholesalers, and distributors, as well as dentists and skin health professionals. It also offers pharmaceutical products for dentists and other oral health professionals. The Pet Nutrition segment offers pet nutrition products for everyday nutritional needs under the Hill's Science Diet brand; and a range of therapeutic pet products to help nutritionally support dogs and cats in different stages of health under the Hill's Prescription Diet brand; and a fresh pet food sold to pet specialty and other retailers in Australia under Prime100 brand.",
+  "capitalisation": 78045298688,
+  "chiffre_affaires": 21284999168,
+  "ebitda": 5040999936,
+  "resultat_net": 2052999936,
+  "marge_nette": 0.09645,
+  "marge_operationnelle": 0.20662001,
+  "croissance_ca": 0.046,
+  "croissance_bpa": 0.033,
+  "roe": 2.31736,
+  "cours_ref": 98.18,
+  "objectif": 102.05,
+  "recommandation": "buy",
+  "nb_analystes": 20,
+  "dette_fp": 12.05625,
+  "per": 38.202335,
+  "per_prev": 23.944006,
+  "rendement_div": 0.021111893,
+  "beta": 0.293,
+  "devise_comptes": "USD"
+ }
+}

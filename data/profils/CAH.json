@@ -1,0 +1,46 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Cardinal Health",
+  "url": "https://fr.wikipedia.org/wiki/Cardinal_Health",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Cardinal Health est une entreprise américaine de santé basée à Dublin dans l'Ohio.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Elle fournit des produits et services de santé pour les hôpitaux, les cabinets médicaux et pharmacies. Le but affiché est de réduire les coûts, améliorer la sécurité et les profits, tout en améliorant le service aux patients. Cardinal Health développe des technologies leader comme les pompes Alaris IV pumps, les systèmes automatiques de distribution Pyxis, le logiciel de recherche d'information (datamining) MedMined et le système d'identification des patients CareFusion. La société produit également des produits médicaux et chirurgicaux et est un des premiers fournisseurs de produits pharmaceutiques et médicaux."
+   },
+   {
+    "titre": "Produits",
+    "texte": "Alaris - produit leader en transfusion. Pyxis - produit leader dans les systèmes automatiques en médecine et approvisionnements. CareFusion – système d'identification par code-barres des patients pour les vérifications sur site (près du lit). MedMined Data Mining Surveillance - diminue l'incidence des maladies neuzocomiales par une exploitation en milieu hospitalier et en temps-réel des données recueillies afin de déclencher des alarmes hospitalières. Pharmacy Management - fournit les meilleures pratiques et l'expertise dans la gestion et l'expertise envers les pharmacies de pointe. C'est un des plus grands employeurs de pharmaciens hospitaliers, avec 1000 pharmaciens, incluant 110 spécialistes cliniciens."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Distribution",
+  "siege": "Dublin, United States",
+  "effectif": 58788,
+  "site": "https://www.cardinalhealth.com",
+  "dirigeant": "Mr. Jason M. Hollar (CEO & Director)",
+  "resume_en": "Cardinal Health, Inc. operates as a healthcare services and products company in the United States and internationally. It operates in two segments: Pharmaceutical and Specialty Solutions, and Global Medical Products and Distribution. The company offers customized solutions for hospitals, healthcare systems, pharmacies, ambulatory surgery centers, clinical laboratories, physician offices, and patients in the home. It distributes branded and generic pharmaceutical, specialty pharmaceutical, and over-the-counter healthcare and consumer products. The company also provides services to pharmaceutical manufacturers and healthcare providers for specialty pharmaceutical products; pharmacy management services to hospitals; operates pharmacies, including pharmacies in community health centers; and repackages generic pharmaceuticals and over-the-counter healthcare products. In addition, it manufactures, sources, and distributes Cardinal Health branded medical, surgical, and laboratory products and devices that include exam and surgical gloves; needles, syringe, and sharps disposals; compression, incontinence, nutritional delivery, and wound care products; single-use surgical drapes, gowns, and apparel products; fluid suction and collection systems; urology products; operating room supply products; and electrode product lines.",
+  "capitalisation": 61905326080,
+  "chiffre_affaires": 257752006656,
+  "ebitda": 4387999744,
+  "resultat_net": 1818000000,
+  "marge_nette": 0.0070499997,
+  "marge_operationnelle": 0.013259999,
+  "croissance_ca": 0.055,
+  "croissance_bpa": 0.266,
+  "cours_ref": 267.83,
+  "objectif": 300.8,
+  "recommandation": "buy",
+  "nb_analystes": 15,
+  "per": 34.64812,
+  "per_prev": 18.545408,
+  "rendement_div": 0.007675914,
+  "beta": 0.484,
+  "devise_comptes": "USD"
+ }
+}

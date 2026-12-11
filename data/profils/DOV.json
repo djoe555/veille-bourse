@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Dover Corporation",
+  "url": "https://fr.wikipedia.org/wiki/Dover_Corporation",
+  "description_courte": "entreprise",
+  "langue": "fr",
+  "resume": "Dover Corporation, fondée en 1955 à New York, basée à Downers Grove (Illinois) est une entreprise active dans le secteur des systèmes techniques, des fluides et des équipements de réfrigération et d'alimentation.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Industrial Machinery",
+  "siege": "Downers Grove, United States",
+  "effectif": 24000,
+  "site": "https://www.dovercorporation.com",
+  "dirigeant": "Mr. Richard Joseph Tobin (President, CEO & Chairman of the Board)",
+  "resume_en": "Dover Corporation provides equipment and components, consumable supplies, aftermarket parts, software and digital solutions, and support services worldwide. The company's Engineered Products segment provides various equipment, component, software, solution, and services that are used in vehicle aftermarket, aerospace and defense, industrial winch and hoist, and fluid dispensing end-market. This segment offers software solutions and services used in light and heavy-duty vehicle lifts, wheel service equipment, vehicle diagnostics, and vehicle collision repair solutions; winches, hoists, bearings, drives, and electric monitoring system; and radio frequency and microwave filters and switches, and signal intelligence solutions, as well as soldering and fluid dispensing solutions. Its Clean Energy & Fueling segment offers component, equipment, and software and service solution enabling safe storage and transport of fuel, cryogenic gases, and hazardous fluids, as well as operation of retail fueling and vehicle wash establishment. The company's Imaging & Identification segment provides precision marking and coding, product traceability equipment, brand protection, and digital textile printing equipment and solution, as well as consumable, software, and service to packaged and consumer goods, pharmaceutical, industrial manufacturing, textile, and other end-market.",
+  "capitalisation": 26020294656,
+  "chiffre_affaires": 8576562176,
+  "ebitda": 1959284992,
+  "resultat_net": 1162880000,
+  "marge_nette": 0.13596,
+  "marge_operationnelle": 0.18280001,
+  "croissance_ca": 0.075,
+  "croissance_bpa": 0.129,
+  "roe": 0.15201999,
+  "cours_ref": 195.63,
+  "objectif": 236.85,
+  "recommandation": "buy",
+  "nb_analystes": 20,
+  "dette_fp": 0.42753,
+  "per": 22.827307,
+  "per_prev": 16.563318,
+  "rendement_div": 0.010042385,
+  "beta": 1.087,
+  "devise_comptes": "USD"
+ }
+}

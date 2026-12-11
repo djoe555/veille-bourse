@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas Midstream",
+  "siege": "Detroit, United States",
+  "effectif": 588,
+  "site": "https://www.dtmidstream.com",
+  "dirigeant": "Mr. David J. Slater (CEO & Executive Chairman)",
+  "resume_en": "DT Midstream, Inc., together with its subsidiaries, provides integrated natural gas services in the United States. The company operates in two segments, Pipeline and Gathering. The Pipeline segment owns and operates interstate and intrastate natural gas pipelines, storage systems, and natural gas gathering lateral pipelines. This segment also engages in the transportation and storage of natural gas for intermediate and end-user customers. The Gathering segment owns and operates gas gathering systems. This segment is involved in the collection of natural gas for delivery to plants for treating, to gathering pipelines for further gathering, or to pipelines for transportation; and associated ancillary services, including compression, dehydration, gas treatment, water impoundment, water transportation, water disposal, and sand mining. It serves natural gas producers, local distribution companies, electric power generators, industrials, and national marketers. The company was incorporated in 2021 and is headquartered in Detroit, Michigan.",
+  "capitalisation": 12069429248,
+  "chiffre_affaires": 1332000000,
+  "ebitda": 936000000,
+  "resultat_net": 471000000,
+  "marge_nette": 0.3536,
+  "marge_operationnelle": 0.49625,
+  "croissance_ca": 0.07,
+  "croissance_bpa": 0.024,
+  "roe": 0.09919,
+  "cours_ref": 118.31,
+  "objectif": 148.06667,
+  "recommandation": "buy",
+  "nb_analystes": 15,
+  "dette_fp": 0.66983,
+  "per": 25.775599,
+  "per_prev": 23.69171,
+  "rendement_div": 0.028569069,
+  "beta": 0.754,
+  "devise_comptes": "USD"
+ }
+}

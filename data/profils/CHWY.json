@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Chewy (company)",
+  "url": "https://en.wikipedia.org/wiki/Chewy_(company)",
+  "description_courte": "Internet retailer of pet items",
+  "langue": "en",
+  "resume": "Chewy, Inc. is an American online retailer of pet food and other pet-related products based in Plantation, Florida. Chewy went public in 2019 with the ticker symbol CHWY on the New York Stock Exchange.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Internet Retail",
+  "siege": "Plantation, United States",
+  "effectif": 18000,
+  "site": "https://www.chewy.com",
+  "dirigeant": "Mr. Sumit  Singh (CEO & Director)",
+  "resume_en": "Chewy, Inc., together with its subsidiaries, engages in the e-commerce business in the United States. It offers pet food and treats, pet supplies and pet medications, and other pet-health products, as well as pet services. The company serves its customer through its retail websites and mobile applications, including Autoship subscription program. Chewy, Inc. was founded in 2010 and is based in Plantation, Florida.",
+  "capitalisation": 10127128576,
+  "chiffre_affaires": 13327200256,
+  "ebitda": 491700000,
+  "resultat_net": 291900000,
+  "marge_nette": 0.0219,
+  "marge_operationnelle": 0.02908,
+  "croissance_ca": 0.083,
+  "croissance_bpa": 0.357,
+  "roe": 0.7475,
+  "cours_ref": 25.78,
+  "objectif": 29.86957,
+  "recommandation": "buy",
+  "nb_analystes": 23,
+  "dette_fp": 3.69705,
+  "per": 36.30986,
+  "per_prev": 13.67574,
+  "rendement_div": 0.0,
+  "beta": 1.322,
+  "devise_comptes": "USD"
+ }
+}

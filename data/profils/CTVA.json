@@ -1,0 +1,40 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Corteva",
+  "url": "https://fr.wikipedia.org/wiki/Corteva",
+  "description_courte": "multinationale agricole",
+  "langue": "fr",
+  "resume": "Corteva Agriscience est une entreprise de production de produits phytopharmaceutiques et de semences agricoles créée en 2019, à la suite de la fusion entre Dow Chemical et DuPont, puis la scission d'une partie du nouvel ensemble créé.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Protection et de l'amélioration des cultures. Produits phytopharmaceutiques : herbicides, insecticides, fongicides, débroussaillants."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Agricultural Inputs",
+  "siege": "Indianapolis, United States",
+  "site": "https://www.corteva.com",
+  "dirigeant": "Mr. Luther Clarence Kissam IV (CEO & Director)",
+  "resume_en": "Corteva, Inc. operates as a pure-play agriculture company in the United States, Canada, the Middle East, Africa, Europe, Latin America, and Asia. The company provides products that protect against weeds, insects, diseases, nematodes, and other pests, as well as supports crop health via nitrogen management and seed-applied technologies. Its crop protection solutions and digital solutions provide farmers tools to improve productivity and help keep fields free of weeds, insects, and diseases. The company offers herbicides, soybeans, cereals, fruits and vegetables, insecticides, nitrogen stabilizers, pasture, and a range management herbicides and biologicals and other nature-based products. The company was incorporated in 2018 and is headquartered in Indianapolis, Indiana.",
+  "capitalisation": 5211792896,
+  "chiffre_affaires": 7856999936,
+  "ebitda": 1644000000,
+  "resultat_net": 450000000,
+  "marge_nette": 0.04366,
+  "marge_operationnelle": 0.15515,
+  "croissance_ca": -0.058,
+  "cours_ref": 7.81,
+  "objectif": 12.72353,
+  "recommandation": "buy",
+  "nb_analystes": 17,
+  "dette_fp": 0.30848,
+  "per": 6.198413,
+  "per_prev": 9.018059,
+  "rendement_div": 0.089108914,
+  "devise_comptes": "USD"
+ }
+}

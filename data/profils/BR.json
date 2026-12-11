@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Broadridge Financial Solutions",
+  "url": "https://en.wikipedia.org/wiki/Broadridge_Financial_Solutions",
+  "description_courte": "American corporate services company",
+  "langue": "en",
+  "resume": "Broadridge Financial Solutions, Inc. is a public corporate services and financial technology company. Headquartered in Lake Success, New York, the company was founded in 2007 as a spin-off from Automatic Data Processing. Broadridge supplies companies in the financial industry with financial documents such as proxy statements and annual reports, as well as shareholder communications solutions such as virtual annual meetings. Other products and services include financial software and infrastructure for corporate governance, proxy and regulatory communications, and investor communications. It also hosts trading platforms and provides software and infrastructure for asset and wealth management.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Information Technology Services",
+  "siege": "New York, United States",
+  "effectif": 16000,
+  "site": "https://www.broadridge.com",
+  "dirigeant": "Mr. Timothy C. Gokey (CEO, Executive Officer & Executive Director)",
+  "resume_en": "Broadridge Financial Solutions, Inc. provides investor communications and technology-driven solutions for the financial services industry in the United States and internationally. The company's Investor Communication Solutions segment handles the proxy materials distribution and voting processes for bank, broker-dealer, corporate issuer, and fund clients; provides fund manager; and various other regulatory communication solutions. The segment also offers ProxyEdge, an institutional voting platform that allows institutional investors to view, manage, and vote multi-custodial holdings, as well as third party vote recommendations; data-driven analytics solutions; international corporate governance solutions; fiduciary-focused learning and development, software and technology, and data and analytics services, as well as automated mutual fund and exchange-traded funds trade processing; content management and omni-channel distribution platform; corporate solutions that revolve around shareholder meetings and proxy, corporate governance, regulatory filings and disclosure, and stock transfer services; corporate issuer solutions; and customer communications solutions.",
+  "capitalisation": 22003687424,
+  "chiffre_affaires": 7556100096,
+  "ebitda": 1792999936,
+  "resultat_net": 1053699968,
+  "marge_nette": 0.13945,
+  "marge_operationnelle": 0.17011,
+  "croissance_ca": 0.05,
+  "croissance_bpa": -0.407,
+  "roe": 0.40148,
+  "cours_ref": 194.54,
+  "objectif": 213.7,
+  "recommandation": "buy",
+  "nb_analystes": 10,
+  "dette_fp": 1.3913200000000001,
+  "per": 21.543743,
+  "per_prev": 16.602547,
+  "rendement_div": 0.02058341,
+  "beta": 0.876,
+  "devise_comptes": "USD"
+ }
+}

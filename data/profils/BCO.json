@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Brink's",
+  "url": "https://fr.wikipedia.org/wiki/Brink%27s",
+  "description_courte": "société de convoyeur de fonds",
+  "langue": "fr",
+  "resume": "The Brink's Company (NYSE : XNYS:BCO) est une firme de sécurité et de protection américaine dont le siège est situé à Richmond, en Virginie. Elle se compose de deux ensembles de base, Brink’s, Incorporated, et Brink’s Home Security. Son cœur d'activité est le cash management qui comprend la gestion financière et maintenance technique des automates bancaires, le traitement des espèces, le transport de fonds en véhicule blindé ou léger. Brink's assure aussi la sécurité aéroportuaire, la télésurveillance et la gestion logistique de valeurs, produits et documents sensibles sur de longues distances partout dans le monde. Fondée en 1859 par Perry Brink, Brink's City Express était au départ un service de transport de marchandises. En 1891, elle commence son activité de transport de fonds, avant d'en faire sa spécialité en 1913. En 1961, le groupe s'implante en France à la demande du gouvernement français. En 2011, la firme comptait environ 134 000 employés dans le monde, dont 5 000 en France.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Security & Protection Services",
+  "siege": "Richmond, United States",
+  "effectif": 63600,
+  "site": "https://www.brinks.com",
+  "dirigeant": "Mr. Richard Markus Eubanks Jr. (CEO, President & Director)",
+  "resume_en": "The Brink's Company provides cash and valuables management, digital retail solutions (DRS), and automated teller machines (ATM) managed services in North America, Latin America, Europe, and internationally. The company offers cash-in-transit services, such as armored vehicle transportation of cash and coin; cash replenishment and treasury management of automated teller machines; international transportation, pick-up, packaging, customs clearance, secure vault storage, and inventory management of high-value commodities and goods; and counting, sorting, wrapping, check imaging, cashier balancing, counterfeit detection, account consolidation, and electronic reporting cash management services. It also provides vaulting services, including CIT services, cash management, vaulting, and electronic reporting technologies for banks; guarding, commercial security, and payment services; devices, software, analytics, and services for cash management needs, as well as services under the Complete and CompuSafe brands; and ATM management comprising cash forecasting, cash optimization, ATM remote monitoring, service call dispatching, transaction processing, first and second line maintenance, parts provisioning, funds settlements, and installation services. The company was formerly known as The Pittston Company and changed its name to The Brink's Company in May 2003. The Brink's Company was founded in 1859 and is headquartered in Richmond, Virginia.",
+  "capitalisation": 5105191424,
+  "chiffre_affaires": 5520999936,
+  "ebitda": 841900032,
+  "resultat_net": 159600000,
+  "marge_nette": 0.02882,
+  "marge_operationnelle": 0.09509,
+  "croissance_ca": 0.03,
+  "croissance_bpa": -0.597,
+  "roe": 0.43664002,
+  "cours_ref": 123.91,
+  "objectif": 145.33333,
+  "recommandation": "none",
+  "nb_analystes": 3,
+  "dette_fp": 11.645050000000001,
+  "per": 32.522312,
+  "per_prev": 12.682702,
+  "rendement_div": 0.008025177,
+  "beta": 0.851,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Bruker",
+  "url": "https://fr.wikipedia.org/wiki/Bruker",
+  "description_courte": "entreprise allemande",
+  "langue": "fr",
+  "resume": "Bruker est le nom de plusieurs entreprises fabriquant de l’instrumentation scientifique. La première entreprise fut Bruker Physik AG, spécialisée dans la fabrication d'électroaimants et d'alimentations à courant continu pour la résonance magnétique nucléaire, créée par Günther Laukien. Les autres entreprises sont issues du développement de nouvelles branches ou de l’achat d’autres entreprises. En 2005, la Bruker BioSciences Corporation comprend deux entreprises, Bruker AXS et Bruker Daltonics. Deux entreprises sont affiliées à Bruker BioSciences mais ne font pas partie de la corporation : Bruker BioSpin et Bruker Optics.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Devices",
+  "siege": "Billerica, United States",
+  "effectif": 11085,
+  "site": "https://www.bruker.com",
+  "dirigeant": "Dr. Frank H. Laukien Ph.D. (Chairman, CEO & President)",
+  "resume_en": "Bruker Corporation, together with its subsidiaries, develops, manufactures, and distributes scientific instruments, and analytical and diagnostic solutions. It operates through four segments: Bruker Scientific Instruments (BSI) BioSpin, BSI CALID, BSI Nano, and Bruker Energy & Supercon Technologies. The company offers magnetic resonance spectroscop, preclinical imaging, biopharma and applied, services and lifecycle support, integrated data solution, and automation; life science tools; innovative nuclear magnetic resonance (NMR) and electron paramagnetic resonance (EPR) products; solutions for in-vivo processes and drug discovery; aftermarket solutions; solutions for lab automation and digitalization; mass spectrometry solution and test kits, DNA test strips, and fluorescence-based PCR technologies; genotype and fluorotype molecular diagnostics kits; and research, analytical, and process analysis instruments and solutions. It also provides range of portable analytical and bioanalytical detection systems, and related products; X-ray instruments; analytical tools for electron microscopes, as well as handheld, portable, and mobile X-ray fluorescence spectrometry instruments; atomic force microscopy instrumentation; non-contact nanometer resolution solution topography; and automated X-ray metrology, automated AFM defect-detection, and photomask repair and cleaning equipment.",
+  "capitalisation": 8340169728,
+  "chiffre_affaires": 3513100032,
+  "ebitda": 550700032,
+  "resultat_net": -167300000,
+  "marge_nette": -0.03513,
+  "marge_operationnelle": 0.091709994,
+  "croissance_ca": 0.016,
+  "roe": -0.047859997,
+  "cours_ref": 54.61,
+  "objectif": 67.64286,
+  "recommandation": "buy",
+  "nb_analystes": 14,
+  "dette_fp": 0.7414400000000001,
+  "per_prev": 22.471308,
+  "rendement_div": 0.0008761171,
+  "beta": 1.231,
+  "devise_comptes": "USD"
+ }
+}

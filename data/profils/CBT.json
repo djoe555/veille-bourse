@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Cabot Corporation",
+  "url": "https://fr.wikipedia.org/wiki/Cabot_Corporation",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Cabot Corporation (NYSE : CBT) est une entreprise (corporation) américaine, active depuis plus d'un siècle dans le domaine de la chimie fine et plus récemment de certains produits spéciaux (fluides de forage). Elle opère dans 4 principaux secteurs : marché du noir de carbone Marché des oxydes métalliques Supermetals : leader américain pour le tantale (Ta) (obtenu par frittage ou par fusion sous faisceau d'électrons et le niobium (Nb) fournis en lingots, éléments sur mesure, poudres, tubes, etc.) marché des fluides spéciaux pour l'industrie pétrolière Le slogan de la compagnie est \"Creating What Matters\".",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Specialty Chemicals",
+  "siege": "Boston, United States",
+  "effectif": 4032,
+  "site": "https://www.cabotcorp.com",
+  "dirigeant": "Ms. Erica J. McLaughlin CPA (President, CEO & Director)",
+  "resume_en": "Cabot Corporation operates as a specialty chemicals and performance materials company. It operates through two segments, Reinforcement Materials and Performance Chemicals. The company offers reinforcing carbons that are used in tires as a rubber reinforcing agent and performance additive, as well as in industrial products, such as hoses, belts, extruded profiles, and molded goods; and engineered elastomer composites solutions. It also provides specialty carbons for use in inks, coatings, plastics, adhesives, toners, batteries, and displays; conductive additives and fumed alumina used in lead acid and lithium-ion batteries for electric vehicles; fumed silica used in adhesives, sealants, cosmetics, batteries, inks, toners, silicone elastomers, coatings, polishing slurries, and pharmaceuticals; and fumed alumina for use in various products, including inkjet media, lighting, coatings, cosmetics, and polishing slurries. In addition, it offers aerogel, a hydrophobic, silica-based particle to use in various thermal insulation and specialty chemical applications; masterbatch and conductive compound products that are used in automotive, industrial, packaging, infrastructure, agriculture, consumer products, and electronics industries; and inkjet colorants for inkjet printing applications, as well as carbon nanotubes and fumed metal oxides.",
+  "capitalisation": 3510607872,
+  "chiffre_affaires": 3744000000,
+  "ebitda": 726000000,
+  "resultat_net": 210000000,
+  "marge_nette": 0.05689,
+  "marge_operationnelle": 0.14717,
+  "croissance_ca": 0.122,
+  "croissance_bpa": 0.576,
+  "roe": 0.14212,
+  "cours_ref": 68.31,
+  "objectif": 83.0,
+  "recommandation": "none",
+  "nb_analystes": 6,
+  "dette_fp": 0.76567,
+  "per": 16.992537,
+  "per_prev": 9.282448,
+  "rendement_div": 0.025582362,
+  "beta": 0.821,
+  "devise_comptes": "USD"
+ }
+}

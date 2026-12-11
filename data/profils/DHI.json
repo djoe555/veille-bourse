@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "D. R. Horton",
+  "url": "https://fr.wikipedia.org/wiki/D._R._Horton",
+  "description_courte": "entreprise américaine de construction",
+  "langue": "fr",
+  "resume": "D. R. Horton est une entreprise américaine de construction, spécialisée dans la construction d'habitation. Elle est basée à Arlington (Texas).",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Construction de maisons individuelles et aménagement de lots de terrains Vente de maisons"
+   },
+   {
+    "titre": "Marques",
+    "texte": "Horton, America's Builder, Emerald Homes, Express Homes, Freedom Homes, Pacific Ridge Homes"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Residential Construction",
+  "siege": "Arlington, United States",
+  "effectif": 14030,
+  "site": "https://www.drhorton.com",
+  "dirigeant": "Mr. Paul J. Romanowski (President, CEO & Director)",
+  "resume_en": "D.R. Horton, Inc. operates as a homebuilding company in East, North, Southeast, South Central, Southwest, and Northwest regions in the United States. It engages in the acquisition and development of land; and construction and sale of residential homes in 128 markets across 38 states under the names of D.R. Horton. The company also constructs and sells single-family detached homes; and attached homes, such as townhomes and duplexes. In addition, it provides mortgage financing and title agency services; and engages in the residential lot development business. Further, the company develops, constructs, owns, leases, and sells multi-family and single-family rental properties; conducts insurance-related operations; and owns water rights and other water-related assets, as well as non-residential real estate, including ranch land and improvements. It primarily serves homebuyers. D.R. Horton, Inc. was founded in 1978 and is headquartered in Arlington, Texas.",
+  "capitalisation": 38327713792,
+  "chiffre_affaires": 33043400704,
+  "ebitda": 4009299968,
+  "resultat_net": 2889400064,
+  "marge_nette": 0.08744001,
+  "marge_operationnelle": 0.11781,
+  "croissance_ca": -0.032,
+  "croissance_bpa": -0.125,
+  "roe": 0.12124,
+  "cours_ref": 143.23,
+  "objectif": 148.5,
+  "recommandation": "hold",
+  "nb_analystes": 14,
+  "dette_fp": 0.26056999999999997,
+  "per": 14.555894,
+  "per_prev": 13.339442,
+  "rendement_div": 0.012136741,
+  "beta": 1.341,
+  "devise_comptes": "USD"
+ }
+}

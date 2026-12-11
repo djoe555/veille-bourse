@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Bristol-Myers Squibb",
+  "url": "https://fr.wikipedia.org/wiki/Bristol-Myers_Squibb",
+  "description_courte": "entreprise pharmaceutique américaine",
+  "langue": "fr",
+  "resume": "Bristol-Myers Squibb (BMS) est une entreprise pharmaceutique américaine née, en 1989, de la fusion entre Bristol-Myers Company, fondée en 1887 par William McLaren Bristol et John Ripley Myers (diplômés au Hamilton College) à Clinton (New York), et Squibb Corporation. C'est le dixième groupe pharmaceutique mondial.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Drug Manufacturers - General",
+  "siege": "Princeton, United States",
+  "effectif": 32500,
+  "site": "https://www.bms.com",
+  "dirigeant": "Dr. Christopher S. Boerner Ph.D. (CEO & Chairman)",
+  "resume_en": "Bristol-Myers Squibb Company discovers, develops, licenses, manufactures, markets, distributes, and sells biopharmaceutical products worldwide. The company offers products for oncology, hematology, immunology, cardiovascular, and neuroscience indications. Its products include Opdivo for anti-cancer indications; Opdivo Qvantig, a subcutaneous PD-1 inhibitor for solid tumors; Orencia for active rheumatoid arthritis and psoriatic arthritis; Yervoy for the treatment of unresectable or metastatic melanoma; Reblozyl to treat anemia; Breyanzi for the treatment of relapsed or refractory large B-cell lymphoma; Opdualag to treat unresectable or metastatic melanoma; and Camzyos for the treatment of symptomatic obstructive HCM. The company also offers Zeposia to treat relapsing forms of multiple sclerosis; Abecma for the treatment of patients with relapsed or refractory multiple myeloma; Sotyktu to treat moderate-to-severe plaque psoriasis; Krazati for the treatment of KRASG12C-mutated locally advanced or metastatic non-small cell lung cancer (NSCLC); and Cobenfy to treat schizophrenia. In addition, it offers Eliquis for the reduction of risk of stroke/systemic embolism and for the treatment of DVT/PE; Revlimid, an oral immunomodulatory drug for multiple myeloma; Pomalyst/Imnovid for multiple myeloma; Sprycel for Philadelphia chromosome-positive chronic myeloid leukemia; and Abraxane to treat breast cancer.",
+  "capitalisation": 124689235968,
+  "chiffre_affaires": 50033000448,
+  "ebitda": 18242000896,
+  "resultat_net": 9242999808,
+  "marge_nette": 0.18474,
+  "marge_operationnelle": 0.32365,
+  "croissance_ca": 0.069,
+  "croissance_bpa": -0.028,
+  "roe": 0.44005,
+  "cours_ref": 61.0,
+  "objectif": 65.375,
+  "recommandation": "buy",
+  "nb_analystes": 24,
+  "dette_fp": 1.9146299999999998,
+  "per": 13.525498,
+  "per_prev": 9.123692,
+  "rendement_div": 0.040417,
+  "beta": 0.186,
+  "devise_comptes": "USD"
+ }
+}

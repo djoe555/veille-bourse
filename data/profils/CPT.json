@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Essex Property Trust",
+  "url": "https://en.wikipedia.org/wiki/Essex_Property_Trust",
+  "description_courte": "American Real Estate Investment Trust",
+  "langue": "en",
+  "resume": "Essex Property Trust is a publicly traded real estate investment trust that invests in apartments in California and in the Seattle metropolitan area. As of December 31, 2023, the company owned interests in 252 apartment complexes, aggregating 61,997 apartment units, and 3 commercial office buildings, comprising 283,000 square feet. It is the 11th largest owner of apartments in the United States and the 26th largest apartment property manager in the United States.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Residential",
+  "siege": "Houston, United States",
+  "effectif": 1640,
+  "site": "https://www.camdenliving.com",
+  "dirigeant": "Mr. Richard J. Campo (Executive Chairman of the Board)",
+  "resume_en": "Camden Property Trust, an S&P 500 Company, is a real estate company primarily engaged in the ownership, management, development, redevelopment, acquisition, and construction of multifamily apartment communities. Camden owns and operates 173 properties containing 58,811 apartment homes across the United States. Upon completion of 3 properties currently under development, the Company's portfolio will increase to 59,973 apartment homes in 176 properties. Camden Property Trust was established on May 25, 1993, and incorporated in Texas. Camden Property Trust is based in Houston, United States.",
+  "capitalisation": 9670733824,
+  "chiffre_affaires": 1572696064,
+  "ebitda": 889776000,
+  "resultat_net": 1115058944,
+  "marge_nette": 0.71067,
+  "marge_operationnelle": 0.17341,
+  "croissance_ca": -0.023,
+  "croissance_bpa": 7.713,
+  "roe": 0.24454,
+  "cours_ref": 96.64,
+  "objectif": 108.32955,
+  "recommandation": "hold",
+  "nb_analystes": 22,
+  "dette_fp": 0.91896,
+  "per": 9.031775,
+  "per_prev": 189.4902,
+  "rendement_div": 0.043644242,
+  "beta": 0.765,
+  "devise_comptes": "USD"
+ }
+}

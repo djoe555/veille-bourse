@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Choice Hotels",
+  "url": "https://fr.wikipedia.org/wiki/Choice_Hotels",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Choice Hotels International est un groupe hôtelier américain. Il est un franchiseur. Il regroupe plus de 6 300 hôtels dans le monde, dont 500 en Europe, via notamment les marques Comfort, Quality et Clarion. Choice Hotels est coté en Bourse (NYSE:CHH) depuis 1996.",
+  "activites": [
+   {
+    "titre": "Marques",
+    "texte": "Comfort Inn Comfort Suites Quality Sleep Inn Clarion Cambria Hotels MainStay Suites Suburban Econo Lodge Rodeway Inn"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Lodging",
+  "siege": "North Bethesda, United States",
+  "effectif": 1754,
+  "site": "https://www.choicehotels.com",
+  "dirigeant": "Mr. Dominic E. Dragisich (President, CEO & Director)",
+  "resume_en": "Choice Hotels International, Inc., together with its subsidiaries, operates as a hotel franchisor in the United States and internationally. It operates through Hotel Franchising & Management and Corporate & Other segments. The company franchises lodging properties under the Comfort Inn, Comfort Suites, Quality, Clarion, Clarion Pointe, Sleep Inn, Ascend Collection, Econo Lodge, Rodeway Inn, MainStay Suites, Suburban Studios, WoodSpring Suites, Everhome Suites, Cambria Hotels, Radisson Blu, Radisson RED, Radisson, Park Plaza, Country Inn & Suites by Radisson, Radisson Inn & Suites, Park Inn by Radisson, Radisson Individuals, and Radisson Collection brand names. The company was founded in 1939 and is headquartered in North Bethesda, Maryland.",
+  "capitalisation": 5406898176,
+  "chiffre_affaires": 1013654016,
+  "ebitda": 472390016,
+  "resultat_net": 205410000,
+  "marge_nette": 0.20346001,
+  "marge_operationnelle": 0.40478,
+  "croissance_ca": 0.027,
+  "croissance_bpa": -0.668,
+  "roe": 1.4650999,
+  "cours_ref": 121.48,
+  "objectif": 118.0,
+  "recommandation": "hold",
+  "nb_analystes": 17,
+  "dette_fp": 17.300050000000002,
+  "per": 26.995556,
+  "per_prev": 15.816844,
+  "rendement_div": 0.009262988,
+  "beta": 0.623,
+  "devise_comptes": "USD"
+ }
+}

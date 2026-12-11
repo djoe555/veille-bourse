@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "EOG Resources",
+  "url": "https://en.wikipedia.org/wiki/EOG_Resources",
+  "description_courte": "American energy company engaged in hydrocarbon exploration",
+  "langue": "en",
+  "resume": "EOG Resources, Inc. is an American energy company engaged in hydrocarbon exploration. It is organized in Delaware and headquartered in the Heritage Plaza building in Houston, Texas. The company is ranked 201st on the Fortune 500 and 310th on the Forbes Global 2000. The company was named Enron Oil & Gas Company before its separation from Enron in 1999. As of December 31, 2025, the company had 5.514 billion barrels of oil equivalent (3.373×1010 GJ) of estimated proved reserves, of which 98% was in the United States, 2% was in Trinidad and Tobago, and a negligible amount was in Canada and China. The reserves were 35% petroleum, 27% natural gas liquids, and 38% natural gas. In 2020, the company's production averaged 1,232 thousand barrels of oil equivalent (7,540,000 GJ) per day, of which 97% was in the United States, 3% was in Trinidad and Tobago, and a negligible amount was in other areas. The company is the largest petroleum producer in the Eagle Ford Group. The company also owns properties in the Delaware Basin and other areas of the Permian Basin, including the Leonard, Wolfcamp, and Second Bone Spring Sand shale plays. In the Rocky Mountains, the company owns properties in the Williston Basin of the Bakken Formation and the Turner, Parkman and Niobrara Formations in the Powder River Basin.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas E&P",
+  "siege": "Houston, United States",
+  "effectif": 3400,
+  "site": "https://www.eogresources.com",
+  "dirigeant": "Mr. Ezra Y. Yacob (CEO & Chairman)",
+  "resume_en": "EOG Resources, Inc., together with its subsidiaries, explores for, develops, produces, and markets crude oil, natural gas liquids, and natural gas in producing basins in the United States, the Republic of Trinidad and Tobago, and internationally. The company also offers crude oil and condensate, and gathering, processing and marketing. The company was formerly known as Enron Oil & Gas Company. EOG Resources, Inc. was incorporated in 1985 and is headquartered in Houston, Texas.",
+  "capitalisation": 76699369472,
+  "chiffre_affaires": 29173999616,
+  "ebitda": 16060999680,
+  "resultat_net": 8185999872,
+  "marge_nette": 0.28059,
+  "marge_operationnelle": 0.3547,
+  "croissance_ca": 0.427,
+  "croissance_bpa": 0.974,
+  "roe": 0.25829,
+  "cours_ref": 147.93,
+  "objectif": 166.46667,
+  "recommandation": "buy",
+  "nb_analystes": 30,
+  "dette_fp": 0.24960000000000002,
+  "per": 9.550032,
+  "per_prev": 8.696239,
+  "rendement_div": 0.027180068,
+  "beta": 0.299,
+  "devise_comptes": "USD"
+ }
+}

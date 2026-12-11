@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Coherent Corp.",
+  "url": "https://en.wikipedia.org/wiki/Coherent_Corp.",
+  "description_courte": "U.S. technology company",
+  "langue": "en",
+  "resume": "Coherent Corp. (formerly II-VI Incorporated) is an American manufacturer of optical materials and semiconductors. As of 2023, the company had 26,622 employees. Its stock is listed on the New York Stock Exchange under the ticker symbol COHR. In 2022, II-VI acquired laser manufacturer Coherent, Inc., and adopted its name.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Scientific & Technical Instruments",
+  "siege": "Saxonburg, United States",
+  "effectif": 51478,
+  "site": "https://www.coherent.com",
+  "dirigeant": "Mr. James Robert Anderson (CEO, President & Employee Director)",
+  "resume_en": "Coherent Corp. develops, manufactures, and markets lasers, transceivers, other optical and optoelectronic devices, modules, and systems worldwide. Its products include critical components consisting of detectors, passive optics, thermal solutions, and PICS; silicon photonics and other advanced optical technologies; and coherent transmission components, transport products, optical amplifiers, passive optical components, optical line systems, and multi-rail platform. The company's Datacenter and Communications segment offers transceivers, co-packaged optics, and optical circuit switches, as well as other systems, such as subsystems, modules, and semiconductor devices for datacenter and communications applications; and VCSELS, EELS, pump lasers, and other components, optics, and ICs for datacenter and communication applications. Its Industrial segment offers excimer lasers, solid-state lasers, and CO2 lasers; laser systems for various industrial applications, including semiconductor capital equipment, display manufacturing, precision manufacturing, and scientific research; and laser systems and subsystems comprising high-power lasers for materials processing. This segment also provides engineered materials, laser optics, thermoelectric components, and advanced ceramic and metal-matrix composite materials and products. It markets its products and services through a direct sales force, representatives, and distributors.",
+  "capitalisation": 47110545408,
+  "chiffre_affaires": 7907126784,
+  "ebitda": 1662311040,
+  "resultat_net": 961699008,
+  "marge_nette": 0.121829994,
+  "marge_operationnelle": 0.14109999,
+  "croissance_ca": 0.499,
+  "croissance_bpa": 0.601,
+  "roe": 0.092709996,
+  "cours_ref": 239.19,
+  "objectif": 367.1185,
+  "recommandation": "none",
+  "nb_analystes": 25,
+  "dette_fp": 0.37276000000000004,
+  "per": 49.52174,
+  "per_prev": 15.185327,
+  "rendement_div": 0.0,
+  "beta": 2.164,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Carvana",
+  "url": "https://en.wikipedia.org/wiki/Carvana",
+  "description_courte": "Used car e-commerce company based in Arizona, United States",
+  "langue": "en",
+  "resume": "Carvana Co. is an American online car retailer based in Tempe, Arizona. Carvana was named to the 2021 Fortune 500 list, one of the youngest companies to be added to the list.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Auto & Truck Dealerships",
+  "siege": "Tempe, United States",
+  "effectif": 23100,
+  "site": "https://www.carvana.com",
+  "dirigeant": "Mr. Ernest C. Garcia III (Co-Founder, President, CEO & Chairman)",
+  "resume_en": "Carvana Co., together with its subsidiaries, operates an e-commerce platform for buying and selling used cars. It provides vehicle acquisition, inspection and reconditioning, online search and shopping experience, financing, complementary products, logistics network and distinctive fulfillment experience, and post-sale customer support services. The company also operates auction sites. Carvana Co. was founded in 2012 and is based in Tempe, Arizona.",
+  "capitalisation": 81939193856,
+  "chiffre_affaires": 27451000832,
+  "ebitda": 2671000064,
+  "resultat_net": 1706000000,
+  "marge_nette": 0.06215,
+  "marge_operationnelle": 0.08743,
+  "croissance_ca": 0.424,
+  "croissance_bpa": 0.857,
+  "roe": 0.54672,
+  "cours_ref": 74.27,
+  "objectif": 81.45455,
+  "recommandation": "buy",
+  "nb_analystes": 22,
+  "dette_fp": 1.0077800000000001,
+  "per": 35.70673,
+  "per_prev": 34.671417,
+  "rendement_div": 0.0,
+  "beta": 3.607,
+  "devise_comptes": "USD"
+ }
+}

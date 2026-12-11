@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Danaher",
+  "url": "https://fr.wikipedia.org/wiki/Danaher",
+  "description_courte": "entreprise",
+  "langue": "fr",
+  "resume": "Danaher est un conglomérat basé à Washington aux États-Unis.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Appareils médicaux : équipements de diagnostic, systèmes d'imagerie numérique, instruments optiques, microscopes, consommables. Instruments professionnels d'analyse : systèmes de contrôle de la qualité des eaux, de désinfection. Produits d'identification."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Diagnostics & Research",
+  "siege": "Washington, United States",
+  "effectif": 58000,
+  "site": "https://www.danaher.com",
+  "dirigeant": "Ms. Julie Sawyer Montgomery (President, CEO & Director)",
+  "resume_en": "Danaher Corporation designs, manufactures, and markets professional, medical, research, and industrial products and services in the United States, China, and internationally. The company operates through Biotechnology, Life Sciences, and Diagnostics segments. The Biotechnology segment provides technologies, consumables, services, and solutions that advance, accelerate, and integrate the development and manufacture of therapeutics; cell line and cell culture media development services; cell culture media, process liquids and buffers for manufacturing, chromatography resins, filtration technologies, and aseptic fill finish; single-use hardware, consumables, and services, such as the design and installation of full manufacturing suites; lab filtration, separation, and purification; lab-scale protein purification and analytical tools; reagents, membranes, and services for diagnostic and assay development; and healthcare filtration solutions.",
+  "capitalisation": 156289368064,
+  "chiffre_affaires": 25607999488,
+  "ebitda": 8256000000,
+  "resultat_net": 4288999936,
+  "marge_nette": 0.16913,
+  "marge_operationnelle": 0.2197,
+  "croissance_ca": 0.083,
+  "croissance_bpa": 0.378,
+  "roe": 0.081920005,
+  "cours_ref": 222.15,
+  "objectif": 262.5909,
+  "recommandation": "strong_buy",
+  "nb_analystes": 22,
+  "dette_fp": 0.518,
+  "per": 39.04218,
+  "per_prev": 23.854418,
+  "rendement_div": 0.0065900716,
+  "beta": 0.796,
+  "devise_comptes": "USD"
+ }
+}

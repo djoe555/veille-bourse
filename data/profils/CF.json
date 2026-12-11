@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "CF Industries",
+  "url": "https://fr.wikipedia.org/wiki/CF_Industries",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "CF Industries est une entreprise américaine de production d'engrais. Elle est créée en 1946, sous une forme coopérative, elle a été démutualisée et mise en bourse en 2005.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Agricultural Inputs",
+  "siege": "Northbrook, United States",
+  "effectif": 2900,
+  "site": "https://www.cfindustries.com",
+  "dirigeant": "Mr. Christopher D. Bohn (CEO, President & Director)",
+  "resume_en": "CF Industries Holdings, Inc., together with its subsidiaries, engages in the production of ammonia in North America, Europe, and internationally. It operates through Ammonia, Granular Urea, UAN, AN, and Other segments. The company offers ammonia products; nitrogen products, such as granular urea, urea ammonium nitrate solution, and ammonium nitrate; diesel exhaust fluid, urea liquor, and nitric acid products. It serves cooperatives, retailers, independent fertilizer distributors, traders, wholesalers, and industrial users. The company was founded in 1946 and is headquartered in Northbrook, Illinois.",
+  "capitalisation": 16906146816,
+  "chiffre_affaires": 7939999744,
+  "ebitda": 3960000000,
+  "resultat_net": 2182000128,
+  "marge_nette": 0.27481002,
+  "marge_operationnelle": 0.38489,
+  "croissance_ca": 0.121,
+  "croissance_bpa": 0.311,
+  "roe": 0.30855,
+  "cours_ref": 115.57,
+  "objectif": 130.336,
+  "recommandation": "hold",
+  "nb_analystes": 20,
+  "dette_fp": 0.41083,
+  "per": 8.150211,
+  "per_prev": 9.69896,
+  "rendement_div": 0.017924204,
+  "beta": 0.553,
+  "devise_comptes": "USD"
+ }
+}

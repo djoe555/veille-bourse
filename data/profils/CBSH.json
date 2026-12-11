@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Commerce Bancshares",
+  "url": "https://en.wikipedia.org/wiki/Commerce_Bancshares",
+  "description_courte": "Regional banking company",
+  "langue": "en",
+  "resume": "Commerce Bancshares, Inc. is a regional bank holding company headquartered in Missouri, with principal offices in Kansas City and St. Louis. It is the corporate parent of Commerce Bank, which offers a diversified line of financial services, including business and personal banking, wealth management and investments through its affiliated companies. Commerce Bank's consumer banking serves more than 800,000 households through more than 140 branches and 250 ATM locations across Missouri, Kansas, Illinois, Oklahoma and Colorado with operating subsidiaries involved in mortgage banking, credit-related insurance, venture capital and real estate activities. As of September 30, 2025, Commerce Bank was the 64th largest commercial bank in the United States, as reported by the Federal Reserve Bank.",
+  "activites": [
+   {
+    "titre": "Lines of business",
+    "texte": "Commercial Banking – Commerce Bank serves more than 12,000 businesses through its commercial banking and payments solutions. The bank's commercial services include corporate lending, merchant and commercial card products, payment and treasury solutions, leasing and international services, as well as business and government deposit, investment and cash management. The commercial banking business contributed 47% of Commerce Bank's pre-tax income in 2024. Consumer Banking – Commerce Bank's consumer banking serves more than 800,000 households through 140+ branches, 250+ ATM locations, and digital solutions in online and mobile banking. The bank's consumer services include checking, savings, installment loans, personal mortgages, and debit and credit cards."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "Kansas City, United States",
+  "effectif": 4969,
+  "site": "https://www.commercebank.com",
+  "dirigeant": "Mr. John W. Kemper (President, CEO & Director)",
+  "resume_en": "Commerce Bancshares, Inc. operates as the bank holding company for Commerce Bank that provides retail, mortgage banking, corporate, investment, trust, and asset management products and services to individuals and businesses in the United States. It operates through three segments: Retail Banking, Commercial, and Wealth. The Retail Banking segment offers various banking products and services, including consumer deposits; consumer loans, such as automobile, motorcycle, marine, tractor/trailer, recreational vehicle, fixed rate and revolving home equity, and other consumer loans; patient health care financing; real estate loans; indirect and other consumer financing; retail branch network; personal mortgage banking; consumer installment lending; and consumer debit and credit bank cards. The Commercial segment provides corporate lending, leasing, international, merchant and commercial bank card, and securities safekeeping and bond accounting services; and business products, government deposits, and related commercial cash management services, as well as sells fixed income securities to correspondent banks, corporations, public institutions, municipalities, and individuals. The Wealth segment provides traditional trust and estate planning, advisory and discretionary investment portfolio management, and brokerage services, as well as private banking accounts.",
+  "capitalisation": 7003657216,
+  "chiffre_affaires": 1904100992,
+  "resultat_net": 591664000,
+  "marge_nette": 0.31357,
+  "marge_operationnelle": 0.42721,
+  "croissance_ca": 0.139,
+  "croissance_bpa": 0.072,
+  "roe": 0.15116,
+  "cours_ref": 47.12,
+  "objectif": 61.29894,
+  "recommandation": "hold",
+  "nb_analystes": 9,
+  "per": 11.89899,
+  "per_prev": 10.745651,
+  "rendement_div": 0.021589486,
+  "beta": 0.602,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Dow (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Dow_(entreprise)",
+  "description_courte": "entreprise américaine spécialisée dans la chimie",
+  "langue": "fr",
+  "resume": "Dow est une entreprise américaine spécialisée dans la chimie. Elle est issue le 1er avril 2019 de la scission de DowDuPont, elle-même issue très peu de temps avant de la fusion entre Dow Chemical et DuPont. Elle regroupe au moment de sa scission les activités spécialisées dans les sciences des matériaux.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Dow est en 2021 la plus grande entreprise à l’échelle mondiale de produits chimiques. Elle produit annuellement 5,6 millions de tonnes de plastiques à usage unique."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Chemicals",
+  "siege": "Midland, United States",
+  "effectif": 31600,
+  "site": "https://www.dow.com",
+  "dirigeant": "Ms. Karen S. Carter (CEO & Director)",
+  "resume_en": "Dow Inc., through its subsidiaries, provides various materials science solutions for packaging, infrastructure, mobility, and consumer applications in the United States, Canada, Europe, the Middle East, Africa, India, the Asia Pacific, and Latin America. The company operates through Packaging & Specialty Plastics, Industrial Intermediates & Infrastructure, and Performance Materials & Coatings segments. The Packaging & Specialty Plastics segment provides ethylene, propylene, polyethylene, and aromatics products; and other ethylene derivatives, such as polyolefin elastomers, ethylene vinyl acetate, and ethylene propylene diene monomer rubber. The Industrial Intermediates & Infrastructure segment offers polyurethanes, including propylene oxide, propylene glycol, and polyether polyols; aromatic isocyanates and fully formulated polyurethane systems; and chlor-alkali and vinyl comprising chlorine and caustic soda, ethylene dichloride, and vinyl chloride monomer; and construction chemicals consisting of cellulose ethers, redispersible latex powders, and acrylic emulsions, as well as coatings, adhesives, sealants, elastomers, and composites. The Performance Materials & Coatings segment provides architectural paints and coatings, and industrial coatings; and acrylics-based building blocks, silicon metals, siloxanes, and intermediates. The company also engages in the property and casualty insurance, as well as reinsurance business.",
+  "capitalisation": 19552051200,
+  "chiffre_affaires": 42612998144,
+  "ebitda": 4514999808,
+  "resultat_net": -905000000,
+  "marge_nette": -0.02105,
+  "marge_operationnelle": 0.0429,
+  "croissance_ca": 0.13,
+  "croissance_bpa": 6.75,
+  "roe": -0.03243,
+  "cours_ref": 27.01,
+  "objectif": 34.38889,
+  "recommandation": "hold",
+  "nb_analystes": 18,
+  "dette_fp": 1.07566,
+  "per_prev": 14.807952,
+  "rendement_div": 0.049627792,
+  "beta": 0.426,
+  "devise_comptes": "USD"
+ }
+}

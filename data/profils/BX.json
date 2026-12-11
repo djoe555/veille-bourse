@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Blackstone Inc.",
+  "url": "https://en.wikipedia.org/wiki/Blackstone_Inc.",
+  "description_courte": "American alternative investment company",
+  "langue": "en",
+  "resume": "Blackstone Inc. is an American alternative investment management company based in New York City. It was founded in 1985 as a mergers and acquisitions firm by Peter Peterson and Stephen Schwarzman, who had previously worked together at Lehman Brothers. Blackstone's private equity business has been one of the largest investors in leveraged buyouts in the last three decades, while its real estate business has actively acquired commercial real estate across the globe. Blackstone is also active in credit, infrastructure, hedge funds, secondaries, growth equity, and insurance solutions. As of September 2025, Blackstone had $1.2 trillion in total assets under management, making it the world's largest alternative investment firm.",
+  "activites": [
+   {
+    "titre": "Operations",
+    "texte": "Blackstone operates through four primary departments: private equity, real estate, hedge funds, and credit."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Asset Management",
+  "siege": "New York, United States",
+  "effectif": 5285,
+  "site": "https://www.blackstone.com",
+  "dirigeant": "Mr. Stephen Allen Schwarzman B.A., M.B.A. (Co-Founder, Chairman & CEO)",
+  "resume_en": "Blackstone Inc. is an alternative asset management firm specializing in private equity, venture capital, real estate, hedge fund solutions, credit, secondary funds of funds, public debt and equity and multi-asset class strategies. The firm typically invests in early-stage, seed, middle market, mature, late venture, growth capital, emerging growth, turnaround, and later stage companies. It also provide capital markets services. The real estate segment specializes in opportunistic, core+ investments as well as debt investment opportunities collateralized by commercial real estate, and stabilized income-oriented commercial real estate across North America, Europe and Asia. Within fund of fund investments, it seeks to invest in private equity funds, venture capital funds, mezzanine funds, distressed debt/turnaround funds, secondary investment funds & real estate funds.",
+  "capitalisation": 138792960000,
+  "chiffre_affaires": 15467870208,
+  "resultat_net": 3556491008,
+  "marge_nette": 0.22993,
+  "marge_operationnelle": 0.49282002,
+  "croissance_ca": -0.005,
+  "croissance_bpa": 0.037,
+  "roe": 0.32381,
+  "cours_ref": 112.44,
+  "objectif": 139.56522,
+  "recommandation": "buy",
+  "nb_analystes": 23,
+  "dette_fp": 0.73712,
+  "per": 25.042318,
+  "per_prev": 15.277776,
+  "rendement_div": 0.042546034,
+  "beta": 1.505,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Citigroup",
+  "url": "https://fr.wikipedia.org/wiki/Citigroup",
+  "description_courte": "entreprise financière américaine",
+  "langue": "fr",
+  "resume": "Citigroup Inc. (NYSE : C, TSE : 8710), opérant sous le nom Citi, est une entreprise financière majeure basée à New York, issue de la fusion de Citicorp avec Travelers Group le 7 avril 1998. Elle est, d'après le Forbes Global 2000 de 2017, la douzième entreprise mondiale. Le total de ses actifs s'élève à 1 795,1 milliards de dollars américains. L'entreprise emploie 219 000 personnes dans le monde, et possède environ 200 millions de clients dans plus de 100 pays différents. Elle fait partie du Dow Jones Industrial Average depuis le 17 mars 1997.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Diversified",
+  "siege": "New York, United States",
+  "effectif": 217000,
+  "site": "https://www.citigroup.com",
+  "dirigeant": "Ms. Jane Nind Fraser Ph.D. (CEO & Chair of the Board)",
+  "resume_en": "Citigroup Inc., a diversified financial service holding company, provides various financial products and services to consumers, corporations, governments, and institutions. It operates through five segments: Services, Markets, Banking, U.S. Personal Banking, and Wealth. The Services segment includes treasury and trade solutions, which provides cash management, trade, and working capital solutions to multinational corporations, financial institutions, and public sector organizations; and securities services, such as cross-border support for clients, local market expertise, post-trade technologies, data solutions, and various securities services solutions. The Markets segment offers sales and trading services for equities, foreign exchange, rates, spread products, and commodities to corporate, institutional, and public sector clients; and market-making services, including asset classes, risk management solutions, financing, and prime brokerage. The Banking segment includes investment banking services comprising equity and debt capital markets-related strategic financing solutions; advisory services related to mergers and acquisitions, divestitures, restructurings, and corporate defense activities; and corporate lending consists of corporate and commercial banking. The U.S. Personal Banking segment provides proprietary and co-branded card portfolios; and traditional banking services to retail and small business customers.",
+  "capitalisation": 180400734208,
+  "chiffre_affaires": 83299000320,
+  "resultat_net": 17860999168,
+  "marge_nette": 0.23208,
+  "marge_operationnelle": 0.3199,
+  "croissance_ca": 0.08,
+  "croissance_bpa": 0.534,
+  "roe": 0.09353,
+  "cours_ref": 108.99,
+  "objectif": 148.84782,
+  "recommandation": "buy",
+  "nb_analystes": 23,
+  "per": 11.053753,
+  "per_prev": 8.284792,
+  "rendement_div": 0.0219458,
+  "beta": 1.159,
+  "devise_comptes": "USD"
+ }
+}

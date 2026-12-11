@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Dominion Energy",
+  "url": "https://fr.wikipedia.org/wiki/Dominion_Energy",
+  "description_courte": "entreprise énergétique américaine",
+  "langue": "fr",
+  "resume": "Dominion Energy, anciennement appelé Dominion Ressources, est une entreprise de production et de distribution d'électricité, basée à Richmond, en Virginie.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Dominion est présent dans 17 états Américains: Virginie-Occidentale, Virginie, Caroline du Nord, Pennsylvanie, Ohio, Wisconsin, Indiana, llinois, Connecticut, Californie, Massachusetts, Utah, Tennessee, New-York, Rhode Island, Géorgie,et Maryland. Dominion a un parc de production d'électricité de 27 GW, gère 9 700 km de lignes électriques et un réseau de gaz de 23 000 km, desservant plus de 5 millions de clients. La production d'électricité de Dominion provient à 46 % du charbon, à 41 % du nucléaire, à 9 % du gaz naturel, à 1 % du pétrole et à 3 % d'énergies renouvelables."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Regulated Electric",
+  "siege": "Richmond, United States",
+  "effectif": 15200,
+  "site": "https://www.dominionenergy.com",
+  "dirigeant": "Mr. Robert M. Blue (President, CEO & Chairman of the Board)",
+  "resume_en": "Dominion Energy, Inc. provides regulated electricity and natural gas services in the United States. It operates through Dominion Energy Virginia, Dominion Energy South Carolina, and Contracted Energy segments. The Dominion Energy Virginia segment engages in the generation, distribution, and transmission of electricity to approximately 2.8 million residential, commercial, industrial, and governmental customers in Virginia and North Carolina. The Dominion Energy South Carolina segment generates, transmits, and distributes electricity to approximately 0.8 million customers in the central, southern, and southwestern portions of South Carolina; and distributes natural gas to approximately 0.5 million residential, commercial, and industrial customers in South Carolina. The Contracted Energy segment is involved in the nonregulated long-term contracted renewable electric generation fleet and renewable natural gas facilities. As of December 31, 2025, the company's portfolio of assets included approximately 30.7 GW of electric generating capacity, 10,800 miles of electric transmission lines, and 80,400 miles of electric distribution lines. The company was formerly known as Dominion Resources, Inc. Dominion Energy, Inc. was incorporated in 1983 and is headquartered in Richmond, Virginia.",
+  "capitalisation": 57761103872,
+  "chiffre_affaires": 19209000960,
+  "ebitda": 8876999680,
+  "resultat_net": 2660999936,
+  "marge_nette": 0.13993,
+  "marge_operationnelle": 0.31225002,
+  "croissance_ca": 0.241,
+  "croissance_bpa": 0.12,
+  "roe": 0.08821,
+  "cours_ref": 65.67,
+  "objectif": 70.83333,
+  "recommandation": "hold",
+  "nb_analystes": 12,
+  "dette_fp": 1.61557,
+  "per": 21.673267,
+  "per_prev": 17.19488,
+  "rendement_div": 0.0397026,
+  "beta": 0.575,
+  "devise_comptes": "USD"
+ }
+}

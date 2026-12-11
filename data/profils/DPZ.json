@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Domino's Pizza",
+  "url": "https://fr.wikipedia.org/wiki/Domino%27s_Pizza",
+  "description_courte": "franchise internationale de préparation et de livraison de pizzas",
+  "langue": "fr",
+  "resume": "Domino's Pizza est une multinationale américaine de la restauration rapide spécialisée dans la préparation et la livraison de pizza. Fondée en 1960 par Tom Monaghan, elle compte aujourd'hui plus de 17 000 points de vente dans soixante pays dont 450 Domino's en France et plus de trente en Belgique. 6 686 points de vente, dont 6 400 franchisés et 286 détenus en propre ; Depuis juillet 2004, elle est cotée au New York Stock Exchange (NYSE) sous le symbole « DPZ ». Son siège se situe à Ann Arbor dans le Michigan.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Restaurants",
+  "siege": "Ann Arbor, United States",
+  "effectif": 6200,
+  "site": "https://biz.dominos.com",
+  "dirigeant": "Mr. Joseph Hugh Jordan (CEO & Director)",
+  "resume_en": "Domino's Pizza, Inc. operates as a pizza company worldwide. The company operates through three segments: U.S. Stores, International Franchise, and Supply Chain. It offers pizzas under the Domino's brand name through company-owned and franchised stores. The company also provides bread products, wings, boneless chicken, pastas, oven-baked sandwiches, soft drink products and desserts. In addition, it offers parmesan stuffed crust pizza; spicy chicken bacon ranch specialty pizza; and garlic, and cinnamon bread bites, as well as croissant, chocolate volcano, and chicken burst pizzas. Domino's Pizza, Inc. was founded in 1960 and is based in Ann Arbor, Michigan.",
+  "capitalisation": 12041272320,
+  "chiffre_affaires": 5066358784,
+  "ebitda": 1042630016,
+  "resultat_net": 609382976,
+  "marge_nette": 0.12028,
+  "marge_operationnelle": 0.19502,
+  "croissance_ca": 0.034,
+  "croissance_bpa": 0.127,
+  "cours_ref": 366.04,
+  "objectif": 358.85715,
+  "recommandation": "buy",
+  "nb_analystes": 28,
+  "per": 20.167494,
+  "per_prev": 17.75733,
+  "rendement_div": 0.020842344,
+  "beta": 0.914,
+  "devise_comptes": "USD"
+ }
+}

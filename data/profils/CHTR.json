@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Charter Communications",
+  "url": "https://fr.wikipedia.org/wiki/Charter_Communications",
+  "description_courte": "entreprise américaine de télécommunications",
+  "langue": "fr",
+  "resume": "Charter Communications est une entreprise américaine fournissant la télévision par câble, l'accès à Internet à très haut débit et des services de téléphonie à plus de 23 millions de clients en 2017. Par le revenu, il s'agit du deuxième plus important fournisseur de télévision par câble, derrière Comcast.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Communication Services",
+  "industrie": "Telecom Services",
+  "siege": "Stamford, United States",
+  "effectif": 91900,
+  "site": "https://corporate.charter.com",
+  "dirigeant": "Mr. Christopher L. Winfrey (President, CEO & Director)",
+  "resume_en": "Charter Communications, Inc. operates as a broadband connectivity company in the United States. The company offers subscription-based internet, mobile, video, and voice services; broadband connectivity services, including fixed internet, WiFi, and mobile; Spectrum internet products; advanced WiFi services; and in-home WiFi, which provides customers with high performance wireless routers and managed WiFi services to enhance their wireless internet experience. It also offers wireline voice communications services using voice over internet protocol technology; Call Guard, an advanced caller ID and robocall blocking solution; video programming and video services, including access to an interactive programming guide with parental controls, video on demand and pay-per-view services; and broadband communications solutions, such as internet access, data networking, fiber connectivity, video entertainment, and business telephone services. In addition, the company provides advertising services on cable television networks, various streaming services, and advertising platforms for local, regional and national businesses. Further, it offers production and technical services for regional sports networks; owns and manages local news channels, including Spectrum News NY1® and Spectrum News SoCal; and delivers broadband connectivity solutions to apartments, single-family gated communities, off-campus student housing, senior residences, and RV parks.",
+  "capitalisation": 31255238656,
+  "chiffre_affaires": 55645999104,
+  "ebitda": 22237999104,
+  "resultat_net": 1390000000,
+  "marge_nette": 0.02498,
+  "marge_operationnelle": 0.23389,
+  "croissance_ca": 0.091,
+  "roe": 0.07019,
+  "cours_ref": 174.56,
+  "objectif": 157.5,
+  "recommandation": "hold",
+  "nb_analystes": 18,
+  "dette_fp": 3.6863799999999998,
+  "per": 14.718381,
+  "per_prev": 3.8285027,
+  "rendement_div": 0.0,
+  "beta": 0.597,
+  "devise_comptes": "USD"
+ }
+}

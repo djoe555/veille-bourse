@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "CME Group",
+  "url": "https://fr.wikipedia.org/wiki/CME_Group",
+  "description_courte": "entreprise financière américaine",
+  "langue": "fr",
+  "resume": "CME Group est une entreprise financière américaine issue du Chicago Mercantile Exchange. Elle est la principale entreprise au monde de bourse d'échange de marché à terme. Le CME Group possède et gère quatre des plus grands marchés financiers du monde: le Chicago Mercantile Exchange (CME), le CBOT, le New York Mercantile Exchange (NYMEX) et le Commodity Exchange (COMEX).",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Les bourses comprises dans ce regroupement sont : Chicago Mercantile Exchange (CME) Chicago Board of Trade (CBOT) Chicago Board Options Exchange (CBOE)"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Financial Data & Stock Exchanges",
+  "siege": "Chicago, United States",
+  "effectif": 3875,
+  "site": "https://www.cmegroup.com",
+  "dirigeant": "Mr. Terrence A. Duffy (Chairman & CEO)",
+  "resume_en": "CME Group Inc., together with its subsidiaries, operates contract markets for the trading of futures and options on futures contracts worldwide. It offers futures and options products based on interest rates, equity indexes, and foreign exchange; and agricultural, energy, and metals commodities, as well as fixed income and foreign currency trading services. The company provides clearing house services, including clearing, settling, and guaranteeing futures and options contracts, and cleared swaps products traded through its exchanges. In addition, the company offers a range of market data services, including real-time and historical data services. It serves professional traders, financial institutions, institutional and individual investors, corporations, manufacturers, producers, governments, and central banks. CME Group Inc. partners with FutureSports to futures on sports indexes. The company was formerly known as Chicago Mercantile Exchange Holdings Inc. and changed its name to CME Group Inc. in July 2007. The company was founded in 1898 and is headquartered in Chicago, Illinois.",
+  "capitalisation": 114692751360,
+  "chiffre_affaires": 6956100096,
+  "ebitda": 4940700160,
+  "resultat_net": 4402200064,
+  "marge_nette": 0.63482,
+  "marge_operationnelle": 0.66235,
+  "croissance_ca": 0.13,
+  "croissance_bpa": 0.161,
+  "roe": 0.16131,
+  "cours_ref": 320.43,
+  "objectif": 321.9375,
+  "recommandation": "buy",
+  "nb_analystes": 16,
+  "dette_fp": 0.14507,
+  "per": 26.264753,
+  "per_prev": 24.167984,
+  "rendement_div": 0.015926523,
+  "beta": 0.168,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Devon Energy",
+  "url": "https://fr.wikipedia.org/wiki/Devon_Energy",
+  "description_courte": "entreprise pétrogazière américaine",
+  "langue": "fr",
+  "resume": "Devon Energy est le plus grand producteur pétrolier et gazier indépendant des États-Unis. Les activités du groupe sont principalement basées en Amérique du Nord avec quelques activités d'exploration et de production en Chine, au Brésil et en Azerbaïdjan.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas E&P",
+  "siege": "Houston, United States",
+  "effectif": 2200,
+  "site": "https://www.devonenergy.com",
+  "dirigeant": "Mr. Clay M. Gaspar (President, CEO & Director)",
+  "resume_en": "Devon Energy Corporation, an independent energy company, engages in the exploration, development, and production of oil, natural gas, and natural gas liquids in the United States. The company operates in Delaware Basin located in southeast New Mexico and west Texas, Eagle Ford located in North America, Anadarko Basin located in western Oklahoma, Williston Basin located in North Dakota, and Powder River Basin located in Wyoming. Devon Energy Corporation was founded in 1971 and is headquartered in Houston, Texas.",
+  "capitalisation": 49098895360,
+  "chiffre_affaires": 22112000000,
+  "ebitda": 10204000256,
+  "resultat_net": 3600999936,
+  "marge_nette": 0.16284999,
+  "marge_operationnelle": 0.24014,
+  "croissance_ca": 0.74,
+  "croissance_bpa": -0.193,
+  "roe": 0.12555,
+  "cours_ref": 43.08,
+  "objectif": 59.0,
+  "recommandation": "strong_buy",
+  "nb_analystes": 28,
+  "dette_fp": 0.26661,
+  "per": 10.088993,
+  "per_prev": 8.455963,
+  "rendement_div": 0.025776755,
+  "beta": 0.528,
+  "devise_comptes": "USD"
+ }
+}

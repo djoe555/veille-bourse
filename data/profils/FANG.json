@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Diamondback Energy",
+  "url": "https://en.wikipedia.org/wiki/Diamondback_Energy",
+  "description_courte": "U.S. energy company",
+  "langue": "en",
+  "resume": "Diamondback Energy, headquartered in Midland, Texas, is an American company engaged in hydrocarbon exploration in the Permian Basin. As of December 31, 2024, the company had 3,557 million barrels of oil equivalent (2.176×1010 GJ) of estimated proved reserves, of which 49% was petroleum, 24% was natural gas, and 27% was natural gas liquids. It is ranked 383rd on the Fortune 500 and 471st on the Forbes Global 2000.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas E&P",
+  "siege": "Midland, United States",
+  "effectif": 1762,
+  "site": "https://www.diamondbackenergy.com",
+  "dirigeant": "Mr. Matthew Kaes Van't Hof (CEO & Director)",
+  "resume_en": "Diamondback Energy, Inc., an independent oil and natural gas company, acquires, develops, explores, and exploits unconventional, onshore oil and natural gas reserves in the Permian Basin in West Texas, the United States. The company primarily focuses on the development of the Spraberry and Wolfcamp formations of the Midland Basin; and the Wolfcamp and Bone Spring formations of the Delaware Basin, both of which are part of the Permian Basin in West Texas and New Mexico. Diamondback Energy, Inc. was founded in 2007 and is headquartered in Midland, Texas.",
+  "capitalisation": 50389794816,
+  "chiffre_affaires": 17661999104,
+  "ebitda": 12778000384,
+  "resultat_net": 2040000000,
+  "marge_nette": 0.11618,
+  "marge_operationnelle": 0.13883,
+  "croissance_ca": 0.32,
+  "croissance_bpa": 0.621,
+  "roe": 0.04856,
+  "cours_ref": 180.5,
+  "objectif": 236.13333,
+  "recommandation": "strong_buy",
+  "nb_analystes": 30,
+  "dette_fp": 0.29313,
+  "per": 24.16332,
+  "per_prev": 8.4980135,
+  "rendement_div": 0.02430727,
+  "beta": 0.513,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Cleveland-Cliffs",
+  "url": "https://fr.wikipedia.org/wiki/Cleveland-Cliffs",
+  "description_courte": "entreprise américaine d'extraction de minerai de fer",
+  "langue": "fr",
+  "resume": "Cleveland-Cliffs Inc. est une entreprise sidérurgique et minière américaine. L'entreprise a été fondée en 1891, par la fusion de la Cleveland Iron Mining Company avec l'Iron Cliffs Mining Company, pour former la Cleveland-Cliffs Iron Company. Depuis 2020, avec l'acquisition de la division américaine d'ArcelorMittal, l'entreprise est le premier producteur de boulettes de minerai de fer et le premier producteur d'acier plat des États-Unis. Elle est, derrière Nucor, le deuxième producteur d'acier, toutes qualité confondues, du pays.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Steel",
+  "siege": "Cleveland, United States",
+  "effectif": 25000,
+  "site": "https://www.clevelandcliffs.com",
+  "dirigeant": "Mr. C. Lourenco Goncalves (CEO & Chairman)",
+  "resume_en": "Cleveland-Cliffs Inc. operates as a steel producer in the United States and Canada. It offers hot-rolled, cold-rolled, and coated products, such as aluminized, electrogalvanized, and galvalume products, as well as galvanneal and hot-dipped galvanized products; stainless and electrical products, including GOES, NOES, and auto chrome; plate products; and slab and other steel products. The company also provides non- steelmaking products comprising stamped components, tool and die, and tubing; and scrap, iron ore, HBI, coal, and coke products. It also provides tubular components, including carbon steel, stainless steel, and electric resistance welded tubing products. In addition, the company is involved in the mining of iron ore; production of pellets and direct reduced iron; and processing of ferrous scrap through primary steelmaking and downstream finishing, stamping, tooling, and tubing. It serves direct automotive, infrastructure and manufacturing, distributors and converters, and steel producers. The company was formerly known as Cliffs Natural Resources Inc. and changed its name to Cleveland-Cliffs Inc. in August 2017. Cleveland-Cliffs Inc. was founded in 1847 and is headquartered in Cleveland, Ohio.",
+  "capitalisation": 6185141248,
+  "chiffre_affaires": 20073000960,
+  "ebitda": 1018000000,
+  "resultat_net": -464000000,
+  "marge_nette": -0.023559999,
+  "marge_operationnelle": -0.00169,
+  "croissance_ca": 0.185,
+  "roe": -0.07265,
+  "cours_ref": 10.84,
+  "objectif": 14.5,
+  "recommandation": "hold",
+  "nb_analystes": 10,
+  "dette_fp": 1.28461,
+  "per_prev": 4.919714,
+  "rendement_div": 0.0,
+  "beta": 2.007,
+  "devise_comptes": "USD"
+ }
+}

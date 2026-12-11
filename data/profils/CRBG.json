@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Corebridge Financial",
+  "url": "https://en.wikipedia.org/wiki/Corebridge_Financial",
+  "description_courte": "American financial services company",
+  "langue": "en",
+  "resume": "Corebridge Financial, Inc. is an American financial services company. It provides annuities, life insurance, retirement plans, wealth management, and other financial services through its four core businesses—individual retirement, life insurance, retirement services, and institutional markets. Corebridge was formed by an AIG spin-off of the company via IPO in 2022. In 2024, Nippon Life Insurance Company acquired an equity interest in Corebridge Financial from AIG. In 2025, the company joined the Fortune 500.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Asset Management",
+  "siege": "Houston, United States",
+  "effectif": 4800,
+  "site": "https://www.corebridgefinancial.com",
+  "dirigeant": "Mr. Marc M. Costantini (President, CEO & Director)",
+  "resume_en": "Corebridge Financial, Inc. provides retirement solutions and insurance products in the United States. The company operates through Individual Retirement, Group Retirement, Life Insurance, and Institutional Markets segments. The Individual Retirement segment provides fixed annuities, fixed index and registered index-linked, and variable annuities. The Group Retirement segment offers in-plan products and services comprising an open architecture recordkeeping platform that allows plan participants to allocate money to a variety of mutual fund options or a fixed interest account; flexible group variable and fixed annuity; and in-plan investment advisory services. It also provides out-of-plan products and services, including proprietary and non-proprietary annuities; investment advisory solutions, such as fiduciary, fee-based investments; and brokerage services for non-proprietary variable annuity, securities, life insurance, mutual funds, and 529 plans. The Life Insurance segment offers term, whole, index universal, and guaranteed universal life insurance products. The Institutional Markets segment provides defined contribution and bank-owned life insurance stable value wraps, structured settlement and pension risk transfer annuities, corporate and bank-owned life insurance, private placement variable universal life and annuities products, and guaranteed investment contracts. The company was formerly known as SAFG Retirement Services, Inc. Corebridge Financial, Inc.",
+  "capitalisation": 13610292224,
+  "chiffre_affaires": 20476999680,
+  "ebitda": 4970999808,
+  "resultat_net": 2184999936,
+  "marge_nette": 0.107580006,
+  "marge_operationnelle": 0.20828,
+  "croissance_ca": 0.186,
+  "croissance_bpa": 11.055,
+  "roe": 0.20075001,
+  "cours_ref": 31.04,
+  "objectif": 41.16667,
+  "recommandation": "none",
+  "nb_analystes": 12,
+  "dette_fp": 2.0171,
+  "per": 6.9596415,
+  "per_prev": 5.4656935,
+  "rendement_div": 0.029229408,
+  "beta": 0.943,
+  "devise_comptes": "USD"
+ }
+}

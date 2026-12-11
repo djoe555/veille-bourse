@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Charles Schwab Corporation",
+  "url": "https://fr.wikipedia.org/wiki/Charles_Schwab_Corporation",
+  "description_courte": "entreprise américaine",
+  "langue": "fr",
+  "resume": "La Charles Schwab Corporation est une maison de courtage en bourse dont le siège se trouve à San Francisco 101 Montgomery Street, en Californie. La société sert quelque sept millions de clients individuels et institutionnels. Elle possède environ 300 bureaux aux États-Unis.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Capital Markets",
+  "siege": "Westlake, United States",
+  "effectif": 33900,
+  "site": "https://www.aboutschwab.com",
+  "dirigeant": "Mr. Richard Andrew Wurster C.F.A., CMT (CEO, President & Director)",
+  "resume_en": "The Charles Schwab Corporation, together with its subsidiaries, operates as a savings and loan holding company that provides wealth management, securities brokerage, banking, asset management, custody, and financial advisory services in the United States and internationally. The company operates in two segments, Investor Services and Advisor Services. It offers brokerage accounts with equity and fixed income trading, margin lending, options trading, futures and forex trading, and cash management capabilities, including money market funds, and certificates of deposit; third-party mutual funds through the Mutual Fund Marketplace and Mutual Fund OneSource service, as well as mutual fund trading and clearing services to broker-dealers; exchange-traded funds; advisory solutions for managed portfolios, separately managed accounts, customized personal advice for tailored portfolios, specialized planning, and full-time portfolio management; banking products comprising checking and savings accounts, first lien residential real estate mortgage loans, home equity lines of credit, and pledged asset lines; and trust custody services, personal trust reporting services, and administrative trustee services.",
+  "capitalisation": 159586664448,
+  "chiffre_affaires": 27061000192,
+  "resultat_net": 10256499712,
+  "marge_nette": 0.39333,
+  "marge_operationnelle": 0.51107,
+  "croissance_ca": 0.169,
+  "croissance_bpa": 0.286,
+  "roe": 0.21113001,
+  "cours_ref": 92.46,
+  "objectif": 116.40909,
+  "recommandation": "buy",
+  "nb_analystes": 22,
+  "dette_fp": 1.50811,
+  "per": 16.108015,
+  "per_prev": 11.871243,
+  "rendement_div": 0.013167755,
+  "beta": 0.723,
+  "devise_comptes": "USD"
+ }
+}

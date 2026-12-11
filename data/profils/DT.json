@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Dynatrace",
+  "url": "https://fr.wikipedia.org/wiki/Dynatrace",
+  "description_courte": "Éditeur de logiciels américain",
+  "langue": "fr",
+  "resume": "Dynatrace est un éditeur de logiciels spécialisé en Observabilité, notion incluant : la gestion de la performance des infrastructures, de la performance applicative (Application performance management, APM), de la performance de l'expérience des utilisateurs (RUM) & la détection des vulnérabilités applicatives. L'unique produit qu'elle propose est une plateforme stratégique à destination des directions des systèmes d’information et du business numérique, pour les start-up innovantes, moyens ou grands comptes. La solution proposée par l’entreprise est destinée à des architectures très modernes dans le Cloud ou en entreprise (ou communément appelées \"on-premise\"). La plateforme Dynatrace supervise la disponibilité et la performance du système d'information dans sa globalité, ainsi que leur impact sur l’expérience utilisateur, grâce à une analyse en profondeur et en temps réel du code, logs, traces et métriques, des vrais utilisateurs et du réseau. La société, préalablement détenue par Compuware, est devenue autonome en décembre 2014 à la suite de sa cession à la société de capital-investissement Thoma Bravo (en).",
+  "activites": [
+   {
+    "titre": "Produit proposé",
+    "texte": "Une seule et unique plateforme, appelée \"Dynatrace\", qui inclut en son sein : Gestion de la performance des infrastructures Gestion de la performance applicative (APM ou Application Performance Monitoring) Gestion des logs Gestion de l'Expérience utilisateur réel (RUM ou Real User Monitoring) Monitoring synthétique Gestion de la sécurité des vulnérabilités applicatives"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Application",
+  "siege": "Boston, United States",
+  "effectif": 5600,
+  "site": "https://www.dynatrace.com",
+  "dirigeant": "Mr. Rick M. McConnell (CEO & Director)",
+  "resume_en": "Dynatrace, Inc. engages in the advancement of observability for digital businesses, which transforms the complexity of modern digital ecosystems in North America, Europe, the Middle East, Africa, the Asia Pacific, and Latin America. The company operates Dynatrace, an AI-powered observability platform, which provides solutions, including infrastructure, application, threat, and AI observability; digital experience; log analytics; application security; software delivery; and business analytics. It also offers implementation, consulting, and training services. The company markets its products through a combination of global direct sales team and a network of partners, including global system integrators (GSIs), cloud providers, resellers and technology alliance partners. It serves customers in various industries, including banking, financial services, government, insurance, retail and wholesale, transportation, and software. Dynatrace, Inc. was founded in 2005 and is headquartered in Boston, Massachusetts.",
+  "capitalisation": 13394551808,
+  "chiffre_affaires": 2181655040,
+  "ebitda": 314856000,
+  "resultat_net": 161886000,
+  "marge_nette": 0.074200004,
+  "marge_operationnelle": 0.13554,
+  "croissance_ca": 0.174,
+  "croissance_bpa": 0.212,
+  "roe": 0.06408,
+  "cours_ref": 46.68,
+  "objectif": 61.37143,
+  "recommandation": "buy",
+  "nb_analystes": 35,
+  "dette_fp": 0.6881,
+  "per": 86.44444,
+  "per_prev": 21.7664,
+  "rendement_div": 0.0,
+  "beta": 0.795,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Dollar Tree",
+  "url": "https://fr.wikipedia.org/wiki/Dollar_Tree",
+  "description_courte": "entreprise américaine de grande distribution à bas prix",
+  "langue": "fr",
+  "resume": "Dollar Tree est une entreprise américaine de grande distribution à bas prix. Elle commercialise des produits de consommation, des vêtements, des articles électroniques et des produits saisonniers. Le groupe compte 16 077 magasins aux États-Unis (15 840) et au Canada (237). Dollar Tree est coté à la Bourse de New York. Son siège est situé à Chesapeake, en Virginie.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Produits alimentaires, confiserie, de beauté et de soins personnels, articles de papeterie. Articles pour la maison, jouets, cadeaux, vêtements. Articles saisonniers."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Discount Stores",
+  "siege": "Chesapeake, United States",
+  "effectif": 150000,
+  "site": "https://www.dollartree.com",
+  "dirigeant": "Mr. Michael C. Creedon Jr. (CEO & Director)",
+  "resume_en": "Dollar Tree, Inc. operates retail discount stores under the Dollar Tree and Dollar Tree Canada brands in the United States and Canada. The company offers consumable merchandise comprising everyday consumables, such as household paper and chemicals, food, candy, health, personal care products, and frozen and refrigerated food; variety merchandise consisting of toys, durable housewares, gifts, stationery, party goods, greeting cards, softlines, arts and crafts supplies, and other items; and seasonal goods, including Christmas, Easter, Halloween, and Valentine's Day merchandise. The company was founded in 1986 and is based in Chesapeake, Virginia.",
+  "capitalisation": 26882103296,
+  "chiffre_affaires": 20396099584,
+  "ebitda": 2496699904,
+  "resultat_net": 1605500032,
+  "marge_nette": 0.078439996,
+  "marge_operationnelle": 0.08761,
+  "croissance_ca": 0.069,
+  "croissance_bpa": 0.033,
+  "roe": 0.4632,
+  "cours_ref": 144.59,
+  "objectif": 153.85185,
+  "recommandation": "hold",
+  "nb_analystes": 27,
+  "dette_fp": 2.23351,
+  "per": 17.50484,
+  "per_prev": 18.075037,
+  "rendement_div": 0.0,
+  "beta": 0.644,
+  "devise_comptes": "USD"
+ }
+}

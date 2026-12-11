@@ -1,0 +1,51 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "John Deere (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/John_Deere_(entreprise)",
+  "description_courte": "entreprise spécialisée dans la fabrication",
+  "langue": "fr",
+  "resume": "John Deere est une marque de la société américaine Deere & Company, dont le siège est situé à Moline (Illinois), spécialisée dans la fabrication de matériel agricole et notamment de tracteurs, moissonneuses-batteuses, ramasseuses-presses, ainsi que du matériel d'entretien des espaces verts et des équipements forestiers. Ces machines sont facilement reconnaissables à leur couleur verte soulignée de jaune (les jantes des roues, essentiellement). Fondée en 1837, Deere & Company est l'une des plus anciennes compagnies industrielles des États-Unis. Elle est cotée en bourse.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Le chiffre d'affaires mondial du groupe dépasse pour la première fois les 9 milliards $ en 1994. Pour l'année 2010, John Deere a réalisé un chiffre d'affaires de 26 milliards $ dont 77 % dans les domaines agricoles et de l'entretien des espaces verts. En 2011, l'entreprise emploie environ 55 000 salariés dans 28 pays, dont les États-Unis, le Royaume-Uni, la Chine, la France, l'Allemagne, l'Inde, la Pologne et le Mexique. Deere & Company, coté au New York Stock Exchange, commercialise des produits et des solutions destinés à l’agriculture, à l’exploitation forestière, aux travaux publics, à l’entretien des espaces verts et du paysage et à l’irrigation. John Deere fabrique et commercialise des moteurs Diesel non routiers et propose des services financiers dans le monde entier."
+   },
+   {
+    "titre": "Activité en France",
+    "texte": "La filiale française dont le siège est à Fleury-les-Aubrais est la plus importante entreprise du département du Loiret. Elle a réalisé un chiffre d'affaires de 1 297 000 000 € en 2018. En 2018, John Deere détient 19,4 % de part du marché français de la vente de tracteur, devant New Holland (13,1 %), Massey Ferguson (12 %), et Claas (11,2 %). En 2004, John Deere a acheté la société bretonne Agreen Tech, qui travaille sur des logiciels communiquant par internet avec des bases de données."
+   },
+   {
+    "titre": "Produits",
+    "texte": "La marque John Deere commercialise des tracteurs de puissances différentes (de 10,2 à 913 ch au maximum) pour divers métiers ainsi que des véhicules forestiers. Il existe des tracteurs tondeuses, des tracteurs pour l'agriculture et des tracteurs compacts qui servent pour les terrains de grandeur moyenne (3 000 à 6 000 m2). L'usine historique de Moline (États-Unis) construit les gammes destinées aux grosses exploitations américaines et européennes. L'usine de Mannheim (Allemagne) produit les tracteurs de taille intermédiaire destinés au marché européen. Les petits tracteurs sont fabriqués au Brésil ou en Argentine (730). Durant les années 1960 à 80 la numérotation des gammes se composait de quatre chiffres, les deux premiers pour le modèle, les deux suivant pour la série (exemple : 4020). Les séries sont renouvelées en moyenne tous les cinq ans."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Farm & Heavy Construction Machinery",
+  "siege": "Moline, United States",
+  "site": "https://www.deere.com",
+  "dirigeant": "Mr. John C. May II (Chairman, President & CEO)",
+  "resume_en": "Deere & Company manufactures and distributes various equipment worldwide. It operates through four segments: Production and Precision Agriculture, Small Agriculture and Turf, Construction and Forestry, and Financial Services. The Production and Precision Agriculture segment provides track and row crop tractors, harvesters, cotton pickers and strippers, sugarcane harvesters and loaders, soil preparation, tillage, seeding, and crop care equipment; and application equipment, such as sprayers and nutrient management, soil preparation machinery, and related attachments and service parts. The Small Agriculture and Turf segment offers specialty, utility, and compact tractors; self-propelled forage harvesters and attachments; rotary mowers, hay and forage equipment, and utility vehicles; turf and utility equipment, including riding lawn, commercial mowing, and golf course equipment, and utility vehicles, as well as implements for mowing, tilling, snow and debris handling, aerating, residential, commercial, golf, and sports turf care applications. The Construction and Forestry segment provides backhoe loaders, crawler dozers and loaders, loaders, excavators, motor graders, articulated dump trucks, skid-steer loaders, milling machines, recyclers, slipform and asphalt pavers, surface miners, compactors, tandem, static rollers, mobile crushers and screens, mobile and stationary asphalt plants, and log harvesters; and road building and rehabilitation equipment.",
+  "capitalisation": 171082711040,
+  "chiffre_affaires": 47703998464,
+  "ebitda": 8956999680,
+  "resultat_net": 4860000256,
+  "marge_nette": 0.10188,
+  "marge_operationnelle": 0.13826999,
+  "croissance_ca": -0.018,
+  "croissance_bpa": -0.01,
+  "roe": 0.17886999,
+  "cours_ref": 634.52,
+  "objectif": 703.3165,
+  "recommandation": "buy",
+  "nb_analystes": 23,
+  "dette_fp": 2.16659,
+  "per": 35.80813,
+  "per_prev": 24.105192,
+  "rendement_div": 0.0097608,
+  "beta": 0.896,
+  "devise_comptes": "USD"
+ }
+}

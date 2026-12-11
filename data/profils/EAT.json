@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Brinker International",
+  "url": "https://en.wikipedia.org/wiki/Brinker_International",
+  "description_courte": "American restaurant company",
+  "langue": "en",
+  "resume": "Brinker International, Inc. (or simply Brinker) is an American multinational hospitality industry company that owns Chili's and Maggiano's Little Italy restaurant chains. Founded in 1975 and based in Dallas, Texas, Brinker currently owns, operates, or franchises 1,672 restaurants under the names Chili's Grill & Bar and Maggiano's Little Italy worldwide.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Restaurants",
+  "siege": "Dallas, United States",
+  "effectif": 20096,
+  "site": "https://brinker.com",
+  "dirigeant": "Mr. Kevin D. Hochman (President, CEO & Director)",
+  "resume_en": "Brinker International, Inc., together with its subsidiaries, engages in the ownership, development, operation, and franchise of casual dining restaurants in the United States and internationally. It operates and franchises Chili's Grill & Bar and Maggiano's Little Italy restaurant brands. The company was founded in 1975 and is headquartered in Dallas, Texas.",
+  "capitalisation": 8568596992,
+  "chiffre_affaires": 5933799936,
+  "ebitda": 882099968,
+  "resultat_net": 500800000,
+  "marge_nette": 0.0844,
+  "marge_operationnelle": 0.11145,
+  "croissance_ca": 0.094,
+  "croissance_bpa": 0.217,
+  "roe": 1.3466,
+  "cours_ref": 206.26,
+  "objectif": 263.36365,
+  "recommandation": "strong_buy",
+  "nb_analystes": 22,
+  "dette_fp": 4.49887,
+  "per": 18.188711,
+  "per_prev": 13.810225,
+  "rendement_div": 0.0,
+  "beta": 1.344,
+  "devise_comptes": "USD"
+ }
+}

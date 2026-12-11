@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Engineering & Construction",
+  "siege": "West Palm Beach, United States",
+  "effectif": 19556,
+  "site": "https://www.dycomind.com",
+  "dirigeant": "Mr. Daniel S. Peyovich (CEO, President & Director)",
+  "resume_en": "Dycom Industries, Inc. provides specialty contracting services to the digital infrastructure, telecommunications infrastructure, and utility industries in the United States. It operates through Communications and Building Systems segments. The company offers engineering services to telecommunications providers, including the planning and design of aerial, underground, and buried fiber optic, copper, and coaxial cable systems; placement of cables, related structures, and drop lines for telephone companies and cable multiple system operators; program and project management, and inspection personnel; and wireless networks in connection with the deployment of macro cell and new small cell sites. It also provides construction, maintenance, and installation services, such as placement and splicing of copper, fiber, and coaxial cables; tower construction, lines and antenna installation, foundation and equipment pad construction, and small cell site placement for wireless carriers, as well as equipment installation and material fabrication, and site testing services; underground facility locating services, including locating telephone, cable television, power, water, sewer, and gas lines for utility companies; installation and maintenance of customer premise equipment for electric and gas utilities, and other customers. Dycom Industries, Inc. was incorporated in 1969 and is based in West Palm Beach, Florida.",
+  "capitalisation": 5066641920,
+  "chiffre_affaires": 7484580864,
+  "ebitda": 1001003008,
+  "resultat_net": 319441984,
+  "marge_nette": 0.042680003,
+  "marge_operationnelle": 0.07624,
+  "croissance_ca": 0.416,
+  "croissance_bpa": -0.121,
+  "roe": 0.17994,
+  "cours_ref": 169.9,
+  "objectif": 291.63635,
+  "recommandation": "strong_buy",
+  "nb_analystes": 11,
+  "dette_fp": 1.47872,
+  "per": 15.702403,
+  "per_prev": 8.418367,
+  "rendement_div": 0.0,
+  "beta": 1.613,
+  "devise_comptes": "USD"
+ }
+}

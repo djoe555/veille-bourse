@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Digital Realty",
+  "url": "https://fr.wikipedia.org/wiki/Digital_Realty",
+  "description_courte": "entreprise américaine de centres de données",
+  "langue": "fr",
+  "resume": "Digital Realty est une entreprise américaine, basée à Austin, spécialisée dans la gestion des centres de données.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Specialty",
+  "siege": "Austin, United States",
+  "effectif": 4282,
+  "site": "https://www.digitalrealty.com",
+  "dirigeant": "Mr. Andrew P. Power (President, CEO & Director)",
+  "resume_en": "Digital Realty Trust, Inc. brings companies and data together by delivering the full spectrum of data center, colocation and interconnection solutions. Platform DIGITAL, the company's global data center platform, provides customers with a secure data meeting place and a proven Pervasive Datacenter Architecture (PDx) solution methodology for powering innovation, from cloud and digital transformation to emerging technologies like artificial intelligence (AI), and efficiently managing Data Gravity challenges. Digital Realty gives its customers access to the connected data communities that matter to them with a global data center footprint of 300+ facilities in 55+ metros across 30+ countries on six continents. Digital Realty Trust, Inc. was founded in 2004 and is based in Austin, Texas.",
+  "capitalisation": 62291525632,
+  "chiffre_affaires": 7080731136,
+  "ebitda": 3367802112,
+  "resultat_net": 885832000,
+  "marge_nette": 0.13086,
+  "marge_operationnelle": 0.18853001,
+  "croissance_ca": 0.207,
+  "croissance_bpa": 2.205,
+  "roe": 0.03339,
+  "cours_ref": 161.8,
+  "objectif": 223.69698,
+  "recommandation": "strong_buy",
+  "nb_analystes": 33,
+  "dette_fp": 0.69085,
+  "per": 66.58436,
+  "per_prev": 55.93603,
+  "rendement_div": 0.028611634,
+  "beta": 1.021,
+  "devise_comptes": "USD"
+ }
+}

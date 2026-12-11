@@ -1,0 +1,52 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "BorgWarner",
+  "url": "https://en.wikipedia.org/wiki/BorgWarner",
+  "description_courte": "American automotive supply company",
+  "langue": "en",
+  "resume": "BorgWarner Inc. is an American automotive and e-mobility supplier headquartered in Auburn Hills, Michigan. As of 2023, the company maintains production facilities and sites at 92 locations in 24 countries, and generates revenues of US$14.2 billion, while employing around 39,900 people. The company is one of the 25 largest automotive suppliers in the world. Since February 2025, Joseph F. Fadool has been CEO of BorgWarner Inc.",
+  "activites": [
+   {
+    "titre": "1930–1950: Business development and innovations",
+    "texte": "In the next decade, Warner Gear was one of the first automotive suppliers to develop its own synchromesh transmission – the 'synchronizer' – a device that made a manual transmission's gear teeth mesh together with ease for smooth shifting, making synchromesh transmissions broadly available; Morse Chain brought out its first roller chain; and BorgWarner's self-contained overdrive transmission was introduced, with Chrysler and 11 other automakers purchasing the transmissions. BorgWarner Automotive Service Parts Division was also founded in the 1930s, and in 1936, the company commissioned a sterling silver trophy for the Indianapolis 500 (the Borg-Warner Trophy). In 1937, Stieber Rollkupplung GmbH (the predecessor to BorgWarner GmbH) was founded in Munich in 1937."
+   },
+   {
+    "titre": "Business operations",
+    "texte": "BorgWarner Inc., together with its subsidiaries, is a Delaware corporation incorporated in 1987. The company operates manufacturing facilities in Europe, the Americas and Asia and is an original equipment supplier to most major automotive OEM in the world. In 2022, BorgWarner employed around 52,000 people and generated revenues of US$15.8 billion. Frédéric Lissalde has been CEO of BorgWarner Inc. since August 1, 2018. Since the spin-off of its fuel parts and aftermarket segments in 2023 as part of a plan to focus on its electric vehicle drivetrain business, BorgWarner has been operating in the following business segments: air management, e-propulsion and drivetrain."
+   },
+   {
+    "titre": "Products",
+    "texte": "The company develops and manufactures products for conventional gas, hybrid and electric vehicles. The company manufactures and sells these products worldwide, primarily to original equipment manufacturers of light vehicles (passenger cars, sport-utility vehicles, vans and light trucks), but also to OEMs of commercial vehicles (medium-duty trucks, heavy-duty trucks and buses), and off-highway vehicles (agricultural and construction machinery and marine applications). BorgWarner has also been supplying its products to tier-one vehicle systems suppliers."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Auto Parts",
+  "siege": "Auburn Hills, United States",
+  "effectif": 37500,
+  "site": "https://www.borgwarner.com",
+  "dirigeant": "Mr. Joseph F. Fadool (President, CEO & Director)",
+  "resume_en": "BorgWarner Inc., together with its subsidiaries, provides technology solutions for combustion, hybrid, and electric vehicles worldwide. The company operates through the Turbos & Thermal Technologies; Drivetrain & Morse Systems; PowerDrive Systems; and Battery & Charging Systems segments. It offers turbochargers, eBoosters, eTurbos, emissions systems, thermal systems, gasoline ignition technology, smart remote actuators, powertrain sensors, cabin heaters, battery heaters, and battery cooling systems. The company also provides chain systems and variable camshaft phasing products; friction and mechanical products for automatic transmissions, including dual clutch modules, friction clutch modules, electromagnetic clutches, friction and separator plates, transmission bands, torque converter clutches, one-way clutches, and torsional vibration dampers; hydraulic controls products for automatic transmissions, such as electro-hydraulic solenoids for standard and hydraulic systems, transmission solenoid modules and dual clutch hydraulic control modules; and torque management products comprising transfer cases and couplings; electronic limited slip differentials, electric torque vectoring products, and axle disconnect systems.",
+  "capitalisation": 9751531520,
+  "chiffre_affaires": 14240000000,
+  "ebitda": 2030000000,
+  "resultat_net": 478000000,
+  "marge_nette": 0.033570003,
+  "marge_operationnelle": 0.10154,
+  "croissance_ca": -0.029,
+  "croissance_bpa": 0.479,
+  "roe": 0.089549996,
+  "cours_ref": 48.56,
+  "objectif": 75.625,
+  "recommandation": "buy",
+  "nb_analystes": 16,
+  "dette_fp": 0.54535,
+  "per": 20.576273,
+  "per_prev": 8.308084,
+  "rendement_div": 0.013740149,
+  "beta": 1.17,
+  "devise_comptes": "USD"
+ }
+}

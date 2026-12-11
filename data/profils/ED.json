@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Consolidated Edison",
+  "url": "https://fr.wikipedia.org/wiki/Consolidated_Edison",
+  "description_courte": "entreprise énergétique américaine",
+  "langue": "fr",
+  "resume": "Consolidated Edison, Inc. ( NYSE : ED ) est l'une des plus grandes sociétés par actions du secteur de l'énergie aux États-Unis, avec un chiffre d'affaires annuel de 13 milliards et des actifs de 33,9 milliards de dollars. Sa principale filiale, Consolidated Edison Company of New York, Inc., fournit de l'électricité, du gaz et de la vapeur à plus de 3 millions de clients à New York et dans le Comté de Westchester, un territoire de 1 709 km2 qui compte près de 9 millions d'habitants.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "L'entreprise offre une large gamme de produits et de services énergétiques à ses clients par le biais de deux filiales réglementées et trois entreprises non-réglementées: Consolidated Edison Company of New York, Inc., un distributeur réglementé d'électricité, de gaz, de vapeur et de services énergétiques à New York et dans le comté de Westchester, New York; Orange and Rockland Utilities, Inc., un distributeur réglementé desservant les clients dans le sud-est de l'État de New York, ainsi que dans des régions avoisinantes du nord du New Jersey et de la Pennsylvanie; Con Edison Solutions, un détaillant d'énergie et de services; Con Edison Energy, un grossiste en énergie; et Con Edison Development, un exploitant de centrales électriques et un participant dans des projets d'infrastructure."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Regulated Electric",
+  "siege": "New York, United States",
+  "effectif": 15407,
+  "site": "https://www.conedison.com",
+  "dirigeant": "Mr. Timothy P. Cawley (Chairman, President & CEO)",
+  "resume_en": "Consolidated Edison, Inc., through its subsidiaries, engages in the regulated electric, gas, and steam delivery businesses in the United States. The company offers electric services to approximately 3.7 million customers in New York City and Westchester County; gas to approximately 1.1 million customers in Manhattan, the Bronx, parts of Queens, and Westchester County; and steam to approximately 1,490 customers in parts of Manhattan. It also supplies electricity to approximately 0.3 million customers in southeastern New York and northern New Jersey; and gas to approximately 0.1 million customers in southeastern New York. In addition, the company operates 552 circuit miles of transmission lines; 16 transmission substations; 63 distribution substations; 89,675 in-service line transformers; 3,764 pole miles of overhead distribution lines; and 2,417 miles of underground distribution lines, as well as 4,374 miles of mains and 379, 939 service lines for natural gas distribution. Further, it invests in electric and gas transmission projects. The company primarily sells electricity to industrial, commercial, residential, and government customers. Consolidated Edison, Inc. was founded in 1823 and is based in New York, New York.",
+  "capitalisation": 44085522432,
+  "chiffre_affaires": 18072000512,
+  "ebitda": 6307999744,
+  "resultat_net": 2295000064,
+  "marge_nette": 0.12699,
+  "marge_operationnelle": 0.2199,
+  "croissance_ca": 0.085,
+  "croissance_bpa": 0.084,
+  "roe": 0.090959996,
+  "cours_ref": 118.77,
+  "objectif": 113.5,
+  "recommandation": "hold",
+  "nb_analystes": 17,
+  "dette_fp": 1.06442,
+  "per": 19.064205,
+  "per_prev": 18.26135,
+  "rendement_div": 0.029548323,
+  "beta": 0.216,
+  "devise_comptes": "USD"
+ }
+}

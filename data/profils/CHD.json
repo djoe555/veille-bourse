@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Church & Dwight",
+  "url": "https://fr.wikipedia.org/wiki/Church_%26_Dwight",
+  "description_courte": "entreprise",
+  "langue": "fr",
+  "resume": "Church & Dwight est une entreprise américaine spécialisée dans les produits d'hygiènes, comme des produits d'hygiène dentaire ou des préservatifs.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Produits d'entretien, d'hygiène et de soins personnels : détergents, détachants, désodorisants, shampooings, crèmes épilatoires, tests de grossesse, brosses à dents, préservatifs, lubrifiants, etc. vendus sous les marques ARM & Hammer, Batiste, First Response, L'Il Critters, Trojan, Nair, Orajel, Oxiclean, Spinbrush, Vitafusion et Xtra ; Bicarbonate de soude (premier fabricant américain)"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Household & Personal Products",
+  "siege": "Ewing, United States",
+  "effectif": 5550,
+  "site": "https://www.churchdwight.com",
+  "dirigeant": "Mr. Richard A. Dierker (President, CEO & Director)",
+  "resume_en": "Church & Dwight Co., Inc. develops, manufactures, and markets household, personal care, and specialty products. It operates in three segments: Consumer Domestic, Consumer International, and Specialty Products Division. The company offers baking soda, cat litters, laundry detergents, carpet deodorizers, and other baking soda-based products under the ARM & HAMMER brand; stain removers, cleaning solutions, laundry detergents, and bleach alternatives under the OXICLEAN brand; dry shampoos under the BATISTE brand; water flossers under the WATERPIK brand; oral care products under the THERABREATH brand; acne treatment products under the HERO brand; hand sanitizers under the TOUCHLAND brand; and condoms, lubricants, and vibrators under the TROJAN brand. It also provides home pregnancy and ovulation test kits under the FIRST RESPONSE brand; depilatories under the NAIR; oral analgesics under the ORAJEL brand; laundry detergents under the XTRA brand; and cold shortening and relief products under the ZICAM brand. In addition, the company's specialty products include animal and food productivity products, such as ARM & HAMMER baking soda as a feed additive to help dairy cow; BIO-CHLOR and FERMENTEN used to reduce health issues associated with calving, as well as needed protein; CELMANAX refined functional carbohydrate, a yeast-based prebiotic; and CERTILLUS a probiotics products used in the poultry, dairy, beef, and swine industries.",
+  "capitalisation": 26355339264,
+  "chiffre_affaires": 6245600256,
+  "ebitda": 1391100032,
+  "resultat_net": 774800000,
+  "marge_nette": 0.124060005,
+  "marge_operationnelle": 0.18581,
+  "croissance_ca": 0.01,
+  "croissance_bpa": 0.187,
+  "roe": 0.17797,
+  "cours_ref": 111.66,
+  "objectif": 112.16667,
+  "recommandation": "buy",
+  "nb_analystes": 18,
+  "dette_fp": 0.52942,
+  "per": 34.251534,
+  "per_prev": 27.545818,
+  "rendement_div": 0.0108274575,
+  "beta": 0.432,
+  "devise_comptes": "USD"
+ }
+}

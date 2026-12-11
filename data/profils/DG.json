@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Dollar General",
+  "url": "https://fr.wikipedia.org/wiki/Dollar_General",
+  "description_courte": "entreprise américaine de grande distribution",
+  "langue": "fr",
+  "resume": "Dollar General Corporation est une entreprise américaine de grande distribution à bas prix. Son siège est situé à Goodlettsville, au Tennessee. A fin janvier 2019, le groupe dispose d'un réseau de 15 472 magasins implantés aux États-Unis.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Discount Stores",
+  "siege": "Goodlettsville, United States",
+  "effectif": 194000,
+  "site": "https://www.dollargeneral.com",
+  "dirigeant": "Mr. Todd J. Vasos (CEO & Director)",
+  "resume_en": "Dollar General Corporation, a discount retailer, provides various merchandise products in the southern, southwestern, midwestern, and eastern United States. It offers consumable products, including paper towels, bath tissues, paper dinnerware, trash and storage bags, disinfectants, and laundry products; packaged food, such as cereals, pasta, canned soups, canned meats, fruits and vegetables, condiments, spices, sugar, and flour; and perishables, including milk, eggs, bread, refrigerated and frozen food, beer, wine, and produce; candy, cookies, crackers, salty snacks, and carbonated beverages; over-the-counter medicines and personal care products including soap, body wash, shampoo, cosmetics, dental hygiene and foot care products; pet supplies and pet food; and tobacco products. The company also provides seasonal products comprising holiday items, toys, batteries, small electronics, greeting cards, stationery, prepaid phones and accessories, gardening supplies, hardware, automotive, and home office supplies; home products include kitchen supplies, cookware, small appliances, light bulbs, storage containers, frames, candles, craft supplies and kitchen, and bed and bath soft goods; and apparel products for infants, toddlers, girls, boys, women and men, as well as socks, underwear, disposable diapers, shoes and accessories. The company was formerly known as J.L. Turner & Son, Inc. and changed its name to Dollar General Corporation in 1968.",
+  "capitalisation": 29445361664,
+  "chiffre_affaires": 44121079808,
+  "ebitda": 3653580032,
+  "resultat_net": 1748692992,
+  "marge_nette": 0.03963,
+  "marge_operationnelle": 0.057740003,
+  "croissance_ca": 0.045,
+  "croissance_bpa": 0.164,
+  "roe": 0.20108,
+  "cours_ref": 134.83,
+  "objectif": 144.86667,
+  "recommandation": "buy",
+  "nb_analystes": 30,
+  "dette_fp": 1.7039199999999999,
+  "per": 17.510391,
+  "per_prev": 16.082457,
+  "rendement_div": 0.017524319,
+  "beta": 0.173,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Constellation Brands",
+  "url": "https://fr.wikipedia.org/wiki/Constellation_Brands",
+  "description_courte": "entreprise américaine spécialisée dans la production de boissons alcoolisées",
+  "langue": "fr",
+  "resume": "Constellation Brands est une entreprise fondée en 1945 et basée à Fairport, dans l'État de New York, spécialisée dans la production et la distribution de boissons alcoolisées.",
+  "activites": [
+   {
+    "titre": "Activités et marques",
+    "texte": "Elle est en 2012, le troisième fabricants de vin des États-Unis en volume. Son portefeuille inclut plus de 200 marques, parmi lesquelles des vins, regroupés dans la filiale Constellation Wines, et des bières importées et différentes eaux-de-vie, au sein de Constellation Beers & Spirits. Le groupe détient notamment les marques Corona Extra, la bière St. Pauli Girl, le gin Skol, le whisky canadien Black Velvet et la vodka Fleischmann's, ainsi que les vins Robert Mondavi, Ravenswood, Simi et Inglenook."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Beverages - Brewers",
+  "siege": "Rochester, United States",
+  "effectif": 9400,
+  "site": "https://www.cbrands.com",
+  "dirigeant": "Mr. Nicholas Ian Fink J.D. (President, CEO & Director)",
+  "resume_en": "Constellation Brands, Inc., together with its subsidiaries, produces, imports, markets, and sells beer, wine, and spirits in the United States, Canada, Mexico, New Zealand, and Italy. It offers beer under the Corona Extra, Corona Familiar, Corona Sunbrew, Corona Light, Corona Non-Alcoholic, Corona Premier, Modelo Especial, Modelo Chelada, Modelo Negra, Modelo Spiked Aguas Frescas, Modelo Oro, Modelo Noche Especial, Victoria, Vicky Chamoy, and Pacifico brand names. The company also offers wine under the Sea Smoke, Schrader Cellars, Kim Crawford, Mount Veeder, Ruffino, My Favorite Neighbor, Robert Mondavi Winery, and The Prisoner Wine Company brand names; and spirits under the Casa Noble, High West, Mi CAMPO, and Nelson's Green Brier brand names. Additionally, it offers a spirit-based, ready-to-drink alcoholic beverage under the SpikedAde brand. It provides its products to wholesale distributors, retailers, and state alcohol beverage control agencies. Constellation Brands, Inc. was founded in 1945 and is headquartered in Rochester, New York.",
+  "capitalisation": 24139835392,
+  "chiffre_affaires": 9208699904,
+  "ebitda": 3425900032,
+  "resultat_net": 1924199936,
+  "marge_nette": 0.20895,
+  "marge_operationnelle": 0.32789,
+  "croissance_ca": 0.061,
+  "croissance_bpa": 0.253,
+  "roe": 0.24014999,
+  "cours_ref": 142.65,
+  "objectif": 155.21739,
+  "recommandation": "buy",
+  "nb_analystes": 23,
+  "dette_fp": 1.1617600000000001,
+  "per": 12.805205,
+  "per_prev": 11.76619,
+  "rendement_div": 0.028246641,
+  "beta": 0.379,
+  "devise_comptes": "USD"
+ }
+}

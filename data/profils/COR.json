@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Cencora",
+  "url": "https://fr.wikipedia.org/wiki/Cencora",
+  "description_courte": "entreprise pharmaceutique américaine",
+  "langue": "fr",
+  "resume": "Cencora NYSE : COR, anciennement AmerisourceBergen de 2001 à 2023, est une entreprise de commerce de gros de médicaments, basée à Chesterbrook en Pennsylvanie.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Distribution",
+  "siege": "Conshohocken, United States",
+  "effectif": 51000,
+  "site": "https://www.cencora.com",
+  "dirigeant": "Dr. Robert P. Mauch Ph.D., PharmD (President, CEO & Director)",
+  "resume_en": "Cencora, Inc. sources and distributes pharmaceutical products in the United States and internationally. The company's U.S. Healthcare Solutions segment distributes brand-name and generic pharmaceuticals, over-the-counter healthcare products, home healthcare supplies and equipment, and related services to acute care hospitals and health systems, independent and chain retail pharmacies, mail order pharmacies, medical clinics, long-term care and alternate site pharmacies, and other customers; distributes plasma and other blood products, injectable pharmaceuticals, vaccines, and other specialty pharmaceutical products; provides pharmacy management, staffing, and other consulting services; supply management software to retail and institutional healthcare providers; packaging solutions to institutional and retail healthcare providers; clinical trial support, product post-approval, and commercialization support services; data analytics, outcomes research, and other services for biotechnology and pharmaceutical manufacturers; pharmaceuticals, vaccines, parasiticides, diagnostics, micro feed ingredients, and other products to the companion animal and production animal markets; sales force services to manufacturers; and offers other services to physicians who specialize in various disease states, such as oncology, as well as to other healthcare providers, including hospitals and dialysis clinics.",
+  "capitalisation": 68291129344,
+  "chiffre_affaires": 337397284864,
+  "ebitda": 5734837760,
+  "resultat_net": 3483898880,
+  "marge_nette": 0.01033,
+  "marge_operationnelle": 0.01385,
+  "croissance_ca": 0.055,
+  "roe": 1.2900599,
+  "cours_ref": 358.71,
+  "objectif": 388.25,
+  "recommandation": "buy",
+  "nb_analystes": 12,
+  "dette_fp": 3.65664,
+  "per": 20.243229,
+  "per_prev": 16.535551,
+  "rendement_div": 0.00667334,
+  "beta": 0.552,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Donaldson (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Donaldson_(entreprise)",
+  "description_courte": "équipementier automobile américain",
+  "langue": "fr",
+  "resume": "Donaldson est un équipementier automobile américain spécialisé dans les filtres à air et à huile. Il est basé à Bloomington dans le Minnesota.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Industrial Machinery",
+  "siege": "Bloomington, United States",
+  "effectif": 15500,
+  "site": "https://www.donaldson.com",
+  "dirigeant": "Mr. Richard B. Lewis (President, CEO & Director)",
+  "resume_en": "Donaldson Company, Inc. manufactures and sells filtration systems and replacement parts worldwide. The company operates through Mobile Solutions, Industrial Solutions, and Life Sciences segments. The Mobile Solutions segment provides replacement filters for air and liquid filtration applications, such as air filtration systems, fuel, lube and hydraulic systems, emissions systems and sensors, indicators, and monitoring systems. This segment sells its products to original equipment manufacturers (OEMs) in the construction, mining, agriculture, and transportation markets; and to independent distributors, and OEM dealer networks. The Industrial Solutions segment offers dust, fume, and mist collectors; compressed air and industrial gasses purification systems; air inlet systems and filtration for power generation; ancillary components; replacement parts; performance monitoring and service; and hydraulic and lubricated rotating equipment applications, as well as gas and liquid filtration for industrial processes and connected services. It also sells aerospace and defense products comprising of air, fuel, lubrication and hydraulic filtration for fixed-wing and rotorcraft aerospace platforms, missile systems, and ground defense vehicles and naval platforms. This segment sells its products to various distributors, OEMs, and direct-to-consumer.",
+  "capitalisation": 9993663488,
+  "chiffre_affaires": 3978899968,
+  "ebitda": 748700032,
+  "resultat_net": 466200000,
+  "marge_nette": 0.11717,
+  "marge_operationnelle": 0.16035,
+  "croissance_ca": 0.1,
+  "croissance_bpa": 0.103,
+  "roe": 0.27638,
+  "cours_ref": 86.33,
+  "objectif": 102.0,
+  "recommandation": "hold",
+  "nb_analystes": 5,
+  "dette_fp": 0.6581,
+  "per": 21.636591,
+  "per_prev": 17.70418,
+  "rendement_div": 0.01396741,
+  "beta": 0.866,
+  "devise_comptes": "USD"
+ }
+}

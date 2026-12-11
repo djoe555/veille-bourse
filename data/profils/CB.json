@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Chubb Limited",
+  "url": "https://en.wikipedia.org/wiki/Chubb_Limited",
+  "description_courte": "Insurance company",
+  "langue": "en",
+  "resume": "Chubb Limited is an American–Swiss company incorporated in Zürich and listed on the New York Stock Exchange (NYSE), where it is a component of the S&P 500. Chubb is a global provider of insurance products covering property and casualty, accident and health, reinsurance, and life insurance, and is the largest publicly traded property and casualty insurance company in the world. Chubb operates in 55 countries and territories and in the Lloyd's insurance market in London. Its clients consist of multinational corporations and local businesses, individuals, and insurers seeking reinsurance coverage. Chubb provides commercial and personal property and casualty insurance, personal accident and supplemental health insurance, reinsurance, and life insurance. In 2018, the group had $174 billion in assets, $30.8 billion in gross written premiums, and approximately 31,000 employees. Its core operating insurance companies are rated \"AA\" (Very Strong) for financial strength by Standard & Poor's and \"A++\" (Superior) by A. M. Best. It has stable outlooks from both agencies. Fitch rates Chubb Limited and its subsidiaries \"AA\" (Very Strong) for financial strength, \"AA−\" for issuer default, and \"A+\" for senior debt. Moody's rates the U.S. companies \"A1\" and the unsecured loan notes \"A3\".",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance - Property & Casualty",
+  "siege": "Zurich, Switzerland",
+  "effectif": 45000,
+  "site": "https://www.chubb.com",
+  "dirigeant": "Mr. Evan G. Greenberg (Chairman & CEO)",
+  "resume_en": "Chubb Limited provides insurance and reinsurance products worldwide. It operates in six segments: North America Commercial Property and Casualty (P&C) Insurance, North America Personal P&C Insurance, North America Agricultural Insurance, Overseas General Insurance, Global Reinsurance, and Life Insurance. The company offers property and general liability, workers' compensation, and umbrella; professional and management liability; environmental, health, and international coverages; and claims and risk management products and services, loss control, and engineering and complex claims management. It also provides homeowners, automobile and collector cars, valuable articles, and personal and excess liability insurance. In addition, the company offers multiple peril crop insurance and crop-hail insurance for farm, ranch, specialty (P&C), and commercial agriculture products; product and employer liability, business interruption, and specialty risk; property insurance products, including traditional commercial fire coverage, energy industry-related, marine, construction, and other technical coverages; personal accident and supplemental medical coverages, such as accidental death, business/holiday travel, specified disease, disability, medical and hospital indemnity, and income protection; and directors and officers, professional indemnity, cyber, surety, aviation, political risk, and specialty personal lines products.",
+  "capitalisation": 139970904064,
+  "chiffre_affaires": 61939998720,
+  "ebitda": 14062999552,
+  "resultat_net": 11228000256,
+  "marge_nette": 0.18127,
+  "marge_operationnelle": 0.22223,
+  "croissance_ca": 0.003,
+  "croissance_bpa": 0.044,
+  "roe": 0.1425,
+  "cours_ref": 366.34,
+  "objectif": 377.69565,
+  "recommandation": "buy",
+  "nb_analystes": 23,
+  "dette_fp": 0.32945,
+  "per": 12.800139,
+  "per_prev": 12.430361,
+  "rendement_div": 0.010695475,
+  "beta": 0.275,
+  "devise_comptes": "USD"
+ }
+}

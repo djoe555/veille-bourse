@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "DaVita",
+  "url": "https://fr.wikipedia.org/wiki/DaVita",
+  "description_courte": "entreprise américaine",
+  "langue": "fr",
+  "resume": "DaVita est une entreprise américaine spécialisée dans la gestion d'unités de soins, notamment de dialyse.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Dialyse : hémodialyse et dialyse péritonéale destinées aux patients souffrant d'insuffisance rénale chronique. Thérapie d'infusion, vente de produits pour le traitement des maladies rénales."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Care Facilities",
+  "siege": "Denver, United States",
+  "effectif": 78000,
+  "site": "https://www.davita.com",
+  "dirigeant": "Mr. Javier J. Rodriguez (CEO & Executive Director)",
+  "resume_en": "DaVita Inc. provides kidney dialysis services for patients suffering from chronic kidney failure in the United States. The company operates kidney dialysis centers and provides related lab services in outpatient dialysis centers. It also offers outpatient, hospital inpatient, and home-based hemodialysis dialysis services; operates clinical laboratories that provide routine laboratory tests for dialysis and other physician-prescribed laboratory tests for ESRD patients; and management and administrative services to outpatient dialysis centers. In addition, the company offers integrated care and disease management services to patients in risk-based and other integrated care arrangements; clinical research programs; physician services; and comprehensive kidney care services. Further, it engages in the transplant software business. The company was formerly known as DaVita HealthCare Partners Inc. and changed its name to DaVita Inc. in September 2016. DaVita Inc. was incorporated in 1994 and is headquartered in Denver, Colorado.",
+  "capitalisation": 10094821376,
+  "chiffre_affaires": 14167544832,
+  "ebitda": 2846491904,
+  "resultat_net": 895075008,
+  "marge_nette": 0.06494,
+  "marge_operationnelle": 0.15168001,
+  "croissance_ca": 0.046,
+  "croissance_bpa": 0.667,
+  "roe": 0.96790004,
+  "cours_ref": 160.49,
+  "objectif": 222.2857,
+  "recommandation": "none",
+  "nb_analystes": 7,
+  "dette_fp": 11.89574,
+  "per": 12.14913,
+  "per_prev": 9.485965,
+  "rendement_div": 0.0,
+  "beta": 0.892,
+  "devise_comptes": "USD"
+ }
+}

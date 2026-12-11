@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "CNX Resources",
+  "url": "https://en.wikipedia.org/wiki/CNX_Resources",
+  "description_courte": "US natural gas company",
+  "langue": "en",
+  "resume": "CNX Resources Corporation is an American natural gas company based in Pittsburgh with operations in the Appalachian Basin, primarily in the Marcellus Shale and Utica Shale in Pennsylvania, Ohio and West Virginia. It also develops coalbed methane properties in Virginia along with a methane capture and abatement program. The company also has extensive midstream operations and is one of the largest producers of natural gas in the United States.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas E&P",
+  "siege": "Canonsburg, United States",
+  "effectif": 390,
+  "site": "https://www.cnx.com",
+  "dirigeant": "Mr. Alan K. Shepard (President, CEO & Director)",
+  "resume_en": "CNX Resources Corporation, an independent natural gas and midstream company, engages in the acquisition, exploration, development, and production of natural gas properties in the Appalachian Basin. The company operates in two segments, Shale and Coalbed Methane (CBM). It produces and sells pipeline quality natural gas primarily for gas wholesalers. The company owns rights to extract natural gas from shale formations in Pennsylvania, West Virginia, and Ohio, as well as rights to extract natural gas from other Shale and shallow oil and gas formations primarily in Illinois, Indiana, New York, Ohio, Pennsylvania, Virginia, and West Virginia. In addition, the company designs, builds, and operates natural gas gathering systems to move natural gas from the wellhead to interstate pipelines or other local sales points; owns or operates approximately 2,600 miles of natural gas gathering pipelines as well as various natural gas processing facilities. Further, it offers turn-key solutions for water sourcing, delivery and disposal for its natural gas operations and supplies solutions for water sourcing as well as delivery and disposal for third parties. The company was formerly known as CONSOL Energy Inc. and changed its name to CNX Resources Corporation in November 2017. CNX Resources Corporation was founded in 1860 and is based in Canonsburg, Pennsylvania.",
+  "capitalisation": 5014425600,
+  "chiffre_affaires": 2105006976,
+  "ebitda": 1828924032,
+  "resultat_net": 912580992,
+  "marge_nette": 0.43353,
+  "marge_operationnelle": 0.60727,
+  "croissance_ca": -0.07,
+  "croissance_bpa": -0.078,
+  "roe": 0.20392999,
+  "cours_ref": 35.1,
+  "objectif": 38.23077,
+  "recommandation": "hold",
+  "nb_analystes": 13,
+  "dette_fp": 0.50244,
+  "per": 5.7446804,
+  "per_prev": 8.356864,
+  "rendement_div": 0.0,
+  "beta": 0.603,
+  "devise_comptes": "USD"
+ }
+}

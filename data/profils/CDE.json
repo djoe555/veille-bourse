@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Coeur Mining",
+  "url": "https://en.wikipedia.org/wiki/Coeur_Mining",
+  "description_courte": "American precious metals mining company",
+  "langue": "en",
+  "resume": "Coeur Mining, Inc. is a precious metals mining company listed on the New York Stock Exchange. It operates five mines located in North America. Coeur employs 2,200 people and in 2012 it was the world's 9th largest silver producer. In 2013 the company changed its name to Coeur Mining, Inc. from Coeur d'Alene Mines and moved its head office to Chicago, Illinois from Coeur d'Alene, Idaho.",
+  "activites": [
+   {
+    "titre": "Operations",
+    "texte": "Kensington Mine is an underground gold mine located in the Alaskan panhandle about 75 km northwest of Juneau, Alaska. The Kensington property consists of 14,000 acres of mineral claims held by Coeur Alaska, a subsidiary of Coeur Mining. Mining in the Kensington region first took place in the late 1800s and early 1900s and has occurred intermittently since that time. Coeur acquired 50% of the Kensington property in 1987 and then 100% in 1995. After considerable exploration work involving option agreements with a number of different companies and a court case that contested permits issued by the US Army Corps of Engineers, the Kensington mine was finally put into Production on July 3, 2010. The Kensington mine is an underground vein-style gold mine with several individual vein systems including the Kensington, Eureka, Raven, Elmira and Julian-Empire veins."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Gold",
+  "siege": "Chicago, United States",
+  "effectif": 2620,
+  "site": "https://www.coeur.com",
+  "dirigeant": "Mr. Mitchell J. Krebs (President, CEO & Chairman)",
+  "resume_en": "Coeur Mining, Inc. operates as a gold and silver producer in the United States, Canada, and Mexico. The company operates through Palmarejo, Rochester, Kensington, Wharf, Silvertip, and Las Chispas segments. It explores for gold, silver, zinc, lead, and other related metals. It markets and sells its concentrates to third-party customers, including refiners and smelters, under off-take agreements. The company was formerly known as Coeur d'Alene Mines Corporation and changed its name to Coeur Mining, Inc. in May 2013. Coeur Mining, Inc. was incorporated in 1928 and is headquartered in Chicago, Illinois.",
+  "capitalisation": 12865765376,
+  "chiffre_affaires": 3600247040,
+  "ebitda": 1799406976,
+  "resultat_net": 692964992,
+  "marge_nette": 0.19248,
+  "marge_operationnelle": 0.30181998,
+  "croissance_ca": 0.774,
+  "croissance_bpa": -0.739,
+  "roe": 0.10258,
+  "cours_ref": 12.59,
+  "objectif": 21.31818,
+  "recommandation": "buy",
+  "nb_analystes": 11,
+  "dette_fp": 0.0681,
+  "per": 14.639535,
+  "per_prev": 7.527653,
+  "rendement_div": 0.0014641288,
+  "beta": 1.438,
+  "devise_comptes": "USD"
+ }
+}

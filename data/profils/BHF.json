@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Brighthouse Financial",
+  "url": "https://en.wikipedia.org/wiki/Brighthouse_Financial",
+  "description_courte": "American financial services company",
+  "langue": "en",
+  "resume": "Brighthouse Financial, Inc. is an American insurance company, headquartered in Charlotte, North Carolina, that sells annuity and life insurance. As of March 2018, Brighthouse was one of the largest providers of annuities and life insurance in the United States, with $219 billion in total assets and around 2.6 million insurance policies and annuity contracts in-force . During the same year Brighthouse Financial along with 90 additional Fortune 500 companies \"paid an effective federal tax rate of 0% or less\" as a result of Donald Trump's Tax Cuts and Jobs Act of 2017.",
+  "activites": [
+   {
+    "titre": "Products",
+    "texte": "Brighthouse Financial sells annuity and life insurance products to U.S. consumers through multiple independent distribution channels. These products are serviced by a third-party vendor, DXC Technology, instead of directly by Brighthouse Financial."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance - Life",
+  "siege": "Charlotte, United States",
+  "effectif": 1400,
+  "site": "https://brighthousefinancial.com",
+  "dirigeant": "Mr. Eric Thomas Steigerwalt (President, CEO & Director)",
+  "resume_en": "Brighthouse Financial, Inc. provides annuity and life insurance products in the United States. The company operates through Annuities, Life, and Run-off segments. The Annuities segment offers variable, fixed, index-linked, and income annuities for contract holders' needs for protected wealth accumulation on a tax-deferred basis, wealth transfer, and income security. The Life segment provides term, universal, whole, and variable life products for policyholders' needs for financial security and protected wealth transfer. The Run-off segment manages universal life with secondary guarantees, structured settlements, pension risk transfer contracts, various company-owned life insurance policies, and funding agreements. Brighthouse Financial, Inc. was founded in 1863 and is headquartered in Charlotte, North Carolina.",
+  "capitalisation": 1835216128,
+  "chiffre_affaires": 5814000128,
+  "resultat_net": 578000000,
+  "marge_nette": 0.116960004,
+  "marge_operationnelle": 0.18386999,
+  "croissance_ca": -0.527,
+  "croissance_bpa": -0.34,
+  "roe": 0.119090006,
+  "cours_ref": 31.91,
+  "objectif": 50.66667,
+  "recommandation": "hold",
+  "nb_analystes": 6,
+  "dette_fp": 2.7302999999999997,
+  "per": 3.1973948,
+  "per_prev": 1.758369,
+  "rendement_div": 0.0,
+  "beta": 0.835,
+  "devise_comptes": "USD"
+ }
+}

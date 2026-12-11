@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Martin Cummins",
+  "url": "https://fr.wikipedia.org/wiki/Martin_Cummins",
+  "description_courte": "acteur canadien",
+  "langue": "fr",
+  "resume": "Martin Cummins, né le 28 novembre 1969 à Nord Delta en Colombie-Britannique, est un réalisateur, acteur, producteur exécutif et scénariste canadien.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Industrial Machinery",
+  "siege": "Columbus, United States",
+  "effectif": 67400,
+  "site": "https://www.cummins.com",
+  "dirigeant": "Ms. Jennifer W. Rumsey (CEO & Chairman of the Board)",
+  "resume_en": "Cummins Inc. offers various power solutions worldwide. The company operates through five segments: Engine, Distribution, Components, Power Systems, and Accelera. It offers diesel and natural gas-powered engines; and drivetrain systems, including axles, drivelines, brakes, and suspension systems; and on- and off-highway, and other products. The company also provides aftertreatment technology and solutions comprising custom engineering systems and integrated controls, oxidation catalysts, particulate filters, and selective catalytic reduction systems, as well as engineered components, including dosers; turbochargers, fuel systems, and valvetrain technologies; electronic control modules, sensors, and supporting software; and automated manual transmissions, and automatic transmissions for internal combustion engines. In addition, it sells and offers support services power generation systems, high-horsepower engines, and heavy-duty and medium-duty engines; offers application engineering services, custom-designed assemblies, and in-shop and field-based repair services; and retail and wholesale aftermarket parts.",
+  "capitalisation": 57898938368,
+  "chiffre_affaires": 35828998144,
+  "ebitda": 5360000000,
+  "resultat_net": 3319000064,
+  "marge_nette": 0.09263,
+  "marge_operationnelle": 0.11837,
+  "croissance_ca": 0.135,
+  "croissance_bpa": 1.137,
+  "roe": 0.25047,
+  "cours_ref": 422.62,
+  "objectif": 607.305,
+  "recommandation": "buy",
+  "nb_analystes": 20,
+  "dette_fp": 0.56601,
+  "per": 17.631207,
+  "per_prev": 12.515655,
+  "rendement_div": 0.018553294,
+  "beta": 1.269,
+  "devise_comptes": "USD"
+ }
+}

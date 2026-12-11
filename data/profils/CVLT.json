@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Application",
+  "siege": "Tinton Falls, United States",
+  "effectif": 3300,
+  "site": "https://www.commvault.com",
+  "dirigeant": "Mr. Sanjay  Mirchandani (President, CEO & Director)",
+  "resume_en": "Commvault Systems, Inc. provides cyber resiliency solutions for enterprises to protect, secure, and recover data, applications, and identity system. The company offers Operational Recovery for backup and recovery capabilities in hybrid enterprise workloads, such as backup, restore, recovery validation, and policy-based data movement to cloud storage; Autonomous Recovery, which adds automation, orchestration, and validation intended to reduce recovery times, downtime, and operational complexity; and Cyber Recovery, which adds cyber preparedness, threat detection, and clean recovery features to help organizations respond to ransomware and other cyber incidents. The company also provides Commvault Cleanroom Recovery, an isolated and on-demand recovery environment in the cloud; Commvault HyperScale Grid, an integrated and scale-out data protection solution; Commvault HyperScale Flex, a data protection solution designed to support enterprise-scale environments and large-volume data workloads; and Commvault Threatscan to help identify and isolate malicious or anomalous data within backup environments. In addition, it offers Commvault Cloud Air Gap Protect for isolated cloud storage; Commvault's Compliance, which includes reporting, auditing, and logging; Commvault's Cloud Rewind for data recovery with automated cloud application and infrastructure rebuild capabilities; and Commvault's Clumio Backtrack to revert cloud objects and datasets to a prior point in time.",
+  "capitalisation": 6904000000,
+  "chiffre_affaires": 1252044032,
+  "ebitda": 139055008,
+  "resultat_net": 82681000,
+  "marge_nette": 0.06604,
+  "marge_operationnelle": 0.10286,
+  "croissance_ca": 0.131,
+  "croissance_bpa": 1.091,
+  "roe": 0.74154997,
+  "cours_ref": 168.75,
+  "objectif": 189.77118,
+  "recommandation": "buy",
+  "nb_analystes": 17,
+  "dette_fp": 73.50957,
+  "per": 84.798996,
+  "per_prev": 26.727676,
+  "rendement_div": 0.0,
+  "beta": 0.902,
+  "devise_comptes": "USD"
+ }
+}

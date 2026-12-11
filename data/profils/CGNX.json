@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Cognex",
+  "url": "https://fr.wikipedia.org/wiki/Cognex",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Cognex est un fabricant américain de systèmes de vision industrielle, de logiciels et de capteurs utilisés dans la fabrication automatisée pour inspecter et identifier les pièces, détecter les défauts, vérifier l'assemblage des produits et guider les robots d'assemblage. Cognex a son siège social à Natick dans le Massachusetts aux États-Unis, et possède des bureaux dans plus de 20 pays. Cognex a commencé à explorer les applications commerciales de la vision artificielle au début des années 1980. Dans les années 1990, l'activité de Cognex s'est développée en raison d'une demande d'outils de vision industrielle pour aider à automatiser la fabrication des semi-conducteurs et de l'électronique. Si la fabrication de semi-conducteurs reste un marché important pour Cognex, elle s'est étendue aux applications de fabrication générales. Le portefeuille de produits de la société comprend In-Sight, le logiciel VisionPro et DataMan.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Scientific & Technical Instruments",
+  "siege": "Natick, United States",
+  "effectif": 2745,
+  "site": "https://www.cognex.com",
+  "dirigeant": "Mr. Matthew  Moschner (President, CEO & Director)",
+  "resume_en": "Cognex Corporation provides machine vision products that capture and analyze visual information to automate manufacturing and distribution tasks in the United States, Europe, Greater China, and internationally. Its machine vision products are used to automate the manufacture and distribution of discrete items, such as mobile phones, automotive components, and e-commerce packages, by locating, identifying, inspecting, and measuring them. The company offers VisionPro software, a suite of patented vision tools for traditional rule-based tools and deep learning-enabled tools for advanced programming; vision systems that combine smart cameras and software to perform a wide range of tasks, including part location, identification, measurement, assembly verification, and robotic guidance; OneVision, a cloud-based platform designed to transform how manufacturers build, train, and scale AI-powered vision applications; In-Sight product line of vision systems and sensors; QuickBuild, which allows customers to build vision applications with a graphical and flowchart-based programming interface; DataMan, an image-based barcode reader for fixed-mount and handheld models, as well as barcode verifiers; and vision accessories, such as industrial cameras, lenses, lighting, vision controllers, frame grabbers, and I/O cards. It sells its products to the automotive, logistics, packaging, consumer electronics, medical-related, semiconductor, and consumer products industries.",
+  "capitalisation": 7799271936,
+  "chiffre_affaires": 1125425024,
+  "ebitda": 309750016,
+  "resultat_net": 241944000,
+  "marge_nette": 0.21497999,
+  "marge_operationnelle": 0.25011998,
+  "croissance_ca": 0.132,
+  "croissance_bpa": 4.0,
+  "roe": 0.15069,
+  "cours_ref": 46.32,
+  "objectif": 69.8,
+  "recommandation": "buy",
+  "nb_analystes": 20,
+  "dette_fp": 0.04087,
+  "per": 32.166664,
+  "per_prev": 23.062445,
+  "rendement_div": 0.006968641,
+  "beta": 1.494,
+  "devise_comptes": "USD"
+ }
+}

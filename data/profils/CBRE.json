@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "CBRE",
+  "url": "https://fr.wikipedia.org/wiki/CBRE",
+  "description_courte": "entreprise immobilière américaine",
+  "langue": "fr",
+  "resume": "CBRE est un groupe de conseil en immobilier d'entreprise dont le siège social se trouve à Dallas au Texas (États-Unis). Le groupe est coté à la bourse de New York, membre du Standard & Poor's 500, et classé dans le Fortune 500. La plus grande partie du chiffre d’affaires est réalisée aux États-Unis. En Europe, Londres et Paris sont les deux marchés dominants en termes de marché et de résultats.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "Real Estate Services",
+  "siege": "Dallas, United States",
+  "effectif": 155000,
+  "site": "https://www.cbre.com",
+  "dirigeant": "Mr. Robert E. Sulentic (CEO & Chairman of Board)",
+  "resume_en": "CBRE Group, Inc. operates as a commercial real estate services and investment company in the United States, the United Kingdom, and internationally. The company operates through Advisory Services, Building Operations and Experience, Project Management, and Real Estate Investments segments. The Advisory Services segment offers strategic advice and execution to owners, investors, and occupiers of real estate in connection with leasing of offices, and industrial and retail space; clients fully integrated property sales services under the CBRE Capital Markets brand; clients commercial mortgage and structured financing services; originates and sells commercial mortgage loans; property management services, such as marketing, building engineering, lease administration, accounting, investment reporting services, financial services on a contractual basis for owners of and investors in office, industrial, and retail properties; and valuation services that include market value appraisals, litigation support, discounted cash flow analyses, and feasibility studies, as well as consulting services, such as property condition reports, hotel advisory, and environmental consulting.",
+  "capitalisation": 38232117248,
+  "chiffre_affaires": 45006999552,
+  "ebitda": 2200000000,
+  "resultat_net": 1380999936,
+  "marge_nette": 0.03068,
+  "marge_operationnelle": 0.02557,
+  "croissance_ca": 0.127,
+  "croissance_bpa": 0.256,
+  "roe": 0.16184999,
+  "cours_ref": 132.66,
+  "objectif": 170.25,
+  "recommandation": "buy",
+  "nb_analystes": 12,
+  "dette_fp": 1.12726,
+  "per": 28.046513,
+  "per_prev": 14.929136,
+  "rendement_div": 0.0,
+  "beta": 1.19,
+  "devise_comptes": "USD"
+ }
+}

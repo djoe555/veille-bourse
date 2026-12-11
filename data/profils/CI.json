@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Cigna",
+  "url": "https://fr.wikipedia.org/wiki/Cigna",
+  "description_courte": "compagnie d'assurance américaine",
+  "langue": "fr",
+  "resume": "Cigna Corporation est une compagnie d'assurance américaine dont le siège social se trouve à Philadelphie (Pennsylvanie) dans le gratte-ciel Two Liberty Place. Elle fut fondée en 1982.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Healthcare Plans",
+  "siege": "Bloomfield, United States",
+  "effectif": 65669,
+  "site": "https://www.thecignagroup.com",
+  "dirigeant": "Mr. Brian Case Evanko C.F.A. (President, CEO & Director)",
+  "resume_en": "The Cigna Group, together with its subsidiaries, provides insurance and related products and services in the United States. It operates through two segments: Evernorth Health Services and Cigna Healthcare. The Evernorth Health Services segment includes Pharmacy Benefit Services and Specialty and Care Services, offering pharmacy benefit management, drug claim adjudication, retail pharmacy network administration, benefit design consultation, drug utilization review, drug formulary management, pharmacy benefits, home delivery pharmacy, specialty pharmacy, specialty pharmaceutical distribution, and clinical programs for whole-person health outcomes. The Cigna Healthcare segment comprises U.S. Healthcare and International Health, delivering comprehensive medical and coordinated solutions such as employer medical plans, individual and family plans, behavioral health, consumer health engagement, dental, pharmacy management, stop-loss insurance, global health care, and local health care solutions, as well as health care benefits for mobile individuals and employees of multinational organizations. The company offers other operations, including corporate-owned life insurance, reinsurance, and certain run-off and non-strategic businesses. The company distributes its products and services through brokers and consultants; directly to employers, unions and other groups, or individuals; and private and public exchanges.",
+  "capitalisation": 69904596992,
+  "chiffre_affaires": 286316986368,
+  "ebitda": 12743999488,
+  "resultat_net": 5990000128,
+  "marge_nette": 0.020920001,
+  "marge_operationnelle": 0.03785,
+  "croissance_ca": 0.056,
+  "croissance_bpa": -0.216,
+  "roe": 0.15648,
+  "cours_ref": 265.29,
+  "objectif": 342.2416,
+  "recommandation": "buy",
+  "nb_analystes": 25,
+  "dette_fp": 0.7122700000000001,
+  "per": 11.69709,
+  "per_prev": 7.9731293,
+  "rendement_div": 0.023080653,
+  "beta": 0.277,
+  "devise_comptes": "USD"
+ }
+}

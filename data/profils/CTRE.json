@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Healthcare Facilities",
+  "siege": "Dana Point, United States",
+  "effectif": 43,
+  "site": "https://www.caretrustreit.com",
+  "dirigeant": "Mr. David Matthew Sedgwick (CEO, President & Director)",
+  "resume_en": "CareTrust REIT, Inc. is a self-administered, publicly-traded real estate investment trust engaged in the ownership, acquisition, development and leasing of skilled nursing, seniors housing and other healthcare-related properties. With a portfolio of long-term net-leased properties spanning the United States and United Kingdom, and a growing portfolio of quality operators leasing them, CareTrust is pursuing both external and organic growth opportunities across the US and internationally. CareTrust REIT, Inc. was established in 2013 and was incorporated in Maryland.",
+  "capitalisation": 9894066176,
+  "chiffre_affaires": 615350016,
+  "ebitda": 527388992,
+  "resultat_net": 364408000,
+  "marge_nette": 0.59178,
+  "marge_operationnelle": 0.66172,
+  "croissance_ca": 0.332,
+  "croissance_bpa": -0.008,
+  "roe": 0.07716,
+  "cours_ref": 38.4,
+  "objectif": 43.21429,
+  "recommandation": "none",
+  "nb_analystes": 14,
+  "dette_fp": 0.38557,
+  "per": 24.4586,
+  "per_prev": 19.948053,
+  "rendement_div": 0.03908076,
+  "beta": 0.771,
+  "devise_comptes": "USD"
+ }
+}

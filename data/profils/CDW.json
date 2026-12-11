@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "CDW (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/CDW_(entreprise)",
+  "description_courte": "entreprise",
+  "langue": "fr",
+  "resume": "CDW (ou CDW Corporation) est une entreprise américaine, acteur mondial important dans fabrication et la commercialisation des ordinateurs. Elle est cotée au NASDAQ-100.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Information Technology Services",
+  "siege": "Vernon Hills, United States",
+  "effectif": 14800,
+  "site": "https://www.cdw.com",
+  "dirigeant": "Ms. Christine A. Leahy J.D. (Chair of the Board, President & CEO)",
+  "resume_en": "CDW Corporation provides information technology (IT) solutions in the United States, the United Kingdom, and Canada. It operates through three segments: Commercial, Government, and Education. The company offers discrete hardware and software products and services, as well as integrated IT solutions, including on-premise and cloud capabilities across hybrid infrastructure, digital experience, and security. It also provides hardware products comprising notebooks/mobile devices, tablets, network communications, collaboration hardware, data storage and servers, desktop computers, and other hardware; and software products, such as cloud solutions, software assurance, application suites, security, virtualization, collaboration and productivity applications, operating systems, and network management. In addition, the company offers advisory and design, software development, implementation, and managed services, as well as warranties. It serves business, government, education, and healthcare customers. The company was formerly known as CDW Computer Centers, Inc. and changed its name to CDW Corporation in June 2003. CDW Corporation was founded in 1984 and is based in Vernon Hills, Illinois.",
+  "capitalisation": 21417279488,
+  "chiffre_affaires": 24517500928,
+  "ebitda": 2099800064,
+  "resultat_net": 1099100032,
+  "marge_nette": 0.04483,
+  "marge_operationnelle": 0.07343,
+  "croissance_ca": 0.177,
+  "croissance_bpa": 0.113,
+  "roe": 0.42472,
+  "cours_ref": 171.6,
+  "objectif": 187.22221,
+  "recommandation": "buy",
+  "nb_analystes": 9,
+  "dette_fp": 2.9844799999999996,
+  "per": 20.0,
+  "per_prev": 13.78816,
+  "rendement_div": 0.013720259,
+  "beta": 0.876,
+  "devise_comptes": "USD"
+ }
+}

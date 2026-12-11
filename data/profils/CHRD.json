@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Chord Energy",
+  "url": "https://en.wikipedia.org/wiki/Chord_Energy",
+  "description_courte": "US Energy Company",
+  "langue": "en",
+  "resume": "Chord Energy Corporation is a company engaged in hydrocarbon exploration and hydraulic fracturing in the Williston Basin in North Dakota and Montana. It is organized in Delaware and headquartered in Houston, Texas, with an office in Williston, North Dakota. The company was formerly known as Oasis Petroleum. As of December 31, 2024, the company had proved reserves of 883 million barrels of oil equivalent (5.40×109 GJ), of which 57% was petroleum, 19% was natural gas liquids, and 24% was natural gas.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas E&P",
+  "siege": "Houston, United States",
+  "effectif": 676,
+  "site": "https://www.chordenergy.com",
+  "dirigeant": "Mr. Michael H. Lou (President, CEO & Director)",
+  "resume_en": "Chord Energy Corporation operates as an independent exploration and production company in the United States. The company engages in the acquisition, exploration, development and production of crude oil, natural gas, and natural gas liquids in the Williston Basin. It sells its products to refiners, marketers, and other purchasers that have access to pipeline and rail facilities. The company was formerly known as Oasis Petroleum Inc. and changed its name to Chord Energy Corporation in July 2022. Chord Energy Corporation was founded in 2007 and is headquartered in Houston, Texas.",
+  "capitalisation": 6590992896,
+  "chiffre_affaires": 6316477952,
+  "ebitda": 2748144128,
+  "resultat_net": 892859008,
+  "marge_nette": 0.14245,
+  "marge_operationnelle": 0.18927,
+  "croissance_ca": 0.29,
+  "croissance_bpa": 0.456,
+  "roe": 0.11013,
+  "cours_ref": 123.93,
+  "objectif": 177.0625,
+  "recommandation": "buy",
+  "nb_analystes": 16,
+  "dette_fp": 0.18222000000000002,
+  "per": 7.7747808,
+  "per_prev": 5.715999,
+  "rendement_div": 0.040539484,
+  "beta": 0.398,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Cytokinetics",
+  "url": "https://en.wikipedia.org/wiki/Cytokinetics",
+  "description_courte": "California-based biopharmaceutical company",
+  "langue": "en",
+  "resume": "Cytokinetics, Incorporated, is a biopharmaceutical company based in South San Francisco, California, that develops muscle activators and muscle inhibitors as potential treatments for people with diseases characterized by impaired or declining muscle function.",
+  "activites": [
+   {
+    "titre": "Products",
+    "texte": "Omecamtiv mecarbil is a cardiac muscle activator for the potential treatment of heart failure. In May 2020, omecamtiv mecarbil was granted fast track designation by the FDA for the treatment of chronic HF with reduced ejection fraction. Amgen purchased an option on omecamtiv mecarbil in 2006, and the two companies extended their partnership several times. In June 2013, Cytokinetics and Amgen expanded their licensing deal for omecamtiv mecarbil to include Japan. In November 2020 Amgen elected to terminate the collaboration, effective May 20, 2021, and Cytokinetics regained worldwide rights to develop and commercialize omecamtiv mecarbil. Reldesemtiv (previously known as CK-2127107) is a next-generation fast skeletal muscle troponin activator (FSTA) that has undergone clinical trials for ALS."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Biotechnology",
+  "siege": "South San Francisco, United States",
+  "effectif": 673,
+  "site": "https://www.cytokinetics.com",
+  "dirigeant": "Mr. Robert I. Blum (CEO, President & Director)",
+  "resume_en": "Cytokinetics, Incorporated, a biopharmaceutical company, focuses on discovering, developing, and commercializing novel muscle activators and muscle inhibitors as potential treatments for debilitating diseases in the United States. The company markets MYQORZO, a novel, oral, and small molecule cardiac myosin inhibitor for the treatment of symptomatic oHCM. It also develops Aficamten, a novel, oral, and small molecule cardiac myosin inhibitor for the treatment of HCM; and omecamtiv mecarbil, a potential treatment across the continuum of care in heart failure with severely reduced ejection fraction. In addition, the company is involved in developing and Ulacamten, a novel, selective, oral, and small molecule cardiac myosin inhibitor designed to reduce the hypercontractility associated with heart failure with preserved ejection fraction in Phase 1 clinical trials; and CK-089, a fast skeletal muscle troponin activator in Phase 1 clinical trials. Cytokinetics, Incorporated was incorporated in 1997 and is headquartered in South San Francisco, California.",
+  "capitalisation": 7288350720,
+  "chiffre_affaires": 113291000,
+  "ebitda": -694726016,
+  "resultat_net": -777892992,
+  "marge_nette": 0.0,
+  "marge_operationnelle": -6.25155,
+  "croissance_ca": 23.565,
+  "cours_ref": 52.32,
+  "objectif": 107.22222,
+  "recommandation": "buy",
+  "nb_analystes": 18,
+  "per_prev": -12.396577,
+  "rendement_div": 0.0,
+  "beta": 0.484,
+  "devise_comptes": "USD"
+ }
+}

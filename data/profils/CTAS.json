@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Cintas",
+  "url": "https://fr.wikipedia.org/wiki/Cintas",
+  "description_courte": "entreprise étasunienne",
+  "langue": "fr",
+  "resume": "Cintas est une entreprise américaine qui fait partie de l'indice NASDAQ-100. Elle est spécialisée dans la production d'uniforme, de matériel de sécurité et d'hygiène.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Business Services",
+  "siege": "Cincinnati, United States",
+  "effectif": 48100,
+  "site": "https://www.cintas.com",
+  "dirigeant": "Mr. Todd M. Schneider (CEO & Director)",
+  "resume_en": "Cintas Corporation provides corporate identity uniforms and other garments in the United States, Canada, and Latin America. It operates through Uniform Rental and Facility Services, First Aid and Safety Services, and All Other segments. The company offers rental and servicing of uniforms and other garments, including flame resistant clothing, mats, mops and shop towels, and other ancillary items. It also provides restroom cleaning services and supplies; and sells uniforms from catalogs. In addition, the company offers first aid and safety products and services; workplace water services; and fire protection products and services. Further, it provides automated external defibrillators; eye-wash stations; safety training; fire extinguishers; sprinkler systems; and alarm services. The company sells its products and services through its distribution network and local delivery routes, or local representatives to small service and manufacturing companies, as well as major corporations. It serves gaming, hospitality, healthcare, automotive, government, education, pharmaceutical, manufacturing, skilled trades, and food processing industries. The company was founded in 1929 and is based in Cincinnati, Ohio.",
+  "capitalisation": 87475650560,
+  "chiffre_affaires": 11560620032,
+  "ebitda": 3104722944,
+  "resultat_net": 2054306944,
+  "marge_nette": 0.17824,
+  "marge_operationnelle": 0.23615,
+  "croissance_ca": 0.109,
+  "croissance_bpa": 0.133,
+  "roe": 0.41375,
+  "cours_ref": 220.3,
+  "objectif": 219.5625,
+  "recommandation": "buy",
+  "nb_analystes": 16,
+  "dette_fp": 0.52096,
+  "per": 43.797215,
+  "per_prev": 35.757412,
+  "rendement_div": 0.008347468,
+  "beta": 0.841,
+  "devise_comptes": "USD"
+ }
+}

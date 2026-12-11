@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Bunge Global",
+  "url": "https://en.wikipedia.org/wiki/Bunge_Global",
+  "description_courte": "Swiss-domiciled agribusiness company",
+  "langue": "en",
+  "resume": "Bunge Global SA (BUN-ghee) is a global agribusiness and food company, incorporated in Geneva, Switzerland, and headquartered in St. Louis, Missouri, United States. As well as being an international soybean exporter, it is also involved in food processing, grain trading, and fertilizer. It competes with Archer Daniels Midland, Cargill and Louis Dreyfus. The company has approximately 23,000 employees in 40 countries.",
+  "activites": [
+   {
+    "titre": "Products",
+    "texte": "The company's operations include: originating oilseeds and grains from the world's primary growing regions and transporting them to customers worldwide; crushing oilseeds to make meal for the livestock industry and oil for the food processing, food service and biofuel industries; producing bottled oils, mayonnaise, margarines and other food products for consumers; crushing sugarcane to make sugar, ethanol and electricity; milling wheat and corn for food processors, bakeries, brewers and other commercial customers; and selling fertilizer to farmers."
+   },
+   {
+    "titre": "Biofuel production",
+    "texte": "In November 2005, Bunge created a Europe production joint venture biodiesel with French company KBBV and Diester Industrie. The new company received the name Diester Industrie International. The joint venture will produce biodiesel in Germany, Austria and Italy. The total capacity of the plants will reach 430 thousand tons biodiesel per year."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Farm Products",
+  "siege": "Chesterfield, United States",
+  "effectif": 34000,
+  "site": "https://www.bunge.com",
+  "dirigeant": "Mr. Gregory A. Heckman (CEO & Director)",
+  "resume_en": "Bunge Global SA operates as an agribusiness and food company worldwide. It operates through four segments: Soybean Processing and Refining, Softseed Processing and Refining, Other Oilseeds Processing and Refining, and Grain Merchandising and Milling. The Soybean Processing and Refining segment is involved in the purchase, storage, transportation, processing, distribution, refining, marketing, and sale of soybeans and soybean related products, as well as biodiesel and fertilizer production and distribution for the food, animal feed and biofuel industries. The Softseed Processing and Refining segment is involved in the purchase, storage, transportation, processing, distribution, refining, marketing, and sale of softseeds and softseed related products, as well as biodiesel production and distribution. The Other Oilseeds Processing and Refining Segment is involved in products of a specialty nature, including the purchase, storage, transportation, processing, distribution, refining, marketing, and sale of these related products. The Grain Merchandising and Milling segment is involved in the purchase, storage, transportation, distribution, and marketing of commodities primarily consisting of corn, wheat, barley, cotton, pulses, and sugar; milling of wheat and sugar; and related services including ocean freight and financial services. Bunge Global SA was founded in 1818 and is headquartered in Chesterfield, Missouri.",
+  "capitalisation": 17333159936,
+  "chiffre_affaires": 93468000256,
+  "ebitda": 3471000064,
+  "resultat_net": 1159000064,
+  "marge_nette": 0.0124,
+  "marge_operationnelle": 0.02678,
+  "croissance_ca": 0.074,
+  "croissance_bpa": 0.947,
+  "roe": 0.0692,
+  "cours_ref": 90.21,
+  "objectif": 137.55556,
+  "recommandation": "buy",
+  "nb_analystes": 9,
+  "dette_fp": 1.04737,
+  "per": 15.661458,
+  "per_prev": 8.239387,
+  "rendement_div": 0.03245574,
+  "beta": 0.696,
+  "devise_comptes": "USD"
+ }
+}

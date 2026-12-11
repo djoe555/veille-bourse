@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "DuPont",
+  "url": "https://fr.wikipedia.org/wiki/DuPont",
+  "description_courte": "groupe chimico-industriel américain",
+  "langue": "fr",
+  "resume": "DuPont de Nemours, aussi connue sous le nom « DuPont », est une entreprise américaine issue de la fusion entre Dow Chemical et E.I. du Pont de Nemours et compagnie le 1er septembre 2017. E.I. du Pont de Nemours et compagnie est fondée en juillet 1802 à Wilmington, dans le Delaware, par le chimiste franco-américain Éleuthère Irénée du Pont de Nemours. À l'origine une usine de fabrication de poudre à canon, DuPont est devenu l'un des plus grands groupes industriels de chimie. Au cours du XXe siècle, elle a été pionnière dans la révolution des « matières plastiques », avec la découverte du nylon, puis en développant d'autres matériaux polymères tels que le Néoprène, le Téflon, le Kevlar ou le Lycra. Pendant la Seconde Guerre mondiale, DuPont développe une expérience dans le nucléaire en construisant l'usine de production de plutonium sur le complexe nucléaire de Hanford pour le projet Manhattan. Elle construit par la suite le complexe nucléaire de Savannah River Site.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "DuPont est une firme commerciale transnationale. Elle emploie 65 000 personnes dans le monde et est la 237e plus grande société aux États-Unis. L'activité de DuPont est organisée en cinq branches : électronique et technologies de communication, matériaux d'exécution, enduits et technologies de couleur, sûreté et protection, et agriculture et nutrition."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Specialty Chemicals",
+  "siege": "Wilmington, United States",
+  "effectif": 15000,
+  "site": "https://www.dupont.com",
+  "dirigeant": "Ms. Lori D. Koch (CEO & Director)",
+  "resume_en": "DuPont de Nemours, Inc. provides technology-based materials and solutions in the United States, Canada, the Asia Pacific, Latin America, Europe, the Middle East, and Africa. It operates through two segments, Healthcare & Water Technologies and Diversified Industrials. The company offers specialty components for medical devices, packaging and garments, and protective suits under the brand TYVEK; provides water filtration and separation solutions, including elements, modules, and systems serving primarily industrial wastewater and energy markets, municipal and desalination applications, and life sciences and specialty sectors. It also offers AMBERLITE ion exchange resins, FILMTEC reverse osmosis and nanofiltration elements, and INGE and ITEGRATEC ultrafiltration modules. In addition, the company offers engineered products and integrated solutions for the non-residential, residential, and repair-and-remodel construction markets, includes TYVEK house wrap, STYROFOAM insulation, and CORIAN solid surface. Further, it engages in the design and production of engineered components, systems, and process solutions used in OEM and operational applications, such as automotive, aerospace, printing, and packaging. Additionally, the company offers Vespel shapes and parts, MOLYKOTE specialty lubricants, BETAFORCE and BETASEAL structural adhesives, and Cyrel flexographic printing plates.",
+  "capitalisation": 20152866816,
+  "chiffre_affaires": 7061000192,
+  "ebitda": 1639000064,
+  "resultat_net": 388000000,
+  "marge_nette": 0.042630002,
+  "marge_operationnelle": 0.14389,
+  "croissance_ca": 0.041,
+  "roe": 0.02182,
+  "cours_ref": 152.06,
+  "objectif": 172.94118,
+  "recommandation": "buy",
+  "nb_analystes": 17,
+  "dette_fp": 0.23229,
+  "per": 51.89761,
+  "per_prev": 18.565298,
+  "rendement_div": 0.015057407,
+  "beta": 1.045,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Dropbox",
+  "url": "https://en.wikipedia.org/wiki/Dropbox",
+  "description_courte": "Cloud storage and file synchronization service",
+  "langue": "en",
+  "resume": "Dropbox is a file hosting service operated by the American company Dropbox, Inc., headquartered in San Francisco, California, that offers cloud storage, file synchronization, personal cloud, and client software. Dropbox was founded in 2007 by MIT students Drew Houston and Arash Ferdowsi as a startup company, with initial funding from seed accelerator Y Combinator. Dropbox has experienced criticism and generated controversy for issues including security breaches and privacy concerns.",
+  "activites": [
+   {
+    "titre": "Business model",
+    "texte": "Dropbox uses a freemium business model, where users are offered a free account with a set storage size, with paid subscriptions available that offer more capacity and additional features. Accordingly, Dropbox's revenue is a product of how many users they can convert to their paid services. Dropbox Basic users are given two gigabytes of free storage space. This can be expanded through referrals; users recommend the service to other people, and if those people start using the service, the user is awarded additional 500 megabytes of storage space. Dropbox Basic users can earn up to 16 gigabytes through the referral program. The Dropbox Plus subscription (named Dropbox Pro prior to March 2017) gives users 2 terabytes of storage space, as well as additional features, including: Advanced sharing controls: When sharing a link to a file or folder, users can set passwords and expiration limits."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Infrastructure",
+  "siege": "San Francisco, United States",
+  "effectif": 2113,
+  "site": "https://www.dropbox.com",
+  "dirigeant": "Mr. Andrew W. Houston (Co-Founder, Co-CEO & Chairman)",
+  "resume_en": "Dropbox, Inc. provides a content collaboration platform in the United States and internationally. The company's platform enables individuals, families, teams, and organizations to collaborate for free through its website or app, or through a paid subscription plan for premium features. Its platform consists of various elements, such as unified home for content, global sharing network, and product experiences and integrations. The company serves customers in the professional services, technology, media, education, industrial, consumer and retail, and financial services industries. The company was formerly known as Evenflow, Inc. and changed its name to Dropbox, Inc. in October 2009. Dropbox, Inc. was incorporated in 2007 and is headquartered in San Francisco, California.",
+  "capitalisation": 7976506368,
+  "chiffre_affaires": 2534500096,
+  "ebitda": 826300032,
+  "resultat_net": 435100000,
+  "marge_nette": 0.17167,
+  "marge_operationnelle": 0.26625,
+  "croissance_ca": 0.005,
+  "croissance_bpa": 0.106,
+  "cours_ref": 37.05,
+  "objectif": 35.0,
+  "recommandation": "hold",
+  "nb_analystes": 6,
+  "per": 20.027027,
+  "per_prev": 10.956481,
+  "rendement_div": 0.0,
+  "beta": 0.588,
+  "devise_comptes": "USD"
+ }
+}

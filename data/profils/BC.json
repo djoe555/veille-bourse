@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Brunswick Corporation",
+  "url": "https://en.wikipedia.org/wiki/Brunswick_Corporation",
+  "description_courte": "American corporation",
+  "langue": "en",
+  "resume": "Brunswick Corporation, formerly known as the Brunswick-Balke-Collender Company, is an American corporation that has developed, manufactured, and sold a wide variety of products since 1845. As of 2024, Brunswick has more than 13,000 employees in 24 countries and sales of US$5.2 billion. Its brands include Mercury Marine. Its headquarters is in the northern Chicago suburb of Mettawa, Illinois.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Recreational Vehicles",
+  "siege": "Mettawa, United States",
+  "effectif": 14000,
+  "site": "https://www.brunswick.com",
+  "dirigeant": "Mr. David M. Foulkes (CEO & Chairman)",
+  "resume_en": "Brunswick Corporation designs, manufactures, and markets recreation products in the United States, Europe, the Asia-Pacific, Canada, and internationally. The company operates through four segments: Propulsion, Engine P&A, Navico Group, and Boat. The Propulsion segment provides outboard, sterndrive, inboard engines, propulsion-related controls, rigging, and propellers for boat builders through marine retail dealers under the Mercury, Mercury MerCruiser, Mariner, Mercury Racing, Mercury Diesel, Avator, and Fliteboard brands. The Engine P&A segment offers engine parts and consumables, electrical products, boat parts and systems, and engine oils and lubricants through aftermarket retailers, dealers, distributors, and original equipment manufacturers for marine and non-marine markets under the Mercury, Mercury Precision Parts, Quicksilver, and Seachoice brands; and distributes marine parts and accessories. The Navico Group segment provides products and systems for the marine, recreational vehicle (RV), specialty vehicle, mobile, and industrial markets, as well as aftermarket channels; and marine electronics, sensors, control systems, instruments, power systems, and general accessories under the Ancor, Attwood, B&G, BEP, Blue Sea Systems, C-MAP, CZone, Lenco, Lowrance, Marinco, Mastervolt, MotorGuide, Progressive Industries, ProMariner, Simrad, and Whale brand names.",
+  "capitalisation": 4491563520,
+  "chiffre_affaires": 5723599872,
+  "ebitda": 633299968,
+  "resultat_net": 213400000,
+  "marge_nette": 0.03688,
+  "marge_operationnelle": 0.058790002,
+  "croissance_ca": 0.069,
+  "roe": 0.12839,
+  "cours_ref": 69.93,
+  "objectif": 88.125,
+  "recommandation": "buy",
+  "nb_analystes": 16,
+  "dette_fp": 1.3010499999999998,
+  "per": 21.516924,
+  "per_prev": 12.8505745,
+  "rendement_div": 0.023777174,
+  "beta": 1.388,
+  "devise_comptes": "USD"
+ }
+}

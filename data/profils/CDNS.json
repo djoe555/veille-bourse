@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Cadence Design Systems",
+  "url": "https://fr.wikipedia.org/wiki/Cadence_Design_Systems",
+  "description_courte": "enterprise",
+  "langue": "fr",
+  "resume": "Cadence Design Systems est une entreprise américaine d'informatique, qui fait partie de l'indice NASDAQ-100. Actuellement, l'entreprise produit des logiciels et du matériel destinés à la conception de produits tels que des circuits intégrés, des systèmes sur puce (SoC) et des cartes de circuits imprimés, tout en développant des applications et des kits d'outils de modélisation moléculaire à grande échelle pour les concepteurs de médicaments pharmaceutiques. L'entreprise concède également des licences de propriété intellectuelle pour les secteurs de l'électronique, de l'aérospatiale, de la défense et de l'automobile.",
+  "activites": [
+   {
+    "titre": "Produits",
+    "texte": "Cadence Design Systems propose une gamme d'outils destinés à la conception, la vérification et l'analyse de systèmes électroniques, notamment des circuits intégrés (CI), des cartes de circuits imprimés (PCB) et des assemblages électroniques complets. Ses produits répondent aux besoins de secteurs tels que les semi-conducteurs, l'automobile, l'aérospatiale, les télécommunications et l'électronique grand public. L'entreprise fournit des outils pour la conception de circuits intégrés, à la fois personnalisés et numériques. Ces outils permettent la capture de schémas, la mise en page et l'implémentation physique, en veillant à ce que les conceptions respectent les spécifications en termes de performance, de puissance et d'espace."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Application",
+  "siege": "San Jose, United States",
+  "effectif": 13800,
+  "site": "https://www.cadence.com",
+  "dirigeant": "Dr. Anirudh  Devgan Ph.D. (CEO, President & Director)",
+  "resume_en": "Cadence Design Systems, Inc. develops computational, AI-driven software, hardware, and silicon intellectual property products and solutions. The company offers functional verification services, such as Jasper, a formal verification platform; Xcelium, a parallel logic simulation platform; Verisium, a generative AI solution; Palladium, an enterprise emulation platform; and Protium, a prototyping platform for chip verification, as well as digital IC design and sign off products, including Innovus platform; and custom IC design and simulation product include Virtuoso, a platform to design and verify analog. It also provides Xcelium logic simulator and other front-end verification and virtual prototyping technologies; controllers and physical interfaces; PCI Express, universal accelerator and compute express links, and multiple memory interfaces; and Tensilica, a digital signal processor. In addition, the company's design IP portfolio includes serializer/deserializer, peripheral component interconnect, USB, and other standard protocols; and Secure-IC, a solution for embedded security IP.",
+  "capitalisation": 81581105152,
+  "chiffre_affaires": 6132096000,
+  "ebitda": 2220476928,
+  "resultat_net": 1380619008,
+  "marge_nette": 0.22514999,
+  "marge_operationnelle": 0.29937,
+  "croissance_ca": 0.22,
+  "croissance_bpa": 0.0,
+  "roe": 0.22869,
+  "cours_ref": 297.33,
+  "objectif": 411.36792,
+  "recommandation": "strong_buy",
+  "nb_analystes": 24,
+  "dette_fp": 0.40908,
+  "per": 59.11133,
+  "per_prev": 30.158628,
+  "rendement_div": 0.0,
+  "beta": 1.114,
+  "devise_comptes": "USD"
+ }
+}

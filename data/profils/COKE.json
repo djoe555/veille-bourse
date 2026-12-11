@@ -1,0 +1,41 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Coca-Cola",
+  "url": "https://fr.wikipedia.org/wiki/Coca-Cola",
+  "description_courte": "marque de soda du groupe Coca-Cola",
+  "langue": "fr",
+  "resume": "Coca-Cola, parfois abrégé Coca ou Cola dans les pays francophones ou Coke en Amérique du Nord et dans certains pays européens et africains, est une marque américaine de soda de type cola fabriquée par The Coca-Cola Company. Cette marque a été déposée en 1886. Ce nom provient de deux ingrédients utilisés pour sa composition originelle : la feuille de coca et la noix de kola.",
+  "activites": [
+   {
+    "titre": "Description du produit",
+    "texte": "La formule du Coca-Cola actuelle n'est pas communiquée par la firme au nom du secret industriel. Celle de Pemberton, ayant fait l'objet d'un brevet, est en revanche maintenant dans le domaine public, bien qu'interdite de fabrication compte tenu de ses ingrédients. La firme, depuis sa création, entretient un certain mystère sur sa recette. Le document repose depuis 2011 dans le musée de l'entreprise, World of Coca-Cola, situé à Atlanta."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Beverages - Non-Alcoholic",
+  "siege": "Charlotte, United States",
+  "effectif": 15000,
+  "site": "https://www.cokeconsolidated.com",
+  "dirigeant": "Mr. J. Frank Harrison III (Chairman & CEO)",
+  "resume_en": "Coca-Cola Consolidated, Inc., together with its subsidiaries, manufactures, markets, and distributes nonalcoholic beverages in the United States. It operates through Nonalcoholic Beverages and All Other segments. The company offers sparkling beverages; still beverages, including energy products; noncarbonated beverages, such as bottled water, ready to drink coffee and tea, enhanced water, juices, and sports drinks. It also sells its products to other Coca-Cola bottlers; and post-mix products that are dispensed through equipment, which mix the fountain syrups with carbonated or still water enabling fountain retailers to sell finished products to consumers in cups or glasses. In addition, the company manufactures and distributes various other beverage brands comprising Dr Pepper and Monster Energy. It sells and distributes its products directly to customers, including grocery stores, mass merchandise stores, club stores, convenience stores and drug stores, restaurants, schools, amusement parks, and recreational facilities, as well as vending machine outlets. The company was formerly known as Coca-Cola Bottling Co. Consolidated and changed its name to Coca-Cola Consolidated, Inc. in January 2019. Coca-Cola Consolidated, Inc. was founded in 1902 and is headquartered in Charlotte, North Carolina.",
+  "capitalisation": 13778144256,
+  "chiffre_affaires": 7792872960,
+  "ebitda": 1247176960,
+  "resultat_net": 583486016,
+  "marge_nette": 0.07487,
+  "marge_operationnelle": 0.1308,
+  "croissance_ca": 0.054,
+  "croissance_bpa": 0.61,
+  "roe": 0.90033996,
+  "cours_ref": 206.99,
+  "recommandation": "none",
+  "per": 24.2946,
+  "per_prev": 5.315614,
+  "rendement_div": 0.004611057,
+  "beta": 0.599,
+  "devise_comptes": "USD"
+ }
+}

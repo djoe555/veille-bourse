@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Capital One",
+  "url": "https://fr.wikipedia.org/wiki/Capital_One",
+  "description_courte": "entreprise financière américaine",
+  "langue": "fr",
+  "resume": "Capital One Financial Corporation est une banque dont le siège social est situé à Richmond dans l'État de Virginie aux États-Unis. Capital One est spécialisée dans la vente de crédit à la consommation, immobilier et dans la gestion des cartes de crédit. Depuis 2012, elle est devenue le sponsor de la Coupe de la Ligue anglaise de football rebaptisée Capital One Cup. Capital One est le cinquième plus grand fournisseur de cartes de crédit au monde, et la 11e plus grande banque des États-Unis.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Credit Services",
+  "siege": "McLean, United States",
+  "effectif": 77500,
+  "site": "https://www.capitalone.com",
+  "dirigeant": "Mr. Richard D. Fairbank (Founder, Chairman, CEO & President)",
+  "resume_en": "Capital One Financial Corporation operates as the financial services holding company for the Capital One, National Association, which engages in the provision of various financial products and services in the United States, Canada, and the United Kingdom. It operates through three segments: Credit Card, Consumer Banking, and Commercial Banking. The company accepts checking accounts, money market deposits, negotiable order of withdrawals, savings deposits, time deposits, and sweep accounts. Its loan products include credit card and personal loans; auto and retail banking loans; and commercial and multifamily real estate, and commercial and industrial loans. The company offers credit and debit card products; bank lending; and provides advisory, capital markets, net interchange, treasury management, and depository services. It serves consumers, small businesses, and commercial clients through digital channels, branches, cafés, and other distribution channels located in New York, Louisiana, Texas, Maryland, Virginia, New Jersey, and the District of Columbia. Capital One Financial Corporation was founded in 1988 and is headquartered in McLean, Virginia.",
+  "capitalisation": 102260637696,
+  "chiffre_affaires": 48893001728,
+  "resultat_net": 10129000448,
+  "marge_nette": 0.22226,
+  "marge_operationnelle": 0.31129,
+  "croissance_ca": 0.062,
+  "croissance_bpa": 0.162,
+  "roe": 0.09392,
+  "cours_ref": 170.0,
+  "objectif": 250.60727,
+  "recommandation": "strong_buy",
+  "nb_analystes": 22,
+  "per": 10.565569,
+  "per_prev": 7.120025,
+  "rendement_div": 0.018426811,
+  "beta": 1.112,
+  "devise_comptes": "USD"
+ }
+}

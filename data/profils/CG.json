@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Carlyle Group",
+  "url": "https://fr.wikipedia.org/wiki/Carlyle_Group",
+  "description_courte": "entreprise américaine de gestion d'actifs",
+  "langue": "fr",
+  "resume": "Le Groupe Carlyle ou The Carlyle Group est une société de gestion d'actifs mondiaux américaine fondée en 1987 spécialisée dans le capital-investissement. Basé à Washington, le groupe investit dans de nombreux domaines d'activités, comme l'aéronautique, la défense, l'industrie automobile et des transports, l'énergie, les télécommunications et les médias. Via sa filiale AlpInvest, il opère quatre métiers différents : le capital-investissement, l'immobilier, les stratégies de marché et les fonds de fonds. Ses investissements sont essentiellement situés en Amérique du Nord, en Europe et en Asie du Sud-Est. Dans son rapport annuel de 2010, le groupe déclare pour plus de 150 milliards de $ d'actifs en gestion diversifiée sur plus de 84 fonds distincts. Il possède 89,3 milliards de dollars de capitaux propres et il emploie 1 000 personnes dont la moitié de professionnels de l'investissement dans 21 pays. Les différentes entreprises de son portefeuille emploient au total plus de 415 000 personnes dans le monde et Carlyle a environ 1 300 investisseurs répartis dans 71 pays à travers le monde. En 2010, le Financial Times proclame le Groupe Carlyle société d'investissement de l'année.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Asset Management",
+  "siege": "Washington, United States",
+  "effectif": 2500,
+  "site": "https://www.carlyle.com",
+  "dirigeant": "Mr. Harvey Mitchell Schwartz (Partner, CEO & Director)",
+  "resume_en": "The Carlyle Group Inc. is an investment firm specializing in direct and fund of fund investments. Within direct investments, it specializes in management-led/ Leveraged buyouts, privatizations, divestitures, strategic minority equity investments, structured credit, global distressed and corporate opportunities, small and middle market, equity private placements, consolidations and buildups, senior debt, mezzanine and leveraged finance, and venture and growth capital financings, seed/startup, early venture, emerging growth, turnaround, mid venture, late venture, PIPES, recapitalization. The firm invests across four segments which include Corporate Private Equity, Real Assets, Global Market Strategies, and Solutions. The firm typically invests in industrial, agribusiness, ecological sector, fintech, airports, parking, Plastics, Rubber, diversified natural resources, minerals, farming, aerospace, defense, automotive, consumer, retail, industrial, infrastructure, energy, power, healthcare, software, software enabled services, semiconductors, communications infrastructure, financial technology, utilities, gaming, systems and related supply chain, electronic systems, systems, oil and gas, processing facilities, power generation assets, technology, systems, real estate, financial services, transportation, business services, telecommunications, media, and logistics sectors.",
+  "capitalisation": 13254108160,
+  "chiffre_affaires": 2773499904,
+  "resultat_net": 355300000,
+  "marge_nette": 0.12810999,
+  "marge_operationnelle": 0.21586001,
+  "croissance_ca": -0.185,
+  "roe": 0.05231,
+  "cours_ref": 37.45,
+  "objectif": 49.10526,
+  "recommandation": "buy",
+  "nb_analystes": 19,
+  "dette_fp": 2.29961,
+  "per": 39.421055,
+  "per_prev": 7.742226,
+  "rendement_div": 0.035478964,
+  "beta": 1.804,
+  "devise_comptes": "USD"
+ }
+}

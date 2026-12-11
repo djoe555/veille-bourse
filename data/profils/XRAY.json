@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Dentsply Sirona",
+  "url": "https://fr.wikipedia.org/wiki/Dentsply_Sirona",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Dentsply Sirona est une entreprise américaine de matériel dentaire.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Instruments & Supplies",
+  "siege": "Charlotte, United States",
+  "effectif": 14000,
+  "site": "https://www.dentsplysirona.com",
+  "dirigeant": "Mr. Daniel T. Scavilla (President, CEO, Interim Principal Financial Officer & Director)",
+  "resume_en": "DENTSPLY SIRONA Inc. develops, manufactures, and markets dental equipment supported by cloud-enabled solutions, dental products, and healthcare consumable products in urology and enterology worldwide. It operates through four segments: Connected Technology Solutions, Essential Dental Solutions, Orthodontic and Implant Solutions, and Wellspect Healthcare. The Connected Technology Solutions segment offers imaging equipment, motorized dental handpieces, treatment centers, and other instruments; and intraoral scanners, 3-D printers, and mills, as well as CEREC, a full-chairside economical restoration of esthetic ceramic dentistry offering. The Essential Dental Solutions segment provides motorized endodontic handpieces, files, sealers, irrigation needles, and other tools for root canal procedures; restorative products; curing light and dental diagnostic systems; ultrasonic scalers and polishers; and dental anesthetics, prophylaxis paste, dental sealants, and impression materials.",
+  "capitalisation": 1545598720,
+  "chiffre_affaires": 3575000064,
+  "ebitda": 506000000,
+  "resultat_net": -121000000,
+  "marge_nette": -0.03385,
+  "marge_operationnelle": 0.04671,
+  "croissance_ca": -0.075,
+  "roe": -0.086160004,
+  "cours_ref": 7.8,
+  "objectif": 10.76667,
+  "recommandation": "none",
+  "nb_analystes": 15,
+  "dette_fp": 1.7023599999999999,
+  "per_prev": 6.378021,
+  "rendement_div": 0.01907032,
+  "beta": 0.855,
+  "devise_comptes": "USD"
+ }
+}

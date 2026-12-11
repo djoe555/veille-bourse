@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Specialty Retail",
+  "siege": "Ankeny, United States",
+  "effectif": 23490,
+  "site": "https://www.caseys.com",
+  "dirigeant": "Mr. Darren M. Rebelez (President, CEO & Board Chair)",
+  "resume_en": "Casey's General Stores, Inc., together with its subsidiaries, operates convenience stores under the Casey's and Casey's General Store names in the United States. Its stores offer pizza, donuts, hot breakfast items, and sandwiches; and beverages, tobacco and nicotine products. The company's stores also provide soft drinks, energy, water, sports drinks, juices, coffee, and tea and dairy products; beer, wine, and spirits; snacks, candy, packaged bakery, and other food items; ice, ice cream, meals, and appetizers; health and beauty aids, automotive products, electronic accessories, and housewares. In addition, its stores offer motor fuel for sale on a self-service basis; gasoline and diesel fuel; and ATM, lotto/lottery, and prepaid cards, as well as car wash services. The company also operates distribution centers. Casey's General Stores, Inc. was founded in 1959 and is headquartered in Ankeny, Iowa.",
+  "capitalisation": 27346589696,
+  "chiffre_affaires": 20045322240,
+  "ebitda": 1589842944,
+  "resultat_net": 787049984,
+  "marge_nette": 0.03926,
+  "marge_operationnelle": 0.05613,
+  "croissance_ca": 0.305,
+  "croissance_bpa": 0.076,
+  "roe": 0.19522,
+  "cours_ref": 741.32,
+  "objectif": 785.86365,
+  "recommandation": "buy",
+  "nb_analystes": 22,
+  "dette_fp": 0.67759,
+  "per": 34.177963,
+  "per_prev": 31.10472,
+  "rendement_div": 0.0033066366,
+  "beta": 0.585,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Datadog",
+  "url": "https://fr.wikipedia.org/wiki/Datadog",
+  "description_courte": "société américaine d'informatique nuagique",
+  "langue": "fr",
+  "resume": "Datadog est une société américaine d'informatique éditrice de logiciels en cloud, fondée en 2010. Elle propose un service de surveillance d'applications cloud, de serveurs, de bases de données, d'outils et services, grâce à une plateforme d'analyse de données commercialisée en tant que logiciel à la demande. Fondée et basée à New York, l'entreprise est une entité cotée en bourse sur le Nasdaq. En 2024, Datadog compte différents clients dans le monde, tels que Uber, Samsung, SNCF, Toyota ou encore Siemens.",
+  "activites": [
+   {
+    "titre": "Produits et Technologies",
+    "texte": "Datadog propose une gamme de services de surveillance pour aider les équipes d'ingénierie à gérer efficacement leurs environnements cloud ou hybrides. Ces services incluent la surveillance des infrastructures, la surveillance des performances réseau, la surveillance des appareils réseau et la gestion des coûts cloud, permettant aux entreprises de maintenir la fiabilité, la performance et la rentabilité de leurs infrastructures et applications informatiques."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Application",
+  "siege": "New York, United States",
+  "effectif": 8100,
+  "site": "https://www.datadoghq.com",
+  "dirigeant": "Mr. Olivier  Pomel (Co-Founder, CEO & Director)",
+  "resume_en": "Datadog, Inc. operates an observability and security platform for cloud applications in the United States and internationally. The company's products comprise infrastructure and application performance monitoring, log management, observability pipelines, synthetics, real user monitoring, product analytics, continuous profiler, database monitoring, data observability, LLM observability, error tracking, network monitoring, incident response, workflow automation and App builder, event management, bits AI SRE, cloud cost management, cloud security, code security, cloud SIEM, threat management, sensitive data scanner, and CI visibility. Datadog, Inc. was incorporated in 2010 and is headquartered in New York, New York.",
+  "capitalisation": 62969434112,
+  "chiffre_affaires": 4278163968,
+  "ebitda": 170272992,
+  "resultat_net": 262015008,
+  "marge_nette": 0.061240003,
+  "marge_operationnelle": 0.02358,
+  "croissance_ca": 0.352,
+  "croissance_bpa": 2.316,
+  "roe": 0.06426,
+  "cours_ref": 174.41,
+  "objectif": 268.23645,
+  "recommandation": "strong_buy",
+  "nb_analystes": 48,
+  "dette_fp": 0.2772,
+  "per": 242.2361,
+  "per_prev": 54.696617,
+  "rendement_div": 0.0,
+  "beta": 1.587,
+  "devise_comptes": "USD"
+ }
+}

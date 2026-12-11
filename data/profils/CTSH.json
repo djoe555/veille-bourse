@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Cognizant",
+  "url": "https://fr.wikipedia.org/wiki/Cognizant",
+  "description_courte": "entreprise américaine de services informatiques",
+  "langue": "fr",
+  "resume": "Cognizant est une entreprise multinationale américaine fournissant des services d’informatique et de conseil, ayant son siège social à Teaneck, New Jersey aux États-Unis. Elle exerce une activité significative en Inde. Cognizant est un acteur dans les opérations bancaires et les services financiers, l'assurance, la santé et les sciences de la vie, la vente au détail, la fabrication, la logistique, le voyage et l'hôtellerie, les communications ainsi que l'information, les médias et les industries du spectacle.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Information Technology Services",
+  "siege": "Teaneck, United States",
+  "effectif": 359900,
+  "site": "https://www.cognizant.com",
+  "dirigeant": "Mr. Ravi Kumar Singisetti (CEO & Director)",
+  "resume_en": "Cognizant Technology Solutions Corporation, a professional services company, provides consulting and technology, and outsourcing services in North America, Europe, and internationally. It operates through four segments: Financial Services; Health Sciences; Products and Resources; and Communications, Media and Technology. It provides services, such as artificial intelligence (AI) and other technology services and solutions, consulting, application development, systems integration, quality engineering and assurance, engineering research and development, application maintenance, infrastructure, security, and business process services and automation. It also offers AI-led automation, which includes advisory, and process and IT automation solutions designed to simplify and accelerate automation adoption; business process outsourcing services, which help deliver business outcomes including revenue growth, increased customer and employee satisfaction, and cost savings; and Cognizant Moment, a digital experience service that uses AI to reimagine customer experiences and engineer strategies aimed at driving growth. It develops, licenses, implements, and supports proprietary and third-party software products and platforms; and develops industry-specific products and services.",
+  "capitalisation": 28015396864,
+  "chiffre_affaires": 21891000320,
+  "ebitda": 4107000064,
+  "resultat_net": 2572999936,
+  "marge_nette": 0.117539994,
+  "marge_operationnelle": 0.1634,
+  "croissance_ca": 0.046,
+  "croissance_bpa": 1.482,
+  "roe": 0.17372,
+  "cours_ref": 62.67,
+  "objectif": 70.15556,
+  "recommandation": "buy",
+  "nb_analystes": 27,
+  "dette_fp": 0.14478,
+  "per": 11.735954,
+  "per_prev": 9.996937,
+  "rendement_div": 0.020757983,
+  "beta": 0.826,
+  "devise_comptes": "USD"
+ }
+}

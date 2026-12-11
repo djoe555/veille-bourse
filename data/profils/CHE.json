@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Care Facilities",
+  "siege": "Cincinnati, United States",
+  "effectif": 15811,
+  "site": "https://www.chemed.com",
+  "dirigeant": "Mr. Kevin J. McNamara (CEO, President & Director)",
+  "resume_en": "Chemed Corporation provides hospice and palliative care services to patients through a network of physicians, doctors, registered nurses, home health aides, social workers, clergy, and volunteers primarily in the United States. The company operates through two segments: VITAS and Roto-Rooter segments. The company offers plumbing, drain cleaning, excavation, water restoration, and other related services to residential and commercial customers through company-owned branches, independent contractors, and franchisees. The company also provides direct medical services to patients, as well as spiritual and emotional counseling to both patients and their families. Chemed Corporation was incorporated in 1970 and is headquartered in Cincinnati, Ohio.",
+  "capitalisation": 6745657344,
+  "chiffre_affaires": 2661040896,
+  "ebitda": 444422016,
+  "resultat_net": 282404000,
+  "marge_nette": 0.10613,
+  "marge_operationnelle": 0.14323,
+  "croissance_ca": 0.106,
+  "croissance_bpa": 0.222,
+  "roe": 0.29142,
+  "cours_ref": 520.5,
+  "objectif": 616.25,
+  "recommandation": "buy",
+  "nb_analystes": 4,
+  "dette_fp": 0.45529000000000003,
+  "per": 24.928162,
+  "per_prev": 18.689133,
+  "rendement_div": 0.0047604544,
+  "beta": 0.48,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Corpay",
+  "url": "https://en.wikipedia.org/wiki/Corpay",
+  "description_courte": "U.S. financial services company",
+  "langue": "en",
+  "resume": "Corpay, Inc. (formerly Fleetcor Technologies), headquartered in Atlanta, Georgia, provides payments and spend management systems and services that control expense-related purchasing and payment processes. The company focuses on vehicle-related expenses, lodging expenses, and corporate payments.",
+  "activites": [
+   {
+    "titre": "Products and Services",
+    "texte": "==== Lodging Payments ==== Under its lodging segment, Corpay provides booking software, travel management services, and hotel discounts to help manage workforce lodging expenses for crews and travelers primarily in construction, transportation, energy, disaster relief, and business services."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Infrastructure",
+  "siege": "Atlanta, United States",
+  "effectif": 11800,
+  "site": "https://www.corpay.com",
+  "dirigeant": "Mr. Ronald F. Clarke (Chairman, President & CEO)",
+  "resume_en": "Corpay, Inc. operates as a payments company that helps businesses and consumers to manage and pay their expenses. It operates through Corporate Payments, Vehicle Payments, Lodging Payments, and Other segments. The company offers vehicle payment solutions for fuel, tolls and parking, vehicle compliance, auto insurance and road assistance, fleet maintenance, and long-haul transportation services, as well as prepaid food and transportation vouchers and cards. It also provides corporate payment solutions, such as cross-border payments, spend management solutions, AP modernization, virtual cards, and purchasing and T&E cards. Additionally, it offers lodging payments solutions for employees who travel overnight for work purposes; traveling crews and stranded passengers from airlines and cruise lines; workforce lodging solutions for business travel programs; airline logistics, crew management, insurance, and other payments solutions. Further, the company offers gifts and payroll cards. It serves business, merchant, consumer, and payment network customers. The company was formerly known as FLEETCOR Technologies, Inc. and changed its name to Corpay, Inc. in June 2002. Corpay, Inc. was founded in 1986 and is headquartered in Atlanta, Georgia.",
+  "capitalisation": 28622913536,
+  "chiffre_affaires": 5229953024,
+  "ebitda": 2966083072,
+  "resultat_net": 1231110016,
+  "marge_nette": 0.23733999,
+  "marge_operationnelle": 0.49785998,
+  "croissance_ca": 0.179,
+  "croissance_bpa": 0.448,
+  "roe": 0.32209998,
+  "cours_ref": 447.43,
+  "objectif": 505.9375,
+  "recommandation": "buy",
+  "nb_analystes": 16,
+  "dette_fp": 3.1059699999999997,
+  "per": 24.59758,
+  "per_prev": 14.05955,
+  "rendement_div": 0.0,
+  "beta": 0.871,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Crown Holdings",
+  "url": "https://fr.wikipedia.org/wiki/Crown_Holdings",
+  "description_courte": "société américaine de fabrication d’emballages métalliques",
+  "langue": "fr",
+  "resume": "Crown Holdings Inc anciennement Crown Cork & Seal Company est une entreprise américaine de fabrication de canette, de boite de conserve, d'emballage d'aérosol, couvercles métalliques et de divers emballages métalliques spéciaux. Crown est basée à Philadelphie en Pennsylvanie, où elle a été créée en 1892. En janvier 2015, Crown emploie 23 000 personnes dans 149 usines implantées dans 40 pays. La société est classée n° 296 dans la liste \"Fortune 500\" en 2012 et numéro 1 dans le secteur de l'emballage conserve.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Packaging & Containers",
+  "siege": "Tampa, United States",
+  "effectif": 23000,
+  "site": "https://www.crowncork.com",
+  "dirigeant": "Mr. Timothy J. Donahue (Chairman, President & CEO)",
+  "resume_en": "Crown Holdings, Inc., together with its subsidiaries, engages in the packaging business in the United States and internationally. It operates through Americas Beverage, European Beverage, Asia Pacific, and Transit Packaging segments. The company manufactures and sells recyclable aluminum beverage cans and ends, glass bottles, steel crowns, aluminum caps, non-beverage cans, food and aerosol cans, and ends and closures. It provides manual, semi-automatic, and automatic equipment and tools to apply and remove consumables, such as straps and films; protective solutions, including airbags, edge protectors, and honeycomb products; and steel and plastic consumables include steel strap, plastic strap, industrial film, and other related products. It serves food industries, including pet food, personal care, household, and industrial products. Crown Holdings, Inc. was founded in 1892 and is headquartered in Tampa, Florida.",
+  "capitalisation": 13099080704,
+  "chiffre_affaires": 13765000192,
+  "ebitda": 2110000000,
+  "resultat_net": 795000000,
+  "marge_nette": 0.05776,
+  "marge_operationnelle": 0.11951,
+  "croissance_ca": 0.159,
+  "croissance_bpa": 0.124,
+  "roe": 0.27126,
+  "cours_ref": 121.23,
+  "objectif": 137.0,
+  "recommandation": "buy",
+  "nb_analystes": 13,
+  "dette_fp": 1.75007,
+  "per": 16.90795,
+  "per_prev": 13.329756,
+  "rendement_div": 0.010597847,
+  "beta": 0.526,
+  "devise_comptes": "USD"
+ }
+}

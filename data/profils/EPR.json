@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Specialty",
+  "siege": "Kansas City, United States",
+  "effectif": 54,
+  "site": "https://www.eprkc.com",
+  "dirigeant": "Mr. Gregory K. Silvers J.D. (President, CEO & Board Chair)",
+  "resume_en": "EPR Properties is the leading diversified experiential net lease real estate investment trust (REIT), specializing in select enduring experiential properties in the real estate industry. The firm focus on real estate venues that create value by facilitating out-of-home leisure and recreation experiences where consumers choose to spend their discretionary time and money. They have total assets of approximately 6.2 billion dollars (after accumulated depreciation of approximately 1.8 billion dollars) across 43 states and Canada. The firm adhere to rigorous underwriting and investing criteria centered on key industry, property and tenant level cash flow standards. The firm believe their focused approach provides a competitive advantage and the potential for stable and attractive returns. EPR Properties was established on August 22, 1997 and is based in Kansas City, United States.",
+  "capitalisation": 4527837696,
+  "chiffre_affaires": 760323008,
+  "ebitda": 593288000,
+  "resultat_net": 272704992,
+  "marge_nette": 0.39036,
+  "marge_operationnelle": 0.53281,
+  "croissance_ca": 0.115,
+  "croissance_bpa": 0.544,
+  "roe": 0.12689,
+  "cours_ref": 59.73,
+  "objectif": 64.68182,
+  "recommandation": "buy",
+  "nb_analystes": 11,
+  "dette_fp": 1.5336600000000002,
+  "per": 16.825352,
+  "per_prev": 20.219357,
+  "rendement_div": 0.059911244,
+  "beta": 1.012,
+  "devise_comptes": "USD"
+ }
+}

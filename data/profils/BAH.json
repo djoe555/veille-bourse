@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Booz Allen Hamilton",
+  "url": "https://fr.wikipedia.org/wiki/Booz_Allen_Hamilton",
+  "description_courte": "entreprise américaine",
+  "langue": "fr",
+  "resume": "Booz Allen Hamilton Inc. (officieusement : Booz Allen ou BAH) est une entreprise américaine de conseil en management basée à Tysons Corner dans le comté de Fairfax en Virginie. Elle possède 80 autres bureaux aux États-Unis. Son activité principale est la prestation de services de gestion, de technologie et de sécurité, principalement aux agences gouvernementales civiles et en sécurité et aux organismes de défense et de renseignement, ainsi que des services civils et commerciaux. Booz Allen Hamilton se classait en 2026 au 19e rang mondial pour la production d'armement. Le principal client de Booz Allen Hamilton est le Gouvernement fédéral des États-Unis, qui est à l'origine de 98 % de son chiffre d'affaires.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Consulting Services",
+  "siege": "McLean, United States",
+  "effectif": 31000,
+  "site": "https://www.boozallen.com",
+  "dirigeant": "Mr. Horacio D. Rozanski (CEO & Chair)",
+  "resume_en": "Booz Allen Hamilton Holding Corporation, a technology company, provides technology solutions using artificial intelligence, cyber, and other technologies for government's cabinet-level departments and commercial customers in the United States and internationally. The company offers artificial intelligence (AI) which creates purpose-built AI solutions that adapt commercial and technology to the needs of the federal government; cyber solutions; and legacy systems with cloud-enabled infrastructure, data platforms, and software applications.It also provides multi-modal data fusion coupled with cyber and AI for intelligence, surveillance, and reconnaissance, earth observation, and domain awareness and battle management; and quantum information sciences that provides quantum computing, quantum sensing, quantum communications, post-quantum compute readiness, and post-quantum cryptography. Booz Allen Hamilton Holding Corporation was founded in 1914 and is headquartered in McLean, Virginia.",
+  "capitalisation": 13017826304,
+  "chiffre_affaires": 10981000192,
+  "ebitda": 1227000064,
+  "resultat_net": 777000000,
+  "marge_nette": 0.0714,
+  "marge_operationnelle": 0.09553,
+  "croissance_ca": -0.039,
+  "croissance_bpa": 0.056,
+  "roe": 0.7,
+  "cours_ref": 109.76,
+  "objectif": 94.0,
+  "recommandation": "hold",
+  "nb_analystes": 14,
+  "dette_fp": 3.78457,
+  "per": 17.28504,
+  "per_prev": 16.257248,
+  "rendement_div": 0.021539317,
+  "beta": 0.285,
+  "devise_comptes": "USD"
+ }
+}

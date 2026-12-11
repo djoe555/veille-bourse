@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Carrier Global",
+  "url": "https://en.wikipedia.org/wiki/Carrier_Global",
+  "description_courte": "American air conditioning company",
+  "langue": "en",
+  "resume": "Carrier Global Corporation is an American multinational heating, ventilation, and air conditioning (HVAC), refrigeration, and fire and security equipment corporation based in Palm Beach Gardens, Florida. Carrier was founded in 1915 as an independent company manufacturing and distributing HVAC systems, and has since expanded to include manufacturing commercial refrigeration and food service equipment, and fire and security technologies. As of 2022, it was a $20.4 billion company with over 52,000 employees serving customers in 160 countries on six continents. Carrier was acquired by United Technologies in 1979, but it was spun off as an independent company 41 years later in 2020, as was the Otis Elevator Company.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Building Products & Equipment",
+  "siege": "Palm Beach Gardens, United States",
+  "effectif": 47000,
+  "site": "https://www.carrier.com",
+  "dirigeant": "Mr. David L. Gitlin (Chairman & CEO)",
+  "resume_en": "Carrier Global Corporation provides intelligent climate and energy solutions in the United States, Europe, the Asia Pacific, and internationally. It operates through four segments: Climate Solutions Americas; Climate Solutions Europe; Climate Solutions Asia Pacific, Middle East & Africa; and Climate Solutions Transportation. The company provides air conditioners, heating systems, heat pumps, home and building energy management systems, automation systems, aftermarket components, and repair and maintenance and rental services, as well as modernization and upgrades to meet the heating, cooling, and ventilation needs of residential and commercial customers. It also offers transport refrigeration and monitoring products, services, and digital solutions for trucks, trailers, shipping containers, and intermodal and rail applications. The company offers its products under the Carrier, Viessmann, Toshiba, Automated Logic, Bryant, CIAT, Day & Night, Heil, NORESCO, Carrier Transicold, and Sensitech brands. The company was incorporated in 2019 and is headquartered in Palm Beach Gardens, Florida.",
+  "capitalisation": 41889804288,
+  "chiffre_affaires": 22791999488,
+  "ebitda": 3251000064,
+  "resultat_net": -1826000000,
+  "marge_nette": -0.07902,
+  "marge_operationnelle": 0.086389996,
+  "croissance_ca": 0.123,
+  "roe": -0.13436,
+  "cours_ref": 51.2,
+  "objectif": 68.48348,
+  "recommandation": "buy",
+  "nb_analystes": 23,
+  "dette_fp": 1.13962,
+  "per_prev": 16.095516,
+  "rendement_div": 0.017721986,
+  "beta": 1.311,
+  "devise_comptes": "USD"
+ }
+}

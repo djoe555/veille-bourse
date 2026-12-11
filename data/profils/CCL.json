@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Groupe Carnival",
+  "url": "https://fr.wikipedia.org/wiki/Groupe_Carnival",
+  "description_courte": "entreprise de croisières",
+  "langue": "fr",
+  "resume": "Carnival Plc aussi connu comme le Groupe Carnival est un ensemble de sociétés du secteur du tourisme, spécialiste et plus important opérateur du marché des croisières. En 2020, le groupe possède 102 bateaux, qui véhiculent plus de 50% des croisiéristes du monde (soit environ 13 millions de croisiéristes par an, ou 225 000 à bord par jour, en moyenne. Selon le Groupe : « en combinant les plus de 225 000 croisiéristes par jour aux 100 000 employés à bord, plus de 325 000 personnes naviguent quotidiennement à bord de la flotte de Carnival Corporation, totalisant environ 85 millions de jours de croisière par an ». En 2019, le chiffre d'affaires de Carnival était estimé à environ 20,8 milliards de dollars ; et la fortune de Micky Arison son PDG serait de plus de 5 milliards de dollars ; valeur nette estimée à 5,1 milliards de dollars par Forbes en 2020 pour 2019, soit la 59ème fortune dans le monde en 2019). En 2012, Forbes le classait 55e fortune du monde avec un capital estimé à 5,8 milliards de dollars, qui lui avait notamment permis d'acheter l'équipe NBA du Heat de Miami).",
+  "activites": [
+   {
+    "titre": "Activités philanthropiques",
+    "texte": "Carnival Corporation a une subdivision philanthropique appelée Carnival Foundation. En 2019, la Fondation Carnival s'engage à verser un don de 2 millions de dollars aux efforts de reconquête des Bahamas à la suite de l'ouragan Dorian."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Travel Services",
+  "siege": "Miami, United States",
+  "effectif": 160000,
+  "site": "https://www.carnivalcorp.com",
+  "dirigeant": "Mr. Joshua Ian Weinstein (CEO & Director)",
+  "resume_en": "Carnival Corporation Ltd., a cruise company, provides leisure travel services. The company operates through four segments: North America Cruise Operations, Europe Cruise Operations, Cruise Support, and Tour and Other. It operates port destinations and islands, as well as owns and operates hotels, lodges, glass-domed railcars, and motorcoaches. The company offers its services under the AIDA Cruises, Carnival Cruise Line, Costa Cruises, Cunard, Holland America Line, P&O Cruises (Australia), P&O Cruises (UK), Princess Cruises, and Seabourn brands. It sells its cruises through travel agents, tour operators, vacation planners, websites, and onboard future cruise consultants. Carnival Corporation Ltd. was founded in 1972 and is headquartered in Miami, Florida.",
+  "capitalisation": 39141601280,
+  "chiffre_affaires": 27593000960,
+  "ebitda": 7292000256,
+  "resultat_net": 3136999936,
+  "marge_nette": 0.113690004,
+  "marge_operationnelle": 0.15923999,
+  "croissance_ca": 0.035,
+  "croissance_bpa": 0.05,
+  "roe": 0.23998,
+  "cours_ref": 29.11,
+  "objectif": 34.04444,
+  "recommandation": "buy",
+  "nb_analystes": 27,
+  "dette_fp": 1.7711000000000001,
+  "per": 12.767545,
+  "per_prev": 11.320417,
+  "rendement_div": 0.015100671,
+  "beta": 2.434,
+  "devise_comptes": "USD"
+ }
+}

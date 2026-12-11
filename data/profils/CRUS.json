@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Cirrus Logic",
+  "url": "https://fr.wikipedia.org/wiki/Cirrus_Logic",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Cirrus Logic est une société fabless de semi-conducteurs, spécialisée dans l'analogique, le traitement du signal et les DSP. La société a été fondée en 1984 et est basée à Austin au Texas. Ses processeurs audio peuvent être trouvés dans de nombreux amplificateurs home cinema et set-top box. Cirrus Logic fabriqua et vendit également des contrôleurs de modems, de disques durs, de lecteurs CD, de cartes son et des cartes graphiques. Elle fut d'abord nommée Patil Systems, Inc. à Salt Lake City dans l'Utah en 1981, par le Dr Suhas Patil. À son déménagement pour la Silicon Valley en 1984, elle fut renommée Cirrus Logic.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Semiconductors",
+  "siege": "Austin, United States",
+  "effectif": 1651,
+  "site": "https://www.cirrus.com",
+  "dirigeant": "Mr. John M. Forsyth (CEO, President & Director)",
+  "resume_en": "Cirrus Logic, Inc., a fabless semiconductor company, develops mixed-signal processing solutions and audio products in China, the United States, and internationally. The company offers audio products, including amplifiers; codecs components that integrate analog-to-digital converters (ADCs) and digital-to-analog converters (DACs) into a single integrated circuit (IC); smart codecs, a codec with integrated digital signal processing; standalone digital signal processors; and SoundClear technology for use in smartphones, PCs, tablets, AR/VR headsets, wearables, home theatre systems, automotive entertainment systems, and professional audio systems. It also provides camera controllers, haptic and sensing solutions, and battery and power ICs for smartphones, as well as products for automotive, industrial, and imaging applications. The company markets and sells its products through direct sales force, external sales representatives, and distributors. Cirrus Logic, Inc. was incorporated in 1984 and is headquartered in Austin, Texas.",
+  "capitalisation": 5136788480,
+  "chiffre_affaires": 2048332032,
+  "ebitda": 513199008,
+  "resultat_net": 413704992,
+  "marge_nette": 0.20197001,
+  "marge_operationnelle": 0.22459,
+  "croissance_ca": -0.003,
+  "croissance_bpa": -0.101,
+  "roe": 0.19539,
+  "cours_ref": 103.02,
+  "objectif": 136.66667,
+  "recommandation": "none",
+  "nb_analystes": 3,
+  "dette_fp": 0.05827,
+  "per": 13.10687,
+  "per_prev": 13.179305,
+  "rendement_div": 0.0,
+  "beta": 1.195,
+  "devise_comptes": "USD"
+ }
+}

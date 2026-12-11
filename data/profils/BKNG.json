@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Booking Holdings",
+  "url": "https://fr.wikipedia.org/wiki/Booking_Holdings",
+  "description_courte": "société américaine",
+  "langue": "fr",
+  "resume": "Booking Holdings anciennement Priceline.com est une multinationale américaine spécialisée dans la réservation en ligne. Elle permet à ses clients de réserver des vols, des véhicules, des hôtels, et des places dans des restaurants partout à travers le monde. La société n'est pas un fournisseur direct de services, mais un intermédiaire qui met en contact un client avec un fournisseur. Booking Holdings détient notamment les sites Booking.com, Priceline.com, Agoda.com, Kayak.com, Cheapflights, Rentalcars.com, Momondo Le groupe est coté à la Bourse de New York. Son siège social est à Norwalk aux États-Unis.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Travel Services",
+  "siege": "Norwalk, United States",
+  "effectif": 25850,
+  "site": "https://www.bookingholdings.com",
+  "dirigeant": "Mr. Glenn D. Fogel (President, CEO & Director)",
+  "resume_en": "Booking Holdings Inc., together with its subsidiaries, provides online and traditional travel and restaurant reservations and related services in the United States, the Netherlands, the United Kingdom, and internationally. The company operates Booking.com, which offers online accommodation reservations; and Priceline, which provides discount travel reservations services, as well as online accommodation, flight, rental car reservation services, vacation packages, cruises, activity, and affiliate programs. It also operates Agoda that offers online accommodation reservation, flight, ground transportation, and attractions. In addition, the company operates KAYAK, an online meta-search service that allows consumers to search and compare travel itineraries and prices; and OpenTable for booking online restaurant reservations, as well as reservation management services to restaurants. Further, it offers travel-related insurance products, payment facilitation, and restaurant management services to consumers, travel service providers, and restaurants; and advertising services. The company was formerly known as The Priceline Group Inc. and changed its name to Booking Holdings Inc. in February 2018. Booking Holdings Inc. was founded in 1997 and is headquartered in Norwalk, Connecticut.",
+  "capitalisation": 112730234880,
+  "chiffre_affaires": 28125999104,
+  "ebitda": 9831999488,
+  "resultat_net": 7177999872,
+  "marge_nette": 0.25521,
+  "marge_operationnelle": 0.32845002,
+  "croissance_ca": -0.013,
+  "croissance_bpa": 0.068,
+  "cours_ref": 151.58,
+  "objectif": 214.4857,
+  "recommandation": "buy",
+  "nb_analystes": 35,
+  "per": 16.440348,
+  "per_prev": 12.37216,
+  "rendement_div": 0.010655,
+  "beta": 1.138,
+  "devise_comptes": "USD"
+ }
+}

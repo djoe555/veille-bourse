@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Restaurants",
+  "siege": "Washington, United States",
+  "effectif": 13480,
+  "site": "https://cava.com",
+  "dirigeant": "Mr. Brett  Schulman (Co-Founder, CEO, President & Director)",
+  "resume_en": "CAVA Group, Inc. owns and operates a chain of restaurants under the CAVA brand in the United States. It also offers dips, spreads, and dressings through grocery stores. In addition, the company provides walk-the-line, online, and mobile ordering platforms. CAVA Group, Inc. was founded in 2006 and is headquartered in Washington, District Of Columbia.",
+  "capitalisation": 7024628736,
+  "chiffre_affaires": 1438126976,
+  "ebitda": 162244992,
+  "resultat_net": 64702000,
+  "marge_nette": 0.04499,
+  "marge_operationnelle": 0.05294,
+  "croissance_ca": 0.22,
+  "croissance_bpa": -0.083,
+  "roe": 0.07949,
+  "cours_ref": 60.12,
+  "objectif": 75.41667,
+  "recommandation": "buy",
+  "nb_analystes": 24,
+  "dette_fp": 0.62512,
+  "per": 109.30909,
+  "per_prev": 84.61051,
+  "rendement_div": 0.0,
+  "beta": 1.74,
+  "devise_comptes": "USD"
+ }
+}

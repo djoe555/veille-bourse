@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Coinbase",
+  "url": "https://fr.wikipedia.org/wiki/Coinbase",
+  "description_courte": "plate-forme d'échange de cryptomonnaies",
+  "langue": "fr",
+  "resume": "Coinbase est un portefeuille de devises numériques en ligne et une plate-forme d'échange de cryptomonnaies permettant d'acheter, de vendre et de stocker des Bitcoin (BTC), des Ethereum (ETH), des Ethereum classic (ETC), des Litecoin (LTC), des Bitcoin Cash (BCH) et de nombreuses autres cryptomonnaies. Le siège de la société est situé à San Francisco, en Californie.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Financial Data & Stock Exchanges",
+  "siege": "New York, United States",
+  "effectif": 4951,
+  "site": "https://www.coinbase.com",
+  "dirigeant": "Mr. Brian  Armstrong (Co-Founder, Chairman & CEO)",
+  "resume_en": "Coinbase Global, Inc. operates platform for crypto assets in the United States and internationally. It provides the primary financial account in the crypto economy for consumers; a brokerage platform with a pool of liquidity across the crypto marketplace for institutions; and a suite of products granting access to build onchain for developers. The company was founded in 2012 and is based in New York, New York.",
+  "capitalisation": 26632552448,
+  "chiffre_affaires": 5441357824,
+  "ebitda": 271502016,
+  "resultat_net": -701620992,
+  "marge_nette": -0.12894,
+  "marge_operationnelle": 0.00124,
+  "croissance_ca": -0.342,
+  "croissance_bpa": 0.674,
+  "roe": -0.046830002,
+  "cours_ref": 100.59,
+  "objectif": 179.24744,
+  "recommandation": "buy",
+  "nb_analystes": 35,
+  "dette_fp": 0.49395000000000006,
+  "per_prev": 40.387856,
+  "rendement_div": 0.0,
+  "beta": 3.407,
+  "devise_comptes": "USD"
+ }
+}

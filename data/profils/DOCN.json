@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "DigitalOcean",
+  "url": "https://en.wikipedia.org/wiki/DigitalOcean",
+  "description_courte": "American cloud infrastructure provider",
+  "langue": "en",
+  "resume": "DigitalOcean Holdings, Inc. is an American multinational technology company and cloud service provider. The company is headquartered in Broomfield, Colorado, US, with 15 globally distributed data centers. DigitalOcean provides developers, startups, and SMBs with cloud infrastructure-as-a-service platforms. DigitalOcean also runs Hacktoberfest, a one-month-long celebration of open-source software held in October. Each year, it partners with different software companies, including GitHub, Twilio, Dev.to, Intel, Appwrite, and Deep Source.",
+  "activites": [
+   {
+    "titre": "Products and business model",
+    "texte": "DigitalOcean offers virtual private servers (VPS), or \"droplets\" using DigitalOcean terminology, using KVM as the hypervisor and can be created in various sizes (divided in two classes: standard and optimized), in 13 different data center regions (as of December 2020) and with various options out of the box, including six Linux distributions and dozens of one-click applications. In early 2017, DigitalOcean expanded its feature set by adding load balancers to their offering. Their platform is an alternative cloud offering and the company targets smaller developers, allowing them to spend as little as five dollars on their platform. DigitalOcean can be managed through a web interface or using doctl command line. DigitalOcean also offers block and object-based storage and since May 2018 Kubernetes-based container service."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Infrastructure",
+  "siege": "Broomfield, United States",
+  "effectif": 1462,
+  "site": "https://www.digitalocean.com",
+  "dirigeant": "Mr. Padmanabhan T. Srinivasan (CEO & Director)",
+  "resume_en": "DigitalOcean Holdings, Inc., through its subsidiaries, operates an agentic inference cloud platform in North America, Europe, Asia, and internationally. The company provides AI and Digital Native Enterprises build, run, and scale intelligent applications for growing technology companies. It also offers infrastructure-as-a-service (IaaS) solutions comprising compute, storage, and networking products, including cloud firewalls, managed load balancers, NAT gateways, and virtual private cloud software, as well as IP address management and domain name system management. In addition, the company provides platform-as-a-service (PaaS) and software-as-a-service (SaaS) solutions, such as managed databases; managed Kubernetes and container registry; application platform to build, deploy, and scale applications; Functions, a serverless compute solution; and Uptime for real-time uptime and latency alerts, as well as managed hosting and DigitalOcean Marketplace, a platform where developers can find pre-configured applications and solutions. Further, it offers artificial intelligence (AI)/machine learning (ML) applications comprising GPU droplets; bare metal GPUS, which provides access to a GPU server without any virtualization layer and gives developers with customizable server for their use case; and Jupyter Notebooks that provides cloud workspace and managed interactive development environment for exploring data and training, and building machine learning models.",
+  "capitalisation": 8946519040,
+  "chiffre_affaires": 1102670976,
+  "ebitda": 334908992,
+  "resultat_net": 34259000,
+  "marge_nette": 0.031070001,
+  "marge_operationnelle": 0.12494001,
+  "croissance_ca": 0.399,
+  "roe": 0.050869998,
+  "cours_ref": 75.82,
+  "objectif": 157.6,
+  "recommandation": "strong_buy",
+  "nb_analystes": 15,
+  "dette_fp": 1.44857,
+  "per": 252.73332,
+  "per_prev": 38.495907,
+  "rendement_div": 0.0,
+  "beta": 1.724,
+  "devise_comptes": "USD"
+ }
+}
