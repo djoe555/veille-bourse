@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Rosewood Hotels & Resorts",
+  "url": "https://fr.wikipedia.org/wiki/Rosewood_Hotels_%26_Resorts",
+  "description_courte": "groupe international d’hôtellerie de luxe",
+  "langue": "fr",
+  "resume": "Rosewood Hotels & Resorts est un groupe international d’hôtellerie de luxe fondé en 1979 à Dallas aux États-Unis. Aujourd’hui, il assure la gestion de 18 propriétés et prépare l’ouverture ou la réouverture de 19 nouveaux hôtels à l’horizon 2020.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Hotel & Motel",
+  "siege": "Tysons, United States",
+  "effectif": 90,
+  "site": "https://www.pkhotelsandresorts.com",
+  "dirigeant": "Mr. Thomas Jeremiah Baltimore Jr. (Chairman, President & CEO)",
+  "resume_en": "Park Hotels & Resorts inc. is one of the largest publicly traded lodging real estate investment trusts. With a diverse portfolio of iconic and market-leading hotels and resorts with significant underlying real estate value, Park's portfolio currently consists of 29 premium branded hotels and resorts with approximately 21,000 rooms primarily located in prime city center and resort locations. Park Hotels & Resorts Inc. was incorporated in 1946 in Delaware and is based in Tyson, Virginia.",
+  "capitalisation": 3429333504,
+  "chiffre_affaires": 2539000064,
+  "ebitda": 585000000,
+  "resultat_net": -167000000,
+  "marge_nette": -0.06499,
+  "marge_operationnelle": 0.12367,
+  "croissance_ca": -0.01,
+  "roe": -0.0499,
+  "cours_ref": 16.97,
+  "objectif": 17.70412,
+  "recommandation": "buy",
+  "nb_analystes": 17,
+  "dette_fp": 1.38469,
+  "per_prev": 25.2342,
+  "rendement_div": 0.0594884,
+  "beta": 1.395,
+  "devise_comptes": "USD"
+ }
+}

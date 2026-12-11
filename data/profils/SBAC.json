@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "SBA Communications",
+  "url": "https://fr.wikipedia.org/wiki/SBA_Communications",
+  "description_courte": "entreprise de gestion de télécommunications",
+  "langue": "fr",
+  "resume": "SBA Communications est une entreprise de gestion des antennes de télécommunications. Elle est basée en Floride à Boca Raton.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Specialty",
+  "siege": "Boca Raton, United States",
+  "effectif": 1844,
+  "site": "https://www.sbasite.com",
+  "dirigeant": "Mr. Brendan Thomas Cavanagh CPA (CEO, President & Director)",
+  "resume_en": "SBA Communications Corporation is a leading independent owner and operator of wireless communications infrastructure, including tower structures, rooftops and other structures that support antennas used for wireless communications. In our site leasing business, we lease space to wireless service providers and other customers on assets we own or operate, and manage rooftop and tower sites for property owners under various contractual arrangements. As of December 31, 2025, we owned 46,328 towers, a substantial portion of which were built by us or by other tower owners or operators who, like us, build towers to lease space to multiple wireless service providers. As of December 31, 2025, each of our towers had an average of 1.8 tenants. SBA Communications Corporation was established in 1989 and was incorporated in Florida.",
+  "capitalisation": 19090481152,
+  "chiffre_affaires": 2852218112,
+  "ebitda": 1822147968,
+  "resultat_net": 985206016,
+  "marge_nette": 0.34542,
+  "marge_operationnelle": 0.52402997,
+  "croissance_ca": -0.025,
+  "croissance_bpa": -0.005,
+  "cours_ref": 182.81,
+  "objectif": 222.4762,
+  "recommandation": "buy",
+  "nb_analystes": 21,
+  "per": 19.7419,
+  "per_prev": 23.09563,
+  "rendement_div": 0.026979018,
+  "beta": 0.97,
+  "devise_comptes": "USD"
+ }
+}

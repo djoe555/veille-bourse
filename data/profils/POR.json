@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Portland General Electric",
+  "url": "https://en.wikipedia.org/wiki/Portland_General_Electric",
+  "description_courte": "Public utility based in Portland, Oregon",
+  "langue": "en",
+  "resume": "Portland General Electric (PGE) is a Fortune 1000, publicly traded energy company based in Portland, Oregon, that generates, transmits and distributes electricity, serving almost two-thirds of Oregon's commercial and industrial activity. PGE is regulated by the Oregon Public Utility Commission. Founded in 1888 as the Willamette Falls Electric Company, the company has been an independent company for most of its existence, though was briefly owned by the Houston-based Enron Corporation from 1997 until 2006, when Enron divested itself of PGE during its bankruptcy. Notably, PGE does not serve all of Portland. Its service territory comprises most of Portland west of the Willamette River, sharing most of the city east of the river with Pacific Power. PGE holds a mix of generation and storage facilities including hydropower, wind, solar, battery storage and thermal, as well as key transmission resources. The company's power plants have a combined generating capacity of more than 3,300 megawatts. Following the Oregon House Bill 2021, which introduced new decarbonization goals, PGE announced to reduce emissions from its retail power supply by 80% by 2030 and 100% by 2040. As of 2025, a minority (45%) of PGE's electricity comes from non carbon emitting sources and the largest source of generation is natural gas.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Regulated Electric",
+  "siege": "Portland, United States",
+  "effectif": 2877,
+  "site": "https://www.portlandgeneral.com",
+  "dirigeant": "Ms. Maria MacGregor Pope (President, CEO & Director)",
+  "resume_en": "Portland General Electric Company, an integrated electric utility company, engages in the generation, wholesale purchase, transmission, distribution, and retail sale of electricity in the state of Oregon. It operates six thermal plants, four wind farms, and seven hydroelectric facilities. As of December 31, 2025, the company owned an electric transmission system consisting of 1,744 circuit miles, including 287 circuit miles of 500 kilovolt line, 414 circuit miles of 230 kilovolt line, and 577 miles of 115 kilovolt line; 466 miles of 57 kilovolt line; and served 960 thousand retail customers in 51 cities. It also has 29,251 circuit miles of distribution lines. Portland General Electric Company was founded in 1889 and is headquartered in Portland, Oregon.",
+  "capitalisation": 5366740480,
+  "chiffre_affaires": 3552999936,
+  "ebitda": 1104999936,
+  "resultat_net": 273000000,
+  "marge_nette": 0.07684,
+  "marge_operationnelle": 0.14664,
+  "croissance_ca": 0.02,
+  "croissance_bpa": 0.07,
+  "roe": 0.06593,
+  "cours_ref": 45.06,
+  "objectif": 50.9,
+  "recommandation": "buy",
+  "nb_analystes": 10,
+  "dette_fp": 1.31879,
+  "per": 19.25641,
+  "per_prev": 12.718394,
+  "rendement_div": 0.047569603,
+  "beta": 0.481,
+  "devise_comptes": "USD"
+ }
+}

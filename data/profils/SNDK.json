@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "SanDisk",
+  "url": "https://fr.wikipedia.org/wiki/SanDisk",
+  "description_courte": "entreprise",
+  "langue": "fr",
+  "resume": "SanDisk Corporation (anciennement connue sous le nom de SunDisk) est une entreprise américaine, fondée en juin 1988 par Eli Harari, Sanjay Mehrotra et Jack Yuan, qui conçoit, fabrique et distribue des produits à base de mémoire flash. Son siège social est situé à Milpitas (Californie), avec des bureaux et des usines partout dans le monde. Avant son rachat par Western Digital, la société était cotée au NASDAQ avec le code SNDK. Depuis le 24 février 2025, SanDisk est devenu à nouveau indépendant à la suite de sa séparation avec Western Digital.",
+  "activites": [
+   {
+    "titre": "Produits",
+    "texte": "SanDisk développe différents types de mémoire flash montées sur cartes et dans des disques durs USB amovibles. Elle se spécialise tant dans les produits haut de gamme, que d'entrée de gamme. Elle produit notamment des cartes SD, CompactFlash (depuis 1994), Memory Stick (depuis 2003) et des lecteurs de cartes mémoires pour PC. Elle fabrique également des clés USB et des baladeurs numériques, avec une gamme d'appareils nommée Clip (anciennement Sansa)."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Computer Hardware",
+  "siege": "Milpitas, United States",
+  "effectif": 11100,
+  "site": "https://www.sandisk.com",
+  "dirigeant": "Mr. David V.  Goeckeler (Chairman & CEO)",
+  "resume_en": "Sandisk Corporation develops, manufactures, and sells data storage devices and solutions using NAND flash technology in the Americas, Europe, the Middle East, Africa, Asia, and internationally. The company provides solid state drives for desktop and notebook PCs, gaming consoles, and set top boxes; and flash-based embedded storage products for mobile phones, tablets, notebook PCs and other portable and wearable devices, automotive applications, Internet of Things, industrial, and connected home applications, as well as removable cards, universal serial bus drives, and wafers and components. It sells its products to computer manufacturers and original equipment manufacturers, datacenters, private cloud customers, cloud service providers, resellers, distributors, and retailers through its sales personnel, dealers, distributors, retailers, and subsidiaries. Sandisk Corporation was incorporated in 2024 and is based in Milpitas, California.",
+  "capitalisation": 97735606272,
+  "chiffre_affaires": 28970999808,
+  "ebitda": 21212000256,
+  "resultat_net": 19421999104,
+  "marge_nette": 0.67039,
+  "marge_operationnelle": 0.7268,
+  "croissance_ca": 3.779,
+  "croissance_bpa": 69.096,
+  "roe": 1.41174,
+  "cours_ref": 85.8599,
+  "objectif": 235.98958,
+  "recommandation": "strong_buy",
+  "nb_analystes": 24,
+  "dette_fp": 0.011080000000000001,
+  "per": 5.5644784,
+  "per_prev": 2.4199855,
+  "rendement_div": 0.0,
+  "devise_comptes": "USD"
+ }
+}

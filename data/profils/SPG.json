@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Simon Property Group",
+  "url": "https://fr.wikipedia.org/wiki/Simon_Property_Group",
+  "description_courte": "entreprise américaine",
+  "langue": "fr",
+  "resume": "Simon Property Group est une entreprise spécialisée dans la gestion foncière des centres commerciaux. Elle est implantée à Indianapolis dans l'Indiana. Elle est la plus grande entreprise foncière spécialisée dans la gestion de centres commerciaux aux États-Unis.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Retail",
+  "siege": "Indianapolis, United States",
+  "effectif": 3100,
+  "site": "https://www.simon.com",
+  "dirigeant": "Mr. Eli M. Simon (President, CEO, COO & Director)",
+  "resume_en": "Simon Property Group, Inc. is a self-administered and self-managed real estate investment trust (REIT). Simon Property Group, L.P., or the Operating Partnership, is our majority-owned partnership subsidiary that owns all of our real estate properties and other assets. In this package, the terms Simon, we, our, or the Company refer to Simon Property Group, Inc., the Operating Partnership, and its subsidiaries. We own, develop and manage premier shopping, dining, entertainment and mixed-use destinations, which consist primarily of malls, Premium Outlets, The Mills, and International Properties. At December 31, 2024, we owned or had an interest in 229 properties comprising 183 million square feet in North America, Asia and Europe. We also owned an 88% interest in The Taubman Realty Group, or TRG, which owns 22 regional, super-regional, and outlet malls in the U.S. and Asia. Additionally, at December 31, 2024, we had a 22.4% ownership interest in Klepierre, a publicly traded, Paris-based real estate company, which owns shopping centers in 14 European countries. Simon Property Group, Inc. was incorporated in 1960 and is based in Indianapolis, Indiana.",
+  "capitalisation": 87236984832,
+  "chiffre_affaires": 7153709056,
+  "ebitda": 5287326208,
+  "resultat_net": 4509937152,
+  "marge_nette": 0.6309,
+  "marge_operationnelle": 0.4587,
+  "croissance_ca": 0.133,
+  "croissance_bpa": -0.171,
+  "roe": 1.2519699,
+  "cours_ref": 230.46,
+  "objectif": 242.8158,
+  "recommandation": "buy",
+  "nb_analystes": 19,
+  "dette_fp": 5.40113,
+  "per": 16.579857,
+  "per_prev": 33.11207,
+  "rendement_div": 0.039352667,
+  "beta": 1.267,
+  "devise_comptes": "USD"
+ }
+}

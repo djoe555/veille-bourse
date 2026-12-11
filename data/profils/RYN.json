@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Specialty",
+  "siege": "Yulee, United States",
+  "effectif": 285,
+  "site": "https://www.rayonier.com",
+  "dirigeant": "Mr. Mark D. McHugh J.D. (President, CEO & Director)",
+  "resume_en": "Rayonier Inc. is a land resources real estate investment trust (REIT) with a portfolio comprising over four million acres in the U.S. South and U.S. Northwest. The company is focused on managing its timberlands on a sustainable basis while optimizing its overall portfolio value by delivering land to its highest and best use. Rayonier also operates six sawmills, an industrial-grade plywood mill, residential and commercial real estate developments, and a rural land sales program. Rayonier is committed to corporate responsibility, third-party forest certification, and supporting climate change mitigation through its land-based solutions business. Rayonier Inc. was established in 1926 and was incorporated in North Carolina.",
+  "capitalisation": 6009695744,
+  "chiffre_affaires": 1356327936,
+  "ebitda": 488409984,
+  "resultat_net": 155882000,
+  "marge_nette": 0.114930004,
+  "marge_operationnelle": 0.18927999,
+  "croissance_ca": 2.186,
+  "croissance_bpa": 0.465,
+  "roe": 0.04129,
+  "cours_ref": 20.255,
+  "objectif": 25.0,
+  "recommandation": "none",
+  "nb_analystes": 6,
+  "dette_fp": 0.35972000000000004,
+  "per": 32.669353,
+  "per_prev": 34.92723,
+  "rendement_div": 0.05278195,
+  "beta": 0.87,
+  "devise_comptes": "USD"
+ }
+}

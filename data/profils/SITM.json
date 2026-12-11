@@ -1,0 +1,47 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "SiTime",
+  "url": "https://en.wikipedia.org/wiki/SiTime",
+  "description_courte": "American micro-electromechanical systems chipmaker",
+  "langue": "en",
+  "resume": "SiTime Corporation is a publicly traded fabless chipmaker based in Santa Clara, California that develops micro-electromechanical systems (MEMS), used for timing devices in electronics.",
+  "activites": [
+   {
+    "titre": "Products",
+    "texte": "SiTime manufactures silicon-based MEMS timing devices, used as an alternative to quartz timers in precision timing applications such as controlling the timing of electronic systems, managing electronic transfer of data, setting radio frequencies or measuring time. It provides MEMS resonators, oscillators and clocks."
+   },
+   {
+    "titre": "Operations",
+    "texte": "SiTime is headquartered in Santa Clara, California. It also operates a research center in Dexter, Michigan. In its 2021 annual report, the company reported 279 full time employees in the United States, France, Malaysia, the Netherlands, Taiwan, Japan and Ukraine."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Semiconductors",
+  "siege": "Santa Clara, United States",
+  "effectif": 441,
+  "site": "https://www.sitime.com",
+  "dirigeant": "Mr. Rajesh  Vashist (Chairman, President & CEO)",
+  "resume_en": "SiTime Corporation engages in the design, development, and sale of silicon timing systems solutions in Hong Kong, Taiwan, the United States, Singapore, and internationally. It offers various types of oscillators, as well as clock integrated circuits, resonators, and synchronization software for use in artificial intelligence systems, data center, communications, enterprise, automotive, industrial, aerospace, defense, mobile, Internet of Things, and consumer markets. The company was incorporated in 2003 and is based in Santa Clara, California.",
+  "capitalisation": 13075074048,
+  "chiffre_affaires": 682955008,
+  "ebitda": 154236992,
+  "resultat_net": 26459000,
+  "marge_nette": 0.03874,
+  "marge_operationnelle": 0.06972,
+  "croissance_ca": 2.574,
+  "roe": 0.011510001,
+  "cours_ref": 144.27,
+  "objectif": 232.9725,
+  "recommandation": "strong_buy",
+  "nb_analystes": 12,
+  "dette_fp": 0.38106,
+  "per": 437.18182,
+  "per_prev": 23.852077,
+  "rendement_div": 0.0,
+  "beta": 2.882,
+  "devise_comptes": "USD"
+ }
+}

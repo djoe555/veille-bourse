@@ -1,0 +1,27 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Mortgage",
+  "siege": "Miami Beach, United States",
+  "effectif": 324,
+  "site": "https://www.starwoodpropertytrust.com",
+  "dirigeant": "Mr. Barry Stuart Sternlicht (CEO & Non-Independent Executive Chairman of the Board)",
+  "resume_en": "Starwood Property Trust, Inc. operates as a real estate investment trust (REIT) in the United States and internationally. It operates through four segments: Commercial and Residential Lending; Infrastructure Lending; Property; and Investing and Servicing. The Commercial and Residential Lending segment originates, acquires, finances, and manages commercial first mortgages, non-agency residential mortgages, subordinated mortgages, mezzanine loans, preferred equity, commercial mortgage-backed securities (CMBS), and residential mortgage-backed securities, as well as other real estate and real estate-related debt investments, including distressed or non-performing loans. Its Infrastructure Lending segment originates, acquires, finances, and manages infrastructure debt investments. The Property segment engages primarily in acquiring and managing equity interests in stabilized and to be stabilized commercial real estate properties, including multifamily properties, multi-tenant medical office net lease properties and diversified single-tenant triple net lease properties that are held for investment.",
+  "capitalisation": 4061534464,
+  "chiffre_affaires": 321705984,
+  "resultat_net": -243900992,
+  "marge_nette": -0.72849,
+  "marge_operationnelle": -0.79547,
+  "roe": -0.02787,
+  "cours_ref": 10.8712,
+  "objectif": 16.71429,
+  "recommandation": "buy",
+  "nb_analystes": 7,
+  "dette_fp": 3.7504700000000004,
+  "per_prev": 6.5429635,
+  "rendement_div": 0.1781076,
+  "beta": 1.075,
+  "devise_comptes": "USD"
+ }
+}

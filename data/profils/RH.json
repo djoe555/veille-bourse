@@ -1,0 +1,46 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Factorial RH",
+  "url": "https://fr.wikipedia.org/wiki/Factorial_RH",
+  "description_courte": "Logiciel RH",
+  "langue": "fr",
+  "resume": "Factorial, dont la raison sociale est Everyday Software, S.L., est une entreprise privée espagnole dont le siège est situé à Barcelone. Elle développe un logiciel de gestion d’entreprise spécialisé dans les ressources humaines. Il s’agit d’un logiciel en tant que service (SaaS) conçu pour automatiser et centraliser les processus de gestion et de management au sein des petites et moyennes entreprises.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Factorial développe un logiciel de gestion d’entreprise en mode SaaS destiné principalement aux PME. Sa plateforme regroupe plusieurs fonctions essentielles à la gestion des organisations : gestion des ressources humaines, suivi du temps de travail, gestion des congés et absences, stockage et signature électronique de documents, ainsi que des outils destinés à la gestion des notes de frais, au recrutement, à l’onboarding, aux entretiens d’évaluation et à l’analyse de la performance. La plateforme vise à améliorer la productivité globale des entreprises en réduisant la charge administrative, en facilitant la conformité réglementaire et en renforçant la communication interne."
+   },
+   {
+    "titre": "Implantation",
+    "texte": "Le siège social de Factorial se trouve à Barcelone, en Espagne. L’entreprise, dont le nom légal est Everyday Software, S.L., dispose également de bureaux à Madrid, São Paulo (Brésil) et Mexico (Mexique). Le bureau de Miami (États-Unis), ouvert en 2023, a été fermé à la fin de l’année 2024 dans le cadre d’une réorganisation stratégique. Factorial est présente sur plusieurs marchés, notamment en Europe, en Amérique latine et en Amérique du Nord, avec une activité commerciale dans plus de 60 pays."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Specialty Retail",
+  "siege": "Corte Madera, United States",
+  "effectif": 6510,
+  "site": "https://www.rh.com",
+  "dirigeant": "Mr. Gary G. Friedman (Chairman & CEO)",
+  "resume_en": "RH, together with its subsidiaries, operates as a retailer and lifestyle brand in the home furnishings market in the United States, Canada, the United Kingdom, Germany, Belgium, and Spain. The company operates in three segments: RH Segment, Waterworks, and Real Estate. It offers merchandise in various categories, including furniture, lighting, textiles, bath ware, décor, and outdoor and garden furnishings, as well as baby, child, and teen furnishings. The company also operates galleries, interior design studios, outlets, guesthouses, and showrooms. It sells its products through hospitality, websites, sourcebooks, and trade and contract channels, as well as retail locations and outlets. The company was formerly known as Restoration Hardware Holdings, Inc. and changed its name to RH in January 2017. RH was founded in 1980 and is headquartered in Corte Madera, California.",
+  "capitalisation": 1319262592,
+  "chiffre_affaires": 3474224128,
+  "ebitda": 457752000,
+  "resultat_net": 67432000,
+  "marge_nette": 0.01941,
+  "marge_operationnelle": 0.08489,
+  "croissance_ca": 0.029,
+  "roe": 1.12967,
+  "cours_ref": 69.68,
+  "objectif": 136.35294,
+  "recommandation": "hold",
+  "nb_analystes": 17,
+  "dette_fp": 34.234609999999996,
+  "per": 12.465116,
+  "per_prev": 8.372183,
+  "rendement_div": 0.0,
+  "devise_comptes": "USD"
+ }
+}

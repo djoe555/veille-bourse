@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "TD Synnex",
+  "url": "https://en.wikipedia.org/wiki/TD_Synnex",
+  "description_courte": "American IT distribution company",
+  "langue": "en",
+  "resume": "TD Synnex Corporation (stylized as TD SYNNEX) is an American IT distributor for 1,500 technology vendors. Headquartered in Fremont, California, the company has a workforce of 24,000 and 150,000 customers in over 100 countries. It was formed in 2021 by the merger of Synnex and Tech Data. TD SYNNEX is led by CEO Patrick Zammit.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Electronics & Computer Distribution",
+  "siege": "Clearwater, United States",
+  "effectif": 24000,
+  "site": "https://www.tdsynnex.com",
+  "dirigeant": "Mr. Patrick  Zammit (CEO, President & Director)",
+  "resume_en": "TD SYNNEX Corporation operates as a distributor and solutions aggregator for the information technology ecosystem in the United States, Europe, and internationally. It offers personal computing devices and peripherals, mobile phones and accessories, printers, and supplies; and data center technologies, such as hybrid cloud, security, storage, networking, servers, software, converged and hyper-converged infrastructure, and hyperscale infrastructure. The company also provides design, integration, test and other production value-added solutions, thermal testing, power-draw efficiency testing, burn-in, quality, and logistics support; logistics and field services; depot repair and customer management services; and cloud services public cloud solutions in productivity and collaboration, infrastructure as a service, platform as a service, software as a service, security, mobility, AI, and other hybrid solutions. In addition, it offers online services; net terms, third party leasing, and floor plan financing and letters-of-credit backed financing and arrangements, as well as lease products to reseller customers and their end-users and provides device-as-a-service to end-users; and direct mail, external media advertising, reseller product training, targeted telemarketing campaigns, national and regional trade shows, trade groups, database analysis, print on demand services, and web-based marketing.",
+  "capitalisation": 17605300224,
+  "chiffre_affaires": 75673559040,
+  "ebitda": 2479449088,
+  "resultat_net": 1312939008,
+  "marge_nette": 0.01752,
+  "marge_operationnelle": 0.0272,
+  "croissance_ca": 0.377,
+  "croissance_bpa": 0.889,
+  "roe": 0.14932,
+  "cours_ref": 220.68,
+  "objectif": 339.18182,
+  "recommandation": "buy",
+  "nb_analystes": 11,
+  "dette_fp": 0.6482399999999999,
+  "per": 13.456098,
+  "per_prev": 8.889092,
+  "rendement_div": 0.008486188,
+  "beta": 1.424,
+  "devise_comptes": "USD"
+ }
+}

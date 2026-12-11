@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "PulteGroup",
+  "url": "https://en.wikipedia.org/wiki/PulteGroup",
+  "description_courte": "American home building company",
+  "langue": "en",
+  "resume": "PulteGroup, Inc. is an American residential home-construction company based in Atlanta, Georgia, United States. As of 2023, the company is the third-largest home-construction company in the United States based on the number of homes closed. In total, the company has built over 775,000 homes. The company operates in 45 markets in 23 states. In 2021, it ranked 284th on the Fortune 500. The company was founded by William J. Pulte in Michigan, and moved its headquarters to Atlanta in 2014. Since 2016, Ryan Marshall has been the president and CEO of the company.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Residential Construction",
+  "siege": "Atlanta, United States",
+  "effectif": 6506,
+  "site": "https://pultegroupinc.com",
+  "dirigeant": "Mr. Ryan R. Marshall (President, CEO & Director)",
+  "resume_en": "PulteGroup, Inc., through its subsidiaries, engages in the homebuilding business in the United States. The company is involved in the acquisition and development of land primarily for residential purposes, as well as construction of housing; and sale of single-family detached homes; and attached homes, such as townhomes, condominiums, and duplexes under the Centex, Pulte Homes, Del Webb, DiVosta Homes, and John Wieland Homes and Neighborhoods brands. It also engages in the mortgage banking, title, and insurance agency operations. PulteGroup, Inc. was founded in 1950 and is headquartered in Atlanta, Georgia.",
+  "capitalisation": 23570466816,
+  "chiffre_affaires": 15976123392,
+  "ebitda": 2608161024,
+  "resultat_net": 1796340992,
+  "marge_nette": 0.112440005,
+  "marge_operationnelle": 0.15614,
+  "croissance_ca": -0.098,
+  "croissance_bpa": -0.145,
+  "roe": 0.13859999,
+  "cours_ref": 128.04,
+  "objectif": 135.0,
+  "recommandation": "buy",
+  "nb_analystes": 17,
+  "dette_fp": 0.18434999999999999,
+  "per": 13.679487,
+  "per_prev": 13.608016,
+  "rendement_div": 0.008408116,
+  "beta": 1.155,
+  "devise_comptes": "USD"
+ }
+}

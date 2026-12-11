@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "SPX Technologies",
+  "url": "https://en.wikipedia.org/wiki/SPX_Technologies",
+  "description_courte": "American manufacturing company",
+  "langue": "en",
+  "resume": "SPX Technologies, Inc. is an American manufacturing company, headquartered in Charlotte, North Carolina. The company operates within four markets: heating, ventilation, and air conditioning (HVAC), detection and measurement, power transmission and generation, and engineered solutions. Examples of SPX's products include cooling towers and boilers, underground pipe and cable locators, power transformers, and heat exchangers. Brands include Waukesha, Dielectric, Genfare, Fahrenheat, Radiodetection, and Pearpoint. SPX operates in 17 countries with a sales presence in 100 countries, and over 6,000 employees worldwide. In 2019, the company earned approximately $1.5 billion in annual revenue.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Building Products & Equipment",
+  "siege": "Charlotte, United States",
+  "effectif": 4700,
+  "site": "https://www.spx.com",
+  "dirigeant": "Mr. Eugene Joseph Lowe III (President, CEO & Director)",
+  "resume_en": "SPX Technologies, Inc. engages in the supply of engineered solutions serving the heating, ventilation, and cooling (HVAC); and detection and measurement markets in the United States, Canada, China, the United Kingdom, and internationally. The company operates in two segments, HVAC and Detection and Measurement. The HVAC segment engineers, designs, manufactures, installs, and services package and process cooling products and engineered air movement and handling solutions for the industrial, institutional, and commercial HVAC markets, as well as hydronic and electrical heating and ventilation products for the residential, industrial, institutional, and commercial markets. It offers cooling products and engineered air movement and handling solutions under the Marley, Recold, SGS, Cincinnati Fan, TAMCO, Ingénia, Air Enterprises, and Rahn Industries brand names; hydronics and electrical heating and ventilation products under the Berko, Qmark, Fahrenheat, Leading Edge, Patterson-Kelley, Weil-McLain, Sigma, Omega, Skypeak, Thermolec, Williamson-Thermoflo, INDEECO, Heatrex, AccuTherm, Brasch, Spectrum, BannerDay PipeHeating, and Solar Products brands.",
+  "capitalisation": 7142292480,
+  "chiffre_affaires": 2597600000,
+  "ebitda": 549500032,
+  "resultat_net": 304200000,
+  "marge_nette": 0.11476,
+  "marge_operationnelle": 0.15795,
+  "croissance_ca": 0.205,
+  "croissance_bpa": 0.258,
+  "roe": 0.13245,
+  "cours_ref": 142.555,
+  "objectif": 225.33333,
+  "recommandation": "strong_buy",
+  "nb_analystes": 12,
+  "dette_fp": 0.54584,
+  "per": 22.772362,
+  "per_prev": 14.507391,
+  "rendement_div": 0.0,
+  "beta": 1.273,
+  "devise_comptes": "USD"
+ }
+}

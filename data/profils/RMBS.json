@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Rambus",
+  "url": "https://fr.wikipedia.org/wiki/Rambus",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Rambus (NASDAQ : RMBS) est une société américaine fondée en 1990. Elle se consacre aux technologies de bus et de mémoire vive (elle développe surtout des brevets autour de technologies concernant ces domaines).",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Semiconductors",
+  "siege": "San Jose, United States",
+  "effectif": 791,
+  "site": "https://www.rambus.com",
+  "dirigeant": "Mr. Luc  Seraphin (CEO, President & Director)",
+  "resume_en": "Rambus Inc. manufactures and sells semiconductor products in the United States, South Korea, Singapore, and internationally. It offers memory interface chips comprising DDR5 memory interface chips which include registering clock driver, multiplexed registering clock driver, multiplexed data buffer, power management integrated circuits, serial presence detect hubs, temperature sensors, and client clock driver products; and DDR4 memory interface chips. The company also provides silicon IP, such as interface and security IP solutions that move and protect data in advanced artificial intelligence, data center, government, and automotive applications; interface IP solutions for high-speed memory and chip-to-chip digital controller IP; security IP solutions, including crypto cores, hardware roots of trust, high-speed protocol engines, and chip provisioning technologies. In addition, it offers portfolio of patents that covers memory architecture, high-speed serial links, and security products. The company sells its products to memory module manufacturers, OEMs and hyperscalers, as well as to chip makers. It markets its products and services through its direct sales force and distributors. Rambus Inc. was incorporated in 1990 and is headquartered in San Jose, California.",
+  "capitalisation": 8833330176,
+  "chiffre_affaires": 796107008,
+  "ebitda": 337464000,
+  "resultat_net": 265868000,
+  "marge_nette": 0.33396,
+  "marge_operationnelle": 0.36743,
+  "croissance_ca": 0.223,
+  "croissance_bpa": 0.568,
+  "roe": 0.19649,
+  "cours_ref": 82.4805,
+  "objectif": 145.14285,
+  "recommandation": "strong_buy",
+  "nb_analystes": 7,
+  "dette_fp": 0.01426,
+  "per": 34.08285,
+  "per_prev": 21.16241,
+  "rendement_div": 0.0,
+  "beta": 1.973,
+  "devise_comptes": "USD"
+ }
+}

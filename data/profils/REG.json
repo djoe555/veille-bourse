@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Regency Centers",
+  "url": "https://fr.wikipedia.org/wiki/Regency_Centers",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Regency Centers est une entreprise américaine basée à Jacksonville, en Floride. Fondée en 1963, elle opère de nombreux centres commerciaux à travers le pays. Son siège se trouve dans le Wells Fargo Center.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Retail",
+  "siege": "Jacksonville, United States",
+  "effectif": 503,
+  "site": "https://www.regencycenters.com",
+  "dirigeant": "Ms. Lisa  Palmer (President, CEO & Director)",
+  "resume_en": "Regency Centers Corporation is a pre-eminent national owner, operator, and developer of shopping centers located in suburban trade areas with compelling demographics. Our portfolio includes thriving properties merchandised with highly productive grocers, restaurants, service providers, and best-in-class retailers that connect to their neighborhoods, communities, and customers. Operating as a fully integrated real estate company, Regency Centers is a qualified real estate investment trust (REIT) that is self-administered, self-managed, and an S&P 500 Index member. Regency Centers Corporation was incorporated in 1963 and is based in Jacksonville, Florida.",
+  "capitalisation": 14046550016,
+  "chiffre_affaires": 1715857024,
+  "ebitda": 1093933056,
+  "resultat_net": 511680000,
+  "marge_nette": 0.30616,
+  "marge_operationnelle": 0.39962003,
+  "croissance_ca": 0.075,
+  "croissance_bpa": -0.293,
+  "roe": 0.07666,
+  "cours_ref": 75.13,
+  "objectif": 84.05556,
+  "recommandation": "buy",
+  "nb_analystes": 18,
+  "dette_fp": 0.72246,
+  "per": 26.928314,
+  "per_prev": 29.45004,
+  "rendement_div": 0.040542357,
+  "beta": 0.81,
+  "devise_comptes": "USD"
+ }
+}

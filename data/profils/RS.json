@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Reliance Group",
+  "url": "https://fr.wikipedia.org/wiki/Reliance_Group",
+  "description_courte": "holding financier américain de Saul Steinberg",
+  "langue": "fr",
+  "resume": "Le Reliance Group est un conglomérat formé par Saul Steinberg après l'achat en 1968 de la compagnie d'assurance Reliance Insurance Company, fondée en 1817,",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Steel",
+  "siege": "Phoenix, United States",
+  "effectif": 15700,
+  "site": "https://reliance.com",
+  "dirigeant": "Ms. Karla R. Lewis C.P.A. (President, CEO & Director)",
+  "resume_en": "Reliance, Inc. operates as a diversified metal solutions provider and metals service center company primarily in the United States and Canada. The company distributes metal products, including alloy, aluminum, brass, copper, carbon steel, stainless steel, titanium, and other specialty steel products; and provides metals processing services to consumer products, general manufacturing, non-residential construction, transportation, aerospace, energy, electronics and semiconductor fabrication, industrial machinery, and heavy industries. It sells its products directly to original equipment manufacturers, which primarily include small machine shops and fabricators. The company was formerly known as Reliance Steel & Aluminum Co. and changed its name to Reliance, Inc. in February 2024. Reliance, Inc. was founded in 1939 and is based in Phoenix, Arizona.",
+  "capitalisation": 20144984064,
+  "chiffre_affaires": 17367799808,
+  "ebitda": 1843000064,
+  "resultat_net": 1107200000,
+  "marge_nette": 0.06375,
+  "marge_operationnelle": 0.090100005,
+  "croissance_ca": 0.428,
+  "croissance_bpa": 1.184,
+  "roe": 0.14745,
+  "cours_ref": 395.4501,
+  "objectif": 443.55557,
+  "recommandation": "hold",
+  "nb_analystes": 9,
+  "dette_fp": 0.25425000000000003,
+  "per": 18.435902,
+  "per_prev": 14.164543,
+  "rendement_div": 0.012549755,
+  "beta": 0.96,
+  "devise_comptes": "USD"
+ }
+}

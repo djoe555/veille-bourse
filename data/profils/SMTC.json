@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Semtech",
+  "url": "https://fr.wikipedia.org/wiki/Semtech",
+  "description_courte": "entreprise américaine",
+  "langue": "fr",
+  "resume": "Semtech Corporation (NASDAQ : SMTC) est une entreprise d'électronique spécialisée dans la fourniture de semi-conducteurs pour les circuits analogiques et mixtes. Semtech rachète en 2022 Sierra Wireless pour 1,2 milliards de dollars américains qui avait par le passé racheté Wavecom.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Semiconductors",
+  "siege": "Camarillo, United States",
+  "effectif": 1920,
+  "site": "https://www.semtech.com",
+  "dirigeant": "Dr. Hong Q. Hou Ph.D. (President, CEO & Director)",
+  "resume_en": "Semtech Corporation provides semiconductor, Internet of Things systems, and cloud connectivity service solutions in the Asia- Pacific, North America, and Europe. The company operates in three segments: Signal Integrity, Analog Mixed Signal and Wireless, and IoT Systems and Connectivity. It provides signal integrity products, including a portfolio of optical and copper data communications and video transport products used in various infrastructure, and industrial applications; a portfolio of integrated circuits for data centers, enterprise networks, passive optical networks, wireless base station optical transceivers, and interface applications; and video products for broadcast applications, as well as video-over-IP technology for professional audio video applications. The company also offers analog mixed signal and wireless products; protection devices, such as filter and termination devices which protect electronic systems from voltage spikes; and designs, develops, manufactures, and markets radio frequency products used in industrial, medical, and communications applications, as well as specialized sensing products. In addition, it provides switching voltage regulators, combination switching and linear regulators, smart regulators, isolated switches, and wireless charging related products.",
+  "capitalisation": 9722151936,
+  "chiffre_affaires": 1330209024,
+  "ebitda": 257346000,
+  "resultat_net": 255460992,
+  "marge_nette": 0.19205,
+  "marge_operationnelle": 0.16597,
+  "croissance_ca": 0.584,
+  "roe": 0.36016,
+  "cours_ref": 103.68,
+  "objectif": 192.53333,
+  "recommandation": "none",
+  "nb_analystes": 15,
+  "dette_fp": 0.63933,
+  "per": 39.72414,
+  "per_prev": 15.114738,
+  "rendement_div": 0.0,
+  "beta": 2.548,
+  "devise_comptes": "USD"
+ }
+}

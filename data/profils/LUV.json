@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Southwest Airlines",
+  "url": "https://fr.wikipedia.org/wiki/Southwest_Airlines",
+  "description_courte": "compagnie aérienne à bas prix états-unienne",
+  "langue": "fr",
+  "resume": "Southwest Airlines NYSE : LUV (Code IATA : WN ; code OACI : SWA) est la première compagnie aérienne à bas prix américaine et au monde, fondée le 18 juin 1971, à Dallas, au Texas par Rollin King et Herb Kelleher.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Airlines",
+  "siege": "Dallas, United States",
+  "effectif": 73092,
+  "site": "https://www.southwest.com",
+  "dirigeant": "Mr. Robert E. Jordan (President, CEO & Vice Chairman of the Board)",
+  "resume_en": "Southwest Airlines Co. operates as a passenger airline company that provides scheduled air transportation services in the United States and internationally. It also provides Rapid Rewards loyalty program; SWABIZ, an online booking tool; and inflight entertainment platform that includes movies-on-demand live and on-demand television, flight tracker, and additional curated content, as well as a variety of premium snacks and coffee. In addition, the company offers ancillary services, such as in-flight purchases, baggage fees, EarlyBird Check-In, and upgraded boarding, as well as transportation of pets and unaccompanied minors. As of December 31, 2025, the company operated a total fleet of 803 Boeing 737 aircraft; and served 117 destinations in 42 states, the District of Columbia, and the Commonwealth of Puerto Rico, as well as ten near-international countries, including Mexico, Jamaica, the Bahamas, Aruba, the Dominican Republic, Costa Rica, Belize, Cuba, the Cayman Islands, and Turks and Caicos. Southwest Airlines Co. was incorporated in 1967 and is headquartered in Dallas, Texas.",
+  "capitalisation": 21895018496,
+  "chiffre_affaires": 31545999360,
+  "ebitda": 2684999936,
+  "resultat_net": 1053000000,
+  "marge_nette": 0.03338,
+  "marge_operationnelle": 0.04546,
+  "croissance_ca": 0.212,
+  "croissance_bpa": 4.5,
+  "roe": 0.13942,
+  "cours_ref": 44.72,
+  "objectif": 50.59583,
+  "recommandation": "buy",
+  "nb_analystes": 24,
+  "dette_fp": 0.9375100000000001,
+  "per": 21.814634,
+  "per_prev": 10.475226,
+  "rendement_div": 0.017586714,
+  "beta": 1.172,
+  "devise_comptes": "USD"
+ }
+}

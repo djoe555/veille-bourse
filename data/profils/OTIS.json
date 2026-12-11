@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Otis Worldwide",
+  "url": "https://en.wikipedia.org/wiki/Otis_Worldwide",
+  "description_courte": "American elevator and escalator manufacturer",
+  "langue": "en",
+  "resume": "Otis Worldwide Corporation, doing business as its former legal name Otis Elevator Company and styled as OTIS, is an American company that develops, manufactures and markets elevators, escalators, moving walkways, and related equipment. Based in Farmington, Connecticut, U.S., Otis is the world's largest manufacturer of vertical transportation systems, principally focusing on elevators, escalators, and moving walkways. It currently has a market share of 18%. The company pioneered the development of the \"safety elevator\", invented by Elisha Otis in 1852, which used a special mechanism that locked the elevator car in place against hoisting rope failure. The Otis Elevator Company was acquired by United Technologies in 1976, and was spun off as an independent company 44 years later in April 2020.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Industrial Machinery",
+  "siege": "Farmington, United States",
+  "effectif": 72000,
+  "site": "https://www.otis.com",
+  "dirigeant": "Ms. Judith F. Marks (Chair, President & CEO)",
+  "resume_en": "Otis Worldwide Corporation engages in manufacturing, installation, and servicing of elevators and escalators in the United States, China, and internationally. The company operates in two segments, New Equipment and Service. The New Equipment segment designs, manufactures, sells, and installs a range of passenger and freight elevators, as well as escalators and moving walkways for residential and commercial buildings, and infrastructure projects. This segment serves real-estate and building developers, and general contractors. It sells its products directly to customers, as well as through agents and distributors. The Service segment performs maintenance and repair services, as well as modernization services to upgrade elevators and escalators. Otis Worldwide Corporation was founded in 1853 and is headquartered in Farmington, Connecticut.",
+  "capitalisation": 27569154048,
+  "chiffre_affaires": 15134999552,
+  "ebitda": 2511000064,
+  "resultat_net": 1556000000,
+  "marge_nette": 0.10281,
+  "marge_operationnelle": 0.15474,
+  "croissance_ca": 0.061,
+  "croissance_bpa": 0.137,
+  "cours_ref": 72.415,
+  "objectif": 87.23077,
+  "recommandation": "buy",
+  "nb_analystes": 13,
+  "per": 17.968983,
+  "per_prev": 16.245981,
+  "rendement_div": 0.023982152,
+  "beta": 0.843,
+  "devise_comptes": "USD"
+ }
+}

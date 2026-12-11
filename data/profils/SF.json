@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Stifel",
+  "url": "https://fr.wikipedia.org/wiki/Stifel",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Stifel est une banque d'investissement basée à Saint-Louis aux États-Unis.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Capital Markets",
+  "siege": "Saint Louis, United States",
+  "effectif": 8900,
+  "site": "https://www.stifel.com",
+  "dirigeant": "Mr. Ronald James Kruszewski (Chairman & CEO)",
+  "resume_en": "Stifel Financial Corp. operates as the bank holding company for Stifel, Nicolaus & Company, Incorporated that provides retail and institutional wealth management, and investment banking services to individual, corporations, municipalities, and institutions in the United States, the United Kingdom, Canada, and internationally. It operates in three segments: Global Wealth Management, Institutional Group, and Other. The company provides private client services, including securities transaction and financial planning services; securities brokerage services, such as the sale of equities, mutual funds, fixed income products, and insurance; institutional equity and fixed income sales, trading and research, and municipal finance services; investment banking services, such as mergers and acquisitions, public offerings, and private placements; and retail and commercial banking services comprising personal and commercial lending programs, as well as deposit accounts. It participates in and manages underwritings for corporate and public finance; and offers financial advisory and securities brokerage services. The company was founded in 1890 and is headquartered in Saint Louis, Missouri.",
+  "capitalisation": 9345954816,
+  "chiffre_affaires": 5834869760,
+  "resultat_net": 939118976,
+  "marge_nette": 0.16734,
+  "marge_operationnelle": 0.19079,
+  "croissance_ca": -0.002,
+  "croissance_bpa": 0.148,
+  "roe": 0.16545999,
+  "cours_ref": 62.625,
+  "objectif": 80.875,
+  "recommandation": "none",
+  "nb_analystes": 8,
+  "dette_fp": 0.40029000000000003,
+  "per": 10.853553,
+  "per_prev": 8.891656,
+  "rendement_div": 0.020941326,
+  "beta": 0.996,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Raymond James Financial",
+  "url": "https://fr.wikipedia.org/wiki/Raymond_James_Financial",
+  "description_courte": "entreprise financière américaine",
+  "langue": "fr",
+  "resume": "Raymond James Financial est un groupe spécialisé dans l’intermédiation, la banque d’investissements, les services bancaires et la gestion d’actifs.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Asset Management",
+  "siege": "Saint Petersburg, United States",
+  "effectif": 20000,
+  "site": "https://www.raymondjames.com",
+  "dirigeant": "Mr. Paul Marone Shoukry (CEO & Director)",
+  "resume_en": "Raymond James Financial, Inc., a diversified financial services company, provides private client group, capital markets, asset management, banking, and other services to individuals, corporations, and municipalities in the United States, Canada, and Europe. The Private Client Group segment offers financial planning, investment advisory, securities transaction, investment and portfolio management services, insurance and annuity products, and mutual funds; support to third-party mutual fund and annuity companies, including sales and marketing support, as well as distribution and accounting, and administrative services; margin loans; securities borrowing and lending services; and custodial, trade execution, research, and other support and services. The Capital Markets segment provides investment banking services, such as equity and debt underwriting, and merger and acquisition advisory; and fixed income and equity brokerage services. This segment also offers institutional sales, securities trading, equity research, and the syndication and management of investments in low-income housing funds and funds of a similar nature. The Asset Management segment provides asset management, portfolio management, and related administrative services to retail and institutional clients; and administrative support services, such as record-keeping.",
+  "capitalisation": 29380222976,
+  "chiffre_affaires": 15808000000,
+  "resultat_net": 2361999872,
+  "marge_nette": 0.1498,
+  "marge_operationnelle": 0.19838,
+  "croissance_ca": 0.153,
+  "croissance_bpa": 0.151,
+  "roe": 0.18422002,
+  "cours_ref": 153.72,
+  "objectif": 180.85715,
+  "recommandation": "buy",
+  "nb_analystes": 14,
+  "dette_fp": 0.46312,
+  "per": 12.906801,
+  "per_prev": 9.35342,
+  "rendement_div": 0.014025064,
+  "beta": 0.923,
+  "devise_comptes": "USD"
+ }
+}

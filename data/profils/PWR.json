@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Quanta Services",
+  "url": "https://en.wikipedia.org/wiki/Quanta_Services",
+  "description_courte": "American infrastructure services corporation",
+  "langue": "en",
+  "resume": "Quanta Services is a U.S. corporation that provides infrastructure services for the electric power, pipeline, industrial and communications industries. The company has grown organically since its founding, but it has also acquired over 200 companies in the electrical contracting and other construction industries. In the 2020s, it has been involved in the construction of data centers as a consequence of the rise of artificial intelligence and its need for electrical power. Quanta Services employs about 62,000 people. Its operating companies achieved combined revenues of about $29.9 billion (US) in 2025. It is headquartered in Houston, Texas. In 1998, Quanta went public on the New York Stock Exchange under the ticker symbol PWR (\"power\").",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Engineering & Construction",
+  "siege": "Houston, United States",
+  "effectif": 69500,
+  "site": "https://www.quantaservices.com",
+  "dirigeant": "Mr. Earl C. Austin Jr. (President, CEO & Director)",
+  "resume_en": "Quanta Services, Inc. offers infrastructure solutions for the electric and gas utility, power generation, load center, manufacturing, communications, pipeline, and energy industries. The company's Electric Infrastructure Solutions segment engages in the design, procurement, construction, upgrade, repair, and maintenance of electric power transmission and distribution infrastructure and substation facilities; installation, maintenance, and upgrade of electric power infrastructure projects; installation of smart grid technologies on electric power networks; and design, installation, maintenance, and repair of commercial and industrial wirings. This segment offers aviation; emergency aerial firefighting services; emergency restoration; and other engineering and technical services; design and construction solutions to wireline and wireless communications, cable multi-system operators, technology companies, and other customers; engineering, procurement, new construction, and repair and maintenance services for renewable generation facilities; and training for electric workers, as well as training for the gas distribution and communications industries. Its Underground Utility and Infrastructure Solutions segment is involved in the transportation, distribution, storage, development, and processing of natural gas, oil, and other products, as well as owns and operates large load centers.",
+  "capitalisation": 91375894528,
+  "chiffre_affaires": 37288607744,
+  "ebitda": 3737136128,
+  "resultat_net": 1682315008,
+  "marge_nette": 0.04512,
+  "marge_operationnelle": 0.07066,
+  "croissance_ca": 0.574,
+  "croissance_bpa": 1.031,
+  "roe": 0.18023,
+  "cours_ref": 606.435,
+  "objectif": 769.7837,
+  "recommandation": "strong_buy",
+  "nb_analystes": 30,
+  "dette_fp": 0.70722,
+  "per": 55.030396,
+  "per_prev": 27.916609,
+  "rendement_div": 0.0007350853,
+  "beta": 1.292,
+  "devise_comptes": "USD"
+ }
+}

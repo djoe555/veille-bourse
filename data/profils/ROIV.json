@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Roivant Sciences",
+  "url": "https://en.wikipedia.org/wiki/Roivant_Sciences",
+  "description_courte": "American pharmaceuticals company",
+  "langue": "en",
+  "resume": "Roivant Sciences Ltd. is an American multinational healthcare company focused on applying technology to drug development and building subsidiary life sciences and health technology companies. It was founded in 2014 by Vivek Ramaswamy and is currently headed by CEO Matt Gline. Roivant maintains its headquarters in New York City as well as major offices in the biotech hubs of Boston and Basel.",
+  "activites": [
+   {
+    "titre": "Subsidiaries and former subsidiaries",
+    "texte": "As of April 2020, the company's subsidiaries include: Affivant Covant Datavant Genevant, created to work on RNA-based therapeutics Hemovant Immunovant, launched in July 2018 to develop therapies for autoimmune diseases, with lead candidate IMVT-1401 being developed for the treatment of myasthenia gravis, Graves' ophthalmopathy and warm antibody autoimmune hemolytic anemia Kinevant, a clinical-stage biopharmaceutical company developing new medicines for rare autoimmune and inflammatory diseases Lokavant, which is focused on improving clinical trial monitoring Priovant Psivant Another company that was previously a subsidiary of Roivant is Axovant, whose name in its final years was Sio Gene Therapies."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Biotechnology",
+  "siege": "London, United Kingdom",
+  "effectif": 721,
+  "site": "https://roivant.com",
+  "dirigeant": "Mr. Matthew  Gline (CEO & Director)",
+  "resume_en": "Roivant Sciences Ltd., a clinical-stage biopharmaceutical company, focuses on the discovery, development, and commercialization of medicines and technologies. Its clinical product candidates include IMVT-1402, a fully human monoclonal antibody targeting FcRn in development across several IgG-mediated autoimmune indications; mosliciguat, an inhaled sGC activator in development for pulmonary hypertension associated with interstitial lung disease; neonatal fragment crystallizable receptor for the treatment of graves' disease, difficult-to-treat rheumatoid arthritis, sjögren's disease, myasthenia gravis, chronic inflammatory demyelinating polyneuropathy, and cutaneous lupus erythematosus indications; batoclimab, a fully human monoclonal antibody for the treatment of thyroid eye disease; and brepocitinib, a potent small molecule inhibitor of TYK2 and JAK1 in development for the treatment of dermatomyositis, non-infectious uveitis, cutaneous sarcoidosis, and other immune-mediated diseases. The company's lead program consists of mosliciguat, an inhaled sGC activator for the treatment of pulmonary hypertension associated with interstitial lung disease and other cardiopulmonary diseases. In addition, the company offers delivery platforms comprising a lipid nanoparticle (LNP) platform and a ligand conjugate platform. Roivant Sciences Ltd. was founded in 2014 and is based in London, United Kingdom.",
+  "capitalisation": 32170530816,
+  "chiffre_affaires": 41082000,
+  "ebitda": -1322877952,
+  "resultat_net": -360116000,
+  "marge_nette": 0.0,
+  "marge_operationnelle": -32.26257,
+  "croissance_ca": 21.356,
+  "roe": -0.08542,
+  "cours_ref": 44.4,
+  "objectif": 50.81818,
+  "recommandation": "strong_buy",
+  "nb_analystes": 11,
+  "dette_fp": 0.02319,
+  "per_prev": -30.994116,
+  "rendement_div": 0.0,
+  "beta": 1.132,
+  "devise_comptes": "USD"
+ }
+}

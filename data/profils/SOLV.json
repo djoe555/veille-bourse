@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Solventum",
+  "url": "https://en.wikipedia.org/wiki/Solventum",
+  "description_courte": "American health care company",
+  "langue": "en",
+  "resume": "Solventum Corporation is an American health care company that was spun off from 3M on April 1, 2024.",
+  "activites": [
+   {
+    "titre": "Independent operation",
+    "texte": "The first CEO of Solventum is Bryan Hanson, who has served in the role since September 1, 2023."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Instruments & Supplies",
+  "siege": "Eagan, United States",
+  "effectif": 20584,
+  "site": "https://www.solventum.com",
+  "dirigeant": "Mr. Bryan C. Hanson (CEO & Director)",
+  "resume_en": "Solventum Corporation, a healthcare company, develops, manufactures, and commercializes a portfolio of solutions to address critical customer and patient needs in the United States and internationally. It operates through three segments: Medsurg, Dental Solutions, and Health Information Systems. The Medsurg segment offers solutions, such as negative pressure wound therapy, advanced wound dressings, advanced skin care, synthetic tissue matrices, I.V. site management, sterilization assurance, temperature management, surgical supplies, medical tapes and wraps, stethoscopes, medical electrodes, and medical technologies for original equipment manufacturers. The Dental Solutions segment provides dental and orthodontic products, including brackets, aligners, restorative cements, and bonding agents to span the life of the tooth, and products for preventative dental care, direct and indirect restoration, and orthodontic needs. The Health Information Systems segment offers healthcare systems with software solutions comprising computer-assisted physician documentation, direct-to-bill and coding automation, classification methodologies, speech recognition, and data visualization platforms. The company sells its products and services through direct-to-consumer, distribution, key account management, inside sales, and e-commerce. Solventum Corporation was incorporated in 2023 and is headquartered in Eagan, Minnesota.",
+  "capitalisation": 14378352640,
+  "chiffre_affaires": 8162999808,
+  "ebitda": 1003000000,
+  "resultat_net": 156000000,
+  "marge_nette": 0.01911,
+  "marge_operationnelle": 0.05905,
+  "croissance_ca": -0.07,
+  "roe": 0.03187,
+  "cours_ref": 84.6,
+  "objectif": 99.23077,
+  "recommandation": "buy",
+  "nb_analystes": 13,
+  "dette_fp": 1.1017700000000001,
+  "per": 95.05618,
+  "per_prev": 11.167639,
+  "rendement_div": 0.0,
+  "beta": 0.656,
+  "devise_comptes": "USD"
+ }
+}

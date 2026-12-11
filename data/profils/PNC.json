@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "PNC Financial Services",
+  "url": "https://fr.wikipedia.org/wiki/PNC_Financial_Services",
+  "description_courte": "banque américaine",
+  "langue": "fr",
+  "resume": "PNC Financial Services ou plus simplement PNC est une entreprise bancaire des États-Unis. PNC opère essentiellement dans la région des Grands Lacs et sur la Côte Est. Son siège social est situé à Pittsburgh. PNC exploite 9 051 distributeurs automatiques de billets et détient 2 459 agences. Elle détient environ 286 milliards d'actifs en 2009. Avant mai 2020, PNC détenait 21,2 % de la société de gestion d'investissement BlackRock.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "Pittsburgh, United States",
+  "effectif": 55572,
+  "site": "https://www.pnc.com",
+  "dirigeant": "Mr. William S. Demchak (Chairman & CEO)",
+  "resume_en": "The PNC Financial Services Group, Inc. operates as a diversified financial services company in the United States. It operates through three segments: Retail Banking, Corporate & Institutional Banking, and Asset Management Group segments. The Retail Banking segment offers checking, savings, and money market accounts, and time deposit; residential mortgages, home equity loans and lines of credit, auto loans, credit cards, education loans, and personal and small business loans and lines of credit; and brokerage, insurance, and investment and cash management services. This segment serves consumer and small business customers through a network of branches, digital channels, ATMs, and through phone-based customer contact centers. The Corporate & Institutional Banking segment provides secured and unsecured loans, letters of credit, and equipment leases; cash and investment management, receivables and disbursement management, funds transfer, international payment, and access to online/mobile information management and reporting services; asset-backed financing, securities underwriting, loan syndications, mergers and acquisitions and equity capital markets advisory, and customer related services; and commercial loan servicing and technology solutions. It serves mid-sized and large corporations, and government and not-for-profit entities.",
+  "capitalisation": 79522250752,
+  "chiffre_affaires": 24944001024,
+  "resultat_net": 7532000256,
+  "marge_nette": 0.31675,
+  "marge_operationnelle": 0.38983002,
+  "croissance_ca": 0.109,
+  "croissance_bpa": 0.143,
+  "roe": 0.13104,
+  "cours_ref": 200.42,
+  "objectif": 261.38095,
+  "recommandation": "buy",
+  "nb_analystes": 21,
+  "per": 10.671991,
+  "per_prev": 9.386232,
+  "rendement_div": 0.035367373,
+  "beta": 0.908,
+  "devise_comptes": "USD"
+ }
+}

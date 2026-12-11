@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Stanley Black & Decker",
+  "url": "https://fr.wikipedia.org/wiki/Stanley_Black_%26_Decker",
+  "description_courte": "constructeur et distributeur de matériel de bricolage",
+  "langue": "fr",
+  "resume": "Stanley Black & Decker, Inc. (NYSE : SWK) anciennement Stanley Works est un constructeur et distributeur de produits pour le bricolage et le jardinage, ainsi que pour des applications commerciales. L'entreprise résulte de la fusion en 2010 de Stanley Works et de Black & Decker.",
+  "activites": [
+   {
+    "titre": "Marques",
+    "texte": "Stanley Black & Decker détient les marques suivantes : Stanley Black & Decker DeWalt Facom Irwin Industrial Tools Porter Cable Delta Machinery Kwikset Baldwin Weiser Lock Price Pfister Emhart Teknologies USAG Bost Garnache Industries (marques Ega Bost et Bost) Tona Mac Tools Proto Pastorino Molly Expert britool ZAG Industries Bostitch Craftsman"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Tools & Accessories",
+  "siege": "New Britain, United States",
+  "effectif": 43500,
+  "site": "https://www.stanleyblackanddecker.com",
+  "dirigeant": "Mr. Christopher John Nelson (President, CEO & Director)",
+  "resume_en": "Stanley Black & Decker, Inc. provides hand tools, power tools, outdoor products, and related accessories in the United States, Canada, Other Americas, Europe, and Asia. Its Tools & Outdoor segment offers professional grade corded and cordless electric power tools and equipment, including drills, impact wrenches and drivers, grinders, saws, routers, concrete prep and placement tools, and sanders; pneumatic tools and fasteners; corded and cordless electric power tools; household power tools, hand-held vacuums, and small appliances; leveling and layout tools, planes, hammers, demolition tools, clamps, vises, knives, saws, chisels, and industrial and automotive tools; drill, screwdriver, router bits, abrasives, saw blades, and threading products; tool boxes, sawhorses, medical cabinets, and engineered storage solutions; and electric and gas-powered lawn and garden products. This segment sells its products under the DEWALT, CRAFTSMAN, CUB CADET, STANLEY, BLACK+DECKER, and HUSTLER brands through retailers, third-party distributors, independent dealers, and a direct sales force. Its Industrial segment provides threaded fasteners, blind rivets and tools, blind inserts and tools, drawn arc weld studs and systems, engineered plastic and mechanical fasteners, self-piercing riveting systems, precision nut running systems, micro fasteners, high-strength structural fasteners, axel swage, latches, heat shields, pins, couplings, fitting, and other engineered products.",
+  "capitalisation": 15447307264,
+  "chiffre_affaires": 15223300096,
+  "ebitda": 1640800000,
+  "resultat_net": 841200000,
+  "marge_nette": 0.05526,
+  "marge_operationnelle": 0.07646,
+  "croissance_ca": -0.007,
+  "croissance_bpa": 4.388,
+  "roe": 0.09442,
+  "cours_ref": 103.885,
+  "objectif": 116.45455,
+  "recommandation": "hold",
+  "nb_analystes": 11,
+  "dette_fp": 0.5824900000000001,
+  "per": 18.617384,
+  "per_prev": 15.867161,
+  "rendement_div": 0.033246804,
+  "beta": 1.119,
+  "devise_comptes": "USD"
+ }
+}

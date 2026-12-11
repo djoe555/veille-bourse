@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Reinsurance Group of America",
+  "url": "https://en.wikipedia.org/wiki/Reinsurance_Group_of_America",
+  "description_courte": "Global reinsurance company",
+  "langue": "en",
+  "resume": "Reinsurance Group of America, Incorporated (NYSE: RGA) is a holding company for a global life and health reinsurance entity based in Greater St. Louis within the western suburb of Chesterfield, Missouri, United States. With approximately $4.3 trillion of life reinsurance in force and total assets of $156.6 billion as of December 31, 2025, RGA has grown to become the only international company to focus primarily on life and health-related reinsurance.",
+  "activites": [
+   {
+    "titre": "Products and services",
+    "texte": "RGA's products and services include life reinsurance, living benefits reinsurance, group reinsurance, health reinsurance, financial solutions, facultative underwriting, and product development. \"CBInsights\"."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance - Reinsurance",
+  "siege": "Chesterfield, United States",
+  "effectif": 4300,
+  "site": "https://www.rgare.com",
+  "dirigeant": "Mr. Tony  Cheng F.S.A. (President, CEO & Director)",
+  "resume_en": "Reinsurance Group of America, Incorporated provides life and health, and asset-intensive reinsurance in the United States, Latin America, Canada, Europe, the Middle East, Africa, Asia, and Australia. It offers individual and group life and health, disability, long-term care, and critical illness reinsurance; and financial solutions, such as asset-intensive reinsurance, longevity reinsurance, stable value products, pension risk transfer transactions, and capital solutions. The company also provides reinsurance for mortality, morbidity, lapse, and investment-related risks; coinsurance of payout annuities; underwritten annuities; funding agreement backed note program and other capital motivated solutions; and superannuation. Reinsurance Group of America, Incorporated was founded in 1973 and is headquartered in Chesterfield, Missouri.",
+  "capitalisation": 15999602688,
+  "chiffre_affaires": 27316000768,
+  "ebitda": 2614749952,
+  "resultat_net": 1711000064,
+  "marge_nette": 0.06264,
+  "marge_operationnelle": 0.09423,
+  "croissance_ca": 0.217,
+  "croissance_bpa": 0.816,
+  "roe": 0.1385,
+  "cours_ref": 245.985,
+  "objectif": 301.77777,
+  "recommandation": "buy",
+  "nb_analystes": 9,
+  "dette_fp": 0.45283999999999996,
+  "per": 9.526917,
+  "per_prev": 7.9969482,
+  "rendement_div": 0.015063129,
+  "beta": 0.386,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "ResMed",
+  "url": "https://en.wikipedia.org/wiki/ResMed",
+  "description_courte": "Medical equipment company",
+  "langue": "en",
+  "resume": "Resmed Inc. is a medical equipment company based in San Diego, California, and founded in Australia. It primarily provides cloud-connectable medical devices for the treatment of sleep apnea (such as CPAP devices and masks), chronic obstructive pulmonary disease (COPD), and other respiratory conditions. Resmed produced hundreds of thousands of ventilators and bilevel devices to help treat the respiratory symptoms of patients with COVID-19. Resmed also provides software to out-of-hospital care agencies to streamline transitions of care into and between these care settings for seniors and their care providers (i.e. home health, hospice, skilled nursing facilities, life plan communities, senior living centers, and private duty). Resmed employs more than 8,000 people worldwide as of June 2022. The company operates in more than 140 countries worldwide, and has manufacturing facilities in Australia, Singapore, France, and the United States. Revenue was US$4.7 billion in fiscal year 2024.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Instruments & Supplies",
+  "siege": "San Diego, United States",
+  "effectif": 11370,
+  "site": "https://www.resmed.com",
+  "dirigeant": "Mr. Michael J. Farrell BE, MBA, SM (CEO & Chairman)",
+  "resume_en": "ResMed Inc. engages in the digital health and cloud-connected medical devices business in the United States and internationally. It operates in two segments, Sleep and Breathing Health, and Residential Care Software. The company offers sleep recorders for the diagnosis and titration of sleep apnea in sleep clinics, hospitals, and at home, including ApneaLink Air, a portable diagnostic device that measures oximetry, respiratory effort, pulse, nasal flow, and snoring; NightOwl, a portable, cloud-connected, and disposable diagnostic device that measures AHI based on derived peripheral arterial tone, actigraphy, and oximetry; and EasyCare Tx, a sleep lab solution. It also provides AirView, a cloud-based system that enables remote monitoring and changing of patients' device settings; myAir, a personalized therapy management application for patients with sleep apnea that provides support, education, and troubleshooting tools for increased patient engagement and improved compliance; and connectivity module which provides a cellular connection between compatible ventilation devices and AirView system.",
+  "capitalisation": 33550227456,
+  "chiffre_affaires": 5732675072,
+  "ebitda": 2129511040,
+  "resultat_net": 1593170048,
+  "marge_nette": 0.27791,
+  "marge_operationnelle": 0.34072,
+  "croissance_ca": 0.059,
+  "croissance_bpa": 0.232,
+  "roe": 0.26400998,
+  "cours_ref": 238.525,
+  "objectif": 264.33472,
+  "recommandation": "buy",
+  "nb_analystes": 17,
+  "dette_fp": 0.10266,
+  "per": 21.723589,
+  "per_prev": 18.010355,
+  "rendement_div": 0.010634159,
+  "beta": 0.739,
+  "devise_comptes": "USD"
+ }
+}

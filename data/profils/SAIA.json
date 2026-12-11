@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "SAIA-Burgess",
+  "url": "https://fr.wikipedia.org/wiki/SAIA-Burgess",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "SAIA-Burgess est une entreprise suisse spécialisée dans la fabrication de moteurs électriques, de contacteurs et d'automates de contrôle.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Trucking",
+  "siege": "Johns Creek, United States",
+  "effectif": 13734,
+  "site": "https://www.saia.com",
+  "dirigeant": "Mr. Frederick J. Holzgrefe III (President, CEO & Director)",
+  "resume_en": "Saia, Inc., together with its subsidiaries, operates as a transportation company in North America. The company provides less-than-truckload services for shipments between 100 and 10,000 pounds. It also offers other value-added services, including brokered truckload, expedited transportation, and other logistics services. As of October 13, 2026, it operated 219 owned and leased terminals; and owned approximately 7,700 tractors and 26,500 trailers. The company was formerly known as SCS Transportation, Inc. and changed its name to Saia, Inc. in July 2002. Saia, Inc. was founded in 1924 and is headquartered in Johns Creek, Georgia.",
+  "capitalisation": 8521309696,
+  "chiffre_affaires": 3535126016,
+  "ebitda": 619326016,
+  "resultat_net": 283092992,
+  "marge_nette": 0.08008,
+  "marge_operationnelle": 0.1035,
+  "croissance_ca": 0.17,
+  "croissance_bpa": 0.059,
+  "roe": 0.10587,
+  "cours_ref": 319.385,
+  "objectif": 411.1905,
+  "recommandation": "buy",
+  "nb_analystes": 21,
+  "dette_fp": 0.09333,
+  "per": 30.244791,
+  "per_prev": 22.312973,
+  "rendement_div": 0.0,
+  "beta": 2.099,
+  "devise_comptes": "USD"
+ }
+}

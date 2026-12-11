@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Repligen",
+  "url": "https://en.wikipedia.org/wiki/Repligen",
+  "description_courte": "American biotechnology company",
+  "langue": "en",
+  "resume": "Repligen Corporation is an American life sciences company that develops and manufactures products used in biological drug manufacturing. The company is headquartered in Waltham, Massachusetts, and is listed on the Nasdaq under the symbol RGEN.",
+  "activites": [
+   {
+    "titre": "Products and services",
+    "texte": "Repligen develops and manufactures products used in bioprocessing and biological drug manufacturing. The company was a major supplier of Protein A, both native and recombinant forms, to the pharmaceutical industry, which accounted for most of its sales in the early 2010s. It has since expanded into other areas, including filtration and fluid management, chromatography, process analytics and proteins, serving biologics such as monoclonal antibodies, antibody-drug conjugates, bispecific antibodies, fusion proteins, mRNA products, and cell and gene therapies. Some of its better-known product families include XCell ATF perfusion systems, OPUS pre-packed chromatography columns, KrosFlo tangential flow filtration systems, and CTech variable pathlength spectroscopy systems such as SoloVPE and FlowVPE."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Instruments & Supplies",
+  "siege": "Waltham, United States",
+  "effectif": 2000,
+  "site": "https://www.repligen.com",
+  "dirigeant": "Mr. Olivier  Loeillot (President, CEO & Director)",
+  "resume_en": "Repligen Corporation, a life sciences company, develops and commercializes bioprocessing technologies and systems in North America, Europe, the Asia Pacific, and internationally. The company's products include hollow fiber consumables, KRM chromatography system, resins for new modalities, PATsmart MAVERICK and PATsmart MAVEN for real-time monitoring and control of critical bioprocess parameters, PATsmart REBEL, an at-line cell culture media analyzer; and PATsmart ZipChip, a high-resolution sample separations device, PATsmart SoloVPE slope spectroscopy system, and SoloVPE PLUS System. It offers Protien A ligands that are the binding components of Protein A affinity chromatography resins; and cell culture growth factor products. The company also provides chromatography products, including OPUS pre-packed chromatography columns, which are used in the purification and quality control of biological drugs, as well as ELISA test kits. In addition, it offers filtration products, such as XCell ATF Cell Retention Systems that are filtration devices used in upstream perfusion and cell culture processing; TangenX flat sheet cassettes, which are used in downstream biologic drug concentration, buffer exchange, and formulation processes; KrosFlo tangential flow filtration and tangential flow depth filtration systems; and ProConnex TFDF flow paths. Further, it provides process analytics products, such as slope spectroscopy systems.",
+  "capitalisation": 11053052928,
+  "chiffre_affaires": 805609984,
+  "ebitda": 143498000,
+  "resultat_net": -11804000,
+  "marge_nette": -0.01465,
+  "marge_operationnelle": 0.081429996,
+  "croissance_ca": 0.109,
+  "roe": -0.00565,
+  "cours_ref": 172.91,
+  "objectif": 205.3,
+  "recommandation": "strong_buy",
+  "nb_analystes": 20,
+  "dette_fp": 0.33094,
+  "per_prev": 65.07422,
+  "rendement_div": 0.0,
+  "beta": 1.109,
+  "devise_comptes": "USD"
+ }
+}

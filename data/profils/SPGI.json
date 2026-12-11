@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "S&P Global",
+  "url": "https://fr.wikipedia.org/wiki/S%26P_Global",
+  "description_courte": "entreprise américaine spécialisée dans l'information et l'analyse financière",
+  "langue": "fr",
+  "resume": "S&P Global est une entreprise américaine basée à New York spécialisée dans l'information et l'analyse financière, maison-mère notamment de l'agence d'analyse financière Standard & Poor's (S&P) dont les principaux concurrents sont Moody's et Fitch Ratings. S&P Global (anciennement McGraw-Hill Financial) est une ancienne branche du groupe d'édition américain McGraw-Hill et est indépendant de l'ancienne branche éducation du groupe qui subsiste aujourd'hui sous le nom de McGraw-Hill Education.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Financial Data & Stock Exchanges",
+  "siege": "New York, United States",
+  "effectif": 44500,
+  "site": "https://www.spglobal.com",
+  "dirigeant": "Ms. Martina L. Cheung (President, CEO & Director)",
+  "resume_en": "S&P Global Inc., together with its subsidiaries, provides benchmarks, data, analytics, and workflow solutions in the global capital, energy and commodity, and automotive markets. It operates through four segments: S&P Global Market Intelligence, S&P Global Ratings, S&P Global Energy, and S&P Dow Jones Indices. The S&P Global Market Intelligence segment provides multi-asset-class data and analytics integrated with purpose-built workflow solutions. This segment offers Data, Analytics & Insights, a desktop product suite that provides data, analytics, and third-party research for global finance and corporate professionals; research, reference data, market data, derived analytics, and valuation services; enterprise solutions, such as software and workflow solutions; and credit and risk solutions for selling Ratings' credit ratings and related data and research, analytics, and financial risk solutions. The S&P Global Ratings segment operates as an independent provider of credit ratings, research, and analytics offering investors information and independent benchmarks for their investment and financial decisions as well as access to the capital markets. The S&P Global Energy segment provides information and benchmark prices for the energy and commodity markets. The S&P Dow Jones Indices segment operates as an index provider that maintains various valuation and index benchmarks for investment advisors, wealth managers, and institutional investors.",
+  "capitalisation": 134644457472,
+  "chiffre_affaires": 16293000192,
+  "ebitda": 8402999808,
+  "resultat_net": 5207000064,
+  "marge_nette": 0.30602,
+  "marge_operationnelle": 0.44092998,
+  "croissance_ca": 0.068,
+  "croissance_bpa": 0.101,
+  "roe": 0.17875999,
+  "cours_ref": 464.4514,
+  "objectif": 533.1429,
+  "recommandation": "strong_buy",
+  "nb_analystes": 21,
+  "dette_fp": 0.53948,
+  "per": 27.745005,
+  "per_prev": 23.02134,
+  "rendement_div": 0.008401901,
+  "beta": 1.024,
+  "devise_comptes": "USD"
+ }
+}

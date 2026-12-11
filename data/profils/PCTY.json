@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Paylocity",
+  "url": "https://en.wikipedia.org/wiki/Paylocity",
+  "description_courte": "American financial software company",
+  "langue": "en",
+  "resume": "Paylocity Holding Corporation is an American provider of cloud-based payroll, spend management, and human capital management (HCM) software.",
+  "activites": [
+   {
+    "titre": "Products and services",
+    "texte": "Paylocity offers human capital management (HCM) solutions, providing integrated tools for managing payroll, HR functions, time tracking, spend management, and talent acquisition primarily for small to mid-sized businesses with 50 to 1,000 employees."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Application",
+  "siege": "Schaumburg, United States",
+  "effectif": 6900,
+  "site": "https://www.paylocity.com",
+  "dirigeant": "Mr. Toby J. Williams J.D. (President, CEO & Director)",
+  "resume_en": "Paylocity Holding Corporation provides cloud-based human capital management, finance, and IT software solutions in the United States. The company offers payroll solutions comprising payroll and tax services, global payroll, on-demand payment, garnishments, and elevate payroll; human resources (HR) solutions consisting of human resources, employee self-service, workflows and documents, HR compliance dashboard, and elevate HR and HR edge; time and labor solutions, including time and attendance, scheduling, and time collection; and talent solutions, such as recruiting, onboarding, learning, performance, compensation, and market pay. It also provides benefits solutions comprising benefit enrollment and updates, third-party administrative solutions, and retirement; employee experiences consisting of community, video, employee voice, recognition and rewards, data insights, and reporting; and Paylocity for finance solutions, such as headcount planning, expense management, accounts payable automation, corporate cards, and guided procurement. In addition, the company offers Paylocity for IT which includes access management and identity, and asset management; and implementation and training, client services, and tax and regulatory services. It serves for-profit and non-profit organizations across industries, including business services, financial services, healthcare, manufacturing, restaurants, retail, technology, and others.",
+  "capitalisation": 9477068800,
+  "chiffre_affaires": 1814823040,
+  "ebitda": 436796000,
+  "resultat_net": 279392000,
+  "marge_nette": 0.15395,
+  "marge_operationnelle": 0.2173,
+  "croissance_ca": 0.107,
+  "croissance_bpa": 0.244,
+  "roe": 0.24801001,
+  "cours_ref": 182.38,
+  "objectif": 197.1,
+  "recommandation": "strong_buy",
+  "nb_analystes": 20,
+  "dette_fp": 0.16231,
+  "per": 36.5491,
+  "per_prev": 18.04833,
+  "rendement_div": 0.0,
+  "beta": 0.388,
+  "devise_comptes": "USD"
+ }
+}

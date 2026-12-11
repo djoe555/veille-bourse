@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Regulated Gas",
+  "siege": "Tulsa, United States",
+  "effectif": 4000,
+  "site": "https://www.onegas.com",
+  "dirigeant": "Mr. Robert S. McAnnally J.D. (CEO & Director)",
+  "resume_en": "ONE Gas, Inc., together with its subsidiaries, operates as a regulated natural gas distribution utility company in the United States. The company offers natural gas distribution services. As of December 31, 2025, it owned 43,200 miles of distribution pipelines and 2,200 miles of transmission pipelines. The company serves approximately 2.3 million residential, commercial, industrial, transportation, and wholesale customers in Oklahoma, Kansas, and Texas. ONE Gas, Inc. was founded in 1906 and is headquartered in Tulsa, Oklahoma.",
+  "capitalisation": 5377115136,
+  "chiffre_affaires": 2324035072,
+  "ebitda": 798483968,
+  "resultat_net": 293009984,
+  "marge_nette": 0.12607999,
+  "marge_operationnelle": 0.20934999,
+  "croissance_ca": 0.032,
+  "croissance_bpa": 0.114,
+  "roe": 0.08731,
+  "cours_ref": 85.545,
+  "objectif": 91.0,
+  "recommandation": "buy",
+  "nb_analystes": 9,
+  "dette_fp": 0.99645,
+  "per": 18.085623,
+  "per_prev": 16.726171,
+  "rendement_div": 0.031729303,
+  "beta": 0.58,
+  "devise_comptes": "USD"
+ }
+}

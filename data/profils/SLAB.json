@@ -1,0 +1,45 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Silicon Labs",
+  "url": "https://en.wikipedia.org/wiki/Silicon_Labs",
+  "description_courte": "American semiconductor company",
+  "langue": "en",
+  "resume": "Silicon Laboratories, Inc., commonly referred to as Silicon Labs, is a fabless global technology company that designs and manufactures semiconductors, other silicon devices and software, which it sells to electronics design engineers and manufacturers in Internet of Things (IoT) infrastructure worldwide. It is headquartered in Austin, Texas, United States. The company focuses on microcontrollers (MCUs) and wireless system on chips (SoCs) and modules. The company also produces software stacks including firmware libraries and protocol-based software, and a free software development platform called Simplicity Studio. Silicon Labs was founded in 1996 and two years later released its first product, an updated DAA design that enabled manufacturers to reduce the size and cost of a modem. During its first three years, the company focused on RF and CMOS integration, and developed the world's first CMOS RF synthesizer for mobile phones which was released in 1999. Following the appointment of Tyson Tuttle as the CEO in 2012, Silicon Labs has increasingly focused on developing technologies for the IoT market, which in 2019 accounted for more than 50 percent of the company's revenue, but in 2020 had increased to about 58 percent. In August 2019, Silicon Labs had more than 1,770 patents worldwide issued or pending.",
+  "activites": [
+   {
+    "titre": "Key product launches",
+    "texte": "In 1998, released updated DAA design. In 1999, launched RF Chip. In 2001, released first products in its timing portfolio, a family of clock generators designed for high-speed communication systems. In 2003, entered the mixed-signal MCU market with analog-intensive high-speed 8-bit MCUs. In 2004, released its first crystal oscillator family featuring patented digital signal processing phase locked loop (DSPLL) technology. In 2005, introduced a single-chip FM receiver, which enabled FM radio to be installed in a new range of applications. In 2006, entered the automotive electronics market with the launch of an integrated MCU family. In 2007, launched industry's first single-port PoE interface with integrated DC-DC controller. In 2008, released industry's smallest fully integrated automotive AM/FM radio receiver IC."
+   },
+   {
+    "titre": "Products",
+    "texte": "Silicon Labs provides semiconductor products for use in a variety of connected devices. The company also provides development kits and software including Simplicity Studio, an integrated development environment for IoT connected device applications. Silicon Labs' portfolio is built around the Internet of Things (IoT) focus area, primarily focused on home and life and industrial and commercial wireless applications."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Semiconductors",
+  "siege": "Austin, United States",
+  "effectif": 1930,
+  "site": "https://www.silabs.com",
+  "dirigeant": "Mr. Robert Matthew Johnson (CEO, President & Director)",
+  "resume_en": "Silicon Laboratories Inc., a fabless semiconductor company, provides mixed-signal analog intensive products in the United States, China, Taiwan, and internationally. Its products are used in various electronic products in a range of applications for the industrial Internet of Things (IoT), including connected home and security, industrial automation and control, smart metering and agriculture, smart street lighting, renewable energy, electric vehicle supply equipment, industrial wearables and equipment, commercial building automation, consumer electronics, asset tracking, and medical instrumentation; and commercial IoT applications, including smart buildings and lighting, access controls, asset tracking, electronic shelf labels, theft protection, power tools, and enterprise access points. The company's smart home applications comprise smart home cameras, locks, gateways, residential lighting, window shades/blinds, heating, ventilation, air conditioning, switches, smoke/CO detectors, sensors, and home security panels; and connected health applications, including diabetes management, consumer health and fitness, elderly care, patient monitoring, and activity tracking, as well as provides wireless microcontrollers products. It sells its products through its direct sales force, as well as a network of independent sales representatives and distributors. The company was founded in 1996 and is headquartered in Austin, Texas.",
+  "capitalisation": 7512791552,
+  "chiffre_affaires": 900787008,
+  "ebitda": 37931000,
+  "resultat_net": -20322000,
+  "marge_nette": -0.02256,
+  "marge_operationnelle": 0.0051599997,
+  "croissance_ca": 0.218,
+  "roe": -0.018509999,
+  "cours_ref": 225.04,
+  "objectif": 222.85715,
+  "recommandation": "none",
+  "nb_analystes": 7,
+  "per_prev": 48.863735,
+  "rendement_div": 0.0,
+  "beta": 1.195,
+  "devise_comptes": "USD"
+ }
+}

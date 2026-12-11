@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "PPG Industries",
+  "url": "https://fr.wikipedia.org/wiki/PPG_Industries",
+  "description_courte": "entreprise chimique spécialisée dans les matériaux de construction",
+  "langue": "fr",
+  "resume": "PPG Industries est une entreprise chimique spécialisée dans les matériaux de construction, notamment les peintures, le chlore, l'hydroxyde de sodium, le chlorure de vinyle et le verre. En ce qui concerne la peinture, elle exploite en France les marques Amercoat, Bondex, Decapex, Dip Etanch, Dyrup, Fer et sol, Peintures Gauthier, Gori, Guittet, Seigneurie, Ripolin, Sigma Coatings et Xylophène et Peinture de Paris.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Specialty Chemicals",
+  "siege": "Pittsburgh, United States",
+  "effectif": 43500,
+  "site": "https://www.ppg.com",
+  "dirigeant": "Mr. Timothy M. Knavish (CEO & Chairman)",
+  "resume_en": "PPG Industries, Inc. manufactures and distributes paints, coatings, and specialty materials in the United States, Canada, the Asia Pacific, Latin America, Europe, the Middle East, and Africa. It operates through three segments: Global Architectural Coatings, Performance Coatings, and Industrial Coatings. The Global Architectural Coatings segment supplies a variety of decorative coatings, adhesives, sealants, and finishes, as well as paint strippers, stains, and related chemicals. Its Performance Coatings segment offers aerospace coatings, automotive refinishing coatings, protective and marine coatings, and traffic solutions comprising paints, thermoplastics, raised pavement markers, and other technologies for pavement marking. The Industrial Coatings segment provides automotive OEM coatings, industrial coatings, and packaging coatings, as well as specialty products, such as optical monomers and coatings, low-friction coatings, and other specialty products. The company delivers its products to company-owned stores, home centers and other consumer retail outlets, paint dealers, concessionaires and independent distributors, company-owned distribution networks, and directly to manufacturing companies and retail customers. PPG Industries, Inc. was incorporated in 1883 and is headquartered in Pittsburgh, Pennsylvania.",
+  "capitalisation": 27281149952,
+  "chiffre_affaires": 16691999744,
+  "ebitda": 2758000128,
+  "resultat_net": 1596000000,
+  "marge_nette": 0.094060004,
+  "marge_operationnelle": 0.13324,
+  "croissance_ca": 0.066,
+  "croissance_bpa": 0.011,
+  "roe": 0.19487,
+  "cours_ref": 123.5,
+  "objectif": 130.13635,
+  "recommandation": "none",
+  "nb_analystes": 22,
+  "dette_fp": 0.86615,
+  "per": 17.200558,
+  "per_prev": 14.246246,
+  "rendement_div": 0.02429321,
+  "beta": 0.96,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Prologis",
+  "url": "https://fr.wikipedia.org/wiki/Prologis",
+  "description_courte": "fonds d'investissement américain",
+  "langue": "fr",
+  "resume": "Prologis est un fonds d'investissement américain spécialisé dans la gestion d'entrepôts et de bâtiments logistiques. Son siège social est situé à San Francisco.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Industrial",
+  "siege": "San Francisco, United States",
+  "effectif": 2802,
+  "site": "https://www.prologis.com",
+  "dirigeant": "Mr. Daniel Stephen Letter (CEO & Director)",
+  "resume_en": "Prologis, Inc. don't just lead the industry, they define it. The firm creates the intelligent infrastructure that powers global commerce, seamlessly connecting the digital and physical worlds. From agile supply chains to clean energy solutions, their ecosystems help your business move faster, operate smarter and grow sustainably. With unmatched scale, innovation and expertise, Prologis is a category of onenot just shaping the future of logistics but building what comes next. Prologis, Inc. was established in 1983 and is incorporated in Maryland.",
+  "capitalisation": 122720043008,
+  "chiffre_affaires": 9893700608,
+  "ebitda": 6906196992,
+  "resultat_net": 4255280896,
+  "marge_nette": 0.43068,
+  "marge_operationnelle": 0.41502,
+  "croissance_ca": 0.102,
+  "croissance_bpa": 0.052,
+  "roe": 0.07709,
+  "cours_ref": 126.22,
+  "objectif": 152.07143,
+  "recommandation": "buy",
+  "nb_analystes": 14,
+  "dette_fp": 0.62131,
+  "per": 27.801764,
+  "per_prev": 35.06111,
+  "rendement_div": 0.033884693,
+  "beta": 1.282,
+  "devise_comptes": "USD"
+ }
+}

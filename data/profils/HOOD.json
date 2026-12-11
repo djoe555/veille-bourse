@@ -1,0 +1,30 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Capital Markets",
+  "siege": "Menlo Park, United States",
+  "effectif": 2900,
+  "site": "https://robinhood.com",
+  "dirigeant": "Mr. Vladimir  Tenev (Co-Founder, President, CEO & Chairman of the Board)",
+  "resume_en": "Robinhood Markets, Inc. operates financial services platform in the United States. The company's platform allows users to invest in stocks, exchange-traded funds (ETFs), and American depository receipts. It offers fractional trading, recurring investments, access to investing on margin, fully-paid securities lending, cash sweep, instant withdrawals, retirement program, around-the-clock trading, joint investing accounts, event contracts, future contract services, and short selling. The company also provides various learning and education solutions comprise Snacks, an accessible digest of business news stories for a new generation of investors; Learn, which is an online collection of guides, feature tutorials, and financial dictionary; Newsfeeds that offer access to free, premium news from sites from various sites, such as Barron's, Reuters, and Dow Jones. In addition, the company offers In-App Education, a resource that covers investing fundamentals, including why people invest, a stock market overview, and tips on how to define investing goals, as well as allows customers to understand the basics of investing before their first trade; and Crypto Learn and Earn, an educational module available to various crypto customers through Robinhood Learn to teach customers the basics related to cryptocurrency. Further, it provides Robinhood credit cards, cash card and spending accounts, and wallets. Robinhood Markets, Inc.",
+  "capitalisation": 61255917568,
+  "chiffre_affaires": 5081999872,
+  "resultat_net": 1984000000,
+  "marge_nette": 0.39040002,
+  "marge_operationnelle": 0.45651,
+  "croissance_ca": 0.118,
+  "croissance_bpa": -0.164,
+  "roe": 0.21452999,
+  "cours_ref": 68.025,
+  "objectif": 121.00226,
+  "recommandation": "buy",
+  "nb_analystes": 31,
+  "dette_fp": 2.23775,
+  "per": 31.347925,
+  "per_prev": 19.884945,
+  "rendement_div": 0.0,
+  "beta": 2.571,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "SEI Investments Company",
+  "url": "https://en.wikipedia.org/wiki/SEI_Investments_Company",
+  "description_courte": "American financial services company",
+  "langue": "en",
+  "resume": "SEI Investments Company is an American financial services company headquartered in Oaks, Pennsylvania. The company provides financial technology, investment processing, investment operations, and asset management services to financial institutions, investment managers, financial advisers, institutional investors, and other clients. Its common stock is traded on the Nasdaq under the ticker symbol SEIC. The company was founded in 1968 by Alfred P. West Jr. as Simulated Environments Inc.. Its original business developed from a computer-based commercial-credit simulation used to train bank loan officers. SEI subsequently expanded into investment processing, investment management, outsourced investment operations, and wealth-management technology. As of September 30, 2026, SEI reported $606.4 billion in assets under management, $1.41 trillion in client assets under administration, and total assets managed, advised, administered, or otherwise reported on its platforms and businesses of $2.106 trillion.",
+  "activites": [
+   {
+    "titre": "Business",
+    "texte": "SEI provides financial technology, investment processing, investment operations, and investment management services. The company serves investment managers, private banks and wealth managers, financial advisers, and institutional investors. For investment managers, SEI provides outsourced investment operations and fund administration services. For private banks and wealth managers, the company provides investment-processing technology and operations services, including the SEI Wealth Platform. SEI also provides financial advisers with investment-management, technology, custody, and operational services, while its institutional-investor business provides investment-management and advisory services. SEI also owns an interest in LSV Asset Management, an investment-management firm founded in 1994. SEI reports LSV separately from its other investment-management businesses."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Asset Management",
+  "siege": "Oaks, United States",
+  "effectif": 4997,
+  "site": "https://www.seic.com",
+  "dirigeant": "Mr. Ryan P. Hicke (CEO & Director)",
+  "resume_en": "SEI Investments Company is a publicly owned asset management holding company. Through its subsidiaries, the firm provides wealth management, retirement and investment solutions, asset management, asset administration, investment processing outsourcing solutions, financial services, and investment advisory services to its clients. It provides its services to private banks, independent financial advisers, institutional investors, investment managers, investment advisors, wealth management organizations, corporations, retirement scheme sponsors, not-for-profit organizations, hedge fund managers, registered investment advisers, independent broker-dealers, financial planners, life insurance agents, defined-benefit schemes, defined-contribution schemes, endowments, foundations, and board-designated fund, through its subsidiaries. Through its subsidiaries, the firm manages separate client-focused portfolios. It also launches and manages equity, fixed income, and balanced mutual funds, through its subsidiaries. Through its subsidiaries, the firm invests in public equity and fixed income markets. It employs fundamental and quantitative analysis with a focus on top-down and bottom-up analysis to make its investments, through its subsidiaries. SEI Investments Company was founded in 1968 and is based in Oaks, Pennsylvania with additional offices in North America, Europe, Asia and Africa.",
+  "capitalisation": 12282144768,
+  "chiffre_affaires": 2533767936,
+  "ebitda": 804443008,
+  "resultat_net": 710904000,
+  "marge_nette": 0.28057,
+  "marge_operationnelle": 0.29231,
+  "croissance_ca": 0.144,
+  "croissance_bpa": 0.062,
+  "roe": 0.2726,
+  "cours_ref": 103.57,
+  "objectif": 123.125,
+  "recommandation": "buy",
+  "nb_analystes": 8,
+  "dette_fp": 0.024089999999999997,
+  "per": 18.012175,
+  "per_prev": 14.665859,
+  "rendement_div": 0.010126582,
+  "beta": 0.951,
+  "devise_comptes": "USD"
+ }
+}

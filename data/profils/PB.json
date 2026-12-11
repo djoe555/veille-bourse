@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Prosperity Bancshares",
+  "url": "https://en.wikipedia.org/wiki/Prosperity_Bancshares",
+  "description_courte": "American bank",
+  "langue": "en",
+  "resume": "Prosperity Bancshares, Inc. is a bank holding company headquartered in Houston, Texas with operations in Texas and central Oklahoma. As of December 31, 2019, the company operated 285 branches: 65 in the Houston area, including The Woodlands, Texas; 30 in South Texas, including Corpus Christi, Texas and Victoria, Texas; 75 in the Dallas–Fort Worth metroplex; 22 in East Texas; 29 in Central Texas, including Austin, Texas and San Antonio; 34 in West Texas, including Lubbock, Texas, Midland–Odessa, and Abilene, Texas; 16 in Bryan–College Station; 6 in Central Oklahoma; and 8 in Tulsa, Oklahoma.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "Houston, United States",
+  "effectif": 5103,
+  "site": "https://www.prosperitybankusa.com",
+  "dirigeant": "Mr. David E. Zalman (Senior Chairman & CEO)",
+  "resume_en": "Prosperity Bancshares, Inc. operates as bank holding company for the Prosperity Bank that provides financial products and services to businesses and consumers. It accepts various deposit products, such as demand, savings, money market, and time accounts; and certificates of deposit. The company also offers 1-4 family residential mortgage, commercial real estate and multifamily residential, commercial and industrial, and agricultural and non-real estate agricultural loans; construction, land development, and other land loans; consumer loans, including automobile, recreational vehicle, boat, home improvement, personal, and deposit account collateralized loans; term loans and lines of credit; and consumer durables and home equity loans, as well as loans for working capital, business expansion, and purchase of equipment and machinery. In addition, it provides digital banking, internet banking, mobile banking, trust and wealth management, retail brokerage, mortgage services, and treasury management, and debit and credit cards services. The company was incorporated in 1983 and is headquartered in Houston, Texas.",
+  "capitalisation": 7836769792,
+  "chiffre_affaires": 1572312064,
+  "resultat_net": 566219008,
+  "marge_nette": 0.36012,
+  "marge_operationnelle": 0.56856996,
+  "croissance_ca": 0.575,
+  "croissance_bpa": -0.184,
+  "roe": 0.06499,
+  "cours_ref": 65.465,
+  "objectif": 80.73333,
+  "recommandation": "buy",
+  "nb_analystes": 15,
+  "per": 11.946167,
+  "per_prev": 8.768768,
+  "rendement_div": 0.036719706,
+  "beta": 0.646,
+  "devise_comptes": "USD"
+ }
+}

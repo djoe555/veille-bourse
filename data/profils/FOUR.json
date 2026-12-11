@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Shift4",
+  "url": "https://en.wikipedia.org/wiki/Shift4",
+  "description_courte": "American payment processing company",
+  "langue": "en",
+  "resume": "Shift4 Payments, Inc. is an American payment processing company based in Allentown, Pennsylvania. The company, founded in 1999 by the then 16-year-old Jared Isaacman, processes payments for over 200,000 businesses in the retail, hospitality, leisure, and restaurant industries. Shift4 specializes in commerce technology such as mobile payment software and hardware. The company was publicly listed on the New York Stock Exchange in 2020.",
+  "activites": [
+   {
+    "titre": "Services",
+    "texte": "The company's business model involves integrating payment processing services into various hardware and software products as well as the gathering of business intelligence. It works primarily in the restaurant, hospitality, retail and e-commerce industries. Shift4 also offers cloud-based reporting and analytics software. In 2019, the company processed approximately 3.5 billion transactions."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Infrastructure",
+  "siege": "Center Valley, United States",
+  "effectif": 6300,
+  "site": "https://www.shift4.com",
+  "dirigeant": "Mr. David Taylor Lauber (Chairman of the Board, President & CEO)",
+  "resume_en": "Shift4 Payments, Inc. engages in the provision of software and payment processing solutions in the United States and internationally. The company offers a payments platform, which provides omnichannel card acceptance; and processing solutions across multiple payment types, including credit, debit, contactless card, Europay, MasterCard and Visa, QR Pay, and mobile wallets, as well as alternative payment methods, such as Apple Pay, Google Pay, Alipay, and WeChat Pay. It also provides technology solutions, such as SkyTab POS, which provides purpose-built POS workstations; SkyTab Mobile, which provides pay-at-the-table, order-at-the-table, delivery, customer feedback, and email marketing solutions; SkyTab Venue, which provides mobile ordering, countertop POS, self-service kiosk, and digital wallet solutions; Lighthouse, a cloud-based suite of business intelligence tools that includes customer engagement, social media management, online reputation management, scheduling and product pricing, extensive reporting, and analytics; The Giving Block, a cryptocurrency donation marketplace; Shift4Shop, an e-commerce platform that creates a web store and tools to manage product catalog, order fulfillment and inventory management, search engine optimization, and secure hosting; and Marketplace, which enables integrations into third-party applications, as well as loyalty and inventory management.",
+  "capitalisation": 3050218496,
+  "chiffre_affaires": 4924000256,
+  "ebitda": 906000000,
+  "resultat_net": 61000000,
+  "marge_nette": 0.02335,
+  "marge_operationnelle": 0.08347,
+  "croissance_ca": 0.121,
+  "croissance_bpa": 1.097,
+  "roe": 0.06768,
+  "cours_ref": 40.7,
+  "objectif": 49.18182,
+  "recommandation": "buy",
+  "nb_analystes": 22,
+  "dette_fp": 3.5063299999999997,
+  "per": 49.036148,
+  "per_prev": 7.2278075,
+  "rendement_div": 0.0,
+  "beta": 1.419,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Public Storage",
+  "url": "https://en.wikipedia.org/wiki/Public_Storage",
+  "description_courte": "US international self storage company",
+  "langue": "en",
+  "resume": "Public Storage, headquartered in Frisco, Texas, is a real estate investment trust that invests in self storage. It is the largest brand of self-storage services in the US and owns approximately 9% of the self storage square footage in the U.S. As of December 31, 2024, the company operated 3,073 self-storage facilities containing an aggregate of 221 million net rentable square feet of space. The company also provides insurance services for tenants and manages 307 self storage facilities for other owners. More than 90 percent of Public Storage's revenues are from its self-storage operations; it also provides insurance, packing products. Public Storage Inc. was founded in 1972 by B. Wayne Hughes and Kenneth Volk Jr. It grew to 1,000 locations by 1989, using funding from investors in real estate limited partnerships (RELPs). The private company was re-structured as a publicly traded REIT in 1995, when Storage Equities merged with Public Storage and adopted its name. In 2006, it acquired Shurgard Storage Centers, an owner and operator of storage facilities in Europe, in a $5.5 billion transaction; the company was spun-out and Public Storage retains a 35% interest.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Industrial",
+  "siege": "Frisco, United States",
+  "effectif": 5770,
+  "site": "https://www.publicstorage.com",
+  "dirigeant": "Mr. H. Thomas Boyle III (CEO & Trustee)",
+  "resume_en": "Public Storage is a REIT that primarily acquires, develops, owns, and operates self-storage facilities. At September 30, 2026, the firm: (i) owned and/or operated 4,764 self-storage facilities with approximately 339 million net rentable square feet located in 42 states, Puerto Rico and Canada and (ii) owned a 35% common equity interest in Shurgard Self Storage Limited, which owned 338 self-storage facilities located in seven Western European countries with approximately 19 million net rentable square feet operated under the Shurgard brand. Public Storage headquarters are in Frisco, Texas. Public Storage was incorporated in 1972 in Maryland.",
+  "capitalisation": 62202056704,
+  "chiffre_affaires": 5043446784,
+  "ebitda": 3524419072,
+  "resultat_net": 1696306048,
+  "marge_nette": 0.37677,
+  "marge_operationnelle": 0.4437,
+  "croissance_ca": 0.108,
+  "croissance_bpa": -0.354,
+  "roe": 0.15597999,
+  "cours_ref": 332.91,
+  "objectif": 346.55557,
+  "recommandation": "hold",
+  "nb_analystes": 18,
+  "dette_fp": 0.80106,
+  "per": 35.00631,
+  "per_prev": 37.63498,
+  "rendement_div": 0.036305327,
+  "beta": 0.851,
+  "devise_comptes": "USD"
+ }
+}

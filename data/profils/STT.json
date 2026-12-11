@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "State Street Corporation",
+  "url": "https://fr.wikipedia.org/wiki/State_Street_Corporation",
+  "description_courte": "entreprise financière basée à Boston",
+  "langue": "fr",
+  "resume": "State Street Corporation ou State Street est une entreprise financière américaine spécialisée dans la gestion d'actifs, dont le siège social est situé à Boston, dans l'État du Massachusetts, aux États-Unis.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Asset Management",
+  "siege": "Boston, United States",
+  "effectif": 51119,
+  "site": "https://www.statestreet.com",
+  "dirigeant": "Mr. Ronald Philip O'Hanley (CEO, President & Chairman)",
+  "resume_en": "State Street Corporation provides various financial products and services to institutional investors. It offers custody, accounting, and fund administration services for traditional and alternative assets, as well as multi-asset class investments; recordkeeping, client reporting, and investment book of record, transaction management, loans, cash, derivatives, and collateral services; investor services operations outsourcing; performance, risk, and compliance analytics; financial data management to support institutional investors; foreign exchange, brokerage, and other trading services; securities finance, such as prime services products; and deposit and short-term investment facilities. The company also provides the State Street Alpha platform that combines portfolio management, trading and execution, analytics and compliance tools, and advanced data aggregation and integration with other industry platforms and providers; front-office technology that automates and simplifies the institutional investment process comprising portfolio management and risk analytics, trading, and post-trade settlement with integrated compliance and managed data; investment management solutions; and portfolio management, trading compliance, and manager/sponsor communication. In addition, it offers investment management solutions, such as strategies across equity, fixed income, cash, multi-asset, and alternatives; and ETFs, custom indexed, managed funds, and mandates.",
+  "capitalisation": 42449616896,
+  "chiffre_affaires": 15495000064,
+  "resultat_net": 3448999936,
+  "marge_nette": 0.23782,
+  "marge_operationnelle": 0.33185002,
+  "croissance_ca": 0.133,
+  "croissance_bpa": 0.327,
+  "roe": 0.13079001,
+  "cours_ref": 156.02,
+  "objectif": 191.9,
+  "recommandation": "buy",
+  "nb_analystes": 15,
+  "per": 12.57212,
+  "per_prev": 10.067327,
+  "rendement_div": 0.02211081,
+  "beta": 1.373,
+  "devise_comptes": "USD"
+ }
+}

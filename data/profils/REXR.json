@@ -1,0 +1,30 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Industrial",
+  "siege": "Los Angeles, United States",
+  "effectif": 256,
+  "site": "https://www.rexfordindustrial.com",
+  "dirigeant": "Ms. Laura Elizabeth Clark (CEO & Director)",
+  "resume_en": "Rexford Industrial Realty, Inc. creates value by investing in, operating and repositioning industrial properties throughout infill Southern California, the world's fourth largest industrial market and consistently the highest-demand with lowest-supply major market in the nation over the long term. The Company's highly differentiated strategy enables internal and external growth opportunities through its proprietary value creation and asset management capabilities. As of June 30, 2026, Rexford Industrial's high-quality, irreplaceable portfolio comprised 409 properties with approximately 49.9 million rentable square feet occupied by a stable and diverse tenant base. Rexford Industrial Realty, Inc. was incorporated on January 18th, 2013, and is based in Los Angeles, United States.",
+  "capitalisation": 7723990016,
+  "chiffre_affaires": 977784000,
+  "ebitda": 671126976,
+  "resultat_net": -473086016,
+  "marge_nette": -0.47147,
+  "marge_operationnelle": 0.39832002,
+  "croissance_ca": -0.056,
+  "croissance_bpa": -0.821,
+  "roe": -0.05785,
+  "cours_ref": 35.47,
+  "objectif": 40.29412,
+  "recommandation": "buy",
+  "nb_analystes": 17,
+  "dette_fp": 0.36981,
+  "per_prev": 28.837399,
+  "rendement_div": 0.049856324,
+  "beta": 1.132,
+  "devise_comptes": "USD"
+ }
+}

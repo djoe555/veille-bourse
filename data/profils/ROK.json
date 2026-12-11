@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Rockwell Automation",
+  "url": "https://fr.wikipedia.org/wiki/Rockwell_Automation",
+  "description_courte": "entreprise de génie électrique et d'automation",
+  "langue": "fr",
+  "resume": "Rockwell Automation est une entreprise de génie électrique et d'automation, basée à Milwaukee dans le Wisconsin. Elle est un fournisseur d'envergure mondial de solutions d'automatisation industrielle, de puissance, de contrôle et d'information. Elle est issue d'une scission de Rockwell International en 2001. Elle emploie environ 21 000 personnes dans plus de 80 pays.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Industrial Machinery",
+  "siege": "Milwaukee, United States",
+  "effectif": 27000,
+  "site": "https://www.rockwellautomation.com",
+  "dirigeant": "Mr. Blake D. Moret (President, Chairman & CEO)",
+  "resume_en": "Rockwell Automation, Inc., together with its subsidiaries, provides industrial automation and digital transformation solutions in North America, Europe, the Middle East, Africa, the Asia Pacific, and Latin America. It operates in three segments: Intelligent Devices, Software & Control, and Lifecycle Services. The company offers drives, motion, material handling, safety, sensing, industrial components, hardware, software, and configured-to-order products; and control and visualization software and hardware, digital twin, simulation and information software, network and security infrastructure, and custom-engineered systems and software. It also provides digital consulting services; professional services, including engineered-to-order solutions; recurring services, such as cybersecurity, safety, asset management, and remote monitoring; customer technical support and repair services; optimization consulting services; and training services, as well as spare parts. The company sells its products through independent distributors in relation to its direct sales force. It serves discrete end markets, including automotive, semiconductor, e-commerce, and warehouse automation; hybrid end markets, such as food and beverage, household and personal care, and life sciences; and process end markets, including energy, mining, and chemicals. The company was formerly known as Rockwell International Corporation and changed its name to Rockwell Automation, Inc. in February 2002.",
+  "capitalisation": 42326237184,
+  "chiffre_affaires": 8988999680,
+  "ebitda": 1996000000,
+  "resultat_net": 1404999936,
+  "marge_nette": 0.15675001,
+  "marge_operationnelle": 0.18834,
+  "croissance_ca": 0.007,
+  "croissance_bpa": 1.52,
+  "roe": 0.38734,
+  "cours_ref": 385.63,
+  "objectif": 444.84,
+  "recommandation": "buy",
+  "nb_analystes": 25,
+  "dette_fp": 1.02392,
+  "per": 31.53148,
+  "per_prev": 23.055502,
+  "rendement_div": 0.014361163,
+  "beta": 1.529,
+  "devise_comptes": "USD"
+ }
+}

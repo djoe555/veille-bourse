@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Regeneron Pharmaceuticals",
+  "url": "https://fr.wikipedia.org/wiki/Regeneron_Pharmaceuticals",
+  "description_courte": "entreprise pharmaceutique américaine",
+  "langue": "fr",
+  "resume": "Regeneron Pharmaceuticals est une entreprise de biotechnologie américaine produisant notamment le Rilonacept. Elle est domiciliée à Tarrytown, dans l'État de New York. Son directeur général et fondateur est Leonard Schleifer.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Biotechnology",
+  "siege": "Tarrytown, United States",
+  "effectif": 15410,
+  "site": "https://www.regeneron.com",
+  "dirigeant": "Dr. Leonard S. Schleifer M.D., Ph.D. (Co-Founder, President, CEO & Co-Chairman)",
+  "resume_en": "Regeneron Pharmaceuticals, Inc. discovers, invents, develops, manufactures, and commercializes medicines to treat various diseases worldwide. The company develops product candidates to treat eye, allergic and inflammatory, cardiovascular, metabolic, neurological, infectious, and rare diseases; and cancer, hematologic conditions. It also offers EYLEA injections for wet age-related macular degeneration and diabetic macular edema; myopic choroidal neovascularization; diabetic retinopathy; neovascular glaucoma; retinopathy of prematurity; Dupixent injection to treat atopic dermatitis and asthma; Libtayo injection for metastatic or locally advanced cutaneous squamous cell carcinoma; Praluent injection to treat heterozygous familial hypercholesterolemia (HoFH); and Kevzara solution for rheumatoid arthritis. It has license and collaboration agreement with Bayer for the development and commercialization of EYLEA 8 mg and EYLEA; Alnylam Pharmaceuticals, Inc. to discover, develop, and commercialize RNAi therapeutics for diseases by addressing therapeutic disease targets expressed in eye and central nervous system; Intellia Therapeutics, Inc. to advance CRISPR/Cas9 gene-editing technology for in vivo therapeutic development for therapies focused on neurological and muscular diseases; Hansoh Pharmaceuticals Group Company Limited to acquire development and commercial rights for HS-20094, a dual GLP-1/GIP receptor; and Tessera Therapeutics, Inc.",
+  "capitalisation": 108842147840,
+  "chiffre_affaires": 16896199680,
+  "ebitda": 5646499840,
+  "resultat_net": 4817399808,
+  "marge_nette": 0.28511998,
+  "marge_operationnelle": 0.30383,
+  "croissance_ca": 0.363,
+  "croissance_bpa": 0.355,
+  "roe": 0.14948,
+  "cours_ref": 1052.145,
+  "objectif": 1010.69464,
+  "recommandation": "buy",
+  "nb_analystes": 28,
+  "dette_fp": 0.08080999999999999,
+  "per": 22.704899,
+  "per_prev": 14.569935,
+  "rendement_div": 0.003572808,
+  "beta": 0.082,
+  "devise_comptes": "USD"
+ }
+}

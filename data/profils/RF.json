@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Regions Financial",
+  "url": "https://fr.wikipedia.org/wiki/Regions_Financial",
+  "description_courte": "banque américaine",
+  "langue": "fr",
+  "resume": "Regions Financial Corporation est une banque basée à Birmingham dans l'État de l'Alabama. Elle est membre de l'indice S&P 100. Elle détient plus de 146 Milliards de dollars d'actifs en 2009 ce qui en fait l'une des 20 premières banques des États-Unis. Elle exploite environ 1 700 agences et 2 400 distributeurs automatiques de billets dans un total de 16 États principalement dans la région du Sud des États-Unis.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "Birmingham, United States",
+  "effectif": 19968,
+  "site": "https://www.regions.com",
+  "dirigeant": "Mr. John M. Turner Jr. (President, CEO & Chairman)",
+  "resume_en": "Regions Financial Corporation, a financial holding company, provides various banking and related products and services to individual and corporate customers. It operates through three segments: Corporate Bank, Consumer Bank, and Wealth Management. The Corporate Bank segment offers commercial banking services, such as commercial and industrial, commercial real estate, and investor real estate lending; equipment lease financing; deposit products; capital markets activities, such as securities underwriting and placement; and loan syndication and placement, foreign exchange, derivatives, merger and acquisition, and other advisory services to corporate, middle market, and commercial real estate developers and investors. The Consumer Bank segment provides consumer banking products and services related to residential first mortgages, home equity lines and loans, consumer credit cards, and other consumer loans, as well as the corresponding deposit relationships. The Wealth Management segment offers credit related products, and retirement and savings solutions; and trust and investment management, asset management, and estate planning to individuals, businesses, governmental institutions, and non-profit entities.",
+  "capitalisation": 21098100736,
+  "chiffre_affaires": 7331999744,
+  "resultat_net": 2212999936,
+  "marge_nette": 0.31288,
+  "marge_operationnelle": 0.39988998,
+  "croissance_ca": 0.052,
+  "croissance_bpa": 0.164,
+  "roe": 0.1238,
+  "cours_ref": 24.855,
+  "objectif": 31.14524,
+  "recommandation": "hold",
+  "nb_analystes": 21,
+  "per": 9.747059,
+  "per_prev": 8.723562,
+  "rendement_div": 0.0438,
+  "beta": 1.02,
+  "devise_comptes": "USD"
+ }
+}

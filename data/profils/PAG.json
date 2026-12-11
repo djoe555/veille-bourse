@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Penske Automotive Group",
+  "url": "https://fr.wikipedia.org/wiki/Penske_Automotive_Group",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Penske Automotive Group (PAG) (NYSE : PAG) est un important concessionnaire automobile au niveau mondial. Son siège social est à Bloomfield Hills, Michigan, États-Unis. Son titre est listé sur la Fortune 500 et le Russell 2000. Aux États-Unis, PAG exploite 253 concessions automobiles, représentant 40 marques différentes, ainsi que 40 centre de réparations. En 2009, elle emploie environ 15 000 personnes. Elle possède également 152 franchises dans 19 États américains. Pour toutes les marques qu'elle représente, PAG offre des véhicules automobiles neufs et usagés, des produits financiers, des produits d'assurance et des pièces de rechange, ainsi que des services de réparation et d'entretien. En dehors des États-Unis, elle exploite des concessions à Puerto Rico, au Mexique, en Allemagne, ainsi que 110 franchises au Royaume-Uni via sa filiale Sytner Group.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Auto & Truck Dealerships",
+  "siege": "Bloomfield Hills, United States",
+  "effectif": 28900,
+  "site": "https://www.penskeautomotive.com",
+  "dirigeant": "Mr. Roger S. Penske Sr. (Chairman & CEO)",
+  "resume_en": "Penske Automotive Group, Inc., a diversified transportation services company, operates automotive and commercial truck dealerships in the United States, the United Kingdom, Germany, Italy, Japan, Canada, Australia, New Zealand, and internationally. It operates through four segments: Retail Automotive, Retail Commercial Truck, Other, and Non-Automotive Investments. The company operates franchise dealerships under franchise agreements with various automotive manufacturers and distributors. It is also involved in the sale of new and used vehicles, maintenance and repair services, sale and placement of third-party finance and insurance products, third-party extended service and maintenance contracts, replacement and aftermarket automotive products, collision repair services, and wholesale of parts. In addition, the company operates a heavy and medium duty truck dealership, which offers Freightliner and Western Star branded trucks, as well as offers a range of used trucks. Further, it imports and distributes Western Star heavy-duty trucks, MAN heavy and medium duty trucks and buses, and Dennis Eagle refuse collection vehicles with associated parts, as well as distributes diesel and gas engines, and power systems. Penske Automotive Group, Inc. was incorporated in 1990 and is headquartered in Bloomfield Hills, Michigan. Penske Automotive Group, Inc. operates as a subsidiary of Penske Corporation, Inc.",
+  "capitalisation": 14004333568,
+  "chiffre_affaires": 32561100800,
+  "ebitda": 1388600064,
+  "resultat_net": 902000000,
+  "marge_nette": 0.0277,
+  "marge_operationnelle": 0.037100002,
+  "croissance_ca": 0.045,
+  "croissance_bpa": -0.013,
+  "roe": 0.15469,
+  "cours_ref": 213.28,
+  "objectif": 211.66667,
+  "recommandation": "hold",
+  "nb_analystes": 6,
+  "dette_fp": 1.5328,
+  "per": 14.862718,
+  "per_prev": 15.125114,
+  "rendement_div": 0.026829267,
+  "beta": 0.891,
+  "devise_comptes": "USD"
+ }
+}

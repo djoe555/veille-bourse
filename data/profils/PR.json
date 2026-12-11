@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas E&P",
+  "siege": "Midland, United States",
+  "effectif": 515,
+  "site": "https://www.permianres.com",
+  "dirigeant": "Mr. William M. Hickey III (Co-CEO & Director)",
+  "resume_en": "Permian Resources Corporation, an independent oil and natural gas company, focuses on the development of crude oil and associated liquids-rich natural gas reserves in the United States. The company's assets primarily focus on the Delaware Basin, a sub-basin of the Permian Basin. Its properties consist of acreage blocks in Reeves County in West Texas and Lea County in New Mexico. The company was formerly known as Centennial Resource Development, Inc. and changed its name to Permian Resources Corporation in September 2022. The company was incorporated in 2015 and is headquartered in Midland, Texas.",
+  "capitalisation": 16770323456,
+  "chiffre_affaires": 6373258752,
+  "ebitda": 4404825088,
+  "resultat_net": 1595750016,
+  "marge_nette": 0.25038,
+  "marge_operationnelle": 0.35351002,
+  "croissance_ca": 0.481,
+  "croissance_bpa": 5.125,
+  "roe": 0.13949999,
+  "cours_ref": 19.995,
+  "objectif": 28.3913,
+  "recommandation": "strong_buy",
+  "nb_analystes": 23,
+  "dette_fp": 0.26323,
+  "per": 10.253846,
+  "per_prev": 7.281156,
+  "rendement_div": 0.029886147,
+  "beta": 0.642,
+  "devise_comptes": "USD"
+ }
+}

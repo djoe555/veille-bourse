@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Application",
+  "siege": "Oklahoma City, United States",
+  "effectif": 5770,
+  "site": "https://www.paycom.com",
+  "dirigeant": "Mr. Chad R. Richison (Founder, CEO & Chairman of the Board)",
+  "resume_en": "Paycom Software, Inc. provides cloud-based human capital management (HCM) solution delivered as software-as-a-service for small to mid-sized companies in the United States. The company offers functionality and data analytics that businesses need to manage the employment life cycle from recruitment to retirement. The company's HCM solution offers payroll applications comprising better employee transaction interface, payroll and payroll tax management, payroll card, Everyday, Paycom pay, Client Action Center, expense management, garnishment administration, and GL concierge applications; talent acquisition, including applicant tracking, background checks, on-boarding, e-verify, and tax credit services; and talent management applications that include employee self-service, compensation budgeting, performance management, position management, Paycom learning, certification management. The company also offers time and labor management, such as time and attendance, scheduling, time-off requests, and labor allocation solutions.",
+  "capitalisation": 11297427456,
+  "chiffre_affaires": 2191099904,
+  "ebitda": 834899968,
+  "resultat_net": 510100000,
+  "marge_nette": 0.23281,
+  "marge_operationnelle": 0.33892,
+  "croissance_ca": 0.102,
+  "croissance_bpa": 0.526,
+  "roe": 0.42215002,
+  "cours_ref": 250.86,
+  "objectif": 271.0,
+  "recommandation": "none",
+  "nb_analystes": 16,
+  "dette_fp": 1.16429,
+  "per": 24.051773,
+  "per_prev": 16.582869,
+  "rendement_div": 0.0059337793,
+  "beta": 0.749,
+  "devise_comptes": "USD"
+ }
+}

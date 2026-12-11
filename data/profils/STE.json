@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Steris",
+  "url": "https://fr.wikipedia.org/wiki/Steris",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Steris est une entreprise de matériel médical américaine.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Devices",
+  "siege": "Mentor, United States",
+  "effectif": 17937,
+  "site": "https://www.steris.com",
+  "dirigeant": "Mr. Daniel A. Carestio (President, CEO & Director)",
+  "resume_en": "STERIS plc provides infection prevention products and services in the United States, Ireland, and internationally. It operates through three segments: Healthcare, Applied Sterilization Technologies, and Life Sciences. The company offers cleaning chemistries and sterility assurance products, automated endoscope reprocessing system and tracking products, endoscopy accessories, instruments, washers, and sterilizers and other pieces of capital equipment, as well as equipment used directly in the procedure rooms, including surgical tables, lights, equipment management services, and connectivity solutions; and various preventive maintenance programs, repair services, custom process improvement consulting, and outsourced instrument sterile processing, as well as instrument, devices, and endoscope repair and maintenance services. It also provides process controls and monitoring systems, as well as integrated sterilization equipment, such as accelerators, product handling, and automation; and sterilization modalities, product development, materials testing, and process validation, as well as support services for sterilization equipment and control systems comprising installation, preventive maintenance, updates, repairs, and troubleshooting.",
+  "capitalisation": 24677808128,
+  "chiffre_affaires": 6165799936,
+  "ebitda": 1677900032,
+  "resultat_net": 826899968,
+  "marge_nette": 0.13411,
+  "marge_operationnelle": 0.19183001,
+  "croissance_ca": 0.088,
+  "croissance_bpa": 0.129,
+  "roe": 0.11609,
+  "cours_ref": 254.13,
+  "objectif": 281.14285,
+  "recommandation": "none",
+  "nb_analystes": 7,
+  "dette_fp": 0.28186,
+  "per": 30.289629,
+  "per_prev": 20.403822,
+  "rendement_div": 0.010355208,
+  "beta": 0.801,
+  "devise_comptes": "USD"
+ }
+}

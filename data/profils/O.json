@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Realty Income",
+  "url": "https://fr.wikipedia.org/wiki/Realty_Income",
+  "description_courte": "entreprise américaine de gestion immobilière",
+  "langue": "fr",
+  "resume": "Realty Income est une entreprise américaine de gestion immobilière.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Retail",
+  "siege": "San Diego, United States",
+  "effectif": 544,
+  "site": "https://www.realtyincome.com",
+  "dirigeant": "Mr. Sumit  Roy (President, CEO & Director)",
+  "resume_en": "Realty Income Corporation, an S&P 500 company, is real estate partner to the world's leading companies. Founded in 1969, they serve their clients as a full-service real estate capital provider. As of June 30, 2026, they have a portfolio of over 15,500 properties in all 50 U.S. states, the U.K., and eight other countries in Europe. They are known as (The Monthly Dividend Company) and have a mission to invest in people and places to deliver dependable monthly dividends that increase over time. Since their founding, they have declared 676 consecutive monthly dividends and are a member of the S&P 500 Dividend Aristocrats index for having increased dividend for over 31 consecutive years. Realty Income Corporation was founded in 1969 and was incorporated in Maryland.",
+  "capitalisation": 56662831104,
+  "chiffre_affaires": 6216386048,
+  "ebitda": 5497138176,
+  "resultat_net": 1355747968,
+  "marge_nette": 0.21809,
+  "marge_operationnelle": 0.46783,
+  "croissance_ca": 0.102,
+  "croissance_bpa": 0.238,
+  "roe": 0.03479,
+  "cours_ref": 59.415,
+  "objectif": 63.86905,
+  "recommandation": "hold",
+  "nb_analystes": 21,
+  "dette_fp": 0.75244,
+  "per": 40.695206,
+  "per_prev": 38.257717,
+  "rendement_div": 0.055316605,
+  "beta": 0.624,
+  "devise_comptes": "USD"
+ }
+}

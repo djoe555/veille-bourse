@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Sprouts Farmers Market",
+  "url": "https://fr.wikipedia.org/wiki/Sprouts_Farmers_Market",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Sprouts Farmers Market est une entreprise de distribution de produits alimentaires biologiques, présente aux États-Unis. Son siège est situé à Phoenix en Arizona. Elle a été fondée en 2002. Elle possède environ 250 magasins, pour 25 000 employés.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Grocery Stores",
+  "siege": "Phoenix, United States",
+  "effectif": 36000,
+  "site": "https://www.sprouts.com",
+  "dirigeant": "Mr. Jack L. Sinclair (CEO & Director)",
+  "resume_en": "Sprouts Farmers Market, Inc., together with its subsidiaries, engages in the retailing of fresh, natural, and organic food products in the United States. The company operates healthy grocery stores; and lifestyle-friendly ingredients, such as organic, plant-based, keto, paleo, non-GMO, and gluten-free. The company also offers perishable product categories, including produce, meat and meat alternatives, seafood, deli, bakery, floral, and dairy alternatives; and non-perishable product categories, such as grocery, vitamins and supplements, bulk items, frozen foods, beer and wine, and natural health and body care. It sells its products under the Sprouts brand. The company was founded in 1943 and is headquartered in Phoenix, Arizona.",
+  "capitalisation": 4686340096,
+  "chiffre_affaires": 9108393984,
+  "ebitda": 844728000,
+  "resultat_net": 496164992,
+  "marge_nette": 0.05447,
+  "marge_operationnelle": 0.07305,
+  "croissance_ca": 0.047,
+  "croissance_bpa": -0.008,
+  "roe": 0.33481,
+  "cours_ref": 50.81,
+  "objectif": 54.64286,
+  "recommandation": "hold",
+  "nb_analystes": 14,
+  "dette_fp": 1.46179,
+  "per": 9.715105,
+  "per_prev": 11.89587,
+  "rendement_div": 0.0,
+  "beta": 0.785,
+  "devise_comptes": "USD"
+ }
+}

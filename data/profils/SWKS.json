@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Skyworks Solutions",
+  "url": "https://fr.wikipedia.org/wiki/Skyworks_Solutions",
+  "description_courte": "entreprise américaine",
+  "langue": "fr",
+  "resume": "Skyworth Solutions est une entreprise américaine basée à Woburn, au Massachusetts, spécialisée dans la fabrication de semi-conducteurs pour mobile.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Semiconductors",
+  "siege": "Irvine, United States",
+  "effectif": 10000,
+  "site": "https://www.skyworksinc.com",
+  "dirigeant": "Mr. Philip Gordon Brace (CEO, President & Director)",
+  "resume_en": "Skyworks Solutions, Inc., together with its subsidiaries, develops, manufactures, and markets analog and mixed-signal semiconductor products and solutions in the United States, Taiwan, China, South Korea, Europe, the Middle East, Africa, and the Asia Pacific. The company offers amplifiers, antenna tuners, attenuators, automotive tuners and digital radios, wireless ASoC, Beamformers and antenna solutions, DC/DC converters, demodulators, detectors, digital power isolators, diodes, directional couplers, diversity receive modules, filters, front-end modules, hybrids, light emitting diode drivers, low noise amplifiers, led drivers, mixers, modulators, and optocouplers/optoisolators. It also provides phase locked loops, phase shifters, power dividers/combiners, power over ethernet, power isolators, power management and motor control solutions, ProSLIC family of subscriber line interface circuits, receivers, system in package, switches, synthesizers, timing devices, voltage-controlled oscillators/synthesizers, and voltage regulators. The company sells its products through direct sales force, electronic component distributors, and independent sales representatives. Its products are used in aerospace, automotive, broadband, cellular infrastructure, connected home, defense, industrial, medical, smartphone, and tablet applications. The company was founded in 1962 and is headquartered in Irvine, California.",
+  "capitalisation": 18016872448,
+  "chiffre_affaires": 3959600128,
+  "ebitda": 888099968,
+  "resultat_net": 172100000,
+  "marge_nette": 0.04346,
+  "marge_operationnelle": 0.107489996,
+  "croissance_ca": -0.05,
+  "croissance_bpa": -0.841,
+  "roe": 0.03,
+  "cours_ref": 76.715,
+  "objectif": 79.5,
+  "recommandation": "hold",
+  "nb_analystes": 18,
+  "dette_fp": 0.46385,
+  "per": 67.29385,
+  "per_prev": 10.171408,
+  "rendement_div": 0.02824559,
+  "beta": 1.482,
+  "devise_comptes": "USD"
+ }
+}

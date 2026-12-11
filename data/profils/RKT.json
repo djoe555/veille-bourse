@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Rocket Companies",
+  "url": "https://en.wikipedia.org/wiki/Rocket_Companies",
+  "description_courte": "U.S. financial services company",
+  "langue": "en",
+  "resume": "Rocket Companies, Inc., is an American fintech and homeownership services company. Founded by Dan Gilbert and based in Downtown Detroit, Michigan, the company is one of the largest mortgage lenders in the United States through its flagship subsidiary Rocket Mortgage (formerly known as Quicken Loans). Its subsidiaries include Redfin, Forsalebyowner.com, and Rocket Money.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Mortgage Finance",
+  "siege": "Detroit, United States",
+  "effectif": 23500,
+  "site": "https://www.rocketcompanies.com",
+  "dirigeant": "Mr. Varun  Krishna (CEO & Director)",
+  "resume_en": "Rocket Companies, Inc., a fintech company, engages in the mortgage, real estate, and personal finance businesses in the United States and Canada. It operates in two segments, Direct to Consumer and Partner Network. The company offers Rocket Mortgage, a mortgage lender service; Redfin, a digital real estate brokerage and home search platform; Rocket Close, a digital experience for appraisal management, settlement, and title services; Rocket Money, a finance app that offers a suite of financial wellness services including subscription cancellation, budget management and credit score improvement; and Rocket Loans, a platform for personal loan. It also originates, closes, sells, and services agency-conforming loans; and provides Rocket Pro that works with mortgage brokers, community banks, and credit unions, to maintain own brand and client relationships. Rocket Companies, Inc. was founded in 1985 and is headquartered in Detroit, Michigan. Rocket Companies, Inc. was formerly a subsidiary of Rock Holdings Inc.",
+  "capitalisation": 44994846720,
+  "chiffre_affaires": 11832000512,
+  "ebitda": 3932999936,
+  "resultat_net": 1304000000,
+  "marge_nette": 0.11021,
+  "marge_operationnelle": 0.28212,
+  "croissance_ca": 0.937,
+  "roe": 0.07858,
+  "cours_ref": 15.855,
+  "objectif": 15.85833,
+  "recommandation": "buy",
+  "nb_analystes": 12,
+  "dette_fp": 1.2496,
+  "per_prev": 24.424246,
+  "rendement_div": 0.0,
+  "beta": 2.202,
+  "devise_comptes": "USD"
+ }
+}

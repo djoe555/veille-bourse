@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Synaptics",
+  "url": "https://fr.wikipedia.org/wiki/Synaptics",
+  "description_courte": "entreprise étasunienne",
+  "langue": "fr",
+  "resume": "Synaptics est un fabricant d'équipement d'origine (OEM) de pavés tactiles pour les fabricants d'ordinateurs portables comme Asus, Acer, Dell, HP, Sony, Toshiba, Gateway, IBM, Lenovo, Samsung, Packard Bell et d'autres. Synaptics est basée à Santa Clara en Californie et a été fondée en 1986 par Carver Mead et Federico Faggin.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Semiconductors",
+  "siege": "San Jose, United States",
+  "effectif": 1700,
+  "site": "https://www.synaptics.com",
+  "dirigeant": "Mr. Rahul G. Patel (President, Principal Financial Officer, CEO & Director)",
+  "resume_en": "Synaptics Incorporated develops, markets, and sells semiconductor products worldwide. The company provides edge AI processors, wireless connectivity, touch controllers, biometrics, voice, audio, and multimedia products for physical AI and robotics, edge AI, smart home, industrial and automotive, personal computers, and mobile applications, as well as modular development kits, open software frameworks, and optimized AI/ML toolchains. It also offers Wi-Fi, Bluetooth, Bluetooth Low Energy, Zigbee, Thread, Matter, global positioning system, global navigation satellite system, ultra-low energy solutions, human interface products, organic light-emitting diodes, multimedia SoCs, fax/modem/printer processors, video interface ICs, DisplayLink graphics, and display driver ICs (DDIC); Astra, an AI solution; and DisplayLink and DisplayPort to simplify connectivity to external displays. In addition, it provides Natural ID, a fingerprint ID product for notebook, personal computer peripherals, automobiles, and other applications, as well as integrated touch and display, local dimming, and driver sensing technologies. The company sells its products through direct sales, outside sales representatives, distributors, and value-added resellers. Synaptics Incorporated was incorporated in 1986 and is headquartered in San Jose, California.",
+  "capitalisation": 4625591296,
+  "chiffre_affaires": 1198700032,
+  "ebitda": 100000000,
+  "resultat_net": -487900000,
+  "marge_nette": -0.40702,
+  "marge_operationnelle": -0.02895,
+  "croissance_ca": 0.005,
+  "roe": -0.42088002,
+  "cours_ref": 116.43,
+  "objectif": 130.125,
+  "recommandation": "none",
+  "nb_analystes": 8,
+  "dette_fp": 0.95544,
+  "per_prev": 17.896778,
+  "rendement_div": 0.0,
+  "beta": 1.996,
+  "devise_comptes": "USD"
+ }
+}

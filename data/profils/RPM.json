@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "RPM International",
+  "url": "https://fr.wikipedia.org/wiki/RPM_International",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "RPM International est une entreprise spécialisé dans la fabrication de matériaux de construction. Son siège social est situé à Medina aux États-Unis.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Specialty Chemicals",
+  "siege": "Medina, United States",
+  "effectif": 17500,
+  "site": "https://www.rpminc.com",
+  "dirigeant": "Mr. Frank C. Sullivan (Chairman & CEO)",
+  "resume_en": "RPM International Inc. provides specialty chemicals for the construction, industrial, specialty, and consumer markets. It operates through CPG, PCG, and Consumer segments. The company offers waterproofing, coating, and traditional roofing systems; sealants, air barriers, tapes, and foams; residential home weatherization systems; roofing, and building maintenance services; sealing and bonding, subfloor preparation, glazing solutions; resin flooring systems, terrazzo, polyurethane, MMA waterproof, epoxy floor paint and coatings, concrete repair, and protection products, traffic deck coatings, and decorative concrete; fire stopping and intumescent coatings, and adhesive and sealant solutions; and rolled asphalt roofing materials and chemical admixtures. It also provides concrete and masonry admixtures, concrete fibers, cement grinding aids, cement performance enhancers, curing and sealing compounds, structural grouts and mortars, epoxy adhesives, polyurethane foams, floor hardeners and toppings, joint fillers, industrial and architectural coatings, decorative color/stains/stamps, restoration materials, insulated building cladding materials, specialty finishes, metal and composite materials, and exterior insulating and finishing systems; insulated concrete form and industrial concrete panel wall, engineered buck framing, and ICF bracing systems; and firestopping, flooring systems, weatherproofing solutions, and restoration services equipment.",
+  "capitalisation": 13567033344,
+  "chiffre_affaires": 7965272064,
+  "ebitda": 1235319040,
+  "resultat_net": 687532992,
+  "marge_nette": 0.08663999,
+  "marge_operationnelle": 0.12808,
+  "croissance_ca": 0.048,
+  "croissance_bpa": 0.133,
+  "roe": 0.21149999,
+  "cours_ref": 106.38,
+  "objectif": 124.5625,
+  "recommandation": "strong_buy",
+  "nb_analystes": 16,
+  "dette_fp": 0.78764,
+  "per": 19.996239,
+  "per_prev": 16.047813,
+  "rendement_div": 0.020916047,
+  "beta": 0.99,
+  "devise_comptes": "USD"
+ }
+}

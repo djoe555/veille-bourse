@@ -1,0 +1,46 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Philip Morris International",
+  "url": "https://fr.wikipedia.org/wiki/Philip_Morris_International",
+  "description_courte": "entreprise mondiale de cigarette et de tabac, d'origine américaine",
+  "langue": "fr",
+  "resume": "Philip Morris International (PMI) est une entreprise internationale spécialisée dans les produits du tabac et dont le quartier général est situé à New York et le siège opérationnel est à Lausanne en Suisse.",
+  "activites": [
+   {
+    "titre": "Marques",
+    "texte": "En 2010, les 25 premières marques de Philip Morris International étaient Marlboro, L&M, Bond Street, Philip Morris, Chesterfield, Fortune, Parliament, Lark, Morven Gold, Dji Sam Soe 234, U Mild, Next, Optima, Red & White, Muratti, Diana, Merit, Champion, Virginia Slims, Apollo-Soyuz, Hope, Delicados, Longbeach, Minak Djinggo, Marathon."
+   },
+   {
+    "titre": "Activité de lobbying auprès des institutions françaises",
+    "texte": "En septembre 2013, la société est épinglée par la presse française pour son fichage d'eurodéputés, notamment français, en vue de les approcher. Le Parisien constate que « ces méthodes semblent très efficaces » et cite le report d'examen d'une directive dont le vote pourrait ainsi être remis après les élections de 2014. En octobre 2014, un reportage révèle l'existence d'études financées par Philip Morris International montrant les bénéfices financiers du tabagisme pour l'État dont l'étude du bilan des finances publiques du tabagisme en Tchéquie. Pour l'année 2022, Philip Morris France a déclaré à la Haute Autorité pour la transparence de la vie publique exercer des activités de lobbying en France. Le montant des moyens alloués pour la représentation d’intérêts se situe entre 200 000 € et 300 000 € et représente 10 employés au total."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Tobacco",
+  "siege": "Stamford, United States",
+  "effectif": 84900,
+  "site": "https://www.pmi.com",
+  "dirigeant": "Mr. Jacek  Olczak (Group CEO & Director)",
+  "resume_en": "Philip Morris International Inc. operates as a tobacco company. The company offers cigarettes and smoke-free products, including heat-not-burn, e-vapor, and oral nicotine products under the IQOS, VEEV, and ZYN brands; and consumer accessories, such as lighters and matches. It also offers wellness products. The company was incorporated in 1987 and is headquartered in Stamford, Connecticut.",
+  "capitalisation": 283433730048,
+  "chiffre_affaires": 43137998848,
+  "ebitda": 20117999616,
+  "resultat_net": 10680999936,
+  "marge_nette": 0.24825001,
+  "marge_operationnelle": 0.41873002,
+  "croissance_ca": 0.055,
+  "croissance_bpa": -0.048,
+  "cours_ref": 181.845,
+  "objectif": 212.0625,
+  "recommandation": "buy",
+  "nb_analystes": 16,
+  "per": 27.51059,
+  "per_prev": 20.187056,
+  "rendement_div": 0.033038314,
+  "beta": 0.392,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "State Bank of India",
+  "url": "https://en.wikipedia.org/wiki/State_Bank_of_India",
+  "description_courte": "Indian public sector bank",
+  "langue": "en",
+  "resume": "The State Bank of India (SBI) is an Indian multinational public sector bank, established under the State Bank of India Act, 1955, and headquartered in Mumbai. It is India's largest bank by assets and deposits. It has over 2.45 lakh (245,000) employees as of March 2026. As of September 2026, the Indian government owns 55.03% of the bank's shares. The Reserve Bank of India (RBI) has identified SBI, HDFC Bank, and ICICI Bank as domestic systemically important banks (D-SIBs), a designation for banks whose failure would disrupt the financial system, sometimes referred to as entities that are \"too big to fail\". As a majority state-owned bank, SBI has received several large capital infusions from the government budget. It has been criticised for the cost to taxpayers from writing-off non-performing loans of corporate borrowers and defaults. SBI is the 45th largest bank in the world by total assets and ranked 162nd in the Fortune Global 500 list of the world's biggest corporations of 2025. The bank traces its origin to the Bank of Calcutta, founded in 1806. The Bank of Calcutta, the Bank of Bombay, and the Bank of Madras merged in 1921 to form the Imperial Bank of India, India's central Bank before the formation of the Reserve Bank of India and later became the State Bank of India on 1 July 1955.",
+  "activites": [
+   {
+    "titre": "Operations",
+    "texte": "SBI has 17 regional hubs known as local head offices (LHOs), under whom are 57 administrative offices (AOs), that are located in important cities throughout India, under whom are furthermore administrative sub-offices known as regional business offices (RBOs), with each RBO having, under its direct administrative control, some 40 to 50 branches."
+   },
+   {
+    "titre": "Non-banking subsidiaries",
+    "texte": "Notable non-banking subsidiaries of SBI include: SBI Capital Markets Ltd. SBICap Trustee Company Ltd., a wholly owned subsidiary of SBI Capital Markets SBICap Securities Ltd. SBI Cards & Payments Services Ltd. (68.60% stake and FY 2024-25 net profit at Rs.1916 Crore) SBI Life Insurance Company Ltd. SBI General Insurance Company Ltd. SBI Funds Management Ltd. SBI Factors Ltd. SBI DFHI Ltd. (72.17% stake and FY 2024-25 net profit at Rs.330.86 Crore) State Bank Operations Support Services Pvt. Ltd. SBI-SG Global Securities Services Pvt. Ltd. SBI Ventures Ltd. SBI Mutual Fund Trustee Company Pvt. Limited. SBI Funds Management Limited SBI Pension Funds Private Limited SBI Payment Services Private Limited SBI CDMDF Trustee Pvt. Ltd. C - Edge Technologies Limited SBI Macquarie Infrastructure Management Private Limited SBI Macquarie Infrastructure Trustee Pvt Ltd."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "Winter Haven, United States",
+  "effectif": 6440,
+  "site": "https://www.southstatebank.com",
+  "dirigeant": "Mr. John C. Corbett (CEO & Chairman)",
+  "resume_en": "SouthState Bank Corporation operates as the bank holding company for SouthState Bank, National Association that provides a range of banking services and products to individuals and companies in the United States. The company offers checking accounts, savings accounts, money market accounts, and time deposit accounts; interest-bearing deposits, certificates of deposits, and other time deposits; and interest-bearing transaction accounts. It provides bond accounting services for correspondents, asset/liability consulting related activities, international wires, and other clearing and corporate checking account services. In addition, the company offers commercial real estate, residential real estate, and commercial and industrial loans, as well as consumer loans, including auto, boat, and personal installment, as well as business, agriculture, real estate-secured (mortgage), home improvement, and manufactured housing loans. Further, it provides debit and credit card, mobile services, funds transfer products and services, and treasury management services comprising merchant, automated clearing house, lock-box, remote deposit capture, and other treasury services, as well as asset and wealth management, and other fiduciary and private banking services.",
+  "capitalisation": 8713835520,
+  "chiffre_affaires": 2647397888,
+  "resultat_net": 927361984,
+  "marge_nette": 0.35029,
+  "marge_operationnelle": 0.50188,
+  "croissance_ca": -0.041,
+  "croissance_bpa": -0.05,
+  "roe": 0.10271,
+  "cours_ref": 90.13,
+  "objectif": 119.8,
+  "recommandation": "buy",
+  "nb_analystes": 15,
+  "per": 9.598509,
+  "per_prev": 8.764875,
+  "rendement_div": 0.027083563,
+  "beta": 0.775,
+  "devise_comptes": "USD"
+ }
+}

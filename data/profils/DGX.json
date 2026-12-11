@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Quest Diagnostics",
+  "url": "https://fr.wikipedia.org/wiki/Quest_Diagnostics",
+  "description_courte": "entreprise américaine",
+  "langue": "fr",
+  "resume": "Quest Diagnostics est une entreprise de diagnostic médical américaine. Son siège social est situé au New Jersey.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Diagnostics & Research",
+  "siege": "Secaucus, United States",
+  "effectif": 60000,
+  "site": "https://www.questdiagnostics.com",
+  "dirigeant": "Mr. James E. Davis (Chairman, CEO & President)",
+  "resume_en": "Quest Diagnostics Incorporated provides diagnostic testing and services in the United States. The company develops and delivers diagnostic information services, such as routine, non-routine and advanced clinical testing, anatomic pathology testing, and other diagnostic information services. It also provides services under the Quest Diagnostics brand, as well as under the AmeriPath, Dermpath Diagnostics, ExamOne, and Quanum brands to physicians, hospitals, patients and consumers, health plans, government agencies, employers, retailers, pharmaceutical companies and insurers commercial clinical laboratories, and accountable care organizations through a network of laboratories, patient service centers, phlebotomists in physician offices, call centers and mobile phlebotomists, nurses, and other health and wellness professionals. In addition, the company offers risk assessment services for the life insurance industry; healthcare IT healthcare providers and payers; testing and medical director services at hospital laboratories; test offerings in cardiometabolic and endocrine; cancer; clinical drug monitoring and toxicology; infectious disease, including autoimmune; neurology diagnostics, including Alzheimer's disease; and women's health, such as prenatal genetic; workplace drug testing, testing urine, hair, and oral fluid specimens services; and employer population health services, including biometric screenings, flu shots, and related preventative services.",
+  "capitalisation": 29514815488,
+  "chiffre_affaires": 11841000448,
+  "ebitda": 2352000000,
+  "resultat_net": 1124999936,
+  "marge_nette": 0.09535,
+  "marge_operationnelle": 0.14923,
+  "croissance_ca": 0.1,
+  "croissance_bpa": 0.287,
+  "roe": 0.15318,
+  "cours_ref": 268.27,
+  "objectif": 258.625,
+  "recommandation": "buy",
+  "nb_analystes": 16,
+  "dette_fp": 0.7965399999999999,
+  "per": 26.72012,
+  "per_prev": 22.385475,
+  "rendement_div": 0.012709634,
+  "beta": 0.526,
+  "devise_comptes": "USD"
+ }
+}

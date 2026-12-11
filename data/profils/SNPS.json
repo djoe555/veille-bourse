@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Synopsys",
+  "url": "https://fr.wikipedia.org/wiki/Synopsys",
+  "description_courte": "entreprise américaine",
+  "langue": "fr",
+  "resume": "Synopsys est une entreprise américaine spécialisée dans le développement de logiciels destinés principalement aux fabricants de semi-conducteurs, d'ordinateurs et d'équipements électroniques. On peut les regrouper en différentes catégories : La simulation avec VCS L’émulation avec Zebu-Server La synthèse logique et l'insertion de test avec Design Compiler L'analyse de timing avec PrimeTime La génération de séquences de test scan avec TetraMAX La synthèse physique et le placement routage avec la suite Astro L'analyse statique de code source avec Coverity Prevent. Le groupe est coté à la bourse de New York depuis 1992. Son siège est situé à Sunnyvale en Californie.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Infrastructure",
+  "siege": "Sunnyvale, United States",
+  "site": "https://www.synopsys.com",
+  "dirigeant": "Mr. Sassine  Ghazi (CEO, President & Director)",
+  "resume_en": "Synopsys, Inc. provides design IP solutions in the semiconductor and electronics industries. It operates in two segments, Design Automation and Design IP. The company offers Digital and Custom IC Design solution that provides digital design implementation solutions; Verification solution that offers virtual prototyping, static and formal verification, simulation, emulation, field programmable gate array (FPGA)-based prototyping, and debug solutions; FPGA design products that are programmed to perform specific functions; synopsys technology computer-aided design (TCAD), mask synthesis, and manufacturing analytic solutions; and AI-driven EDA solutions. It also provides pre-verified and silicon-proven IP solutions, logic libraries and embedded memories, processor and security solutions, IP Offerings for the automotive market, SOC infrastructure IP, data path and building block IP, and mathematical and floating-point components. Synopsys, Inc. has a strategic collaboration with Arm Holdings plc for development of AGI CPU that provides solutions across its full-stack design portfolio including EDA, interface IP, and hardware-assisted verification (HAV). It has a strategic partnership with OpenAI to revolutionize the design of semiconductors. Synopsys, Inc. has a strategic agreement with Amazon to accelerate Amazon's custom silicon innovation and advance the development of complex AI-powered products and cloud infrastructure.",
+  "capitalisation": 84295876608,
+  "chiffre_affaires": 9773958144,
+  "ebitda": 3235037952,
+  "resultat_net": 789894976,
+  "marge_nette": 0.080819994,
+  "marge_operationnelle": 0.14455,
+  "croissance_ca": 0.159,
+  "croissance_bpa": -0.65,
+  "roe": 0.02678,
+  "cours_ref": 442.44,
+  "objectif": 593.6676,
+  "recommandation": "strong_buy",
+  "nb_analystes": 25,
+  "dette_fp": 0.35357999999999995,
+  "per": 107.649635,
+  "per_prev": 18.814152,
+  "rendement_div": 0.0,
+  "beta": 1.201,
+  "devise_comptes": "USD"
+ }
+}

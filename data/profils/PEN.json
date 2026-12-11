@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Penumbra (medical company)",
+  "url": "https://en.wikipedia.org/wiki/Penumbra_(medical_company)",
+  "description_courte": "American medical device company",
+  "langue": "en",
+  "resume": "Penumbra, Inc. is an American medical device company headquartered in Alameda, California. The company was founded by Arani Bose and Adam Elsesser in 2004. It manufactures devices for interventional therapies to treat vascular conditions such as stroke and aneurysm. In January 2026, Boston Scientific announced it would acquire Penumbra in a $15 billion cash and stock deal. The deal was expected to close by year-end.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Devices",
+  "siege": "Alameda, United States",
+  "effectif": 4700,
+  "site": "https://www.penumbrainc.com",
+  "dirigeant": "Mr. Adam  Elsesser J.D. (Co-Founder, Chairman & CEO)",
+  "resume_en": "Penumbra, Inc., together with its subsidiaries, designs, develops, manufactures, and markets medical devices in the United States and internationally. It offers computer-assisted vacuum thrombectomy; peripheral thrombectomy products, including the Indigo System for power aspiration of thrombus in the body; Lightning Flash, a mechanical thrombectomy system; Lightning Bolt 7, an arterial thrombectomy system; and CAT RX. It also provides access products, including guide catheters and the Penumbra distal delivery catheters under the Neuron, Neuron MAX, BENCHMARK, BMX, DDC, Access25; MIDWAY, and PX SLIM brands; Penumbra System, an integrated mechanical thrombectomy system comprising reperfusion catheters and separators, the 3D Revascularization device, aspiration tubing, aspiration pump, and other components and accessories under the Penumbra RED, SENDit, JET, ACE, BMX, Max, 3D Revascularization Device, and Penumbra ENGINE brands; and neuro embolization coiling systems that include the Penumbra Coil 400, for the treatment of aneurysms and other complex lesions, detachable coils of neurovascular lesions under the Penumbra SMART COIL, SwiftSET, and Penumbra SwiftPAC Coil brands; and POD400 and PAC400 brands.",
+  "capitalisation": 12783661056,
+  "chiffre_affaires": 1560333952,
+  "ebitda": 209160992,
+  "resultat_net": 157016992,
+  "marge_nette": 0.10063,
+  "marge_operationnelle": 0.12128,
+  "croissance_ca": 0.156,
+  "croissance_bpa": -0.085,
+  "roe": 0.10673001,
+  "cours_ref": 324.34,
+  "objectif": 362.53845,
+  "recommandation": "hold",
+  "nb_analystes": 13,
+  "dette_fp": 0.13223000000000001,
+  "per": 81.69773,
+  "per_prev": 53.956577,
+  "rendement_div": 0.0,
+  "beta": 0.68,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Royal Caribbean International",
+  "url": "https://fr.wikipedia.org/wiki/Royal_Caribbean_International",
+  "description_courte": "compagnie de croisière américaine",
+  "langue": "fr",
+  "resume": "La Royal Caribbean International (RCI) est une compagnie maritime américano-norvégienne spécialisée dans les navires de croisières. Elle est basée à Miami en Floride. La compagnie est inscrite sous le nom de Royal Caribbean Cruises Ltd. dans le registre de commerce à Monrovia, au Liberia. Royal Caribbean International est une marque de la Royal Caribbean Cruise Line qui possède 26 navires opérationnels. Les noms de tous ses navires se terminent en of the Seas. Celebrity Cruises, Pullmantur Cruises et Croisières de France font également partie de Royal Caribbean et l'entreprise a des parts dans Island Cruises. Ses zones de navigation sont principalement les Antilles et les Caraïbes. Des croisières sont aussi organisées en Europe (Méditerranée et pays scandinaves), en Asie, en Amérique du Sud, en Australie, au Canada et en Alaska. Elle est actuellement la propriété de la famille Pritzker.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Travel Services",
+  "siege": "Miami, United States",
+  "effectif": 107950,
+  "site": "https://www.rclinvestor.com",
+  "dirigeant": "Mr. Jason T. Liberty (CEO & Chairman)",
+  "resume_en": "Royal Caribbean Cruises Ltd. operates as a cruise company worldwide. The company operates cruises under the Royal Caribbean International, Celebrity Cruises, and Silversea Cruises brands, which comprise a range of itineraries. As of December 31, 2025, it operated 69 ships. Royal Caribbean Cruises Ltd. was founded in 1968 and is headquartered in Miami, Florida.",
+  "capitalisation": 90243350528,
+  "chiffre_affaires": 19135000576,
+  "ebitda": 7155999744,
+  "resultat_net": 4552000000,
+  "marge_nette": 0.23788999,
+  "marge_operationnelle": 0.27635,
+  "croissance_ca": 0.088,
+  "croissance_bpa": 0.124,
+  "roe": 0.41286,
+  "cours_ref": 337.395,
+  "objectif": 358.37036,
+  "recommandation": "buy",
+  "nb_analystes": 27,
+  "dette_fp": 1.94493,
+  "per": 19.964201,
+  "per_prev": 16.447718,
+  "rendement_div": 0.016846877,
+  "beta": 1.837,
+  "devise_comptes": "USD"
+ }
+}

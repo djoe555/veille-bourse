@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Ovintiv",
+  "url": "https://fr.wikipedia.org/wiki/Ovintiv",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Ovintiv, anciennement Encana, (TSX : ECA, NYSE : ECA) est une entreprise canadienne de gaz naturel. Son nom était la contraction de « energy », « Canada » et « Alberta ».",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Encana opère différentes installations en Alberta, au nord-est de la Colombie-Britannique, dans les montagnes Rocheuses américaines et en Nouvelle-Écosse. Elle possède des bureaux au Tchad, en France et au Groenland. Dans le Sud-Ouest de la France, par un permis de prospection accordé par l'État, deux forages de recherche de gaz de schiste ont été opérés par Encana en 2007 durant un an à Franquevielle et 4 mois à Mérigon. Les gisements ont été estimés insuffisants pour une exploitation ultérieure. Ces forages prospectifs, autorisés discrètement par l'État français et avec une faible information des populations locales, contribueront à la vive controverse sur ce type d'énergie fossile et ses modes d'extraction. La loi Jacob du 13 juillet 2011 interdira l'exploration et l'exploitation des mines hydrocarbures liquides ou gazeux par fracturation hydraulique."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas E&P",
+  "siege": "Denver, United States",
+  "effectif": 1465,
+  "site": "https://www.ovintiv.com",
+  "dirigeant": "Mr. Brendan Michael McCracken (President, CEO & Director)",
+  "resume_en": "Ovintiv Inc., together with its subsidiaries, operates as an oil and natural gas exploration and production company in North America. The company operates through USA Operations and Canadian Operations segments. It is involved in the exploration, development, production, and marketing of oil, NGLs, natural gas and other related activities in the Permian in West Texas and Anadarko in West-central Oklahoma in the United States, as well as in the Montney in northwest Alberta and northeast British Columbia. The company was formerly known as Encana Corporation and changed its name to Ovintiv Inc. in January 2020. Ovintiv Inc. was incorporated in 2020 and is based in Denver, Colorado.",
+  "capitalisation": 15340542976,
+  "chiffre_affaires": 10060999680,
+  "ebitda": 5351000064,
+  "resultat_net": 1320999936,
+  "marge_nette": 0.1313,
+  "marge_operationnelle": 0.31408,
+  "croissance_ca": 0.266,
+  "croissance_bpa": 2.491,
+  "roe": 0.12099,
+  "cours_ref": 57.09,
+  "objectif": 81.79167,
+  "recommandation": "buy",
+  "nb_analystes": 24,
+  "dette_fp": 0.43687,
+  "per": 11.603659,
+  "per_prev": 6.730327,
+  "rendement_div": 0.019976694,
+  "beta": 0.611,
+  "devise_comptes": "USD"
+ }
+}

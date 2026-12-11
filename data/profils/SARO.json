@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "StandardAero",
+  "url": "https://en.wikipedia.org/wiki/StandardAero",
+  "description_courte": "American maintenance, repair and overhaul (MRO) company",
+  "langue": "en",
+  "resume": "StandardAero, Inc. is an American maintenance, repair and overhaul (MRO) provider based in Scottsdale, Arizona.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Aerospace & Defense",
+  "siege": "Scottsdale, United States",
+  "effectif": 8000,
+  "site": "https://www.standardaero.com",
+  "dirigeant": "Mr. Paul A. McElhinney (CEO & Director)",
+  "resume_en": "StandardAero, Inc. provides aerospace engine aftermarket services for fixed and rotary wing aircraft in the United States, Canada, the United Kingdom, Rest of Europe, Asia, and internationally. It operates in two segments, Engine Services and Component Repair Services. The Engine Services segment provides a suite of aftermarket services, including maintenance, repair and overhaul, on-wing and field service support, asset management, and engineering and related solutions to customers in the commercial aerospace, military and helicopter, and business aviation end markets. The Component Repair Services segment offers engine component and accessory repairs to the commercial aerospace, military and helicopter, land and marine, and oil and gas end markets. StandardAero, Inc. was formerly known as Dynasty Parent Co., Inc. and changed its name to StandardAero, Inc. in September 2024. The company was founded in 1911 and is headquartered in Scottsdale, Arizona.",
+  "capitalisation": 9664774144,
+  "chiffre_affaires": 6384018944,
+  "ebitda": 817406976,
+  "resultat_net": 348648000,
+  "marge_nette": 0.05461,
+  "marge_operationnelle": 0.09741,
+  "croissance_ca": 0.04,
+  "croissance_bpa": 0.4,
+  "roe": 0.12946,
+  "cours_ref": 29.445,
+  "objectif": 34.31429,
+  "recommandation": "buy",
+  "nb_analystes": 14,
+  "dette_fp": 0.9709,
+  "per": 28.3125,
+  "per_prev": 16.264452,
+  "rendement_div": 0.0,
+  "beta": 0.517,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Progressive Corporation",
+  "url": "https://fr.wikipedia.org/wiki/Progressive_Corporation",
+  "description_courte": "compagnie d'assurances américaine",
+  "langue": "fr",
+  "resume": "Progressive Corporation est un fournisseur d'assurance automobile aux États-Unis. La société assure aussi les motos, les bateaux, les caravanes et les véhicules commerciaux et fournit aussi des assurances habitations grâce à des assureurs partenaires. Progressive est également présent à l'étranger, notamment en Australie où elle propose des assurances automobile. La société a été cofondée en 1937 par Jack Green et Joseph M. Lewis. Le siège de l'entreprise est situé à Mayfield Village dans l'Ohio.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance - Property & Casualty",
+  "siege": "Mayfield, United States",
+  "effectif": 70053,
+  "site": "https://www.progressive.com",
+  "dirigeant": "Ms. Susan Patricia Griffith (President, CEO & Director)",
+  "resume_en": "The Progressive Corporation operates as an insurance company in the United States. It writes insurance for personal autos and special lines products, including motorcycles, RVs, and watercraft; and personal residential property insurance for homeowners and renters. The company also writes auto-related liability and physical damage insurance for comprising dump trucks, log trucks, garbage trucks, tractors, trailers, straight trucks, tow trucks and wreckers, vans, pick-up trucks, and autos; business-related general liability and commercial property insurance for small businesses; and workers' compensation insurance for the transportation industry. In addition, it offers other specialty property-casualty insurance and provides related services; personal property reinsurance products; and involved in investment activities. It sells its products through independent insurance agencies, as well as online and over the phone. The Progressive Corporation was founded in 1937 and is headquartered in Mayfield, Ohio.",
+  "capitalisation": 130750832640,
+  "chiffre_affaires": 91699003392,
+  "ebitda": 15344000000,
+  "resultat_net": 11621999616,
+  "marge_nette": 0.12674,
+  "marge_operationnelle": 0.16365999,
+  "croissance_ca": 0.03,
+  "croissance_bpa": -0.018,
+  "roe": 0.33238998,
+  "cours_ref": 226.33,
+  "objectif": 234.2857,
+  "recommandation": "hold",
+  "nb_analystes": 21,
+  "dette_fp": 0.24327000000000001,
+  "per": 11.402015,
+  "per_prev": 14.192336,
+  "rendement_div": 0.0017595566,
+  "beta": 0.206,
+  "devise_comptes": "USD"
+ }
+}

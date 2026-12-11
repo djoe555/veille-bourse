@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Synchrony Financial",
+  "url": "https://fr.wikipedia.org/wiki/Synchrony_Financial",
+  "description_courte": "entreprise financière américaine",
+  "langue": "fr",
+  "resume": "Synchrony Financial est une société de crédit à la consommation basée à Stamford, dans l'État du Connecticut aux États-Unis. La société offre des produits de financement à la consommation, y compris des programmes de crédit, de cartes de fidélisation et des produits d'épargne par l'intermédiaire de Synchrony Bank, sa filiale.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Credit Services",
+  "siege": "Stamford, United States",
+  "effectif": 20000,
+  "site": "https://www.synchrony.com",
+  "dirigeant": "Mr. Brian D. Doubles (President, CEO & Director)",
+  "resume_en": "Synchrony Financial, together with its subsidiaries, operates as a consumer financial services company in the United States. The company provides credit products, such as credit cards, commercial credit products, and consumer installment loans. It also offers private label credit cards, dual and general purpose co-branded cards, short- and long-term installment loans, and consumer banking products; and deposit products, including certificates of deposit, individual retirement accounts, money market accounts, savings accounts, and sweep and affinity deposits, as well as accepts deposits through third-party firms. In addition, the company provides debt cancellation products to its credit card customers through online and mobile channels; and healthcare payments and financing solutions under the CareCredit and Walgreens brands; payments and financing solutions in the apparel, specialty retail, outdoor, music, and luxury industries, such as American Eagle, Dick's Sporting Goods, Guitar Center, Pandora, Polaris, Suzuki, and Sweetwater. It offers its credit products through programs established with a group of national and regional retailers, local merchants, manufacturers, buying groups, industry associations, and healthcare service providers; and deposit products through various channels, such as digital and print. It serves digital, health and wellness, retail, home, auto, telecommunications, pet, outdoor, and other industries.",
+  "capitalisation": 19802234880,
+  "chiffre_affaires": 9783000064,
+  "resultat_net": 3241999872,
+  "marge_nette": 0.34069002,
+  "marge_operationnelle": 0.47991002,
+  "croissance_ca": -0.047,
+  "croissance_bpa": -0.063,
+  "roe": 0.1983,
+  "cours_ref": 63.59,
+  "objectif": 85.375,
+  "recommandation": "buy",
+  "nb_analystes": 24,
+  "per": 6.6377873,
+  "per_prev": 6.073027,
+  "rendement_div": 0.01958307,
+  "beta": 1.413,
+  "devise_comptes": "USD"
+ }
+}

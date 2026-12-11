@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Industrial",
+  "siege": "Boston, United States",
+  "effectif": 93,
+  "site": "https://www.stagindustrial.com",
+  "dirigeant": "Mr. William R. Crooker C.P.A. (President, CEO & Director)",
+  "resume_en": "STAG Industrial, Inc. is a real estate investment trust focused on the acquisition, development, ownership and operation of industrial properties throughout the United States. As of June 30, 2026, the Company's portfolio consists of 606 buildings in 41 states with approximately 122.6 million rentable square feet. STAG Industrial, Inc. was established in 2010 and was incorporated in Maryland.",
+  "capitalisation": 7149438976,
+  "chiffre_affaires": 900516992,
+  "ebitda": 656369024,
+  "resultat_net": 268948992,
+  "marge_nette": 0.29883,
+  "marge_operationnelle": 0.3768,
+  "croissance_ca": 0.094,
+  "croissance_bpa": 0.41,
+  "roe": 0.076,
+  "cours_ref": 36.335,
+  "objectif": 41.33333,
+  "recommandation": "buy",
+  "nb_analystes": 12,
+  "dette_fp": 0.9272199999999999,
+  "per": 25.769503,
+  "per_prev": 41.289772,
+  "rendement_div": 0.042896934,
+  "beta": 0.908,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "PBF Energy",
+  "url": "https://en.wikipedia.org/wiki/PBF_Energy",
+  "description_courte": "Energy Corporation",
+  "langue": "en",
+  "resume": "PBF Energy Inc. is a petroleum refining and logistics company that produces and sells transportation fuels, heating oils, lubricants, petrochemical feedstocks, and other petroleum products. The company owns and operated 6 refineries throughout the United States, located in Chalmette, Louisiana; Toledo, Ohio; Paulsboro, New Jersey; the Delaware City Refinery in Delaware City; Torrance, California; Martinez, California. PBF produces a range of products including gasoline, ultra-low-sulfur diesel (ULSD), heating oil, jet fuel, lubricants, petrochemicals and asphalt. In February 2020, with the acquisition of the Martinez Refinery, PBF Energy currently owns and operates six domestic oil refineries and related assets with a combined processing capacity, known as throughput, of approximately 1,000,000 bpd, and a weighted average Nelson Complexity Index of 13.2. On November 30, 2022, PBF Energy acquired of the common units representing limited partner interests in PBF Logistics.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas Refining & Marketing",
+  "siege": "Parsippany, United States",
+  "effectif": 3678,
+  "site": "https://www.pbfenergy.com",
+  "dirigeant": "Mr. Matthew C. Lucey (President, CEO & Director)",
+  "resume_en": "PBF Energy Inc., through its subsidiaries, engages in the refining and supplying of petroleum products. It operates through two segments, Refining and Logistics. The company produces gasoline, ultra-low-sulfur diesel, heating oil, jet fuel, lubricants, petrochemicals, and asphalt; diesel fuel; and unbranded transportation fuels, petrochemical feedstocks, blending components, and other petroleum products. It sells its products in the Northeast, Midwest, Gulf Coast, and West Coast of the United States, as well as in other regions of the United States, Canada, Mexico, and internationally. The company is also involved in the provision of various rail, truck, and marine terminaling services; and pipeline transportation and storage services. PBF Energy Inc. was founded in 2008 and is based in Parsippany, New Jersey.",
+  "capitalisation": 6837884928,
+  "chiffre_affaires": 38854901760,
+  "ebitda": 3043699968,
+  "resultat_net": 2712300032,
+  "marge_nette": 0.06981,
+  "marge_operationnelle": 0.0709,
+  "croissance_ca": 0.586,
+  "croissance_bpa": 7.637,
+  "roe": 0.40652,
+  "cours_ref": 56.36,
+  "objectif": 77.54115,
+  "recommandation": "hold",
+  "nb_analystes": 14,
+  "dette_fp": 0.33453000000000005,
+  "per": 2.503776,
+  "per_prev": 3.285552,
+  "rendement_div": 0.018468771,
+  "beta": 0.208,
+  "devise_comptes": "USD"
+ }
+}

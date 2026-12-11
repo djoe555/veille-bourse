@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Sonoco",
+  "url": "https://fr.wikipedia.org/wiki/Sonoco",
+  "description_courte": "fournisseur international d'emballages de consommation diversifiés basé aux États-Unis",
+  "langue": "fr",
+  "resume": "Sonoco est une entreprise spécialisée dans la fabrication d'emballage. Elle est basée à Hartsville en Caroline du Sud.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Packaging & Containers",
+  "siege": "Hartsville, United States",
+  "effectif": 22000,
+  "site": "https://www.sonoco.com",
+  "dirigeant": "Mr. Robert Howard Coker (President, CEO & Director)",
+  "resume_en": "Sonoco Products Company, together with its subsidiaries, designs, develops, manufactures, and sells various engineered and sustainable packaging products in the United States, Europe, Canada, the Asia Pacific, and internationally. The company operates in two segments, Consumer Packaging and Industrial Paper Packaging. The Consumer Packaging segment offers round and shaped rigid paper, steel, and plastic containers, as well as metal and peelable membrane ends, closures, and components. Its Industrial Paper Packaging segment provides paperboard tubes, cones, and cores; paper-based protective packaging; and uncoated recycled paperboards. The company also offers packaging materials, such as plastic, paper, foam, and various other specialty materials. It sells its products in various markets, including the paper, textile, film, food, packaging, construction, and wire and cable markets. The company was founded in 1899 and is headquartered in Hartsville, South Carolina.",
+  "capitalisation": 4725271552,
+  "chiffre_affaires": 7371478016,
+  "ebitda": 1215830016,
+  "resultat_net": -209994000,
+  "marge_nette": -0.030840002,
+  "marge_operationnelle": 0.09335,
+  "croissance_ca": -0.042,
+  "roe": -0.06816,
+  "cours_ref": 47.79,
+  "objectif": 57.66667,
+  "recommandation": "buy",
+  "nb_analystes": 9,
+  "dette_fp": 1.6351,
+  "per_prev": 8.304574,
+  "rendement_div": 0.0465521,
+  "beta": 0.356,
+  "devise_comptes": "USD"
+ }
+}

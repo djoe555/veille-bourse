@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Omnicom Group",
+  "url": "https://fr.wikipedia.org/wiki/Omnicom_Group",
+  "description_courte": "groupe américain de services en publicité, marketing et communication d'entreprise",
+  "langue": "fr",
+  "resume": "Omnicom est une holding multinationale américaine, troisième plus important réseau d'agences de communication et de publicité mondial, avec WPP Group et Publicis. Omnicom est présent dans tous les métiers de la communication : publicité, marketing direct, relations publiques, lobbying, service marketing, communication interactive et achat d'espace.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Communication Services",
+  "industrie": "Advertising Agencies",
+  "siege": "New York, United States",
+  "effectif": 120000,
+  "site": "https://www.omc.com",
+  "dirigeant": "Mr. John D. Wren (Chairman & CEO)",
+  "resume_en": "Omnicom Group Inc., together with its subsidiaries, offers advertising, marketing, and corporate communications services. It provides a range of services in the areas of media and advertising, precision marketing, public relations, healthcare, branding and retail commerce, experiential, execution, and support. The company's services include advertising, branding, content marketing, crisis communications, customer data analytics and data-driven decision making, customer relationship management, decision sciences, digital experience design, digital transformation, e-commerce optimization, entertainment marketing, experiential marketing, field marketing, healthcare marketing and communications, in-store design, investor relations, and marketing research.Its services also comprise media planning and buying, merchandising and point of sale, mobile marketing, multi-cultural marketing, organizational communications, package design, performance marketing, product placement, promotional marketing, public affairs, public relations, retail media and e-commerce, shopper marketing, structured innovation, studio production, social media and influencer marketing, and sports and event marketing. It operates in the North and Latin America, Europe, the Middle East and Africa (EMEA), and the Asia Pacific. The company was incorporated in 1944 and is based in New York, New York.",
+  "capitalisation": 25147668480,
+  "chiffre_affaires": 24757000192,
+  "ebitda": 4159600128,
+  "resultat_net": 704899968,
+  "marge_nette": 0.028469998,
+  "marge_operationnelle": 0.14485,
+  "croissance_ca": 0.591,
+  "croissance_bpa": 0.36,
+  "roe": 0.09942,
+  "cours_ref": 92.1675,
+  "objectif": 102.33333,
+  "recommandation": "buy",
+  "nb_analystes": 12,
+  "dette_fp": 1.07252,
+  "per": 93.09849,
+  "per_prev": 8.3733225,
+  "rendement_div": 0.034862187,
+  "beta": 0.692,
+  "devise_comptes": "USD"
+ }
+}

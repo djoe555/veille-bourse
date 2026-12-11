@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Pentair",
+  "url": "https://fr.wikipedia.org/wiki/Pentair",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Pentair est une entreprise d'origine américaine spécialisée dans la gestion des fluides et la filtration.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Industrial Machinery",
+  "siege": "London, United Kingdom",
+  "effectif": 9000,
+  "site": "https://www.pentair.com",
+  "dirigeant": "Mr. John L. Stauch (President, CEO & Director)",
+  "resume_en": "Pentair plc provides various water solutions in the United States, Western Europe, China, Latin America, the Middle East, Southeast Asia, Australia, and Canada. It operates through three segments: Flow, Water Solutions, and Pool. The Flow segment designs, manufactures, and sells fluid treatment and pump products and systems, including pressure vessels, gas recovery solutions, membrane bioreactors, wastewater reuse systems and advanced membrane filtration, separation systems, specialty insertion valves, water disposal pumps, water supply pumps, fluid transfer pumps, turbine pumps, solid handling pumps, and agricultural spray nozzles. This segment provides products under Pentair Flow, Aurora, Berkeley, Codeline, Fairbanks-Nijhuis, Haffmans, Hydromatic, Hypro, Jung Pumpen, Myers, Sta-Rite, Shurflo, Südmo, and X-Flow brand names. The Water Solutions segment offers commercial and residential water treatment products and systems, such as pressure tanks, control valves, activated carbon products, commercial ice machines, conventional filtration products, and point-of-entry and point-of-use water treatment systems for use in water filtration and water softening solutions, as well as commercial water management and filtration solutions in foodservice operations; and installation and preventative services for water management solutions for commercial operators under the Pentair Water Solutions, Everpure, Fleck, Manitowoc Ice, Pentek, and RainSoft brands.",
+  "capitalisation": 11155073024,
+  "chiffre_affaires": 3966200064,
+  "ebitda": 971000000,
+  "resultat_net": 596300032,
+  "marge_nette": 0.15435,
+  "marge_operationnelle": 0.21410999,
+  "croissance_ca": -0.045,
+  "croissance_bpa": -0.188,
+  "roe": 0.15605,
+  "cours_ref": 69.87,
+  "objectif": 74.8,
+  "recommandation": "buy",
+  "nb_analystes": 15,
+  "dette_fp": 0.42466000000000004,
+  "per": 19.038147,
+  "per_prev": 13.1783695,
+  "rendement_div": 0.015540243,
+  "beta": 0.97,
+  "devise_comptes": "USD"
+ }
+}

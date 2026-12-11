@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Spire Inc.",
+  "url": "https://en.wikipedia.org/wiki/Spire_Inc.",
+  "description_courte": "American utility company",
+  "langue": "en",
+  "resume": "Spire Inc. is a regional public utility holding company based in St. Louis, Missouri. It provides natural gas service as a regulated utility; it also pursues other profit-making businesses. Its primary subsidiary, Laclede Gas Company, is the largest natural gas distribution utility in Missouri, serving about 631,000 residential, commercial and industrial customers in the city of St. Louis and ten counties in eastern Missouri. Its corporate headquarters is in the 700 Market building in downtown St. Louis. On April 29, 2016, the company began trading on the New York Stock Exchange under the symbol SR. It had previously been known as the Laclede Group, trading under the symbol LG.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Regulated Gas",
+  "siege": "Saint Louis, United States",
+  "effectif": 3784,
+  "site": "https://www.spireenergy.com",
+  "dirigeant": "Mr. Scott Edward Doyle (President, CEO & Director)",
+  "resume_en": "Spire Inc., together with its subsidiaries, engages in the purchase, retail distribution, and sale of natural gas to residential, commercial, industrial, and other end-users of natural gas in the United States. The company operates through three segments: Gas Utility, Gas Marketing, and Midstream. It is also involved in the marketing of natural gas and related services; and transportation and storage of natural gas. In addition, the company engages in the operation of propane through its propane pipeline, risk management, and other activities. Spire Inc. was formerly known as The Laclede Group, Inc. and changed its name to Spire Inc. in April 2016. Spire Inc. was founded in 1857 and is based in Saint Louis, Missouri.",
+  "capitalisation": 4849740800,
+  "chiffre_affaires": 2478299904,
+  "ebitda": 857200000,
+  "resultat_net": 155000000,
+  "marge_nette": 0.19925,
+  "marge_operationnelle": 0.20062,
+  "croissance_ca": 0.206,
+  "roe": 0.04918,
+  "cours_ref": 82.035,
+  "objectif": 92.9,
+  "recommandation": "buy",
+  "nb_analystes": 10,
+  "dette_fp": 2.22735,
+  "per": 31.311071,
+  "per_prev": 13.272104,
+  "rendement_div": 0.04011914,
+  "beta": 0.519,
+  "devise_comptes": "USD"
+ }
+}

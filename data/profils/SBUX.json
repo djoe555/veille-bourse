@@ -1,0 +1,46 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Starbucks",
+  "url": "https://fr.wikipedia.org/wiki/Starbucks",
+  "description_courte": "chaine de cafés américaine",
+  "langue": "fr",
+  "resume": "Starbucks Corporation est une chaîne de cafés américaine. Fondée à Seattle en 1971 par Jerry Baldwing, Zev Siegl et Gordon Bowker, l'entreprise adopte le nom « Starbucks » en 1987 après son acquisition par Howard Schultz. Les établissements Starbucks vendent leur marque de café, des machines à café, du thé, des boissons, des pâtisseries, des ustensiles. Le groupe est coté à la bourse de New York au sein de l'indice NASDAQ. Elle fait l'objet de critiques, notamment pour son impact sur les petits commerçants, ses pratiques fiscales agressives, ou la pollution massive que ses gobelets en plastique génèrent.",
+  "activites": [
+   {
+    "titre": "Organisation",
+    "texte": "Le siège de Starbucks est à Seattle, dans l'État de Washington. Les membres du comité de direction actuel sont : Howard Schultz (Ancien PDG), Kevin Johnson (PDG actuel), William Bradley, Mary Dillon, Robert Gates, Mellody Hobson, Joshua, Cooper Ramo, Clara Shih, Javier Teruel, Myron Ullman III, Craig Weatherup, Rosalind Brewer, Jorgen Vig Knudstorp et Satya Nadella. Starbucks U.S. Brands, LLC, est une entreprise détenue par Starbucks qui détient des droits sur plus de 120 brevets et marques déposées de Starbucks Coffee Company. Elle a son siège au 2525 Starbucks Way à Minden, dans le Nevada."
+   },
+   {
+    "titre": "Produits et emballages",
+    "texte": "Les noms attribués aux différentes tailles de boissons Starbucks sont le sujet de plaisanteries sans fin. L'usage des mots italiens grande et venti est souvent source de confusion, ainsi que la désignation de tall pour la boisson la plus petite. Les détracteurs de Starbucks accusent parfois la chaîne de « brûler » ses grains — cette accusation est aussi parfois entendue à l'égard du café de Peet's. Il s'agit généralement d'une critique portant uniquement sur les procédés de torréfaction pour les niveaux noirs et mi-noirs (torréfaction française, ou French Roast, et italienne), couramment utilisés pour les espressos ou cafés forts, mais auxquels certains palais américains préfèrent des niveaux de torréfaction plus légers, ou des cafés parfumés à la noisette ou à la vanille."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Restaurants",
+  "siege": "Seattle, United States",
+  "effectif": 306000,
+  "site": "https://www.starbucks.com",
+  "dirigeant": "Mr. Brian R. Niccol (Chairman & CEO)",
+  "resume_en": "Starbucks Corporation, together with its subsidiaries, operates as a roaster, marketer, and retailer of coffee internationally. The company operates through three segments: North America, International, and Channel Development. Its stores offer coffee, tea, and other beverages, roasted whole beans and ground coffees, complementary food, packaged coffees, single-serve products, and ready-to-drink beverages; and various food products, such as pastries, breakfast sandwiches, and lunch items. The company also licenses its trademarks through licensed stores, and grocery and foodservice accounts. The company offers its products under the Starbucks Coffee, Teavana, Ethos, and Starbucks Reserve brands. Starbucks Corporation was founded in 1971 and is based in Seattle, Washington.",
+  "capitalisation": 119482482688,
+  "chiffre_affaires": 37910601728,
+  "ebitda": 5745900032,
+  "resultat_net": 2526700032,
+  "marge_nette": 0.06665,
+  "marge_operationnelle": 0.10949001,
+  "croissance_ca": -0.045,
+  "croissance_bpa": 4.053,
+  "cours_ref": 104.8,
+  "objectif": 111.58065,
+  "recommandation": "buy",
+  "nb_analystes": 31,
+  "per": 47.636364,
+  "per_prev": 28.119131,
+  "rendement_div": 0.023898646,
+  "beta": 0.981,
+  "devise_comptes": "USD"
+ }
+}

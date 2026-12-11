@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Phillips 66",
+  "url": "https://fr.wikipedia.org/wiki/Phillips_66",
+  "description_courte": "entreprise américaine spécialisée dans la production de gaz naturel et dans la pétrochimie",
+  "langue": "fr",
+  "resume": "Phillips 66 (NYSE : PSX) est une société américaine située à Houston, Texas, spécialisée dans la production de gaz naturel et dans la pétrochimie. C'est également une marque commerciale de stations-service aux États-Unis. La société compte environ 13 500 employés dans le monde et opère dans plus de 45 pays. D'après le classement Fortune Global 500 (2013), Phillips 66 est en 2013, la 19e entreprise mondiale quant au chiffre d'affaires.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Phillips 66 détient les réseaux de stations-service Conoco et Philips 66 aux États-Unis et Jet en Europe (Autriche, Allemagne, Royaume-Uni). Elle possède 13 raffineries avec une capacité de production de 2,2 millions de barils par jour (350 000 m3/j) et 24 000 km de pipelines."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas Refining & Marketing",
+  "siege": "Houston, United States",
+  "effectif": 12600,
+  "site": "https://www.phillips66.com",
+  "dirigeant": "Dr. Mark E. Lashier (CEO & Chairman)",
+  "resume_en": "Phillips 66 operates as an integrated downstream energy provider in the United States, the United Kingdom, Germany, and internationally. It operates through five segments: Midstream, Chemicals, Refining, Marketing and Specialties (M&S), and Renewable Fuels. The Midstream segment provides crude oil and refined petroleum product transportation, terminaling, and storage services, as well as natural gas and natural gas liquids (NGL) gathering, processing, transportation, fractionation, storage and marketing services. It also exports liquefied petroleum gas. The Chemicals segment produces and markets ethylene and other olefin products; aromatics and styrenics products, such as benzene, cyclohexane, styrene, and polystyrene; various specialty chemical products, including organosulfur chemicals, solvents, catalysts, and chemicals used in drilling and mining; and petrochemicals and plastics. The Refining segment refines crude oil and other feedstocks into petroleum products, such as gasolines and distillates, including aviation fuels. The M&S segment purchases for resale and markets refined products, including gasolines, distillates, and aviation fuels. This segment also manufactures and markets specialty products, such as automotive, commercial, industrial, and specialty lubricants, as well as base oils. The Renewable Fuels segment processes renewable feedstocks into renewable products, as well as supplies sustainable aviation fuel.",
+  "capitalisation": 91485618176,
+  "chiffre_affaires": 168192000000,
+  "ebitda": 15379999744,
+  "resultat_net": 12567000064,
+  "marge_nette": 0.07477,
+  "marge_operationnelle": 0.081999995,
+  "croissance_ca": 0.464,
+  "croissance_bpa": 42.99,
+  "roe": 0.39835998,
+  "cours_ref": 234.535,
+  "objectif": 284.9239,
+  "recommandation": "buy",
+  "nb_analystes": 19,
+  "dette_fp": 0.52193,
+  "per": 7.5219693,
+  "per_prev": 7.8134627,
+  "rendement_div": 0.020363372,
+  "beta": 0.717,
+  "devise_comptes": "USD"
+ }
+}

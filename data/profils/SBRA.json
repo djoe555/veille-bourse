@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Healthcare Facilities",
+  "siege": "Tustin, United States",
+  "effectif": 58,
+  "site": "https://www.sabrahealth.com",
+  "dirigeant": "Mr. Richard K. Matros (Chairman, President & CEO)",
+  "resume_en": "Sabra Health Care REIT, Inc. operates as a self-administered, self-managed real estate investment trust that, through its subsidiaries, owns and invests in real estate serving the healthcare industry throughout the United States and Canada. Sabra Health Care REIT, Inc. is incorporated on May 10th, 2010 and is based in Tustin, United States.",
+  "capitalisation": 5774940160,
+  "chiffre_affaires": 924304000,
+  "ebitda": 390767008,
+  "resultat_net": 71510000,
+  "marge_nette": 0.07737,
+  "marge_operationnelle": 0.18386999,
+  "croissance_ca": 0.316,
+  "croissance_bpa": 0.222,
+  "roe": 0.025150001,
+  "cours_ref": 22.045,
+  "objectif": 23.14286,
+  "recommandation": "buy",
+  "nb_analystes": 14,
+  "dette_fp": 0.8598300000000001,
+  "per": 81.64815,
+  "per_prev": 32.902985,
+  "rendement_div": 0.05503325,
+  "beta": 0.616,
+  "devise_comptes": "USD"
+ }
+}

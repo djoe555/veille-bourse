@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Smurfit Westrock",
+  "url": "https://fr.wikipedia.org/wiki/Smurfit_Westrock",
+  "description_courte": "entreprise papetière",
+  "langue": "fr",
+  "resume": "Smurfit Westrock (précédemment Smurfit Kappa Group jusqu'en 2024) est une entreprise de fabrication d'emballages à base de papier. Leadeur européen du secteur, elle exerce ses activités dans 36 pays, et fournit des produits en carton ondulé, bag-in-box, et carton plat, allant de l’emballage prêt-à-vendre à la publicité sur le lieu de vente (PLV), en passant par le heavy-duty (très résistant) et la palette en carton.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Smurfit Kappa est numéro 2 sur le marché mondial pour la production d'emballages en carton ondulé avec neuf milliards d'euros de chiffre d'affaires en 2019. Smurfit Kappa possède 368 installations dans le monde, emploie 45 000 personnes et opère dans 21 pays en Europe, 12 pays en Amérique latine et depuis 2024, en Afrique du Nord avec un 1er site industriel ouvert au Maroc."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Packaging & Containers",
+  "siege": "Dublin, Ireland",
+  "effectif": 96000,
+  "site": "https://www.smurfitwestrock.com",
+  "dirigeant": "Mr. Anthony Paul J. Smurfit (President, Group CEO & Director)",
+  "resume_en": "Smurfit Westrock Plc, together with its subsidiaries, manufactures, distributes, and sells containerboard, corrugated containers, and other paper-based packaging products in North America, South America, Europe, Asia, Africa, Australia, and internationally. The company produces containerboard and paperboard; packaging of corrugated containers; consumer packaging; and offers solid board, kraft paper, and graphic board, as well as other packaging products, such as solidboard packaging, paper sacks and bag-in-box. It produces linerboard and corrugated medium and paperboard; and other paper-based packaging, such as folding cartons, inserts, labels and displays. The company primarily serves food and beverage, healthcare, beauty and personal care, garden, consumer goods, industrial, and foodservice markets. It markets its products through its own sales force, independent sales representatives, and independent distributors. Smurfit Westrock Plc was founded in 1934 and is headquartered in Dublin, Ireland.",
+  "capitalisation": 21017796608,
+  "chiffre_affaires": 31484000256,
+  "ebitda": 4502000128,
+  "resultat_net": 473000000,
+  "marge_nette": 0.01502,
+  "marge_operationnelle": 0.05771,
+  "croissance_ca": 0.02,
+  "croissance_bpa": -0.106,
+  "roe": 0.02566,
+  "cours_ref": 40.07,
+  "objectif": 53.48125,
+  "recommandation": "strong_buy",
+  "nb_analystes": 16,
+  "dette_fp": 0.7798900000000001,
+  "per": 46.59302,
+  "per_prev": 12.626994,
+  "rendement_div": 0.04705573,
+  "beta": 0.928,
+  "devise_comptes": "USD"
+ }
+}

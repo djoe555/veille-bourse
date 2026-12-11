@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "T-Mobile (États-Unis)",
+  "url": "https://fr.wikipedia.org/wiki/T-Mobile_(%C3%89tats-Unis)",
+  "description_courte": "entreprise américaine de télécommunications",
+  "langue": "fr",
+  "resume": "T-Mobile US, Inc. aux États-Unis est une entreprise de télécommunications mobile. En 2020, elle est le troisième opérateur de téléphonie mobile des États-Unis à la suite de sa fusion avec Sprint avec plus de 80 millions d’abonnés, derrière AT&T Mobility, Verizon Wireless. À la suite de la fusion, T-Mobile garde son nom.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Communication Services",
+  "industrie": "Telecom Services",
+  "siege": "Bellevue, United States",
+  "effectif": 75000,
+  "site": "https://www.t-mobile.com",
+  "dirigeant": "Mr. Srinivasan  Gopalan (CEO, President & Director)",
+  "resume_en": "T-Mobile US, Inc., together with its subsidiaries, provides wireless communications services in the United States, Puerto Rico, and the United States Virgin Islands. The company offers voice, messaging, and data services to postpaid, prepaid, and wholesale and other services customers. It also provides wireless devices, including smartphones, wearables, tablets, home broadband gateways, headsets, and other mobile communication devices, as well as accessories; financing through equipment installment plans; reinsurance for device insurance policies and extended warranty contracts. The company offers services under the T-Mobile, Metro by T-Mobile, and Mint Mobile brands through its owned and operated retail stores, customer care channels, national retailers, and its websites, as well as through T-Mobile, Metro by T-Mobile, and Mint Mobile apps. It also sells devices to dealers and other third-party distributors for resale through independent third-party retail outlets and various third-party websites. It has 700 MHz wireless spectrum licenses. The company was founded in 1994 and is headquartered in Bellevue, Washington. T-Mobile US, Inc. operates as a subsidiary of Deutsche Telekom AG.",
+  "capitalisation": 172523716608,
+  "chiffre_affaires": 93815996416,
+  "ebitda": 35362000896,
+  "resultat_net": 11301000192,
+  "marge_nette": 0.120459996,
+  "marge_operationnelle": 0.22726,
+  "croissance_ca": 0.074,
+  "croissance_bpa": 0.336,
+  "roe": 0.19354,
+  "cours_ref": 162.87,
+  "objectif": 221.2,
+  "recommandation": "buy",
+  "nb_analystes": 25,
+  "dette_fp": 2.1132,
+  "per": 16.046305,
+  "per_prev": 11.331301,
+  "rendement_div": 0.02620331,
+  "beta": 0.349,
+  "devise_comptes": "USD"
+ }
+}

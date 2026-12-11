@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Stryker Corporation",
+  "url": "https://fr.wikipedia.org/wiki/Stryker_Corporation",
+  "description_courte": "entreprise américaine d'équipement médical",
+  "langue": "fr",
+  "resume": "Stryker est une entreprise américaine d'équipement médical fondée en 1946. Elle produit du matériel pharmaceutique et médical, et fournit également des services connexes aux professionnels de santé. Le siège social de la société est établi à Kalamazoo, dans l’État du Michigan. L’entreprise, qui possède 40 filiales, est présente dans 36 pays à travers le monde. Ses produits sont commercialisés dans plus de 100 pays. Le capital boursier de cette entreprise entre dans la composition du S&P 500. Stryker possède de nombreuses marques d'équipements médicaux. Ses principaux concurrents sont Medtronic, Johnson & Johnson et Abbott Laboratories.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Stryker figure parmi les leaders mondiaux de la conception, de la fabrication et de la commercialisation d'équipements médicaux. Le chiffre d'affaires par famille de produits se répartit de la manière suivante : Equipements chirurgicaux (44,2 %) : instruments chirurgicaux à moteur électrique, systèmes de navigation chirurgicale, matériel d'endoscopie, systèmes d'imagerie numérique, etc. Par ailleurs, le groupe propose des lits médicaux, des chariots, des brancards ainsi que du matériel destiné aux urgences. Implants orthopédiques (35,3 %) : prothèses articulaires, implants traumatologiques, micro-implants, ciment orthopédique, produits d'orthobiologie, etc. Produits de neurotechnologie (20,5 %) : équipements de neurochirurgie et dispositifs neurovasculaires. En outre, le groupe propose des implants rachidiens."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Devices",
+  "siege": "Portage, United States",
+  "effectif": 56000,
+  "site": "https://www.stryker.com",
+  "dirigeant": "Mr. Kevin A. Lobo (Chairman & CEO)",
+  "resume_en": "Stryker Corporation operates as a medical technology company in the United States and internationally. It operates through two segments, MedSurg and Neurotechnology, and Orthopaedics. The MedSurg and Neurotechnology segment offers surgical equipment, patient and caregiver safety technologies, navigation systems, endoscopic and communications systems, patient handling, emergency medical equipment and intensive care disposable products, clinical communication and artificial intelligence-assisted virtual care platform technology, and minimally invasive products for the treatment of acute ischemic and hemorrhagic stroke and venous thromboembolism; traditional brain and open skull based surgical procedures products; and orthobiologic and biosurgery products, including synthetic bone grafts and vertebral augmentation products. The Orthopaedics segment provides implants for use in total joint replacements, such as hip, knee and shoulder, ankle, and trauma and extremities surgeries; and Mako Shoulder, which expands the smart robotics suite of applications. The company sells its products to doctors, hospitals, and other healthcare facilities through company-owned subsidiaries and branches, as well as third-party dealers and distributors in approximately 61 countries. Stryker Corporation was founded in 1941 and is headquartered in Portage, Michigan.",
+  "capitalisation": 115992748032,
+  "chiffre_affaires": 26300000256,
+  "ebitda": 7510000128,
+  "resultat_net": 3623000064,
+  "marge_nette": 0.13776,
+  "marge_operationnelle": 0.23966,
+  "croissance_ca": 0.076,
+  "croissance_bpa": -0.117,
+  "roe": 0.16016,
+  "cours_ref": 304.69,
+  "objectif": 340.2168,
+  "recommandation": "buy",
+  "nb_analystes": 28,
+  "dette_fp": 0.65793,
+  "per": 33.299454,
+  "per_prev": 18.71827,
+  "rendement_div": 0.011933417,
+  "beta": 0.725,
+  "devise_comptes": "USD"
+ }
+}

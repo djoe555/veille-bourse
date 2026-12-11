@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Ormat Technologies",
+  "url": "https://en.wikipedia.org/wiki/Ormat_Technologies",
+  "description_courte": "American renewable energy company",
+  "langue": "en",
+  "resume": "Ormat Technologies, Inc. is an international company based in Reno, Nevada, United States. Ormat supplies alternative and renewable geothermal energy technology. The company has built over 190 power plants and installed over 3,200 MW of output. As of January 2021 it owns and operates 933 MW of geothermal and recovered energy based power plants. Ormat has supplied over 1000 turbochargers worldwide, in North America, South America, Europe, Australia, and Asia. The company's products also include turbines, generators, and heat exchangers. The company's share is a dual stock traded on the Tel Aviv Stock Exchange since 1991 and on the New York Stock Exchange since 2004 under the symbol ORA, and is part of the Tel Aviv 35 Index and the Tel Aviv Tech-Elite Index. The company's main production facilities are located in Yavne, Israel.",
+  "activites": [
+   {
+    "titre": "Operations",
+    "texte": "The company owns and operates geothermal power plants in US, Guatemala, Kenya, Honduras and Guadeloupe."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Renewable",
+  "siege": "Reno, United States",
+  "effectif": 1648,
+  "site": "https://www.ormat.com",
+  "dirigeant": "Mr. Doron  Blachar (Chief Executive Officer)",
+  "resume_en": "Ormat Technologies, Inc. engages in the geothermal and recovered energy power business in the United States, Indonesia, Kenya, Turkey, Chile, Guatemala, Guadeloupe, New Zealand, Honduras, France, Indonesia, the Philippines, and internationally. It operates through three segments: Electricity, Product, and Energy Storage. The Electricity segment develops, builds, owns, and operates geothermal, solar photovoltaic, and recovered energy-based power plants; and sells electricity. The Product segment designs, manufactures, and sells equipment for geothermal and recovered energy-based electricity generation; and provides services relating to the engineering, procurement, and construction of geothermal and recovered energy-based power plants. The Energy Storage segment owns and operates grid-connected, stand alone In Front of the Meter (IFM) battery energy storage BESS facilities, which provide capacity, energy, and ancillary services directly to the electric grid. The company serves contractors, geothermal plant owners and operators, interstate natural gas pipeline owners and operators, gas processing plant owners and operators, cement plant owners and operators, and biomass facilities owners and operators, as well as other companies engaged in energy-intensive industrial processes. Ormat Technologies, Inc. was founded in 1965 and is headquartered in Reno, Nevada.",
+  "capitalisation": 5601751040,
+  "chiffre_affaires": 1213831936,
+  "ebitda": 541628992,
+  "resultat_net": 134415008,
+  "marge_nette": 0.110740006,
+  "marge_operationnelle": 0.17893,
+  "croissance_ca": 0.102,
+  "croissance_bpa": 0.308,
+  "roe": 0.04918,
+  "cours_ref": 81.06,
+  "objectif": 113.53846,
+  "recommandation": "buy",
+  "nb_analystes": 13,
+  "dette_fp": 1.20845,
+  "per": 37.527775,
+  "per_prev": 31.11947,
+  "rendement_div": 0.0059597716,
+  "beta": 0.904,
+  "devise_comptes": "USD"
+ }
+}

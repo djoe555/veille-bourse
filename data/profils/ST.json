@@ -1,0 +1,30 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Scientific & Technical Instruments",
+  "siege": "Attleboro, United States",
+  "effectif": 16700,
+  "site": "https://www.sensata.com",
+  "dirigeant": "Mr. Stephan  Von Schuckmann (CEO & Director)",
+  "resume_en": "Sensata Technologies Holding plc develops, manufactures, and sells sensors and sensor-rich solutions, electrical protection components and systems, and other products used in mission-critical systems and applications in the United States, Europe, Asia, and internationally. It operates through three segments: Automotive; Industrials; and Aerospace, Defense, and Commercial Equipment. The company offers sensors, contactors/fuses, switching and protection devices and solutions, distribution modules, bimetal electromechanical controls, circuit breakers, switches and relays, energy storage systems, rectifiers and frequency converters, power conversion systems, battery management system, charging inlet modules, and brushless DC motors. It offers its products for thermal management and air conditioning systems; powertrain; exhaust after-treatment; suspension, braking; tire management solutions; battery packs; electrical protection; electrical powertrain; battery packs; charging systems; motors, compressors, pumps; heating and cooling systems; home appliances; lighting; industrial; data and telecom equipment; medical equipment; motors, compressors, and pumps; hydraulic machinery; motion control systems; motor/platform controllers; grid harmonics and power delivery; commercial and military aircraft; and recreational vehicles.",
+  "capitalisation": 5477513216,
+  "chiffre_affaires": 3847000064,
+  "ebitda": 815200000,
+  "resultat_net": 366600000,
+  "marge_nette": 0.0953,
+  "marge_operationnelle": 0.15646,
+  "croissance_ca": 0.077,
+  "roe": 0.12673001,
+  "cours_ref": 37.63,
+  "objectif": 50.81818,
+  "recommandation": "buy",
+  "nb_analystes": 11,
+  "dette_fp": 0.78681,
+  "per": 14.873518,
+  "per_prev": 9.286979,
+  "rendement_div": 0.012983499,
+  "beta": 1.277,
+  "devise_comptes": "USD"
+ }
+}

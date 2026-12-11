@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Owens Corning",
+  "url": "https://fr.wikipedia.org/wiki/Owens_Corning",
+  "description_courte": "entreprise américaine",
+  "langue": "fr",
+  "resume": "Owens Corning est une entreprise américaine qui développe et produit des matériaux d'isolation, de toiture et des composites en fibre de verre, ainsi que des produits connexes. Elle est le plus grand fabricant mondial de composites en fibre de verre. Elle est fondée en 1935 par un partenariat entre deux grandes verreries américaines, Corning Inc. et O-I Glass (Owens-Illinois). La Panthère rose sert de mascotte à l'entreprise et apparaît dans la plupart de ses publicités.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Building Products & Equipment",
+  "siege": "Toledo, United States",
+  "effectif": 25000,
+  "site": "https://www.owenscorning.com",
+  "dirigeant": "Mr. Brian D. Chambers (CEO & Chair)",
+  "resume_en": "Owens Corning provides residential and commercial building products in the United States, Europe, the Asia Pacific, and internationally. It operates through three segments: Roofing, Insulation, and Doors. The company offers laminate and strip asphalt roofing shingles, roofing components, and oxidized asphalt. It also provides high, mid, and low temperature products; thermal and acoustical batts, loosefill insulation, spray foam insulation, wet use chopped strand, foam sheathing and accessories under the Owens Corning PINK, Next Gen, and FIBERGLAS Insulation brands; and glass fiber pipe insulation, energy efficient flexible duct media, bonded and granulated stone wool insulation, and cellular glass insulation and foam insulation under the FOAMULAR, FOAMGLAS, and Paroc brand names. In addition, the company offers residential interior and exterior doors; glass, fiberglass and metal, and door components such as frames, sills, weather-stripping, hinges and locks. Further, it manufactures, fabricates, and sells glass reinforcements in the form of fiber and mats. The company distributes its products to distributors, home centers and lumberyards, installers, retailers, homebuilders, contractors, dealers, building products retailers, and remodeling contractors. Owens Corning was incorporated in 1938 and is headquartered in Toledo, Ohio.",
+  "capitalisation": 10355192832,
+  "chiffre_affaires": 9651999744,
+  "ebitda": 1808000000,
+  "resultat_net": -182000000,
+  "marge_nette": -0.044239998,
+  "marge_operationnelle": 0.117180005,
+  "croissance_ca": -0.073,
+  "roe": -0.04686,
+  "cours_ref": 134.26,
+  "objectif": 143.5,
+  "recommandation": "buy",
+  "nb_analystes": 16,
+  "dette_fp": 1.68166,
+  "per_prev": 16.119368,
+  "rendement_div": 0.024274085,
+  "beta": 1.282,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Residential",
+  "siege": "Southfield, United States",
+  "effectif": 3607,
+  "site": "https://www.suncommunities.com",
+  "dirigeant": "Mr. Charles D. Young (CEO & Director)",
+  "resume_en": "Sun Communities, Inc. became a publicly owned corporation in December 1993. The Company is a fully integrated REIT listed on the New York Stock Exchange under the symbol: SUI. As of June 30, 2026, the Company owned, operated, or had an interest in a portfolio of 455 developed MH and RV properties comprising approximately 156,130 developed sites in the U.S. and Canada. At that date, the Company also owned, operated, or held an interest in a portfolio of 54 U.K. properties comprising approximately 22,030 developed sites, which were classified within discontinued operations as of June 30, 2026. Sun Communities, Inc. was incorporated in 1975 in Maryland and is based in Southfield, Michigan.",
+  "capitalisation": 14884288512,
+  "chiffre_affaires": 2336399872,
+  "ebitda": 1027699968,
+  "resultat_net": 321500000,
+  "marge_nette": -0.32477,
+  "marge_operationnelle": 0.21238,
+  "croissance_ca": 0.008,
+  "croissance_bpa": 14.155,
+  "roe": 0.04889,
+  "cours_ref": 119.94,
+  "objectif": 134.78947,
+  "recommandation": "buy",
+  "nb_analystes": 19,
+  "dette_fp": 0.71714,
+  "per": 48.9551,
+  "per_prev": 43.48362,
+  "rendement_div": 0.037228193,
+  "beta": 0.714,
+  "devise_comptes": "USD"
+ }
+}

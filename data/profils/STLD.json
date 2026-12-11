@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Steel Dynamics",
+  "url": "https://en.wikipedia.org/wiki/Steel_Dynamics",
+  "description_courte": "American materials company",
+  "langue": "en",
+  "resume": "Steel Dynamics, Inc. (SDI) is an American steel producer based in Fort Wayne, Indiana. With a production capacity of 13 million tons of steel, the company is the third largest producer of carbon steel products in the United States. It is among the most profitable American steel companies in terms of profit margins and operating margin per ton. Based on its 2021 revenue, the company ranked 196th on the 2022 edition of the Fortune 500.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Steel",
+  "siege": "Fort Wayne, United States",
+  "effectif": 14400,
+  "site": "https://www.steeldynamics.com",
+  "dirigeant": "Mr. Mark D. Millett (Co-Founder, Chairman & CEO)",
+  "resume_en": "Steel Dynamics, Inc., together with its subsidiaries, operates as a steel producer and metal recycler in the United States. It operates through four segments: Steel Operations, Metals Recycling Operations, Steel Fabrication Operations, and Aluminum Operations. The Steel Operations segment offers hot rolled, cold rolled, and coated steel products; parallel flange beams and channel sections, large unequal leg angles, and reinforcing steel bars, standard strength carbon, intermediate alloy hardness, and premium grade rail products; engineered special-bar-quality products, merchant-bar-quality products, and other engineered round steel bars; channels, angles, flats, merchant rounds, and reinforcing steel bars; and specialty shapes and light structural steel products. This segment also engages in turning, polishing, straightening, chamfering, precision saw-cutting, and heat treating of bar products. Its products are used in construction, automotive, manufacturing, transportation, heavy and agricultural equipment, energy, and pipe and tube markets. The Metals Recycling Operations segment is involved in the ferrous and nonferrous scrap metal processing, transportation, marketing, brokerage, and scrap management services. Its ferrous products include heavy melting steel, busheling, bundled scrap, shredded scrap, steel turnings, and cast-iron products; and nonferrous products comprise aluminum, brass, copper, stainless steel, and other nonferrous metals.",
+  "capitalisation": 30009311232,
+  "chiffre_affaires": 22219882496,
+  "ebitda": 3209409024,
+  "resultat_net": 1959555968,
+  "marge_nette": 0.088190004,
+  "marge_operationnelle": 0.114989996,
+  "croissance_ca": 0.348,
+  "croissance_bpa": 0.92,
+  "roe": 0.20812,
+  "cours_ref": 211.01,
+  "objectif": 270.46072,
+  "recommandation": "buy",
+  "nb_analystes": 14,
+  "dette_fp": 0.45122999999999996,
+  "per": 15.379737,
+  "per_prev": 8.84027,
+  "rendement_div": 0.009814971,
+  "beta": 1.476,
+  "devise_comptes": "USD"
+ }
+}

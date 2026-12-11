@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "PTC Inc.",
+  "url": "https://en.wikipedia.org/wiki/PTC_Inc.",
+  "description_courte": "American computer software company",
+  "langue": "en",
+  "resume": "PTC Inc. (formerly Parametric Technology Corporation) is an American computer software and services company founded in 1985 and headquartered in Boston, Massachusetts. The company was a pioneer in parametric, associative feature-based, solid computer-aided design (CAD) modeling software in 1988, including an Internet-based product for Product Lifecycle Management (PLM) in 1998. PTC (NASDAQ: PTC) markets products and services and an Internet of Things (IoT) and augmented reality (AR) platform for partners and developers.",
+  "activites": [
+   {
+    "titre": "Products",
+    "texte": "PTC has eight core product families: Creo, Windchill, Mathcad, Integrity, Servigistics, ThingWorx, ServiceMax, Arbortext Editor. The company's technology is primarily used by discrete manufacturers to design, operate and maintain complex products. PTC's technology is also used to connect products to the Internet for the purposes of capturing and analyzing information from them."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Application",
+  "siege": "Boston, United States",
+  "effectif": 7305,
+  "site": "https://www.ptc.com",
+  "dirigeant": "Mr. Neil  Barua (President, CEO & Director)",
+  "resume_en": "PTC Inc. operates as software company in the Americas, Europe, and the Asia Pacific. The company provides Windchill, a suite that manages all aspects of the product development lifecycle(PLM) that provides real-time information sharing, dynamic data visualization, collaborate across geographically distributed teams, and enabling manufacturers to elevate product development, manufacturing, field service, and end-of-life processes; ServiceMax, a service lifecycle management solutions enable companies to asset uptime with optimized in-person and remote service and technician productivity with mobile tools, and deliver metrics; and Arena, a SaaS PLM solution enables product teams to collaborate virtually to share product and quality information with internal teams and supply chain partners and deliver products to customers. It offers Codebeamer, an application lifecycle management for products and software development; Servigistics, a service parts management solution; and FlexPLM, a platform for merchandising and line planning, materials management, sampling, and others. In addition, it offers Creo, a 3D CAD technology enables the digital design, testing, and modification of product models; and Onshape, a SaaS product development platform that delivers computer-aided design with data management, collaboration tools, and real-time analytics.",
+  "capitalisation": 21439356928,
+  "chiffre_affaires": 2733431040,
+  "ebitda": 1043283968,
+  "resultat_net": 1033283968,
+  "marge_nette": 0.37802,
+  "marge_operationnelle": 0.34562,
+  "croissance_ca": -0.247,
+  "croissance_bpa": -0.5,
+  "roe": 0.2855,
+  "cours_ref": 196.645,
+  "objectif": 201.7143,
+  "recommandation": "hold",
+  "nb_analystes": 14,
+  "dette_fp": 0.52659,
+  "per": 22.020716,
+  "per_prev": 19.658445,
+  "rendement_div": 0.0,
+  "beta": 0.901,
+  "devise_comptes": "USD"
+ }
+}

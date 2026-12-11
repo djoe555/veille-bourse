@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Regulated Gas",
+  "siege": "Las Vegas, United States",
+  "effectif": 2453,
+  "site": "https://www.swgasholdings.com",
+  "dirigeant": "Mr. Justin Lee Brown (President CEO & Director)",
+  "resume_en": "Southwest Gas Holdings, Inc., through its subsidiary, Southwest Gas Corporation, purchases, distributes, and transports natural gas for residential, commercial, and industrial customers in Arizona, Nevada, and California in the United States. The company offers tariff sales and transportation services. It also operates a pipeline transmission system, including an LNG storage facility. As of December 31, 2025, the company served approximately 2,281,000 customers with 1,224,000 in Arizona, 849,000 in Nevada, and 208,000 in California. Southwest Gas Holdings, Inc. was founded in 1931 and is headquartered in Las Vegas, Nevada.",
+  "capitalisation": 6163719168,
+  "chiffre_affaires": 1722190976,
+  "ebitda": 856299008,
+  "resultat_net": 298224992,
+  "marge_nette": 0.17231001,
+  "marge_operationnelle": 0.29547,
+  "croissance_ca": -0.059,
+  "croissance_bpa": -0.952,
+  "roe": 0.07427,
+  "cours_ref": 85.015,
+  "objectif": 101.33333,
+  "recommandation": "strong_buy",
+  "nb_analystes": 9,
+  "dette_fp": 0.86099,
+  "per": 20.684914,
+  "per_prev": 16.9491,
+  "rendement_div": 0.02954917,
+  "beta": 0.544,
+  "devise_comptes": "USD"
+ }
+}

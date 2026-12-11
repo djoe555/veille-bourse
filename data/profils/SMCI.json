@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Supermicro",
+  "url": "https://fr.wikipedia.org/wiki/Supermicro",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Super Micro Computer, Inc, exerçant ses activités sous le nom Supermicro est une entreprise de technologie de l'information basée à San José en Californie. Son siège est situé dans la Silicon Valley, avec une entité de fabrication aux Pays-Bas et un parc technologique à Taiwan. Fondé par Charles Liang, Wally Liaw et Sara Liu en novembre 1993, Supermicro est spécialisé en serveurs informatique, stockage, lames, solutions rack, équipements réseau, logiciels de gestion de serveurs et stations de travail pour les centres de données, cloud computing, big data, et calcul haute performance (HPC). En 2016, Supermicro a déployé 30 000 serveurs dans un datacenter. Supermicro a été classée 18e parmi les sociétés ayant les plus forts taux de croissance par le magazine Fortune. Bloomberg News dans un article du 4 octobre 2018, implique Super Micro Computer Inc dans l'introduction de puces espionnes dans des cartes mères de serveurs d'Apple. Cette accusation a suscité de nombreux débats et des controverses depuis sa publication. En 2026, des employés de l'entreprise sont accusés de contrebande puces Nvidia vers la Chine.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Computer Hardware",
+  "siege": "San Jose, United States",
+  "effectif": 7000,
+  "site": "https://www.supermicro.com",
+  "dirigeant": "Mr. Charles  Liang (Founder, Chairman of the Board, President & CEO)",
+  "resume_en": "Super Micro Computer, Inc., together with its subsidiaries, develops and sells server and storage solutions based on modular and open-standard architecture in the United States, Asia, Europe, and internationally. The company offers liquid and air-cooled AI servers for training and inferencing with integrated graphics processing units (GPUs) or PCIe based architectures; SuperBlade, MicroBlade, FlexTwin, GrandTwin, and BigTwin blade and multi-node systems; SuperStorage systems; Hyper, CloudDC, and WIO and rackmount systems; embedded (5G/IoT/Edge) systems; and MicroCloud server systems. It also provides workstations and networking devices; and modular server subsystems and accessories, including server boards, chassis, power supplies, and other accessories. In addition, the company offers remote system management solutions, such as Server Management suite comprising Supermicro Server Manager, Supermicro Power Management software, Supermicro Update Manager, SuperCloud Composer, SuperCloud Director, and SuperDoctor 5. Further, the company identifies service requirements; creates and executes project plans; conducts verification testing; offers training; and provides technical documentation. Additionally, it provides rack level services from design to deployment for full rack and cluster level deployments of AI and HPC datacenters; help desk services and on-site product support; and warranties, maintenance, and technical support services.",
+  "capitalisation": 14364565504,
+  "chiffre_affaires": 53991112704,
+  "ebitda": 4551495168,
+  "resultat_net": 3294405120,
+  "marge_nette": 0.067719996,
+  "marge_operationnelle": 0.08326,
+  "croissance_ca": 2.975,
+  "croissance_bpa": 5.813,
+  "roe": 0.32368,
+  "cours_ref": 21.79,
+  "objectif": 43.6,
+  "recommandation": "none",
+  "nb_analystes": 15,
+  "dette_fp": 0.5711999999999999,
+  "per": 4.597047,
+  "per_prev": 3.1374822,
+  "rendement_div": 0.0,
+  "beta": 2.27,
+  "devise_comptes": "USD"
+ }
+}

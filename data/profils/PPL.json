@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "PPL Corporation",
+  "url": "https://fr.wikipedia.org/wiki/PPL_Corporation",
+  "description_courte": "entreprise énergétique américaine",
+  "langue": "fr",
+  "resume": "PPL Corporation est une entreprise américaine présente dans la production et la distribution d'énergie.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Regulated Electric",
+  "siege": "Allentown, United States",
+  "effectif": 6546,
+  "site": "https://www.pplweb.com",
+  "dirigeant": "Mr. Vincent  Sorgi C.P.A. (President, CEO & Director)",
+  "resume_en": "PPL Corporation provides electricity and natural gas to approximately 3.6 million customers in the United States. It operates in three segments: Kentucky Regulated, Pennsylvania Regulated, and Rhode Island Regulated. The company engages in the transmission and distribution of electricity in eastern and central Pennsylvania; generation, transmission, distribution, and sale of electricity in Kentucky, Virginia, and Rhode Island; distribution and sale of natural gas in Kentucky and Rhode Island; sale of wholesale electricity in Kentucky; and generation of electricity from power plants in Kentucky. It generates electricity from coal, gas, hydro, and solar sources. The company was formerly known as PP&L Resources, Inc. and changed its name to PPL Corporation in 2000. PPL Corporation was founded in 1920 and is headquartered in Allentown, Pennsylvania.",
+  "capitalisation": 25281036288,
+  "chiffre_affaires": 9656000512,
+  "ebitda": 3872000000,
+  "resultat_net": 1312999936,
+  "marge_nette": 0.13618,
+  "marge_operationnelle": 0.24234,
+  "croissance_ca": 0.115,
+  "croissance_bpa": 0.131,
+  "roe": 0.08879,
+  "cours_ref": 33.585,
+  "objectif": 40.38889,
+  "recommandation": "buy",
+  "nb_analystes": 18,
+  "dette_fp": 1.3768799999999999,
+  "per": 19.526161,
+  "per_prev": 15.850579,
+  "rendement_div": 0.033451956,
+  "beta": 0.56,
+  "devise_comptes": "USD"
+ }
+}

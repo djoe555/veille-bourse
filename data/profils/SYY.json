@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Sysco",
+  "url": "https://fr.wikipedia.org/wiki/Sysco",
+  "description_courte": "entreprise américaine de distribution alimentaire",
+  "langue": "fr",
+  "resume": "Sysco est une entreprise américaine de distribution alimentaire basée à Houston au Texas.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Food Distribution",
+  "siege": "Houston, United States",
+  "effectif": 75000,
+  "site": "https://www.sysco.com",
+  "dirigeant": "Mr. Kevin P. Hourican (CEO & Chairman)",
+  "resume_en": "Sysco Corporation, through its subsidiaries, engages in the sale, marketing, and distribution of food and related products to restaurants, healthcare and educational facilities, lodging establishments, and other foodservice customers. It operates through U.S. Foodservice Operations, International Foodservice Operations, SYGMA, and Other segments. The company distributes frozen food, such as meats, seafood, fully prepared entrées, fruits, vegetables, and desserts; canned and dry food; fresh meats and seafood; dairy and beverage products; imported specialties; and fresh produce. It also supplies paper products, including disposable napkins, plates, and cups; tableware comprising glassware and silverware; cookware consisting of pots, pans, and utensils; restaurant and kitchen equipment and supplies; and cleaning supplies. The company operates in the United States, Canada, the United Kingdom, France, Sweden, and internationally. Sysco Corporation was incorporated in 1969 and is headquartered in Houston, Texas.",
+  "capitalisation": 38788472832,
+  "chiffre_affaires": 85148999680,
+  "ebitda": 4524000256,
+  "resultat_net": 1807000064,
+  "marge_nette": 0.02122,
+  "marge_operationnelle": 0.04133,
+  "croissance_ca": 0.028,
+  "croissance_bpa": 0.101,
+  "roe": 0.58736,
+  "cours_ref": 78.795,
+  "objectif": 91.25,
+  "recommandation": "none",
+  "nb_analystes": 12,
+  "dette_fp": 3.8258300000000003,
+  "per": 21.124664,
+  "per_prev": 14.599019,
+  "rendement_div": 0.027542641,
+  "beta": 0.646,
+  "devise_comptes": "USD"
+ }
+}

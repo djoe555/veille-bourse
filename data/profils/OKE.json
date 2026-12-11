@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "ONEOK",
+  "url": "https://fr.wikipedia.org/wiki/ONEOK",
+  "description_courte": "entreprise américaine de transport d'hydrocarbures",
+  "langue": "fr",
+  "resume": "ONEOK est une entreprise américaine de transport d'hydrocarbures.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas Midstream",
+  "siege": "Tulsa, United States",
+  "effectif": 6326,
+  "site": "https://www.oneok.com",
+  "dirigeant": "Mr. Pierce H. Norton II (President, CEO & Director)",
+  "resume_en": "ONEOK, Inc. operates as a midstream service provider of gathering, processing, fractionation, transportation, storage, and marine export services in the United States. It operates in four segments: Natural Gas Gathering and Processing; Natural Gas Liquids; Natural Gas Pipelines; and Refined Products and Crude. The company owns natural gas gathering pipelines and processing plants in the Mid-Continent, Permian Basin, North Texas, Gulf Coast region, and Rocky Mountain regions; and provides midstream services to producers of NGLs. It also owns NGL gathering and distribution pipelines, fractionation, terminal and storage facilities; and transports refined products, including gasoline, diesel fuel, aviation fuel, kerosene, and heating oil. In addition, the company transports and stores natural gas through regulated interstate and intrastate natural gas transmission pipelines, and natural gas storage facilities; it owns and operates a parking garage in downtown Tulsa, Oklahoma; and leases buildings, warehouses, office space, land, and equipment, including pipeline equipment, pipeline capacity, rail cars, and information technology equipment. Further, the company transports, stores, and distributes refined products, purity NGLs, and crude oil, as well as conducts commodity-related activities, including liquids blending and marketing activities.",
+  "capitalisation": 55728664576,
+  "chiffre_affaires": 43186999296,
+  "ebitda": 7702000128,
+  "resultat_net": 4067000064,
+  "marge_nette": 0.09417,
+  "marge_operationnelle": 0.1425,
+  "croissance_ca": 0.443,
+  "croissance_bpa": 0.43,
+  "roe": 0.15018,
+  "cours_ref": 88.395,
+  "objectif": 102.61905,
+  "recommandation": "buy",
+  "nb_analystes": 21,
+  "dette_fp": 0.87727,
+  "per": 13.747278,
+  "per_prev": 14.441408,
+  "rendement_div": 0.046446014,
+  "beta": 0.771,
+  "devise_comptes": "USD"
+ }
+}

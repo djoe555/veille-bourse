@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "T. Rowe Price",
+  "url": "https://fr.wikipedia.org/wiki/T._Rowe_Price",
+  "description_courte": "entreprise américaine de gestion d'actifs",
+  "langue": "fr",
+  "resume": "T. Rowe Price (NYSE : TROW) est une entreprise américaine de gestion d'actifs basée à Baltimore (Maryland, États-Unis). Fondée en 1937, elle est aujourd'hui classée 914e du Fortune 1000 (classement des 1000 plus grandes entreprises américaines par chiffre d'affaires). Son siège social se situe à Baltimore et cette entreprise américaine possède des bureaux à travers 13 pays répartis dans le monde.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Asset Management",
+  "siege": "Baltimore, United States",
+  "effectif": 7640,
+  "site": "https://www.troweprice.com",
+  "dirigeant": "Mr. Robert W. Sharps C.F.A., CPA (CEO & Chair of the Board)",
+  "resume_en": "T. Rowe Price Group, Inc. is a publicly owned investment manager. The firm provides its services to individuals, institutional investors, retirement plans, financial intermediaries, and institutions. It launches and manages equity and fixed income mutual funds. The firm invests in the public equity and fixed income markets across the globe. It employs fundamental and quantitative analysis with a bottom-up approach. The firm utilizes in-house and external research to make its investments. It employs socially responsible investing with a focus on environmental, social, and governance issues. It makes investment in late-stage venture capital transactions and usually invests between $3 million and $5 million. The firm was previously known as T. Rowe Group, Inc. and T. Rowe Price Associates, Inc. T. Rowe Price Group, Inc. was founded in 1937 and is based in Baltimore, Maryland, with additional offices in North America, Europe, Asia, Australia.",
+  "capitalisation": 20933672960,
+  "chiffre_affaires": 7703399936,
+  "ebitda": 3050899968,
+  "resultat_net": 2131000064,
+  "marge_nette": 0.284,
+  "marge_operationnelle": 0.342,
+  "croissance_ca": 0.059,
+  "croissance_bpa": -0.028,
+  "roe": 0.18202,
+  "cours_ref": 98.13,
+  "objectif": 103.78571,
+  "recommandation": "hold",
+  "nb_analystes": 14,
+  "dette_fp": 0.06674000000000001,
+  "per": 9.932186,
+  "per_prev": 9.811116,
+  "rendement_div": 0.053058293,
+  "beta": 1.42,
+  "devise_comptes": "USD"
+ }
+}

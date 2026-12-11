@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Diagnostics & Research",
+  "siege": "Broadview Heights, United States",
+  "effectif": 3000,
+  "site": "https://soterahealth.com",
+  "dirigeant": "Mr. Alton E. Shader (CEO & Director)",
+  "resume_en": "Sotera Health Company provides sterilization solutions, lab testing, and advisory services for the healthcare industry in the United States, Canada, Europe, and internationally. The company operates through three segments: Sterigenics, Nordion, and Nelson Labs. The Sterigenics segment offers outsourced terminal sterilization and irradiation services using gamma irradiation, ethylene oxide processing, and electron beam irradiation technologies for medical devices, pharmaceutical, and food safety and advanced applications markets. The Nordion segment provides Cobalt-60 used in the sterilization and irradiation processes for the medical device, pharmaceutical, food safety, and high-performance materials industries, as well as in the treatment of cancer. It also offers gamma irradiation systems. The Nelson Labs segment provides outsourced microbiological and analytical chemistry testing and advisory services for the medical device and pharmaceutical industries. The company was formerly known as Sotera Health Topco, Inc. and changed its name to Sotera Health Company in October 2020. Sotera Health Company was incorporated in 2015 and is headquartered in Broadview Heights, Ohio.",
+  "capitalisation": 4731474944,
+  "chiffre_affaires": 1229746944,
+  "ebitda": 583817024,
+  "resultat_net": 173468992,
+  "marge_nette": 0.14106,
+  "marge_operationnelle": 0.36758998,
+  "croissance_ca": 0.044,
+  "croissance_bpa": 0.176,
+  "roe": 0.27025998,
+  "cours_ref": 16.565,
+  "objectif": 21.7,
+  "recommandation": "buy",
+  "nb_analystes": 10,
+  "dette_fp": 3.1040699999999997,
+  "per": 28.076273,
+  "per_prev": 15.529203,
+  "rendement_div": 0.0,
+  "beta": 1.943,
+  "devise_comptes": "USD"
+ }
+}

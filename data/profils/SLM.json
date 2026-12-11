@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "SLM Solutions Group AG",
+  "url": "https://en.wikipedia.org/wiki/SLM_Solutions_Group_AG",
+  "description_courte": "German maker of 3D metal printers",
+  "langue": "en",
+  "resume": "Nikon SLM Solutions AG, headquartered in Lübeck, Germany, is a manufacturer of 3D metal printers listed on the stock market and co-owner of the word mark SLM. The shares of SLM Solutions Group AG have been listed in Prime Standard of the Frankfurt Stock Exchange since May 9, 2014.",
+  "activites": [
+   {
+    "titre": "Business and financial position",
+    "texte": "In the years prior to the IPO, SLM Solutions experienced growing demand for 3D printers and correspondingly strong growth. The following table shows some key business figures: * EBITDA adjusted for \"one-time expense\" as specified by the company; EBIT according to the profit and loss account, adjusted for depreciation from the purchase price allocation ** Including €8.4 M expenses in connection with the IPO"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Credit Services",
+  "siege": "Newark, United States",
+  "effectif": 1788,
+  "site": "https://www.salliemae.com",
+  "dirigeant": "Mr. Jonathan W. Witter (CEO & Director)",
+  "resume_en": "SLM Corporation, through its subsidiaries, originates and services private education loans to students and their families to finance the cost of their education in the United States. It provides retail deposit accounts, including high-yield savings accounts, money market accounts, and certificates of deposit; and interest-bearing omnibus accounts. The company was formerly known as New BLC Corporation and changed its name to SLM Corporation in December 2013. SLM Corporation was founded in 1972 and is headquartered in Newark, Delaware.",
+  "capitalisation": 2801734400,
+  "chiffre_affaires": 1481572992,
+  "resultat_net": 552820992,
+  "marge_nette": 0.38297,
+  "marge_operationnelle": 0.49805,
+  "croissance_ca": -0.558,
+  "roe": 0.24687,
+  "cours_ref": 15.325,
+  "objectif": 23.66667,
+  "recommandation": "buy",
+  "nb_analystes": 9,
+  "dette_fp": 2.85285,
+  "per": 5.4928317,
+  "per_prev": 5.0370426,
+  "rendement_div": 0.034899328,
+  "beta": 1.035,
+  "devise_comptes": "USD"
+ }
+}

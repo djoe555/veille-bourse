@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Onto Innovation",
+  "url": "https://en.wikipedia.org/wiki/Onto_Innovation",
+  "description_courte": "American semiconductor company",
+  "langue": "en",
+  "resume": "Onto Innovation Inc. is an American semiconductor company formed in 2019 from the merger of Rudolph Technologies, Inc. and Nanometrics Incorporated. It is a provider of process and process control equipment and software for microelectronic manufacturing industries (primarily semiconductor device manufacturing). The company's leading-edge technologies include: Un-patterned wafer quality; 3D metrology spanning chip features from nanometer scale transistors to large die interconnects; macro defect inspection of wafers and packages; metal interconnect composition; factory analytics; and lithography for advanced semiconductor packaging. Onto Innovation is traded on the New York Stock Exchange as NYSE: ONTO.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Semiconductor Equipment & Materials",
+  "siege": "Wilmington, United States",
+  "effectif": 1952,
+  "site": "https://www.ontoinnovation.com",
+  "dirigeant": "Mr. Michael P. Plisinski (CEO & Director)",
+  "resume_en": "Onto Innovation Inc. engages in the design, development, manufacture, and support of process control tools that perform macro-defect inspection and metrology in the United States, Taiwan, South Korea, Japan, China, Southeast Asia, Asia, and Europe. The company offers lithography systems and process control analytical software; and automated and integrated metrology systems, silicon wafer all-surface inspection, macro defect inspection, automated defect classification and pattern analysis, yield analysis, opaque film metrology, 4D business, advanced packaging lithography, process control software, and yield management software products. It also provides process and yield management solutions, and device packaging and test facilities through standalone systems for optical metrology, macro-defect inspection, packaging lithography, and transparent and opaque thin film measurements. In addition, the company offers process control software portfolio that includes solutions for standalone tools, groups of tools, and factory-wide suites. Further, it engages in systems and software, spare parts, and other services, as well as offers software licensing services; and provides advanced product lines, such as FAaST, CnCV, and MBIR.",
+  "capitalisation": 8387530240,
+  "chiffre_affaires": 1311692032,
+  "ebitda": 394230016,
+  "resultat_net": 151227008,
+  "marge_nette": 0.11529,
+  "marge_operationnelle": 0.22701,
+  "croissance_ca": 0.878,
+  "croissance_bpa": 0.667,
+  "roe": 0.07597,
+  "cours_ref": 170.88,
+  "objectif": 325.25,
+  "recommandation": "strong_buy",
+  "nb_analystes": 12,
+  "dette_fp": 0.74429,
+  "per": 56.026234,
+  "per_prev": 13.283975,
+  "rendement_div": 0.0,
+  "beta": 1.689,
+  "devise_comptes": "USD"
+ }
+}

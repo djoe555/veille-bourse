@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Packaging Corporation of America",
+  "url": "https://fr.wikipedia.org/wiki/Packaging_Corporation_of_America",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Packaging Corporation of America est une entreprise américaine papetière basée à Lake Forest dans l'Illinois.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Packaging & Containers",
+  "siege": "Lake Forest, United States",
+  "effectif": 16800,
+  "site": "https://www.packagingcorp.com",
+  "dirigeant": "Mr. Mark W. Kowlzan (Chairman of the Board & CEO)",
+  "resume_en": "Packaging Corporation of America manufactures and sells containerboard and uncoated freesheet (UFS) paper products in North America. The company operates through Packaging and Paper segments. The Packaging segment offers various linerboard and corrugated packaging products, such as conventional shipping containers used to protect and transport manufactured goods; multi-color boxes and displays that help to merchandise the packaged product in retail locations; and honeycomb protective packaging products, as well as packaging for meat, fresh fruit and vegetables, processed food, beverages, and other industrial and consumer products. This segment sells its corrugated products through a direct sales and marketing organization. The Paper segment manufactures and sells commodity and specialty papers, as well as communication papers, including cut-size office papers, and printing and converting papers; and white papers. This segment sells papers through its sales and marketing organization. Packaging Corporation of America was founded in 1867 and is headquartered in Lake Forest, Illinois.",
+  "capitalisation": 21812600832,
+  "chiffre_affaires": 9822900224,
+  "ebitda": 2079100032,
+  "resultat_net": 722700032,
+  "marge_nette": 0.07402,
+  "marge_operationnelle": 0.14055,
+  "croissance_ca": 0.125,
+  "croissance_bpa": 0.167,
+  "roe": 0.1521,
+  "cours_ref": 244.825,
+  "objectif": 277.7,
+  "recommandation": "buy",
+  "nb_analystes": 10,
+  "dette_fp": 0.9170699999999999,
+  "per": 30.18804,
+  "per_prev": 17.212505,
+  "rendement_div": 0.023044372,
+  "beta": 0.773,
+  "devise_comptes": "USD"
+ }
+}

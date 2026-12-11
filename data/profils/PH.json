@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Parker-Hannifin",
+  "url": "https://fr.wikipedia.org/wiki/Parker-Hannifin",
+  "description_courte": "entreprise américaine",
+  "langue": "fr",
+  "resume": "Parker-Hannifin est un conglomérat industriel américain basé à Cleveland. Parker-Hannifin se classait en 2026 au 71e rang mondial pour la production d'armement.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Industrial Machinery",
+  "siege": "Cleveland, United States",
+  "effectif": 59850,
+  "site": "https://www.parker.com",
+  "dirigeant": "Ms. Jennifer A.  Parmentier (Chairman of the Board & CEO)",
+  "resume_en": "Parker-Hannifin Corporation engages in the manufacture and sale of motion and control technologies and systems for aerospace and defense, in-plant and industrial equipment, transportation, off-highway, energy, and HVAC and refrigeration markets in North America, EMEA, Asia Pacific, and Latin America. It operates through two segments: Diversified Industrial and Aerospace Systems. The company offers various motion-control systems and components, such as active and passive vibration control, high purity sealing, coatings, high temperature sealing, cryogenic valves and fittings, HVAC/R controls and monitoring, elastomeric, fabric reinforced, metal, precision cut seals, hydrogen and natural gas filters, electric and hydraulic pumps and motors, industrial air, gas filtration, electric and hydraulic valves, miniature pumps and valves, electromagnetic interface shielding, pneumatic actuators, regulators and valves, electromechanical and hydraulic actuators, power take offs, electronics, drives and controllers, process filtration solutions, engine filtration solutions, rubber to substrate adhesives, fluid condition monitoring, sensors and diagnostics, fluid conveyance hose and tubing, structural adhesives, high pressure connectors, fittings, valves and regulators, thermal management, high purity fittings.",
+  "capitalisation": 118878380032,
+  "chiffre_affaires": 22407000064,
+  "ebitda": 5964000256,
+  "resultat_net": 3724000000,
+  "marge_nette": 0.16620001,
+  "marge_operationnelle": 0.22194,
+  "croissance_ca": 0.179,
+  "croissance_bpa": 0.1,
+  "roe": 0.24952999,
+  "cours_ref": 942.755,
+  "objectif": 1142.9316,
+  "recommandation": "buy",
+  "nb_analystes": 25,
+  "dette_fp": 1.08762,
+  "per": 32.38595,
+  "per_prev": 22.813597,
+  "rendement_div": 0.008223151,
+  "beta": 1.126,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Pegasystems",
+  "url": "https://fr.wikipedia.org/wiki/Pegasystems",
+  "description_courte": "entreprise américaine",
+  "langue": "fr",
+  "resume": "Pegasystems Inc. est une entreprise informatique américaine spécialisée dans les applications de gestion de la relation client et de gestion des processus métiers. Basée à Cambridge dans le Massachusetts, l'entreprise est fondée en 1983 et cotée depuis 1996 au NASDAQ.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Application",
+  "siege": "Waltham, United States",
+  "effectif": 5598,
+  "site": "https://www.pega.com",
+  "dirigeant": "Mr. Alan  Trefler (Founder, CEO & Chairman of the Board)",
+  "resume_en": "Pegasystems Inc. develops, markets, licenses, hosts, and supports enterprise software in the United States, rest of the Americas, the United Kingdom, rest of Europe, the Middle East, Africa, and the Asia-Pacific. It provides Pega Infinity, a software portfolio comprising of Pega Customer Decision Hub, a real-time AI-powered decision engine, which can predict a customer's behavior and recommend the next best action to take across channels in real-time; Pega Customer Service to anticipate customer needs, connect customers to people and systems, and automate customer interactions to evolve the customer service experience, as well as to allow enterprises to deliver interactions across channels and enhance employee productivity; and Pega Platform, a software for AI-powered workflow automation for increasing the efficiency of clients' processes and operational workflows.",
+  "capitalisation": 4603855360,
+  "chiffre_affaires": 1748365056,
+  "ebitda": 228482000,
+  "resultat_net": 294764000,
+  "marge_nette": 0.16859,
+  "marge_operationnelle": 0.12291,
+  "croissance_ca": 0.031,
+  "croissance_bpa": -0.667,
+  "roe": 0.51447,
+  "cours_ref": 28.13,
+  "objectif": 41.0,
+  "recommandation": "none",
+  "nb_analystes": 7,
+  "dette_fp": 0.12571,
+  "per": 16.945784,
+  "per_prev": 11.849399,
+  "rendement_div": 0.0035860655,
+  "beta": 0.973,
+  "devise_comptes": "USD"
+ }
+}

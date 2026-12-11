@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Revvity",
+  "url": "https://en.wikipedia.org/wiki/Revvity",
+  "description_courte": "American biotechnology company",
+  "langue": "en",
+  "resume": "Revvity, Inc. is a multinational company headquartered in Waltham, Massachusetts, USA, in the life sciences and diagnostics business that is focused on selling to the pharmaceutical and biotechnology industries, especially in relation to approaches making use of new cell therapy or gene therapy developments. Its origins lie with the long-existing company PerkinElmer, which has been in a variety of business lines. In 2022, a split of PerkinElmer resulted in one part, comprising its applied, food and enterprise services businesses, being sold to the private equity firm New Mountain Capital for $2.45 billion and thus no longer being public but keeping the PerkinElmer name. The other part, comprising the life sciences and diagnostics businesses, remained public but required a new name, which in 2023 was announced as Revvity, Inc. From the perspective of Revvity, the goal of creating a separate company was that its businesses might show greater profit margins and more in the way of growth potential. An associated goal was to have more financial flexibility moving forward. On May 16, 2023, the PerkinElmer stock symbol PKI was replaced by the new symbol RVTY. The name 'Revvity' itself was formed from a combination of the words \"revolution\" (abrupt change, in English) and \"vita\" (life, in Latin).",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Diagnostics & Research",
+  "siege": "Waltham, United States",
+  "effectif": 11000,
+  "site": "https://www.revvity.com",
+  "dirigeant": "Dr. Prahlad R. Singh Ph.D. (CEO, President & Director)",
+  "resume_en": "Revvity, Inc. provides health sciences solutions, technologies, and services. The company offers instruments, reagents, software, subscriptions, detection and imaging technologies, extended warranties, and training and services; and instruments, reagents, and assay platforms and software products for early detection of common and rare conditions, such as pregnancy and early childhood, as well as infectious disease testing in the diagnostics market. Its products are used for testing and screening genetic abnormalities, disorders, and diseases, including down syndrome, hypothyroidism, muscular dystrophy, infertility, and various metabolic conditions. It also develops technologies that enable and support genomic workflows using protein coupled receptors and next-generation DNA sequencing for oncology, immunodiagnostics, and drug discovery.",
+  "capitalisation": 16585054208,
+  "chiffre_affaires": 2941761024,
+  "ebitda": 903257984,
+  "resultat_net": 252766000,
+  "marge_nette": 0.08607,
+  "marge_operationnelle": 0.16662,
+  "croissance_ca": 0.043,
+  "croissance_bpa": 0.378,
+  "roe": 0.03451,
+  "cours_ref": 148.56,
+  "objectif": 170.0,
+  "recommandation": "buy",
+  "nb_analystes": 16,
+  "dette_fp": 0.38028,
+  "per": 66.918915,
+  "per_prev": 24.914093,
+  "rendement_div": 0.0018980476,
+  "beta": 1.079,
+  "devise_comptes": "USD"
+ }
+}

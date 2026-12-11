@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Public Service Enterprise Group",
+  "url": "https://fr.wikipedia.org/wiki/Public_Service_Enterprise_Group",
+  "description_courte": "entreprise énergétique américaine",
+  "langue": "fr",
+  "resume": "Public Service Enterprise Group (NYSE : PEG), aussi connue sous l'acronyme PSEG, est une société par actions américaine du secteur énergétique. La société est un distributeur d'électricité et de gaz naturel réglementé qui dessert la plus grande partie de l'État du New Jersey, dans le nord-est des États-Unis. Elle est la plus ancienne et la plus grande société de services publics au New Jersey, avec des actifs de 28,73 milliards de dollars en 2009. Le siège de la société est établi à Newark.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "La filiale PSE&G dessert près de 75 % de la population du New Jersey. Son territoire forme un couloir diagonal de 2 600 mi2 (6 730 km2) qui traverse l'état, des comtés de Bergen à Gloucester. PSEG est par conséquent le plus important distributeur de gaz et d'électricité de l'état avec 1,7 million de clients du gaz et 2,1 millions de clients du service électrique. L'entreprise dessert plus de 300 communautés urbaines, de banlieue et rurales, dont les six plus grandes villes du New Jersey."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Regulated Electric",
+  "siege": "Newark, United States",
+  "effectif": 13189,
+  "site": "https://investor.pseg.com",
+  "dirigeant": "Mr. Ralph A. LaRossa (Chair, President & CEO)",
+  "resume_en": "Public Service Enterprise Group Incorporated, through its subsidiaries, operates in electric and gas utility, and nuclear generation businesses in the United States. It operates through PSE&G and PSEG Power segments. The PSE&G segment transmits electricity; distributes electricity and natural gas to residential, commercial, and industrial customers; and appliance services and repairs to customers through its service territory, as well as invests in solar generation projects, and energy efficiency and related programs. The PSEG Power segment engages in nuclear generation businesses; and supplies power and natural gas to nuclear power plants. As of December 31, 2025, it had electric transmission and distribution system of 25,000 circuit miles and 871,000 poles; 58 switching stations with an installed capacity of 40,000 megavolt-amperes (MVA), and 238 substations with an installed capacity of 10,890 MVA; four electric distribution headquarters and five electric sub-headquarters; 18,000 miles of gas mains, 12 gas distribution headquarters, two sub-headquarters, and two meter shop, as well as 54 natural gas metering and regulating stations; and 158 MegaWatts defined conditions of installed PV solar capacity. The company was founded in 1903 and is based in Newark, New Jersey.",
+  "capitalisation": 36476370944,
+  "chiffre_affaires": 12337000448,
+  "ebitda": 4254000128,
+  "resultat_net": 1766000000,
+  "marge_nette": 0.14315,
+  "marge_operationnelle": 0.22258,
+  "croissance_ca": -0.064,
+  "croissance_bpa": -0.391,
+  "roe": 0.10276,
+  "cours_ref": 73.17,
+  "objectif": 81.65789,
+  "recommandation": "buy",
+  "nb_analystes": 19,
+  "dette_fp": 1.48399,
+  "per": 20.786932,
+  "per_prev": 15.807382,
+  "rendement_div": 0.035820898,
+  "beta": 0.484,
+  "devise_comptes": "USD"
+ }
+}

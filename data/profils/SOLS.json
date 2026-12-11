@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Solstice Advanced Materials",
+  "url": "https://en.wikipedia.org/wiki/Solstice_Advanced_Materials",
+  "description_courte": "American specialty materials company",
+  "langue": "en",
+  "resume": "Solstice Advanced Materials, Inc. is an American specialty materials company, based in Morris Plains, New Jersey, that was formed on October 30, 2025, as a spin-off of Honeywell's specialty materials business. The company listed on the Nasdaq under the ticker symbol SOLS and initially as a component of the S&P 500 index. The company is divided into two business segments: Refrigerants & Applied Solutions (RAS), which includes the namesake Solstice, Genetron, and Aclar brands, used for low global warming potential refrigerants, blowing agents, solvents, and aerosol materials, and Electronic & Specialty Materials (ESM), which includes the Spectra, Fluka, and Hydranal brands, used for electronic materials, specialty fibers, and laboratory life sciences materials.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Specialty Chemicals",
+  "siege": "Morris Plains, United States",
+  "effectif": 4100,
+  "site": "https://www.solstice.com",
+  "dirigeant": "Mr. David B. Sewell (CEO, President & Director)",
+  "resume_en": "Solstice Advanced Materials, Inc. operates as a specialty chemicals and advanced materials company in the United States and internationally. It operates in two segments: Refrigerants & Applied Solutions (RAS), and Electronic & Specialty Materials (ESM). The RAS segment manufactures and sells low global warming potential (LGWP) refrigerants, blowing agents, solvents, and aerosol materials; and provides, aerosol propellants, cleaning solvents, pharmaceutical packaging materials, and alternative energy services under the Solstice, Genetron, and Aclar brands. The ESM segment offers electronic materials, fibers and laboratory life science chemicals for semiconductor, defense, pharmaceutical, and construction markets. This segment provides sputtering targets, lightweight high-strength fibers, and high-purity life science solutions under the Spectra, Fluka, and Hydranal brands. Solstice Advanced Materials, Inc. was incorporated in 2025 and is headquartered in Morris Plains, New Jersey.",
+  "capitalisation": 10906515456,
+  "chiffre_affaires": 4172000000,
+  "ebitda": 920000000,
+  "resultat_net": 324000000,
+  "marge_nette": 0.077659994,
+  "marge_operationnelle": 0.17162001,
+  "croissance_ca": 0.079,
+  "roe": 0.15983,
+  "cours_ref": 69.375,
+  "objectif": 77.9,
+  "recommandation": "buy",
+  "nb_analystes": 10,
+  "dette_fp": 1.53621,
+  "per": 34.007355,
+  "per_prev": 20.619154,
+  "rendement_div": 0.0033367935,
+  "devise_comptes": "USD"
+ }
+}

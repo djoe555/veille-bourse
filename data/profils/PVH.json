@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "PVH Corp.",
+  "url": "https://en.wikipedia.org/wiki/PVH_Corp.",
+  "description_courte": "American clothing company",
+  "langue": "en",
+  "resume": "PVH Corp., formerly known as the Phillips-Van Heusen Corporation, is an American clothing company which owns brands such as Tommy Hilfiger and Calvin Klein. The company also licenses brands such as Kenneth Cole New York and Michael Kors.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Apparel Manufacturing",
+  "siege": "New York, United States",
+  "effectif": 15000,
+  "site": "https://www.pvh.com",
+  "dirigeant": "Mr. Stefan  Larsson (CEO & Director)",
+  "resume_en": "PVH Corp., together with its subsidiaries, operates as an apparel company in the United States and internationally. The company operates through Tommy Hilfiger North America, Tommy Hilfiger International, Calvin Klein North America, Calvin Klein International, and Heritage Brands Wholesale segments. It designs and markets men's, women's, and children's branded apparel, footwear and accessories, underwear, home furnishings, luggage, dresses, suits and swimwear, activewear, sportswear, socks and accessories, outerwear, golf products, watches and jewelry, eyeglasses and non-ophthalmic sunglasses, jeans wear, performance apparel, intimate apparel, dress shirts, handbags, fragrance, small leather goods, and other related products. The company offers its products under its own brands, such as TOMMY HILFIGER, TOMMY JEANS, Calvin Klein, Calvin Klein Jeans, Calvin Klein Underwear, Calvin Klein collection, and Calvin Klein sport, as well as various other owned, licensed, and private label brands. It distributes its products at wholesale in department, chain, and specialty stores; through warehouse clubs, mass market, and off-price and independent retailers; and through company-operated full-price, outlet stores, and concession locations; and through digital commerce sites. PVH Corp. was formerly known as Phillips-Van Heusen Corporation and changed its name to PVH Corp. in June 2011. The company was founded in 1881 and is based in New York, New York.",
+  "capitalisation": 4200228096,
+  "chiffre_affaires": 8899699712,
+  "ebitda": 890099968,
+  "resultat_net": -111800000,
+  "marge_nette": -0.012560001,
+  "marge_operationnelle": 0.07491,
+  "croissance_ca": -0.01,
+  "croissance_bpa": 14.091,
+  "roe": -0.023359999,
+  "cours_ref": 96.115,
+  "objectif": 103.36364,
+  "recommandation": "buy",
+  "nb_analystes": 11,
+  "dette_fp": 0.86449,
+  "per_prev": 7.6562657,
+  "rendement_div": 0.0015994882,
+  "beta": 1.694,
+  "devise_comptes": "USD"
+ }
+}

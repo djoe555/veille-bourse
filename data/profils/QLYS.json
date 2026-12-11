@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Qualys",
+  "url": "https://en.wikipedia.org/wiki/Qualys",
+  "description_courte": "American web security company",
+  "langue": "en",
+  "resume": "Qualys, Inc. is an American technology firm based in Foster City, California, specializing in cloud security, compliance and related services. Qualys has over 10,300 customers in more than 130 countries. The company has strategic partnerships with major managed services providers and consulting organizations including BT, Dell SecureWorks, Fujitsu, IBM, NTT, Symantec, Verizon, and Wipro.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Infrastructure",
+  "siege": "Foster City, United States",
+  "effectif": 2738,
+  "site": "https://www.qualys.com",
+  "dirigeant": "Mr. Sumedh S. Thakar (President, CEO & Director)",
+  "resume_en": "Qualys, Inc. provides cloud-based platform delivering information technology (IT), security, and compliance solutions in the United States and internationally. The company provides Qualys Cloud Apps, which include cybersecurity asset management; enterprise TruRisk management; vulnerability management, detection, and response; total application security; patch management; custom assessment and remediation; multi-vector endpoint detection and response; policy audit; and file integrity monitoring. It offers TotalCloud, a cloud-native application protection platform, which include cloud workload protection, cloud detection and response, cloud security posture management, infrastructure as code, SaaS security posture management, cloud infrastructure and entitlement management, and Kubernetes and container security. In addition, the company markets and sells IT, security, and compliance solutions; offers Qualys' Enterprise TruRisk platform that enables customers to identify and manage IT and operational technology assets; collect and analyze IT security data; discover and prioritize vulnerabilities; quantify cyber risk exposure; recommend and implement remediation actions; and verify the implementation of such actions. Further, it offers asset tagging and management; reporting and dashboards; questionnaires and collaboration; remediation and workflow; big data correlation and analytics engine; and alerts and notifications.",
+  "capitalisation": 8301109760,
+  "chiffre_affaires": 721144000,
+  "ebitda": 261196000,
+  "resultat_net": 213372000,
+  "marge_nette": 0.29588,
+  "marge_operationnelle": 0.34464002,
+  "croissance_ca": 0.107,
+  "croissance_bpa": 0.165,
+  "roe": 0.36282003,
+  "cours_ref": 237.79,
+  "objectif": 200.14056,
+  "recommandation": "hold",
+  "nb_analystes": 18,
+  "dette_fp": 0.07922,
+  "per": 39.631664,
+  "per_prev": 27.24222,
+  "rendement_div": 0.0,
+  "beta": 0.56,
+  "devise_comptes": "USD"
+ }
+}

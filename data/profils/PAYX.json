@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Paychex",
+  "url": "https://fr.wikipedia.org/wiki/Paychex",
+  "description_courte": "enterprise",
+  "langue": "fr",
+  "resume": "Paychex est une entreprise de service spécialisée dans la gestion de paie. Focalisé à l'origine uniquement sur ce secteur, elle s'est en partie diversifiée vers diverses autres activités de service pour la gestion des ressources humaines. Elle fait partie de l'indice NASDAQ-100.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Application",
+  "siege": "Rochester, United States",
+  "effectif": 17600,
+  "site": "https://www.paychex.com",
+  "dirigeant": "Mr. John B. Gibson Jr. (President, CEO & Director)",
+  "resume_en": "Paychex, Inc., together with its subsidiaries, provides human capital management solutions (HCM) for human resources, payroll processing, employee benefits, and insurance services for small to medium-sized businesses in the United States, Europe, Canada, India, and Israel. It offers technology and advisory solutions; and payroll tax administration services. The company also provides retirement solutions, such as plan implementation, ongoing compliance with government regulations, employee and employer reporting, participant and employer online access, electronic funds transfer, and other administrative services; HCM solutions from recruiting and hiring to retirement; and talent management and talent acquisition services. In addition, it offers payroll solutions, including calculation, preparation, and delivery of employee payroll checks; production of internal accounting records and management reports; preparation of federal, state, and local payroll tax returns; and collection and remittance of clients' payroll obligations.",
+  "capitalisation": 39901851648,
+  "chiffre_affaires": 6602500096,
+  "ebitda": 3078000128,
+  "resultat_net": 1806000000,
+  "marge_nette": 0.27353,
+  "marge_operationnelle": 0.39908,
+  "croissance_ca": 0.059,
+  "croissance_bpa": 0.139,
+  "roe": 0.47055,
+  "cours_ref": 112.09,
+  "objectif": 117.5,
+  "recommandation": "hold",
+  "nb_analystes": 16,
+  "dette_fp": 1.24704,
+  "per": 22.240078,
+  "per_prev": 17.553556,
+  "rendement_div": 0.04029109,
+  "beta": 0.777,
+  "devise_comptes": "USD"
+ }
+}

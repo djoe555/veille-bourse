@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Japan Post Holdings",
+  "url": "https://fr.wikipedia.org/wiki/Japan_Post_Holdings",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Japan Post Holdings Co., Ltd. (日本郵政株式会社, Nippon Yū-sei Kabushiki-gaisha), ou simplement JP Nippon Yū-sei (JP 日本郵政) ou JP Holdings est le holding de l'actuel groupe postal japonais.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "En 2024, elle affichait un chiffre d'affaires de 205,958 milliards de dollars US, la classant au 9e rang des plus grandes entreprises mondiales classées en fonction de leur chiffre d'affaires."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Packaged Foods",
+  "siege": "Saint Louis, United States",
+  "effectif": 11820,
+  "site": "https://www.postholdings.com",
+  "dirigeant": "Mr. Nicolas  Catoggio (President & CEO)",
+  "resume_en": "Post Holdings, Inc. operates as a consumer packaged goods holding company in the United States and internationally. It operates through four segments: Post Consumer Brands, Foodservice, Refrigerated Retail, and Weetabix. The Post Consumer Brands segment manufactures, markets, and sells branded and private label ready-to-eat (RTE) cereals under Honey Bunches of Oats, Pebbles, and Malt-O-Meal brands; hot cereal; peanut butter under the Peter Pan brand; and branded and private label pet food under Rachael Ray Nutrish, Nature's Recipe, 9Lives, Kibbles 'n Bits and Gravy Train brands. Its Foodservice segment produces and distributes egg products primarily under Papetti's and Abbotsford Farms brands, as well as potato products in the foodservice and food ingredient channels. This segment also manufactures certain meat products. The Refrigerated Retail segment produces and distributes side dish, potato, sausage products under Bob Evans, Bob Evans Farms, and Simply Potatoes brands; eggs and egg products under Bob Evans Egg Whites and Egg Beaters brands; and cheese and other dairy products under Crystal Farms brand. Its Weetabix segment manufactures, markets, and distributes branded and private label RTE cereal under Weetabix and Alpen brands; hot cereals and other cereal-based food products; private label cereals; and protein-based shakes under the UFIT brand, and nutritional snacks.",
+  "capitalisation": 3443057152,
+  "chiffre_affaires": 8120000000,
+  "ebitda": 1428800000,
+  "resultat_net": 316600000,
+  "marge_nette": 0.03899,
+  "marge_operationnelle": 0.10592,
+  "croissance_ca": -0.13,
+  "croissance_bpa": 0.776,
+  "roe": 0.09246001,
+  "cours_ref": 80.06,
+  "objectif": 99.16667,
+  "recommandation": "buy",
+  "nb_analystes": 6,
+  "dette_fp": 2.56703,
+  "per": 13.276948,
+  "per_prev": 11.254451,
+  "rendement_div": 0.0,
+  "beta": 0.335,
+  "devise_comptes": "USD"
+ }
+}

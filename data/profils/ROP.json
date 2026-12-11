@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Roper Technologies",
+  "url": "https://fr.wikipedia.org/wiki/Roper_Technologies",
+  "description_courte": "entreprise de logiciels industriels",
+  "langue": "fr",
+  "resume": "Roper Technologies, anciennement Roper Industries, est une entreprise spécialisée dans les logiciels industriels basée à Sarasota en Floride.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Application",
+  "siege": "Sarasota, United States",
+  "effectif": 19400,
+  "site": "https://www.ropertech.com",
+  "dirigeant": "Mr. Laurence Neil Hunn (President, CEO & Director)",
+  "resume_en": "Roper Technologies, Inc. designs and develops vertical software and technology enabled products in the United States, Canada, Europe, Asia, and internationally. Its Application Software segment offers comprehensive management, diagnostic and laboratory information management, enterprise software and information solutions, K-12 school administration, transportation management, financial and compliance management, cloud-based and integrated payment processing, campus technology and payment, and cloud-based financial analytics, performance management software, and data solutions; cloud-based software for the property and casualty insurance industry; and foodservice technologies. The Network Software segment provides cloud-based data, collaboration, and estimating automation software; electronic marketplace; visual effects and 3D content software; cloud-based software and AI-enabled analytics solutions for the life insurance and financial services industries; supply chain software; health care services and software; data analytics and information; pharmacy software solutions; and AI-enabled SaaS providing digital engagement, as well as church management and integrated giving solutions for faith-based organizations.",
+  "capitalisation": 46694191104,
+  "chiffre_affaires": 8434599936,
+  "ebitda": 3292800000,
+  "resultat_net": 2590500096,
+  "marge_nette": 0.30712998,
+  "marge_operationnelle": 0.28049,
+  "croissance_ca": 0.076,
+  "croissance_bpa": 0.326,
+  "roe": 0.13229,
+  "cours_ref": 471.485,
+  "objectif": 469.17786,
+  "recommandation": "none",
+  "nb_analystes": 14,
+  "dette_fp": 0.50696,
+  "per": 18.657894,
+  "per_prev": 19.186975,
+  "rendement_div": 0.007702726,
+  "beta": 0.644,
+  "devise_comptes": "USD"
+ }
+}

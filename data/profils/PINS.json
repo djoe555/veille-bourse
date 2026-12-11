@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Communication Services",
+  "industrie": "Internet Content & Information",
+  "siege": "San Francisco, United States",
+  "effectif": 5192,
+  "site": "https://www.pinterest.com",
+  "dirigeant": "Mr. William J. Ready (CEO & Director)",
+  "resume_en": "Pinterest, Inc. operates as a visual search and discovery platform in the United States, Canada, Europe, and internationally. The company's platform allows people to find ideas, such as recipes, home and style inspiration, and others; and to search, save, and shop the ideas. It also provides various advertising products to help advertisers meet users; and ad auction that allows to serve ads to users at relevant moments while optimizing business outcomes for advertisers. The company was formerly known as Cold Brew Labs Inc. and changed its name to Pinterest, Inc. in April 2012. Pinterest, Inc. was incorporated in 2008 and is headquartered in San Francisco, California.",
+  "capitalisation": 11719632896,
+  "chiffre_affaires": 4680443904,
+  "ebitda": 296132000,
+  "resultat_net": 178328992,
+  "marge_nette": 0.0381,
+  "marge_operationnelle": 0.05588,
+  "croissance_ca": 0.119,
+  "croissance_bpa": -0.708,
+  "roe": 0.04498,
+  "cours_ref": 20.435,
+  "objectif": 24.89189,
+  "recommandation": "buy",
+  "nb_analystes": 37,
+  "dette_fp": 0.38537999999999994,
+  "per": 85.145836,
+  "per_prev": 9.103707,
+  "rendement_div": 0.0,
+  "beta": 0.935,
+  "devise_comptes": "USD"
+ }
+}

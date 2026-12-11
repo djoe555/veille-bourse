@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Parsons Corporation",
+  "url": "https://en.wikipedia.org/wiki/Parsons_Corporation",
+  "description_courte": "American technology-focused engineering firm",
+  "langue": "en",
+  "resume": "Parsons Corporation is an American multinational technology-focused defense, intelligence, and infrastructure engineering firm. Founded in 1944, Parsons is headquartered in Chantilly, Virginia, and serves both government and private sector organizations in more than 30 countries. Parsons became a public company after its initial public offering (IPO) in 2019. It was included in the Fortune 1000 in 2020 and added to the S&P 400 in 2024. As of late 2025, Parsons employs over 21,000 professionals worldwide.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Information Technology Services",
+  "siege": "Chantilly, United States",
+  "effectif": 21000,
+  "site": "https://www.parsons.com",
+  "dirigeant": "Ms. Carey A. Smith (President, CEO & Chairwoman)",
+  "resume_en": "Parsons Corporation provides design, engineering and technical services, and smart and agile software for the United States federal government and critical infrastructure customers worldwide. It operates through Federal Solutions and Critical Infrastructure segments. The Federal Solutions segment offers critical technologies, such as cyber; air and missile defense; intelligence; aviation modernization; electronic warfare; space ground systems, cislunar, A-PNT, and classified sensors; geospatial and signals intelligence; environmental remediation; border security and counter-drug, critical infrastructure protection; counter unmanned air systems; biometrics; and bio surveillance solutions. This segment also provides software and hardware, and technical expertise; satellite ground systems support and operations, flight dynamics, data fusion and analytics, platform system integration, directed energy, joint all-domain operations, and command and control systems; digital landscape, including full-spectrum cyber, defensive cyber operations, information operations, and analytics; and electronic warfare, multi-domain operations, mission support and national to tactical operations, as well as cyber solutions and products. The Critical Infrastructure segment develops digital solutions for aviation, rail and transit, bridges, roads, highways, and urban destinations.",
+  "capitalisation": 6374020608,
+  "chiffre_affaires": 6321404928,
+  "ebitda": 471432000,
+  "resultat_net": 147443008,
+  "marge_nette": 0.02332,
+  "marge_operationnelle": 0.05361,
+  "croissance_ca": 0.018,
+  "croissance_bpa": -0.133,
+  "roe": 0.076469995,
+  "cours_ref": 60.395,
+  "objectif": 62.33333,
+  "recommandation": "buy",
+  "nb_analystes": 12,
+  "dette_fp": 0.5605899999999999,
+  "per": 42.833336,
+  "per_prev": 17.792488,
+  "rendement_div": 0.0,
+  "beta": 0.653,
+  "devise_comptes": "USD"
+ }
+}

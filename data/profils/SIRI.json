@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "SiriusXM",
+  "url": "https://en.wikipedia.org/wiki/SiriusXM",
+  "description_courte": "American radio broadcasting corporation",
+  "langue": "en",
+  "resume": "Sirius XM Holdings Inc. is an American broadcasting corporation headquartered in Midtown Manhattan, New York City, that provides satellite radio and online radio services operating in the United States. The company was formed by the 2008 merger of Sirius Satellite Radio and XM Satellite Radio, merging them into SiriusXM Radio. The company also has a 70% equity interest in SiriusXM Canada, an affiliate company that provides Sirius and XM service in Canada. On May 21, 2013, SiriusXM Holdings, Inc. was incorporated, and in January 2020, SiriusXM reorganized their corporate structure, which made Sirius XM Radio Inc. a direct, wholly owned subsidiary of SiriusXM Holdings, Inc. The U.S. Federal Communications Commission (FCC) approved the merger of XM Satellite Radio Holdings Inc. and Sirius Satellite Radio, Inc. on July 29, 2008, 17 months after the companies first proposed it. The merger created a company with 18.5 million subscribers, and the deal was valued at US$3.3 billion (equivalent to $4.8 billion in 2025), not including debt. The proposed merger was opposed by those who felt it would create a monopoly. Sirius and XM argued that a merger was the only way that satellite radio could survive. In September 2018, the company agreed to purchase the streaming music service Pandora, and this transaction was completed on February 1, 2019.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Communication Services",
+  "industrie": "Entertainment",
+  "siege": "New York, United States",
+  "effectif": 5119,
+  "site": "https://www.siriusxm.com",
+  "dirigeant": "Ms. Jennifer C. Witz (CEO & Director)",
+  "resume_en": "Sirius XM Holdings Inc. operates as an audio entertainment company in North America. It operates through two segments, Sirius XM, and Pandora and Off-platform. The Sirius XM segment provides music, sports, entertainment, comedy, and talk and news channels, as well as podcast and infotainment services on subscription fee basis; and live, curated, and exclusive and on demand programming services through satellite radio systems and streamed through applications for mobile and home devices, and other consumer electronic equipment. This segment also distributes satellite radios through automakers and retailers, as well as its website; offers advertising other ancillary services; sells radios and accessories; and offers location-based services through two-way wireless connectivity, including safety, security, convenience, maintenance and data, remote vehicles diagnostic, and stolen or parked vehicle locator services, as well as data services related to graphical weather and fuel prices.",
+  "capitalisation": 11018257408,
+  "chiffre_affaires": 8597000192,
+  "ebitda": 2540000000,
+  "resultat_net": 900000000,
+  "marge_nette": 0.10469,
+  "marge_operationnelle": 0.22298001,
+  "croissance_ca": -0.003,
+  "croissance_bpa": -0.072,
+  "roe": 0.07594,
+  "cours_ref": 32.745,
+  "objectif": 34.30769,
+  "recommandation": "buy",
+  "nb_analystes": 13,
+  "dette_fp": 0.78266,
+  "per": 12.791016,
+  "per_prev": 10.239212,
+  "rendement_div": 0.033488374,
+  "beta": 0.93,
+  "devise_comptes": "USD"
+ }
+}

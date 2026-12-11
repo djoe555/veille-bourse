@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Sanmina-SCI",
+  "url": "https://fr.wikipedia.org/wiki/Sanmina-SCI",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Sanmina Corporation est un groupe américain basé à San José (Californie), coté au NASDAQ sous le code SANM.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Sanmina-SCI Corporation est spécialisé dans les prestations de sous-traitance électronique à destination des secteurs de l'informatique, du multimédia, de l'automobile, de la défense, de l'aérospatial et du médical. L'activité du groupe s'articule essentiellement autour de 4 pôles : conception et fabrication de cartes de circuits imprimés ; conception et production de systèmes et de sous-systèmes électroniques ; assemblages optoélectroniques et de câbles ; prestations de services : prestations d'intégration, de maintenance, d'ingénierie, etc. Sanmina-SCI est implanté en Asie, Amérique du Nord et du Sud, Europe, mais ce sont les pays dits à bas coûts qui sont privilégiés pour ses activités de fabrication, au prix de l'abandon de sites industriels même récemment achetés."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Electronic Components",
+  "siege": "San Jose, United States",
+  "effectif": 38000,
+  "site": "https://www.sanmina.com",
+  "dirigeant": "Mr. Jure  Sola (Co-Founder, Chairman & CEO)",
+  "resume_en": "Sanmina Corporation provides integrated manufacturing solutions, components, products and repair, logistics, and after-market services in the Americas, the Asia Pacific, Europe, the Middle East, and Africa. The company operates through two businesses: Integrated Manufacturing Solutions; and Components, Products and Services. The company offers product design and engineering, including concept development, detailed design, prototyping, validation, preproduction, manufacturing design release, and product industrialization; assembly and test services; direct order fulfillment and logistics services; after-market product service and support; and supply chain management services, as well as engaging in the manufacture of components, subassemblies, and complete systems; and direct order fulfilment and logistics services. In addition, the company provides components, such as printed circuit boards, backplane fabrication and backplane assemblies, cable assemblies, fabricated metal parts, precision machined parts, and plastic injected molded parts; memory solutions; storage platforms; optical, radio frequency, and microelectronic solutions; defense and aerospace products, design, manufacturing, repair, and refurbishment services; and cloud-based manufacturing execution software. It offers its products and services primarily to original equipment manufacturers in the industrial, medical, defense and aerospace, automotive, communications networks, and cloud infrastructure industries.",
+  "capitalisation": 8282134528,
+  "chiffre_affaires": 14525001728,
+  "ebitda": 1089991936,
+  "resultat_net": 378020992,
+  "marge_nette": 0.026029998,
+  "marge_operationnelle": 0.06255,
+  "croissance_ca": 0.84,
+  "croissance_bpa": 1.437,
+  "roe": 0.15057,
+  "cours_ref": 156.91,
+  "objectif": 250.0,
+  "recommandation": "none",
+  "nb_analystes": 4,
+  "dette_fp": 0.8425,
+  "per": 22.90657,
+  "per_prev": 7.996294,
+  "rendement_div": 0.0,
+  "beta": 1.733,
+  "devise_comptes": "USD"
+ }
+}

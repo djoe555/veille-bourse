@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Regulated Electric",
+  "siege": "Oakland, United States",
+  "effectif": 29010,
+  "site": "https://www.pgecorp.com",
+  "dirigeant": "Ms. Patricia Kessler Poppe (CEO & Director)",
+  "resume_en": "PG&E Corporation, through its subsidiary, Pacific Gas and Electric Company, engages in the sale and delivery of electricity and natural gas to customers in northern and central California, the United States. It generates electricity using nuclear, hydroelectric, fossil fuel-fired, fuel cells, and photovoltaic sources. The company owns and operates interconnected transmission lines; electric transmission substations, distribution lines, switching and distribution substations; and natural gas transmission, storage, and distribution systems consisting of distribution pipelines, backbone and local transmission pipelines, and various storage facilities. It serves residential, commercial, industrial, and agricultural customers, as well as natural gas-fired electric generation facilities. The company was incorporated in 1995 and is based in Oakland, California.",
+  "capitalisation": 30668834816,
+  "chiffre_affaires": 25774999552,
+  "ebitda": 10679000064,
+  "resultat_net": 2982000128,
+  "marge_nette": 0.11569,
+  "marge_operationnelle": 0.22941,
+  "croissance_ca": -0.01,
+  "croissance_bpa": -0.089,
+  "roe": 0.08894,
+  "cours_ref": 13.925,
+  "objectif": 18.09375,
+  "recommandation": "buy",
+  "nb_analystes": 16,
+  "dette_fp": 1.8802,
+  "per": 10.391791,
+  "per_prev": 7.727182,
+  "rendement_div": 0.014285714,
+  "beta": 0.147,
+  "devise_comptes": "USD"
+ }
+}

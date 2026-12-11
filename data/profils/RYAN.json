@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance Brokers",
+  "siege": "Chicago, United States",
+  "effectif": 6129,
+  "site": "https://www.ryanspecialty.com",
+  "dirigeant": "Mr. Timothy William Turner (CEO & Director)",
+  "resume_en": "Ryan Specialty Holdings, Inc. operates as a service provider of specialty products and solutions for insurance brokers, agents, and carriers in the United States, Canada, the United Kingdom, rest of Europe, India, Singapore, and internationally. The company offers distribution, underwriting, product development, administration, and risk management services by acting as a wholesale broker and a managing underwriter or a program administrator with delegated authority from insurance carriers. It serves commercial, industrial, institutional, individual, and government sectors. The company was founded in 2010 and is headquartered in Chicago, Illinois.",
+  "capitalisation": 12235658240,
+  "chiffre_affaires": 3198757120,
+  "ebitda": 912753984,
+  "resultat_net": 104622000,
+  "marge_nette": 0.03271,
+  "marge_operationnelle": 0.19779,
+  "croissance_ca": 0.048,
+  "croissance_bpa": 0.431,
+  "roe": 0.25146,
+  "cours_ref": 48.28,
+  "objectif": 50.15625,
+  "recommandation": "none",
+  "nb_analystes": 16,
+  "dette_fp": 4.27551,
+  "per": 60.35,
+  "per_prev": 19.866024,
+  "rendement_div": 0.010779961,
+  "beta": 0.491,
+  "devise_comptes": "USD"
+ }
+}

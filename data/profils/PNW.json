@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Pinnacle West Capital",
+  "url": "https://en.wikipedia.org/wiki/Pinnacle_West_Capital",
+  "description_courte": "Utility holding company in Arizona, US",
+  "langue": "en",
+  "resume": "Pinnacle West Capital Corporation is an American utility holding company that owns Arizona Public Service (APS). It is publicly traded on the New York Stock exchange and a component of the S&P 500 stock market index. APS is the largest utility company in Arizona and is regulated by the Arizona Corporation Commission (ACC).",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Regulated Electric",
+  "siege": "Phoenix, United States",
+  "effectif": 6610,
+  "site": "https://www.pinnaclewest.com",
+  "dirigeant": "Mr. Theodore N. Geisler (Chairman of the Board, President & CEO)",
+  "resume_en": "Pinnacle West Capital Corporation, through its subsidiary, provides retail and wholesale electric services in the state of Arizona. The company engages in the generation, transmission, and distribution of electricity using nuclear, gas, oil, coal, and solar generating facilities. Its transmission facilities include overhead lines and underground lines; and distribution facilities consist of overhead lines and underground primary cables. The company also owns and maintains substations, including transmission and distribution yards; and owns energy storage facilities. Pinnacle West Capital Corporation was incorporated in 1985 and is headquartered in Phoenix, Arizona.",
+  "capitalisation": 11946803200,
+  "chiffre_affaires": 5706258944,
+  "ebitda": 2209865984,
+  "resultat_net": 661137024,
+  "marge_nette": 0.11586001,
+  "marge_operationnelle": 0.20944999,
+  "croissance_ca": 0.083,
+  "croissance_bpa": 0.03,
+  "roe": 0.09094,
+  "cours_ref": 98.57,
+  "objectif": 106.75,
+  "recommandation": "buy",
+  "nb_analystes": 16,
+  "dette_fp": 2.25576,
+  "per": 18.493433,
+  "per_prev": 17.607822,
+  "rendement_div": 0.036568213,
+  "beta": 0.48,
+  "devise_comptes": "USD"
+ }
+}

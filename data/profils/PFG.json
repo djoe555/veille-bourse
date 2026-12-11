@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Principal Financial",
+  "url": "https://fr.wikipedia.org/wiki/Principal_Financial",
+  "description_courte": "entreprise d'assurance américaine",
+  "langue": "fr",
+  "resume": "Principal Financial est une entreprise d'assurance américaine ayant son siège social dans la ville de Des Moines en Iowa.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Gestion de fonds de retraite Assurance vie et non vie (27,1%) ; Gestion d'actifs (9,1%). A fin 2019, le groupe compte 735,3 Mds USD d'actifs sous gestion."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Asset Management",
+  "siege": "Des Moines, United States",
+  "effectif": 19700,
+  "site": "https://www.principal.com",
+  "dirigeant": "Ms. Deanna Dawnette Strable-Soethout (President, CEO & Chair of the Board)",
+  "resume_en": "Principal Financial Group, Inc. provides retirement, asset management, and insurance products and services to businesses, individuals, and institutional clients worldwide. The company operates through Retirement and Income Solutions, Principal Asset Management, and Benefits and Protection segments. The Retirement and Income Solutions segment provides retirement, and related financial products and services. This segment offers products and services for defined contribution plans, including 401(k) and 403(b) plans, defined benefit plans, nonqualified executive benefit plans, employee stock ownership plans, equity compensation, and pension risk transfer services; individual retirement accounts; investment only products; and mutual funds, individual variable annuities, registered index-linked annuities, and bank products, as well as trust and custody services. The Principal Asset Management segment provides equity, fixed income, real estate, and other alternative investments, as well as fund offerings. This segment also offers pension accumulation products and services, mutual funds, asset management, income annuities, and life insurance accumulation products, as well as voluntary savings plans.",
+  "capitalisation": 19714908160,
+  "chiffre_affaires": 16627999744,
+  "ebitda": 2747899904,
+  "resultat_net": 1976899968,
+  "marge_nette": 0.11889,
+  "marge_operationnelle": 0.15012999,
+  "croissance_ca": 0.254,
+  "croissance_bpa": 2.063,
+  "roe": 0.16107,
+  "cours_ref": 92.83,
+  "objectif": 109.61538,
+  "recommandation": "none",
+  "nb_analystes": 13,
+  "dette_fp": 0.39482,
+  "per": 10.337418,
+  "per_prev": 9.253536,
+  "rendement_div": 0.033126082,
+  "beta": 0.882,
+  "devise_comptes": "USD"
+ }
+}

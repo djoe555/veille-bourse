@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Ross Stores",
+  "url": "https://fr.wikipedia.org/wiki/Ross_Stores",
+  "description_courte": "entreprise américaine de magasins hard-discount",
+  "langue": "fr",
+  "resume": "Ross Stores est une entreprise américaine de grands magasins hard-discount qui fait partie de l'indice NASDAQ-100. En novembre 2014, la société exploite 1214 sites de vente dans 33 États américains, Washington, DC et Guam, mais n'est pas présente en Nouvelle-Angleterre, New York, au Nord du New Jersey, Alaska et dans le Midwest américain.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Apparel Retail",
+  "siege": "Dublin, United States",
+  "effectif": 111000,
+  "site": "https://www.rossstores.com",
+  "dirigeant": "Mr. James G. Conroy (CEO & Director)",
+  "resume_en": "Ross Stores, Inc., together with its subsidiaries, operates off-price retail apparel and home fashion stores under the Ross Dress for Less and dd's DISCOUNTS brands in the United States. The company offers designer apparel, accessories, footwear, and home-fashioned products for the entire family. It sells its products to middle income households and households with lower to more moderate incomes. Ross Stores, Inc. was incorporated in 1957 and is headquartered in Dublin, California.",
+  "capitalisation": 61588795392,
+  "chiffre_affaires": 25166804992,
+  "ebitda": 3786713088,
+  "resultat_net": 2753448960,
+  "marge_nette": 0.10941,
+  "marge_operationnelle": 0.12856,
+  "croissance_ca": 0.117,
+  "croissance_bpa": 0.209,
+  "roe": 0.43008998,
+  "cours_ref": 193.65,
+  "objectif": 264.8421,
+  "recommandation": "buy",
+  "nb_analystes": 19,
+  "dette_fp": 0.71072,
+  "per": 22.543653,
+  "per_prev": 21.493143,
+  "rendement_div": 0.009159823,
+  "beta": 0.859,
+  "devise_comptes": "USD"
+ }
+}

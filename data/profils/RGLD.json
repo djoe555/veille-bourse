@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Royal Gold",
+  "url": "https://fr.wikipedia.org/wiki/Royal_Gold",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Royal Gold est l'une des principales sociétés de flux de métaux précieux et de redevances au monde engagée dans l'acquisition et la gestion de flux de métaux précieux, de redevances et d'intérêts similaires basés sur la production. Royal Gold possède un vaste portefeuille de flux de production, de développement, d'évaluation et d'exploration et de redevances sur des propriétés situées dans certaines des régions aurifères les plus prolifiques au monde et exploitées par certaines des sociétés les plus connues de l'industrie minière.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Gold",
+  "siege": "Denver, United States",
+  "effectif": 39,
+  "site": "https://www.royalgold.com",
+  "dirigeant": "Mr. William H. Heissenbuttel (President, CEO & Director)",
+  "resume_en": "Royal Gold, Inc., together with its subsidiaries, acquires and manages precious metal streams, royalties, and related interests in North America, South and Central America, Europe, the Middle East, Africa, and the Australia Pacific. It operates through Acquisition and Management of Stream Interests and Acquisition and Management of Royalty Interests segments. The company engages in the acquisition of existing stream and royalty interests; and the financing of projects that are in production, development, or in the exploration stage in exchange for stream or royalty interests, which consists of gold, silver, copper, nickel, zinc, lead, molybdenum, diamonds, uranium, iron, platinum, palladium, rhodium, lithium, titanium, cobalt, barite, tungsten, and coal. Its properties are located in Canada, Chile, the Dominican Republic, the United States, Zambia, Australia, Ghana, Brazil, Mexico, Bolivia, Argentina, Nicaragua, Macedonia, Botswana, Spain, and internationally. Royal Gold, Inc. was incorporated in 1981 and is based in Denver, Colorado.",
+  "capitalisation": 22053408768,
+  "chiffre_affaires": 1747298048,
+  "ebitda": 1451869056,
+  "resultat_net": 838553984,
+  "marge_nette": 0.47991002,
+  "marge_operationnelle": 0.63111997,
+  "croissance_ca": 0.848,
+  "croissance_bpa": 0.396,
+  "roe": 0.15031,
+  "cours_ref": 260.85,
+  "objectif": 312.5,
+  "recommandation": "buy",
+  "nb_analystes": 12,
+  "dette_fp": 0.018799999999999997,
+  "per": 25.399221,
+  "per_prev": 20.738295,
+  "rendement_div": 0.007358282,
+  "beta": 0.423,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Oshkosh Corporation",
+  "url": "https://fr.wikipedia.org/wiki/Oshkosh_Corporation",
+  "description_courte": "fabricant de camions industriels et militaires",
+  "langue": "fr",
+  "resume": "Oshkosh Corporation (NYSE : OSK), appelé autrefois Oshkosh Truck, est un fabricant de camions et de carrosseries de camions spécialisé dans les applications de défense, d'industrie et de lutte anti-incendie. Son siège social est situé à Oshkosh aux États-Unis et il emploie environ 12 000 personnes dans le monde, réparties dans dix pays. Oshkosh Corporation se classait en 2026 au 70e rang mondial pour la production d'armement.",
+  "activites": [
+   {
+    "titre": "Les Filiales",
+    "texte": "Oshkosh Corporation fabrique, distribue, et fait réviser les camions sous les marques de Oshkosh, JLG, Pierce, McNeilus, Jerr-Dan, Oshkosh Specialty Vehicles, Frontline Communications, CON-E-CO, London Machinery Inc., et IMT."
+   },
+   {
+    "titre": "Produits",
+    "texte": "Les marques détenues par la société incluent (entre autres) : Modèles commerciaux Oshkosh Truck Pierce (Fourgon d'incendie, acquisition en 1996) Medtec (ambulances) McNeilus (camions malaxeurs et camions poubelles) Geesink (camions poubelles) Norba (camions poubelles) Kiggen (camions poubelles) Jerr-Dan (dépanneuses) CON-E-CO (compagnie fabriquant des équipements pour la fabrication et le coulage du béton) London Machinery (bétonnières) Frontline Communications (véhicules de transmission et de commandement) Bétonnières S Series bétonnières basées sur camions Highlander truck Iowa Mold Tooling Co. (camions de chantiers et grus mobiles) Modèles militaires Liste non exhaustive : Heavy Equipment Transport System Heavy Expanded Mobility Tactical Truck Oshkosh M-ATV Medium Tactical Vehicle Replacement Plasan Sand Cat MRAP (véhicule)"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Farm & Heavy Construction Machinery",
+  "siege": "Oshkosh, United States",
+  "effectif": 18400,
+  "site": "https://www.oshkoshcorp.com",
+  "dirigeant": "Mr. John C. Pfeifer (President, CEO & Director)",
+  "resume_en": "Oshkosh Corporation provides purpose-built vehicles and equipment worldwide. The company operates through three segments: Access, Vocational, and Transport segment. The Access segment designs and manufactures aerial work platform and telehandlers for use in construction, industrial, and maintenance applications; and towing and recovery equipment, which includes carriers, wreckers, and rotators, as well as provides financing and leasing solutions, including rental fleet loans, leases, and floor plan and retail financing. This segment also offers equipment installation and sale of chassis and service parts, as well as offers parts and accessories. The Transport segment engages in the manufacture and sale of heavy, medium, and light tactical wheeled vehicles and related services for defense; and hauling combat vehicles, missile systems, ammunition, fuel, and troops and cargos. The Vocational segment offers custom and commercial firefighting equipment, fire apparatus, and emergency vehicles, including pumpers, aerial platform, ladder and tiller trucks, and tankers; light, medium, and heavy-duty rescue vehicles; and wildland rough terrain response other emergency response vehicles.",
+  "capitalisation": 8234270720,
+  "chiffre_affaires": 10763299840,
+  "ebitda": 985500032,
+  "resultat_net": 498500000,
+  "marge_nette": 0.04631,
+  "marge_operationnelle": 0.0689,
+  "croissance_ca": 0.057,
+  "croissance_bpa": -0.27,
+  "roe": 0.1097,
+  "cours_ref": 135.05,
+  "objectif": 157.17,
+  "recommandation": "buy",
+  "nb_analystes": 17,
+  "dette_fp": 0.24193,
+  "per": 17.073326,
+  "per_prev": 10.965883,
+  "rendement_div": 0.01687443,
+  "beta": 1.245,
+  "devise_comptes": "USD"
+ }
+}

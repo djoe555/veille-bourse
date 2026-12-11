@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Republic Services",
+  "url": "https://fr.wikipedia.org/wiki/Republic_Services",
+  "description_courte": "entreprise américaine de gestion des déchets",
+  "langue": "fr",
+  "resume": "Republic Services est la deuxième plus grande entreprise de collecte, de transfert, d'élimination et de recyclage des déchets aux États-Unis après Waste Management.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Waste Management",
+  "siege": "Phoenix, United States",
+  "effectif": 42000,
+  "site": "https://www.republicservices.com",
+  "dirigeant": "Mr. Jon  Vander Ark (President, CEO & Director)",
+  "resume_en": "Republic Services, Inc., together with its subsidiaries, offers environmental services in the United States and Canada. It is involved in the collection and processing of recyclable, solid waste, and industrial waste materials; transportation and disposal of non-hazardous and hazardous waste streams; and other environmental solutions. Its residential collection services include curbside collection of material for transport to transfer stations, landfills, recycling centers, and organics processing facilities; supply of recycling and waste containers; and renting of compactors. The company also engages in the processing and sale of old corrugated containers, old newsprint, aluminum, glass, and other materials; and provision of landfill services. It serves small-container, large-container, and residential customers. The company was incorporated in 1996 and is based in Phoenix, Arizona.",
+  "capitalisation": 75143938048,
+  "chiffre_affaires": 17237999616,
+  "ebitda": 5377999872,
+  "resultat_net": 2227000064,
+  "marge_nette": 0.12919,
+  "marge_operationnelle": 0.20124,
+  "croissance_ca": 0.082,
+  "croissance_bpa": 0.097,
+  "roe": 0.1848,
+  "cours_ref": 246.665,
+  "objectif": 258.8,
+  "recommandation": "buy",
+  "nb_analystes": 25,
+  "dette_fp": 1.1660899999999998,
+  "per": 34.164127,
+  "per_prev": 30.831621,
+  "rendement_div": 0.010321194,
+  "beta": 0.313,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Regal Rexnord",
+  "url": "https://en.wikipedia.org/wiki/Regal_Rexnord",
+  "description_courte": "American manufacturing company",
+  "langue": "en",
+  "resume": "Regal Rexnord Corporation is a manufacturer of electric motors and power transmission components based in Milwaukee, Wisconsin. The company has manufacturing, sales, and service facilities throughout the United States, Canada, Mexico, Europe, and Asia, with about 29,000 employees. One of the largest electric motor manufacturers in the world, its Genteq brand brushless DC electric motors are found in almost all variable speed residential HVAC equipment in the United States today, and its GE Commercial Motors, Leeson, and Marathon Electric Motor brands are used throughout the industrial sector. As of 2021, the company is ranked 763rd on the Fortune 1000, and was the 17th largest corporation in Wisconsin.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Industrial Machinery",
+  "siege": "Milwaukee, United States",
+  "effectif": 30000,
+  "site": "https://www.regalrexnord.com",
+  "dirigeant": "Mr. Aamir  Paul (CEO & Director)",
+  "resume_en": "Regal Rexnord Corporation provides sustainable solutions for power, transmit, and control motion products in the North America, Asia, Europe, and internationally. The company operates through Automation & Motion Control, Industrial Powertrain Solutions, and Power Efficiency Solutions. The Automation & Motion Control segment provides conveyor products, conveying automation subsystems, aerospace components, precision motion control solutions, miniature servo motors, controls, drives, and linear actuators, as well as power management products that include automatic transfer switches, paralleling switchgear, and customized modular electric pod solutions that comprise relevant power and thermal management content. The Industrial Powertrain Solutions segment offers mounted and unmounted bearings, couplings, mechanical power transmission drives and components, gearboxes and gear motors, clutches, brakes, and industrial powertrain components and solutions, as well as industrial powertrain solutions. The Power Efficiency Solutions segment produces fractional to approximately 5 horsepower AC and DC motors, electronic variable speed controls, electronic drives, fans and blowers, as well as integrated air moving subsystems. It serves factory automation, food and beverage, aerospace, general industrial, medical, data center, general industrial, metals and mining, energy, discrete automation, commercial HVAC, and general commercial applications.",
+  "capitalisation": 11421757440,
+  "chiffre_affaires": 6148800000,
+  "ebitda": 1197299968,
+  "resultat_net": 232000000,
+  "marge_nette": 0.03773,
+  "marge_operationnelle": 0.11427,
+  "croissance_ca": 0.061,
+  "roe": 0.03408,
+  "cours_ref": 171.505,
+  "objectif": 231.8,
+  "recommandation": "strong_buy",
+  "nb_analystes": 10,
+  "dette_fp": 0.66935,
+  "per": 49.42507,
+  "per_prev": 13.513684,
+  "rendement_div": 0.008469449,
+  "beta": 1.07,
+  "devise_comptes": "USD"
+ }
+}

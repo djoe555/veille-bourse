@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Performance Food",
+  "url": "https://fr.wikipedia.org/wiki/Performance_Food",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Performance Food est une entreprise américaine spécialisée dans la fourniture de produit alimentaire pour la restauration rapide.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Food Distribution",
+  "siege": "Richmond, United States",
+  "effectif": 44000,
+  "site": "https://www.pfgc.com",
+  "dirigeant": "Mr. Scott E. McPherson (CEO, President & Director)",
+  "resume_en": "Performance Food Group Company, through its subsidiaries, markets and distributes food and food-related products in North America. It operates through three segments: Foodservice, Convenience, and Specialty. The company offers beef, pork, poultry, seafood, frozen food, refrigerated products, and dry groceries to disposables, cleaning and kitchen supplies, and related products, as well as value-added services, such as product selection and procurement, menu development, and operational strategies to independent restaurants, chain restaurants, and other institutional food-away-from-home locations. It also provides wholesale consumer products, including cigarettes and alternative nicotine products, candy, snacks, fresh products, groceries, dairy, bread, beverages, general merchandise, and health and beauty care products to traditional convenience stores, drug stores, mass merchants, grocery stores, liquor stores, and other specialty and small format stores. In addition, the company distributes candy, snacks, beverages, fresh and frozen perishable food, and other non-food items. Performance Food Group Company was founded in 1885 and is headquartered in Richmond, Virginia.",
+  "capitalisation": 18058438656,
+  "chiffre_affaires": 65281998848,
+  "ebitda": 1764199936,
+  "resultat_net": 395200000,
+  "marge_nette": 0.00605,
+  "marge_operationnelle": 0.01432,
+  "croissance_ca": 0.055,
+  "croissance_bpa": 0.367,
+  "roe": 0.082100004,
+  "cours_ref": 114.45,
+  "objectif": 129.0,
+  "recommandation": "buy",
+  "nb_analystes": 12,
+  "dette_fp": 1.5656999999999999,
+  "per": 45.597607,
+  "per_prev": 17.282671,
+  "rendement_div": 0.0,
+  "beta": 0.848,
+  "devise_comptes": "USD"
+ }
+}

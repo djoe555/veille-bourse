@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Rollins, Inc.",
+  "url": "https://en.wikipedia.org/wiki/Rollins,_Inc.",
+  "description_courte": "American pest control conglomerate",
+  "langue": "en",
+  "resume": "Rollins, Inc. is a North American pest control company serving residential and commercial clients. Operating globally through its wholly owned subsidiaries, the company provides pest control services and protection against termite damage, rodents and insects to over 2.8 million customers in North America, South America, Europe, Asia, Africa, and Australia, with approximately 22,000 employees from more than 850 locations.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Personal Services",
+  "siege": "Atlanta, United States",
+  "effectif": 22000,
+  "site": "https://www.rollins.com",
+  "dirigeant": "Mr. Jerry E. Gahlhoff Jr. (Principal Executive Officer, President, CEO & Director)",
+  "resume_en": "Rollins, Inc., through its subsidiaries, provides pest and wildlife control services and protection to residential and commercial customers in the United States and internationally. The company offers pest control services to residential properties protecting from common pests, including rodents, insects, and wildlife. It also provides workplace pest control solutions for customers across various end markets, such as healthcare, food service, and logistics. In addition, the company offers termite protection and ancillary services for both residential and commercial customers. It serves clients directly, as well as through franchisee operations. The company was formerly known as Rollins Broadcasting, Inc and changed its name to Rollins, Inc. in 1965. Rollins, Inc. was founded in 1901 and is headquartered in Atlanta, Georgia.",
+  "capitalisation": 17943429120,
+  "chiffre_affaires": 3987582976,
+  "ebitda": 867017984,
+  "resultat_net": 526116000,
+  "marge_nette": 0.13194,
+  "marge_operationnelle": 0.18459,
+  "croissance_ca": 0.062,
+  "croissance_bpa": -0.023,
+  "roe": 0.36004,
+  "cours_ref": 37.535,
+  "objectif": 39.17647,
+  "recommandation": "buy",
+  "nb_analystes": 17,
+  "dette_fp": 0.8096,
+  "per": 34.43578,
+  "per_prev": 30.486269,
+  "rendement_div": 0.020021943,
+  "beta": 0.684,
+  "devise_comptes": "USD"
+ }
+}
