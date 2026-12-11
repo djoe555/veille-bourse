@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Sainsbury's",
+  "url": "https://fr.wikipedia.org/wiki/Sainsbury%27s",
+  "description_courte": "chaîne britannique de supermarchés",
+  "langue": "fr",
+  "resume": "J. Sainsbury's Plc est la deuxième plus grande chaîne de supermarchés au Royaume-Uni, avec une part de 16,8 % du secteur des supermarchés britanniques. Elle est la troisième plus grande chaîne de supermarchés par revenu (18,911 milliards de livres en 2009), après Tesco et Asda.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Distribution alimentaire : 820 magasins et de 608 supermarchés implantés au Royaume Uni ; Prestations de services bancaires : vente de cartes de crédit, de produits d'assurance, de crédits personnels. La société holding, J Sainsbury plc, a trois filiales, Sainsbury's Supermarkets, Sainsbury's Convenience Stores (les supermarchés «Sainsbury's Local») et Sainsbury's Bank, une banque. Le siège social se retrouve à Holborn Circus, dans la City of London. Sainsbury's a aussi des intérêts de propriétés."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Grocery Stores",
+  "siege": "London, United Kingdom",
+  "effectif": 139087,
+  "site": "https://corporate.sainsburys.co.uk",
+  "dirigeant": "Mr. Simon John Roberts (CEO, Chairman of Operating Board & Director)",
+  "resume_en": "J Sainsbury plc, together with its subsidiaries, engages in the food, general merchandise and clothing retailing, and financial services activities in the United Kingdom. The company operates through Retail and Financial Services segments. It sells food, household, general merchandise, clothing, and fuel through convenience stores and supermarkets, as well as online channels. The company also provides banking and insurance services. It offers its products under the Sainsbury's, Argos, Habitat, Tu, Smart Charge, Nectar, Nectar360, and Sainsbury's Bank brand names. The company was founded in 1869 and is headquartered in London, the United Kingdom.",
+  "capitalisation": 6888472576,
+  "chiffre_affaires": 34293999616,
+  "ebitda": 1528999936,
+  "resultat_net": 436000000,
+  "marge_nette": 0.0021600001,
+  "marge_operationnelle": 0.02992,
+  "croissance_ca": 0.041,
+  "roe": 0.07335,
+  "cours_ref": 317.6,
+  "objectif": 365.714,
+  "recommandation": "hold",
+  "nb_analystes": 14,
+  "dette_fp": 1.15359,
+  "per": 16.71579,
+  "per_prev": 12.044447,
+  "rendement_div": 0.00042586258,
+  "beta": 0.96,
+  "devise_comptes": "GBP"
+ }
+}

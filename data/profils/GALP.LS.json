@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Galp Energia",
+  "url": "https://en.wikipedia.org/wiki/Galp_Energia",
+  "description_courte": "Portuguese petroleum company",
+  "langue": "en",
+  "resume": "Galp Energia, SGPS, S.A. is a Portuguese multinational energy corporation, headquartered in Lisbon, Portugal. Galp consists of more than 100 companies engaged in every aspect of the oil and natural gas supply, hydrocarbon exploration and production; refining, trading, logistics and retailing; co-generation and renewable energy. Galp was founded in 1999 through the merger of Petrogal, Gás de Portugal and Transgás. As of 2020, it is the largest oil and gas group in Portugal, where it distributes gas and sells petrol.",
+  "activites": [
+   {
+    "titre": "Operations",
+    "texte": "Galp Energia, SGPS, S.A. is organized into four business units, which include, Upstream, Refining & Midstream, Commercial, and Renewables & New Businesses. The company carries out these operations through four subsidiaries, including: Galp Energia E&P BV and its subsidiaries engage in the development, exploration and production of oil and gas and biofuels. Petróleos de Portugal - Petrogal, S.A. and its subsidiaries carry out activities in the area of crude oil refining and marketing. Galp Gas & Power SGPS, S.A. and its subsidiaries operate in the natural gas, electricity and renewable energy sectors. Galp Energia, S.A., a company that operates and integrates the corporate services."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas Integrated",
+  "siege": "Lisbon, Portugal",
+  "effectif": 6886,
+  "site": "https://www.galp.com",
+  "dirigeant": "Ms. Maria  Joao Carioca (Co-CEO, CFO & Vice-Chairman of the Board of Directors)",
+  "resume_en": "Galp Energia, SGPS, S.A. operates as an integrated energy operator in Portugal and internationally. The company operates through four segments: Upstream, Industrial & Midstream, Commercial, and Renewables. The Upstream segment engages in the exploration, development, and production of hydrocarbons primarily in Brazil, Mozambique, and Namibia. The Industrial & Midstream segment involved in refining and logistics business in Portugal, as well as is involved in activities related to oil products, carbon dioxide, gas, and power supply and trading activities. This segment also includes co-generation. The Commercial segment is involved in the areas of retail to final business-to-business and business to oil, gas, electric mobility, power and non-fuel products. The Renewables segment is involved in the renewables power generation and new businesses. In addition, the company engages in the reinsurance business. The company was formerly known as Galp  Petróleos e Gás de Portugal, SGPS, S.A. and changed its name to Galp Energia, SGPS, S.A. in September 2000. Galp Energia, SGPS, S.A. was incorporated in 1999 and is headquartered in Lisbon, Portugal.",
+  "capitalisation": 13621189632,
+  "chiffre_affaires": 24100999168,
+  "ebitda": 3979000064,
+  "resultat_net": 1031000000,
+  "marge_nette": 0.042779997,
+  "marge_operationnelle": 0.14568,
+  "croissance_ca": 0.509,
+  "croissance_bpa": -0.225,
+  "roe": 0.24595,
+  "cours_ref": 18.845,
+  "objectif": 23.73333,
+  "recommandation": "buy",
+  "nb_analystes": 18,
+  "dette_fp": 0.8408,
+  "per": 13.365248,
+  "per_prev": 7.832274,
+  "rendement_div": 0.035789475,
+  "beta": -0.021,
+  "devise_comptes": "EUR"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Intertek",
+  "url": "https://fr.wikipedia.org/wiki/Intertek",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Intertek Group plc est une entreprise multinationale d'inspection, de test physique et de certification dont le siège se situe à Londres au Royaume-Uni. Intertek est présente à la Bourse de Londres et fait partie de l'indice FTSE 100. L’entreprise se compose d’un réseau de plus de 44 000 employés répartis dans plus de 1000 laboratoires et bureaux à travers plus de 100 pays.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Centré autour de ses services de tests effectués dans les laboratoires, Intertek apporte des solutions « Qualité et Sécurité » à une large gamme d’industrie à travers le monde, telle que la construction, les produits de soins et beauté, le textile, l’alimentation, les produits électriques, le mobilier et les transports. Les tests peuvent être effectués sur de nombreux produits tels que des piles, des vêtements ou des produits chimiques."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Business Services",
+  "siege": "London, United Kingdom",
+  "effectif": 45425,
+  "site": "https://www.intertek.com",
+  "dirigeant": "Mr. Andre Pierre Joseph Lacroix (CEO & Director)",
+  "resume_en": "Intertek Group plc provides quality assurance solutions to various industries in the United Kingdom, the United States, China, Australia, and internationally. It operates through five segments: Consumer Products, Corporate Assurance, Health and Safety, Industry and Infrastructure, and World of Energy. The company offers quality assurance, testing, inspection, and certification services, including laboratory safety, quality and performance testing, accredited third-party management systems auditing and certification, technical inspection, second-party supplier auditing and supply chain solutions, sustainability data verification, process performance analysis and training, food safety testing, hygiene and safety audits, advisory and consulting, and validation services, as well as hardware, software, and cyber security solutions. It also provides asset performance management, analytical testing, non-destructive and materials testing, engineering, cargo and inventory inspection, analytical assessment, calibration, supply-chain traceability, and related research and technical services, as well as support services in product development, regulatory authorization, chemical testing, and production.",
+  "chiffre_affaires": 3530200064,
+  "ebitda": 789600000,
+  "resultat_net": 320100000,
+  "marge_nette": 0.090670004,
+  "marge_operationnelle": 0.17593999,
+  "croissance_ca": 0.059,
+  "croissance_bpa": -0.111,
+  "roe": 0.29943,
+  "cours_ref": 5895.0,
+  "objectif": 5937.909,
+  "recommandation": "hold",
+  "nb_analystes": 11,
+  "dette_fp": 1.7266,
+  "per": 28.756098,
+  "per_prev": 20.323452,
+  "rendement_div": 0.00018238781,
+  "beta": 1.002,
+  "devise_comptes": "GBP"
+ }
+}

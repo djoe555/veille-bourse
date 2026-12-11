@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Barry Callebaut",
+  "url": "https://fr.wikipedia.org/wiki/Barry_Callebaut",
+  "description_courte": "fabricant de chocolat belgo-suisse",
+  "langue": "fr",
+  "resume": "Barry Callebaut (SIX : BARN) est un fabricant belgo-suisse de chocolat dont le siège social est en Suisse, né de la fusion en 1996 par Klaus Johann Jacobs de la société belge Callebaut et de la société française Cacao Barry. En 2025, Barry Callebaut est considéré comme le principal grossiste du secteur chocolatier.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "vente de chocolat aux fabricants de produits alimentaires industriels. vente de cacao : marques Barry Callebaut, Bensdorp, Van Houten, Chadler, Delfi, Caprimo, Le Royal et Ögonblink. vente de chocolat aux artisans et aux utilisateurs professionnels de chocolat. vente aux artisans, aux chocolatiers, aux pâtissiers et aux boulangers."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Confectioners",
+  "siege": "Zurich, Switzerland",
+  "effectif": 13267,
+  "site": "https://www.barry-callebaut.com",
+  "dirigeant": "Mr. Hein M. A. Schumacher (Chief Executive Officer)",
+  "resume_en": "Barry Callebaut AG, together with its subsidiaries, engages in the manufacture and sale of chocolate and cocoa products in Western Europe, North America, Central and Eastern Europe, Latin America, and internationally. It operates in two segments, Global Chocolate and Global Cocoa. It offers chocolates, chips and chunks, cocoa, cacao fruit, fillings, coatings, nuts, decorations and inclusions, and food colorants, as well as beverage products for vending machines. The company is also involved in the sourcing of ingredients for chocolate production and cocoa-processing business, as well as offers dairy products and drinks, ice cream, and desserts. In addition, it provides centralized treasury and management services, captive reinsurance, research and development services, and conference and training services through CHOCOLATE ACADEMY centers. The company markets its products under the American Almond, Barry Callebaut, Cacao Barry, Cacaofruit, Callebaut, Caprimo, Carma, Dings Décor, Gertrude Hawk Ingredients, Mona Lisa, Van Houten, and Van Leer Chocolates brands. It serves food manufacturers and artisans, as well as professional users of chocolate, including chocolatiers, pastry chefs, bakers, hotels, restaurants and caterers. Barry Callebaut AG was founded in 1996 and is headquartered in Zurich, Switzerland.",
+  "capitalisation": 7228070400,
+  "chiffre_affaires": 12189572096,
+  "ebitda": 776270976,
+  "resultat_net": 157240000,
+  "marge_nette": 0.0128999995,
+  "marge_operationnelle": 0.04966,
+  "croissance_ca": -0.275,
+  "croissance_bpa": -0.561,
+  "roe": 0.05804,
+  "cours_ref": 1318.0,
+  "objectif": 1209.75,
+  "recommandation": "hold",
+  "nb_analystes": 12,
+  "dette_fp": 1.49362,
+  "per": 46.180798,
+  "per_prev": 20.41158,
+  "rendement_div": 0.022003034,
+  "beta": 0.084,
+  "devise_comptes": "CHF"
+ }
+}

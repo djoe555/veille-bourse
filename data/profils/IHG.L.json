@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "IHG Hotels & Resorts",
+  "url": "https://fr.wikipedia.org/wiki/IHG_Hotels_%26_Resorts",
+  "description_courte": "groupe hôteliers multinationales",
+  "langue": "fr",
+  "resume": "IHG (InterContinental Hotels Group) Hotels & Resorts est un groupe hôtelier multinational basé au Royaume-Uni dont les opérations comprennent plusieurs marques hôtelières. Le groupe gère 6 845 hôtels (septembre 2025) répartis entre ses marques Holiday Inn Express (3 190), Holiday Inn (1 234), Crowne Plaza (407), Candlewood Suites (384), Staybridge Suites (330), InterContinental (224), Hotel Indigo (158), Kimpton (75), Avid Hotels (73), voco (71), Six Senses (27), Even Hotels (31), Hualuxe (20), Regent (10), Vignette Collection (12), Iberostar Beachfront Resorts (50) et autres sous enseignes Garner, Atwell Suites, Ruby, ou sans marque propre. IHG est coté à la Bourse de Londres. Son siège est à Windsor.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Lodging",
+  "siege": "Windsor, United Kingdom",
+  "effectif": 13049,
+  "site": "https://www.ihgplc.com",
+  "dirigeant": "Mr. Elie Wajih Maalouf (CEO & Executive Director)",
+  "resume_en": "InterContinental Hotels Group PLC owns, manages, franchises, and leases hotels in the United Kingdom, the United States, and internationally. It operates hotels under the Six Senses, Regent, InterContinental Hotels & Resorts, Vignette Collection, Kimpton Hotel, Hotel Indigo, voco, Ruby, HUALUXE, Crowne Plaza, Iberostar Beachfront Resorts, EVEN Hotels, Holiday Inn Express, Holiday Inn, Garner, avid hotels, Atwell Suites, Staybridge Suites, IHG, Holiday Inn Club Vacations, and Candlewood Suites brand names. The company also provides IHG Rewards loyalty program. InterContinental Hotels Group PLC was formerly known as Six Continents PLC and changed its name to InterContinental Hotels Group PLC in June 2003. The company was founded in 1777 and is headquartered in Windsor, United Kingdom.",
+  "capitalisation": 26090676224,
+  "chiffre_affaires": 5328999936,
+  "ebitda": 1286000000,
+  "resultat_net": 714000000,
+  "marge_nette": 0.13397999,
+  "marge_operationnelle": 0.23663001,
+  "croissance_ca": 0.056,
+  "croissance_bpa": -0.054,
+  "cours_ref": 180.25,
+  "objectif": 173.78824,
+  "recommandation": "buy",
+  "nb_analystes": 17,
+  "per": 38.930885,
+  "per_prev": 27.827309,
+  "rendement_div": 0.010452924,
+  "beta": 0.938,
+  "devise_comptes": "USD"
+ }
+}

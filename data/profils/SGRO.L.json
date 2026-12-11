@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Segro",
+  "url": "https://en.wikipedia.org/wiki/Segro",
+  "description_courte": "British real estate company",
+  "langue": "en",
+  "resume": "SEGRO plc (formerly known as Slough Estates Group) is a British property investment and development company based in London, England. It develops and invests in property located in the United Kingdom and Continental Europe focusing on areas around cities and key transport hubs. The firm switched to Real Estate Investment Trust status when REITs were introduced in the United Kingdom in January 2007. The company is listed on the London Stock Exchange and is a constituent of the FTSE 100 Index.",
+  "activites": [
+   {
+    "titre": "Operations",
+    "texte": "Segro owns commercial and industrial properties in the UK, France, Czech Republic, Poland, Italy, the Netherlands, Spain and Germany. The company's portfolio (including joint venture assets) was valued at £16.0 billion at 31 December 2025. In Paris, Segro is developing a 75,000 square metre underground logistics centre close to the city centre for the \"Last Mile\" of logistics. Sites include: East Midlands Gateway Segro Park Dagenham Segro Park, Perivale Segro Park, Rainham Slough Trading Estate"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Industrial",
+  "siege": "London, United Kingdom",
+  "effectif": 463,
+  "site": "https://www.segro.com",
+  "dirigeant": "Mr. David John Rivers Sleath O.B.E. (CEO & Executive Director)",
+  "resume_en": "SEGRO Plc is a UK Real Estate Investment Trust (REIT), listed on the London Stock Exchange and Euronext Paris. The company owns, manages and develops modern warehousing, industrial property and data centres across the UK and seven other European countries, with a portfolio of 10.9 million square meters of space (117 million square feet) valued at 22.0 billion pounds. SEGRO's active approach to asset management and disciplined approach to capital allocation has created a portfolio of high-quality, sustainable buildings in some of Europe's largest cities and at key transport and digital infrastructure hubs. From big-box logistics to urban warehousing and data centres, SEGRO Plc creates the space that enables extraordinary things to happen. It provides the infrastructure of modern economies and everyday life, enabling efficient, low-carbon supply chains and digital connectivity across Europe, helping drive growth and job creation. This space supports a diverse customer base including retailers, manufacturers, logistics providers and technology companies. SEGRO Plc was incorporated in 1920 in United Kingdom.",
+  "capitalisation": 12439607296,
+  "chiffre_affaires": 745000000,
+  "ebitda": 533000000,
+  "resultat_net": 298000000,
+  "marge_nette": 0.4,
+  "marge_operationnelle": 0.69262004,
+  "croissance_ca": 0.054,
+  "roe": 0.02479,
+  "cours_ref": 919.4,
+  "objectif": 967.455,
+  "recommandation": "hold",
+  "nb_analystes": 11,
+  "dette_fp": 0.43744999999999995,
+  "per": 41.79091,
+  "per_prev": 22.679955,
+  "rendement_div": 0.0003393665,
+  "beta": 1.167,
+  "devise_comptes": "GBP"
+ }
+}

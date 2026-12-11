@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Geberit",
+  "url": "https://en.wikipedia.org/wiki/Geberit",
+  "description_courte": "Swiss plumbing parts manufacturer",
+  "langue": "en",
+  "resume": "Geberit is a Swiss multinational group specialized in manufacturing and supplying sanitary parts and related systems. It is a leader in its field in Europe with a global presence through its subsidiaries.",
+  "activites": [
+   {
+    "titre": "Product areas",
+    "texte": "==== Installation and Flushing Systems ==== Installation and Flushing Systems products comprise all sanitary installation technology and the broad range of flushing solutions for toilets and is divided into the two product lines Installation Systems and Cisterns & Mechanisms. ==== Piping Systems ==== Piping Systems products comprise all piping technology found in buildings for drinking water, heating, gas and other media and is divided into the product lines Building Drainage Systems and Supply Systems. ==== Bathroom Ceramics ==== Bathroom Ceramics products include bidets, toilets, washplace solutions (sinks), as well as commercial products such as coverplates for urinals and concealed cisterns."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Building Products & Equipment",
+  "siege": "Rapperswil-Jona, Switzerland",
+  "effectif": 11405,
+  "site": "https://www.geberit.com",
+  "dirigeant": "Dr. Christian  Buhl (Chairman of the Group Executive Board & CEO)",
+  "resume_en": "Geberit AG develops, produces, and distributes sanitary products and systems for the residential and commercial construction industry. It offers installation and flushing systems, such as installation technology and flushing systems for toilets, including cisterns and interior fittings; and piping systems comprising building drainage and supply systems, as well as piping technology for use in buildings for drinking water, heating, gas, and other media. The company also provides bathroom system products that include bathroom ceramics, furniture, showers, bathtubs, taps and controls, and shower toilets. It operates in Germany, Switzerland, Benelux, Italy, Austria, Central Europe, Western Europe, Northern Europe, Eastern Europe, the United States, the Middle East, Africa, Far East, and the Pacific. The company sells its products to wholesalers, plumbers, architects, and sanitary engineers under the Geberit brand name. Geberit AG was founded in 1874 and is headquartered in Rapperswil-Jona, Switzerland.",
+  "capitalisation": 18625495040,
+  "chiffre_affaires": 3250099968,
+  "ebitda": 933699968,
+  "resultat_net": 632899968,
+  "marge_nette": 0.19473,
+  "marge_operationnelle": 0.24372,
+  "croissance_ca": 0.053,
+  "croissance_bpa": 0.087,
+  "cours_ref": 575.6,
+  "objectif": 582.5625,
+  "recommandation": "hold",
+  "nb_analystes": 16,
+  "dette_fp": 1.34428,
+  "per": 30.665955,
+  "per_prev": 27.470573,
+  "rendement_div": 0.0,
+  "beta": 1.015,
+  "devise_comptes": "CHF"
+ }
+}

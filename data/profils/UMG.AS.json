@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Universal Music France",
+  "url": "https://fr.wikipedia.org/wiki/Universal_Music_France",
+  "description_courte": "filiale du groupe Universal Music",
+  "langue": "fr",
+  "resume": "Universal Music France est une entreprise française de l'industrie musicale créée le 1er décembre 1997. Filiale française de la major américaine Universal Music Group, elle est dirigée par Olivier Nusse. Universal Music France compte à son répertoire les plus grands artistes locaux et internationaux, couvrant tous les genres musicaux : pop, urbaine, variété, électro, jazz et classique.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Communication Services",
+  "industrie": "Entertainment",
+  "siege": "Hilversum, Netherlands",
+  "site": "https://www.universalmusic.com",
+  "dirigeant": "Sir Lucian  Grainge CBE (Chairman & CEO)",
+  "resume_en": "Universal Music Group N.V. operates as a music company worldwide. The company operates through Recorded Music, Music Publishing, and Merchandising & Other segments. Its Recorded Music segment discovers and develops recording artists, as well as licenses, markets, promotes, distributes, and sells their music across various formats and platforms; and engages in the live events, sponsorship, film, and television operations. The Music Publishing segment discovers and develops songwriters, as well as owns and administers the copyright for musical compositions used in recordings, public performances, and related uses, such as films and advertisements. Its Merchandising & Other segment produces and sells artist and other branded products through various sales channels, including fashion retail, concert touring, and online, as well as offers brand rights management services. Universal Music Group N.V. was incorporated in 2020 and is headquartered in Hilversum, the Netherlands.",
+  "capitalisation": 31019132928,
+  "chiffre_affaires": 12819999744,
+  "ebitda": 2206000128,
+  "resultat_net": 323000000,
+  "marge_nette": 0.0252,
+  "marge_operationnelle": 0.161,
+  "croissance_ca": 0.053,
+  "croissance_bpa": -0.844,
+  "roe": 0.076680005,
+  "cours_ref": 17.25,
+  "objectif": 21.26667,
+  "recommandation": "buy",
+  "nb_analystes": 21,
+  "dette_fp": 1.5230299999999999,
+  "per": 95.83333,
+  "per_prev": 15.7025175,
+  "rendement_div": 0.016152294,
+  "beta": 0.749,
+  "devise_comptes": "EUR"
+ }
+}

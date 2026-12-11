@@ -1,0 +1,52 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Imperial Brands",
+  "url": "https://fr.wikipedia.org/wiki/Imperial_Brands",
+  "description_courte": "entreprise britannique",
+  "langue": "fr",
+  "resume": "Imperial Brands, précédemment Imperial Tobacco, est l’un des cinq grands groupes de tabac internationaux et le principal fabricant de tabac au Royaume-Uni. Il fabrique et commercialise une large gamme de cigarettes, tabacs à rouler, cigares, papiers et tubes. Le groupe a racheté l’allemand Reemtsma Cigarettenfabriken en 2002, le franco-espagnol Altadis en 2008, et une partie de Lorillard en 2015. Imperial Tobacco Group est coté à la Bourse de Londres.",
+  "activites": [
+   {
+    "titre": "Autres produits",
+    "texte": "Tabac à rouler et feuilles à cigarettes : Fortuna Drum Amsterdamer Rizla+ Golden Virginia Skruf Gold Leaf Cigares et cigarillos : Cohiba Dux Montecristo Fleur de Savane Niñas Pléiades Fleur de Copan Guantanamera Vegafina José L. Piedra"
+   },
+   {
+    "titre": "Filiales",
+    "texte": "Société d'exploitation industrielle des tabacs et des allumettes (Seita) Reemtsma Société ivoirienne de tabac (SITAB) Société centrafricaine de cigarettes (SOCACIG) Manufacture burkinabe de cigarettes (MABUCIG) Société marocaine des tabacs Manufacture des cigarettes du Tchad Société nationale de tabacs et allumettes du Mali (SONATAM)"
+   },
+   {
+    "titre": "Activité de lobbying auprès des institutions de l'Union européenne",
+    "texte": "Imperial Tobacco est inscrit depuis 2011 au registre de transparence des représentants d'intérêts auprès de la Commission européenne. Le groupe déclare en 2022 pour cette activité quatre collaborateurs et des dépenses d'un montant compris entre 600 000 et 700 000 euros."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Tobacco",
+  "siege": "Bristol, United Kingdom",
+  "effectif": 25300,
+  "site": "https://www.imperialbrandsplc.com",
+  "dirigeant": "Mr. Lukas Jean-Baptiste Paravicini (CEO & Executive Director)",
+  "resume_en": "Imperial Brands PLC, together with its subsidiaries, manufactures, imports, markets, and sells tobacco and tobacco-related products in Europe, the Americas, Africa, the Asia, Australasia, and internationally. It offers a range of cigarettes, tobacco accessories, vapour, heated tobacco, and oral nicotine. The company sells its products under various brands, including JPS, Davidoff, Gauloises, West, Winston, Kool, Lambert & Butler, Fortuna, Nobel, News, Backwoods, Champion, Golden Virginia, FINE, Rizla, Blu, Pulze, Skruf, Black Buffalo, Helwit, and Zone. In addition, it engages in the distribution of tobacco and NGP products for tobacco and NGP product manufacturers; and various non-tobacco and NGP products and services, as well as owns the trademarks; and retails its products. Furthermore, the company is involved in research and development of e-vapour products. The company was formerly known as Imperial Tobacco Group PLC and changed its name to Imperial Brands PLC in February 2016. Imperial Brands PLC was founded in 1636 and is based in Bristol, the United Kingdom.",
+  "capitalisation": 26517071872,
+  "chiffre_affaires": 19662000128,
+  "ebitda": 4296000000,
+  "resultat_net": 1896999936,
+  "marge_nette": 0.09648,
+  "marge_operationnelle": 0.19153999,
+  "croissance_ca": 0.025,
+  "croissance_bpa": 0.195,
+  "roe": 0.40858,
+  "cours_ref": 3552.0,
+  "objectif": 3250.0,
+  "recommandation": "hold",
+  "nb_analystes": 7,
+  "dette_fp": 2.42478,
+  "per": 15.050848,
+  "per_prev": 8.946788,
+  "rendement_div": 0.00047371414,
+  "beta": 0.056,
+  "devise_comptes": "GBP"
+ }
+}

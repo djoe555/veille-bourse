@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Autotrader Group",
+  "url": "https://en.wikipedia.org/wiki/Autotrader_Group",
+  "description_courte": "Classified advertising business",
+  "langue": "en",
+  "resume": "Autotrader Group plc, commonly known as Autotrader, is a British automotive online marketplace and classified advertising business. Autotrader is listed on the London Stock Exchange trading under the ticker symbol AUTO, and is a constituent of the FTSE 100 Index.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Communication Services",
+  "industrie": "Internet Content & Information",
+  "siege": "Manchester, United Kingdom",
+  "effectif": 1203,
+  "site": "https://plc.autotrader.co.uk",
+  "dirigeant": "Mr. Nathan James Coe (CEO & Executive Director)",
+  "resume_en": "Autotrader Group plc operates an automotive platform in the United Kingdom. The company operates through Autotrader and Autorama segments. It provides vehicle advertisement on its websites for private sellers, as well as insurance and loan finance products to consumers; and display advertising on its websites for manufacturers and their advertising agencies. The company also sells new vehicles and accessories; and facilitates the lease of new vehicles. It offers its products to retailers, home traders, and logistics customers. The company was formerly known as Auto Trader Group plc and changed its name to Autotrader Group plc in January 2026. The company was founded in 1977 and is headquartered in Manchester, the United Kingdom.",
+  "capitalisation": 4316456960,
+  "chiffre_affaires": 620000000,
+  "ebitda": 403700000,
+  "resultat_net": 286600000,
+  "marge_nette": 0.46226,
+  "marge_operationnelle": 0.62387,
+  "croissance_ca": -0.014,
+  "croissance_bpa": 0.049,
+  "roe": 0.72594,
+  "cours_ref": 571.8,
+  "objectif": 605.684,
+  "recommandation": "hold",
+  "nb_analystes": 19,
+  "dette_fp": 1.6653399999999998,
+  "per": 16.337143,
+  "per_prev": 13.205847,
+  "rendement_div": 0.00020761245,
+  "beta": 0.801,
+  "devise_comptes": "GBP"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Diageo",
+  "url": "https://fr.wikipedia.org/wiki/Diageo",
+  "description_courte": "entreprise britannique",
+  "langue": "fr",
+  "resume": "Diageo est une entreprise britannique fondée en décembre 1997 par la fusion de Grand Metropolitan et Guinness. Le groupe Diageo est spécialisé dans la fabrication et la commercialisation de vins, bières et spiritueux. Côté en bourse, il dispose de plusieurs marques comme Johnnie Walker, Guinness, Tanqueray ou Smirnoff. En chiffre d'affaires, Diageo est le numéro 1 mondial des spiritueux, se positionnant devant le français Pernod Ricard. Son siège est basé à Londres.",
+  "activites": [
+   {
+    "titre": "Marques de Diageo",
+    "texte": "Quelques marques : Bière : Guinness, Smithwick's, Harp, Kilkenny ; Bourbon : Bulleit ; Gin : Gordon's, Tanqueray, Pirate Island Geem, Jinzu gin ; Aviation American Gin Rhum : Captain Morgan, Bundaberg, Don Papa ; Tequila : Don Julio, José Cuervo ; Casamigos ; Vodka : Smirnoff, Cîroc ; Whisky États-Unis : George Dickel ; Whisky canadien : Crown Royal, VO ; Whisky écossais : Johnnie Walker, J&B, Bell's, Blair Athol, Caol Ila, Cardhu, Knockando, Glen Elgin, Clynelish, Cragganmore, Dalwhinnie, Glenkinchie, Glen Ord, Lagavulin, Oban, Royal Lochnagar et Talisker. Alcools divers : Baileys, Archers, Pimm's, Goldschläger ;"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Beverages - Wineries & Distilleries",
+  "siege": "London, United Kingdom",
+  "effectif": 27972,
+  "site": "https://www.diageo.com",
+  "dirigeant": "Sir David John Lewis (CEO & Executive Director)",
+  "resume_en": "Diageo plc, together with its subsidiaries, engages in the production, marketing, and distribution of alcoholic beverages in North America, Europe, the Asia Pacific, Latin America and Caribbean, and Africa. It offers beer, scotch, gin, vodka, rum, liqueur, raki, wine, cachaça, tequila, brandy, and Chinese white spirit beverages, as well as Irish, Canadian, Chinese US, and Indian whisky. The company also provides ready-to-drink and non-alcoholic beverages. Its principal brands include Johnnie Walker, Don Julio, Guinness, Crown Royal, Smirnoff, Baileys, Captain Morgan, Buchanan's, Casamigos, Shui Jing Fang, and McDowell's. The company was formerly known as Guinness plc and changed its name to Diageo plc in February 1998. The company was incorporated in 1886 and is headquartered in London, the United Kingdom.",
+  "capitalisation": 44047831040,
+  "chiffre_affaires": 19643000832,
+  "ebitda": 6429000192,
+  "resultat_net": 1736999936,
+  "marge_nette": 0.08843,
+  "marge_operationnelle": 0.29303,
+  "croissance_ca": -0.017,
+  "roe": 0.14985,
+  "cours_ref": 1980.0,
+  "objectif": 2149.756,
+  "recommandation": "buy",
+  "nb_analystes": 22,
+  "dette_fp": 1.71345,
+  "per": 34.13793,
+  "per_prev": 15.09051,
+  "rendement_div": 0.00024975024,
+  "beta": 0.329,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "ABB (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/ABB_(entreprise)",
+  "description_courte": "entreprise",
+  "langue": "fr",
+  "resume": "ABB (sigle d’ASEA Brown Boveri) est une entreprise suédo-suisse dont le siège social est basé à Västerås, en Suède, et à Zurich, en Suisse. Elle est spécialisée dans les technologies de l’énergie et de l’automatisme. Présente dans près de 100 pays, avec environ 110 000 collaborateurs (2017) et un chiffre d'affaires de 33,8 milliards de dollars US (2016), ABB est un important conglomérat. Le groupe est classé 314e au classement Fortune Global 500 en 2017. Jusqu'à la vente de la division électricité en 2020, ABB était le premier employeur industriel de Suisse.",
+  "activites": [
+   {
+    "titre": "Activités et produits",
+    "texte": "ABB est le plus grand constructeur de réseaux électriques au monde et est actif dans de nombreux secteurs. Ses cœurs de métier initiaux étaient les technologies de l'énergie et de l'automation. La société est constituée en quatre divisions, elles-mêmes subdivisées en unités d'affaires (business units/BU) et sert les marchés des industries de process et manufacturières, des infrastructures et du résidentiel. ABB a connu une réorganisation en janvier 2010."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Electrical Equipment & Parts",
+  "siege": "Zurich, Switzerland",
+  "effectif": 115300,
+  "site": "https://www.abb.com",
+  "dirigeant": "Mr. Morten  Wierod (Chief Executive Officer)",
+  "resume_en": "ABB Ltd provides electrification, motion, and automation solutions and products for customers in utilities, industry and transport, and infrastructure in Europe, the Americas, Asia, the Middle East, and Africa. The company operates through Electrification, Motion, and Automation segments. Its Electrification segment offers renewable power solutions, modular substation packages, distribution automation products, switchboards and panelboards, switchgears, UPS solutions, circuit breakers, measuring and sensing devices, control products, wiring accessories, enclosures and cabling systems, and intelligent home and building solutions. The company's Motion segment designs, manufactures, and sells drives, motors, generators, and traction converters that are driving the low-carbon future for industries, cities, infrastructure, and transportation. The company's Automation segment offers industry-specific, integrated automation, electrification and digital solutions, as well as lifecycle services for the process, hybrid and marine industries. This segment also provides control technologies; process, machine and factory automation; industrial software; advanced analytics; sensing and measurement technology; and marine propulsion systems; services such as remote monitoring, preventive maintenance, asset performance management, emission monitoring and cybersecurity.",
+  "capitalisation": 125078208512,
+  "chiffre_affaires": 36962000896,
+  "ebitda": 7369999872,
+  "resultat_net": 5025999872,
+  "marge_nette": 0.13552,
+  "marge_operationnelle": 0.17686,
+  "croissance_ca": 0.143,
+  "croissance_bpa": -0.013,
+  "roe": 0.31301,
+  "cours_ref": 69.36,
+  "objectif": 83.56017,
+  "recommandation": "hold",
+  "nb_analystes": 28,
+  "dette_fp": 0.508,
+  "per": 31.384615,
+  "per_prev": 22.82561,
+  "rendement_div": 0.017025862,
+  "beta": 1.054,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Sage (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Sage_(entreprise)",
+  "description_courte": "entreprise multinationale britannique de logiciels de comptabilité d'entreprise",
+  "langue": "fr",
+  "resume": "Sage est une société multinationale éditrice de logiciels de gestion pour les TPE, PME, ETI, grandes entreprises et les experts-comptables, dont le siège social se situe à Newcastle, Royaume-Uni. Sage est coté à la bourse de Londres au sein de l'indice FTSE 100. En 2010, Sage est le troisième éditeur européen de progiciel de gestion intégré (PGI ou ERP en anglais), derrière l'allemand SAP et le français Dassault Systèmes et devant les Allemands Software AG et DATEV. Forrester donne le même classement dans son étude The State of ERP in 2011 publiée en mai 2011. Cette étude propose le classement des éditeurs d’ERP par chiffre d’affaires sur leurs solutions ERP. Sage est présent dans 24 pays et ses solutions sont distribuées au sein de 160 pays.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Application",
+  "siege": "Newcastle upon Tyne, United Kingdom",
+  "effectif": 11511,
+  "site": "https://www.sage.com",
+  "dirigeant": "Mr. Stephen  Hare ACA, B.A., B.Com (CEO & Executive Director)",
+  "resume_en": "The Sage Group plc, together with its subsidiaries, offers technology solutions and services for small and medium businesses in the United States, the United Kingdom, France, and internationally. It offers Sage Intacct, a cloud accounting and financial management software for mid-sized and growing businesses; Sage People, an integrated HR and Payroll solution; Sage 200, a scalable management solution; Sage CRM, manage every customer relationship; Sage X3, a flexible, intuitive, and tailored business solution; Sage Accounting, a cloud software for managing invoicing, cash flow, tax, and more, from anywhere, ideal for small businesses; Sage Payroll for start-ups and small businesses manage their payroll; and Sage HR for small and mid-sized businesses for record management, leave management, staff scheduling, and expenses services. The company also provides Sage 50 accounts, that manage accounting, inventory, and payments, as well as Sage 50 payroll. Additionally, it offers Sage Expenses, an expense management solution that automates the entire expense process from mobile receipt capture to posted and reimbursement, saving time, and reducing admin for small businesses in Spain. The Sage Group plc was formerly known as Ployfinal Public Limited Company and changed its name to The Sage Group plc in September 1988. The company was founded in 1981 and is based in Newcastle upon Tyne, United Kingdom.",
+  "capitalisation": 10370961408,
+  "chiffre_affaires": 2783000064,
+  "ebitda": 669000000,
+  "resultat_net": 401000000,
+  "marge_nette": 0.14409,
+  "marge_operationnelle": 0.22853,
+  "croissance_ca": 0.117,
+  "croissance_bpa": 0.162,
+  "roe": 0.71162003,
+  "cours_ref": 1151.5,
+  "objectif": 1271.842,
+  "recommandation": "buy",
+  "nb_analystes": 19,
+  "dette_fp": 4.92875,
+  "per": 26.77907,
+  "per_prev": 17.464699,
+  "rendement_div": 0.00019932432,
+  "beta": 0.374,
+  "devise_comptes": "GBP"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Banco Comercial Português",
+  "url": "https://fr.wikipedia.org/wiki/Banco_Comercial_Portugu%C3%AAs",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Banco Comercial Português (BCP) est une banque portugaise membre de l'indice PSI-20 et du Next 150. Elle est présente au Portugal sous le nom de Millenium BCP et en Belgique et au Luxembourg sous le nom de Banque BCP. Elle est aussi présente dans d'autres pays. Elle est cotée en bourse Euronext (code BCP).",
+  "activites": [
+   {
+    "titre": "Produits et services",
+    "texte": "La Banque BCP dispose d’une offre de produits et de services diversifiée allant des traditionnels dépôts et crédit, notamment immobilier, à la vente de cartes de crédit, au cross-selling amplifié avec le Groupe BPCE, et aux produits issus du partenariat bancassurance."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "Porto, Portugal",
+  "effectif": 15543,
+  "site": "https://www.millenniumbcp.pt",
+  "dirigeant": "Mr. Miguel Maya Dias Pinheiro (3rd Executive Vice Chairman, CEO & Member of Board for Strategic Board)",
+  "resume_en": "Banco Comercial Português, S.A. engages in the provision of various banking and financial products and services in Portugal and internationally. The company operates through Retail Banking; Companies and Corporate; Private Banking; International Business, and Other segments. It offers a range of financial products and services, including current accounts, payment systems, savings and investment products, private banking, asset management, and investment banking services, such as mortgage loans, personal loans, commercial banking, leasing, factoring, insurance, and other products. The company is also involved in the provision of investment fund and real estate management, e-commerce, web portal, leasing, consulting, brokerage, marketing, and real estate investment fund management services; and internet, telephone, and mobile banking services as well as buying and selling real estate. In addition, it offers credit, debit, and prepaid cards; personal, mortgage, car loan, and salary loan; health, car, life, travel, personal accident, home, pet, work accident, payment protection, and transportation and repatriation insurance; retirement services; structured products, discretionary management, investment funds, and other technology and services. Further, the company provides short, medium, and long term financing solutions; internacional operations financing; and treasury services. Banco Comercial Português, S.A. was incorporated in 1985 and is based in Porto, Portugal.",
+  "capitalisation": 15580556288,
+  "chiffre_affaires": 3737850880,
+  "resultat_net": 1083932032,
+  "marge_nette": 0.29868,
+  "marge_operationnelle": 0.57698,
+  "croissance_ca": 0.082,
+  "croissance_bpa": 0.205,
+  "roe": 0.14074999,
+  "cours_ref": 1.079,
+  "objectif": 1.25737,
+  "recommandation": "buy",
+  "nb_analystes": 19,
+  "per": 17.983334,
+  "per_prev": 11.036105,
+  "rendement_div": 0.030937217,
+  "beta": 0.83,
+  "devise_comptes": "EUR"
+ }
+}

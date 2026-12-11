@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Lloyds Banking Group",
+  "url": "https://fr.wikipedia.org/wiki/Lloyds_Banking_Group",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Lloyds Banking Group, anciennement Lloyds TSB, est un groupe bancaire britannique né de la fusion des activités de la Lloyds TSB et de la Halifax-Bank of Scotland, alors proche de la faillite provoquée par son enlisement dans la crise des subprimes. Tout comme pour la Royal Bank of Scotland, le gouvernement avait alors décidé la nationalisation partielle du groupe pour sauver le système bancaire du pays, injectant 37 milliards de livres (45 milliards d'euros) dans cette opération. Petit à petit, l'Etat a revendu ses parts: sa participation a baissé de 41 % en 2008 à 19 % en juin 2015.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "London, United Kingdom",
+  "effectif": 60061,
+  "site": "https://www.lloydsbankinggroup.com",
+  "dirigeant": "Mr. Charles Alan Nunn (Group Chief Executive & Executive Director)",
+  "resume_en": "Lloyds Banking Group plc, together with its subsidiaries, provides a range of banking and financial products and services for retail and commercial customers in the United Kingdom. It operates in three segments: Retail; Commercial Banking; and Insurance, Pensions and Investments. The Retail segment offers a range of financial service products, including current accounts, savings, mortgages, credit cards, unsecured loans, motor finance, and leasing solutions to personal customers. Its Commercial Banking segment provides lending, transactional banking, working capital management, debt financing, and risk management services to small and medium businesses, corporates, and institutions. The Insurance, Pensions and Investments segment offers insurance, investment, and pension management products and services. It also provides life assurance; and digital banking services. The company offers its products and services under the Lloyds Bank, Halifax, Bank of Scotland, Scottish Widows, MBNA, Schroders Personal Wealth, Black Horse, Lex Autolease, Birmingham Midshires, LDC, AMC, Embark Group, Lloyds Living, Cavendish Online, Tusker, and HGP brands. The company was formerly known as Lloyds TSB Group plc and changed its name to Lloyds Banking Group plc in January 2009. Lloyds Banking Group plc was founded in 1695 and is headquartered in London, the United Kingdom.",
+  "capitalisation": 52990144512,
+  "chiffre_affaires": 20152000512,
+  "resultat_net": 5736000000,
+  "marge_nette": 0.30607,
+  "marge_operationnelle": 0.42944,
+  "croissance_ca": 0.098,
+  "croissance_bpa": 1.647,
+  "roe": 0.13689,
+  "cours_ref": 93.42,
+  "objectif": 114.9,
+  "recommandation": "buy",
+  "nb_analystes": 20,
+  "per": 9.342,
+  "per_prev": 8.289999,
+  "rendement_div": 0.00042025634,
+  "beta": 0.91,
+  "devise_comptes": "GBP"
+ }
+}

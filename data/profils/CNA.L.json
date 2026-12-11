@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Centrica",
+  "url": "https://fr.wikipedia.org/wiki/Centrica",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Centrica Plc (LSE : CNA) est une entreprise britannique du secteur énergétique fondée en 1997. L'entreprise a son siège social à Windsor, Royaume-Uni. Elle est cotée à la Bourse de Londres et fait partie du FTSE 100.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "L'entreprise est le premier fournisseur de gaz naturel au Royaume-Uni, sous la marque British Gas. Centrica est également un important producteur de gaz au Royaume-Uni, produisant à elle seule 29 % des besoins en gaz du pays. Elle figure parmi les principaux fournisseurs d'électricité de Grande-Bretagne et possède sept centrales électriques d'une capacité totale de 3 420 MW. L'entreprise a des activités d'exploration et de production en Norvège, en Égypte, au Nigeria et à Trinité-et-Tobago. Depuis quelques années, la société a diversifié ses activités de production d'énergie et investi dans les énergies renouvelables. Elle possède ainsi le parc éolien de Race Bank, un site de production offshore en Mer du Nord. Centrica est propriétaire à 100 % de Direct Energy, une importante entreprise nord-américaine dont le siège social à Toronto au Canada, également dans le secteur énergétique."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Independent Power Producers",
+  "siege": "Windsor, United Kingdom",
+  "effectif": 21529,
+  "site": "https://www.centrica.com",
+  "dirigeant": "Mr. Christopher Michael O'Shea (Group Chief Executive & Executive Director)",
+  "resume_en": "Centrica plc operates as an integrated energy company in the United Kingdom, Ireland, Scandinavia, North America, and internationally. The company operates through British Gas Services & Solutions, British Gas Energy, Centrica Business Solutions, Bord Gáis Energy, Energy Marketing & Trading, and Upstream segments. It supplies gas and electricity to residential, commercial, industrial customers, and small businesses, as well as offers energy-related services; and generates power from nuclear assets. The company also provides installation, repair, and maintenance services for domestic central heating, plumbing and drains, electrical appliances; and heating, ventilation, and air conditioning systems, as well as offers breakdown services. In addition, it is involved in the procurement, trading, and optimization of energy; procurement and sale of LNG; and supply of energy efficiency solutions and technologies. Further, the company produces and processes gas and oil; develops new fields to maintain reserves; constructs, owns, and exploits infrastructure; and engages in the social enterprise investment fund activities. Additionally, it provides vehicle leasing, commercial, and insurance services, as well as energy management products and services; constructs battery storage; builds solar farm and connects to grid; and operates a gas storage and franchise network. The company was formerly known as Yieldtop plc and changed its name to Centrica plc in December 1996.",
+  "capitalisation": 7439195136,
+  "chiffre_affaires": 19548999680,
+  "ebitda": 4646000128,
+  "resultat_net": 711000000,
+  "marge_nette": 0.03637,
+  "marge_operationnelle": 0.23111,
+  "croissance_ca": 0.006,
+  "roe": 0.19869,
+  "cours_ref": 164.25,
+  "objectif": 208.99998,
+  "recommandation": "buy",
+  "nb_analystes": 13,
+  "dette_fp": 0.74075,
+  "per": 10.265626,
+  "per_prev": 12.445067,
+  "rendement_div": 0.0003544776,
+  "beta": 0.4,
+  "devise_comptes": "GBP"
+ }
+}

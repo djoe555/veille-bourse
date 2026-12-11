@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Informa",
+  "url": "https://fr.wikipedia.org/wiki/Informa",
+  "description_courte": "entreprise d'édition scientifique et professionnelle",
+  "langue": "fr",
+  "resume": "Informa est une entreprise multinationale enregistrée à Jersey, spécialisée dans l'édition scientifique et professionnelle, ainsi que dans la formation continue et l'événementiel managérial. Elle est présente dans 43 pays et compte 8 500 employés. Informa est cotée à la bourse de Londres et est présente dans le FTSE 250. Elle a son siège à Zoug, en Suisse.",
+  "activites": [
+   {
+    "titre": "Filiales",
+    "texte": "Parmi ses filiales, l'on compte : Taylor & Francis Lloyd's List Institute for International Research Monaco Yacht Show AchieveGlobal"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Communication Services",
+  "industrie": "Publishing",
+  "siege": "London, United Kingdom",
+  "effectif": 14052,
+  "site": "https://www.informa.com",
+  "dirigeant": "Lord Stephen Andrew Carter CBE (Group Chief Executive & Executive Director)",
+  "resume_en": "Informa plc operates as an international events, digital services, and academic research company in the United Kingdom, Continental Europe, North America, China, and internationally. It operates through five segments: Informa Markets, Informa Connect, Informa Festivals, Taylor & Francis, and Infroma TechTarget. The Informa Markets segment enable buyers, sellers, and decision makers to meet, discover, and showcase new products in various specialist markets, as well as delivers live events, including annual business-to-business exhibitions, specialist content, and services that help buyers and suppliers connect digitally comprising lead and demand generation solutions. Its Informa Connect segment delivers digital content; and creates content-led live and on demand events and experiences for professionals in finance, life sciences, foodservice, and other specialist markets through in-person, live, and online platforms that enables businesses and professionals to meet, network, discuss, and learn. Informa Festivals segment engages in experience-led B2B events. The Informa TechTarget segment provides B2B data and market access services. Its Taylor & Francis segment curates and publishes applied academic research, learning, and championing communities of academics, researchers, experts, and knowledge makers in science, technology and medicine, and humanities and social sciences fields in pay-to-publish and pay-to-read, open research, and advanced learning formats.",
+  "capitalisation": 12086146048,
+  "chiffre_affaires": 4069299968,
+  "ebitda": 1110099968,
+  "resultat_net": 221100000,
+  "marge_nette": 0.054330003,
+  "marge_operationnelle": 0.18595,
+  "croissance_ca": 0.014,
+  "roe": 0.045029998,
+  "cours_ref": 889.6,
+  "objectif": 1089.333,
+  "recommandation": "buy",
+  "nb_analystes": 15,
+  "dette_fp": 0.54244,
+  "per": 52.32941,
+  "per_prev": 13.547551,
+  "rendement_div": 0.00024861877,
+  "beta": 0.676,
+  "devise_comptes": "GBP"
+ }
+}

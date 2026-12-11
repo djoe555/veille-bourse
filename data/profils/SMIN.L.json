@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Smiths Group",
+  "url": "https://fr.wikipedia.org/wiki/Smiths_Group",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Smiths Group est une entreprise britannique faisant partie de l'indice FTSE 100.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Industrial Machinery",
+  "siege": "London, United Kingdom",
+  "effectif": 10435,
+  "site": "https://www.smiths.com",
+  "dirigeant": "Mr. Roland Henry Clyne Carter (CEO & Director)",
+  "resume_en": "Smiths Group plc operates as an industrial engineering company in Americas, Europe, the Asia Pacific, and internationally. The company operates through two segments, John Crane and Flex-Tek. Its John Crane business offers mechanical seals, seal support systems, power transmission couplings, and specialized filtration systems. The Flex-Tek business offers engineered components, flexible hosing, and rigid tubing that heat and move fluids and gases. It serves energy, process industries, aerospace, construction, and other markets. The company was formerly known as Smiths Industries and changed its name to Smiths Group plc in 2000. Smiths Group plc was founded in 1851 and is headquartered in London, the United Kingdom.",
+  "capitalisation": 7409666560,
+  "chiffre_affaires": 1936999936,
+  "ebitda": 436000000,
+  "resultat_net": 155000000,
+  "marge_nette": 1.01704,
+  "marge_operationnelle": 0.19153,
+  "croissance_ca": 0.049,
+  "croissance_bpa": 15.501,
+  "roe": 0.06731,
+  "cours_ref": 2783.0,
+  "objectif": 2954.667,
+  "recommandation": "buy",
+  "nb_analystes": 15,
+  "dette_fp": 0.47063000000000005,
+  "per": 56.795918,
+  "per_prev": 19.380493,
+  "rendement_div": 0.00017168141,
+  "beta": 0.772,
+  "devise_comptes": "GBP"
+ }
+}

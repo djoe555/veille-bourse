@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Land Securities Group",
+  "url": "https://fr.wikipedia.org/wiki/Land_Securities_Group",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Land Securities Group plc est une société britannique d'investissement et de développement immobilier basée à Londres. Elle possède un parc immobilier du Royaume-Uni et est implantée à Londres, Birmingham, Canterbury, Bristol ou York. Elle est représentée aux bourses de Londres et de Francfort et est une des composantes de l'indice FTSE 100 Index.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Le cœur des investissements de \"Land Securities\" repose sur le marché des bureaux, surtout situés dans le centre de Londres, mais le Groupe gère également des espaces commerciaux, des entrepôts, des établissements industriels, des supermarchés et des bâtiments dits résidentiels (clientèle de particuliers). La société possède une division, Urban Community Development, qui s'intéresse à des projets à long terme tel Kent Thameside et une autre spécialisé dans l'outsourcing immobilier, LS Trillium."
+   },
+   {
+    "titre": "Ventes par activité",
+    "texte": "Services de gestion immobilière : 54 % Loyers : 35 % Charges d'administration : 4 % Ventes de biens immobiliers : 3,5 % Divers : 3,5 % Données au 31 mars 2004 Services de gestion immobilière : 50 % Loyers : 28 % Charges d'administration : 4 % Ventes de biens immobiliers : 8 % Divers : 10 % Données au 31 mars 2006"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Diversified",
+  "siege": "London, United Kingdom",
+  "effectif": 700,
+  "site": "https://www.landsec.com/en",
+  "dirigeant": "Mr. Mark Christopher Allan (CEO & Executive Director)",
+  "resume_en": "Land Securities Group Plc identify and shape places that create opportunities, enhance quality of life, and bring joy to the people connected to them. This is how the firm created the leading portfolio of urban places in UK and one of the largest real estate companies in Europe. The firm's 11 billion pounds portfolio is built around premium workplaces, is the country pre-eminent retail platform, and a residential pipeline that will redefine urban life. The firm honed this ability over 80 years. Spotting the opportunities, building the partnerships, and continually adapting to shape the places that meet the needs of a changing world. Land Securities Group Plc was incorporated in 1995 in United Kingdom.",
+  "capitalisation": 5762223104,
+  "chiffre_affaires": 904000000,
+  "ebitda": 454000000,
+  "resultat_net": 490000000,
+  "marge_nette": 0.54204,
+  "marge_operationnelle": 0.50111,
+  "croissance_ca": 0.028,
+  "croissance_bpa": 1.523,
+  "roe": 0.07525,
+  "cours_ref": 695.5,
+  "objectif": 747.471,
+  "recommandation": "buy",
+  "nb_analystes": 17,
+  "dette_fp": 0.7007899999999999,
+  "per": 10.537878,
+  "per_prev": 12.555738,
+  "rendement_div": 0.0005942857,
+  "beta": 1.194,
+  "devise_comptes": "GBP"
+ }
+}

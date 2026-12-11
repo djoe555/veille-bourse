@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "London Stock Exchange Group",
+  "url": "https://en.wikipedia.org/wiki/London_Stock_Exchange_Group",
+  "description_courte": "British financial services company",
+  "langue": "en",
+  "resume": "London Stock Exchange Group plc (LSEG) is a British global provider of financial markets data and infrastructure headquartered in London, England. It owns the London Stock Exchange (on which it is also listed), Refinitiv, LSEG Technology, FTSE Russell, and majority stakes in LCH and Tradeweb.",
+  "activites": [
+   {
+    "titre": "Operations",
+    "texte": "Following the merger with Borsa Italiana, the group is Europe's leading equities business, with 48% of the FTSEurofirst 100 by market capitalisation and with the most liquid order book by value and volume traded. Its activities include: London Stock Exchange: The London Stock Exchange is Europe's leading stock exchange and is owned by the London Stock Exchange Group plc. LSEG Technology: LSEG Technology was acquired by LSEG in 2009 as their technology service provider. The company was originally known as MillenniumIT and was subsequently rebranded as LSEG Technology. It offers a trading platform known as Millennium Exchange and is available for use at most of the leading stock markets in the world. Cassa di Compensazione e Garanzia ('CC&G'): CC&G provides central counterparty services. It was purchased along with Borsa Italiana in 2007."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Financial Data & Stock Exchanges",
+  "siege": "London, United Kingdom",
+  "effectif": 28516,
+  "site": "https://www.lseg.com",
+  "dirigeant": "Mr. David Adam Schwimmer J.D. (Group CEO & Executive Director)",
+  "resume_en": "London Stock Exchange Group plc provides financial markets infrastructure and data products in the United Kingdom, the United States, Europe, Asia, and internationally. The company operates through four segments: Data & Analytics, FTSE Russell, Risk Intelligence, and Markets. It offers data, analytics, and AI tools through an open and interoperable architecture; real-time data and news, text, reference, and legal entity information; and cross-asset models and analytics solutions, such as Yield Book fixed income, Lipper fund performance, private credit analytics, and StarMine sentiment analysis. The company also provides index and benchmark solutions; risk intelligence solutions to meet Know Your Customer and Know Your Third Party obligations, perform due diligence, and mitigate identity and payment fraud risks; World-Check Verify, a cloud-native screening API; and World-Check On Demand for continuously updated sanctions, politically exposed persons, adverse media, and enforcement data. In addition, it offers access to various liquidity pools in multiple asset classes comprising equities, fixed income, exchange-traded funds and products, and foreign exchange; capital formation and execution venues consisting of London Stock Exchange, AIM, Turquoise, FXall, FX Matching, and Tradeweb; and clearing and capital optimization solutions for interest rate swap, foreign exchange, and credit default swap OTC derivatives.",
+  "capitalisation": 49786339328,
+  "chiffre_affaires": 9658999808,
+  "ebitda": 3144000000,
+  "resultat_net": 1414000000,
+  "marge_nette": 0.14639,
+  "marge_operationnelle": 0.2699,
+  "croissance_ca": 0.067,
+  "croissance_bpa": 0.337,
+  "roe": 0.07694,
+  "cours_ref": 10450.0,
+  "objectif": 11940.0,
+  "recommandation": "buy",
+  "nb_analystes": 16,
+  "dette_fp": 0.64292,
+  "per": 37.86232,
+  "per_prev": 19.00933,
+  "rendement_div": 0.00014884598,
+  "beta": 0.327,
+  "devise_comptes": "GBP"
+ }
+}

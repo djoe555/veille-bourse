@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "SBM Offshore",
+  "url": "https://fr.wikipedia.org/wiki/SBM_Offshore",
+  "description_courte": "société de type holding de l'industrie pétrolière et gazière",
+  "langue": "fr",
+  "resume": "SBM Offshore N.V. (Euronext : SBMO) est une holding regroupant plusieurs sociétés internationales, travaillant comme sous-traitants de l'industrie pétrolière et gazière.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Installations et équipements offshore, terminaux d'importation et d'exportation de pétrole brut, de produits raffinés et de gaz naturel liquéfié unités flottantes de production et de stockage de produits pétroliers, systèmes de déchargement, plates-formes de production de pétrole et de gaz, fixes ou mobiles, semi-submersibles et à câbles tendus. Production pétrolière et gazière offshore. Sous-traitance de construction et d'installation offshore. Conception et d'ingénierie, fourniture de composants matériels spécifiques destinés notamment aux bateaux de forage, aux plates-formes de forage auto-élévatrices et semi-submersibles, aux grues offshore de grande capacité et aux systèmes d'élévation et de levage."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas Equipment & Services",
+  "siege": "Schiphol, Netherlands",
+  "effectif": 6716,
+  "site": "https://www.sbmoffshore.com",
+  "dirigeant": "Mr. Oivind  Tangen (CEO & Chair of the Management Board)",
+  "resume_en": "SBM Offshore N.V. provides floating production solutions to the offshore energy industry worldwide. It operates in two segments, Lease and Operate, and Turnkey. It engages in the design, supply, installation, operation, demobilization, and life extension of floating production storage and offloading (FPSO) vessels. The company also operates catenary anchor leg mooring (CALM), a single point mooring (SPM) system terminal; tension leg floaters, turret mooring systems, floating offshore wind, and brownfield and offshore loading terminals; and floating energy hubs. In addition, it owns and operates a fleet of 15 FPSOs and 1 semi-submersible unit, as well as offering offshore technologies development and digital services in the offshore oil and gas industry and broader offshore infrastructure sector. Further, the company offers turnkey supply contracts and after-sales services, which consist mainly of large production systems, large mooring systems, deepwater export systems, fluid transfer systems, tanker loading and discharge terminals, design services, supply of special components and proprietary designs and equipment activities. The company was formerly known as IHC Caland and changed its name to SBM Offshore N.V. in 2005. SBM Offshore N.V. was founded in 1862 and is headquartered in Schiphol, the Netherlands.",
+  "capitalisation": 6118599680,
+  "chiffre_affaires": 5848000000,
+  "ebitda": 1818000000,
+  "resultat_net": 925000000,
+  "marge_nette": 0.15817,
+  "marge_operationnelle": 0.30455,
+  "croissance_ca": -0.019,
+  "croissance_bpa": 0.044,
+  "roe": 0.18027,
+  "cours_ref": 37.28,
+  "objectif": 46.536602,
+  "recommandation": "none",
+  "nb_analystes": 10,
+  "dette_fp": 1.07735,
+  "per": 8.157549,
+  "per_prev": 10.032842,
+  "rendement_div": 0.03113358,
+  "beta": 0.628,
+  "devise_comptes": "USD"
+ }
+}

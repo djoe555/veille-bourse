@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "British American Tobacco",
+  "url": "https://fr.wikipedia.org/wiki/British_American_Tobacco",
+  "description_courte": "entreprise du tabac",
+  "langue": "fr",
+  "resume": "British American Tobacco (BAT) est un des plus importants producteurs de tabac et de cigarettes au monde, possédant notamment les marques Pall Mall, Gladstone, Dunhill, Lucky Strike, Kent, Winfield, Vogue, Players, Parisienne et Alain Delon. Le siège est implanté à Londres au Royaume-Uni. BAT est, en 2012, le deuxième plus grand producteur de tabac au monde en nombre de ventes, après Philip Morris International. BAT a une position de leader sur les marchés de plus de 50 pays et opérations.",
+  "activites": [
+   {
+    "titre": "Activité de lobbying",
+    "texte": "British American Tobacco participe au financement de lobbies servant ses intérêts tels que l'European Science and Environment Forum, le Social Affairs Unit, le Cato Institute et l'Institute of Economic Affairs. British American Tobacco est inscrit depuis 2009 au registre de transparence des représentants d'intérêts auprès de la Commission européenne. Il déclare en 2017 pour cette activité des dépenses annuelles d'un montant compris entre 2 250 000 et 2 500 000 euros. Pour l'année 2017, British American Tobacco déclare à la Haute Autorité pour la transparence de la vie publique exercer des activités de lobbying en France pour un montant qui n'excède pas 100 000 euros."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Tobacco",
+  "siege": "London, United Kingdom",
+  "effectif": 47797,
+  "site": "https://bat.com",
+  "dirigeant": "Mr. Tadeu Luiz Marroco (CEO, Member of Management Board & Executive Director)",
+  "resume_en": "British American Tobacco p.l.c. provides tobacco and nicotine products to consumers in the United States, Europe, Latin America, Canada, the Asia-Pacific, the Middle East, Central Asia, Caucasus, and Africa. The company offers vapour products; heated products, which consists of a battery-powered device and a plant-based substance consumable that is heated; modern oral products, such as nicotine pouches; combustibles, including cigarette sticks and other tobacco stick products; traditional oral products, such as snus and moist snuff; and fine cut/roll-your-own tobacco products. It sells its products under the Vuse, glo, Velo, Grizzly, Kodiak, Dunhill, Kent, Lucky Strike, Pall Mall, Rothmans, Newport, Natural American Spirit, and Camel Snus brands, as well as Vogue, Viceroy, Kool, Peter Stuyvesant, Craven A, and State Express 555 brands. The company distributes its products to retail outlets. British American Tobacco p.l.c. was founded in 1902 and is headquartered in London, the United Kingdom.",
+  "capitalisation": 97422376960,
+  "chiffre_affaires": 25776001024,
+  "ebitda": 11198999552,
+  "resultat_net": 6349000192,
+  "marge_nette": 0.24992001,
+  "marge_operationnelle": 0.34734002,
+  "croissance_ca": 0.014,
+  "croissance_bpa": -0.286,
+  "roe": 0.13424,
+  "cours_ref": 4540.0,
+  "objectif": 5202.857,
+  "recommandation": "buy",
+  "nb_analystes": 14,
+  "dette_fp": 0.72154,
+  "per": 15.601375,
+  "per_prev": 11.731812,
+  "rendement_div": 0.00053846155,
+  "beta": 0.088,
+  "devise_comptes": "GBP"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Flughafen Zürich AG",
+  "url": "https://en.wikipedia.org/wiki/Flughafen_Z%C3%BCrich_AG",
+  "description_courte": "Public company",
+  "langue": "en",
+  "resume": "Flughafen Zürich AG (FZAG), based in Kloten, Switzerland, is the owner and operator of Zurich Airport. It owns, co-owns and runs airports in India, Brazil, Chile, Colombia and Curaçao. The mixed-economy stock company was established in April 2000 and is listed on the SIX Swiss Exchange; the largest individual shareholder is the canton of Zürich, which must hold at least one third of the share capital at all times.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Airports & Air Services",
+  "siege": "Zurich, Switzerland",
+  "effectif": 1986,
+  "site": "https://www.flughafen-zuerich.ch",
+  "dirigeant": "Mr. Lukas  Brosi (CEO & Member of Management Board)",
+  "resume_en": "Flughafen Zürich AG owns and operates the Zurich Airport in Switzerland. The company operates through Aviation; Passengers with Reduced Mobility (PRM); Usage Fees; Air Security; Access Fees; Noise; Non-Regulated Business; and International segments. It provides infrastructure and services related to flight operations, including the runway system, apron zones, passenger zones in the terminals, freight operations, passenger handling and services, and safety; support for passengers with reduced mobility; and check-in areas and facilities, baggage sorting and handling system, aircraft power supply system, handling apron areas, and the related services and fees. The company also offers passenger and aircraft security measures consisting of systems, operation, and maintenance to prevent actions that affect the security of commercial civil aviation, such as facilities for checks on passengers, hand luggage, checked baggage, and freight. In addition, it provides air security-related equipment and services comprising relevant systems, operation, and maintenance; and airport policing duties, surveillance patrols, and other security-related duties. Further, the company develops, markets, and operates commercial infrastructure at Zurich Airport, including retail and restaurant/catering operations at the airport, renting premises, parking services, and various commercial services; and provides consulting services.",
+  "capitalisation": 6385175552,
+  "chiffre_affaires": 1394000000,
+  "ebitda": 776200000,
+  "resultat_net": 348900000,
+  "marge_nette": 0.25029,
+  "marge_operationnelle": 0.33651,
+  "croissance_ca": 0.051,
+  "croissance_bpa": 0.015,
+  "roe": 0.11658,
+  "cours_ref": 208.0,
+  "objectif": 237.35294,
+  "recommandation": "hold",
+  "nb_analystes": 17,
+  "dette_fp": 0.58985,
+  "per": 18.30986,
+  "per_prev": 22.622686,
+  "rendement_div": 0.04047619,
+  "beta": 0.538,
+  "devise_comptes": "CHF"
+ }
+}

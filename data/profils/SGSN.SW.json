@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "SGS (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/SGS_(entreprise)",
+  "description_courte": "multinationale suisse",
+  "langue": "fr",
+  "resume": "SGS S.A. (Société générale de surveillance) est une multinationale suisse fondée en 1878, dont le siège social est basé à Genève, qui propose des services dans les domaines du contrôle, de la vérification, de l'analyse et de la certification, en relation avec la commercialisation et le transport des biens, ainsi que la formation des personnes. Elle est actuellement leader mondial sur son segment de marché. Employant en 2022 plus de 93 000 personnes, SGS exploite plus de 2 600 bureaux et laboratoires à travers le monde. Le cœur de métier de SGS consiste en des services commercialisés qui couvrent l’inspection, la vérification (quantité, poids et qualité des biens échangés), l'analyse de la qualité des produits, ainsi que les tests de performance selon des normes qui visent à protéger la santé, la sécurité des consommateurs, et préserver l’environnement.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Consulting Services",
+  "siege": "Baar, Switzerland",
+  "effectif": 83000,
+  "site": "https://www.sgs.com",
+  "dirigeant": "Ms. Geraldine J. M.  Picaud (CEO & Director)",
+  "resume_en": "SGS SA operates as a testing, inspection, and certification company in the Asia Pacific, Europe, North America, Eastern Europe, the Middle East and Africa, and America. It operates in two segments, Testing & Inspection and Certification. The company offers testing services, such as crop production testing, agricultural commodities testing, field studies, laboratory studies, seed quality control, and seed research and development; and inspection services, including draft survey and marine services, e-certificates, loading and discharge supervision, pre-shipment inspection, quality and quantity inspection, and tally. It also provides consulting, digital trust assurance, medical devices regulatory compliance, product certification, supply chain assurance, sustainability assurance, and verification and assurance, as well as assessment, auditing, and certification services; and professional training services. The company serves agriculture and forestry, building and infrastructure, consumer products and retail, cosmetics and personal care, cybersecurity and technology, environmental, health and safety, food, government and trade facilitation, industrial manufacturing and processing, MedTech, mining, oil, gas and chemicals, pharma, power and utilities, and transportation industries. SGS SA was founded in 1878 and is headquartered in Baar, Switzerland.",
+  "capitalisation": 20234209280,
+  "chiffre_affaires": 7206000128,
+  "ebitda": 1303000064,
+  "resultat_net": 663000000,
+  "marge_nette": 0.09201,
+  "marge_operationnelle": 0.14141,
+  "croissance_ca": 0.076,
+  "croissance_bpa": -0.037,
+  "roe": 0.76313,
+  "cours_ref": 102.4,
+  "objectif": 106.05263,
+  "recommandation": "hold",
+  "nb_analystes": 19,
+  "dette_fp": 4.6447,
+  "per": 30.117647,
+  "per_prev": 22.380852,
+  "rendement_div": 0.030592736,
+  "beta": 0.558,
+  "devise_comptes": "CHF"
+ }
+}

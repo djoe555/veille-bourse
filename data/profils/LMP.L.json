@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "LondonMetric Property",
+  "url": "https://en.wikipedia.org/wiki/LondonMetric_Property",
+  "description_courte": "British property company",
+  "langue": "en",
+  "resume": "LondonMetric Property plc is a British property company based in London, England. It is listed on the London Stock Exchange and is a constituent of the FTSE 100 Index.",
+  "activites": [
+   {
+    "titre": "Operations",
+    "texte": "The company has about 572 property investments, all located in the UK. The company's investment properties were valued at £7.8 billion as of 31 March 2026."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Industrial",
+  "siege": "London, United Kingdom",
+  "effectif": 54,
+  "site": "https://www.londonmetric.com",
+  "dirigeant": "Mr. Andrew Marc Jones B.Sc., BSc (Hons), MRICS (CEO & Executive Director)",
+  "resume_en": "LondonMetric Property Plc is the UK's leading triple net lease REIT with a 8 billion pounds portfolio. It is aligned to structurally supported sectors of logistics, healthcare, convenience, entertainment and leisure. It owns and manages desirable real estate that meets occupiers' demands, delivers reliable, repetitive and growing income-led returns and outperforms over the long term. LondonMetric Property Plc was established on October 01, 2007 and incorporated in 2007 in United Kingdom.",
+  "capitalisation": 4529263616,
+  "chiffre_affaires": 488700000,
+  "ebitda": 451500000,
+  "resultat_net": 300700000,
+  "marge_nette": 0.61530995,
+  "marge_operationnelle": 0.92142,
+  "croissance_ca": 0.085,
+  "croissance_bpa": -0.034,
+  "roe": 0.062459998,
+  "cours_ref": 185.7,
+  "objectif": 216.2,
+  "recommandation": "buy",
+  "nb_analystes": 15,
+  "dette_fp": 0.65973,
+  "per": 14.2846155,
+  "per_prev": 12.81043,
+  "rendement_div": 0.00068060023,
+  "beta": 1.008,
+  "devise_comptes": "GBP"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Hiscox",
+  "url": "https://fr.wikipedia.org/wiki/Hiscox",
+  "description_courte": "assureur spécialisé dans les objets d'art et les risques spécifiques",
+  "langue": "fr",
+  "resume": "Hiscox est un assureur spécialisé qui intervient dans le domaine des objets d’art, des patrimoines de valeur, de la responsabilité civile professionnelle, du terrorisme et des risques spatiaux. Créé en 1946 et coté à la Bourse de Londres, il est présent dans l'indice FTSE 250.",
+  "activites": [
+   {
+    "titre": "Hiscox en France - Produits",
+    "texte": "Implanté en France depuis 1995, Hiscox France commercialise, par l'intermédiaire de courtiers, de partenaires et de son site internet, des contrats d’assurances spécialisés pour les particuliers et pour les professionnels. Pour les particuliers : Les habitations haut de gamme Les objets d'art et les collections privées Les événements privés L'enlèvement et la rançon : Hiscox est le leader mondial de l’assurance kidnapping et rançon avec 65-70 % de parts de marché Pour les professionnels : Assurance Responsabilité civile professionnelle (erreurs et omissions) dans les domaines suivants : Métiers de l’informatique Métiers du marketing, de la publicité, de la communication et des médias Métiers du conseil en entreprise Métiers du recrutement Métiers de la formation, du coaching Métiers du tourisme Métiers de la sécurité Assurance Responsabilité des Dirigeants destinée aux entreprises et ass…"
+   },
+   {
+    "titre": "Implantation mondiale",
+    "texte": "Bermudes : Hamilton Europe : Amsterdam / Bordeaux / Bruxelles / Cologne / Dublin / Guernesey / Hambourg / Lisbonne / Lyon / Madrid / Munich Guernesey : St Peter Port Royaume-Uni : Birmingham / Colchester / Glasgow / Leeds / Londres / Maidenhead / Manchester États-Unis : Armonk (New York) / Atlanta / Chicago / Kansas City (Missouri) / Los Angeles / New York City / San Francisco"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance - Property & Casualty",
+  "siege": "Pembroke, Bermuda",
+  "effectif": 3000,
+  "site": "https://www.hiscoxgroup.com",
+  "dirigeant": "Mr. Hamayou Akbar Hussain (Group CEO & Executive Director)",
+  "resume_en": "Hiscox Ltd, through its subsidiaries, provides insurance and reinsurance services in the United Kingdom, Europe, the United States, and internationally. It operates through Hiscox Retail, Hiscox London Market, and Hiscox Re segments. The company offers commercial insurance, such as emerging professions, media and tech, and small business insurance; and personal lines, including high-value homes and fine art, as well as artwork, antiques, classic cars, jewelry, collectables, and other assets through brokers, partners, and direct-to-consumers. It also provides property insurance; marine, specialty, cyber, and energy insurance; casualty insurance; terrorism, kidnap, and ransom insurance; and other specialty insurance products. In addition, the company offers property and casualty reinsurance services, as well as investment services. Hiscox Ltd was founded in 1901 and is headquartered in Pembroke, Bermuda.",
+  "capitalisation": 6288143360,
+  "chiffre_affaires": 4115800064,
+  "ebitda": 767000000,
+  "resultat_net": 640899968,
+  "marge_nette": 0.15572,
+  "marge_operationnelle": 0.18412,
+  "croissance_ca": 0.05,
+  "croissance_bpa": 0.22,
+  "roe": 0.16513,
+  "cours_ref": 2008.0,
+  "objectif": 2122.3755,
+  "recommandation": "buy",
+  "nb_analystes": 13,
+  "dette_fp": 0.21378,
+  "per": 14.041959,
+  "per_prev": 13.077488,
+  "rendement_div": 0.00026063304,
+  "beta": 0.354,
+  "devise_comptes": "USD"
+ }
+}

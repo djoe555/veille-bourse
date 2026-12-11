@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Severn Trent",
+  "url": "https://fr.wikipedia.org/wiki/Severn_Trent",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Severn Trent est une entreprise britannique de gestion de l'eau faisant partie de l'indice FTSE 100. Elle tient son nom de 2 fleuves britanniques : la Severn et le Trent.Severn Trent figure parmi les leaders britanniques de la distribution d'eau potable, du traitement des déchets et des prestations de services environnementaux",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Distribution d'eau potable et prestations d'assainissement (4,5 millions de foyers et d'entreprises au Royaume Uni). Conception, construction et exploitation d'unités de traitement des eaux usées, prestations de conseil et de maintenance. Production d'énergie renouvelable."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Regulated Water",
+  "siege": "Coventry, United Kingdom",
+  "effectif": 11544,
+  "site": "https://www.severntrent.com",
+  "dirigeant": "Dr. James John Jesic B.E., Ph.D. (CEO & Director)",
+  "resume_en": "Severn Trent PLC provides water and wastewater services in the United Kingdom. It operates in two segments, Regulated Water and Wastewater, and Infrastructure Services. It offers water and wastewater services. The company also generates renewable energy through solar, wind, hydro, and crop digestion, as well as through anaerobic digestion of sewage sludge and food waste. In addition, it engages in property development and the management of the sale of surplus land. The company was founded in 1974 and is headquartered in Coventry, the United Kingdom.",
+  "capitalisation": 9885171712,
+  "chiffre_affaires": 2944999936,
+  "ebitda": 1388999936,
+  "resultat_net": 373000000,
+  "marge_nette": 0.12666,
+  "marge_operationnelle": 0.31511,
+  "croissance_ca": 0.079,
+  "croissance_bpa": 0.003,
+  "roe": 0.20018,
+  "cours_ref": 3272.0,
+  "objectif": 3341.692,
+  "recommandation": "hold",
+  "nb_analystes": 13,
+  "dette_fp": 5.91827,
+  "per": 26.819672,
+  "per_prev": 12.970951,
+  "rendement_div": 0.00038750758,
+  "beta": 0.558,
+  "devise_comptes": "GBP"
+ }
+}

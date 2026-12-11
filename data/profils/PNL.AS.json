@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "PostNL",
+  "url": "https://fr.wikipedia.org/wiki/PostNL",
+  "description_courte": "entreprise néerlandaise",
+  "langue": "fr",
+  "resume": "PostNL, anciennement PTT Post, TNT Post Group, puis TNT, est une multinationale néerlandaise spécialisée dans les postes, présente aux Pays-Bas, en Belgique, au Luxembourg, en Allemagne, en Italie et au Royaume-Uni.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Integrated Freight & Logistics",
+  "siege": "The Hague, Netherlands",
+  "effectif": 31531,
+  "site": "https://www.postnl.nl",
+  "dirigeant": "Mr. Pim  Berendsen (CEO & Member of the Management Board)",
+  "resume_en": "PostNL N.V. provides postal and logistics services to businesses and consumers in the Netherlands, rest of Europe, and internationally. The company in two segments, Parcels and Mail in the Netherlands, and PostNL Other. It collects, sorts, transports, and delivers letters and parcels; and offers data management, direct marketing, and fulfillment services, as well as cross-border mail and parcels solutions. The company was formerly known as TNT N.V. and changed its name to PostNL N.V. in May 2011. The company is based in The Hague, the Netherlands.",
+  "capitalisation": 399073504,
+  "chiffre_affaires": 3327000064,
+  "ebitda": 112000000,
+  "resultat_net": 20000000,
+  "marge_nette": 0.0057099997,
+  "marge_operationnelle": 0.01653,
+  "roe": 0.12141,
+  "cours_ref": 0.7725,
+  "objectif": 0.8875,
+  "recommandation": "none",
+  "nb_analystes": 4,
+  "dette_fp": 6.8616399999999995,
+  "per": 19.3125,
+  "per_prev": 12.230842,
+  "rendement_div": 0.051183622,
+  "beta": 0.638,
+  "devise_comptes": "EUR"
+ }
+}

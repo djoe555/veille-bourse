@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "WPP",
+  "url": "https://fr.wikipedia.org/wiki/WPP",
+  "description_courte": "multinationale britannique de publicité et de communication",
+  "langue": "fr",
+  "resume": "WPP Group est une entreprise multinationale britannique qui regroupe des agences de publicité et de communication. C'est le plus important réseau d'agences de publicité et de communication mondial qui emploie environ 115 000 personnes dans 3 000 bureaux à travers 112 pays.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Communication Services",
+  "industrie": "Advertising Agencies",
+  "siege": "London, United Kingdom",
+  "effectif": 97388,
+  "site": "https://www.wpp.com",
+  "dirigeant": "Ms. Cindy  Rose Quackenbush O.B.E. (Group CEO & Director)",
+  "resume_en": "WPP plc, a creative transformation company, provides communications, experience, commerce, and technology services in North America, the United Kingdom, Western Continental Europe, the Asia Pacific, Latin America, Africa, the Middle East, and Central and Eastern Europe. The company operates through three segments: Global Integrated Agencies, Public Relations, and Specialist Agencies. It offers marketing strategy, creative ideation, production, commerce, influencer marketing, social media management, and technology implementation services; media strategy, planning, buying and activation, commerce media, data analytics, and consulting services; and media management, public affairs, reputation, risk and crisis management, social media management, and strategic advisory services. The company also provides brand consulting, brand identity, product and service design, and corporate and brand publication services. WPP plc was founded in 1985 and is based in London, the United Kingdom.",
+  "capitalisation": 4438145024,
+  "chiffre_affaires": 13260000256,
+  "ebitda": 580000000,
+  "resultat_net": -240000000,
+  "marge_nette": -0.018099999,
+  "marge_operationnelle": 0.03115,
+  "croissance_ca": -0.044,
+  "croissance_bpa": -0.575,
+  "roe": -0.06617,
+  "cours_ref": 411.5,
+  "objectif": 405.66702,
+  "recommandation": "hold",
+  "nb_analystes": 15,
+  "dette_fp": 2.57604,
+  "per_prev": 7.292091,
+  "rendement_div": 0.00034594096,
+  "beta": 0.729,
+  "devise_comptes": "GBP"
+ }
+}

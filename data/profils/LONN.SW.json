@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Lonza",
+  "url": "https://fr.wikipedia.org/wiki/Lonza",
+  "description_courte": "entreprise chimique et pharmaceutique suisse dont le siège est à Bâle, Suisse",
+  "langue": "fr",
+  "resume": "Lonza Group AG est une entreprise suisse active dans l'industrie chimique et pharmaceutique, en tant que sous-traitant. Son siège social se trouve à Bâle, en Suisse.",
+  "activites": [
+   {
+    "titre": "Produits",
+    "texte": "Synthèses exclusives et produits bio-pharmaceutiques, produits de fermentation microbiologique, cultures de cellules. Produits de chimie fine organique et de performance destinés aux produits alimentaires, d'hygiène, de soins, de traitement des eaux, d'entretien de bois. Dosage de produits biopharmaceutiques, de médicaments et de produits de nutrition."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Diagnostics & Research",
+  "siege": "Basel, Switzerland",
+  "effectif": 20141,
+  "site": "https://www.lonza.com",
+  "dirigeant": "Dr. Wolfgang  Wienand Ph.D. (Chief Executive Officer)",
+  "resume_en": "Lonza Group AG, together with its subsidiaries, operates as a contract development and manufacturing organization for pharma and biotech companies in Europe, North and Central America, Latin America, Asia, Australia, New Zealand, and internationally. It operates through Integrated Biologics; Advanced Synthesis; and Specialized Modalities segments. The Integrated Biologics segment offers CDMO biologics services from clinical development, drug substance, and drug product manufacturing; and operates mammalian and drug product platforms. Its Advanced Synthesis segment manufactures antibody-drug conjugates (ADCs) and other bioconjugates, small molecules, and highly potent active pharmaceutical ingredients; and operates small molecules and bioconjugates platforms. The Specialized Modalities segment operates various technologies, such as spanning cell & gene, microbial, bioscience, and mRNA. Lonza Group AG was incorporated in 1897 and is headquartered in Basel, Switzerland.",
+  "capitalisation": 48471896064,
+  "chiffre_affaires": 6871000064,
+  "ebitda": 2390000128,
+  "resultat_net": 1080999936,
+  "marge_nette": -0.01601,
+  "marge_operationnelle": 0.2349,
+  "croissance_ca": 0.112,
+  "croissance_bpa": 0.392,
+  "roe": 0.12895,
+  "cours_ref": 694.0,
+  "objectif": 741.56525,
+  "recommandation": "buy",
+  "nb_analystes": 23,
+  "dette_fp": 0.51116,
+  "per": 45.990723,
+  "per_prev": 30.47728,
+  "rendement_div": 0.007080147,
+  "beta": 0.777,
+  "devise_comptes": "CHF"
+ }
+}

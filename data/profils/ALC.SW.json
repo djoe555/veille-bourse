@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Alcon",
+  "url": "https://en.wikipedia.org/wiki/Alcon",
+  "description_courte": "Swiss-American pharmaceutical and medical device company",
+  "langue": "en",
+  "resume": "Alcon Inc. (German: Alcon AG) is a Swiss-American pharmaceutical and medical device company specializing in eye care products. Alcon is incorporated in the Canton of Fribourg, Switzerland, and its global headquarters are located in Geneva, but its main operational base is in Fort Worth, Texas, United States, where it employs about 4,500 people. Alcon was a subsidiary of Novartis until April 2019, when it was spun out into a separate publicly traded company. Alcon itself has a number of subsidiaries, including Aerie Pharmaceuticals, focused on therapies for glaucoma and other diseases of the eye, and WaveLight, which develops and manufactures laser eye surgery technologies.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Instruments & Supplies",
+  "siege": "Geneva, Switzerland",
+  "effectif": 25000,
+  "site": "https://www.alcon.com",
+  "dirigeant": "Mr. David J. Endicott (CEO & Director)",
+  "resume_en": "Alcon Inc. researches, develops, manufactures, distributes, and sells eye care products worldwide. The company operates through two segments, Surgical and Vision Care. It offers equipment, instrumentation and diagnostics, intraocular lenses (IOLs), and other implantables; and consumables, including viscoelastics, surgical solutions, incisional instruments, surgical custom packs, and other products for surgical procedures. The company's cataract products include Unity CS, LenSx laser system, Verion reference unit and Verion digital marker, ARGOS biometer, SMARTCATARACT health platform, NGENUITY 3D visualization system, LuxOR surgical ophthalmic microscope, and ORA system for intra-operative measurements; ADI cloud-based platform; and implantable products, including monofocal, Toric, and Presbyopia-Correcting IOLs, as well as delivery systems, such as AutonoMe and UltraSert. In addition, it provides Custom Pak surgical procedure packs vitreoretinal products comprising constellation vision systems, procedure packs, lasers and hand-held microsurgical instruments, Grieshaber, MIVS instruments; scissors, forceps and micro-instruments, medical grade vitreous tamponades, and Hypervit probes; and refractive surgery products, including WaveLight and Contoura Vision used for LASIK refractive procedure.",
+  "capitalisation": 30025000960,
+  "chiffre_affaires": 10983999488,
+  "ebitda": 2392000000,
+  "resultat_net": 666000000,
+  "marge_nette": 0.06063,
+  "marge_operationnelle": 0.12928,
+  "croissance_ca": 0.047,
+  "croissance_bpa": 0.125,
+  "roe": 0.0304,
+  "cours_ref": 62.5,
+  "objectif": 73.72492,
+  "recommandation": "buy",
+  "nb_analystes": 15,
+  "dette_fp": 0.2457,
+  "per": 57.339447,
+  "per_prev": 17.327688,
+  "rendement_div": 0.005517349,
+  "beta": 0.676,
+  "devise_comptes": "USD"
+ }
+}

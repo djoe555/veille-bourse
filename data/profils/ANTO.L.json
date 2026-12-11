@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Antofagasta (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Antofagasta_(entreprise)",
+  "description_courte": "entrprise chilienne",
+  "langue": "fr",
+  "resume": "Antofagasta PLC est une entreprise chilienne qui opère dans divers secteurs de l'économie. C'est l'un des plus grands conglomérats du Chili, avec certaines participations dans Antofagasta Minerals, dans la ligne de chemin de fer de Antofagasta jusqu'en Bolivie, dans Aguas Antofagasta au Chili, Tethian en Australie et divers investissements dans d'autres pays.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Copper",
+  "siege": "London, United Kingdom",
+  "effectif": 8457,
+  "site": "https://www.antofagasta.co.uk",
+  "dirigeant": "Mr. Ivan  Arriagada Herrera (Chief Executive Officer)",
+  "resume_en": "Antofagasta plc operates as a mining company. It operates through Los Pelambres, Centinela, Antucoya, Zaldívar, Exploration and Evaluation, and Transport Division segments. The company produces copper cathodes and copper concentrates; molybdenum concentrates; and gold and silver by-products. It also provides rail and road cargo services to mining customers in northern Chile. In addition, the company has exploration projects in various countries. It has operations in the United Kingdom, Switzerland, Spain, Germany, rest of Europe, Chile, rest of Latin America, the United States, Japan, China, Singapore, South Korea, Hong Kong, and rest of Asia. The company was incorporated in 1888 and is headquartered in London, the United Kingdom. Antofagasta plc is a subsidiary of Metalinvest Anstalt.",
+  "capitalisation": 28451825664,
+  "chiffre_affaires": 9299900416,
+  "ebitda": 5425399808,
+  "resultat_net": 1654599936,
+  "marge_nette": 0.17792,
+  "marge_operationnelle": 0.42632,
+  "croissance_ca": 0.179,
+  "croissance_bpa": 0.624,
+  "roe": 0.17846,
+  "cours_ref": 2886.0,
+  "objectif": 3713.9539,
+  "recommandation": "hold",
+  "nb_analystes": 21,
+  "dette_fp": 0.53875,
+  "per": 23.088001,
+  "per_prev": 20.052944,
+  "rendement_div": 0.0002634064,
+  "beta": 1.463,
+  "devise_comptes": "USD"
+ }
+}

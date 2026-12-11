@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "EDP Renováveis",
+  "url": "https://fr.wikipedia.org/wiki/EDP_Renov%C3%A1veis",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "EDP Renováveis, également nommée EDP Renewables, est une entreprise portugaise, filiale à 75 % d'Energias de Portugal, spécialisée dans les énergies renouvelables.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Renewable",
+  "siege": "Madrid, Spain",
+  "effectif": 2551,
+  "site": "https://www.edpr-investors.com",
+  "dirigeant": "Mr. Miguel Stilwell de Andrade (CEO & Executive Vice Chairperson)",
+  "resume_en": "EDP Renewables, S.A. engages in the renewable energy business in Europe, North America, South America, and the Asia Pacific. The company is involved in the planning, construction, operation, and maintenance of power generation plants using renewable energy sources, including wind and solar power. It operates in Spain, Portugal, Belgium, France, Italy, Germany, the Netherlands, Poland, Romania, the United Kingdom, Hungary, Greece, the United States, Canada, Mexico, Brazil, Chile, South Korea, Singapore, Vietnam, Thailand, China, Taiwan, Australia, and Japan. EDP Renewables, S.A. was formerly known as EDP Renováveis, S.A. and changed its name to EDP Renewables, S.A. in April 2026. The company was incorporated in 2007 and is headquartered in Madrid, Spain. EDP Renewables, S.A. operates as a subsidiary of EDP, S.A.",
+  "capitalisation": 14528472064,
+  "chiffre_affaires": 2216128000,
+  "ebitda": 1078507008,
+  "resultat_net": 548801024,
+  "marge_nette": 0.24764,
+  "marge_operationnelle": -0.02343,
+  "croissance_ca": 0.127,
+  "roe": 0.056599997,
+  "cours_ref": 13.71,
+  "objectif": 14.9375,
+  "recommandation": "buy",
+  "nb_analystes": 24,
+  "dette_fp": 0.80286,
+  "per": 40.32353,
+  "per_prev": 26.925644,
+  "rendement_div": 0.0,
+  "beta": 0.689,
+  "devise_comptes": "EUR"
+ }
+}

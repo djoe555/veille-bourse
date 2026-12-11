@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Fresnillo",
+  "url": "https://fr.wikipedia.org/wiki/Fresnillo",
+  "description_courte": "compagnie minière mexicaine",
+  "langue": "fr",
+  "resume": "Fresnillo plc (LSE : FRES) est une compagnie minière mexicaine de métaux précieux incorporée au Royaume-Uni et dont le siège se situe à Mexico. Fresnillo est le plus gros producteur du monde d'argent extrait du minerai (argent primaire) et le deuxième plus gros extracteur d'or du Mexique. C'est la première entreprise mexicaine à être listée à la Bourse de Londres, Fresnillo faisant partie de l'indice FTSE 100.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Other Precious Metals & Mining",
+  "siege": "Mexico City, Mexico",
+  "effectif": 7348,
+  "site": "https://www.fresnilloplc.com",
+  "dirigeant": "Mr. Octavio M. Alvidrez (Chief Executive Officer)",
+  "resume_en": "Fresnillo plc mines, develops, and produces non-ferrous minerals in Mexico. It operates through seven segments: Fresnillo, Saucito, Ciénega, Herradura, Noche Buena, San Julián, and Juanicipio. The company primarily explores for silver, gold, lead, and zinc concentrates. Its projects include the Fresnillo silver mine located in the state of Zacatecas; Saucito mine situated in the state of Zacatecas; Ciénega mine located in the state of Durango; Herradura mine located in the state of Sonora; Noche Buena mine located in the state of Sonora; San Julián mine situated on the border of Chihuahua/Durango states; and Juanicipio mine located in the state of Zacatecas. The company also leases mining equipment; produces lead, silver and zinc concentrates and silver precipitates; produces gold/silver doré bars; mines projects; and provides exploration and administrative services. Fresnillo plc was founded in 1887 and is headquartered in Mexico City, Mexico. Fresnillo plc is a subsidiary of Industrias Peñoles, S.A.B. de C.V.",
+  "chiffre_affaires": 6007702016,
+  "ebitda": 4027734016,
+  "resultat_net": 2280203008,
+  "marge_nette": 0.37955,
+  "marge_operationnelle": 0.59379,
+  "croissance_ca": 0.747,
+  "croissance_bpa": 2.276,
+  "roe": 0.52975,
+  "cours_ref": 2384.0,
+  "objectif": 3143.6223,
+  "recommandation": "hold",
+  "nb_analystes": 14,
+  "dette_fp": 0.15394,
+  "per": 10.23176,
+  "per_prev": 11.996398,
+  "rendement_div": 0.0006173594,
+  "beta": 0.779,
+  "devise_comptes": "USD"
+ }
+}

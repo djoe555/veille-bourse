@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Galenica",
+  "url": "https://fr.wikipedia.org/wiki/Galenica",
+  "description_courte": "groupe pharmaceutique et de la logistique suisse d'entreprises international",
+  "langue": "fr",
+  "resume": "Galenica est une entreprise de distribution de produits pharmaceutiques et de beauté.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Distribution",
+  "siege": "Bern, Switzerland",
+  "effectif": 6623,
+  "site": "https://www.galenica.com",
+  "dirigeant": "Dr. Thomas F. Szuran (Chief of Products & Home Care & Deputy CEO of Galenica Group)",
+  "resume_en": "Galenica AG provides healthcare services in Switzerland and internationally. It operates through two segments, Products & Care, and Logistics & IT. The Products & Care segment operates and manages pharmacies and partner pharmacies under the Amavita, Sun Store, and Coop Vitality brands, as well as covers specialty pharmacy mediservice. This segment also offers medication for treatment of patients at home; laboratory medicine, pathology and specialized personalized diagnostic services; and develops, markets, and sells healthcare services and products through various distribution channels. The Logistics & IT segment provides various specialized pre-wholesale services, including storage, distribution, and debt collection to pharmaceutical and healthcare companies. This segment also offers master data systems for the healthcare market; develops management solutions for the healthcare market; and publishes printed and electronic technical information on pharmaceutical products, as well as offers complete management solutions for pharmacies. In addition, it provides on-schedule delivery services to pharmacies, drugstores, doctors, hospitals, and care homes. The company was founded in 1927 and is headquartered in Bern, Switzerland.",
+  "capitalisation": 4245037312,
+  "chiffre_affaires": 4285232128,
+  "ebitda": 255692992,
+  "resultat_net": 161180000,
+  "marge_nette": 0.03715,
+  "marge_operationnelle": 0.0477,
+  "croissance_ca": 0.07,
+  "croissance_bpa": -0.249,
+  "roe": 0.11359999,
+  "cours_ref": 85.2,
+  "objectif": 90.2,
+  "recommandation": "hold",
+  "nb_analystes": 5,
+  "dette_fp": 0.7831,
+  "per": 26.377708,
+  "per_prev": 20.040928,
+  "rendement_div": 0.029019153,
+  "beta": 0.22,
+  "devise_comptes": "CHF"
+ }
+}

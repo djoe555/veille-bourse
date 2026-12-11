@@ -1,0 +1,23 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Asset Management",
+  "siege": "Lisbon, Portugal",
+  "effectif": 11,
+  "site": "https://pharol.pt",
+  "dirigeant": "Dr. Luis Maria Viana Palha da Silva (Chairman of the Board, MD & CEO)",
+  "resume_en": "Pharol, S.A., through its investment in Oi, S.A., engages in the provision of telecommunications services in Brazil. It is also involved in the management of shareholdings in other companies. The company was formerly known as Pharol, SGPS S.A. and changed its name to Pharol, S.A. in June 2026. Pharol, S.A. was incorporated in 1994 and is headquartered in Lisbon, Portugal.",
+  "capitalisation": 82017928,
+  "ebitda": -1823544,
+  "resultat_net": -993578,
+  "marge_nette": 0.0,
+  "marge_operationnelle": 0.0,
+  "roe": -0.01059,
+  "cours_ref": 0.0998,
+  "recommandation": "none",
+  "rendement_div": 0.0,
+  "beta": 0.376,
+  "devise_comptes": "EUR"
+ }
+}

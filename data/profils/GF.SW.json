@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Georg Fischer",
+  "url": "https://fr.wikipedia.org/wiki/Georg_Fischer",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Georg Fisher est une entreprise suisse active dans l'industrie mécanique, membre de l'association européenne des équipementiers automobiles, le CLEPA.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "- Systèmes de canalisations en plastique et en métal : raccords, tuyaux, vannes, actionneurs électriques et pneumatiques, capteurs de pression, et dispositifs de mesure destinés au transport, au traitement et à la régulation des fluides liquides et gazeux ; - Composants automobiles : produits en fonte d'alliage à destination des véhicules utilitaires et de tourisme ; - Équipements et systèmes d'automatisation destinés à la fabrication de moules et d'outils de précision. À fin 2018, le groupe dispose de 57 sites de production dans le monde."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Industrial Machinery",
+  "siege": "Schaffhausen, Switzerland",
+  "effectif": 13030,
+  "site": "https://www.georgfischer.com",
+  "dirigeant": "Mr. Andreas  Muller (CEO, President & Head of Corporate Development)",
+  "resume_en": "Georg Fischer AG engages in the provision of piping systems, and casting and machining solutions in the Americas, Asia-Pacific, Europe, Middle East, Africa, and internationally. The company operates through GF Industry and Infrastructure Flow Solutions and GF Building Flow Solutions. The GF Industry and Infrastructure Flow Solutions segment focuses on leak-free piping systems, fittings, valves, pipes, automation, fabrication, and jointing technologies. It serves a wide range of industries, including microelectronics, chemical processing, water, marine, data centers, food and beverage, energy and life sciences. The GF Building Flow Solutions segment offers safe drinking water systems, energy-efficient radiant heating and cooling systems, and infrastructure solutions used for increasing productivity in conserving, managing, and providing water indoor climate solutions for the residential and commercial construction, municipality, and utilities sectors. The company was founded in 1802 and is headquartered in Schaffhausen, Switzerland.",
+  "capitalisation": 4913142272,
+  "chiffre_affaires": 3073999872,
+  "ebitda": 198000000,
+  "resultat_net": -55000000,
+  "marge_nette": -0.04359,
+  "marge_operationnelle": 0.027980002,
+  "croissance_ca": 0.05,
+  "roe": -0.39063,
+  "cours_ref": 59.95,
+  "objectif": 66.14286,
+  "recommandation": "none",
+  "nb_analystes": 7,
+  "dette_fp": 76.7037,
+  "per_prev": 19.2681,
+  "rendement_div": 0.022040816,
+  "beta": 1.128,
+  "devise_comptes": "CHF"
+ }
+}

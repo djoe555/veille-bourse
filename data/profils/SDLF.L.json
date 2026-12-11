@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Standard Life Aberdeen",
+  "url": "https://fr.wikipedia.org/wiki/Standard_Life_Aberdeen",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Standard Life Aberdeen (LSE : SLET) est une compagnie d'assurance ayant son siège social à Édimbourg, où ses 7 500 salariés en font un des grands employeurs de la capitale de l'Écosse. Elle compte 12 000 salariés à l'échelle internationale. Standard Life compte cinq divisions : Standard Life Assurance Company (assurances), Standard Life Bank (banque), Standard Life Investments (finance), Standard Life Healthcare (mutuelle de santé) et Standard Life International (établissement international). Des sept millions de clients de la Standard Life, cinq millions sont au Royaume-Uni, dont 2,6 millions sont des membres de la mutuelle avec participation aux profits.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance - Life",
+  "siege": "London, United Kingdom",
+  "effectif": 5519,
+  "site": "https://www.standardlifeplc.com",
+  "dirigeant": "Mr. Andrew David Briggs FIA, M.B.E. (Group CEO & Director)",
+  "resume_en": "Standard Life plc operates in the long-term savings and retirement business in Europe. It operates through Retirement Solutions, Pensions & Savings, With-Profits, and Europe & Other segments. The company offers defined contribution workplace pensions, retail savings for retirement, international bonds, and legacy savings and pension products; defined benefit pension income, income drawdown and lifetime annuities, fixed-term annuities, and smoothed managed funds. It also offers new and in-force individual annuity and pension risk transfer contracts written within shareholder funds; U.K. individual annuity; workplace pensions and self-invested personal pensions; new and in-force insurance and investment unit-linked products; and protection products. The company offers its products under the Standard Life, SunLife, Phoenix Life, Phoenix Wealth, Phoenix Corporate Investment Services, and ReAssure brands. Standard Life plc was formerly known as Phoenix Group Holdings plc and changed its name to Standard Life plc in February 2026. The company was founded in 1782 and is based in London, the United Kingdom.",
+  "capitalisation": 8685108224,
+  "chiffre_affaires": 40498999296,
+  "ebitda": 352000000,
+  "resultat_net": -493000000,
+  "marge_nette": -0.011460001,
+  "marge_operationnelle": 0.008669999,
+  "croissance_ca": 1.349,
+  "roe": -0.31893,
+  "cours_ref": 866.5,
+  "objectif": 927.847,
+  "recommandation": "hold",
+  "nb_analystes": 11,
+  "dette_fp": 3.4119099999999998,
+  "per_prev": 11.405667,
+  "rendement_div": 0.0006296296,
+  "beta": 0.946,
+  "devise_comptes": "GBP"
+ }
+}

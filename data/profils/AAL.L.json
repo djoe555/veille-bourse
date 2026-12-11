@@ -1,0 +1,46 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Anglo American",
+  "url": "https://fr.wikipedia.org/wiki/Anglo_American",
+  "description_courte": "holding britannique principalement active dans la production et la transformation minière",
+  "langue": "fr",
+  "resume": "Anglo American plc, créée en 1917 en Afrique du Sud, est une holding britannique principalement active dans la production et la transformation minière. En 2021, elle est le plus gros producteur de platine avec 40 % de la production mondiale et reste l'actionnaire majoritaire de l'entreprise De Beers.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Depuis 1998 son siège social est basé à Londres. Il se trouvait auparavant à Johannesburg."
+   },
+   {
+    "titre": "Filiales",
+    "texte": "Le groupe possède 50 % du capital de Tarmac (G.-B.) et de Copebras (Brésil). Il est aussi propriétaire à 85 % de De Beers. Sa filiale Anglo American Platinum (filiale à 80 %) est le premier producteur mondial de platine, malgré un recul de 20 % de son chiffre d'exploitation en 2014 à la suite de grèves prolongées. Anglo American possède 50,1 % des mines de cuivre de Los Bronces au Chili, aux côtés des japonais Mitsui et Mitsubishi, une filiale qui a été également affectée par de forts mouvements sociaux en 2014. Au sud-est du Brésil, Anglo American possède la mine de minerai de fer de Minas-Rio, un lieu de production dont la construction a couté 8,8 milliards de dollars au groupe."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Other Industrial Metals & Mining",
+  "siege": "London, United Kingdom",
+  "effectif": 26400,
+  "site": "https://www.angloamerican.com",
+  "dirigeant": "Mr. Duncan Graham Wanblad B.Sc. (CEO & Executive Director)",
+  "resume_en": "Anglo American plc, a mining company, produces copper, iron ore, and crop nutrients in the United Kingdom and internationally. The company operates through the Premium Iron Ore and the Copper segments. It also explores for nickel, diamonds, steelmaking coal, and manganese ore. The company was founded in 1917 and is headquartered in London, the United Kingdom.",
+  "capitalisation": 37266350080,
+  "chiffre_affaires": 19517999104,
+  "ebitda": 6808999936,
+  "resultat_net": -1368999936,
+  "marge_nette": -0.13936,
+  "marge_operationnelle": 0.24173,
+  "croissance_ca": 0.109,
+  "roe": -0.03075,
+  "cours_ref": 3478.0,
+  "objectif": 4291.974,
+  "recommandation": "buy",
+  "nb_analystes": 17,
+  "dette_fp": 0.73759,
+  "per_prev": 19.928144,
+  "rendement_div": 0.00010939691,
+  "beta": 0.997,
+  "devise_comptes": "USD"
+ }
+}

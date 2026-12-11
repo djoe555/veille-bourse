@@ -1,0 +1,24 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Alliance Witan",
+  "url": "https://en.wikipedia.org/wiki/Alliance_Witan",
+  "description_courte": "British investment trust",
+  "langue": "en",
+  "resume": "Alliance Witan plc, formerly Alliance Trust plc, is a publicly traded investment and financial services company, established in 1888 and was headquartered in Dundee, Scotland until management was transferred to Willis Towers Watson in London. It is listed on the London Stock Exchange and is a constituent of the FTSE 100 Index. It is one of the largest investment trusts in the UK.",
+  "activites": [
+   {
+    "titre": "Former operations",
+    "texte": "Alliance Trust Savings purchased Stocktrade from Brewin Dolphin in 2015 and sold it to Embark Group in 2019. Until October 2018, Alliance Trust was the parent company of Alliance Trust Savings Limited, an execution-only trading platform. The business was sold to Interactive Investor for £40m; the sale included the office building at West Marketgait, Dundee."
+   }
+  ]
+ },
+ "yahoo": {
+  "capitalisation": 4865877504,
+  "cours_ref": 1345.0,
+  "recommandation": "none",
+  "per": 19.01569,
+  "rendement_div": 0.00021238936,
+  "devise_comptes": "GBP"
+ }
+}

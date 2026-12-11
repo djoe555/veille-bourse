@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Rio Tinto (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Rio_Tinto_(entreprise)",
+  "description_courte": "groupe minier anglo-australien",
+  "langue": "fr",
+  "resume": "Rio Tinto est un groupe minier multinational anglo-australien, principalement implanté en Australie, où se trouve l'un de ses deux sièges sociaux (à Melbourne, l'autre étant à Londres), et en Amérique du Nord. Si le groupe est présent dans de nombreux pays et sur tous les continents, ses actifs miniers se concentrent principalement en Australie et au Canada. Le groupe détient des actifs bruts d'une valeur de 81 milliards de dollars, à travers un réseau complexe d'entreprises et de filiales. Depuis le rachat d'Alcan et la création de Rio Tinto Alcan, l'aluminium constitue la première activité du groupe en volume : il génère environ 40 % du chiffre d'affaires en 2008. Le fer représente quant à lui 28 % du chiffre d'affaires, et Rio Tinto est, avec BHP Billiton et Vale, l'un des trois groupes qui dominent le marché mondial pour ce minerai. Parmi les autres domaines d'activité du groupe figurent notamment le charbon et le cuivre. L’histoire de la société est marquée par plusieurs scandales environnementaux. Le premier a lieu en Espagne dès 1888, sur le premier site, la mine de Rio Tinto. Un mouvement social éclate à la suite des pollutions engendrées par la calcination du minerai en plein air et par l'ensemble des conditions de travail. Il est réprimé sévèrement.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Ses actifs principaux se trouvent en Australie (minerai de fer, charbon, aluminium), aux États-Unis (cuivre, charbon), au Canada (aluminium et autres), en Amérique latine et en Afrique du Sud. En mars 2009, Rio Tinto est réputée être la quatrième société minière au monde, avec un capital d'environ 34 milliards, et le groupe est répertorié en 2008 par le magazine Fortune à la 263e place dans le classement mondial des plus grandes entreprises Fortune Global 500. Au Canada, en plus de l'aluminium d'Alcan, l'entreprise contrôle plusieurs mines et usines de métaux de base. Par exemple, Rio Tinto possède, au Québec, QIT-Fer et Titane qui exploite le plus grand gisement d'ilménite massive au monde, situé au lac Tio, à 43 kilomètres d'Havre-Saint-Pierre sur la côte nord."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Other Industrial Metals & Mining",
+  "siege": "London, United Kingdom",
+  "effectif": 56890,
+  "site": "https://www.riotinto.com",
+  "dirigeant": "Mr. Simon Callas Trott BSc(Hon), GAICD, GradDipFin (CEO & Executive Director)",
+  "resume_en": "Rio Tinto Group engages in exploring, mining, and processing mineral resources worldwide. The company operates through Iron Ore; Aluminium and lithium; and Copper segments. The Iron Ore segment engages in the iron ore mining, and salt and gypsum production in Western Australia. The Aluminum and lithium segment is involved in bauxite mining; alumina refining; and aluminium smelting, and recycling, as well as mining and processing of lithium. The Copper segment engages in mining and refining of copper, gold, silver, molybdenum, and other by-products and exploration activities. It also owns and operates open pit and underground mines; and refineries, smelters, processing plants and power, and shipping facilities. The company was founded in 1873 and is headquartered in London, the United Kingdom.",
+  "capitalisation": 99883220992,
+  "chiffre_affaires": 61793001472,
+  "ebitda": 22911000576,
+  "resultat_net": 12101999616,
+  "marge_nette": 0.19584998,
+  "marge_operationnelle": 0.26689,
+  "croissance_ca": 0.155,
+  "croissance_bpa": 0.469,
+  "roe": 0.19312,
+  "cours_ref": 6141.0,
+  "objectif": 7577.1445,
+  "recommandation": "buy",
+  "nb_analystes": 21,
+  "dette_fp": 0.31872,
+  "per": 11.025134,
+  "per_prev": 10.555818,
+  "rendement_div": 0.0007507265,
+  "beta": 0.713,
+  "devise_comptes": "USD"
+ }
+}

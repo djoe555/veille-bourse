@@ -1,0 +1,47 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Clariant",
+  "url": "https://fr.wikipedia.org/wiki/Clariant",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Clariant est une entreprise suisse de chimie, issue du groupe Sandoz. Elle est le leader mondial dans le domaine des produits chimiques et des pigments pour l'industrie textile, du cuir et du papier. Le siège de la compagnie est à Muttenz, avec un centre d'affaires à Pratteln, les deux proches de Bâle en Suisse. Son domaine d'activité réside dans les pigments, les agents de surface et les polymères. En mai 2017, la société annonce sa fusion avec Huntsman, dans un nouvel ensemble prenant le nom de HuntsmanClariant. En octobre 2017, la société annonce renoncer à sa fusion avec Huntsman.",
+  "activites": [
+   {
+    "titre": "Domaine d'activité",
+    "texte": "Clariant est spécialisé dans le développement, la fabrication et la commercialisation de produits chimiques de spécialités. Clariant produit principalement des produits chimiques comme des biocides, des produits chimiques utilisés dans l'industrie, des détergents, ainsi que des teintures ou pigments utilisées pour le textile, le cuir, le papier, ou les plastiques. C'est aussi un des principaux fabricants des dégivrants et retardateurs de flamme, utilisés dans les industries minière et gazière. Clariant est présent dans 150 pays."
+   },
+   {
+    "titre": "Implantation",
+    "texte": "Clariant en France, dont le siège social est basé à Choisy-le-Roi, possède également des bureaux à Cergy, et des unités de production situées à Romorantin, Portes-lès-Valence, Saint-Jeoire, Puget-sur-Argens et au Tréport. À fin 2016, le groupe possède 60 sites de production au niveau mondial. La répartition géographique du chiffre d'affaires par zone est la suivante : Europe-Moyen Orient-Afrique (41,4 %), Amériques (33,6 %) et Asie-Pacifique (25 %). En janvier 2017, Clariant a ouvert une nouvelle filiale destinée aux ingrédients actifs destinés à l'industrie cosmétique : Clariant Active Ingredients. Cette nouvelle activité est implantée à Toulouse, sur le site du Bioparc au sud de l'Oncopôle. Clariant a procédé à la fermeture de plusieurs de ses sites de production en France au cours des dernières années, notamment ceux de Saint-Jeoire (en 2007) et Romorantin (en 2020)."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Specialty Chemicals",
+  "siege": "Muttenz, Switzerland",
+  "effectif": 10107,
+  "site": "https://www.clariant.com",
+  "dirigeant": "Mr. Conrad  Keijzer (Chief Executive Officer)",
+  "resume_en": "Clariant AG develops, manufactures, distributes, and sells specialty chemicals in Switzerland, Europe, the Middle East, Africa, the United States, and the Asia Pacific. It operates through Care Chemicals, Catalysts, and Adsorbents & Additives segments. The Care Chemicals segment offers personal and home care, crop solutions, industrial applications, base chemicals, oil services, and mining solutions for various applications in home and personal care, coatings, adhesives, and agriculture, and food. The Catalysis segment provides business services for propylene and ethylene, syngas and fuels, and specialties. The Adsorbents & Additives segment provides coatings, adhesives and polymer solutions for home care, personal care, coatings, adhesives, agriculture, food, electrics, electronics, automotive, oil, building, construction, aviation, and mining. The company was founded in 1886 and is headquartered in Muttenz, Switzerland.",
+  "capitalisation": 3347954176,
+  "chiffre_affaires": 3793600000,
+  "ebitda": 564899968,
+  "resultat_net": -31100000,
+  "marge_nette": -0.0082,
+  "marge_operationnelle": 0.095790006,
+  "croissance_ca": -0.061,
+  "croissance_bpa": 1.625,
+  "roe": -8.9999994e-05,
+  "cours_ref": 10.18,
+  "objectif": 11.78571,
+  "recommandation": "buy",
+  "nb_analystes": 14,
+  "dette_fp": 0.97687,
+  "per_prev": 11.806732,
+  "rendement_div": 0.039697543,
+  "beta": 0.442,
+  "devise_comptes": "CHF"
+ }
+}

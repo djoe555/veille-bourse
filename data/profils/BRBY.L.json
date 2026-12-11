@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Burberry",
+  "url": "https://en.wikipedia.org/wiki/Burberry",
+  "description_courte": "British luxury fashion house",
+  "langue": "en",
+  "resume": "Burberry Group plc is a British luxury fashion house established in 1856 by Thomas Burberry and headquartered in London, England. It designs and distributes ready to wear, including trench coats, leather accessories, and footwear. It is listed on the London Stock Exchange and is a constituent of the FTSE 100 Index.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Luxury Goods",
+  "siege": "London, United Kingdom",
+  "effectif": 7299,
+  "site": "https://www.burberryplc.com",
+  "dirigeant": "Mr. Joshua Gallay Schulman (CEO & Executive Director)",
+  "resume_en": "Burberry Group plc, together with its subsidiaries, engages in manufacturing, retail, and wholesale of luxury goods under the Burberry brand in the Asia Pacific, China, Europe, the Middle East, India, Africa, and the Americas. The company operates in two segments, Retail/Wholesale and Licensing. It offers accessories, womenswear, menswear, childrenswear, and others, as well as eyewear and beauty, and bags. The company also licenses third parties to manufacture and distribute products using the Burberry trademarks. It sells its products through operated stores, concessions, outlets, digital commerce, Burberry franchisees, department stores, multi-brand specialty accounts, and through the Burberry.com website. Burberry Group plc was founded in 1856 and is headquartered in London, the United Kingdom.",
+  "capitalisation": 4023665408,
+  "chiffre_affaires": 2486000128,
+  "ebitda": 311000000,
+  "resultat_net": 53000000,
+  "marge_nette": 0.02132,
+  "marge_operationnelle": 0.08166,
+  "croissance_ca": 0.064,
+  "roe": 0.057140004,
+  "cours_ref": 1125.0,
+  "objectif": 1293.5,
+  "recommandation": "buy",
+  "nb_analystes": 22,
+  "dette_fp": 1.58559,
+  "per": 75.0,
+  "per_prev": 20.073872,
+  "rendement_div": 0.0,
+  "beta": 0.614,
+  "devise_comptes": "GBP"
+ }
+}

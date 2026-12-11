@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Bunzl",
+  "url": "https://fr.wikipedia.org/wiki/Bunzl",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Bunzl Plc (LSE : BNZL) est une entreprise multinationale de distribution et d'externalisation dont le siège est situé à Londres, au Royaume-Uni. La société est d'abord distributeur d'une large variété de produits non alimentaires dont les emballages alimentaires,les produits de nettoyage et d'hygiène, d'équipements de protection individuelle et des sacs plastique. Parmi ses clients on trouve des entreprises de nettoyage, des détaillants, des cantines et l'agroalimentaire. Bunzl opère dans 23 pays : près de la moitié de ses affaires a lieu en Amérique du Nord, suivi par l'Europe, le reste se passant en Australasie et au Brésil. Les activités de la société ont changé plusieurs fois, incorporant au fur et à mesure les affaires variées de la famille fondatrice Bunzl, dont l'histoire remonte à une mercerie ouverte à Bratislava en 1854. L'entreprise actuelle s'est établie à Londres en 1940 en tant que fabricant de filtres de cigarettes, de papier-crépon et de papier mouchoir. Les productions de fibres, de pâte à papier, papier, matériaux de construction et plastiques ont toutes été internalisées - et vendues ensuite - dans les décennies suivantes. Bunzl s'est restructuré en société uniquement centrée sur la distribution, via un désinvestissement entamé au début des années 1990 et achevé en 2005 avec la cession de Filtrona.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Business Services",
+  "siege": "London, United Kingdom",
+  "effectif": 26777,
+  "site": "https://www.bunzl.com",
+  "dirigeant": "Mr. Frank Andre Van Zanten M.B.A. (CEO & Executive Director)",
+  "resume_en": "Bunzl plc operates as a distribution and services company in the North America, Continental Europe, the United Kingdom, Ireland, and internationally. It provides personal protection and safety equipment, including gloves, boots, hard hats, ear and eye protection, other workwear, as well as cleaning and hygiene supplies and asset protection products; and healthcare consumables, such as gloves, masks, swabs, gowns, bandages, healthcare devices, and other healthcare related equipment. The company also offers cleaning and hygiene materials comprising chemicals and hygiene paper; goods-not-for-resale, including food packaging, films, labels, and other store supplies; non-food consumables, such as food packaging, disposable tableware, guest amenities, catering equipment, and agricultural supplies; and other products. It serves its products to industrial, construction, e-commerce, hospitals, care homes and other facilities serving the healthcare, public sector customers, grocery stores, supermarkets, convenience stores, hotels, restaurants, contract caterers, food processors, commercial growers, leisure, retail customers, and office supply companies. Bunzl plc was founded in 1854 and is based in London, the United Kingdom.",
+  "capitalisation": 9190001664,
+  "chiffre_affaires": 12018899968,
+  "ebitda": 990099968,
+  "resultat_net": 488600000,
+  "marge_nette": 0.04065,
+  "marge_operationnelle": 0.06606,
+  "croissance_ca": 0.03,
+  "croissance_bpa": 0.182,
+  "roe": 0.18155001,
+  "cours_ref": 2960.0,
+  "objectif": 2834.111,
+  "recommandation": "hold",
+  "nb_analystes": 18,
+  "dette_fp": 0.9783,
+  "per": 19.473684,
+  "per_prev": 15.0157,
+  "rendement_div": 0.000248503,
+  "beta": 0.32,
+  "devise_comptes": "GBP"
+ }
+}

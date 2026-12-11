@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Convatec",
+  "url": "https://en.wikipedia.org/wiki/Convatec",
+  "description_courte": "UK medical products and technologies company",
+  "langue": "en",
+  "resume": "Convatec Group plc is a medical products and technologies company based in London, England, offering products and services in the areas of advanced wound care, ostomy care, continence care and infusion care. It is listed on the London Stock Exchange and is a constituent of the FTSE 100 Index.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Instruments & Supplies",
+  "siege": "London, United Kingdom",
+  "effectif": 10000,
+  "site": "https://www.convatecgroup.com",
+  "dirigeant": "Mr. Jonathan Peter Mason (CEO & Director)",
+  "resume_en": "Convatec Group PLC engages in the development, manufacturing, and sale of medical products, services and technologies for the management of chronic conditions in Europe, North America, and internationally. The company offers advanced wound care products for the management of acute and chronic wounds resulting from various conditions, such as diabetes, and acute conditions resulting from traumatic injury and burns. It also provides ostomy care solutions, including devices, accessories, and services for people with a stoma resulting from colorectal cancer, bladder cancer, inflammatory bowel disease, and trauma. In addition, the company offers continence care products and services for people with urinary continence issues related to spinal cord injuries, neurological disease, prostate enlargement or other causes. Further, it provides infusion care solutions comprising disposable infusion sets for diabetes insulin pumps, or for use in continuous infusion treatments for conditions such as Parkinson's disease. The company sells its products to pharmacies, hospitals, and other acute and post-acute healthcare service providers directly or through distributors and wholesalers. It serves a range of customers, including healthcare providers, patients, and manufacturers. Convatec Group PLC was founded in 1978 and is headquartered in London, the United Kingdom.",
+  "capitalisation": 5387613184,
+  "chiffre_affaires": 2491000064,
+  "ebitda": 582000000,
+  "resultat_net": 124000000,
+  "marge_nette": 0.04978,
+  "marge_operationnelle": 0.16299,
+  "croissance_ca": 0.044,
+  "croissance_bpa": -0.471,
+  "roe": 0.07654,
+  "cours_ref": 283.6,
+  "objectif": 324.10394,
+  "recommandation": "strong_buy",
+  "nb_analystes": 20,
+  "dette_fp": 1.21833,
+  "per": 56.719997,
+  "per_prev": 16.52641,
+  "rendement_div": 0.00025579808,
+  "beta": 0.677,
+  "devise_comptes": "USD"
+ }
+}

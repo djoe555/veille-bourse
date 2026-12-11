@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Whitbread (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Whitbread_(entreprise)",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Whitbread est une entreprise britannique, active dans les secteurs de l'hôtellerie et de la restauration, faisant partie de l'indice FTSE 100.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Exploitation d'hôtels (800) sous l'enseigne Premier Inn Restauration et pubs (400) sous les enseignes Premier Inn, Beefeater, Brewers Fayre, Table Table, Cookhouse & Pub, Bar+Block et Thyme ;"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Lodging",
+  "siege": "Dunstable, United Kingdom",
+  "effectif": 31502,
+  "site": "https://www.whitbread.co.uk",
+  "dirigeant": "Mr. Dominic James Paul (Chief Executive & Director)",
+  "resume_en": "Whitbread plc operates hotels and restaurants in the United Kingdom, Germany, Ireland, and internationally. The company operates hotels under the Premier Inn, ZIP by Premier Inn, and hub by Premier Inn brands. It also operates restaurants under the Brewers Fayre, Beefeater, Cookhouse and Pub, Bar+Block Steakhouse, Thyme, Whitebread Inns, and Table Table brands. Whitbread plc was founded in 1742 and is headquartered in Dunstable, the United Kingdom.",
+  "capitalisation": 4588962816,
+  "chiffre_affaires": 2950799872,
+  "ebitda": 804400000,
+  "resultat_net": 57700000,
+  "marge_nette": 0.019550001,
+  "marge_operationnelle": 0.20808001,
+  "croissance_ca": 0.02,
+  "croissance_bpa": -0.702,
+  "roe": 0.01837,
+  "cours_ref": 2739.0,
+  "objectif": 3048.158,
+  "recommandation": "buy",
+  "nb_analystes": 19,
+  "dette_fp": 1.79406,
+  "per": 76.08333,
+  "per_prev": 13.436152,
+  "rendement_div": 0.00035349856,
+  "beta": 0.588,
+  "devise_comptes": "GBP"
+ }
+}

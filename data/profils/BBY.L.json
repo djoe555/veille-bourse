@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Balfour Beatty",
+  "url": "https://fr.wikipedia.org/wiki/Balfour_Beatty",
+  "description_courte": "entreprise britannique de construction",
+  "langue": "fr",
+  "resume": "Balfour Beatty plc (LSE : BBY) est la deuxième plus grosse entreprise britannique de construction et de génie civil. Cotée à la Bourse de Londres, elle est présente dans l'indice FTSE 250.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Engineering & Construction",
+  "siege": "London, United Kingdom",
+  "effectif": 26000,
+  "site": "https://www.balfourbeatty.com",
+  "dirigeant": "Mr. Philip David Hoare (CEO & Director)",
+  "resume_en": "Balfour Beatty plc finances, develops, builds, maintains, and operates infrastructure in the United Kingdom, the United States, and internationally. It operates through three segments: Construction Services, Support Services, Infrastructure Investments. The company constructs buildings, including commercial, healthcare, education, retail, and residential assets; and infrastructure assets comprising highways and railways, as well as other large-scale infrastructure assets, such as waste, water, and energy plants. It also offers a range of services, including design and/or build, mechanical and electrical engineering, shell and core and/or fit-out, and interior refurbishment; support services to various utility assets comprising servicing of power transmission and distribution assets, as well as construction and maintenance of electricity networks, including replacement or new build of overhead lines, underground cabling, cable tunnels, and offshore wind farm maintenance; and maintenance, asset and network management, and design services for highways, railways, and public assets. In addition, the company operates a portfolio of service concession assets comprising roads, healthcare, student accommodation, biomass, and waste and offshore transmission sectors; offers real estate management services, such as property development and asset management services; and develops housing units on land. Balfour Beatty plc was founded in 1909 and is based in London, the United Kingdom.",
+  "capitalisation": 4431960576,
+  "chiffre_affaires": 9946999808,
+  "ebitda": 189000000,
+  "resultat_net": 259000000,
+  "marge_nette": 0.02604,
+  "marge_operationnelle": 0.01518,
+  "croissance_ca": 0.101,
+  "croissance_bpa": 0.01,
+  "roe": 0.23518999,
+  "cours_ref": 955.0,
+  "objectif": 1039.5,
+  "recommandation": "strong_buy",
+  "nb_analystes": 10,
+  "dette_fp": 0.94774,
+  "per": 18.01887,
+  "per_prev": 16.704565,
+  "rendement_div": 0.00014940751,
+  "beta": 0.537,
+  "devise_comptes": "GBP"
+ }
+}

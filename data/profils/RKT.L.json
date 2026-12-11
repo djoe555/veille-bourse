@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Reckitt",
+  "url": "https://fr.wikipedia.org/wiki/Reckitt",
+  "description_courte": "entreprise britannique de produits d'entretien et de produits pharmaceutiques",
+  "langue": "fr",
+  "resume": "Reckitt (anciennement Reckitt Benckiser) est une multinationale anglo-néerlandaise qui fabrique et distribue des produits d'entretien, des produits d'hygiène et des produits pharmaceutiques. Les sièges sociaux sont situés à Slough et à Hoofddorp. Issue de la fusion de la société britannique Reckitt & Colman et de la société néerlandaise Benckiser, l'entreprise est le numéro 1 mondial des produits d'entretien ménager.",
+  "activites": [
+   {
+    "titre": "Organisation de l'entreprise",
+    "texte": "Reckitt possède aujourd'hui un large éventail de marques ayant une notoriété et une part de marché importantes dans les pays ou elles sont distribuées. L'entreprise possède 19 \"marques fortes\", distribuées dans plus de 200 pays, parmi lesquelles on peut citer Airwick, Calgon, Cillit Bang, Harpic, Vanish, Veet et Woolite pour les produits d'entretien, et Strepsils, Gaviscon, Gavisconell en France, Nurofen, Lutsine et Biactol-Clearasil pour les produits pharmaceutiques. Elle détient également de très nombreuses marques locales, spécifiques à un ou deux pays, comme Saint Marc ou Destop en France. Elle s'appuie pour cela sur des filiales présentes dans chaque pays : Reckitt France en France, Reckitt Inc. aux États-Unis."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Household & Personal Products",
+  "siege": "Slough, United Kingdom",
+  "effectif": 36200,
+  "site": "https://www.reckitt.com",
+  "dirigeant": "Mr. Kristoffer Loe Licht (CEO & Executive Director)",
+  "resume_en": "Reckitt Benckiser Group plc manufactures and sells health, hygiene, and nutrition products in the United Kingdom and internationally. The company offers germ protection under Dettol name; intimate wellness under Durex and KY brand names; over the counter under the Biofreeze, Gaviscon, Mucinex, Nurofen, Delsym, Cepacol, and Strepsils names. It also provides personal care products under Clearasil and Veet brand names; vitamins, minerals, and supplements under MegaRed, Airborne, Digestive-Advantage, Movefree, and neuriva names; stain removal under Vanish brand name; and disinfectant products under the Finish, Harpic, and Lysol brands. In addition, the company offers nutritious complementary foods and milk formulas for infant and young children under the Enfamil and Nutramigen brands. Reckitt Benckiser Group plc was founded in 1819 and is headquartered in Slough, the United Kingdom.",
+  "capitalisation": 34985533440,
+  "chiffre_affaires": 13635000320,
+  "ebitda": 3590000128,
+  "resultat_net": 2888999936,
+  "marge_nette": 0.21093,
+  "marge_operationnelle": 0.22684,
+  "croissance_ca": -0.082,
+  "croissance_bpa": -0.309,
+  "roe": 0.48021,
+  "cours_ref": 5530.0,
+  "objectif": 6335.895,
+  "recommandation": "buy",
+  "nb_analystes": 19,
+  "dette_fp": 1.79737,
+  "per": 12.454954,
+  "per_prev": 15.590903,
+  "rendement_div": 0.00038305146,
+  "beta": 0.263,
+  "devise_comptes": "GBP"
+ }
+}

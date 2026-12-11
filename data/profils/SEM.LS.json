@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Semapa",
+  "url": "https://fr.wikipedia.org/wiki/Semapa",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Semapa est une entreprise portugaise qui fait partie de l'indice PSI-20 Portail des entreprises Portail du Portugal Portail de l’énergie",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Paper & Paper Products",
+  "siege": "Lisbon, Portugal",
+  "effectif": 8271,
+  "site": "https://www.semapa.pt",
+  "dirigeant": "Mr. Ricardo Miguel dos Santos Pacheco Pires (CEO, Chairman of Executive Board & Director)",
+  "resume_en": "Semapa - Sociedade de Investimento e Gestão, SGPS, S.A., through its subsidiaries, engages in the production and sale of pulp, printing and writing papers, and tissues in Portugal, the rest of Europe, the United States, Africa, Asia, and Oceania. It operates through Pulp and Paper, Cement, and Other Businesses segments. The company produces and sells writing and printing thin paper, tissue paper, and moulded fibre packaging; researches, develops, produces, and sells forestry and agricultural products; and produces and sells bleached eucalyptus kraft pulp (BEKP), cork, and pine wood products, as well as electric and thermal energy. It is also involved in the production and sale of cement, ready-mixed concrete, aggregates, mortars, precast concrete, and hydraulic lime. In addition, the company engages in the production of aluminium e-bike frames; and the provision of services related to the recovery of animal by-products and food products containing animal-origin substances to produce fertilizers, animal feed, and biodiesel. The company was incorporated in 1991 and is based in Lisbon, Portugal.",
+  "capitalisation": 1541478912,
+  "chiffre_affaires": 2028824064,
+  "ebitda": 270526048,
+  "resultat_net": 52878324,
+  "marge_nette": 0.29400998,
+  "marge_operationnelle": 0.05129,
+  "croissance_ca": -0.271,
+  "cours_ref": 19.3,
+  "objectif": 29.2,
+  "recommandation": "none",
+  "nb_analystes": 3,
+  "dette_fp": 0.45214,
+  "per": 148.46153,
+  "per_prev": 10.617113,
+  "rendement_div": 0.0,
+  "beta": 0.59,
+  "devise_comptes": "EUR"
+ }
+}

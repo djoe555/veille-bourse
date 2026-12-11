@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Vopak",
+  "url": "https://fr.wikipedia.org/wiki/Vopak",
+  "description_courte": "compagnie pétrolière et gazière néerlandaise",
+  "langue": "fr",
+  "resume": "Vopak ou Royal Vopak N.V. (Koninklijke Vopak pour les néerlandais, VPK pour Euronext) est une compagnie pétrolière et gazière néerlandaise, créée en 1999, qui fait partie de l'indice AMX. Cette entreprise est présente dans le domaine du stockage et négoce des ressources en énergies fossiles.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas Midstream",
+  "siege": "Rotterdam, Netherlands",
+  "effectif": 4794,
+  "site": "https://www.vopak.com",
+  "dirigeant": "Mr. D. J. M. Richelle (CEO & Chairman of the Executive Board)",
+  "resume_en": "Koninklijke Vopak N.V., an independent tank storage company, stores and handles liquid chemicals, gases, and oil products to the energy and manufacturing markets worldwide. It operates gas, industrial, chemical, and oil terminals and owns and operates facilities consisting of tanks, jetties, truck loading stations, and pipelines. The company also stores and handles chemicals, such as methanol, xylenes, styrene, alpha olefins, and mono-ethylene glycol; gas, including liquefied natural gas, liquid petroleum gas, ethylene, butadiene, and ammonia; oil products consisting of crude oil, fuel oil, diesel, jet fuel, gasoline, and naphtha; and vegoils and biofuels comprising ethanol, biodiesel, and sustainable aviation fuel. In addition, it is involved in the development of infrastructure solutions for hydrogen, ammonia, CO2, battery energy storage, and low-carbon fuels and feedstocks. It serves producers, manufacturers, distributors, governments, and traders. The company was founded in 1616 and is based in Rotterdam, the Netherlands. Koninklijke Vopak N.V. operates as a subsidiary of HAL Trust.",
+  "capitalisation": 6712315392,
+  "chiffre_affaires": 1364199936,
+  "ebitda": 645524992,
+  "resultat_net": 525600000,
+  "marge_nette": 0.38528,
+  "marge_operationnelle": 0.28735,
+  "croissance_ca": 0.087,
+  "croissance_bpa": 0.627,
+  "cours_ref": 58.9,
+  "objectif": 63.0,
+  "recommandation": "strong_buy",
+  "nb_analystes": 5,
+  "dette_fp": 0.86286,
+  "per": 14.296117,
+  "per_prev": 14.480496,
+  "rendement_div": 0.0,
+  "beta": 0.695,
+  "devise_comptes": "EUR"
+ }
+}

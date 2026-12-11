@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Legal & General",
+  "url": "https://fr.wikipedia.org/wiki/Legal_%26_General",
+  "description_courte": "groupe britannique de services financiers",
+  "langue": "fr",
+  "resume": "Legal & General (L&G) est un groupe britannique de services financiers, fournissant des produits d'assurance-vie, d'assurance santé, de compléments de retraites et d'investissement.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Il est l'un des principaux acteurs européens de la gestion de l'épargne avec environ 1300 milliards d'euros d'actifs gérés à fin 2014. Le groupe est coté à la bourse de Londres et fait partie du FTSE 100 (équivalent britannique du CAC 40). De par son activité de gestion d'actifs, il détient des participations significatives dans la plupart des grands groupes de Grande-Bretagne."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Asset Management",
+  "siege": "London, United Kingdom",
+  "effectif": 10500,
+  "site": "https://group.legalandgeneral.com",
+  "dirigeant": "Mr. Antonio Pedro Dos Santos Simoes (Group CEO & Director)",
+  "resume_en": "Legal & General Group Plc provides various insurance products and services in the United Kingdom, the United States, and internationally. It operates through Institutional Retirement, Asset Management, Insurance, and Retail Retirement segments. The Institutional Retirement segment offers annuity contracts with guaranteed income for a specified time; longevity insurance products; and writes assured payment policies (APP). The Asset Management segment provides unit linked institutional pensions, segregated investment management mandates, and collective investment schemes; index fund management; pooled and segregated active fixed income funds; active equity management; solutions for cash management requirements for institutional investors; solutions and liability driven investment; multi-asset funds; private markets strategies for physical real estate, private corporate debts, infrastructure debts, and real estate loans; and direct investment services. The Retail Retirement segment offers protection products, such as health, disability, critical illness, and accident; annuities; lifetime mortgages; lifetime care plans; retirement interest only mortgages; and workplace and retail savings scheme that provides corporate pension scheme solutions. Legal & General Group Plc was founded in 1836 and is headquartered in London, the United Kingdom.",
+  "capitalisation": 15786275840,
+  "chiffre_affaires": 11825000448,
+  "ebitda": 1268999936,
+  "resultat_net": 663000000,
+  "marge_nette": 0.18030001,
+  "marge_operationnelle": 0.10537,
+  "croissance_ca": 0.153,
+  "croissance_bpa": 5.071,
+  "roe": 0.27014,
+  "cours_ref": 298.8,
+  "objectif": 277.307,
+  "recommandation": "underperform",
+  "nb_analystes": 15,
+  "dette_fp": 9.93418,
+  "per": 27.163635,
+  "per_prev": 11.828509,
+  "rendement_div": 0.000720869,
+  "beta": 0.801,
+  "devise_comptes": "GBP"
+ }
+}

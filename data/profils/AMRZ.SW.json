@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Amrize",
+  "url": "https://fr.wikipedia.org/wiki/Amrize",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Amrize, anciennement Holcim US et Lafarge North America, puis LafargeHolcim US, est une multinationale suisse de matériaux de construction fondée en 2023, dont le siège social est à Zoug, en Suisse et le siège opérationnel à Chicago, aux États-Unis. Elle est issue de la scission du groupe suisse Holcim, anciennement LafargeHolcim et regroupant ainsi les activités nord-américaines du groupe, soit Holcim US (incluant Lafarge North America) et Lafarge Canada. En 2025, Amrize réalise plus de 77 % de son chiffre d'affaires aux États-Unis, contre 22,9 % au Canada.",
+  "activites": [
+   {
+    "titre": "2025 : scission des activités nord-américaines d'Holcim",
+    "texte": "Lors de son introduction en bourse sur le SIX suisse le 23 juin 2025, la capitalisation boursière d'Amrize atteint 24,7 milliards de francs suisses, avant de chuter de 8,8 % à la clôture. Les actionnaires Holcim reçoivent une action Amrize pour chaque action Holcim détenue. Le cours de l'action Holcim chute de 33 % le même jour suite à la radiation des actifs d'Amrize ; toutefois, cette perte a été moins importante que prévu. Amrize remplace Sonova dans l'indice SIX. Le même mois, la marque Lafarge disparaît du continent nord-américain lorsque la société Lafarge Canada devient Amrize Canada."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Building Materials",
+  "siege": "Zug, Switzerland",
+  "effectif": 19000,
+  "site": "https://www.amrize.com",
+  "dirigeant": "Mr. Jan Philipp Jenisch (CEO & Chairman)",
+  "resume_en": "Amrize AG engages in the provision of various building solutions for infrastructure, commercial, and residential construction markets in North America and Canada. It operates through two segments, Building Materials and Building Envelope. The Building Materials segment offers cement and aggregates, as well as ready-mix concrete, asphalt, and other construction materials. The Building Envelope segment provides advanced roofing and wall systems, including single-ply membranes, insulation, shingles, sheathing, waterproofing, and protective coatings; and adhesives, tapes, and sealants. The company was formerly known as Holcim North America Finance Ltd and changed its name to Amrize AG in December 2013. Amrize AG was incorporated in 2023 and is based in Zug, Switzerland.",
+  "capitalisation": 19730425856,
+  "chiffre_affaires": 12263000064,
+  "ebitda": 2915000064,
+  "resultat_net": 1252000000,
+  "marge_nette": 0.1021,
+  "marge_operationnelle": 0.15714,
+  "croissance_ca": 0.022,
+  "croissance_bpa": 0.041,
+  "roe": 0.097200006,
+  "cours_ref": 37.06,
+  "objectif": 40.60904,
+  "recommandation": "hold",
+  "nb_analystes": 12,
+  "dette_fp": 0.54796,
+  "per": 20.820227,
+  "per_prev": 17.177963,
+  "rendement_div": 0.011847065,
+  "devise_comptes": "USD"
+ }
+}

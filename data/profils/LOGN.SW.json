@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Computer Hardware",
+  "siege": "Lausanne, Switzerland",
+  "effectif": 7300,
+  "site": "https://www.logitech.com",
+  "dirigeant": "Ms. Johanna W. Faber (CEO & Director)",
+  "resume_en": "Logitech International S.A., through its subsidiaries, designs, manufactures, and markets software-enabled hardware solutions that connect people to working, creating, and gaming worldwide. The company offers products for gamers and streamers, including mice, steering wheels, headsets, keyboards, console gaming headsets, microphones, and streaming services; corded and cordless keyboards and keyboard-and-mouse combinations; pointing devices, such as wireless mouse; conference room cameras, such as ConferenceCams; controllers for video conferencing room solutions; webcams, including streaming cameras; tablet accessories that includes tablet keyboards; headsets, including in-ear headphones and premium wireless earbuds; and mobile speakers and PC speakers, as well as portable wireless Bluetooth speakers. It sells its products to retailers, large and small businesses, end consumers, and e-tailers who resell to retailers, value-added resellers, systems integrators, and other distributors. The company sells its products under the Logitech and Logitech G brand names. Logitech International S.A. was incorporated in 1981 and is headquartered in Lausanne, Switzerland.",
+  "capitalisation": 11782285312,
+  "chiffre_affaires": 4953074176,
+  "ebitda": 964720000,
+  "resultat_net": 810233984,
+  "marge_nette": 0.16358,
+  "marge_operationnelle": 0.17987,
+  "croissance_ca": 0.028,
+  "croissance_bpa": 0.087,
+  "roe": 0.38162,
+  "cours_ref": 83.08,
+  "objectif": 91.38986,
+  "recommandation": "buy",
+  "nb_analystes": 12,
+  "dette_fp": 0.04736,
+  "per": 18.796381,
+  "per_prev": 17.210735,
+  "rendement_div": 0.019693451,
+  "beta": 0.583,
+  "devise_comptes": "USD"
+ }
+}

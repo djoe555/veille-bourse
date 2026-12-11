@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Mota-Engil",
+  "url": "https://fr.wikipedia.org/wiki/Mota-Engil",
+  "description_courte": "entreprise portugaise de BTP",
+  "langue": "fr",
+  "resume": "Mota-Engil est une entreprise portugaise de BTP qui fait partie de l'indice PSI-20. Elle est principalement spécialisée dans la construction d'infrastructures et génie civil (autoroutes, ponts, tunnels, infrastructures hydrauliques et ferroviaires). Mota Engil gère également des actifs immobiliers (logements, locaux commerciaux, bureaux, etc.)",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Engineering & Construction",
+  "siege": "Porto, Portugal",
+  "effectif": 21034,
+  "site": "https://www.mota-engil.com",
+  "dirigeant": "Mr. Carlos António Vasconcelos Mota dos Santos (Non-Independent Executive Chairman of the Board & CEO)",
+  "resume_en": "Mota-Engil, SGPS, S.A. provides public and private construction works and related services in Europe, Africa, and Latin America. The company constructs various infrastructures, such as roads, motorways, airports, ports, dams, railways, and residential and commercial buildings, as well as construction of industry, hospitals, and in specialised areas, such as oil and gas, aggregates, precast, electromechanics, foundations and geotechnics. It also collects, treats, recovers, and disposal urban solid, hazardous, and non-hazardous waste; exploits water markets; mineral prospection and exploration; agroforestry activities; maintains streets; set-up of a coliving space and provides ancillary or related services; real estate development; and manages financial holdings. In addition, the company provides food and beverages, terminals exploration, inspection, commercial, shipping, sea transport, earthmoving, mobility, logistics, civil engineering and architecture, road signs, landscape gardening, and urban services; designs, constructs, manages, and exploits parking spaces; manages agricultural projects; rents construction equipment; manufactures and trades in clay materials and prestressed goods; extraction of gravel, sand, crushed stone; and provides recycling, reuse, and resource utilization.",
+  "chiffre_affaires": 5454248960,
+  "ebitda": 797827008,
+  "resultat_net": 147675008,
+  "marge_nette": 0.02708,
+  "marge_operationnelle": 0.10669,
+  "croissance_ca": 0.056,
+  "croissance_bpa": 0.224,
+  "roe": 0.28885,
+  "cours_ref": 4.904,
+  "objectif": 6.93333,
+  "recommandation": "none",
+  "nb_analystes": 3,
+  "dette_fp": 3.36257,
+  "per": 10.216666,
+  "per_prev": 7.8501678,
+  "rendement_div": 0.03483689,
+  "beta": 1.076,
+  "devise_comptes": "EUR"
+ }
+}

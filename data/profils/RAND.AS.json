@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Randstad (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Randstad_(entreprise)",
+  "description_courte": "entreprise néerlandaise d'intérim et de ressources humaines",
+  "langue": "fr",
+  "resume": "Randstad est un groupe d'entreprises néerlandaises dans le domaine de l’intérim et des services en ressources humaines fondé en 1960 aux Pays-Bas par Frits Goldschmeding. Au niveau mondial, Randstad fait partie des plus grands groupes de services en ressources humaines après Hays, Michael Page, Labor Opus Group et Korn Ferry. La première place est occupée par l’entreprise suisse Adecco. Randstad opère aussi sous le nom de Tempo-Team (aux Pays-Bas).",
+  "activites": [
+   {
+    "titre": "Activités principales",
+    "texte": "Randstad est spécialisée dans le travail temporaire et les services en ressources humaines. Elle délègue du personnel pour les emplois intérimaires et les postes en CDI et met également à disposition des experts et des cadres supérieurs. Randstad développe plusieurs activités dans différents secteurs : Travail temporaire et recrutement CDD/CDI/intérim Experts / Search & Selection : recrutement spécialisé et cabinet de conseil en recrutement Inhouse services : services d’agences hébergées dédiés aux grands sites industriels Solutions RH"
+   },
+   {
+    "titre": "Agences hébergées (Inhouse services)",
+    "texte": "Dans le cadre des services « inhouse », Randstad travaille sur un seul site, pour un client unique. Elle délègue un grand nombre de personnes disposant de compétences spécifiques, généralement pour l’industrie et la logistique. Randstad s’occupe de la gestion complète des ressources humaines du site, telles que le recrutement, la sélection, la formation et la planification. Randstad réalise ces activités sous les marques Randstad et Tempo-Team."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Staffing & Employment Services",
+  "siege": "Diemen, Netherlands",
+  "effectif": 38000,
+  "site": "https://www.randstad.com",
+  "dirigeant": "Mr. Alexander M. van't Noordende (Chairman of Executive Board & CEO)",
+  "resume_en": "Randstad N.V. provides solutions in the field of work and human resources services primarily in North America, Northern Europe, Southern Europe, the United Kingdom, Latin America, and the Asia Pacific. The company offers temporary staffing and permanent placement, job posting, and résumé services on digital platforms. It also provides recruitment process outsourcing, payroll, and outplacement services, as well as managed services programs. In addition, the company offers inhouse, enterprise and digital, and tech suite services, as well as career development and online talent acquisition services. The company was formerly known as Randstad Holding NV and changed its name to Randstad N.V. in April 2018. Randstad N.V. was founded in 1960 and is headquartered in Diemen, the Netherlands.",
+  "capitalisation": 7356645888,
+  "chiffre_affaires": 23342000128,
+  "ebitda": 668000000,
+  "resultat_net": 340000000,
+  "marge_nette": 0.01491,
+  "marge_operationnelle": 0.02399,
+  "croissance_ca": 0.053,
+  "croissance_bpa": 0.326,
+  "roe": 0.08777001,
+  "cours_ref": 41.93,
+  "objectif": 38.38889,
+  "recommandation": "hold",
+  "nb_analystes": 18,
+  "dette_fp": 0.45896000000000003,
+  "per": 21.72539,
+  "per_prev": 14.382147,
+  "rendement_div": 0.03809076,
+  "beta": 0.931,
+  "devise_comptes": "EUR"
+ }
+}

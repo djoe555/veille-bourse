@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Melrose Industries",
+  "url": "https://en.wikipedia.org/wiki/Melrose_Industries",
+  "description_courte": "British company",
+  "langue": "en",
+  "resume": "Melrose Industries plc is a British aerospace manufacturing company based in Birmingham, England. It is the parent company of GKN Aerospace. The company's shares are listed on the London Stock Exchange as a constituent of the FTSE 100 Index. Melrose Industries was founded in 2003 by David Roper, Christopher Miller and Simon Peckham. In terms of business practices, the company aimed to buy and turn around underperforming businesses. Melrose has acquired, and in some cases also sold numerous engineering companies, including Dynacast, McKechnie, FKI, Elster, Nortek, and GKN. Its acquisition techniques have allegedly included hostile takeover tactics; Melrose has also been publicly criticised for issuing high paying performance linked incentive schemes to its top executives. In 2023 Melrose Industries plc demerged GKN Automotive and GKN Powder Metallurgy from GKN as Dowlais Group, transforming itself to a focused aerospace business.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Industrial Machinery",
+  "siege": "London, United Kingdom",
+  "effectif": 12459,
+  "site": "https://www.melroseplc.net",
+  "dirigeant": "Mr. Peter G. Dilnot B.E., B.Eng, Interim (CEO & Executive Director)",
+  "resume_en": "Melrose Industries PLC, together with its subsidiaries, designs and delivers aerospace components and systems for civil and defence markets in the United Kingdom, rest of Europe, North America, and internationally. The company operates through Engines and Airframes segments. The Engines segment offers structural engineered components; parts repair; commercial and aftermarket contracts; engine mount structures; fan cases and turbine cases; and shafts and rotating components to engines original equipment manufacturers. The Airframes segment provides civil and defence air frames, including lightweight composite and metallic structures; electrical distribution systems and components; wing structures; empennage; fuselage; electrical wiring interconnection systems (EWIS); landing gear and ice protection systems; and aircraft transparencies to airframe original equipment manufacturers. The company was formerly known as New Melrose Industries PLC and changed its name to Melrose Industries PLC in November 2015. Melrose Industries PLC was founded in 2003 and is headquartered in London, United Kingdom.",
+  "capitalisation": 8299010048,
+  "chiffre_affaires": 3742000128,
+  "ebitda": 640000000,
+  "resultat_net": 160000000,
+  "marge_nette": 0.04276,
+  "marge_operationnelle": 0.08284,
+  "croissance_ca": 0.089,
+  "croissance_bpa": -0.73,
+  "roe": 0.05603,
+  "cours_ref": 666.0,
+  "objectif": 681.489,
+  "recommandation": "buy",
+  "nb_analystes": 9,
+  "dette_fp": 0.71808,
+  "per": 51.23077,
+  "per_prev": 15.034878,
+  "rendement_div": 0.000114468865,
+  "beta": 0.859,
+  "devise_comptes": "GBP"
+ }
+}

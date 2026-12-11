@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "DCC Energy",
+  "url": "https://en.wikipedia.org/wiki/DCC_Energy",
+  "description_courte": "Irish holding company",
+  "langue": "en",
+  "resume": "DCC Energy plc (formerly DCC plc) is a multi-energy sales and distribution business operating in Europe and the US. Headquartered in Dublin, DCC Energy plc is listed on the London Stock Exchange and is a constituent of the FTSE 100 Index.",
+  "activites": [
+   {
+    "titre": "Expansion of the business (2011–2021)",
+    "texte": "The company acquired the heating oil distribution business of Bayford & Co operating in the north of England in 2009. Bayford also owned the UK rights to the Gulf forecourt brand. The company subsequently acquired Pace fuelcare from MRH in 2011. In 2011, DCC bought Maxol's Home Heating company, Maxol Direct, which it re-branded as Emo Oil. In 2012, DCC spent around €100 million acquiring LPG (Liquefied Petroleum Gas) distribution businesses in the Netherlands, Britain, Sweden and Norway. In August 2014, DCC announced that it reached an agreement with ExxonMobil to acquire the Esso Express petrol station network and the Esso Motorway concessions in France. The company joined the FTSE 100 Index of the 100 companies listed on the London Stock Exchange with the highest market capitalisation in December 2015."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas Refining & Marketing",
+  "siege": "Dublin, Ireland",
+  "effectif": 11700,
+  "site": "https://www.dccenergy.com",
+  "dirigeant": "Mr. Donal  Murphy B.Comm, BFS, MBA (CEO & Executive Director)",
+  "resume_en": "DCC Energy plc engages in the sales, marketing, and distribution of carbon energy solutions in the Republic of Ireland, the United Kingdom, France, the United States, and internationally. The company operates in two segments, DCC Energy and DCC Technology. It sells transport and commercial fuels, heating oils and related products, liquid gas, refrigerants, electricity, natural gas; sells and distributes biofuels and biogas to commercial, industrial, and domestic customers; designs, sells, installs, and maintains on-site solar and energy systems for power customers, as well as provides energy efficiency solutions; owns or operates service stations (gas stations) for vehicles and trucks; and provides fleet payment, digital parking, and telematic services. The company also offers Pro Tech, which bring professional technologies together to enhance audio and visual experiences; Info Tech to make faster connections happen; and Life Tech that provides technology to improve lifestyle quality. The company was formerly known as DCC plc and changed its name to DCC Energy plc. in July 2026. The company was incorporated in 1976 and is headquartered in Dublin, Ireland.",
+  "capitalisation": 5529832448,
+  "chiffre_affaires": 16667909120,
+  "ebitda": 789942976,
+  "resultat_net": 309872992,
+  "marge_nette": -0.00435,
+  "marge_operationnelle": 0.032390002,
+  "croissance_ca": 0.202,
+  "roe": 0.13864,
+  "cours_ref": 6470.0,
+  "objectif": 6490.333,
+  "recommandation": "none",
+  "nb_analystes": 6,
+  "dette_fp": 1.03858,
+  "per": 18.174156,
+  "per_prev": 11.964643,
+  "rendement_div": 0.0002275116,
+  "beta": 0.695,
+  "devise_comptes": "GBP"
+ }
+}

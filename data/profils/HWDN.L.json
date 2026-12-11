@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Howdens Joinery",
+  "url": "https://en.wikipedia.org/wiki/Howdens_Joinery",
+  "description_courte": "Kitchen retailer within the United Kingdom",
+  "langue": "en",
+  "resume": "Howden Joinery Group Plc is the multinational parent company for the Howdens Joinery business (Howdens) based in London, England. It is a supplier of kitchens and joinery products to the building trade. It is listed on the London Stock Exchange, and is a constituent of the FTSE 100 Index.",
+  "activites": [
+   {
+    "titre": "Operations",
+    "texte": "The company has more than 900 depots in the UK and Ireland. It also trades as Howdens Cuisines from over 60 depots in France and Belgium. Howdens sells kitchens (including worktops, flooring, appliances, sinks, taps and lighting), bedrooms, joinery, hardware, tools, and bathroom cabinetry. It offers a free home survey and planning service. The company manufactures its cabinets, selected frontals and panels, laminate worktops, skirting and architrave at its factories in Howden, East Yorkshire and Runcorn, Cheshire. It has its own paint to order facility in Thorne, South Yorkshire."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Furnishings, Fixtures & Appliances",
+  "siege": "London, United Kingdom",
+  "effectif": 12000,
+  "site": "https://www.howdenjoinerygroupplc.com",
+  "dirigeant": "Mr. William Andrew Livingston (CEO & Executive Director)",
+  "resume_en": "Howden Joinery Group Plc supplies various kitchen, joinery, and hardware products in the United Kingdom, France, Belgium, and the Republic of Ireland. The company's product portfolio includes cabinet, worktops, sinks and taps, flooring, appliances, and handles; internal and external doors, such as fire doors, flooring, stair parts, and general joinery items; and cooking, cleaning, and cooling appliances. The company was formerly known as Galiform Plc and changed its name to Howden Joinery Group Plc in September 2010. Howden Joinery Group Plc was incorporated in 1987 and is based in London, the United Kingdom.",
+  "capitalisation": 4241142016,
+  "chiffre_affaires": 2451000064,
+  "ebitda": 410800000,
+  "resultat_net": 266100000,
+  "marge_nette": 0.10857,
+  "marge_operationnelle": 0.14251,
+  "croissance_ca": 0.033,
+  "croissance_bpa": -0.016,
+  "roe": 0.23942,
+  "cours_ref": 784.5,
+  "objectif": 1011.667,
+  "recommandation": "buy",
+  "nb_analystes": 15,
+  "dette_fp": 0.6235499999999999,
+  "per": 16.010202,
+  "per_prev": 13.978227,
+  "rendement_div": 0.00027603513,
+  "beta": 1.261,
+  "devise_comptes": "GBP"
+ }
+}

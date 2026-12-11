@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "M&G",
+  "url": "https://fr.wikipedia.org/wiki/M%26G",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "M&G Investments (Municipal & General Securities) est l’un des tout premiers acteurs de la gestion d'actifs et la gestion de fonds d’investissement en Europe. Depuis le lancement de son premier fonds en 1931 au Royaume-Uni, M&G a développé un savoir-faire reconnu sur de nombreuses classes d’actifs, notamment sur les actions, les obligations ou l’immobilier d’entreprise.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Asset Management",
+  "siege": "London, United Kingdom",
+  "effectif": 6455,
+  "site": "https://group.mandg.com",
+  "dirigeant": "Mr. Paolo Andrea Rossi (Group CEO & Executive Director)",
+  "resume_en": "M&G plc, through its subsidiaries, provides investment and savings products to institutional clients and individual policyholders in the United Kingdom and internationally. The company operates through Asset Management and Life segments. The Asset Management segment offers managed investment products, such as equities, fixed income, and multi-asset, as well as real estate investment products and services to wholesale clients and institutional investors. The Life segment provides corporate pension solutions, individual life and pensions, and international solutions and advice; and Prudential guaranteed income plan. This segment also offers level annuities, which provide a fixed annuity payment; fixed increase annuities, which incorporate a periodic automatic fixed increase in annuity payments; inflation-linked annuities, which incorporate a periodic increase based on a defined inflation index; and with-profits annuities, written in the with-profits fund, combining income features of annuity contracts with the investment-smoothing features of with-profits products. The company was formerly known as M&G Prudential PLC and changed its name to M&G plc in September 2019. M&G plc was founded in 1848 and is headquartered in London, the United Kingdom.",
+  "capitalisation": 7664602112,
+  "chiffre_affaires": 7104999936,
+  "ebitda": 2439000064,
+  "resultat_net": -111000000,
+  "marge_nette": -0.015620001,
+  "marge_operationnelle": 0.32498002,
+  "croissance_ca": -0.066,
+  "roe": -0.03337,
+  "cours_ref": 321.2,
+  "objectif": 328.272,
+  "recommandation": "hold",
+  "nb_analystes": 12,
+  "dette_fp": 2.42439,
+  "per_prev": 10.337947,
+  "rendement_div": 0.0006267113,
+  "beta": 0.957,
+  "devise_comptes": "GBP"
+ }
+}

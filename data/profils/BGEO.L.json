@@ -1,0 +1,35 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Lion Finance Group",
+  "url": "https://en.wikipedia.org/wiki/Lion_Finance_Group",
+  "description_courte": "UK incorporated Georgian Financial services holding company",
+  "langue": "en",
+  "resume": "Lion Finance Group PLC (LSE: BGEO) is a UK incorporated, financial services holding company with its registered office in London, England, and its corporate headquarters in Tbilisi, Georgia. Lion Finance Group's main subsidiaries provide banking and financial services through leading, customer-centric, universal banks – Bank of Georgia in Georgia and Ameriabank in Armenia. The group's subsidiaries also include investment bank Galt & Taggart, Belarusian bank Belarusky Narodny Bank and other small companies in banking, payment and non-banking sectors. Lion Finance Group is listed on the premium segment of the main market of the London Stock Exchange and is a constituent of the FTSE 100 Index.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "London, United Kingdom",
+  "effectif": 13434,
+  "site": "https://lionfinancegroup.uk",
+  "dirigeant": "Mr. Archil  Gachechiladze CFA (CEO & Executive Director)",
+  "resume_en": "Lion Finance Group PLC, through its subsidiaries, provides banking and financial services with focus on the Georgian and Armenian markets. The company operates through Georgian Financial Services, Armenian Financial Services, and Other Businesses segments. The Georgian Financial Services segment provides retail banking, SME, and corporate and investment banking, and corporate center services; and brokerage and asset management services. The Armenian Financial Services offers retail banking, and investment banking services. The Other Businesses segment provides retail and corporate banking services for retail and SME clients in Belarus; and e-commerce, ticketing, and inventory management SaaS services. It also offers information sharing and market research services, charitable activities, leasing, digital, transportation, trade, registrar, card processing, electronic payment services, communication services, business servicing, and consulting services. The company was formerly known as Bank of Georgia Group PLC and changed its name to Lion Finance Group PLC in February 2024. Lion Finance Group PLC was incorporated in 2017 and is headquartered in London, the United Kingdom.",
+  "capitalisation": 5464947712,
+  "marge_nette": 0.52163,
+  "marge_operationnelle": 0.0,
+  "croissance_ca": 0.175,
+  "croissance_bpa": 0.226,
+  "roe": 0.27573,
+  "cours_ref": 12740.0,
+  "objectif": 15160.001,
+  "recommandation": "strong_buy",
+  "nb_analystes": 5,
+  "per": 7.937695,
+  "per_prev": 6.512071,
+  "rendement_div": 0.0,
+  "beta": 0.766,
+  "devise_comptes": "GEL"
+ }
+}

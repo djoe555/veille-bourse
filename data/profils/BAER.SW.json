@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Julius Bär",
+  "url": "https://fr.wikipedia.org/wiki/Julius_B%C3%A4r",
+  "description_courte": "groupe bancaire suisse",
+  "langue": "fr",
+  "resume": "Julius Bär ou Julius Baer est le premier groupe suisse de gestion de fortune (si on excepte UBS, établissement qualifié de banque universelle mais qui possède malgré tout un segment plus important dans cette activité), basée à Zurich. La société date des années 1890 et fut fondée par le banquier du même nom. Cependant, la réputation de la banque a été entachée par diverses controverses et contestations juridiques. Il s'agit notamment d'un différend juridique avec Wikileaks en 2008, d'allégations d'aide à l'évasion fiscale de citoyens américains en 2011, et d'un blâme de l'Autorité fédérale de surveillance des marchés financiers (FINMA) en 2020 pour des lacunes dans la lutte contre le blanchiment d'argent. La banque a également été impliquée dans des scandales de blanchiment d'argent impliquant des fonctionnaires vénézuéliens corrompus et a fait l'objet d'enquêtes pour son rôle dans l'affaire de corruption de la FIFA. Ces controverses ont jeté une ombre sur son héritage et soulevé des questions sur sa conformité et ses pratiques éthiques.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Asset Management",
+  "siege": "Zurich, Switzerland",
+  "effectif": 7675,
+  "site": "https://www.juliusbaer.com",
+  "dirigeant": "Mr. Stefan  Bollinger (CEO & Member of Executive Board)",
+  "resume_en": "Julius Bär Gruppe AG provides wealth management solutions in Switzerland, Europe, the Americas, Asia, and internationally. The company provides investment advisory and discretionary mandates; structured products, securities execution and advisory, and private markets and fund offering; wealth planning, and family office services. It also offers open product platform services. Julius Bär Gruppe AG was founded in 1890 and is headquartered in Zurich, Switzerland.",
+  "capitalisation": 12473415680,
+  "chiffre_affaires": 4226099968,
+  "resultat_net": 1140600064,
+  "marge_nette": 0.26989,
+  "marge_operationnelle": 0.36585,
+  "croissance_ca": 0.257,
+  "croissance_bpa": 1.275,
+  "roe": 0.16169001,
+  "cours_ref": 60.62,
+  "objectif": 75.5,
+  "recommandation": "buy",
+  "nb_analystes": 17,
+  "per": 10.942238,
+  "per_prev": 10.215155,
+  "rendement_div": 0.042057585,
+  "beta": 0.853,
+  "devise_comptes": "CHF"
+ }
+}

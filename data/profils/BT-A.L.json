@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "BT Group",
+  "url": "https://fr.wikipedia.org/wiki/BT_Group",
+  "description_courte": "société de télécommunications britannique",
+  "langue": "fr",
+  "resume": "British Telecom Plc (ou BT Group) est l'opérateur historique britannique de télécommunications. L'ouverture à la concurrence du marché date de 1982 mais BT est toujours leader dans le secteur de la téléphonie fixe. BT est présent dans plus de 170 pays, et près d'un tiers de ses revenus viennent de sa filiale Global Services. En juin 2019, Orange vend sa participation résiduelle de 2,5 % dans BT Group, obtenue en 2015 lors de la cession de sa co-entreprise EE (anciennement Orange UK). En août 2024, le groupe français Altice, alors premier actionnaire de BT mais fortement endetté, cède sa part de 24,5 % dans BT Group (via Altice UK) au groupe indien Bharti Airtel.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "BT gère les centraux téléphoniques, le réseau principal et la boucle locale de la plus grande partie des téléphones fixes du Royaume-Uni. Aujourd'hui, BT gère environ 25 millions de lignes fixes dans le royaume. À l'exception de la ville de Kingston upon Hull qui a son propre opérateur de télécommunications, Kingston Communications, BT a une obligation de service public sur tout le reste du Royaume. Ceci signifie donc que la société a l'obligation de fournir une ligne téléphonique fixe à n'importe quelle adresse en Angleterre. L'entreprise est aussi obligée de mettre à la disposition de tous des cabines téléphoniques. Les affaires de BT sont étroitement encadrées par une réglementation spéciale du gouvernement, contrôlées par l'Ofcom (équivalent britannique de l'Arcep)."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Communication Services",
+  "industrie": "Telecom Services",
+  "siege": "London, United Kingdom",
+  "effectif": 77200,
+  "site": "https://www.bt.com",
+  "dirigeant": "Ms. Allison  Kirkby FCMA (CEO & Director)",
+  "resume_en": "BT Group plc provides communications products and services in the United Kingdom, Europe, the Middle East, Africa, the Americas, and the Asia Pacific. The company operates through Consumer, Business, International, and Openreach segments. It builds, owns, and operates fixed and mobile networks; and designs, builds, markets, sells, and supports network access, connectivity, and related products. The company also offers mobile, broadband, and landline, as well as entertainment services to individuals and households; connectivity, networking, cybersecurity, collaboration tools, cloud connectivity, and cloud services to private and public sector businesses; and managed solutions for larger businesses and public sector customers. In addition, it provides fixed and IP voice; unified communications; mobile; fixed and networking; managed services; and security, and cloud and IoT solutions. Further, the company develops, manages, and leases network infrastructure, including mobile cell and switch sites; and offers handsets, network equipment, consumer electronics, gaming and insurance. It provides its products and services under the BT, EE, Plusnet, and Openreach brands. The company was formerly known as Newgate Telecommunications Limited and changed its name to BT Group plc in September 2001. BT Group plc was founded in 1846 and is headquartered in London, the United Kingdom.",
+  "capitalisation": 21283821568,
+  "chiffre_affaires": 19707000832,
+  "ebitda": 6554999808,
+  "resultat_net": 1178000000,
+  "marge_nette": 0.06267,
+  "marge_operationnelle": 0.16329001,
+  "croissance_ca": 0.006,
+  "croissance_bpa": 0.24,
+  "roe": 0.0928,
+  "cours_ref": 216.0,
+  "objectif": 229.059,
+  "recommandation": "hold",
+  "nb_analystes": 17,
+  "dette_fp": 1.7985300000000002,
+  "per": 16.615385,
+  "per_prev": 11.440072,
+  "rendement_div": 0.0003932584,
+  "beta": 0.537,
+  "devise_comptes": "GBP"
+ }
+}

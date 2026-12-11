@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "3i",
+  "url": "https://fr.wikipedia.org/wiki/3i",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "3i Group PLC est une société de capital-investissement créée en 1945, cotée à la bourse de Londres depuis 1994 et faisant partie de l'indice FTSE 100.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "3i exerce deux métiers d’investisseur : le capital-investissement en capital développement, reclassement d’actionnaires, et capital transmission par achat à effet de levier (leverage buy-out) ; le financement d’infrastructures depuis 2007, avec des investissements notamment dans les transports, les équipements collectifs, les infrastructures sociales et les énergies renouvelables. 3i gère 22,9 milliards £ (c/v 26,5 milliards €) au 31 mars 2022, dont 14,3 milliards £ (c/v 16,5 milliards €) en capitaux propres. L'entreprise possède six bureaux en Europe, aux États-Unis et en Asie. En 2020, le groupe emploie 236 personnes."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Asset Management",
+  "siege": "London, United Kingdom",
+  "effectif": 223,
+  "site": "https://www.3i.com",
+  "dirigeant": "Mr. Simon Alexander Borrows (CEO & Member of Board of Directors)",
+  "resume_en": "3i Group plc is a private equity firm specializing in mature companies, growth capital, middle markets, infrastructure, and management leveraged buyouts and buy-ins. The firm also provides infrastructure financing and debt management. For debt management, it invests in senior and mezzanine corporate debt in typically large and private companies in United Kingdom, Europe, Asia, and North America. It makes private equity investments in business and technology services, financial services, consumer and private label, software and service, healthcare, consumption and distribution, media and telecom, renewable energy, wind, and industrial technology sector. Within business and technology services, the firm seeks to invest in sub sectors such as testing, inspection and certification; intelligent outsourcing, BPO and consultancy; human capital including staffing, governance, risk and compliance, services to pharmaceutical companies, vertical application software, education and training businesses; facilities management; support services to industrial sectors such as oil and gas and utilities; human resources outsourcing and advising; recruitment; logistics and infrastructure support services including distribution, waste, and rental.",
+  "capitalisation": 26614616064,
+  "chiffre_affaires": 3848999936,
+  "resultat_net": 3625999872,
+  "marge_nette": 0.94206,
+  "marge_operationnelle": 0.96699995,
+  "croissance_ca": -0.493,
+  "croissance_bpa": -0.53,
+  "roe": 0.120120004,
+  "cours_ref": 2635.0,
+  "objectif": 3253.5,
+  "recommandation": "buy",
+  "nb_analystes": 12,
+  "dette_fp": 0.0479,
+  "per": 7.3398333,
+  "per_prev": 4.443193,
+  "rendement_div": 0.0003428246,
+  "beta": 1.114,
+  "devise_comptes": "GBP"
+ }
+}

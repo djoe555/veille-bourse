@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Smith & Nephew",
+  "url": "https://fr.wikipedia.org/wiki/Smith_%26_Nephew",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Smith & Nephew est une entreprise britannique de matériel médical faisant partie de l'indice FTSE 100. En France, l'entreprise est notamment installée à Neuilly-sur-Seine depuis mars 2017. Elle était auparavant au Mans dans le technopôle Novaxis.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Smith & Nephew opère dans 100 pays en médecine du sport, en reconstruction orthopédique, en traumatologie et extrémités et dans le traitement avancé des plaies. Les États-Unis représentent le principal marché du groupe. Les autres marchés établis comprennent l'Australie, le Canada, l'Europe, le Japon et la Nouvelle-Zélande. Les marchés émergents comprennent la Chine, l'Inde, la Russie, la France, le Moyen-Orient, l'Afrique et l'Amérique Latine. En 2017, Smith & Nephew a généré un chiffre d'affaires de 4,765 millions de dollars. En France, l'entreprise a généré 129 millions d'euros. En 2018, le groupe détient 15 usines de fabrication à travers le monde."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Devices",
+  "siege": "Watford, United Kingdom",
+  "effectif": 17000,
+  "site": "https://www.smith-nephew.com",
+  "dirigeant": "Dr. Deepak S. Nath Ph.D. (CEO & Director)",
+  "resume_en": "Smith & Nephew plc, together with its subsidiaries, develops, manufactures, markets, and sells medical devices and services in the United Kingdom, the United States, and internationally. The company operates in three segments: Orthopaedics, Sports Medicine & ENT, and Advanced Wound Management. It offers knee implant products for knee replacement procedures; hip implants for revision procedures; trauma and extremities products that include internal and external devices used in the stabilization of severe fractures and deformity correction procedures; and other reconstruction products. The company also provides sports medicine joint repair products comprise instruments, technologies, and implants to perform minimally invasive surgery, as well as treating soft tissue injuries and degenerative conditions of the shoulder, knee, hip, and small joints. In addition, it provides arthroscopic enabling technologies comprising fluid management equipment for surgical access, cameras, digital image capture, scopes, light sources, and monitors to assist with visualization inside the joints, radio frequency, electromechanical and mechanical tissue resection devices, and hand instruments for removing damaged tissue; and ear, nose, and throat solutions.",
+  "capitalisation": 9863396352,
+  "chiffre_affaires": 6300000256,
+  "ebitda": 1382000000,
+  "resultat_net": 635000000,
+  "marge_nette": 0.10079,
+  "marge_operationnelle": 0.14222,
+  "croissance_ca": 0.046,
+  "croissance_bpa": 0.057,
+  "roe": 0.11851,
+  "cours_ref": 1186.5,
+  "objectif": 1272.2723,
+  "recommandation": "hold",
+  "nb_analystes": 17,
+  "dette_fp": 0.7306900000000001,
+  "per": 21.972221,
+  "per_prev": 13.663556,
+  "rendement_div": 0.00033138564,
+  "beta": 0.632,
+  "devise_comptes": "USD"
+ }
+}

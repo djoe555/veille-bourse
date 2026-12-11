@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "United Utilities",
+  "url": "https://fr.wikipedia.org/wiki/United_Utilities",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Unites Utilities est une entreprise britannique de gestion de l'eau faisant partie de l'indice FTSE 100.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "United Utilities PLC est spécialisé dans le traitement et la distribution d'eau. Le groupe propose des prestations de traitement des eaux usées et de distribution de l'eau potable (1 700 millions de litres d'eau distribués par jour en 2018/19, servant 7,2 millions de foyers et d'entreprises). La quasi-totalité du CA est réalisée au Royaume-Uni."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Regulated Water",
+  "siege": "Warrington, United Kingdom",
+  "effectif": 8000,
+  "site": "https://www.unitedutilities.com",
+  "dirigeant": "Ms. Louise  Beardmore (CEO & Director)",
+  "resume_en": "United Utilities Group PLC provides water and wastewater services in the United Kingdom. It is also involved in the energy generation, corporate trustee, financing, and property management activities. The company operates approximately 122,000 kilometers of water and wastewater pipes. United Utilities Group PLC was incorporated in 2008 and is based in Warrington, the United Kingdom.",
+  "capitalisation": 11670393856,
+  "chiffre_affaires": 2769100032,
+  "ebitda": 1698099968,
+  "resultat_net": 747100032,
+  "marge_nette": 0.2698,
+  "marge_operationnelle": 0.42346,
+  "croissance_ca": 0.117,
+  "croissance_bpa": 0.556,
+  "roe": 0.2889,
+  "cours_ref": 1571.0,
+  "objectif": 1553.071,
+  "recommandation": "hold",
+  "nb_analystes": 14,
+  "dette_fp": 3.6443,
+  "per": 14.9619055,
+  "per_prev": 14.697628,
+  "rendement_div": 0.00034043886,
+  "beta": 0.56,
+  "devise_comptes": "GBP"
+ }
+}

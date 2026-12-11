@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Avolta",
+  "url": "https://fr.wikipedia.org/wiki/Avolta",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Avolta, anciennement Dufry, est une entreprise suisse de distribution spécialisée dans les boutiques hors taxes, dont il serait le leader mondial.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Exploitation de boutiques de vente au détail hors taxes dans les : Aéroports Hôtels Sites touristiques Navires de croisière et ports maritimes"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Specialty Retail",
+  "siege": "Basel, Switzerland",
+  "effectif": 69278,
+  "site": "https://www.avoltaworld.com",
+  "dirigeant": "Mr. Luis Marin Mas Sarda (President & CEO of Europe, Middle East and Africa (EMEA))",
+  "resume_en": "Avolta AG operates as a travel retail company in Europe, the Middle East, Africa, North America, Latin America, and the Asia Pacific. It offers perfumes and cosmetics, food and beverages, wines and spirits, luxury goods, fuel, electronics, literature, publications, toys and souvenirs, soft drinks, packaged food, travel accessories, personal items, newspapers, magazines, books, watches and jewelry, sunglasses, destination, and other products; and confectionery and catering, textile, leather, luggage, and tobacco and related products. The company operates general travel retail shops under the Dufry, World Duty Free, Hellenic Duty Free, Autogrill, and HMSHost brands; and convenience stores under the Hudson brand. It operates duty-free and duty-paid shops, restaurants, and hybrid concepts located at airports, border, downtown and hotel shops, railway stations, cruise liners and ferries, seaports, and motorways. The company was formerly known as Dufry AG and changed its name to Avolta AG in November 2023. Avolta AG was incorporated in 1865 and is headquartered in Basel, Switzerland.",
+  "capitalisation": 6721662464,
+  "chiffre_affaires": 13818000384,
+  "ebitda": 1596999936,
+  "resultat_net": 207000000,
+  "marge_nette": 0.01498,
+  "marge_operationnelle": 0.07628,
+  "croissance_ca": -0.025,
+  "croissance_bpa": 0.316,
+  "roe": 0.18561001,
+  "cours_ref": 47.5,
+  "objectif": 52.41176,
+  "recommandation": "buy",
+  "nb_analystes": 17,
+  "dette_fp": 6.9927,
+  "per": 33.450706,
+  "per_prev": 11.975203,
+  "rendement_div": 0.024200335,
+  "beta": 1.013,
+  "devise_comptes": "CHF"
+ }
+}

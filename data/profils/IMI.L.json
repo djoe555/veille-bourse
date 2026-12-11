@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "IMI plc",
+  "url": "https://fr.wikipedia.org/wiki/IMI_plc",
+  "description_courte": "entreprise britannique",
+  "langue": "fr",
+  "resume": "IMI plc (LSE : IMI), anciennement Imperial Metal Industries, est une entreprise britannique d'ingénierie dont le siège se situe à Birmingham, en Angleterre. IMI est présente à la Bourse de Londres et fait partie de l'indice FTSE 100.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Vannes industrielles anti-pompage et vannes d'isolement. Vannes et équipements de contrôle et de traitement des flux et de l'air. Équipements de climatisation intérieure."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Industrial Machinery",
+  "siege": "Birmingham, United Kingdom",
+  "effectif": 10000,
+  "site": "https://www.imiplc.com",
+  "dirigeant": "Mr. Roy Michael Twite (Chief Executive & Director)",
+  "resume_en": "IMI plc designs and manufactures fluid and motion control solutions in the United Kingdom, Germany, rest of Europe, the United States, rest of the Americas, China, rest of the Asia Pacific, the Middle East, and Africa. It operates through Automation and Life Technology segments. The company provides engineer advanced fluid control automation solutions; creates fluid and motion control solutions; pneumatic and electric motion systems for creating smart, safe, and sustainable factories, production lines, and operations; valves, actuators, and digitally connected products. It also develops solutions that reduce emissions from commercial vehicles; and develops new products to support zero emission technologies. In addition, the company offers heating and cooling systems; syringe pumps; and detection technologies. It serves process automation, industrial automation, climate control, life science and fluid control, and transportation sectors. The company was formerly known as Imperial Metal Industries Limited and changed its name to IMI plc in December 1978. IMI plc was founded in 1862 and is headquartered in Birmingham, the United Kingdom.",
+  "capitalisation": 6737051136,
+  "chiffre_affaires": 2372000000,
+  "ebitda": 560899968,
+  "resultat_net": 334200000,
+  "marge_nette": 0.14089,
+  "marge_operationnelle": 0.20704001,
+  "croissance_ca": 0.062,
+  "croissance_bpa": 0.26,
+  "roe": 0.35782,
+  "cours_ref": 2944.0,
+  "objectif": 3245.2942,
+  "recommandation": "buy",
+  "nb_analystes": 17,
+  "dette_fp": 0.80298,
+  "per": 21.333334,
+  "per_prev": 19.033703,
+  "rendement_div": 0.00011813922,
+  "beta": 1.059,
+  "devise_comptes": "GBP"
+ }
+}

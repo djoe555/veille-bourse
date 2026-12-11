@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Pershing Square Holdings",
+  "url": "https://en.wikipedia.org/wiki/Pershing_Square_Holdings",
+  "description_courte": "Guernsey investment company",
+  "langue": "en",
+  "resume": "Pershing Square Holdings is a Guernsey investment trust and financial services company. The company is a constituent of the FTSE 100 Index on the London Stock Exchange. The fund is managed by Bill Ackman of Pershing Square Capital Management. Pershing Square Holdings tracks the performance of Pershing Square Capital Management, an American fund.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Asset Management",
+  "siege": "New York, United States",
+  "site": "https://www.pershingsquareholdings.com",
+  "dirigeant": "Ms. Jill  Chapman (Head of Investor Relations)",
+  "resume_en": "Pershing Square Holdings, Ltd. is a closed-ended balanced fund launched and managed by Pershing Square Capital Management, L.P. It invests in public equity and fixed income markets across the globe. The fund seeks to invest in stocks of companies operating across diversified sectors. It primarily invests in value stocks of companies. For its fixed income portion, the fund primarily invests in convertible securities and debt securities. It also invests through derivatives. The fund employs long/short strategy to create its portfolio. It benchmarks the performance of its portfolio against the S&P 500 Index and HFRX Global Hedge Fund Index. Pershing Square Holdings, Ltd. was formed on February 2, 2012 and is domiciled in Guernsey.",
+  "capitalisation": 6841547264,
+  "chiffre_affaires": -837608064,
+  "resultat_net": -1320858880,
+  "marge_nette": 0.0,
+  "marge_operationnelle": 1.41338,
+  "roe": -0.09554,
+  "cours_ref": 3926.0,
+  "recommandation": "none",
+  "dette_fp": 0.27996,
+  "rendement_div": 0.00017263682,
+  "beta": 0.503,
+  "devise_comptes": "USD"
+ }
+}

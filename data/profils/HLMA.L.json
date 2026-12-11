@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Halma plc",
+  "url": "https://en.wikipedia.org/wiki/Halma_plc",
+  "description_courte": "U.K. technology company",
+  "langue": "en",
+  "resume": "Halma plc is a British global group of safety equipment companies that makes products for hazard detection and life protection based in Amersham, England. It is listed on the London Stock Exchange and is a constituent of the FTSE 100 Index.",
+  "activites": [
+   {
+    "titre": "Operations",
+    "texte": "The company is organised as follows: Safety Sector, including: Advanced, Ampac, Apollo, AVIRE, BEA, Cosasco, E2S, FFE, FirePro, Firetrace, Fortress Safety, Lazer Safe Healthcare Sector, including: Arcmed, Cardios, CenTrak, IZI Medical, Keeler, Lamidey Noury Medical, Longer, Medicel, MST, NocaBone Environmental & Analysis Sector, including: Alicat, Avo Photonics, Brownline, Crowncon, Deep Trekker, HWM Global, Minicam Group, Nuvonic, Ocean Optics, Palintest, SENSIT, Sensorex"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Conglomerates",
+  "siege": "Amersham, United Kingdom",
+  "effectif": 9000,
+  "site": "https://www.halma.com",
+  "dirigeant": "Mr. Marc Arthur Ronchetti (Group CEO, Member of Executive Board & Executive Director)",
+  "resume_en": "Halma plc, together with its subsidiaries, provides technology solutions in the safety, health, and environmental markets in the United States, Mainland Europe, the United Kingdom, the Asia Pacific, Africa, the Middle East, and internationally. The company operates in three segments: Safety, Environmental & Analysis, and Healthcare. Its Safety segment provides products that protect people, assets, and infrastructure used in public and commercial spaces and in industrial and logistics operations. This segment serves fire safety, public safety, worker safety, and infrastructure and asset safety markets. The Environmental & Analysis segment offers technologies that monitor the environment used in optical solutions, water analysis and treatment system, and environmental monitoring technologies. Its Healthcare segment provides technologies and digital solutions for healthcare enablement, discovery, prevention, and diagnostics, and therapeutic solutions. The company also designs and manufactures differentiated orthobiologic products. Halma plc was incorporated in 1894 and is headquartered in Amersham, the United Kingdom.",
+  "chiffre_affaires": 2778099968,
+  "ebitda": 689900032,
+  "resultat_net": 405400000,
+  "marge_nette": 0.14593,
+  "marge_operationnelle": 0.21004,
+  "croissance_ca": 0.158,
+  "croissance_bpa": 0.177,
+  "roe": 0.18956,
+  "cours_ref": 3534.0,
+  "objectif": 4357.895,
+  "recommandation": "buy",
+  "nb_analystes": 19,
+  "dette_fp": 0.51957,
+  "per": 32.72222,
+  "per_prev": 23.53192,
+  "rendement_div": 7.0127004e-05,
+  "beta": 0.961,
+  "devise_comptes": "GBP"
+ }
+}

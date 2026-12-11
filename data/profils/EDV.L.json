@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Endeavour Mining",
+  "url": "https://fr.wikipedia.org/wiki/Endeavour_Mining",
+  "description_courte": "entreprise",
+  "langue": "fr",
+  "resume": "Endeavour Mining est une entreprise minière de droit canadien et dirigée depuis Londres, spécialisée dans l'exploitation minière en Afrique. Elle est en 2020 la première société productrice d'or d'Afrique de l'Ouest et dans les quinze premières dans le monde.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Gold",
+  "siege": "London, United Kingdom",
+  "effectif": 5381,
+  "site": "https://www.endeavourmining.com",
+  "dirigeant": "Mr. Ian David Cockerill AMP, B.Sc., BSc (Hons), M.Sc., MDP, MSc (Mining) (CEO & Executive Director)",
+  "resume_en": "Endeavour Mining plc, together with its subsidiaries, operates as a gold mining company in West Africa. The company also explores gold, copper, and silver. The company's projects include Houndé, Mana, Ity, Lafigué, Sabodala-Massawa, Kalana, and Assafou mines. It primarily holds a portfolio of projects in Burkina Faso, Côte d'Ivoire, Senegal, and Mali. Endeavour Mining plc is headquartered in London, the United Kingdom.",
+  "capitalisation": 8827613184,
+  "chiffre_affaires": 4951699968,
+  "ebitda": 2928399872,
+  "resultat_net": 884700032,
+  "marge_nette": 0.17867,
+  "marge_operationnelle": 0.42446,
+  "croissance_ca": 0.218,
+  "croissance_bpa": 0.265,
+  "roe": 0.30892,
+  "cours_ref": 3672.0,
+  "objectif": 4855.0083,
+  "recommandation": "buy",
+  "nb_analystes": 11,
+  "dette_fp": 0.18276,
+  "per": 13.701492,
+  "per_prev": 7.915944,
+  "rendement_div": 0.00047277554,
+  "beta": 1.195,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Tesco",
+  "url": "https://fr.wikipedia.org/wiki/Tesco",
+  "description_courte": "groupe de distribution international fondé au Royaume-Uni",
+  "langue": "fr",
+  "resume": "Tesco Plc est une chaine de supermarchés britannique. C'est le plus important acteur de la grande distribution, avec 3 822 magasins au Royaume-Uni et en Irlande. Le groupe est également présent en Europe centrale avec 537 magasins répartis entre la Tchéquie (185), la Hongrie (198) et la Slovaquie (154). Il est aussi présent dans le domaine des services financiers, via la Tesco Bank. Le groupe Tesco est coté à la Bourse de Londres. Son siège se trouve à Welwyn Garden City",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Grocery Stores",
+  "siege": "Welwyn Garden City, United Kingdom",
+  "effectif": 340000,
+  "site": "https://www.tescoplc.com",
+  "dirigeant": "Mr. Ken  Murphy (Group CEO & Executive Director)",
+  "resume_en": "Tesco PLC, together with its subsidiaries, operates as a grocery retailer in the United Kingdom, Republic of Ireland, the Czech Republic, Slovakia, and Hungary. The company offers grocery products through its stores, as well as online. It is also involved in the food and drink wholesaling activities. In addition, the company provides mobile virtual network operating services, as well as insurance products, such as for home, travel, pet, and car insurance products. Further, the company operates a network of convenience stores; and offers AI-enabled science, software, and trusted advice; and consultancy services. Tesco PLC was founded in 1919 and is based in Welwyn Garden City, the United Kingdom.",
+  "capitalisation": 33368518656,
+  "chiffre_affaires": 75028996096,
+  "ebitda": 4597000192,
+  "resultat_net": 1896999936,
+  "marge_nette": 0.02528,
+  "marge_operationnelle": 0.04304,
+  "croissance_ca": 0.037,
+  "croissance_bpa": 0.176,
+  "roe": 0.16956,
+  "cours_ref": 540.0,
+  "objectif": 566.333,
+  "recommandation": "buy",
+  "nb_analystes": 15,
+  "dette_fp": 1.27393,
+  "per": 18.0,
+  "per_prev": 15.681265,
+  "rendement_div": 0.00027225903,
+  "beta": 0.55,
+  "devise_comptes": "GBP"
+ }
+}

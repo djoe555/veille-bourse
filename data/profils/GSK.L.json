@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "GSK plc",
+  "url": "https://en.wikipedia.org/wiki/GSK_plc",
+  "description_courte": "British pharmaceutical and biotechnology company",
+  "langue": "en",
+  "resume": "GSK plc (an abbreviation of its former name GlaxoSmithKline plc) is a British multinational pharmaceutical and biotechnology company. It was established in 2000 by a merger of Glaxo Wellcome and SmithKline Beecham, which was itself a merger of a number of pharmaceutical companies around the Smith, Kline & French firm. It is headquartered in London, England. GSK is the tenth-largest pharmaceutical company in the world by earnings, $9.32 billion in 2025 with $42.4 billion in revenues in the same period. As of February 2026 it is the 175th most valuable company in the world and the 12th most valuable pharmaceutical company with a market capitalisation of $122.6 billion. It was also ranked 388th on the 2025 Fortune Global 500. The company has a primary listing on the London Stock Exchange and is a constituent of the FTSE 100 Index, the eighth largest on the London Stock Exchange behind British pharmaceutical rival AstraZeneca, which occupies the No 1 spot in London at a value of $325 billion, 2.7x more than GSK . The company developed the first malaria vaccine, RTS,S, which it said in 2014, it would make available for five per cent above cost. Legacy products developed at GSK include several listed in the World Health Organization's List of Essential Medicines, such as amoxicillin, mercaptopurine, pyrimethamine, and zidovudine.",
+  "activites": [
+   {
+    "titre": "Operation in Russia",
+    "texte": "Following Russia's invasion of Ukraine in 2022, GlaxoSmithKline (GSK) was criticized for continuing its operations in Russia, despite the ongoing conflict and international sanctions. Although GSK suspended clinical trials, advertising, and promotion in Russia, the company has maintained its supply of essential medicines, vaccines, and medical equipment, with proceeds reportedly directed towards humanitarian aid. Critics argue that GSK's decision to continue exporting products—resulting in increased sales and profit volumes in 2022 compared to 2021—undermines the intended impact of sanctions, raising ethical concerns."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Drug Manufacturers - General",
+  "siege": "London, United Kingdom",
+  "effectif": 66841,
+  "site": "https://www.gsk.com",
+  "dirigeant": "Mr. Luke Victor Miels (CEO & Director)",
+  "resume_en": "GSK plc, together with its subsidiaries, engages in the research, development, and manufacture of vaccines, specialty medicines, and general medicines to prevent and treat disease in the United Kingdom, the United States, and internationally. It operates through Commercial Operations and Total R&D segments. The company offers specialty medicines that include oncology, respiratory/immunology, inflammation, and inhaled medicines for HIV, respiratory eosinophildriven diseases, lupus and lupus nephritis, ovarian cancer, and endometrial cancer. It also provides vaccines for Shingles, Meningitis, RSV, Seasonal Influenza, Hepatitis, Diphtheria, Tetanus, Acellular Pertussis, Rotavirus, Pertussis, Polio, Haemophilus, Invasive Diseases, Pneumonia, Acute Otitis Media, Measles, Mumps, Rubella and Chickenpox, and Human Papilloma Virus. Additionally, the company offers general medicines for asthma, COPD, bacterial infection, benign prostatic hyperplasia, allergic rhinitis, and inflammatory skin conditions. It also focuses on the discovery, development, and commercialization of oral small molecule therapies for patients with unmet needs in oncology and inflammatory diseases. It has a collaboration agreement with CureVac to develop mRNA vaccines for infectious diseases; and strategic research collaboration with Engitix Ltd. to identify and validate novel therapeutic targets driving liver fibrosis regression. The company has a strategic alliance with AN2 Therapeutics, Inc.",
+  "capitalisation": 79248531456,
+  "chiffre_affaires": 33543000064,
+  "ebitda": 11491999744,
+  "resultat_net": 4351000064,
+  "marge_nette": 0.12971,
+  "marge_operationnelle": 0.30543,
+  "croissance_ca": 0.04,
+  "croissance_bpa": -0.228,
+  "roe": 0.2827,
+  "cours_ref": 1966.0,
+  "objectif": 2125.476,
+  "recommandation": "hold",
+  "nb_analystes": 21,
+  "dette_fp": 1.29626,
+  "per": 18.72381,
+  "per_prev": 10.495857,
+  "rendement_div": 0.0003455183,
+  "beta": 0.26,
+  "devise_comptes": "GBP"
+ }
+}

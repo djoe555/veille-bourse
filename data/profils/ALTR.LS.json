@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Altri",
+  "url": "https://fr.wikipedia.org/wiki/Altri",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Altri est une entreprise portugaise qui fait partie de l'indice PSI-20 à Lisbonne. Ses principales activités sont la production de pulpe de papier, d'aciers spéciaux, et la fabrication de systèmes de stockage. De manière moins importante, exploitation forestière, production d'électricité à partir d'énergies renouvelables. Plus de la moitié du chiffre d'affaires est réalisé hors du Portugal.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Paper & Paper Products",
+  "siege": "Porto, Portugal",
+  "effectif": 835,
+  "site": "https://altri.pt",
+  "dirigeant": "Engineer Jose Armindo Farinha Soares de Pina (CEO & Executive Director)",
+  "resume_en": "Altri, SGPS, S.A. produces and sells cellulosic fibers in Portugal and internationally. The company offers bleached eucalyptus kraft pulp (BEKP) cellulose fibers for use in the manufacture of paper for household, printing, and writing purposes; and dissolved wood pulp (DWP) soluble cellulose fibers for use in the production of man-made cellulose fibers, such as lyocell and viscose for the textile sector. It is also involved in the timber and biomass commercialization; forest management; plant production in nurseries and services related to forests and landscapes; real estate; logistics services; research and development activities; and production and commercialization of cellulosic filaments. Altri, SGPS, S.A. was incorporated in 2005 and is headquartered in Porto, Portugal.",
+  "capitalisation": 849245120,
+  "chiffre_affaires": 689667840,
+  "ebitda": 48591364,
+  "resultat_net": 23659056,
+  "marge_nette": 0.03431,
+  "marge_operationnelle": 0.02079,
+  "croissance_ca": 0.089,
+  "roe": 0.05395,
+  "cours_ref": 4.14,
+  "objectif": 5.23,
+  "recommandation": "hold",
+  "nb_analystes": 5,
+  "dette_fp": 1.7414699999999999,
+  "per": 37.636364,
+  "per_prev": 12.810199,
+  "rendement_div": 0.059880238,
+  "beta": 0.101,
+  "devise_comptes": "EUR"
+ }
+}

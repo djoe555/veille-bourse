@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Babcock International Group",
+  "url": "https://fr.wikipedia.org/wiki/Babcock_International_Group",
+  "description_courte": "entreprise britannique multinationale, spécialisée dans la gestion d'actifs et d'infrastructures complexes",
+  "langue": "fr",
+  "resume": "Babcock International Group (LSE : BAB) est une entreprise britannique multinationale spécialisée dans la gestion d'actifs et d'infrastructures complexes dans tout environnement critique. Même si la société a des contrats civils, ses principaux clients sont des organismes publics tels que le ministère de la Défense du Royaume-Uni et Network Rail. L'entreprise a quatre divisions opérationnelles avec des opérations à l'étranger en Afrique, en Amérique du Nord et en Australie. Babcock International se classait en 2026 au 35e rang mondial pour la production d'armement. Babcock International fait partie de l'indice FTSE 250.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Aerospace & Defense",
+  "siege": "London, United Kingdom",
+  "effectif": 28100,
+  "site": "https://www.babcockinternational.com",
+  "dirigeant": "Mr. Harry  Holt O.B.E. (Group Chief Executive & Director)",
+  "resume_en": "Babcock International Group PLC, together with its subsidiaries, engages in the design, development, manufacture, and integration of specialist systems for aerospace, defense, and security in the United Kingdom, rest of Europe, Africa, North America, Australasia, and internationally. The company operates through four segments: Marine, Nuclear, Land, and Aviation. The company offers type 31 frigates, arrowhead 140, arrowhead 120, ARMOR force, project lurcher, jackal contract, ground deployed advanced mortar system, general logistics vehicle, Babcock's LGE, and armored land cruiser 300. It also provides weapons handling systems, autonomous and uncrewed aerial systems, and engineering and systems integration. In addition, the company is involved in the design, integration, and through-life support of various connected combat, support, and surveillance vehicles; integration of long-range fires, and command, control, communications, computers, intelligence, surveillance, targeting, acquisition and reconnaissance systems; provision of system engineering and general vehicle architecture services; and specialist vehicle conversions. Further, it provides equipment support, frontline support, and training services. Babcock International Group PLC was founded in 1891 and is based in London, the United Kingdom.",
+  "capitalisation": 5880268288,
+  "chiffre_affaires": 5336800256,
+  "ebitda": 359800000,
+  "resultat_net": 201700000,
+  "marge_nette": 0.03779,
+  "marge_operationnelle": 0.05224,
+  "croissance_ca": 0.063,
+  "croissance_bpa": -0.036,
+  "roe": 0.27874002,
+  "cours_ref": 1210.0,
+  "objectif": 1311.667,
+  "recommandation": "buy",
+  "nb_analystes": 12,
+  "dette_fp": 1.8432300000000001,
+  "per": 29.512196,
+  "per_prev": 16.763647,
+  "rendement_div": 6.5573775e-05,
+  "beta": 0.867,
+  "devise_comptes": "GBP"
+ }
+}

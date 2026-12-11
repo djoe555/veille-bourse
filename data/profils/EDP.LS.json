@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Energias de Portugal",
+  "url": "https://fr.wikipedia.org/wiki/Energias_de_Portugal",
+  "description_courte": "entreprise de production d'énergie portugaise",
+  "langue": "fr",
+  "resume": "Energias de Portugal (EDP) est une entreprise portugaise membre de l'indice Euronext 100 (EDP PT). L'entreprise est la première valeur du PSI 20, pesant 15,5 % de l'indice.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "L'entreprise est essentiellement présente au Portugal, en Espagne et au Brésil. Plus de 75 % de l'énergie produite par EDP est issue de sources renouvelables."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Diversified",
+  "siege": "Lisbon, Portugal",
+  "effectif": 11858,
+  "site": "https://edp.com",
+  "dirigeant": "Mr. Miguel Stilwell de Andrade (Chairman of the Executive Board of Directors & CEO)",
+  "resume_en": "EDP, S.A. engages in the generation, transmission, distribution, and supply of electricity in Portugal, Spain, France, Poland, Romania, Italy, Belgium, the United Kingdom, Greece, Colombia, Brazil, North America, and internationally. It operates through Renewables, Networks, and Client Solutions & Energy Management segments. The company generates and sells electricity through hydro, combined-cycle gas turbine, coal, wind, solar, nuclear, and cogeneration and waste sources. The company is also involved in the supply of natural gas. In addition, it offers engineering, laboratory tests, professional training, and energy services, as well as property management services. The company was formerly known as EDP - Energias de Portugal, S.A. and changed its name to EDP, S.A. in April 2024. The company was incorporated in 1976 and is headquartered in Lisbon, Portugal.",
+  "capitalisation": 21223553024,
+  "chiffre_affaires": 16309946368,
+  "ebitda": 3884443904,
+  "resultat_net": 1391292032,
+  "marge_nette": 0.0853,
+  "marge_operationnelle": 0.117189996,
+  "croissance_ca": 0.157,
+  "croissance_bpa": 0.833,
+  "roe": 0.1043,
+  "cours_ref": 5.134,
+  "objectif": 5.41087,
+  "recommandation": "buy",
+  "nb_analystes": 23,
+  "dette_fp": 1.41146,
+  "per": 15.099999,
+  "per_prev": 15.763455,
+  "rendement_div": 0.039867755,
+  "beta": 0.532,
+  "devise_comptes": "EUR"
+ }
+}

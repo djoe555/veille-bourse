@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "IG Group",
+  "url": "https://fr.wikipedia.org/wiki/IG_Group",
+  "description_courte": "société financière anglaise",
+  "langue": "fr",
+  "resume": "IG est une société financière offrant un service d’exécution d’ordres sur CFD (contract for difference). La solution d’investissement proposée permet d’investir avec effet de levier sur le marché des indices, du Forex, des actions, des matières premières, des crypto-monnaies. La société fait partie du groupe multinational IG Group Holdings Plc coté au FTSE 100 de Londres.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Capital Markets",
+  "siege": "London, United Kingdom",
+  "effectif": 2311,
+  "site": "https://www.iggroup.com",
+  "dirigeant": "Mr. Breon Thomas Corcoran (CEO & Executive Director)",
+  "resume_en": "IG Group Holdings plc, a fintech company, engages in the online trading and investments business in the United Kingdom, Ireland, the Asia-Pacific, the Middle East, the United States, Europe, and institutional and emerging markets. The company offers retail over the counter derivatives, including contracts for difference, OTC FX and options; and exchange-traded derivatives options and futures under the tastytrade. It also provides stock trading and investment services, such as smart portfolios and ISA and SIPPs, as well as equities, exchange traded funds, and fixed income products, which include fractional shares, mutual funds, UK treasury bills, UK tax wrappers, securities lending, and proxy voting services; and cash crypto trading. In addition, the company offers content and education solutions, such as daily live programming, news and original content, and webinars and tutorials, as well as content, education, and support tools, including signals, analytics, charting applications, and proprietary insights through the Trade Live with IG and tastylive channels. Further, it engages in foreign exchange, and market risk management; spread betting; data distribution; software development and support services; turbo warrants issuing; financing; market maker; network and content provision; and brokerage activities. The company serves investors, customers, communities, colleagues, regulators, and suppliers.",
+  "capitalisation": 3210639104,
+  "chiffre_affaires": 1167714432,
+  "resultat_net": 493642944,
+  "marge_nette": 0.42273998,
+  "marge_operationnelle": 0.35930002,
+  "croissance_ca": 0.165,
+  "croissance_bpa": 0.01,
+  "cours_ref": 974.0,
+  "objectif": 1479.5,
+  "recommandation": "strong_buy",
+  "nb_analystes": 4,
+  "dette_fp": 0.32559,
+  "per": 9.18868,
+  "per_prev": 7.5561867,
+  "rendement_div": 0.0006490683,
+  "beta": 0.494,
+  "devise_comptes": "GBP"
+ }
+}

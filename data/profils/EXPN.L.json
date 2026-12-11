@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Experian",
+  "url": "https://fr.wikipedia.org/wiki/Experian",
+  "description_courte": "société irlandaise de services d'information",
+  "langue": "fr",
+  "resume": "Experian plc est une entreprise irlandaise cotée à la Bourse de Londres (EXPN), et figurant parmi les sociétés du FTSE 100. Elle commercialise dans le monde entier des données et des outils de gestion de la relation client, particulièrement orientés sur le risque de crédit, la prévention de la fraude, le ciblage des offres marketing et l'automatisation de la prise de décision.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "L'entreprise emploie environ 17 000 personnes dans 39 pays et dispose d’un siège social à Dublin en Irlande, et de sièges opérationnels à Nottingham au Royaume-Uni, à Costa Mesa en Californie, et à São Paulo au Brésil."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Consulting Services",
+  "siege": "Dublin, Ireland",
+  "effectif": 25400,
+  "site": "https://www.experianplc.com",
+  "dirigeant": "Mr. Brian J. Cassin (CEO & Executive Director)",
+  "resume_en": "Experian plc, together with its subsidiaries, operates as a data and technology company in North America, Latin America, the United Kingdom, Ireland, Europe, the Middle East, Africa, and the Asia Pacific. It operates through two segments: Business-to-Business and Consumer Services. The company provides data, software, and AI-enabled analytics integrate directly into client workflows to support decisioning, risk management, fraud prevention and customer engagement at scale; credit information, affordability insights, identity protection and personalized offers. It serves its customers in financial service, health, automotive, and marketing services. The company was formerly known as Experian Group Limited and changed its name to Experian plc in July 2008. Experian plc was founded in 1826 and is headquartered in Dublin, Ireland.",
+  "capitalisation": 27639310336,
+  "chiffre_affaires": 8824999936,
+  "ebitda": 2688999936,
+  "resultat_net": 1559000064,
+  "marge_nette": 0.17666,
+  "marge_operationnelle": 0.25462,
+  "croissance_ca": 0.093,
+  "croissance_bpa": 0.107,
+  "roe": 0.2906,
+  "cours_ref": 3161.0,
+  "objectif": 3827.4783,
+  "recommandation": "buy",
+  "nb_analystes": 18,
+  "dette_fp": 1.1779600000000001,
+  "per": 24.503878,
+  "per_prev": 18.678394,
+  "rendement_div": 0.00021488848,
+  "beta": 0.862,
+  "devise_comptes": "USD"
+ }
+}

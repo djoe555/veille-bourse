@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "BELIMO Holding",
+  "url": "https://en.wikipedia.org/wiki/BELIMO_Holding",
+  "description_courte": "Swiss HVAC company",
+  "langue": "en",
+  "resume": "BELIMO Holding, is a Swiss group of multinational companies headquartered in Hinwil. The company develops, assembles, tests and markets actuators for controlling heating, ventilation, and air conditioning (HVAC) systems.",
+  "activites": [
+   {
+    "titre": "Business",
+    "texte": "The company develops, assembles, tests and markets actuators for controlling heating, ventilation, and air conditioning (HVAC) systems. Valve and actuator components are outsourced to suppliers. Actuators and control valves make up the company's core business, and it is considered a global leader in motor control for HVAC. R&D expenditure was 7 percent of sales in 2021. Newer products have integrated sensors and control electronics using ASICs. In addition, products can be connected to the internet for collection of data and remote control since 2017. In 2023, group sales rose by 1.4 percent to CHF 858.8 million; adjusted for negative currency effects, growth in local currencies was 7.2 percent."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Building Products & Equipment",
+  "siege": "Hinwil, Switzerland",
+  "effectif": 2881,
+  "site": "https://www.belimo.com",
+  "dirigeant": "Mr. Lars  van der Haegen MBA (CEO & Head of the Group Executive Committee)",
+  "resume_en": "BELIMO Holding AG, together with its subsidiaries, engages in the development, production, and sale of damper actuators, control valves, sensors, and meters for heating, ventilation, and air conditioning systems (HVAC) in Europe, the Middle East, Africa, the Americas, and the Asia Pacific. It offers HVAC damper actuators, including non-fail-safe and fail-safe actuators, fast running and linear actuators, actuators for harsh environmental conditions, linear actuators, fire damper and smoke control actuators, variable air volume, valve actuators, and accessories. The company also provides various control valves, such as energy, pressure independent control, zone, characterized control, ball, butterfly valves, globe valves, valve actuators, and valve accessories. In addition, it offers measurement and monitoring sensors and meters, which include duct and outdoor sensors for air; water pipe sensors; room units; gas monitoring devices; thermal energy meters; and sensors accessories for thermowells, mounting plates, brackets, and clamps and various adapter connectors; and data centre cooling, building internet of things (IoT), and indoor air quality solutions. Further, the company provides systems solutions that includes energy valves, IoT actuators, air flow and pressure control air solutions, ZoneEase variable air volume, and system mechanical accessories, and terminal cover, as well as RetroFIT+, a product replacement tool.",
+  "capitalisation": 9464825856,
+  "chiffre_affaires": 1235713024,
+  "ebitda": 288391008,
+  "resultat_net": 205224992,
+  "marge_nette": 0.16608,
+  "marge_operationnelle": 0.20818001,
+  "croissance_ca": 0.205,
+  "croissance_bpa": 0.233,
+  "roe": 0.35181,
+  "cours_ref": 769.5,
+  "objectif": 1021.7,
+  "recommandation": "none",
+  "nb_analystes": 10,
+  "dette_fp": 0.21038,
+  "per": 46.13309,
+  "per_prev": 31.97889,
+  "rendement_div": 0.0128040975,
+  "beta": 1.159,
+  "devise_comptes": "CHF"
+ }
+}

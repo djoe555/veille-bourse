@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Helvetia Baloise",
+  "url": "https://fr.wikipedia.org/wiki/Helvetia_Baloise",
+  "description_courte": "compagnie d'assurance suisse basée à Bâle",
+  "langue": "fr",
+  "resume": "Helvetia Baloise Holding SA, plus communément appelé Helvetia Baloise, est une compagnie d'assurances suisse dont le siège social est situé à Bâle.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance - Diversified",
+  "siege": "Basel, Switzerland",
+  "effectif": 20597,
+  "site": "https://www.helvetia-baloise.com",
+  "dirigeant": "Mr. Fabian Joachim Rupprecht (Group Chief Executive Officer)",
+  "resume_en": "Helvetia Baloise Holding AG engages in life and non-life insurance, and reinsurance business. It offers life insurance products in the areas of investment-linked, group life, and traditional individual life others; non-life insurance products in the areas of property, motor vehicle, health/accident, liability, engineering, and transport; and pure risk, savings, endowment, and annuity insurance products, as well as pension plans and asset management services. The company also provides marine, aviation, and art insurance. It operates in Switzerland, Spain, Germany, Belgium, Luxembourg, Italian and Austrian Markets, France, and internationally The company was formerly known as Helvetia Holding AG and changed its name to Helvetia Baloise Holding AG in April 2022. Helvetia Baloise Holding AG was incorporated in 2017 and is headquartered in Basel, Switzerland.",
+  "capitalisation": 22555703296,
+  "chiffre_affaires": 13920900096,
+  "ebitda": 1256199936,
+  "resultat_net": 307218752,
+  "marge_nette": 0.02253,
+  "marge_operationnelle": 0.07171,
+  "croissance_ca": 0.73,
+  "croissance_bpa": -0.885,
+  "roe": 0.03931,
+  "cours_ref": 227.8,
+  "objectif": 235.43333,
+  "recommandation": "buy",
+  "nb_analystes": 9,
+  "dette_fp": 1.36816,
+  "per": 43.556404,
+  "per_prev": 17.089336,
+  "rendement_div": 0.03304721,
+  "beta": 0.283,
+  "devise_comptes": "CHF"
+ }
+}

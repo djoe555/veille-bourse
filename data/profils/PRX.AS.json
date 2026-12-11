@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Prosus",
+  "url": "https://fr.wikipedia.org/wiki/Prosus",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Prosus NV est un groupe d'investissement néerlandais qui investit et opère dans divers secteurs et marchés présentant un potentiel de croissance à long terme. Il fait partie des plus grands investisseurs au monde dans le secteur technologique. Prosus a investi dans de nombreux secteurs liés à la technologie comme les réseaux sociaux, les jeux vidéo, les petites annonces, les paiements, les fintechs, les EdTechs, la livraison de repas, l'immobilier et le e-commerce. Les produits et services de ses entreprises et investissements sont utilisés par plus de 1,5 milliard de personnes dans 89 pays. L'actionnaire majoritaire de Prosus est Naspers, multinationale sud-africaine spécialisée dans les médias. En septembre 2019, les actions ordinaires de Prosus ont été cotées sur Euronext Amsterdam et, par le biais d'une cotation secondaire, à la Bourse de Johannesburg. À la suite de son IPO, Prosus est devenue la plus grande entreprise du web grand public d'Europe en termes de valeur d'actifs. Le cours de l'action aurait « explosé dès son entrée en bourse », bien que l'entreprise se négociait avec une décote importante par rapport à la valeur de son portefeuille.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Internet Retail",
+  "siege": "Amsterdam, Netherlands",
+  "effectif": 40000,
+  "site": "https://www.prosus.com",
+  "dirigeant": "Mr. Fabricio  Bloisi (Group CEO & Executive Director)",
+  "resume_en": "Prosus N.V. engages in the e-commerce and internet businesses in Asia, Europe, Latin America, North America, and internationally. It operates internet platforms, such as classifieds, payments and fintech, etail, food delivery, education technology, Etail, ventures, tencent, and other platforms. It also provides online food delivery service. The company was formerly known as Myriad International Holdings N.V. and changed its name to Prosus N.V. Prosus N.V. was incorporated in 1994 and is headquartered in Amsterdam, the Netherlands.",
+  "capitalisation": 65449529344,
+  "chiffre_affaires": 11829000192,
+  "ebitda": 504000000,
+  "resultat_net": 10108999680,
+  "marge_nette": 0.85459,
+  "marge_operationnelle": -0.00397,
+  "croissance_ca": 0.586,
+  "croissance_bpa": -0.237,
+  "roe": 0.17764,
+  "cours_ref": 31.45,
+  "objectif": 53.16211,
+  "recommandation": "buy",
+  "nb_analystes": 19,
+  "dette_fp": 0.31103000000000003,
+  "per": 6.9733925,
+  "per_prev": 7.6188307,
+  "rendement_div": 0.010089021,
+  "beta": 0.781,
+  "devise_comptes": "USD"
+ }
+}

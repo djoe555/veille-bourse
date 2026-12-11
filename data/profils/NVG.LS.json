@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "The Navigator Company",
+  "url": "https://fr.wikipedia.org/wiki/The_Navigator_Company",
+  "description_courte": "entreprise portugaise",
+  "langue": "fr",
+  "resume": "The Navigator Company (anciennement Portucel Soporcel) est une entreprise papetière portugaise cotée au PSI-20.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Paper & Paper Products",
+  "siege": "Setúbal, Portugal",
+  "effectif": 3932,
+  "site": "https://www.thenavigatorcompany.com",
+  "dirigeant": "Mr. Antonio Jose Pereira Redondo (CEO & Executive Director)",
+  "resume_en": "The Navigator Company, S.A. engages in the production of forestry, pulp, paper, tissue, and packaging solutions worldwide. The company operates through Market Folder, UWF Paper, Tissue Paper, and Energy segments. It is involved in the production of pulp, printing, and writing papers under the Navigator, Pioneer, and Inacopia brands; production of tissue under the Amoos brand; provision of packaging solutions under the gKraft brand; research, acquisition, and sale of wood; production of bleached eucalyptus pulp; and production and commercialization of thermal and electrical energy. The company was formerly known as Portucel, S.A. and changed its name to The Navigator Company, S.A. in February 2016. The company was founded in 1953 and is headquartered in Setúbal, Portugal. The Navigator Company, S.A. operates as a subsidiary of Semapa - Sociedade de Investimento e Gestão, SGPS, S.A.",
+  "capitalisation": 2096567552,
+  "chiffre_affaires": 1815171968,
+  "ebitda": 265061232,
+  "resultat_net": 91705752,
+  "marge_nette": 0.05052,
+  "marge_operationnelle": 0.060349997,
+  "croissance_ca": -0.031,
+  "croissance_bpa": -0.504,
+  "roe": 0.065,
+  "cours_ref": 2.948,
+  "objectif": 3.775,
+  "recommandation": "buy",
+  "nb_analystes": 4,
+  "dette_fp": 0.7303799999999999,
+  "per": 22.676924,
+  "per_prev": 10.889882,
+  "rendement_div": 0.0,
+  "beta": 0.183,
+  "devise_comptes": "EUR"
+ }
+}

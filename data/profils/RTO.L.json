@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Rentokil Initial",
+  "url": "https://fr.wikipedia.org/wiki/Rentokil_Initial",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Rentokil Initial est une entreprise britannique cotée à la bourse de Londres et présente dans l'indice FTSE 250, spécialisée dans les services d'hygiène, de blanchisserie et d’aménagement floral d’intérieur pour les entreprises et les administrations. L'entreprise est présente dans plus de 60 pays.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Business Services",
+  "siege": "Crawley, United Kingdom",
+  "effectif": 63388,
+  "site": "https://www.rentokil-initial.com",
+  "dirigeant": "Mr. Michael A. Duffy Jr. (CEO & Executive Director)",
+  "resume_en": "Rentokil Initial plc, together with its subsidiaries, provides route-based services in North America, Europe, the United Kingdom, Asia, the Middle East, North Africa, Turkey, and Pacific. The company offers a range of pest control services for rodents, and flying and crawling insects, as well as other forms of wildlife management. It provides hygiene services, including the provision and maintenance of products, such as soap and hand sanitizer dispensers, hand dryers, air care and purification, cubicle and surface sanitizers, feminine hygiene units, toilet paper dispensers, and floor protection mats. In addition, the company engages in the supply and laundering of garments for commercial organizations. Further, the company provides a range of specialist cleaning services, such as graffiti removal, deep cleaning of kitchens and washrooms, trauma cleaning, and flood or fire damage cleaning, as well as specialist deep cleaning services. Rentokil Initial plc was founded in 1903 and is headquartered in Crawley, the United Kingdom.",
+  "capitalisation": 9404338176,
+  "chiffre_affaires": 7133000192,
+  "ebitda": 1252000000,
+  "resultat_net": 322000000,
+  "marge_nette": 0.06701,
+  "marge_operationnelle": 0.12898,
+  "croissance_ca": 0.067,
+  "croissance_bpa": 0.042,
+  "roe": 0.05973,
+  "cours_ref": 375.7,
+  "objectif": 458.11737,
+  "recommandation": "buy",
+  "nb_analystes": 20,
+  "dette_fp": 1.11353,
+  "per": 41.744446,
+  "per_prev": 16.58767,
+  "rendement_div": 0.00033421055,
+  "beta": 0.424,
+  "devise_comptes": "USD"
+ }
+}

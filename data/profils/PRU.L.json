@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Prudential plc",
+  "url": "https://fr.wikipedia.org/wiki/Prudential_plc",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Prudential plc (LSE : PRU, NYSE : PUK) est une compagnie d'assurances britannique. L'entreprise a plus de 21 millions de clients à travers le monde. Le Royaume-Uni est son marché historique (24,8 % de ses nouvelles ventes en 2009), mais Prudential est également présent dans 12 pays en Asie (47 % de ses nouvelles ventes 2009) où il emploie 15 000 salariés et vend ses produits grâce à un réseau de 410 000 agents. Enfin, Prudential est actif aux États-Unis avec Jackson National Life dans l'assurance (31,5 % des nouvelles ventes 2009) et M&G dans la gestion d'actifs. Le groupe est à l'origine de la création de la banque en ligne Egg (désormais Oney en France) qui a été revendue en 2007 à Citigroup. Le groupe emploie 27 000 salariés dans le monde, possédait 75 438 actionnaires au 31 décembre 2008 et avait 245 milliards de livres sterling sous gestion au 30 juin 2009. Il est coté au London Stock Exchange et au New York Stock Exchange et fait partie de l'indice boursier FTSE 100.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance - Life",
+  "siege": "Central, Hong Kong",
+  "effectif": 15338,
+  "site": "https://www.prudentialplc.com",
+  "dirigeant": "Mr. Anil  Wadhwani (CEO & Executive Director)",
+  "resume_en": "Prudential plc, through its subsidiaries, provides life and health insurance, and asset management solutions to individuals in Asia and Africa. It offers savings and investments products; and wealth, health, and protection products. The company was founded in 1848 and is headquartered in Central, Hong Kong.",
+  "capitalisation": 23320440832,
+  "chiffre_affaires": 14309000192,
+  "ebitda": 5922999808,
+  "resultat_net": 3648000000,
+  "marge_nette": 0.25494,
+  "marge_operationnelle": 0.37815,
+  "croissance_ca": -0.018,
+  "croissance_bpa": -0.23,
+  "roe": 0.18744,
+  "cours_ref": 958.8,
+  "objectif": 1419.114,
+  "recommandation": "strong_buy",
+  "nb_analystes": 13,
+  "dette_fp": 0.28701,
+  "per": 9.045283,
+  "per_prev": 9.336566,
+  "rendement_div": 0.00028126265,
+  "beta": 0.835,
+  "devise_comptes": "USD"
+ }
+}

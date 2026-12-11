@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "HSBC",
+  "url": "https://fr.wikipedia.org/wiki/HSBC",
+  "description_courte": "banque",
+  "langue": "fr",
+  "resume": "HSBC (anglais : Hong Kong & Shanghai Banking Corporation ; chinois traditionnel : 香港上海滙豐銀行 ; chinois simplifié : 香港上海汇丰银行) est un groupe bancaire international britannique présent dans 84 pays et territoires et rassemblant 60 millions de clients. Son siège social se trouve à Londres dans le quartier d'affaires de Canary Wharf. Son histoire remonte à la The Hongkong and Shanghai Banking Corporation, une banque fondée à Hong Kong par l'Écossais Thomas Sutherland pour financer le commerce dans l'Extrême-Orient en 1865 et, à l'origine, le trafic d'opium. La banque était basée à Hong Kong jusqu'au transfert de son siège social à Londres en 1993 (par anticipation de la rétrocession de ce territoire à la république populaire de Chine en 1997). En 2013, elle est le troisième groupe bancaire dans le monde en termes de capitalisation boursière bancaire, après Wells Fargo, JP Morgan et ICBC (Banque industrielle et commerciale de Chine), pour être classée 15ème en 2021. Elle est, selon le Forbes Global 2000, la sixième entreprise mondiale et l'une des 29 banques systémiques en 2014. En 2015, elle compte 266 000 employés. HSBC continue de considérer le Royaume-Uni et Hong Kong comme ses « home markets » (« marchés domestiques »). Le 25 septembre 2009, le groupe annonce que son directeur général s'installera à Hong Kong le 1er février 2010. Le siège social reste toutefois à Londres.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "HSBC est une banque globale et multi métiers, présente sur les cinq continents, cotée à Londres, New York, Hong Kong et aux Bermudes. HSBC possède des filiales dans 66 pays. Notamment en France, en Allemagne, en Suisse, à Monaco, en Suède, aux États-Unis d'Amérique, en Russie, en Algérie, en Chine, en Inde, en Australie, en Arabie Saoudite, au Brésil, en Argentine, en Égypte. HSBC émet 70 % des billets de banque de Hong Kong (les 30 % restants sont édités par la Bank of China et la Chartered Standard). Ses activités se répartissent : banque de détail : 50,3 % banque commerciale : 28 % banque d'investissement, de financement et de marché : 18,6 % banque privée : 3,1 % Fin 2013, le groupe gère 1 077 milliards d'euros d'encours de dépôts et 784,6 milliards d'euros d'encours de crédits."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Diversified",
+  "siege": "London, United Kingdom",
+  "effectif": 204330,
+  "site": "https://www.hsbc.com",
+  "dirigeant": "Mr. Georges Bahjat  Elhedery (Group CEO, Member of the Group Management Board & Executive Director)",
+  "resume_en": "HSBC Holdings plc engages in the provision of banking and financial products and services worldwide. It operates through four segments: Hong Kong, UK, Corporate and Institutional Banking, and International Wealth and Premier Banking. The Hong Kong segment is involved in the retail banking and wealth and commercial banking of HSBC Hong Kong and Hang Seng Bank. The UK segment engages in UK retail banking and wealth, as well as first direct and M&S Bank, UK Commercial Banking, and HSBC Innovation Bank. The Corporate and Institutional Banking segment is involved in transaction banking and capital markets. The International Wealth and Premier Banking segment is involved in the business comprising premier banking outside of Hong Kong and the UK, its private bank, asset management, and insurance businesses. The company was founded in 1865 and is headquartered in London, the United Kingdom.",
+  "capitalisation": 212565966848,
+  "chiffre_affaires": 67440001024,
+  "resultat_net": 26435000320,
+  "marge_nette": 0.41155,
+  "marge_operationnelle": 0.49039,
+  "croissance_ca": 0.06,
+  "croissance_bpa": 0.464,
+  "roe": 0.14219,
+  "cours_ref": 1245.0,
+  "objectif": 1525.906,
+  "recommandation": "buy",
+  "nb_analystes": 17,
+  "per": 10.826087,
+  "per_prev": 8.931476,
+  "rendement_div": 0.0005983724,
+  "beta": 0.571,
+  "devise_comptes": "USD"
+ }
+}

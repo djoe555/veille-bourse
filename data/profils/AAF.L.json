@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Airtel Africa",
+  "url": "https://fr.wikipedia.org/wiki/Airtel_Africa",
+  "description_courte": "réseau de télécommunication en Afrique",
+  "langue": "fr",
+  "resume": "Airtel Africa plc est une entreprise britannique qui fournit des services de télécommunications et d'argent mobile dans 14 pays d'Afrique, principalement en Afrique de l'Est, en Afrique centrale et en Afrique de l'Ouest. Airtel Africa est détenue majoritairement par l'opérateur indien de télécommunications Bharti Airtel. Airtel Africa propose des services de voix et de données mobiles, ainsi que des services d'argent mobile, tant au niveau national qu'international. Airtel Nigeria est l'entité la plus rentable d'Airtel Africa, grâce à ses forfaits de données à bas prix au Nigeria. En mars 2019, Airtel comptait plus de 99 millions d'abonnés sur le continent. L'entreprise est cotée à la Bourse du Nigéria, la Bourse de Londres et fait partie de l'indice FTSE 100.",
+  "activites": [
+   {
+    "titre": "Implantation",
+    "texte": "One Network est un réseau de téléphonie mobile qui permet aux clients Airtel d'utiliser le service dans plusieurs pays au même tarif que leur opérateur national. Les appels sortants sont facturés au même tarif que leur opérateur local, et les appels entrants sont gratuits. En 2024, Airtel Africa est présente dans 14 pays d'Afrique : République du Congo, République démocratique du Congo, Gabon, Kenya, Madagascar, Malawi, Niger, Nigeria, Rwanda, Seychelles, Tchad, Tanzanie, Ouganda et Zambie."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Communication Services",
+  "industrie": "Telecom Services",
+  "siege": "London, United Kingdom",
+  "effectif": 4512,
+  "site": "https://airtel.africa",
+  "dirigeant": "Mr. Sunil Kumar Taldar (CEO, MD & Executive Director)",
+  "resume_en": "Airtel Africa Plc, together with its subsidiaries, provides telecommunications and mobile money services in Nigeria, East Africa, and Francophone Africa. It offers pre and post-paid wireless voice, international roaming, and fixed line telephony services; data services, including 4G and 5G, home broadband, fibre, and data centers; and mobile money services, such as digital wallet payments systems, microloans, merchant, savings, insurance, international, and international money transfers. The company also provides messaging, value added, and tower sharing services, as well as infrastructure sharing, mobile commerce, and support services. The company was incorporated in 2018 and is based in London, the United Kingdom. Airtel Africa Plc is a subsidiary of Airtel Africa Mauritius Limited.",
+  "capitalisation": 10046553088,
+  "chiffre_affaires": 7272999936,
+  "ebitda": 3156999936,
+  "resultat_net": 747000000,
+  "marge_nette": 0.10271,
+  "marge_operationnelle": 0.33576,
+  "croissance_ca": 0.252,
+  "croissance_bpa": 0.198,
+  "roe": 0.26537,
+  "cours_ref": 278.4,
+  "objectif": 394.12454,
+  "recommandation": "buy",
+  "nb_analystes": 7,
+  "dette_fp": 1.84707,
+  "per": 18.56,
+  "per_prev": 10.84784,
+  "rendement_div": 0.0002598315,
+  "beta": 0.57,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Partners Group",
+  "url": "https://fr.wikipedia.org/wiki/Partners_Group",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Partners Group est une société de capital-investissement, référence européenne et internationale dans son domaine. Partners Group est basé à Zoug en Suisse alémanique, à quelques kilomètres de Zurich.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Capital-investissement. Dettes privées. Immobilier privé. Infrastructures privées."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Asset Management",
+  "siege": "Baar, Switzerland",
+  "effectif": 2056,
+  "site": "https://www.partnersgroup.com/en",
+  "dirigeant": "Mr. David Michael Layton (CEO, Partner & Global Executive Board Member)",
+  "resume_en": "Partners Group Holding AG is a private equity firm specializing in direct, secondary, and primary investments across private equity, private real estate, private infrastructure, private credit, private debt, royalties, and special opportunities. The firm also makes fund of funds investments. It seeks to invest in distressed, special situations, later stage, mature, early venture, mid venture, late venture, industry consolidation, buyouts, recapitalizations, emerging growth, and seed capital. Partners Group's cross-sector royalties strategy invests across several key sectors, including pharmaceuticals, music, broader media & entertainment, and energy transition. For direct private equity investments, the firm invests directly in Technology, Health & Life, Goods & Products, and Services. For its private real estate direct investment practice, it focuses on seeking out properties globally. It also makes investments in private real estate secondaries and primaries and focuses on distressed assets in United States, Europe, and Japan. Under private debt, the firm provides senior debt financing, junior debt lending, broadly syndicated loan, mezzanine financing, alongside secondaries and primaries, CLO debt securities and equity, and participates in add on acquisitions in in first/second lien. It seeks to invest in upper middle markets in Americas, Europe, and Asia.",
+  "capitalisation": 15548653568,
+  "chiffre_affaires": 2465700096,
+  "ebitda": 1504199936,
+  "resultat_net": 1184600064,
+  "marge_nette": 0.48043,
+  "marge_operationnelle": 0.59691,
+  "croissance_ca": -0.074,
+  "croissance_bpa": -0.12,
+  "roe": 0.75391996,
+  "cours_ref": 603.6,
+  "objectif": 703.125,
+  "recommandation": "hold",
+  "nb_analystes": 16,
+  "dette_fp": 1.92836,
+  "per": 13.179039,
+  "per_prev": 13.6134405,
+  "rendement_div": 0.074433655,
+  "beta": 0.966,
+  "devise_comptes": "CHF"
+ }
+}

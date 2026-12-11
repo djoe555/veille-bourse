@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Coca Cola HBC-Srbija Beograd",
+  "url": "https://fr.wikipedia.org/wiki/Coca_Cola_HBC-Srbija_Beograd",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Coca Cola HBC-Srbija Beograd (code BELEX : CCHS) est une entreprise serbe qui a son siège social à Belgrade, la capitale de la Serbie. HBC est l'abréviation de « Hellenic Bottling Company ». Balkaninvest Holdings ltd, une filiale de la holding grecque Coca-Cola Hellenic Bottling Company, détient la majorité des actions de Coca Cola HBC-Srbija Beograd. En 2010, l'entreprise figurait au 6e rang des entreprises les plus rentables de Serbie.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Coca Cola HBC-Srbija produit, vend et distribue en Serbie des boissons non alcoolisées et, particulièrement, les produits de The Coca-Cola Company. Parmi les marques distribuées, on peut citer les sodas Coca-Cola, Coca-Cola light, Coca-Cola Zero, Fanta, Sprite et Schweppes. Elle propose aussi des jus et des nectars de fruits vendus les marques neXt, neXt Premium et SU-Voće, ainsi que des ice tea et des boissons énergiques (Burn et Ultra Energy). Coca Cola HBC-Srbija embouteille également une eau de source serbe vendue sous la marque Rosa. Le site de Zemun, spécialisé dans les sodas, s'étend sur 65 000 m2 et comporte six chaînes de production ; il dispose aussi d'un entrepôt et de bureaux administratifs. Le rythme de fabrication est de 41 500 litres par heure et les différents sites d'embouteillage peuvent produire plus de 220 millions de litres de boissons non alcoolisées par an."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Beverages - Non-Alcoholic",
+  "siege": "Steinhausen, Switzerland",
+  "effectif": 33500,
+  "site": "https://www.coca-colahellenic.com",
+  "dirigeant": "Mr. Zoran  Bogdanovic (CEO & Executive Director)",
+  "resume_en": "Coca-Cola HBC AG engages in the production, sale, and distribution of non-alcoholic ready-to-drink beverages under franchise in Switzerland, West Coast of Ireland, Central and Eastern Europe, Nigeria, and internationally. It offers sparkling soft drinks, adult sparkling, hydration drinks, juices, ready-to-drink tea and coffee, sports and energy drinks, plant-based drinks, hard seltzers, premium spirit, dairy, and snacks; and distributes third-party products. The company markets and sells its products under several brands, including Coca-Cola, Fanta, Sprite, Adez, Averna, Amita, Aquarius, Aperol, Avra, Deep RiverRock, Fruice, Kinley, Schweppes, and various other brands. It serves various consumer channels, such as supermarkets, convenience stores, vending machines, hotels, cafés, and restaurants, as well as e-commerce channels. Coca-Cola HBC AG was incorporated in 1969 and is headquartered in Steinhausen, Switzerland.",
+  "capitalisation": 17670963200,
+  "chiffre_affaires": 12213600256,
+  "ebitda": 1797500032,
+  "resultat_net": 994200000,
+  "marge_nette": 0.08140001,
+  "marge_operationnelle": 0.11942001,
+  "croissance_ca": 0.108,
+  "croissance_bpa": 0.111,
+  "roe": 0.25959998,
+  "cours_ref": 4584.0,
+  "objectif": 4957.652,
+  "recommandation": "buy",
+  "nb_analystes": 15,
+  "dette_fp": 1.47142,
+  "per": 19.341774,
+  "per_prev": 16.870861,
+  "rendement_div": 0.00027285132,
+  "beta": 0.506,
+  "devise_comptes": "EUR"
+ }
+}

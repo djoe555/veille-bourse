@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "NatWest Group",
+  "url": "https://fr.wikipedia.org/wiki/NatWest_Group",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "NatWest Group, anciennement Royal Bank of Scotland, est l’une des plus vieilles banques britanniques, ayant été fondée à Édimbourg en 1727 par une charte royale. En 2008, c'est la plus grande banque d'Écosse, la seconde du Royaume-Uni et d’Europe, ainsi que la cinquième dans le monde en matière de capitalisation boursière. En 2020, le groupe – qui portait alors son nom – est devenu NatWest Group, qui est le nom d'une des filiales de celui-ci. Elle ne doit pas être confondue avec la Banque d'Écosse. Le siège du groupe se situe à St Andrew's Square (Place de Saint-André) à Édimbourg. La banque possède des agences et des bureaux en Europe, en Amérique et en Asie. Le groupe est coté sur l’indice FTSE 100 de la bourse de Londres. En 2005, son PDG est Fred A. Goodwin. La crise financière de 2008 a entraîné une chute du cours de l'action en bourse de 88,40 % en raison des actifs toxiques que la Royal Bank of Scotland détenait relatifs aux credit default swaps. Depuis 2009, la banque entreprend d’assainir ses positions en liquidant une grande partie de ses actifs à l'étranger.",
+  "activites": [
+   {
+    "titre": "Activité publicitaire",
+    "texte": "RBS sponsorise le tournoi des Six Nations de rugby de 2003 à 2017, qui est alors appelé le RBS Six nations."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "Edinburgh, United Kingdom",
+  "effectif": 59500,
+  "site": "https://www.natwestgroup.com",
+  "dirigeant": "Mr. John-Paul  Thwaite (Group CEO & Executive Director)",
+  "resume_en": "NatWest Group plc, together with its subsidiaries, provides banking and financial products and services in the United Kingdom and internationally. It operates through the Retail Banking, Private Banking, and Commercial & Institutional segments. The Retail Banking segment offers a range of banking products and related financial services, such as current accounts, mortgages, personal unsecured lending, and personal deposits, as well as mobile and online banking services. Its Private Banking segment provides banking, lending, and wealth management products for high-net-worth individuals and their business interests. The Commercial & Institutional segment consists of customer businesses under business banking, commercial mid-market, and corporates and institutions; and offers banking operations services in the Channel Islands, Isle of Man, Gibraltar, and Luxembourg, as well as products and solutions for businesses comprising start-ups, corporates, and large institutions. The company was formerly known as The Royal Bank of Scotland Group plc and changed its name to NatWest Group plc in July 2020. NatWest Group plc was founded in 1727 and is headquartered in Edinburgh, the United Kingdom.",
+  "capitalisation": 46335508480,
+  "chiffre_affaires": 16990000128,
+  "resultat_net": 5960000000,
+  "marge_nette": 0.36933,
+  "marge_operationnelle": 0.50653,
+  "croissance_ca": 0.044,
+  "croissance_bpa": -0.026,
+  "roe": 0.14583,
+  "cours_ref": 587.2,
+  "objectif": 776.053,
+  "recommandation": "buy",
+  "nb_analystes": 19,
+  "per": 7.829334,
+  "per_prev": 7.358765,
+  "rendement_div": 0.00058823527,
+  "beta": 0.828,
+  "devise_comptes": "GBP"
+ }
+}

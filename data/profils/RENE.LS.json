@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Redes Energéticas Nacionais",
+  "url": "https://en.wikipedia.org/wiki/Redes_Energ%C3%A9ticas_Nacionais",
+  "description_courte": "Portuguese energy sector company",
+  "langue": "en",
+  "resume": "REN - Redes Energéticas Nacionais, SGPS, S.A. (formerly Rede Eléctrica Nacional S.A.) is a Portuguese energy sector company which is the current concession holder of the country's two main energy infrastructure networks: the National Electricity Transmission Grid (RNT) and the National Natural Gas Transportation Grid (RNTGN). It is responsible for the planning, construction, operation, maintenance and global technical management of both these grids and associated infrastructures. Its stated mission is to provide a guarantee of an uninterrupted and stable supply of energy while ensuring equal rights of grid access to the remaining participants in the energy market, including consumers, generators and distributors. The company is also involved with the storage and transportation of liquefied natural gas, and owns and operates an LNG regasification terminal located at Sines.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Diversified",
+  "siege": "Lisbon, Portugal",
+  "effectif": 822,
+  "site": "https://www.ren.pt",
+  "dirigeant": "Mr. Rodrigo Jorge de Araújo Costa (Chairman of the Board & CEO)",
+  "resume_en": "REN - Redes Energéticas Nacionais, SGPS, S.A., together with its subsidiaries, engages in the transmission of electricity and natural gas in Portugal. The company operates in two segments, Electricity and Gas; and Telecommunications. It operates as a national electricity transmission network; purchases, sells, imports, and exports electricity and natural gas; manages a concession to operate a pilot area to produce electric energy from ocean waves; and operates a telecommunications network. The company also operates liquefied natural gas terminal maintenance and regasification facilities; and manages projects and ventures in the natural gas sector. In addition, it provides underground storage development, maintenance, and operation services; natural gas transport and management services; and distributes natural gas, as well as communication and sustainability, marketing, business management, business development and consulting, and IT project services. Further, the company invests in assets, shares, companies, and associations; transmits and transforms electricity in Chile, as well as participates, finances, collaborates, and conducts management of companies; and manages back offices. The company was founded in 1994 and is headquartered in Lisbon, Portugal.",
+  "capitalisation": 2623390464,
+  "chiffre_affaires": 1100020992,
+  "ebitda": 523364992,
+  "resultat_net": 195198000,
+  "marge_nette": 0.17745,
+  "marge_operationnelle": 0.22795999,
+  "croissance_ca": -0.069,
+  "croissance_bpa": 0.153,
+  "roe": 0.12558,
+  "cours_ref": 3.955,
+  "objectif": 3.87222,
+  "recommandation": "buy",
+  "nb_analystes": 9,
+  "dette_fp": 1.47748,
+  "per": 14.125,
+  "per_prev": 16.266348,
+  "rendement_div": 0.024211854,
+  "beta": 0.192,
+  "devise_comptes": "EUR"
+ }
+}

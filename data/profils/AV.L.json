@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Aviva",
+  "url": "https://fr.wikipedia.org/wiki/Aviva",
+  "description_courte": "compagnie d'assurance",
+  "langue": "fr",
+  "resume": "Aviva Plc est une compagnie d'assurance présente dans 14 pays dans le monde et l'une des plus importantes au Royaume-Uni. C'est un des principaux assureurs derrière Allianz, Generali, Axa, hors Europe.",
+  "activites": [
+   {
+    "titre": "Filiales",
+    "texte": "Royaume-Uni Aviva UK Life - Retraites, placements et épargne à long terme Aviva UK insurance - Assurance dommage Aviva Investors UK - Gestion d'actifs RAC plc - Assistance Irlande - Aviva Italie - Aviva Pologne - CU Aviva Canada - Aviva France - Aviva, vendue le 18 octobre 2021 Chine - Aviva COFCO Hong Kong - Delta Lloyd Inde Lituanie - Aviva Malaisie - CIMB Aviva Singapour - Aviva Vietnam - Aviva"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance - Diversified",
+  "siege": "London, United Kingdom",
+  "effectif": 39359,
+  "site": "https://www.aviva.com",
+  "dirigeant": "Amanda Jayne Blanc ACII, MBA (Group CEO & Executive Director)",
+  "resume_en": "Aviva plc provides various insurance, retirement, and wealth products in the United Kingdom, Ireland, Canada, India, and China. It operates through General Insurance; Insurance, Wealth & Retirement; Aviva Investors; and International Investments segments. The company offers gadget, home, motor, pet, and health insurance, as well as commercial, specialty insurance and protection. It also provides life insurance, long-term health and accident insurance, savings, pension, and annuity products, as well as pension fund and lifetime mortgage products; insurance cover to individuals, small and medium-sized businesses for risks associated with motor vehicles and medical expenses, as well as property and liability, such as employers' and professional indemnity liabilities; and personal and commercial lines insurance products for risks associated motor, property, and liability. In addition, the company offers investment management services for institutional pension fund mandates; and manages various retail investment products, including fixed income, equities, multi-asset, real estate and infrastructure for third-party financial institutions, pension funds, public sector organizations, investment professionals, and private investors. It markets its products through a network of insurance brokers, affinity partners, and banks, as well as MyAviva platform price comparison websites. The company was formerly known as CGNU plc and changed its name to Aviva plc in July 2002.",
+  "capitalisation": 22301274112,
+  "chiffre_affaires": 30772000768,
+  "ebitda": 3092000000,
+  "resultat_net": 559000000,
+  "marge_nette": 0.020569999,
+  "marge_operationnelle": 0.093100004,
+  "croissance_ca": 0.169,
+  "croissance_bpa": -0.437,
+  "roe": 0.07078,
+  "cours_ref": 745.6,
+  "objectif": 758.678,
+  "recommandation": "buy",
+  "nb_analystes": 14,
+  "dette_fp": 0.60722,
+  "per": 43.85882,
+  "per_prev": 10.650516,
+  "rendement_div": 0.0005286691,
+  "beta": 0.625,
+  "devise_comptes": "GBP"
+ }
+}

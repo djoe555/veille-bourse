@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Glencore",
+  "url": "https://fr.wikipedia.org/wiki/Glencore",
+  "description_courte": "entreprise anglo-suisse de négoce, courtage et d'extraction de matières premières",
+  "langue": "fr",
+  "resume": "Glencore PLC est une importante entreprise anglo-suisse de négoce, courtage et d'extraction de matières premières. Elle résulte de la fusion le 2 mai 2013 de Glencore, société de négoce fondée par le trader Marc Rich, et de Xstrata, entreprise d'extraction minière. Elle est basée en Suisse à Baar, dans le canton de Zoug. En 2016, le groupe employait 155 000 personnes (dans 50 pays). Selon les données disponibles (fournies par l'entreprise lors de ses ventes d'actions), Glencore contrôlerait en 2011 environ 60 % du zinc mondial, 50 % du cuivre, 30 ou 38 % de l'aluminium, 25 % ou 28 % du charbon, et environ 10 % du grain et 3 % du pétrole. Le groupe contrôlerait aussi au moins 45 % du marché mondial du plomb, un métal stratégique (pour les batteries, le nucléaire, l'armement et les munitions de guerre, de chasse et de tir sportif, le plomb tétraéthyle, etc.) dont le prix a beaucoup grimpé. Son fondateur, Marc Rich a été poursuivi à plusieurs reprises pour faits de corruption et évasion fiscale. À partir des années 2010, Glencore est régulièrement citée dans des affaires de versement illégaux et de pollution. L'entreprise est condamnée pour corruption dans divers procès en Europe, aux États-Unis et en Afrique et doit payer plus d'un milliard de dollars d'amendes.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Selon son site internet, Glencore est un groupe international de production intégrée et de marketing des matières premières ayant des activités dans la « production, l'approvisionnement, la transformation, le raffinage, le transport, le stockage, le financement et la fourniture de métaux et minéraux, produits énergétiques et produits agricoles » provenant de la production du groupe Glencore lui-même ou de tiers. Glencore fournit aussi de l'ingénierie financière et logistique et d'autres services de la chaîne d'approvisionnement pour un large éventail de producteurs et consommateurs de produits."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Other Industrial Metals & Mining",
+  "siege": "Baar, Switzerland",
+  "effectif": 140000,
+  "site": "https://www.glencore.com",
+  "dirigeant": "Mr. Gary  Nagle C.A. (CEO & Director)",
+  "resume_en": "Glencore plc engages in the production, refinement, processing, storage, transport, and marketing of metals and minerals, and energy products in the Americas, Europe, Asia, Africa, and Oceania. The company operates in two segments, Marketing Activities and Industrial Activities. It engages in the production and marketing of copper, cobalt, lead, nickel, zinc, chrome ore, ferrochrome, vanadium, aluminum, alumina, and iron ore; and coal, crude oil, refined products, and natural gas, as well as oil exploration and production and refining and distribution. The company is also involved in marketing and distributing physical commodities sourced from third party producers to industrial consumers, including the battery, electronic, construction, automotive, steel, energy, and oil industries. In addition, the company provides financing, logistics, and other services to producers and consumers of commodities. Glencore plc was founded in 1974 and is headquartered in Baar, Switzerland.",
+  "capitalisation": 55909941248,
+  "chiffre_affaires": 304568991744,
+  "ebitda": 12650000384,
+  "resultat_net": 5423000064,
+  "marge_nette": 0.01781,
+  "marge_operationnelle": 0.02394,
+  "croissance_ca": 0.486,
+  "roe": 0.1604,
+  "cours_ref": 478.5,
+  "objectif": 670.41675,
+  "recommandation": "buy",
+  "nb_analystes": 20,
+  "dette_fp": 1.24234,
+  "per": 14.073529,
+  "per_prev": 10.285043,
+  "rendement_div": 0.00034997426,
+  "beta": 0.601,
+  "devise_comptes": "USD"
+ }
+}

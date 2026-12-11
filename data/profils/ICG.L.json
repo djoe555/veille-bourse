@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "ICG plc",
+  "url": "https://en.wikipedia.org/wiki/ICG_plc",
+  "description_courte": "Asset management company",
+  "langue": "en",
+  "resume": "ICG is a private equity investment firm focused on providing capital to help companies grow through private and public markets and provides a number of strategies and funds aimed at institutional investors. It is headquartered in London, England, with offices in a further 18 countries, and is a constituent of the FTSE 100 Index.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Asset Management",
+  "siege": "London, United Kingdom",
+  "effectif": 712,
+  "site": "https://www.icgam.com",
+  "dirigeant": "Mr. Benoit Laurent Pierre Durteste (CEO, Chief Investment Officer & Executive Director)",
+  "resume_en": "ICG plc is a private equity firm specializing in direct and fund of fund investments. Within direct it specializes in private debt, venture debt, credit and equity investments. It invests in middle market, mature, growth capital, reinvestment, industry consolidations, bridge financing, restructuring of a shareholder base, acquisitions, public to private transactions with or without private equity backing, leveraged and acquisition finance, leveraged credit, partnership equity, management buyouts and management buyins, secondary (direct) and secondary (indirect) investments, traditional, development capital, public quoted company finance, off-balance-sheet finance, refinancing and recapitalizations, and pre-IPO financing. The firm does not invest in property companies, early-stage funds or start-ups. Within fund of fund, it specializes in secondary investments. It also invests in the debt, fixed income and alternate asset markets. The firm's alternative capital solutions invest in mid-market companies, in Europe, the United States and Asia Pacific. It invests in corporate businesses through private debt, senior, junior and sub-ordinate debt, mezzanine, structured loans and equity in Europe, Asia Pacific and North America.",
+  "capitalisation": 5000674816,
+  "chiffre_affaires": 948899968,
+  "resultat_net": 415400000,
+  "marge_nette": 0.43777,
+  "marge_operationnelle": 0.49225,
+  "croissance_ca": -0.053,
+  "croissance_bpa": -0.203,
+  "roe": 0.1551,
+  "cours_ref": 1749.0,
+  "objectif": 2451.125,
+  "recommandation": "buy",
+  "nb_analystes": 16,
+  "dette_fp": 0.43227,
+  "per": 12.316901,
+  "per_prev": 9.372388,
+  "rendement_div": 0.000491922,
+  "beta": 1.431,
+  "devise_comptes": "GBP"
+ }
+}

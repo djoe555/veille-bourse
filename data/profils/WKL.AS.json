@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Wolters Kluwer",
+  "url": "https://fr.wikipedia.org/wiki/Wolters_Kluwer",
+  "description_courte": "société néerlandaise d'édition professionnelle",
+  "langue": "fr",
+  "resume": "Wolters Kluwer est une multinationale néerlandaise d'édition professionnelle. Elle emploie 21 100 personnes. Son siège social est à Alphen aan den Rijn, aux Pays-Bas. La filiale française, créée en 1989, est rachetée en novembre 2022 par Karnov Group et devient Lamy Liaisons.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Business Services",
+  "siege": "Alphen aan den Rijn, Netherlands",
+  "effectif": 20771,
+  "site": "https://www.wolterskluwer.com",
+  "dirigeant": "Ms. Stacey  Caywood (CEO & Chair of the Executive Board)",
+  "resume_en": "Wolters Kluwer N.V. provides information, software solutions, and services for professionals in the Netherlands, rest of Europe, the United States, Canada, the Asia Pacific, and internationally. The company operates through Health; Tax & Accounting; Financial & Corporate Compliance; Legal & Regulatory; and Corporate Performance & ESG segments. The Health segment offers clinical solutions and develops GenAI and agentic solutions to drive better patient care and health outcomes. It serves hospitals, healthcare organizations, clinicians, students, schools, libraries, payers, life sciences, digital health companies, and pharmacies. The Tax & Accounting segment offers AI-powered, cloud-based and on-premise software suites, research solutions to tax and accounting firms; and professional services to support professional workflows, including compliance, audit, and firm management. It also serves businesses, government agencies, and academia. The Financial & Corporate Compliance segment provides financial institutions, corporations, small businesses, and law firms with solutions that enable compliance with ever-changing regulatory and legal obligations, improve efficiency, and help achieve better business outcomes. The Legal & Regulatory segment provides Legal & Regulatory trusted information, insights, and analytics for optimal decisions with accuracy and speed.",
+  "capitalisation": 20829829120,
+  "chiffre_affaires": 6105999872,
+  "ebitda": 1947000064,
+  "resultat_net": 1335000064,
+  "marge_nette": 0.21864,
+  "marge_operationnelle": 0.25549,
+  "croissance_ca": -0.006,
+  "croissance_bpa": 0.089,
+  "roe": 1.46141,
+  "cours_ref": 93.66,
+  "objectif": 100.6875,
+  "recommandation": "buy",
+  "nb_analystes": 16,
+  "dette_fp": 5.90213,
+  "per": 16.010258,
+  "per_prev": 14.971156,
+  "rendement_div": 0.027565733,
+  "beta": 0.194,
+  "devise_comptes": "EUR"
+ }
+}

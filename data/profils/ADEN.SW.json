@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "The Adecco Group",
+  "url": "https://fr.wikipedia.org/wiki/The_Adecco_Group",
+  "description_courte": "multinationale de consultant en ressources humaines dont le siège est en Suisse",
+  "langue": "fr",
+  "resume": "The Adecco Group est une multinationale franco-suisse dont le siège est basé à Zurich. Elle est spécialisé dans le secteur du recrutement, des ressources humaines, et historiquement de l'interim. Elle figure sur la liste des 500 plus grandes sociétés mondiales du magazine Forbes.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "The Adecco Group est un leader mondial de l'intérim, du recrutement et des ressources humaines. L'entreprise est le recruteur officiel du Tour de France depuis 2018 avec un contrat courant jusqu'en 2020. The Adecco Group est présent dans plus de 60 pays et compte, en 2022, plus de 37 000 collaborateurs."
+   },
+   {
+    "titre": "Filiales",
+    "texte": "The Adecco Group compte trois filiales : Adecco, un réseau d’agences d’emploi auquel est notamment intégré le réseau de travail temporaire inclusif Humando ; Akkodis, spécialisé dans le conseil en ingénierie et les services numériques. Akkodis est le résultat de la fusion, en 2022, entre la société franco-belge Akka Technologies et Modis ; LHH, spécialisé dans le recrutement et la transition de carrière à destination des cadres et dirigeants. L’entité dispose d’un réseau de consultants RH. LHH compte plusieurs expertises comme LHH Advisory, LHH Career Transition & Mobility, LHH Learning & Development et LHH Recruitment Solutions."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Staffing & Employment Services",
+  "siege": "Zurich, Switzerland",
+  "effectif": 33580,
+  "site": "https://www.adeccogroup.com",
+  "dirigeant": "Mr. Denis  Machuel (Chief Executive Officer)",
+  "resume_en": "Adecco Group AG, together with its subsidiaries, provides human resource services to businesses and organizations in Europe, North America, the Asia Pacific, South America, and North Africa. It offers flexible placement, permanent placement, career transition and mobility, outsourcing, engineering consulting, digital and IT, talent advisory, coaching, training, up-skilling and re-skilling, and other services under the Adecco, Akkodis, Ajilon, General Assembly, LHH, Pontoon, Spring, UK&I, Badenoch & Clark, Office Angels, Penna, Roevin, Adia, Ezra, and Modis brand names. The company was formerly known as Adecco S.A. Adecco Group AG was founded in 1957 and is based in Zurich, Switzerland.",
+  "capitalisation": 4378112512,
+  "chiffre_affaires": 23611000832,
+  "ebitda": 767000000,
+  "resultat_net": 317000000,
+  "marge_nette": 0.01343,
+  "marge_operationnelle": 0.02723,
+  "croissance_ca": 0.038,
+  "croissance_bpa": 0.25,
+  "roe": 0.09036,
+  "cours_ref": 25.26,
+  "objectif": 26.232037,
+  "recommandation": "hold",
+  "nb_analystes": 17,
+  "dette_fp": 0.9439,
+  "per": 14.686047,
+  "per_prev": 9.874816,
+  "rendement_div": 0.041855026,
+  "beta": 0.946,
+  "devise_comptes": "EUR"
+ }
+}

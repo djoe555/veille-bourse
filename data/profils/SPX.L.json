@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Spirax Group",
+  "url": "https://en.wikipedia.org/wiki/Spirax_Group",
+  "description_courte": "Pump and hydraulics company",
+  "langue": "en",
+  "resume": "Spirax Group plc, formerly Spirax-Sarco Engineering plc, is a British manufacturer of steam management systems and peristaltic pumps and associated fluid path technologies. It is headquartered in Cheltenham, England. It is listed on the London Stock Exchange and is a constituent of the FTSE 100 Index.",
+  "activites": [
+   {
+    "titre": "Operations",
+    "texte": "The company has three main operations: (i) Steam Thermal Solutions, (ii) Electric Thermal Solutions and (iii) Watson-Marlow Fluid Technology Solutions."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Industrial Machinery",
+  "siege": "Cheltenham, United Kingdom",
+  "effectif": 10000,
+  "site": "https://www.spiraxgroup.com",
+  "dirigeant": "Mr. Nimesh Balvir Patel B.Sc. (Group CEO & Executive Director)",
+  "resume_en": "Spirax Group plc provides thermal energy and fluid technology solutions in Europe, the Middle East, Africa, the Asia Pacific, and the Americas. It operates through three segments: Steam Thermal Solutions, Electric Thermal Solutions, and Watson-Marlow Fluid Technology Solutions. The company offers industrial and commercial steam systems, including condensate management, controls, and thermal energy management products and solutions for heating, curing, cooking, drying, cleaning, sterilizing, space heating, humidifying, vacuum packing, and producing hot water; electrical process heating and temperature management solutions, such as industrial heaters and systems, heat tracing, and various component technologies; and designs and manufactures peristaltic and niche pumps and associated fluid path technologies, including tubing, specialised filling systems and products for single use applications. The company serves food and beverage, pharmaceutical and biotechnology, oil and gas, chemical, power generation, healthcare, buildings, water and wastewater, semiconductor, transport, original equipment manufacturers machinery, and mining and precious metal processing industries. The company was formerly known as Spirax-Sarco Engineering plc and changed its name to Spirax Group PLC in June 2024. Spirax Group PLC was founded in 1888 and is headquartered in Cheltenham, the United Kingdom.",
+  "capitalisation": 5634315264,
+  "chiffre_affaires": 1744499968,
+  "ebitda": 386600000,
+  "resultat_net": 198200000,
+  "marge_nette": 0.11361,
+  "marge_operationnelle": 0.18148,
+  "croissance_ca": 0.051,
+  "croissance_bpa": 0.557,
+  "roe": 0.16620001,
+  "cours_ref": 7635.0,
+  "objectif": 8207.895,
+  "recommandation": "buy",
+  "nb_analystes": 19,
+  "dette_fp": 0.8678100000000001,
+  "per": 28.069853,
+  "per_prev": 20.972683,
+  "rendement_div": 0.00022129032,
+  "beta": 1.104,
+  "devise_comptes": "GBP"
+ }
+}

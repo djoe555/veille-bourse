@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Marks & Spencer",
+  "url": "https://fr.wikipedia.org/wiki/Marks_%26_Spencer",
+  "description_courte": "chaîne de magasins britannique",
+  "langue": "fr",
+  "resume": "Marks & Spencer plc (LSE : MKS), connu sous le nom de Marks & Spencer ou M&S, est une chaîne de magasins britannique populaire. C'est le premier vendeur de vêtements du pays quant au chiffre d'affaires et probablement la chaîne de magasins la plus emblématique du Royaume-Uni. M&S est également spécialisé dans la vente de nourriture et dans un troisième domaine : l'équipement d'intérieur. Cette branche est cependant moins développée que les deux précédentes.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Produits alimentaires Vêtements, produits d'hygiène et articles de la maison La commercialisation des produits est assurée au travers d'un réseau de 1 487 magasins implantés essentiellement au Royaume-Uni (1 043), et par le biais de sites Internet (données fin 2019) Plus de 90% du CA est réalisé au Royaume-Uni."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Department Stores",
+  "siege": "London, United Kingdom",
+  "effectif": 51405,
+  "site": "https://corporate.marksandspencer.com",
+  "dirigeant": "Mr. Stuart Barry Machin (CEO & Director)",
+  "resume_en": "Marks and Spencer Group plc operates various retail stores. It operates through Fashion, Home & Beauty; Food; International; and Ocado segments. The company offers womenswear, menswear, lingerie, kids wear, beauty, and home products through UK and ROI, retail stores, and online. It also provides meat, fish, protein deli and dairy; produce and floral; meals, frozen, and food on the move; core basket; beers, wines, and spirits; and impulse and events, and hospitality services. In addition, it operates international franchises; and provides banking services. The company also exports its products. The company was founded in 1884 and is based in London, the United Kingdom.",
+  "capitalisation": 8768874496,
+  "chiffre_affaires": 18499899392,
+  "ebitda": 1081900032,
+  "resultat_net": 519000000,
+  "marge_nette": 0.02805,
+  "marge_operationnelle": 0.03846,
+  "croissance_ca": 0.154,
+  "croissance_bpa": 41.0,
+  "roe": 0.16087,
+  "cours_ref": 423.8,
+  "objectif": 502.68402,
+  "recommandation": "buy",
+  "nb_analystes": 19,
+  "dette_fp": 1.02855,
+  "per": 16.952,
+  "per_prev": 11.685232,
+  "rendement_div": 0.00010270775,
+  "beta": 1.119,
+  "devise_comptes": "GBP"
+ }
+}

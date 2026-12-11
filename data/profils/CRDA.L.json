@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Croda International",
+  "url": "https://fr.wikipedia.org/wiki/Croda_International",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Croda International plc (LSE : CRDA) est une entreprise chimique créée en 1925 et basée à Snaith dans le Yorkshire de l'Est en Angleterre. Elle produit notamment des polymères additifs de lubrifiants (Croda Polymers Ltd.). La société est présente à la Bourse de Londres et fait partie de l'indice FTSE 100.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Specialty Chemicals",
+  "siege": "Goole, United Kingdom",
+  "effectif": 5954,
+  "site": "https://www.croda.com",
+  "dirigeant": "Mr. Stephen Edward Foots CBE (Group Chief Executive & Executive Director)",
+  "resume_en": "Croda International Plc engages in the consumer care, life science, and industrial specialty businesses in Europe, the Middle East, Africa, North America, Asia, and Latin America. The company offers consumer care products across beauty care, beauty actives, and home care products, as well as fragrances and flavours. It also provides biologics drug delivery, crop protection, and seed coating systems and enhancement technologies to improve germination. In addition, the company offers industrial specialties, including phase change materials; surfactants, such as emulsifiers, dispersants, wetting agents, detergents, and polymerics; and formulated textile and spin finishes. Croda International Plc was incorporated in 1925 and is headquartered in Goole, the United Kingdom.",
+  "chiffre_affaires": 1724099968,
+  "ebitda": 244800000,
+  "resultat_net": 79500000,
+  "marge_nette": 0.04611,
+  "marge_operationnelle": 0.07285,
+  "croissance_ca": 0.029,
+  "croissance_bpa": 0.285,
+  "roe": 0.03684,
+  "cours_ref": 3972.0,
+  "objectif": 4062.714,
+  "recommandation": "buy",
+  "nb_analystes": 14,
+  "dette_fp": 0.35786999999999997,
+  "per": 69.68421,
+  "per_prev": 22.358444,
+  "rendement_div": 0.00027468448,
+  "beta": 0.91,
+  "devise_comptes": "GBP"
+ }
+}

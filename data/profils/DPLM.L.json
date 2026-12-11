@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Industrial Distribution",
+  "siege": "London, United Kingdom",
+  "effectif": 4000,
+  "site": "https://www.diplomaplc.com",
+  "dirigeant": "Mr. Jonathan David Thomson (CEO & Director)",
+  "resume_en": "Diploma PLC, together with its subsidiaries, supplies specialized technical products and services in the United Kingdom, rest of Europe, the United States, and internationally. It operates through three business sectors: Controls, Seals, and Life Sciences. The Controls sector offers wire and cables, interconnect, specialty fasteners, specialty adhesive and industrial automation solutions for various applications. The Seals sector supplies sealing and fluid power products, gaskets, hoses and fittings, pumps and valves, and solutions for aftermarket repairs, original equipment manufacturing, and maintenance, repair and overhaul projects. The Life Sciences sector supplies and services equipment; provides consumables and instrumentation for surgery, diagnosis of disease, and critical care support; and supplies diagnostic and scientific technologies, surgical instruments, medical devices, endoscopes, patient monitoring equipment, specialist hospital supplies, and clinical nutrition. It serves public and private hospitals, clinics and diagnostics laboratories. Diploma PLC was incorporated in 1999 and is based in London, the United Kingdom.",
+  "capitalisation": 9655143424,
+  "chiffre_affaires": 1840300032,
+  "ebitda": 497600000,
+  "resultat_net": 258100000,
+  "marge_nette": 0.14025,
+  "marge_operationnelle": 0.22485,
+  "croissance_ca": 0.243,
+  "croissance_bpa": 0.77,
+  "roe": 0.23716,
+  "cours_ref": 7175.0,
+  "objectif": 8433.333,
+  "recommandation": "buy",
+  "nb_analystes": 18,
+  "dette_fp": 0.45216,
+  "per": 37.565445,
+  "per_prev": 24.714533,
+  "rendement_div": 9.0959664e-05,
+  "beta": 0.933,
+  "devise_comptes": "GBP"
+ }
+}

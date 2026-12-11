@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "RELX Group",
+  "url": "https://fr.wikipedia.org/wiki/RELX_Group",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "RELX (prononcé ril-x), est une multinationale britannique regroupant des pôles d'activités éditoriales professionnelles et de communication événementielle. Basée à Londres, fondée en 1993, cette société est née de la fusion de Reed International et de la société d'édition scientifique néerlandaise Elsevier, et est présente dans 40 pays. En 2025, le groupe est leader mondial de l'édition professionnelle. Elle est cotée sur les marchés financiers d'Amsterdam, Londres et New York (RELX) et fait partie de l'indice Euronext 100.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "RELX est présent sur trois secteurs d'activités : RELX Scientific, Technical & Medical : édition professionnelle et technique RELX Risk Solutions Group : information professionnelle et financière RX : organisation d'événements et salons professionnels (London Book Fair, Foire du Livre de Tokyo) sous les marques Reed Expositions et Reed MIDEM. Cette dernière activité a été abondamment critiquée par plusieurs éditeurs de revues scientifiques du groupe (dont The Lancet) lorsqu'elle concernait les salons d'armement. Reed Exhibitions a donc décidé d'abandonner ce secteur en 2007 ."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Business Services",
+  "siege": "London, United Kingdom",
+  "effectif": 37000,
+  "site": "https://www.relx.com",
+  "dirigeant": "Mr. Erik  Engstrom M.Sc Econ, M.Sc Eng., MBA (CEO & Executive Director)",
+  "resume_en": "RELX PLC, together with its subsidiaries, provides information-based analytics and decision tools for professional and business customers in North America, Europe, and internationally. It operates through four segments: Risk; Scientific, Technical & Medical; Legal; and Exhibitions. The Risk segment offers information-based analytics and decision tools that combine public and industry specific content with technology and algorithms to assist clients in evaluating and predicting risk, as well as a portfolio of commercial healthcare products. Its Scientific, Technical & Medical segment provides scientific and medical information and data sets for science and healthcare. The Legal segment provides legal, regulatory, and business information and analytics. Its Exhibitions segment combines digital tools and data to help customers connect in-person and online, discover new markets, source products, generate leads, and transact. The company was formerly known as Reed Elsevier PLC and changed its name to RELX PLC in July 2015. RELX PLC was incorporated in 1903 and is headquartered in London, the United Kingdom.",
+  "capitalisation": 56734777344,
+  "chiffre_affaires": 9720000512,
+  "ebitda": 3292000000,
+  "resultat_net": 2262000128,
+  "marge_nette": 0.23271999,
+  "marge_operationnelle": 0.31708,
+  "croissance_ca": 0.027,
+  "croissance_bpa": 0.243,
+  "roe": 1.31864,
+  "cours_ref": 3275.0,
+  "objectif": 3620.2942,
+  "recommandation": "buy",
+  "nb_analystes": 17,
+  "dette_fp": 7.09641,
+  "per": 26.2,
+  "per_prev": 20.82406,
+  "rendement_div": 0.00020678272,
+  "beta": 0.259,
+  "devise_comptes": "GBP"
+ }
+}

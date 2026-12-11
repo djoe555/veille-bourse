@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Galderma",
+  "url": "https://fr.wikipedia.org/wiki/Galderma",
+  "description_courte": "entreprise pharmaceutique suisse",
+  "langue": "fr",
+  "resume": "Galderma SA est une entreprise pharmaceutique suisse spécialisée dans les traitements dermatologiques, les produits de soins de la peau et la médecine esthétique. Créée en 1981, d’abord en tant que coentreprise entre Nestlé et L'Oréal, elle est détenue par un consortium d'investisseurs institutionnels privés depuis 2019. Galderma est dirigée par Flemming Ørnskov (ex-Shire), compte 40 filiales dans 100 pays et emploie plus de 4 600 personnes. La maison-mère est à Zoug en Suisse.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Galderma est spécialisé dans la recherche, le développement et la commercialisation de produits de soins de la peau et de traitements de soin esthétique. Les produits dermatologiques, sur prescription ou en vente libre, sont des hydratants, nettoyants, produits pour bébés, produits pour les peaux sensibles, qui répondent à des affections et maladies comme l’acné, l’eczéma, la rosacée, l’onychomycose, ou à des maladies plus complexes comme les troubles pigmentaires et le cancer de la peau. Ces activités sont organisées autour de trois pôles : esthétique, produits grand public et prescription."
+   },
+   {
+    "titre": "Produits grand public",
+    "texte": "Galderma met à disposition des produits en vente libre pour les consommateurs. Les principales marques sont Cetaphil, pour le soin de la peau et distribué dans plus de 70 pays, Benzac dans le traitement de l’acné et Alastin dans les soins de la peau."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Drug Manufacturers - Specialty & Generic",
+  "siege": "Zug, Switzerland",
+  "effectif": 7676,
+  "site": "https://www.galderma.com",
+  "dirigeant": "Dr. Flemming  Ornskov M.B.A., M.D., M.P.H. (CEO & Director)",
+  "resume_en": "Galderma Group AG operates as a dermatology company worldwide. The company delivers a science-based portfolio of brands and services for the dermatology market, including injectable aesthetics, dermatological skincare, and therapeutic dermatology. Its portfolio of flagship brands includes Azzalure, ALLUZIENCE, Dysport, Restylane, Restylane Skinboosters, Sculptra, Cetaphil, ALASTIN, Soolantra, Epiduo, Epiduo Forte, Differin, AKLIEF, Oracea, Metvix, NEMLUVIO, Relfydess, Benzac, and Loceryl in therapeutic dermatology. The company was founded in 1981 and is headquartered in Zug, Switzerland.",
+  "capitalisation": 44200964096,
+  "chiffre_affaires": 5922999808,
+  "ebitda": 1386000000,
+  "resultat_net": 863000000,
+  "marge_nette": 0.1457,
+  "marge_operationnelle": 0.19094999,
+  "croissance_ca": 0.277,
+  "croissance_bpa": 1.307,
+  "roe": 0.10825,
+  "cours_ref": 189.55,
+  "objectif": 219.78096,
+  "recommandation": "buy",
+  "nb_analystes": 17,
+  "dette_fp": 0.33061,
+  "per": 65.36207,
+  "per_prev": 34.372868,
+  "rendement_div": 0.0023028722,
+  "beta": -0.025,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Givaudan",
+  "url": "https://fr.wikipedia.org/wiki/Givaudan",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Givaudan (prononcé : [ʒivodɑ̃]) est un fabricant suisse d’arômes, de parfums et d’ingrédients actifs cosmétiques. En 2025, le groupe a réalisé un chiffre d’affaires de 7,4 milliards de francs suisses. Givaudan compte parmi les 30 plus grandes entreprises de Suisse en matière de capitalisation boursière et fait partie du Swiss Market Index avec une cotation primaire au SIX Swiss Exchange. L'entreprise Givaudan est connue pour la catastrophe de Seveso et celle du talc Morhange, responsable de dizaines de morts. Givaudan fait partie des sept membres réguliers de l'Association internationale du parfum (IFRA). La société est depuis 2007 la plus grande entreprise mondiale du secteur des arômes et de la parfumerie. Les principaux concurrents sont Firmenich, International Flavours and Fragrances et Symrise.",
+  "activites": [
+   {
+    "titre": "Produits",
+    "texte": "Les parfums et les arômes de la société sont développés pour les fabricants d'aliments et de boissons, et également utilisés dans les produits ménagers et de lessive, d’hygiène et dans la parfumerie fine. Les parfums et arômes de Givaudan sont généralement fabriqués sur mesure et vendus en vertu de conventions de confidentialité. Givaudan utilise ScentTrek, une technologie qui capture la composition chimique de l'odeur des plantes vivantes. La société est présente en Europe, Afrique, Moyen-Orient, Amérique du Nord, Amérique Latine et Asie Pacifique. En 2025, Givaudan a atteint un revenu de 7,4 milliards CHF."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Specialty Chemicals",
+  "siege": "Vernier, Switzerland",
+  "effectif": 17508,
+  "site": "https://www.givaudan.com",
+  "dirigeant": "Mr. Christian  Stammkoetter (Chief Executive Officer)",
+  "resume_en": "Givaudan SA engages in the manufacture, supply, and sale of fragrance, beauty, taste, and wellbeing products to the consumer goods industry. It operates in two divisions, Fragrance & Beauty, and Taste & Wellbeing. The Fragrance & Beauty division offers fine fragrances; consumer products, such as personal, home, fabric, and oral care; fragrance ingredients; and active beauty products. The Taste & Wellbeing division provides beverages, such as fizzy drinks, bottled waters, ready-to-drink juices, and alcoholic drinks; dairy and cheese products, including dairy drinks, yoghurt, ice cream, chilled desserts, cream cheese, and spreads; snacks; givaudan flavour ingredients; savory, and supplements and nutraceutical products; and biscuits, crackers, and cereals, as well as confectionery products, such as chewing gums, chocolates, and sweets. It operates in Switzerland, Europe, Africa, the Middle East, North America, Latin America, and the Asia Pacific. Givaudan SA was founded in 1796 and is headquartered in Vernier, Switzerland.",
+  "capitalisation": 38983852032,
+  "chiffre_affaires": 7407000064,
+  "ebitda": 1582000000,
+  "resultat_net": 954000000,
+  "marge_nette": 0.1288,
+  "marge_operationnelle": 0.17888,
+  "croissance_ca": -0.017,
+  "croissance_bpa": -0.2,
+  "roe": 0.22337,
+  "cours_ref": 4223.0,
+  "objectif": 3906.1528,
+  "recommandation": "buy",
+  "nb_analystes": 17,
+  "dette_fp": 1.10755,
+  "per": 41.119766,
+  "per_prev": 31.18828,
+  "rendement_div": 0.016905377,
+  "beta": 0.617,
+  "devise_comptes": "CHF"
+ }
+}

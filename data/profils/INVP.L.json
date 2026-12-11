@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Investec",
+  "url": "https://fr.wikipedia.org/wiki/Investec",
+  "description_courte": "banque anglo-sud-africaine",
+  "langue": "fr",
+  "resume": "Investec est un groupe bancaire et de gestion de patrimoine international anglo-sud-africain. Le groupe fournit une gamme de produits et services financiers à une clientèle en Europe, en Afrique australe et en Asie-Pacifique. Investec est doublement coté à la Bourse de Londres et à la Bourse de Johannesburg. Il fait partie de l'indice FTSE 250. Investec a été fondé en 1974 en tant que petite société de crédit-bail et de financement à Johannesburg, en Afrique du Sud, par Larry Nestadt, Errol Grolman et Ian Kantor. Le groupe s'est développé grâce à la croissance et aux acquisitions. Il a obtenu une licence bancaire en 1980 et a été coté pour la première fois à la JSE Securities Exchange en Afrique du Sud en 1986, après avoir fusionné avec Metboard, une société fiduciaire. En 1988, Investec Bank Limited a été restructuré en Investec Group Limited (\"IGL\"), donnant à Investec Management et au personnel le contrôle de la société. En 1990, Investec a acquis la société de gestion immobilière I. Kuper & Company (Pty) Limited, Corporate Merchant Bank Limited (anciennement Hill Samuel Merchant Bank Limited) et la société de financement du commerce Reichmans Limited. Investec est entré sur le marché britannique en 1992, en acquérant Allied Trust Bank Limited (« ATB »), basée à Londres, sa première acquisition internationale.",
+  "activites": [
+   {
+    "titre": "Produits et structure divisionnaire",
+    "texte": "Investec se compose de deux domaines d'activité, à savoir: la richesse, et l'investissement et la banque. Ses divisions bancaires spécialisées comprennent la banque privée, pour les particuliers fortunés et à revenu élevé, et la banque d'entreprise et d'investissement, fournissant des services de prêt, de banque transactionnelle, de trésorerie et de négociation, de conseil et d'investissement."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Capital Markets",
+  "siege": "Sandton, South Africa",
+  "effectif": 7834,
+  "site": "https://www.investec.com",
+  "dirigeant": "Mr. Fani  Titi B.Sc., BSc (Hons), M.A., M.B.A. (Group CEO & Executive Director)",
+  "resume_en": "Investec Group provides various financial products and services in South Africa, the United Kingdom, and internationally. It operates through four segments: Wealth & Investment, Private Banking, Corporate and Investment Banking and Other, and Group Investments. The Wealth & Investment segment offers wealth management and investment services to high-net-worth individuals, families, charities, and trusts. The Private Banking segment provides lending solutions, transactional banking, savings, bespoke foreign exchange, property finance, leverage finance, travel, insurance, legacy services, investments, trading, and offshore banking. The Corporate and Investment Banking segment delivers lending, advisory, and risk management services to corporate clients, private companies, private equity, listed companies, state-owned enterprises, public sector bodies, institutions, and intermediaries, including central treasury, and liability management. The Group Investments segment manages assets separated from core banking activities, including franchise businesses and standalone asset values. The company offers insurance solutions comprising severe illness, disability, life, mortgage and income protection, and business overloads. It also offers business banking solutions, such as trade and debtor, asset and leverage, structured property, technology asset, supply chain, and medical practice financing services, as well as financing for corporate and private equity firms.",
+  "capitalisation": 3449526016,
+  "chiffre_affaires": 2206553088,
+  "resultat_net": 664084992,
+  "marge_nette": 0.33361998,
+  "marge_operationnelle": 0.42886,
+  "croissance_ca": 0.08,
+  "croissance_bpa": 0.049,
+  "roe": 0.121070005,
+  "cours_ref": 550.5,
+  "objectif": 721.675,
+  "recommandation": "strong_buy",
+  "nb_analystes": 4,
+  "per": 6.968354,
+  "per_prev": 5.7892523,
+  "rendement_div": 0.0007168142,
+  "beta": 0.477,
+  "devise_comptes": "GBP"
+ }
+}

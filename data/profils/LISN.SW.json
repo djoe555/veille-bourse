@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Lindt & Sprüngli",
+  "url": "https://fr.wikipedia.org/wiki/Lindt_%26_Spr%C3%BCngli",
+  "description_courte": "fabricant de chocolat suisse",
+  "langue": "fr",
+  "resume": "Lindt & Sprüngli AG est un fabricant de chocolat ayant son siège social à Kilchberg dans le canton de Zurich en Suisse. Aujourd'hui le groupe dispose de ses propres sites de production en Suisse, en Allemagne, en France, en Italie, aux États-Unis et en Autriche.",
+  "activites": [
+   {
+    "titre": "Produits",
+    "texte": "Lindt & Sprüngli confectionne des plaques de chocolat (dont Lindt Classique, Lindt Noisettes, Lindt Double Lait et Lindt Double Lait Müesli) mais aussi des pralines."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Confectioners",
+  "siege": "Kilchberg, Switzerland",
+  "effectif": 12738,
+  "site": "https://www.lindt-spruengli.com",
+  "dirigeant": "Dr. Dieter  Weisskopf Ph.D. (Interim CEO & Vice-Chair of the Board)",
+  "resume_en": "Chocoladefabriken Lindt & Sprüngli AG, together with its subsidiaries, engages in the development, manufacture, and sale of chocolate products worldwide. The company sells its products under the Lindt, Ghirardelli, Russell Stover, Whitman's, Caffarel, Hofbauer and Küfferle, and Pangburn's, Gold Bunny, and Lindor brands. It serves customers through a network of distributors, as well as through own stores. The company was founded in 1845 and is headquartered in Kilchberg, Switzerland.",
+  "capitalisation": 91457200128,
+  "chiffre_affaires": 5946599936,
+  "ebitda": 1175699968,
+  "resultat_net": 730499968,
+  "marge_nette": 0.12284,
+  "marge_operationnelle": 0.16497,
+  "croissance_ca": -0.002,
+  "croissance_bpa": 0.041,
+  "roe": 0.15943,
+  "cours_ref": 84200.0,
+  "objectif": 91525.0,
+  "recommandation": "hold",
+  "nb_analystes": 16,
+  "dette_fp": 0.42024,
+  "per": 26.560843,
+  "per_prev": 25.178276,
+  "rendement_div": 0.021251475,
+  "beta": 0.497,
+  "devise_comptes": "CHF"
+ }
+}

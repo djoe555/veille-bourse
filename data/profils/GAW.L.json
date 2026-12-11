@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Games Workshop",
+  "url": "https://fr.wikipedia.org/wiki/Games_Workshop",
+  "description_courte": "entreprise britannique fabriquant des jeux de figurines",
+  "langue": "fr",
+  "resume": "Games Workshop (souvent abrégé en GW) est une entreprise d'origine anglaise spécialisée dans la création de figurines. La société édite principalement des wargames futuristes ou médiévaux fantastiques en utilisant ses propres figurines, à l'image de Warhammer, Warmaster, Mordheim et Blood Bowl pour le fantastique, et Warhammer 40,000, Epic, Inquisitor, Necromunda, Battlefleet Gothic et Gorkamorka pour le futuriste. Dans les années 1980, la société publiait également des wargames, des jeux de rôles et des jeux de plateau avec ou sans figurines dans différents univers, mais s'est recentrée sur ses gammes Warhammer et Warhammer 40000 depuis le début des années 1990. La société édite aussi Le Seigneur des anneaux : le jeu de bataille, sur l'idée d'un jeu de figurines basé sur les livres et les films du Seigneur des anneaux de J. R. R. Tolkien. Games Workshop publie par ailleurs le magazine spécialisé White Dwarf, qui est intégralement consacré aux principaux jeux de la société (Warhammer, Warhammer 40,000 et Le Seigneur des anneaux : le jeu de bataille) ainsi que quatre autres magazines plus spécialisés : Battlefleet Gothic Magazine (sur Battlefleet Gothic), Exterminatus Magazine (sur Inquisitor), Warmaster Magazine (sur Warmaster) et Fanatic Magazine (sur les jeux spécialisés de l'entreprise en général).",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Leisure",
+  "siege": "Nottingham, United Kingdom",
+  "effectif": 3321,
+  "site": "https://investor.games-workshop.com",
+  "dirigeant": "Mr. Kevin Derek Rountree C.M.A. (CEO & Executive Director)",
+  "resume_en": "Games Workshop Group PLC, together with its subsidiaries, engages in the design, manufacture, distribution, and sale of fantasy miniature figures and games in the United Kingdom, Continental Europe, North America, Australia, New Zealand, Asia, and internationally. The company operates in two segments, Core and Licensing. It offers games under the Warhammer 40,000; Warhammer: The Horus Heresy; Warhammer: The Old World; Warhammer: Age of Sigmar; and Necromunda and Blood Bowl brand names, as well as has a licensed property for the Lord of the Rings. The company also publishes short stories, audio dramas, full length novels, and audio books under the Black Library name. In addition, it engages in the magazine newsstand business; and grants licences to third parties for the development of video games, PC games, media, and other products. The company sells its products through its own retail stores, third party independent retailers, and online stores. The company was incorporated in 1991 and is headquartered in Nottingham, the United Kingdom.",
+  "capitalisation": 4867106304,
+  "chiffre_affaires": 659699968,
+  "ebitda": 292300000,
+  "resultat_net": 206000000,
+  "marge_nette": 0.31226,
+  "marge_operationnelle": 0.41686,
+  "croissance_ca": 0.03,
+  "croissance_bpa": -0.006,
+  "roe": 0.66872,
+  "cours_ref": 14710.0,
+  "objectif": 22075.0,
+  "recommandation": "buy",
+  "nb_analystes": 2,
+  "dette_fp": 0.16701,
+  "per": 26.409336,
+  "per_prev": 22.519041,
+  "rendement_div": 0.00032616005,
+  "beta": 0.889,
+  "devise_comptes": "GBP"
+ }
+}

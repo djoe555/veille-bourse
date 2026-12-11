@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Standard Chartered",
+  "url": "https://fr.wikipedia.org/wiki/Standard_Chartered",
+  "description_courte": "banque britannique",
+  "langue": "fr",
+  "resume": "Standard Chartered est une banque britannique fondée en 1853, dont le siège social est à Londres. Elle est cotée sur l’indice FTSE 100 de la bourse de Londres et figure parmi les 30 plus grosses capitalisations boursières britanniques. Bien que fondée en Grande-Bretagne, la banque a très peu de clients au Royaume-Uni.Standard Chartered est le 1er groupe bancaire dans les pays émergents. Standard Chartered exerce ses activités dans le monde entier, principalement en Asie-Pacifique (environ 65 %), ainsi qu'en Europe (25 %) et en Afrique (10 %). 30 % de ses bénéfices provenaient de Hong Kong en 2004.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Banque de financement, d'investissement et de marché : financement du commerce, crédits syndiqués, vente de produits structurés, gestion de trésorerie et de taux, compensation et conservation de titres, gestion de fonds. Banque de détail : vente de produits et de services bancaires classiques, émission de cartes de crédit, crédits à la consommation et immobiliers, crédits aux PME, banque en ligne. Banque commerciale. Banque privée."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Diversified",
+  "siege": "London, United Kingdom",
+  "effectif": 81514,
+  "site": "https://www.sc.com",
+  "dirigeant": "Mr. William Thomas Winters CBE (Group Chief Executive & Executive Director)",
+  "resume_en": "Standard Chartered PLC, together with its subsidiaries, provides various banking products and services in Asia, Africa, the Middle East, Europe, and the Americas. The company operates in three segments: Corporate & Investment Banking, Wealth & Retail Banking, and Ventures. It offers retail products, such as deposits, mortgages, credit cards, and personal loans; wealth management products and services that include investments, portfolio management, bancassurance, and wealth advice; and transaction banking services, such as cash management, working capital, trade financing, securities and prime services, and payments and liquidity products. The company also provides mergers and acquisitions, leveraged and acquisition finance, infrastructure and development finance, fund finance, and transportation and sustainable finance solutions. In addition, it offers international banking, private banking, priority banking, wealth solutions, financing for SMEs, and Islamic banking products. Further, the company provides financial markets products and services that comprise financing and investment ideas; risk management and investment solutions; foreign exchange, rates, credit, and structured products; capital raising solutions; and sales and structuring, as well as digital banking solutions. It serves financial institutions, governments, banks, investors, corporations, small to medium-sized businesses, and individuals.",
+  "capitalisation": 41977982976,
+  "chiffre_affaires": 21622999040,
+  "resultat_net": 5336999936,
+  "marge_nette": 0.27221,
+  "marge_operationnelle": 0.37331,
+  "croissance_ca": 0.156,
+  "croissance_bpa": 0.55,
+  "roe": 0.10896,
+  "cours_ref": 1948.5,
+  "objectif": 2547.387,
+  "recommandation": "buy",
+  "nb_analystes": 14,
+  "per": 11.134286,
+  "per_prev": 9.324025,
+  "rendement_div": 0.00035159235,
+  "beta": 0.513,
+  "devise_comptes": "USD"
+ }
+}

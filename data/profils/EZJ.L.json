@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "EasyJet",
+  "url": "https://fr.wikipedia.org/wiki/EasyJet",
+  "description_courte": "compagnie aérienne à bas prix britannique",
+  "langue": "fr",
+  "resume": "EasyJet est une compagnie aérienne à bas prix britannique. Au 1er juillet 2015, elle est la deuxième compagnie européenne en nombre de passagers transportés après Ryanair. Son nom officiel est easyJet Airline Company PLC. Elle appartient en partie à Stelios Haji-Ioannou à travers sa participation à Easygroup, une entreprise immatriculée à Jersey. Il s'agit d'une société de plus de 10 000 employés qui est lancée le 10 novembre 1995, grâce à un prêt de cinq millions de livres du père de Stelios Haji-Ioannou, un armateur chypriote. Cotée à la Bourse de Londres, elle fait partie de l'indice FTSE 100. Son siège social est situé à l'aéroport de Londres-Luton, dans le hangar H89. En mars 2024, easyJet opère plus de 1 015 routes desservant 156 aéroports dans 34 pays. Sa flotte se compose à cette même date de 400 avions de la famille des Airbus A319, A320 et A321. La compagnie commence à accueillir de nouveaux avions A320neo et A321neo, avec une commande à Airbus qui devrait porter la flotte à 157 nouveaux appareils de cette gamme. Ces avions consomment 15 % de carburant en moins et permettent de réduire l'empreinte carbone par passager. Le 14 juillet 2017, la marque annonce la création d'une nouvelle société basée à Vienne en Autriche, pour continuer à bénéficier des avantages liés à la libre circulation entre les pays de l'Union européenne malgré le Brexit.",
+  "activites": [
+   {
+    "titre": "Services",
+    "texte": "EasyJet est une compagnie à bas coût avec une stratégie du « tout à la carte », à l'opposé du « tout inclus » de certaines autres compagnies. Concrètement, alors que chez d'autres compagnies des services tels que le bagage en soute, la restauration à bord ou la modification du billet sont inclus dans le prix du billet, easyJet a choisi de simplifier son offre et de proposer au client de payer individuellement chaque service. Ceci permet à la compagnie de réduire les coûts et d'offrir des prix d'appel attractifs. Néanmoins, afin d’affronter la concurrence, easyJet met en place en 2012 une nouvelle gamme tarifaire plus inclusive."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Airlines",
+  "siege": "Luton, United Kingdom",
+  "site": "https://www.easyjet.com",
+  "dirigeant": "Mr. Alistair Kenton Jarvis (CEO, Member of the Management Board & Director)",
+  "resume_en": "easyJet plc operates as a low-cost airline carrier in Europe. The company engages in the development of building projects; financing and insurance business; and tour operator activities, as well as provides holiday packages. It also offers heavy base maintenance and air transport services. easyJet plc was founded in 1995 and is headquartered in Luton, the United Kingdom.",
+  "capitalisation": 5181851648,
+  "chiffre_affaires": 10737000448,
+  "ebitda": 341000000,
+  "resultat_net": 20000000,
+  "marge_nette": 0.0018600001,
+  "marge_operationnelle": 0.00624,
+  "croissance_ca": 0.032,
+  "croissance_bpa": -0.497,
+  "roe": 0.00537,
+  "cours_ref": 693.2,
+  "objectif": 671.786,
+  "recommandation": "hold",
+  "nb_analystes": 14,
+  "dette_fp": 0.71797,
+  "per": 231.06668,
+  "per_prev": 11.377737,
+  "rendement_div": 0.0,
+  "beta": 1.599,
+  "devise_comptes": "GBP"
+ }
+}

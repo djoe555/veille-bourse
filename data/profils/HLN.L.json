@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Haleon",
+  "url": "https://fr.wikipedia.org/wiki/Haleon",
+  "description_courte": "entreprise",
+  "langue": "fr",
+  "resume": "Haleon plc est une société multinationale britannique de soins de santé grand public dont le siège est à Weybridge, en Angleterre. Il s'agit de l'une des plus grandes entreprises de soins de santé grand public au monde, avec des marques telles que le dentifrice Sensodyne, les analgésiques Panadol et Advil, les vitamines Centrum, ou encore les anti-inflammatoires Voltaren. La société est un leader mondial des médicaments en vente libre avec une part de marché de 7,3 %. Haleon est créée le 18 juillet 2022 en tant que société dérivée de GSK. Pour son entrée à la bourse de Londres ce jour-là, la valorisation de la société s'élève à 35 milliards d'euros. David Lewis est président et Brian McNamara PDG. Haleon est cotée à la Bourse de Londres et fait partie du FTSE 100, avec une cotation secondaire à la Bourse de New York. Les ventes annuelles s'élèvent à environ 10 milliards de livres sterling sur 120 marchés en 2020.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Drug Manufacturers - Specialty & Generic",
+  "siege": "Weybridge, United Kingdom",
+  "effectif": 24535,
+  "site": "https://www.haleon.com",
+  "dirigeant": "Mr. Brian James McNamara (CEO & Executive Director)",
+  "resume_en": "Haleon plc, together with its subsidiaries, engages in the research, development, manufacture, and sale of various consumer healthcare products in North America, Europe, the Middle East, Africa, Latin America, and the Asia Pacific. The company offers oral health products, such as toothpastes, mouth washes, and denture care products under the Sensodyne, Polident, Parodontax, and Biotene brands; and vitamins, minerals, and supplements under Centrum, Emergen-C, Caltrate brands. It also provides various over-the-counter products comprising nasal drops, and cold, flu, and allergy relief products under Theraflu, and Flonase brands for respiratory issues; and pain relief products under Voltaren, Panadol, and Advil brands; and antacids and antihistamine products under TUMS, ENO, and Fenistil brands for digestive health and other issues. Haleon plc has a collaboration agreement with Microsoft to scale digital, data and AI capabilities across the business and accelerate delivery of its global win as one strategy. Haleon plc was formerly known as DRVW 2022 plc and changed its name to Haleon plc in February 2022. The company was founded in 1715 and is headquartered in Weybridge, the United Kingdom.",
+  "capitalisation": 31630315520,
+  "chiffre_affaires": 11152000000,
+  "ebitda": 2848000000,
+  "resultat_net": 1623000064,
+  "marge_nette": 0.14553,
+  "marge_operationnelle": 0.23476,
+  "croissance_ca": 0.022,
+  "croissance_bpa": -0.045,
+  "roe": 0.100930005,
+  "cours_ref": 361.8,
+  "objectif": 376.529,
+  "recommandation": "buy",
+  "nb_analystes": 17,
+  "dette_fp": 0.50195,
+  "per": 20.099998,
+  "per_prev": 16.276035,
+  "rendement_div": 0.00020188052,
+  "beta": 0.233,
+  "devise_comptes": "GBP"
+ }
+}

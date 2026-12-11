@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Compass Group",
+  "url": "https://fr.wikipedia.org/wiki/Compass_Group",
+  "description_courte": "société",
+  "langue": "fr",
+  "resume": "Compass Group PLC est une entreprise britannique de restauration sous contrat. Elle exerce son activité dans près de 50 pays.",
+  "activites": [
+   {
+    "titre": "Filiales",
+    "texte": "Afrique du Sud : Compass Group Southern Africa (Pty) Ltd (75%) et Supercare Services Group (Proprietary) Limited (75%) Allemagne : Compass Group Deutschland GmbH, Medirest GmbH & Co OHG, Eurest Deutschland GmbH, Eurest Services GmbH et Food Affairs GmbH Australie : Compass Group (Australia) Pty Limited Brésil : GRSA Serviços e Alimentação Ltda Canada : Compass Group Canada Ltd (Groupe Compass Canada Ltée) Espagne : Compass Group Holdings Spain, S.L. et Eurest Colectividades S.L. États-Unis : Bon Appétit Management Company, Compass Group USA Investments Inc., Compass Group USA, Inc., Crothall Services Group, Flik International Corp., Foodbuy LLC, Levy Restaurants LP, Morrison Management Specialists Inc., Restaurant Associates Corp. et Wolfgang Puck Catering and Events, LLC (90%) France : Compass Group France Holdings SAS et Compass Group France SAS Italie : Compass Group Italia S.P.A."
+   },
+   {
+    "titre": "Principales marques",
+    "texte": "Le groupe décline ses activités en cinq marchés, chacun possédant ses propres marques (parfois en coentreprise). Entreprises et industries : Eurest, Baxter & Platts, Everson Hewett, Quadrant, Shaw Catering, Summit Catering. Restauration gastronomique : Restaurant Associates, Roux Fine Dining, Leith’s, Flik (USA), the Patina Group, Rosell (LU). Marchés spécifiques : Éducation : Scolarest, Chartwells ; Santé et maisons de retraites : Medirest, Morrison (USA), Crothall (USA), Clinic Catering Services (Allemagne), Novelia (LU); Service de nettoyage : Innoclean (LU). Sports et loisirs : All Leisure, Letheby & Christopher, Payne & Gunter, Circadia, Leith’s, Milburns, P&C Morris, Langston Scott, Peter Parfitt, Keith Prowse, FMC, Leisure Support Services, Levy Restaurants (USA et France). Distribution automatique : Canteen Vending (USA), Automat'Services (Luxembourg)."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Restaurants",
+  "siege": "Chertsey, United Kingdom",
+  "effectif": 600000,
+  "site": "https://www.compass-group.com",
+  "dirigeant": "Mr. Dominic William Blakemore (Group CEO & Director)",
+  "resume_en": "Compass Group PLC provides food and support services in North America and internationally. The company offers support services, such as cleaning in hospitals; reception services at corporate headquarters; managing remote camps; grounds and facilities services at schools and universities; insurance brokerage services; and others. It serves business and industry; healthcare and senior living; education; sports and leisure; and defense, offshore, and remote sectors. The company was founded in 1941 and is based in Chertsey, the United Kingdom.",
+  "capitalisation": 61853622272,
+  "chiffre_affaires": 50847997952,
+  "ebitda": 4103000064,
+  "resultat_net": 2247000064,
+  "marge_nette": 0.04419,
+  "marge_operationnelle": 0.06692,
+  "croissance_ca": 0.101,
+  "croissance_bpa": 0.236,
+  "roe": 0.27233,
+  "cours_ref": 36.33,
+  "objectif": 40.03684,
+  "recommandation": "buy",
+  "nb_analystes": 19,
+  "dette_fp": 0.93824,
+  "per": 27.522728,
+  "per_prev": 20.345419,
+  "rendement_div": 0.020179985,
+  "beta": 0.589,
+  "devise_comptes": "USD"
+ }
+}

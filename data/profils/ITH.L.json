@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Ithaca Energy",
+  "url": "https://en.wikipedia.org/wiki/Ithaca_Energy",
+  "description_courte": "British oil and gas company",
+  "langue": "en",
+  "resume": "Ithaca Energy plc is a British oil and gas company operating in the North Sea. Headquartered in Aberdeen, Scotland, it is listed on the London Stock Exchange, is a constituent of the FTSE 100 Index and is a subsidiary of the Israeli-owned Delek Group.",
+  "activites": [
+   {
+    "titre": "Operations",
+    "texte": "Ithaca Energy's core business is the exploration, development, and production of hydrocarbons in the UK Continental Shelf. Its portfolio comprises a mix of operated and non-operated assets, spread across the Northern and Central North Sea, as well as West of Shetland. The company's asset base includes interests in several key fields, such as the Greater Stella Area. The company has a 20% stake in the non-operating Rosebank oil and gas field and 70% stake in the operating Cambo oil field."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas E&P",
+  "siege": "London, United Kingdom",
+  "effectif": 658,
+  "site": "https://www.ithacaenergy.com",
+  "dirigeant": "Mr. Luciano Maria Vasques (CEO & Director)",
+  "resume_en": "Ithaca Energy plc, together with its subsidiaries, engages in the development and production of oil and gas in the North Sea. It owns a portfolio of assets located in the Northern, Central, and Southern North Sea, as well as West of Shetland and the Moray Firth areas of the UK Continental Shelf. The company was formerly known as Delek North Sea Limited and changed its name to Ithaca Energy plc in October 2022. The company was incorporated in 2004 and is based in London, the United Kingdom. Ithaca Energy plc operates as a subsidiary of DKL Energy Limited.",
+  "capitalisation": 4001053952,
+  "chiffre_affaires": 3369799936,
+  "ebitda": 2154299904,
+  "resultat_net": 299400000,
+  "marge_nette": 0.08885,
+  "marge_operationnelle": 0.35394,
+  "croissance_ca": 0.265,
+  "croissance_bpa": 0.407,
+  "roe": 0.12635,
+  "cours_ref": 242.4,
+  "objectif": 306.57797,
+  "recommandation": "buy",
+  "nb_analystes": 9,
+  "dette_fp": 0.83248,
+  "per": 20.2,
+  "per_prev": 12.727876,
+  "rendement_div": 0.0004934747,
+  "beta": 0.447,
+  "devise_comptes": "USD"
+ }
+}

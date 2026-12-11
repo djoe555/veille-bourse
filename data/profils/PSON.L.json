@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Pearson (maison d'édition)",
+  "url": "https://fr.wikipedia.org/wiki/Pearson_(maison_d%27%C3%A9dition)",
+  "description_courte": "maison d'édition britannique",
+  "langue": "fr",
+  "resume": "Pearson PLC est un groupe éditorial spécialisé dans l'édition éducative basé à Londres au Royaume-Uni. Société en holding coté en bourse, ce groupe est à ce jour l'un des trois premiers conglomérat d'édition mondiaux, avec RELX Group et Thomson Reuters. C'est le plus important éditeur de livres en Europe, mais également en Grande-Bretagne, en Inde, en Australie et en Nouvelle-Zélande, et le deuxième aux États-Unis et au Canada.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Communication Services",
+  "industrie": "Publishing",
+  "siege": "London, United Kingdom",
+  "effectif": 13665,
+  "site": "https://plc.pearson.com",
+  "dirigeant": "Mr. Omar Paul Abbosh (CEO &  Executive Director)",
+  "resume_en": "Pearson plc provides educational courseware, assessments, and services in the United Kingdom, the United States, Canada, the Asia Pacific, other European countries, and internationally. It operates through five segments: Assessment & Qualifications, Virtual Learning, English Language Learning, Enterprise Learning & Skills, and Higher Education. The Assessment & Qualifications segment offers pearson professional assessments, US student assessment, clinical assessment, UK GCSE, and A levels and international academic qualifications and associated courseware, including the English-speaking Canadian and Australian K-12 businesses, and PDR. The Virtual Learning segment provides virtual schools and online program management. The English Language Learning segment offers Pearson test of English, institutional courseware, and English online solutions. The Enterprise Learning & Skills segment provides vocational qualifications, GED, TalentLens, Faethm, Credly, Pearson College, and Enterprise content and training. The Higher Education segment engages in the US, Canadian, and international higher education courseware businesses. Pearson plc was founded in 1844 and is headquartered in London, the United Kingdom.",
+  "capitalisation": 7591981056,
+  "chiffre_affaires": 3633999872,
+  "ebitda": 604000000,
+  "resultat_net": 319000000,
+  "marge_nette": 0.08778,
+  "marge_operationnelle": 0.14117,
+  "croissance_ca": 0.033,
+  "croissance_bpa": -0.029,
+  "roe": 0.09161,
+  "cours_ref": 1263.0,
+  "objectif": 1288.0,
+  "recommandation": "hold",
+  "nb_analystes": 10,
+  "dette_fp": 0.5242600000000001,
+  "per": 25.26,
+  "per_prev": 16.079544,
+  "rendement_div": 0.00019684738,
+  "beta": -0.039,
+  "devise_comptes": "GBP"
+ }
+}

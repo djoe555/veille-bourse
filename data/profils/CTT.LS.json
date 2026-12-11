@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "CTT Correios",
+  "url": "https://fr.wikipedia.org/wiki/CTT_Correios",
+  "description_courte": "service postal national du Portugal",
+  "langue": "fr",
+  "resume": "CTT Correios de Portugal, plus couramment appelé CTT Correios ou CTT (pour Correios, Telégrafos e Telefones), est l'opérateur postal national du Portugal.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Integrated Freight & Logistics",
+  "siege": "Lisbon, Portugal",
+  "effectif": 11946,
+  "site": "https://www.ctt.pt",
+  "dirigeant": "Mr. Guy Patrick Guimarães de Goyri Pacheco (CEO & Executive Director)",
+  "resume_en": "CTT - Correios De Portugal, S.A., together with its subsidiaries, engages in reference postal business in Portugal and internationally. The company operates through three segments: E-Commerce Solutions, Mail and Services, and Banco CTT. It is involved in consulting, outsource process management, and contact center operations; courier services, urgent mail transport, express mail, and delivery of goods; distribution of advertising mail; payment services; and provision of various banking products and services. The company was founded in 1520 and is headquartered in Lisbon, Portugal.",
+  "capitalisation": 662879232,
+  "chiffre_affaires": 1401603328,
+  "ebitda": 132483728,
+  "resultat_net": 37637188,
+  "marge_nette": 0.02685,
+  "marge_operationnelle": 0.09069,
+  "croissance_ca": 0.021,
+  "croissance_bpa": -0.375,
+  "roe": 0.12007,
+  "cours_ref": 5.155,
+  "objectif": 7.23,
+  "recommandation": "buy",
+  "nb_analystes": 5,
+  "dette_fp": 1.37371,
+  "per": 18.410715,
+  "per_prev": 10.24179,
+  "rendement_div": 0.037401576,
+  "beta": 0.913,
+  "devise_comptes": "EUR"
+ }
+}

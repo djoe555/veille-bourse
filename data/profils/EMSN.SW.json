@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Ems-Chemie",
+  "url": "https://fr.wikipedia.org/wiki/Ems-Chemie",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Ems-Chemie est une entreprise suisse active dans le secteur de la chimie, fabricant de matières plastiques spéciales.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Ems-Chemie fabrique et commercialise des produits chimiques à destination des secteurs de l'automobile, du textile et du transport : polymères de performance, des produits de chimie fine, des revêtements et des produits d'étanchéité."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Specialty Chemicals",
+  "siege": "Domat/Ems, Switzerland",
+  "effectif": 2617,
+  "site": "https://www.ems-group.com",
+  "dirigeant": "Ms. Magdalena  Martullo-Blocher (Vice-Chairman, CEO & Member of Executive Management)",
+  "resume_en": "EMS-CHEMIE HOLDING AG engages in the polymers and specialty chemicals businesses in the Americas, Europe, Asia, and internationally. The company manufactures and sells polymers, such as polyamide granulates used in automotive and construction applications in the electro and electronics, optics, and other industrial sectors, as well as offers feasibility studies, design, prototypes, component testing, and mould optimization services. It also offers bonding, coating, sealing, and damping services for the automotive industry; and develops and produces fibers, bonding agents, fusible adhesives, and adhesive yarns for technical and textile applications, powder coatings, and reactive diluents. The company was founded in 1936 and is based in Domat/Ems, Switzerland.",
+  "capitalisation": 18652749824,
+  "chiffre_affaires": 1940128000,
+  "ebitda": 628995008,
+  "resultat_net": 474351008,
+  "marge_nette": 0.24449,
+  "marge_operationnelle": 0.29934,
+  "croissance_ca": -0.009,
+  "croissance_bpa": 0.031,
+  "roe": 0.22711,
+  "cours_ref": 797.5,
+  "objectif": 775.0,
+  "recommandation": "underperform",
+  "nb_analystes": 7,
+  "dette_fp": 0.01512,
+  "per": 39.324455,
+  "per_prev": 34.60469,
+  "rendement_div": 0.017975459,
+  "beta": 0.757,
+  "devise_comptes": "CHF"
+ }
+}

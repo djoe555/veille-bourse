@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Kingfisher (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Kingfisher_(entreprise)",
+  "description_courte": "entreprise anglaise",
+  "langue": "fr",
+  "resume": "Kingfisher est une entreprise anglaise de commerce de détail spécialisée dans le bricolage fondée en 1982 par Sir Geoffrey Mulcahy. Le siège social du groupe est basé à Paddington, un quartier du centre de Londres situé dans l'arrondissement de la cité de Westminster.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Kingfisher possède en 2025, près de 2000 magasins en Europe et en Turquie 312 magasins sous l'enseigne B&Q, dont 304 au Royaume-Uni et 8 en Irlande, avec des corners TradePoint 184 magasins sous l'enseigne Castorama, dont 94 en France et 90 en Pologne 157 magasins sous l'enseigne Brico Dépôt, dont 124 en France, 28 en Espagne, 3 au Portugal et 2 en Pologne 968 magasins sous l'enseigne Screwfix, dont 911 au Royaume-Uni, 35 en Irlande et 22 en France 375 magasins sous l'enseigne Koçtas en Turquie Le groupe disposait de magasins sous l'enseigne Castorama en Russie jusqu'en 2020, et sous l'enseigne Brico Dépôt en Roumanie jusqu'en 2025."
+   },
+   {
+    "titre": "Activités en France",
+    "texte": "Kingfisher est présent en France via les enseignes Brico Dépôt, Castorama et Screwfix. En 2025, le parc est constitué de 240 magasins (94 Castorama, 124 Brico Dépôt et 22 Screwfix). Kingfisher a comme principaux concurrents : le groupe ADEO, avec ses enseignes Leroy Merlin, Bricoman et Weldom ; le groupe Mr Bricolage, possédant les enseignes Mr Bricolage, Les Briconautes et Catena ; ainsi que Bricomarché, du groupement des mousquetaires. En 2011, Kingfisher est premier en termes de parts de marché avec 34 %, devant ADEO avec 32 %. En 2019, Kingfisher est deuxième à 32% contre 44% des parts de marché pour ADEO. En 2024 la tendance continue avec 50% des parts de marché des grandes surfaces bricolage pour ADEO contre 25% pour Kingfisher. Le 13 février 2018, Kingfisher annonce la suppression de 409 postes chez Castorama et chez Brico Dépôt. Le siège de Castorama sera aussi touché."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Home Improvement Retail",
+  "siege": "London, United Kingdom",
+  "effectif": 69720,
+  "site": "https://www.kingfisher.com",
+  "dirigeant": "Mr. Thierry Dominique Gerard Garnier (CEO & Executive Director)",
+  "resume_en": "Kingfisher plc, together with its subsidiaries, supplies home improvement products and services in the United Kingdom, Ireland, France, Poland, and internationally. The company operates retail stores under the B&Q, Castorama, Brico Dépôt, Screwfix, TradePoint, and Koçtas brand names. It sells its products to consumers and trade professionals through stores and e-commerce channels. Kingfisher plc was incorporated in 1982 and is based in London, the United Kingdom.",
+  "capitalisation": 5938837504,
+  "chiffre_affaires": 12997999616,
+  "ebitda": 1044000000,
+  "resultat_net": 298000000,
+  "marge_nette": 0.02293,
+  "marge_operationnelle": 0.0537,
+  "croissance_ca": 0.008,
+  "croissance_bpa": 0.288,
+  "roe": 0.04774,
+  "cours_ref": 366.2,
+  "objectif": 354.778,
+  "recommandation": "hold",
+  "nb_analystes": 18,
+  "dette_fp": 0.38317999999999997,
+  "per": 20.344444,
+  "per_prev": 12.575549,
+  "rendement_div": 0.00034047224,
+  "beta": 1.065,
+  "devise_comptes": "GBP"
+ }
+}

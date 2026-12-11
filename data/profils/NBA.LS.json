@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Novabase",
+  "url": "https://fr.wikipedia.org/wiki/Novabase",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Novabase est une société portugaise du secteur informatique établie en 1989. Ses activités sont orientées vers la fourniture de technologies de l'information pour des services financiers, gouvernementaux, de la santé, de l'énergie, des services publics et des secteurs de l'aérospatiale. En 2012, son chiffre d'affaires était de 212 M €, et l'entreprise employait plus de 2 000 personnes.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Information Technology Services",
+  "siege": "Lisbon, Portugal",
+  "effectif": 1270,
+  "site": "https://www.novabase.com",
+  "dirigeant": "Mr. Luís Paulo Cardoso Salvado (Executive Chairman, CEO & MD)",
+  "resume_en": "Novabase S.G.P.S., S.A., through its subsidiaries, provides IT consulting and services in Portugal, Europe, Africa, the Middle East, and internationally. It operates in two segments, Next-Gen and Value Portfolio. The Next-Gen segment develops IT consulting and services to banks, insurance, capital markets, and telecommunication industries under the Celfocus brand. The Value Portfolio segment is involved in venture capital activities. Novabase S.G.P.S., S.A. was incorporated in 1989 and is headquartered in Lisbon, Portugal.",
+  "capitalisation": 262967008,
+  "chiffre_affaires": 124157000,
+  "ebitda": 9278000,
+  "resultat_net": 8022000,
+  "marge_nette": 0.025109999,
+  "marge_operationnelle": 0.08197,
+  "croissance_ca": -0.005,
+  "croissance_bpa": -0.505,
+  "roe": 0.21384001,
+  "cours_ref": 6.98,
+  "objectif": 8.0,
+  "recommandation": "none",
+  "nb_analystes": 1,
+  "dette_fp": 0.31604,
+  "per": 34.899998,
+  "per_prev": 87.25,
+  "rendement_div": 0.057142857,
+  "beta": 0.223,
+  "devise_comptes": "EUR"
+ }
+}

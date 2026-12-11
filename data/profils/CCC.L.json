@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Computacenter",
+  "url": "https://fr.wikipedia.org/wiki/Computacenter",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Computacenter est une entreprise de services du numérique (ESN) créée au Royaume-Uni en 1981 par Philip Hulme et Peter Ogden. Cotée à la Bourse de Londres, elle fait partie de l'indice FTSE 250. Computacenter conseille les grandes et très grandes entreprises dans leur stratégie informatique, implémente la technologie la plus appropriée, et manage les infrastructures de ses clients. Le Groupe est commercialement présent dans 48 agences réparties au Royaume-Uni, en Allemagne, France, Belgique, Pologne, Chine et en Suisse. Elle rachète la compagnie sud-africaine Digica en 2007. Depuis fin 2018, après le rachat de Fusion Storm il s'implantent aux États-Unis et au Mexique. Réunit près de 15 000 salariés travaillant partout à travers le monde. La filiale française, lancée en 1992, compte plus de 1 600 salariés répartis sur l'ensemble du territoire français. Elle s'implante à Perpignan en 2019, quatre ans après s'être installée à Montpellier.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Information Technology Services",
+  "siege": "Hatfield, United Kingdom",
+  "effectif": 21000,
+  "site": "https://www.computacenter.com",
+  "dirigeant": "Mr. Mike J. Norris (CEO & Executive Director)",
+  "resume_en": "Computacenter plc provides technology and services to corporate and public sector organizations in the United Kingdom, Germany, Western Europe, North America, and internationally. It offers procurement, specialist, software, logistical, technical, and circular technology sourcing services; IT strategy and advisory, integration, deployment, and support services; and managed services. The company also provides workplace solutions, including IT support, field and onsite support services, Productivity and Teamwork technology sourcing, modern endpoint, device lifecycle management, IT asset management, print solutions, and technology sourcing; cloud and applications solution, such as custom application, business automation, application platforms, data and AI platforms, and cloud services; infrastructure services, data center and edge platforms, relocation and migration, and operational resilience services; and software-defined (SD) wide area network service, proactive and reactive services, network automation, managed secure networking and implementation, SD campus networking, multi cloud connectivity, and data center networking and multi cloud network deployment. In addition, it offers security solutions, including service centers, integration centers, professional services hubs, and field and maintenance services. The company was founded in 1981 and is headquartered in Hatfield, the United Kingdom.",
+  "capitalisation": 4775162368,
+  "chiffre_affaires": 12050299904,
+  "ebitda": 366300000,
+  "resultat_net": 204300000,
+  "marge_nette": 0.01695,
+  "marge_operationnelle": 0.02754,
+  "croissance_ca": 0.716,
+  "croissance_bpa": 1.037,
+  "roe": 0.22564,
+  "cours_ref": 4550.0,
+  "objectif": 6166.0913,
+  "recommandation": "buy",
+  "nb_analystes": 11,
+  "dette_fp": 0.20489000000000002,
+  "per": 23.214285,
+  "per_prev": 14.773254,
+  "rendement_div": 0.000168174,
+  "beta": 1.029,
+  "devise_comptes": "GBP"
+ }
+}

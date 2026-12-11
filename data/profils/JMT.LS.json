@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Jerónimo Martins",
+  "url": "https://en.wikipedia.org/wiki/Jer%C3%B3nimo_Martins",
+  "description_courte": "Portuguese trading company",
+  "langue": "en",
+  "resume": "Jerónimo Martins SGPS, SA (JM) is a Portuguese corporate group that operates in food distribution and specialised retail. It operates more than 6,500 stores in Portugal, Poland, Slovakia and Colombia. Jerónimo Martins is listed on Euronext Lisbon, under the code JMT, and is part of the PSI-20 index.",
+  "activites": [
+   {
+    "titre": "Operations",
+    "texte": "In Portugal, Jerónimo Martins operates the Pingo Doce chain of super- and hypermarkets as well as the Recheio chain of cash-and-carry stores. The group is the majority owner of Jerónimo Martins Retail (JMR), which operates the Pingo Doce super- and hypermarket chain in Portugal. JMR has been run as a 51%-49% joint venture with the Dutch firm Ahold Delhaize since 1982. The Group also operates in the specialized retail sector in Portugal, where Jerónimo Martins owns the Jeronymo coffee shops. Jerónimo Martins owns Biedronka, the largest chain of discount stores in Poland, which generates approximately 70% of the Group’s total sales. Also in Poland, the Group operates the health and beauty and cosmetic chain Hebe. In 2013, Jerónimo Martins Group started its operations in Colombia with the opening of the first Ara stores as well as its first distribution centre."
+   },
+   {
+    "titre": "Former operations",
+    "texte": "It once owned Lillywhites, a British company focused on sports goods (sold in 2002 to Sports World International); a stake in Eurocash, a cash-and-carry in Poland; and Supermercados Sé, a supermarket chain in Brazil (sold to Grupo Pão de Açúcar in 2002). Until 2016, Jerónimo Martins had industrial facilities focused on the production of several Unilever brands. This was carried out through the joint venture company Unilever Jerónimo Martins, which was 45% owned by JM and 55% owned by Unilever."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Food Distribution",
+  "siege": "Lisbon, Portugal",
+  "effectif": 124800,
+  "site": "https://www.jeronimomartins.com",
+  "dirigeant": "Mr. Pedro Manuel de Castro Soares dos Santos (Chairman of the Board & CEO)",
+  "resume_en": "Jerónimo Martins, SGPS, S.A. operates in the food distribution sector in Portugal, Poland, Colombia, Slovakia, and internationally. The company operates through Portugal Retail, Portugal Cash & Carry, Poland Retail, Poland Health and Beauty, and Colombia Retail segments. It engages in the operation of chain of food stores under the Biedronka brand; online sales offerings, such as deliveries under the Biek brand, alternative ordering and delivery solutions with e-commerce players, and non-food products through a website; supermarket chains under the Pingo Doce brand; cash and carry stores under the Recheio brand; Bem-Estar parapharmacies and petrol stations; and coffee shops and kiosks under the Jeronymo brand. The company is also involved in the provision of specialized retail of health and beauty products, as well as in-store consultation services under the Hebe brand; operation of a chain of proximity food stores under the Ara brand; and production of dairy, livestock farming, aquaculture, and fruit and vegetables. In addition, it engages in the real estate purchase and sale; sea passenger water transport; renting of air transport equipment; growing of crops and animal farming; saline brackish waters aquaculture; and retail management, consultancy, and logistics. The company was founded in 1792 and is headquartered in Lisbon, Portugal. Jerónimo Martins, SGPS, S.A. operates as a subsidiary of Sociedade Francisco Manuel Dos Santos B.V.",
+  "capitalisation": 11632317440,
+  "chiffre_affaires": 37271998464,
+  "ebitda": 2004000000,
+  "resultat_net": 576000000,
+  "marge_nette": 0.01545,
+  "marge_operationnelle": 0.03528,
+  "croissance_ca": 0.043,
+  "croissance_bpa": -0.283,
+  "roe": 0.17209,
+  "cours_ref": 18.51,
+  "objectif": 22.20952,
+  "recommandation": "buy",
+  "nb_analystes": 21,
+  "dette_fp": 1.7298900000000001,
+  "per": 18.147058,
+  "per_prev": 14.311117,
+  "rendement_div": 0.0,
+  "beta": 0.444,
+  "devise_comptes": "EUR"
+ }
+}

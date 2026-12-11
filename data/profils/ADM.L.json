@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Admiral Group",
+  "url": "https://fr.wikipedia.org/wiki/Admiral_Group",
+  "description_courte": "société britannique d'assurance",
+  "langue": "fr",
+  "resume": "Admiral Group plc (LSE : ADM) est une société britannique d'assurance automobile dont le siège se situe à Cardiff au pays de Galles. Présente à la Bourse de Londres, elle fait partie de l'indice FTSE 100.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Assurance habitation (au Royaume Uni et en France). Assurance automobile. Exploitation de sites de comparaison des prix : Confused.com au Royaume Uni, Rastreator en Espagne, compare.com aux Etats-Unis. Courtage en assurance (marque Gladiator)."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance - Property & Casualty",
+  "siege": "Cardiff, United Kingdom",
+  "effectif": 14805,
+  "site": "https://admiralgroup.co.uk",
+  "dirigeant": "Ms. Milena  Mondini-de-Focatiis (Group CEO & Executive Director)",
+  "resume_en": "Admiral Group plc, a financial services company, provides insurance and personal lending products in the United Kingdom, France, Italy, and Spain. It operates through four segments: UK Insurance, European Insurance, Admiral Money, and Other. The company offers underwriting services that include motor, household, pet, travel, and other insurance, as well as car and home insurance; and distributes and underwrites unsecured personal loans, car finance products, and secured homeowner loans. It provides its insurance products and services under the Admiral, Admiral Business, Admiral Money, Admiral Pioneer, Balumba, Bell, Connect by Admiral, ConTe.it Assicurazioni, ConTe.it Prestiti, Diamond, Gladiator, L'olivier  assurance, More Than, Qualitas Auto, and Veygo brand names. The company was formerly known as Admiral Group Limited and changed its name to Admiral Group plc in September 2004. Admiral Group plc was founded in 1993 and is headquartered in Cardiff, the United Kingdom.",
+  "capitalisation": 12159582208,
+  "chiffre_affaires": 5019299840,
+  "ebitda": 983200000,
+  "resultat_net": 668600000,
+  "marge_nette": 0.1336,
+  "marge_operationnelle": 0.1915,
+  "croissance_ca": -0.0,
+  "croissance_bpa": -0.178,
+  "roe": 0.45558,
+  "cours_ref": 4056.0,
+  "objectif": 4076.667,
+  "recommandation": "buy",
+  "nb_analystes": 15,
+  "dette_fp": 1.3903899999999998,
+  "per": 18.520548,
+  "per_prev": 15.001775,
+  "rendement_div": 0.00034968276,
+  "beta": 0.199,
+  "devise_comptes": "GBP"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Next (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Next_(entreprise)",
+  "description_courte": "entreprise britannique",
+  "langue": "fr",
+  "resume": "Next est une entreprise britannique faisant partie de l'indice FTSE 100 (LSE: NXT). Next est une chaîne de magasins de vêtements, dont le siège social se situe à Enderby dans le Leicestershire. C'est l'une des plus grandes chaînes de vêtements, en fait, la troisième, derrière Marks & Spencer et l'empire de Philip Green, de Bhs et du groupe Arcadia. La compagnie, qui a employé les plus grands noms du monde de la mode dont Alessandra Ambrosio, Noémie Lenoir, Yasmin Le Bon, Gabriel Aubry, Paul Sculfor. Elle possède plus de 400 magasins au Royaume-Uni et en Irlande, et 50 filiales franchisées en Europe, en Asie et au Moyen-Orient. Les boutiques sont situées dans les centres-villes, dans les galeries marchandes et dans les zones commerciales. L'entreprise est cotée à la Bourse de Londres et est une des valeurs du FTSE 100.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Apparel Retail",
+  "siege": "Enderby, United Kingdom",
+  "effectif": 31589,
+  "site": "https://www.nextplc.co.uk",
+  "dirigeant": "Lord Simon Adam Wolfson (CEO & Executive Director)",
+  "resume_en": "NEXT plc engages in the retail of clothing, homeware, and beauty products in the United Kingdom, rest of Europe, the Middle East, Asia, and internationally. It operates through Retail Stores, Online (UK), Online (International), NEXT Finance, Total Platform, and Other Business Activities segments. The company offers NEXT branded products; and women's, men's, children's fashion clothing, and accessories; and third-party branded products. It also provides consumer credit; services to third-party brands, including websites, marketing, warehousing, distribution networks, and contact centers; and property management, which holds and leases properties. The company operates through retail stores, online retail platforms, and franchise stores. The company was formerly known as J Hepworth & Son and changed its name to NEXT plc in 1986. NEXT plc was founded in 1864 and is headquartered in Enderby, the United Kingdom.",
+  "capitalisation": 17710690304,
+  "chiffre_affaires": 7203899904,
+  "ebitda": 1483000064,
+  "resultat_net": 928600000,
+  "marge_nette": 0.1289,
+  "marge_operationnelle": 0.18594,
+  "croissance_ca": 0.096,
+  "croissance_bpa": 0.128,
+  "roe": 0.54543996,
+  "cours_ref": 15515.0,
+  "objectif": 16675.25,
+  "recommandation": "buy",
+  "nb_analystes": 20,
+  "dette_fp": 1.20189,
+  "per": 19.589645,
+  "per_prev": 17.625534,
+  "rendement_div": 0.000177707,
+  "beta": 1.066,
+  "devise_comptes": "GBP"
+ }
+}

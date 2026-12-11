@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "PSP Swiss Property",
+  "url": "https://en.wikipedia.org/wiki/PSP_Swiss_Property",
+  "description_courte": "Swiss real estate company",
+  "langue": "en",
+  "resume": "PSP Swiss Property is one of Switzerland’s largest real estate companies with approximately 160 office and commercial properties as well as several development sites and individual construction projects. Most of the properties are located in the economic centres of Zurich, Geneva, Basel, Bern and Lausanne. The properties are mainly used for offices and retail. The portfolio’s total value is around 7 billion francs, while rental income adds up to 280 million. The company has 90 employees in Zurich, Geneva and Olten as well as the holding company's domicile in Zug. PSP Swiss Property was founded by the insurance company Zurich Insurance Group in 1999 and listed at the SIX Swiss Exchange in an initial public offering (IPO) in March 2000. Ever since, the company has focused exclusively, as a pure play real estate company, on commercial properties in Switzerland. PSP Swiss Property pursues a conservative financing policy with an equity ratio exceeding 50% and correspondingly low debt. Giacomo Balzarini has been the current chief executive officer (CEO) of the company since 1 April 2017.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "Real Estate Services",
+  "siege": "Zug, Switzerland",
+  "effectif": 83,
+  "site": "https://www.psp.info",
+  "dirigeant": "Mr. Giacomo  Balzarini MBA (CEO, CFO & Member of the Executive Board)",
+  "resume_en": "PSP Swiss Property AG, together with its subsidiaries, owns and manages real estate properties in Switzerland. The company operates through Real Estate Investments and Property Management segments. The Real Estate Investment segment includes investment properties, investment properties for sale, own-used properties, and development properties, as well as development projects for sale, and rents properties. The Property Management segment consists of services and activities regarding the management of own real estate portfolio. It owns a real estate portfolio of office and commercial properties. PSP Swiss Property AG was incorporated in 1999 and is based in Zug, Switzerland.",
+  "capitalisation": 6815969280,
+  "chiffre_affaires": 498932000,
+  "ebitda": 335287008,
+  "resultat_net": 443556000,
+  "marge_nette": 0.88901,
+  "marge_operationnelle": 0.66984004,
+  "croissance_ca": -0.025,
+  "croissance_bpa": -0.109,
+  "roe": 0.07881,
+  "cours_ref": 148.6,
+  "objectif": 159.0,
+  "recommandation": "hold",
+  "nb_analystes": 8,
+  "dette_fp": 0.58082,
+  "per": 15.367115,
+  "per_prev": 27.938372,
+  "rendement_div": 0.026671167,
+  "beta": 0.437,
+  "devise_comptes": "CHF"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "NOS (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/NOS_(entreprise)",
+  "description_courte": "entreprise de médias et de télécommunications au Portugal",
+  "langue": "fr",
+  "resume": "NOS SGPS est une entreprise de télécommunications portugaise. Opérateur de téléphonie mobile et fournisseur d'accès à internet, de chaînes de télévision ainsi que de la distribution et de la présentation cinématographique, le groupe emploie près de 1 900 salariés pour un chiffre d'affaires de près de 3 milliards d'euros. L'entreprise fait partie des indices PSI-20 et du Next 150.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Communication Services",
+  "industrie": "Telecom Services",
+  "siege": "Lisbon, Portugal",
+  "effectif": 3134,
+  "site": "https://www.nos.pt",
+  "dirigeant": "Mr. Miguel Nuno Santos Almeida (CEO & Vice-Chairman)",
+  "resume_en": "NOS, S.G.P.S., S.A. together with its subsidiaries, engages in the telecommunications and entertainment business. The company offers cable and satellite television, voice and internet access, mobile broadband internet access and mobile voice; and voice over internet protocol services. It is involved in publishing and sale of video grams; advertising on pay-TV channels; operation of cinemas and mobile communications network; distribution of films; production of pay-TV channels; data center management; licensing; and provision of engineering and consultancy services in information systems. In addition, the company engages in the negotiation, acquisition, purchase, and distribution of content rights and other multimedia products; distributing films; acquiring/negotiating rights for pay-TV and video-on-demand; cinema exhibition and distribution; sale of DVDs and insurance; and provision of security solutions. Further, it invests in and supports the development of companies that commercialize technologies and products; ownership, management, and operation of intellectual property; supply and marketing of electronic communications products and equipment; distribution of television and radio program; and provision of accounting, logistical, administrative, financial, tax, human resources and any other services.",
+  "capitalisation": 3114811904,
+  "chiffre_affaires": 1885378944,
+  "ebitda": 645640000,
+  "resultat_net": 291560992,
+  "marge_nette": 0.15464,
+  "marge_operationnelle": 0.18136999,
+  "croissance_ca": 0.051,
+  "croissance_bpa": 0.333,
+  "roe": 0.26622,
+  "cours_ref": 6.085,
+  "objectif": 5.55769,
+  "recommandation": "hold",
+  "nb_analystes": 13,
+  "dette_fp": 1.4084,
+  "per": 10.866072,
+  "per_prev": 13.054578,
+  "rendement_div": 0.057003256,
+  "beta": 0.27,
+  "devise_comptes": "EUR"
+ }
+}

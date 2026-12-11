@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Weir Group",
+  "url": "https://fr.wikipedia.org/wiki/Weir_Group",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Le Weir Group plc (LSE : WEIR) est une société d'ingénierie dont le siège se situe à Glasgow en Écosse. Présent à la Bourse de Londres,le groupe opère dans plus de 70 pays employant environ 14 000 personnes dans les mines, le pétrole, le gaz et les marchés de l'énergie.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Industrial Machinery",
+  "siege": "Glasgow, United Kingdom",
+  "effectif": 12069,
+  "site": "https://www.global.weir",
+  "dirigeant": "Mr. Andrew James Neilson (CEO & Director)",
+  "resume_en": "Weir PLC, together with its subsidiaries, produces and sells highly engineered original equipment worldwide. The company provides mining solutions, such as comminution, classification, pumping and slurry transportation, concentrate and filtration, tailings, dewatering, food processing, desulfurisation, dredging, recycling, chemical processing and storage, and swaging machines process solutions; wear parts for surface extraction and earthmoving, underground extraction and earthmoving, hauling, comminution, classification, milling, pumping and slurry transportation, concentrate and filtration, dewatering, dredging, snow removal, chemical processing and storage, fiber processing, food processing, liquor servicing, metal recycling, metal smelting and refining, packaging and belting, rubber lining and protection, rubber sealing, skirting rubber, structural rigging, wire rope rigging, tailings, desulfurisation, recycling, swaging machines, and process solutions; and equipment attachments for mining aggregates and infrastructure. The company also provides micromine geobank; micromine origin; micromine nexus.",
+  "capitalisation": 6080114176,
+  "chiffre_affaires": 2638799872,
+  "ebitda": 521800000,
+  "resultat_net": 264200000,
+  "marge_nette": 0.10012,
+  "marge_operationnelle": 0.16413,
+  "croissance_ca": 0.062,
+  "croissance_bpa": 0.156,
+  "roe": 0.1393,
+  "cours_ref": 2342.0,
+  "objectif": 3119.0479,
+  "recommandation": "buy",
+  "nb_analystes": 21,
+  "dette_fp": 0.91086,
+  "per": 22.304764,
+  "per_prev": 16.521929,
+  "rendement_div": 0.00017689075,
+  "beta": 1.138,
+  "devise_comptes": "GBP"
+ }
+}

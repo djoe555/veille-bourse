@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Aberdeen Group",
+  "url": "https://en.wikipedia.org/wiki/Aberdeen_Group",
+  "description_courte": "UK based wealth and investments company",
+  "langue": "en",
+  "resume": "Aberdeen Group plc, trading as Aberdeen, is a United Kingdom-based wealth and investment company headquartered in Edinburgh, Scotland. It is listed on the London Stock Exchange and is a constituent of the FTSE 100 Index. The registered office of the company is at George Street, Edinburgh. The company changed its trading identity from abrdn to Aberdeen on 4 March 2025, and its name from abrdn plc to Aberdeen Group plc on 13 March 2025.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Asset Management",
+  "siege": "Edinburgh, United Kingdom",
+  "effectif": 4435,
+  "site": "https://www.abrdn.com",
+  "dirigeant": "Mr. Jason Michael Windsor (CEO & Board Director)",
+  "resume_en": "Aberdeen Group Plc provides asset management services in the United Kingdom, Europe, North America, and Asia. It makes traditional, private equity/ buyout, venture capital, secondary (direct), secondary (indirect), real estate investments & blend investments in early venture, middle market, growth capital & buyout investments. The company offers investment solutions and funds; long-term savings and investment products to individual and corporate customers; and life insurance and savings products. It provides its products through institutional, wholesale, and retail distribution channels. It invests in healthcare, information technology, telecommunication services, media & real estate investments. The firm invests globally. It prefers to have majority stakes in its portfolio companies. Aberdeen Group Plc was founded in 1825 and is based in Edinburgh, United Kingdom with additional offices across Europe, Middle East, Asia Pacific, North America and South America.",
+  "capitalisation": 4166752256,
+  "chiffre_affaires": 1360999936,
+  "ebitda": 277000000,
+  "resultat_net": 382000000,
+  "marge_nette": 0.28068,
+  "marge_operationnelle": 0.14475,
+  "croissance_ca": 0.03,
+  "croissance_bpa": -0.022,
+  "roe": 0.07602,
+  "cours_ref": 232.8,
+  "objectif": 241.875,
+  "recommandation": "hold",
+  "nb_analystes": 16,
+  "dette_fp": 0.10765000000000001,
+  "per": 11.085715,
+  "per_prev": 15.007735,
+  "rendement_div": 0.00060681626,
+  "beta": 1.381,
+  "devise_comptes": "GBP"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Associated British Foods",
+  "url": "https://fr.wikipedia.org/wiki/Associated_British_Foods",
+  "description_courte": "multinationale britannique du secteur agroalimentaire",
+  "langue": "fr",
+  "resume": "Associated British Foods (ABF) est une multinationale britannique œuvrant dans le secteur agroalimentaire. Son siège social se situe à Londres.",
+  "activites": [
+   {
+    "titre": "Marques associées",
+    "texte": "Allinson Kingsmill Mazola oil Ovomaltine Primark Jordans Ryvita Silver Spoon Sunblest Twinings Patak's"
+   },
+   {
+    "titre": "Filiales",
+    "texte": "Abitec Corporation Allied Grain Allied Mills British Sugar plc - acheté en 1991 G Costa Primark (connu sous le nom Penneys en république d'Irlande)"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Packaged Foods",
+  "siege": "London, United Kingdom",
+  "effectif": 140000,
+  "site": "https://www.abf.co.uk",
+  "dirigeant": "Mr. George Garfield Weston (CEO & Executive Director)",
+  "resume_en": "Associated British Foods plc engages in the food, ingredients, and retail businesses in the United Kingdom, Europe, the Americas, Africa, and the Asia Pacific. It operates through Retail, Grocery, and Ingredients segments. The Retail segment is involved in buying and merchandising clothing and accessories through the Primark and Penneys retail chains, which offer women's, men's, and kidswear, as well as beauty, homeware, and accessories. The Grocery segment offers hot beverages, sugar, vegetable oils, balsamic vinegars, bread and baked goods, cereals, international food and meat products to retail, wholesale, and foodservice businesses. The Ingredients segment manufactures yeast and bakery ingredients; specialty ingredients focused on enzymes, procession extracts, health and nutrition; and pharmaceutical delivery systems. The company was incorporated in 1934 and is headquartered in London, the United Kingdom. Associated British Foods plc operates as a subsidiary of Wittington Investments Limited.",
+  "capitalisation": 12892839936,
+  "chiffre_affaires": 19581999104,
+  "ebitda": 2176999936,
+  "resultat_net": 930000000,
+  "marge_nette": 0.04749,
+  "marge_operationnelle": 0.07435,
+  "croissance_ca": 0.016,
+  "croissance_bpa": -0.018,
+  "roe": 0.08181,
+  "cours_ref": 1843.0,
+  "objectif": 1803.889,
+  "recommandation": "underperform",
+  "nb_analystes": 18,
+  "dette_fp": 0.32736,
+  "per": 13.962121,
+  "per_prev": 11.282246,
+  "rendement_div": 0.00033912904,
+  "beta": 0.854,
+  "devise_comptes": "GBP"
+ }
+}

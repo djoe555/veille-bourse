@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "St. James's Place plc",
+  "url": "https://en.wikipedia.org/wiki/St._James%27s_Place_plc",
+  "description_courte": "British wealth management company",
+  "langue": "en",
+  "resume": "St. James's Place plc, formerly St. James's Place Capital plc, is a British financial advice and wealth management company. The head office is in Cirencester, Gloucestershire, and there are sixteen other offices in the United Kingdom. It is a combined adviser, fund manager and life insurance business. It is listed on the London Stock Exchange and is a constituent of the FTSE 100 Index. As of June 2026, the company has £240.8 billion worth of assets under management (AUM).",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Asset Management",
+  "siege": "Cirencester, United Kingdom",
+  "effectif": 2859,
+  "site": "https://www.sjp.co.uk",
+  "dirigeant": "Mr. Mark Thomas FitzPatrick C.A. (CEO & Executive Director)",
+  "resume_en": "St. James's Place plc is a publicly owned investment manager. The firm launches and manages equity, fixed income, and balanced mutual funds for its clients. It invests in public equity and fixed income market across the globe. The firm was formerly known as St. James's Place Capital plc. St. James's Place plc was founded in 1991 and is based in Cirencester, United Kingdom.",
+  "capitalisation": 5324000256,
+  "chiffre_affaires": 44833300480,
+  "ebitda": 1774000000,
+  "resultat_net": 562499968,
+  "marge_nette": 0.01255,
+  "marge_operationnelle": 0.03938,
+  "croissance_ca": 2.13,
+  "croissance_bpa": 0.151,
+  "roe": 0.38458002,
+  "cours_ref": 1076.5,
+  "objectif": 1570.938,
+  "recommandation": "buy",
+  "nb_analystes": 16,
+  "dette_fp": 0.33043,
+  "per": 10.060747,
+  "per_prev": 10.0879,
+  "rendement_div": 0.00016348774,
+  "beta": 1.016,
+  "devise_comptes": "GBP"
+ }
+}

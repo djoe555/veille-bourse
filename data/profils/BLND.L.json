@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "British Land",
+  "url": "https://fr.wikipedia.org/wiki/British_Land",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "The British Land Company PLC (LSE : BLND) est une des plus grandes entreprises de développement et d'investissement immobilier du Royaume-Uni. Elle s'est convertie en Société d'Investissement Immobilier cotée (Real Estate Investment Trust) quand le régime est apparu au Royaume-Uni, en 2007. Son siège est situé à Londres, dans le quartier de Marylebone. Elle est cotée à la Bourse de Londres, où elle fait partie de l'index FTSE 100.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Diversified",
+  "siege": "London, United Kingdom",
+  "effectif": 611,
+  "site": "https://www.britishland.com",
+  "dirigeant": "Ms. Joanne Sarah McNamara (CEO & Executive Director)",
+  "resume_en": "British Land Company PLC is a UK commercial property company focused on real estate sectors with the strongest operational fundamentals: London campuses and retail parks. We own or manage a portfolio valued at 15.8bn pounds (British Land share: 10.5bn pounds) as at 30 September 2026. Their purpose is to create and manage Places People Prefer  outstanding places that deliver positive outcomes for all stakeholders on a long term, sustainable basis. They do this by leveraging their best-in-class platform and proven expertise in development, repositioning and active asset management. British Land Company PLC was incorporated in 1856 in United Kingdom.",
+  "capitalisation": 4351378944,
+  "chiffre_affaires": 668000000,
+  "ebitda": 448000000,
+  "resultat_net": 510000000,
+  "marge_nette": 0.76347,
+  "marge_operationnelle": 0.66018,
+  "croissance_ca": 0.169,
+  "croissance_bpa": 0.225,
+  "roe": 0.08494,
+  "cours_ref": 424.4,
+  "objectif": 459.25003,
+  "recommandation": "buy",
+  "nb_analystes": 16,
+  "dette_fp": 0.52165,
+  "per": 8.488,
+  "per_prev": 13.14176,
+  "rendement_div": 0.0005547753,
+  "beta": 1.186,
+  "devise_comptes": "GBP"
+ }
+}
