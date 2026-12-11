@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Emerson Electric",
+  "url": "https://fr.wikipedia.org/wiki/Emerson_Electric",
+  "description_courte": "multinationale américaine",
+  "langue": "fr",
+  "resume": "Emerson est une multinationale basée à Ferguson, dans le Missouri, aux États-Unis. Présente dans le classement Fortune 500, cette société fournit une large gamme de services d'ingénierie aux industriels et commerciaux. En 2015, Emerson rassemble 111 000 salariés dans les 150 pays où la société est présente.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Industrial Machinery",
+  "siege": "Saint Louis, United States",
+  "effectif": 70000,
+  "site": "https://www.emerson.com",
+  "dirigeant": "Mr. Surendralal Lanca Karsanbhai (President, CEO & Director)",
+  "resume_en": "Emerson Electric Co., an automation company, provides various solutions in the Americas, Asia, the Middle East, Africa, and Europe. It operates through five segments: Control Systems & Software; Test & Measurement; Sensors; Final Control; and Safety & Productivity. The Control Systems & Software segment provides automation systems, intelligent software, and industrial AI solutions for industrial organizations under the DeltaV and Ovation brands, as well as Aspentech's asset optimization software; and programmable automation controllers. The Test & Measurement segment offers intelligent test platforms, modular hardware, and software which enables customers to connect data and automation, optimize testing processes, and assist in reliable performance. The Sensors segment delivers sensing and measurement solutions that provide real-time data to monitor critical parameters, optimize operations, and support performance. This segment's portfolio includes secure, wireless, and non-intrusive instrumentation to detect, analyze and respond to changing conditions in even the harshest environments. The Final Control segment offers control, isolation and pressure relief valves, solenoid and pneumatic valves, valve position indicators, cylinders, air preparation equipment, and electric linear motion, as well as engages in the fluid and motion control business.",
+  "capitalisation": 83848019968,
+  "chiffre_affaires": 18982000640,
+  "ebitda": 6086000128,
+  "resultat_net": 2691000064,
+  "marge_nette": 0.14177,
+  "marge_operationnelle": 0.24818,
+  "croissance_ca": 0.071,
+  "croissance_bpa": 0.238,
+  "roe": 0.13119,
+  "cours_ref": 152.84,
+  "objectif": 182.96259,
+  "recommandation": "buy",
+  "nb_analystes": 27,
+  "dette_fp": 0.62001,
+  "per": 31.908142,
+  "per_prev": 18.98919,
+  "rendement_div": 0.013749535,
+  "beta": 1.202,
+  "devise_comptes": "USD"
+ }
+}

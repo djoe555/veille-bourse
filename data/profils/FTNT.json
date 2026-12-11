@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Fortinet",
+  "url": "https://fr.wikipedia.org/wiki/Fortinet",
+  "description_courte": "entreprise américaine informatique",
+  "langue": "fr",
+  "resume": "Fortinet est une multinationale américaine dont le siège social se situe à Sunnyvale (Californie). Elle conçoit et commercialise, entre autres, des logiciels, équipements (appliances) et services de cybersécurité tels que des pare-feux, anti-virus, systèmes de prévention d’intrusion et de sécurité des terminaux. Elle occupe le quatrième rang mondial des acteurs de la sécurité réseau quant au chiffre d'affaires. Fortinet a été créée en 2000 par les frères Ken et Michael Xie. Elle a levé environ 93 millions US$ de fonds sur la période allant jusqu’à 2004, et lancé dix appliances FortiGate. 2004 a également marqué le début d’un litige récurrent entre Fortinet et Trend Micro, portant sur un brevet. L’entreprise est entrée en bourse en 2009 et a levé 156 millions US$ lors de cette opération. Tout au long des années 2000, Fortinet a diversifié sa gamme de produits en y intégrant des points d’accès Wi-Fi, une technologie de sandbox et des solutions de sécurité de la messagerie électronique notamment.",
+  "activites": [
+   {
+    "titre": "Produits",
+    "texte": "Fortinet développe et commercialise des équipements et logiciels de gestion réseau et de sécurité informatique. L’entreprise est avant tout connue pour sa gamme d’appliances de sécurité FortiGate qui consolident de nombreuses fonctions de sécurité Internet. Selon un rapport publié en 2015 par le cabinet d’analyse The Dell'Oro Group, la part en valeur de Fortinet sur le marché des appliances de sécurité informatique ressortait à 8 %, contre 2,9 % en 2012. Ce chiffre en fait le quatrième acteur le plus important du secteur. Selon Fortinet, ses utilisateurs se ventilent comme suit : 35 % de petites entreprises, 28 % d’entreprises de taille intermédiaire et 37 % de grandes entreprises."
+   },
+   {
+    "titre": "Autres produits",
+    "texte": "Fortinet fournit de nombreux autres produits logiciels et matériels, y compris plus d’une douzaine destinés à la commutation réseau, aux services VoIP, à la gestion des DNS ou à l’authentification des utilisateurs. La plateforme FortiAnalyzer offre des fonctions de reporting pour les produits Fortinet, et notamment le stockage des journaux d’événements, un reporting de sécurité et des analyses de données. FortiClient est un produit de sécurité de terminal pour ordinateurs de bureau, téléphones et autres appareils. Le logiciel VPN FortiClient est disponible depuis avril 2004. Les produits de sécurité de messagerie FortiMail et anti-spam FortiGuard ont été commercialisés pour la première fois en février 2005. FortiManager, la solution de gestion centralisée, a été lancée en avril 2003. Fortinet propose ses produits de sécurité de bases de données depuis 2008."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Infrastructure",
+  "siege": "Sunnyvale, United States",
+  "effectif": 15540,
+  "site": "https://www.fortinet.com",
+  "dirigeant": "Mr. Ken  Xie (Co-Founder, Chairman & CEO)",
+  "resume_en": "Fortinet, Inc. provides cybersecurity and convergence of networking and security solutions worldwide. The company offers FortiOS, a unified operating system designed to address cybersecurity threats; FortiASIC application-specific integrated circuit (ASIC)-based security processing units; FortiCloud, a private cloud software as a service platform; FortiAI, which provides a dual-layered defense across the Fortinet Security Fabric; FortiEndpoint, which converges secure connectivity, endpoint protection, and capabilities into a single agent; and OT Security, which protect the engineered systems that underpin infrastructure and supply chains. It also provides secure networking solutions that focus on the convergence of networking and security; network firewall solutions comprising FortiGate data centers, hyperscale, and distributed firewalls; wireless local area network solutions; and secure connectivity solutions. In addition, the company offers the Fortinet Unified Secure Access Service Edge solutions that include firewall, software-defined wide-area network, secure web gateway, cloud access services broker, data loss prevention, and zero trust network access; and web application firewalls, cloud network security with virtualized firewalls, cloud-native firewalls, cloud-native application protection, and code security.",
+  "capitalisation": 125921902592,
+  "chiffre_affaires": 7880900096,
+  "ebitda": 2753799936,
+  "resultat_net": 2282299904,
+  "marge_nette": 0.28959998,
+  "marge_operationnelle": 0.32911,
+  "croissance_ca": 0.205,
+  "croissance_bpa": 0.387,
+  "roe": 1.53077,
+  "cours_ref": 171.39,
+  "objectif": 149.14243,
+  "recommandation": "hold",
+  "nb_analystes": 37,
+  "dette_fp": 0.24947,
+  "per": 56.009804,
+  "per_prev": 43.930157,
+  "rendement_div": 0.0,
+  "beta": 1.013,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Federated Hermes",
+  "url": "https://en.wikipedia.org/wiki/Federated_Hermes",
+  "description_courte": "American financial services company",
+  "langue": "en",
+  "resume": "Federated Hermes is an investment manager headquartered in Pittsburgh, Pennsylvania, United States. Founded in 1955 and incorporated on October 18, 1957, the company manages $902.6 billion of customer assets, as of December 2025. The company offers investments spanning equity, fixed-income, alternative/private markets, multi-asset and liquidity management strategies, including mutual funds, exchange-traded funds (ETFs), separate accounts, closed-end funds and collective investment funds. Clients include corporations, government entities, insurance companies, foundations and endowments, banks and broker/dealers.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Asset Management",
+  "siege": "Pittsburgh, United States",
+  "effectif": 2091,
+  "site": "https://www.federatedhermes.com/us/home.do",
+  "dirigeant": "Mr. John Christopher Donahue (President, CEO & Chairman)",
+  "resume_en": "Federated Hermes, Inc. is a publicly owned investment manager. Through its subsidiaries, the firm provides its services to individuals, including high net worth individuals, banking or thrift institutions, investment companies, pension and profit sharing plans, pooled investment vehicles, charitable organizations, state or municipal government entities, and registered investment advisors. Through its subsidiaries, it manages separate client-focused equity, fixed income, balanced and money market mutual funds along with separate client-focused equity, fixed income, money market, and balanced portfolios. Through its subsidiaries, the firm invests in the public equity and fixed income markets across the globe. It invests in growth and value stocks of small-cap, mid-cap, and large-cap companies. The firm makes its fixed income investments in ultra-short, short-term, and intermediate-term mortgage-backed, U.S. Government, U.S. corporate, high yield, and municipal securities. It employs both fundamental and quantitative analysis to make its equity investments. Federated Hermes, Inc. was founded in 1955 and is based in Pittsburgh, Pennsylvania with additional offices in New York City; Chicago, Illinois and London, United Kingdom.",
+  "capitalisation": 4422533120,
+  "chiffre_affaires": 1971895040,
+  "ebitda": 573534016,
+  "resultat_net": 400604000,
+  "marge_nette": 0.21280001,
+  "marge_operationnelle": 0.278,
+  "croissance_ca": 0.081,
+  "croissance_bpa": 0.119,
+  "roe": 0.31033,
+  "cours_ref": 59.82,
+  "objectif": 61.0,
+  "recommandation": "hold",
+  "nb_analystes": 7,
+  "dette_fp": 0.3383,
+  "per": 10.817359,
+  "per_prev": 10.099765,
+  "rendement_div": 0.023491029,
+  "beta": 0.628,
+  "devise_comptes": "USD"
+ }
+}

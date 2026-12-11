@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Residential",
+  "siege": "Chicago, United States",
+  "effectif": 3700,
+  "site": "https://www.equitylifestyleproperties.com",
+  "dirigeant": "Ms. Marguerite M. Nader (CEO & Non-Independent Vice Chairman)",
+  "resume_en": "Equity LifeStyle Properties, Inc. is a self-administered, self-managed real estate investment trust. As of September 30, 2026, they own or have an interest in 453 properties in 35 states and British Columbia consisting of 173,623 sites. Equity LifeStyle Properties, Inc. is headquartered in Chicago. Equity LifeStyle Properties, Inc. was incorporated in 1992 in Maryland and based in Chicago, Illinois.",
+  "capitalisation": 12450219008,
+  "chiffre_affaires": 1590627968,
+  "ebitda": 776916992,
+  "resultat_net": 391107008,
+  "marge_nette": 0.24588,
+  "marge_operationnelle": 0.35057998,
+  "croissance_ca": 0.045,
+  "croissance_bpa": -0.111,
+  "roe": 0.22336,
+  "cours_ref": 61.87,
+  "objectif": 68.21053,
+  "recommandation": "buy",
+  "nb_analystes": 19,
+  "dette_fp": 1.8312,
+  "per": 30.628712,
+  "per_prev": 28.10714,
+  "rendement_div": 0.034359466,
+  "beta": 0.58,
+  "devise_comptes": "USD"
+ }
+}

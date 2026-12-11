@@ -1,0 +1,51 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Gilead Sciences",
+  "url": "https://fr.wikipedia.org/wiki/Gilead_Sciences",
+  "description_courte": "laboratoire pharmaceutique américain",
+  "langue": "fr",
+  "resume": "Gilead Sciences est un laboratoire pharmaceutique américain fondé en 1987. Le groupe produit notamment des antiviraux comme le oseltamivir, tenofovir, sofosbuvir, et remdesivir. Il est un acteur majeur sur le marché du sida et des hépatites B et C. Il réalise près de 70% de son chiffre d'affaires aux États-Unis. Gilead est coté en bourse au sein du NASDAQ. Son siège se trouve à Foster City en Californie.",
+  "activites": [
+   {
+    "titre": "Produits actuellement disponibles",
+    "texte": "Yescarta : un Car T Cells anti CD19 pour traiter les lymphomes diffus à grandes cellules. Emtriva (emtricitabine), un inhibiteur nucléosidique de la transcriptase inverse du VIH et du VHB Viread (ténofovir disoproxil fumarate), un inhibiteur nucléotidique de la transcriptase inverse du VIH et du VHB Truvada, une association des deux molécules précédentes permettant une monoprise quotidienne. Ce médicament est notamment indiqué pour traiter les patients infectés par le VIH, mais aussi en prévention chez les populations à risque dans le cadre de la PrEP."
+   },
+   {
+    "titre": "Produits en cours de développement",
+    "texte": "Remdésivir, promédicament étudié initialement pour traiter la maladie à virus Ebola, mais par la suite d'autres infections virales, dont la maladie à coronavirus 2019, malgré des résultats peu probants et des effets secondaires importants. Une nouvelle étude commandée par le fabricant arrive en effet à des résultats décevants, malgré un prix de traitement que certains jugent trop élevé."
+   },
+   {
+    "titre": "Activité de lobbying",
+    "texte": "En 2019, le budget de lobbying auprès des instances européennes est d'environ 800 000 euros."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Drug Manufacturers - General",
+  "siege": "Foster City, United States",
+  "effectif": 17000,
+  "site": "https://www.gilead.com",
+  "dirigeant": "Mr. Daniel Patrick  O'Day (Chairman & CEO)",
+  "resume_en": "Gilead Sciences, Inc., a biopharmaceutical company, discovers, develops, and commercializes medicines in the areas of unmet medical need in the United States, Europe, and internationally. The company provides Biktarvy, Descovy, Genvoya, Odefsey, Sunlenca, Symtuza, and YeztugoFor the treatment of HIV-1 infection in patients. It also provides Epclusa, Livdelzi, and Vemlidy to treat chronic hepatitis C virus, primary biliary cholangitis, and chronic hepatitis B virus; Tecartus, a T-cell therapy for the treatment of adult patients; Trodelvy, an injection for intravenous use; and Yescarta, a suspension for intravenous infusion, is a CAR T-cell therapy for the treatment of adult patients. Further, it provides AmBisome, for the treatment of serious invasive fungal infections; and Veklury for the treatment of COVID-19. Additionally, the company engages in the development of various immunotherapies for patients with cancer and other incurable diseases. The company has collaboration agreements with Shenzhen Pregene Biopharma Co., Ltd.; Abingworth; Arcus Biosciences, Inc.; Merck Sharp & Dohme Corp.; Janssen Sciences Ireland Unlimited Company; Japan Tobacco, Inc.; Everest Medicines; Merck & Co, Inc.; Tentarix Biotherapeutics Inc.; and Assembly Biosciences, Inc. It also has research collaboration, option, and license agreement with Merus N.V. for the discovery of novel dual tumor-associated antigens (TAA) targeting trispecific antibodies.",
+  "capitalisation": 210100944896,
+  "chiffre_affaires": 30987999232,
+  "ebitda": 14659999744,
+  "resultat_net": -3862000128,
+  "marge_nette": -0.124630004,
+  "marge_operationnelle": 0.38228,
+  "croissance_ca": 0.068,
+  "croissance_bpa": -0.202,
+  "roe": -0.22445999,
+  "cours_ref": 169.39,
+  "objectif": 177.26923,
+  "recommandation": "buy",
+  "nb_analystes": 26,
+  "dette_fp": 2.02462,
+  "per_prev": 16.739565,
+  "rendement_div": 0.018942704,
+  "beta": 0.364,
+  "devise_comptes": "USD"
+ }
+}

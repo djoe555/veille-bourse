@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Asset Management",
+  "siege": "San Mateo, United States",
+  "effectif": 9900,
+  "site": "https://www.franklintempleton.com/corporate",
+  "dirigeant": "Ms. Jennifer M. Johnson (CEO & Non-Independent Director)",
+  "resume_en": "Franklin Templeton Inc. is a publicly owned asset investment manager. Through its subsidiaries, the firm provides its services to individuals, institutions, pension plans, trusts, and partnerships. It launches equity, fixed income, balanced, and multi-asset mutual funds through its subsidiaries. The firm invests in the public equity, fixed income, and alternative markets. Franklin Resources, Inc. was founded in 1947 and is based in San Mateo, California with an additional office in Calgary, Alberta; Dubai, United Arab Emirates; Edinburgh, Midlothian; Fort Lauderdale, Florida; Hyderabad, India; London, Greater London; Rancho Cordova, California; Shanghai, Shanghai Province; Singapore; Stamford, Connecticut; and Vienna.",
+  "capitalisation": 16574249984,
+  "chiffre_affaires": 9415300096,
+  "ebitda": 1873200000,
+  "resultat_net": 1016000000,
+  "marge_nette": 0.114209995,
+  "marge_operationnelle": 0.16624,
+  "croissance_ca": 0.039,
+  "croissance_bpa": 2.421,
+  "roe": 0.104169995,
+  "cours_ref": 32.34,
+  "objectif": 37.5,
+  "recommandation": "hold",
+  "nb_analystes": 14,
+  "dette_fp": 0.26123,
+  "per": 16.416243,
+  "per_prev": 8.884274,
+  "rendement_div": 0.039018624,
+  "beta": 1.55,
+  "devise_comptes": "USD"
+ }
+}

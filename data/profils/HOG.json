@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Harley-Davidson",
+  "url": "https://fr.wikipedia.org/wiki/Harley-Davidson",
+  "description_courte": "constructeur américain de motocyclettes",
+  "langue": "fr",
+  "resume": "Harley-Davidson (H-D, ou Harley) est un constructeur américain de motos basé à Milwaukee (Wisconsin, États-Unis). Fondée en 1903, Harley-Davidson est l'un des deux rares constructeurs américains à avoir survécu à la Grande Dépression, et le seul à avoir produit sous sa marque sans interruption jusqu'à nos jours. Harley est aujourd'hui l'un des leaders mondiaux des motos de forte cylindrée. Ses modèles sont réputés pour leur esthétique, leur moteur bicylindre en V à la sonorité particulière et leurs importantes possibilités de personnalisation. La marque Harley-Davidson bénéficie d'une très forte image, soutenue par de multiples clubs de passionnés et de nombreux évènements chaque année. Elle est utilisée, directement et par des sociétés qui ont des accords de licence avec Harley, dans une très grande variété de produits. Le redressement de Harley-Davidson depuis les années 1980 et la gestion de la marque depuis cette époque sont régulièrement cités comme faisant partie des grandes réussites managériales.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Recreational Vehicles",
+  "siege": "Milwaukee, United States",
+  "effectif": 5500,
+  "site": "https://www.harley-davidson.com",
+  "dirigeant": "Mr. Arthur Francis Starrs III (CEO, President & Director)",
+  "resume_en": "Harley-Davidson, Inc. manufactures and sells motorcycles in the United States and internationally. The company operates in three segments: Harley-Davidson Motor Company, LiveWire, and Harley-Davidson Financial Services. The Harley-Davidson Motor Company segment designs, manufactures, and sells motorcycles, including cruiser, trike, Grand American touring, standard, sportbike, adventure touring, and dual sport, as well as motorcycle parts, accessories, and apparel, as well as licenses its trademarks and related services. This segment sells its products to retail customers through a network of independent dealers, as well as e-commerce channels. The LiveWire segment sells electric motorcycles, balance bikes for kids, electric bikes, parts and accessories, apparel, and related parts and services. The Harley-Davidson Financial Services segment provides wholesale financing services, such as floorplan and open-account financing of motorcycles, and parts and accessories; and retail financing services, such as installment lending for the purchase of new and used Harley-Davidson motorcycles, as well as point-of-sale insurance and voluntary protection products. This segment also licenses third-party financial institutions that issue credit cards bearing the Harley-Davidson brand. Harley-Davidson, Inc. was founded in 1903 and is based in Milwaukee, Wisconsin.",
+  "capitalisation": 3118643712,
+  "chiffre_affaires": 3981763072,
+  "ebitda": 2067000,
+  "resultat_net": -131964000,
+  "marge_nette": -0.03314,
+  "marge_operationnelle": -0.04256,
+  "croissance_ca": -0.192,
+  "croissance_bpa": -0.871,
+  "roe": -0.04191,
+  "cours_ref": 30.88,
+  "objectif": 32.31818,
+  "recommandation": "buy",
+  "nb_analystes": 11,
+  "dette_fp": 0.7881900000000001,
+  "per_prev": 14.441108,
+  "rendement_div": 0.023342758,
+  "beta": 1.265,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Elevance Health",
+  "url": "https://en.wikipedia.org/wiki/Elevance_Health",
+  "description_courte": "American healthcare company",
+  "langue": "en",
+  "resume": "Elevance Health, Inc. is an American health insurance company. Prior to June 2022, Elevance Health was named Anthem, Inc. The company is the world's seventh largest healthcare company based on revenue. Its services include medical, pharmaceutical, dental, behavioral health, long-term care, and disability plans through affiliated companies such as Anthem Blue Cross and Blue Shield, Anthem Blue Cross in California, Wellpoint, and Carelon. It is the largest for-profit managed health care company in the Blue Cross Blue Shield Association. As of 2022, the company had 46.8 million members within its affiliated companies' health plans. Based on its 2021 revenues, the company ranked 20th on the 2022 Fortune 500. In 2023, the company's seat in the Forbes Global 2000 rankings was 78. Carelon Global Solutions, Elevance Health's Business Process Outsourcing (BPO)/Shared Services subsidiary, serves the group's offshore and customer service management. It operates sites in India, Puerto Rico, Philippines, and the United States.",
+  "activites": [
+   {
+    "titre": "Subsidiaries",
+    "texte": "Elevance Health includes the following subsidiaries: Amerigroup District of Columbia (Medicaid) Georgia (Medicaid) New Mexico (Medicare Advantage) Anthem Blue Cross California Blue Cross of California Partnership Plan (Medicaid) New York (upstate) Anthem Blue Cross Blue Shield Colorado Connecticut Georgia Indiana (includes Medicaid) Kentucky Anthem Blue Cross and Blue Shield Medicaid Maine Missouri (excluding 30 counties in the Kansas City area) Nevada Anthem Blue Cross and Blue Shield Healthcare Solutions (Medicaid) New Hampshire New York (downstate) HealthPlus (Medicaid) Ohio Virginia (excluding Alexandria City, Arlington County, Falls Church City, and parts of Fairfax County) HealthKeepers (Medicaid) Wisconsin Carelon Behavioral Health Carelon Behavioral Health of California Carelon Behavioral Health of Kansas Carelon Health of Pennsylvania Carelon Global Solutions (Business Process O…"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Healthcare Plans",
+  "siege": "Indianapolis, United States",
+  "effectif": 96129,
+  "site": "https://www.elevancehealth.com",
+  "dirigeant": "Ms. Gail Koziara Boudreaux (President, CEO & Director)",
+  "resume_en": "Elevance Health, Inc., together with its subsidiaries, operates as a health benefits company in the United States. The company operates in four segments: Health Benefits, CarelonRx, Carelon Services, and Corporate & Other. It offers a variety of health plans and services to individual, employer group risk-based and fee-based, BlueCard, Medicare, Medicaid, and FEP members; health products; a broad array of fee-based administrative managed care services; and specialty and other insurance products and services, such as stop loss, dental, vision, and supplemental health insurance benefits. The company also operates in the pharmacy services business; and markets and offers pharmacy services, including home delivery and specialty pharmacies, claims adjudication, formulary management, pharmacy networks, rebate administration, a prescription drug database, and member services, as well as infusion services and injectable therapies through ambulatory infusion centers.",
+  "capitalisation": 81589182464,
+  "chiffre_affaires": 201832005632,
+  "ebitda": 8712999936,
+  "resultat_net": 5138999808,
+  "marge_nette": 0.02546,
+  "marge_operationnelle": 0.03977,
+  "croissance_ca": 0.014,
+  "croissance_bpa": 0.179,
+  "roe": 0.114829995,
+  "cours_ref": 377.63,
+  "objectif": 482.38095,
+  "recommandation": "none",
+  "nb_analystes": 21,
+  "dette_fp": 0.68663,
+  "per": 16.089903,
+  "per_prev": 12.4685755,
+  "rendement_div": 0.017718514,
+  "beta": 0.643,
+  "devise_comptes": "USD"
+ }
+}

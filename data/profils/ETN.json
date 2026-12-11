@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Eaton (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Eaton_(entreprise)",
+  "description_courte": "entreprise spécialisée dans les systèmes électriques et hydrauliques",
+  "langue": "fr",
+  "resume": "Eaton Corporation est une entreprise spécialisée dans les systèmes électriques et hydrauliques. Son siège social était initialement situé à Cleveland aux États-Unis, mais a été déplacé à Dublin. Eaton Corporation est membre de l'association européenne des équipementiers automobiles, le CLEPA. Eaton se classait en 2026 au 43e rang mondial pour la production d'armement.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Industrial Machinery",
+  "siege": "Dublin, Ireland",
+  "effectif": 97303,
+  "site": "https://www.eaton.com",
+  "dirigeant": "Mr. Paulo Ruiz Sternadt (CEO & Director)",
+  "resume_en": "Eaton Corporation plc operates as a power management company in the United States, Canada, Latin America, Europe, and the Asia Pacific. It operates through Electrical Americas, Electrical Global, Aerospace, Vehicle, and eMobility segments. The company offers electrical and industrial components, power distribution and assemblies, residential products, single- and three-phase power quality and connectivity products, wiring devices, circuit protection products, utility power distribution products, and power reliability equipment; and hazardous duty electrical equipment, emergency lighting, fire detection, intrinsically safe explosion-proof instrumentation, and structural support systems. It also provides pumps, motors, hydraulic power units, hoses and fittings, and electro-hydraulic pumps; valves, cylinders, electronic controls, electromechanical actuators, sensors, aircraft flap and slat systems, and nose wheel steering systems; hose and thermoplastic tubing products, fittings, adapters, couplings, and sealing and ducting products; air-to-air refueling systems, fuel pumps, fuel inerting products, sensors, and adapters and regulators; oxygen generation systems, payload carriages, and thermal management products; wiring connectors and cables; and hydraulic and bag filters, strainers and cartridges, and golf grips for manufacturers of commercial and military aircraft, related aftermarket customers, and industrial applications.",
+  "capitalisation": 124292800512,
+  "chiffre_affaires": 31984001024,
+  "ebitda": 7057999872,
+  "resultat_net": 3896999936,
+  "marge_nette": 0.12184,
+  "marge_operationnelle": 0.17721,
+  "croissance_ca": 0.28,
+  "croissance_bpa": 0.07,
+  "roe": 0.19549999,
+  "cours_ref": 319.93,
+  "objectif": 456.84616,
+  "recommandation": "buy",
+  "nb_analystes": 26,
+  "dette_fp": 0.9952,
+  "per": 31.961037,
+  "per_prev": 19.429155,
+  "rendement_div": 0.012895175,
+  "beta": 1.165,
+  "devise_comptes": "USD"
+ }
+}

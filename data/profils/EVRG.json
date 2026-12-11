@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Evergy",
+  "url": "https://en.wikipedia.org/wiki/Evergy",
+  "description_courte": "United States utility company",
+  "langue": "en",
+  "resume": "Evergy, Inc. is an American investor-owned utility (IOU) with publicly traded stock with headquarters in Topeka, Kansas, and in Kansas City, Missouri. The company was formed from a merger of Westar Energy of Topeka and Great Plains Energy of Kansas City, parent company of Kansas City Power & Light. Evergy is the largest electric company in Kansas, serving more than 1.7 million residential, commercial and industrial customers in Kansas and Missouri. Its more than 40 power plants have generating capacity of 16,000 megawatt electricity in Kansas and Missouri. Service territory covers 28,130 square miles (72,900 km2) in east Kansas and west Missouri. It owns more than 10,100 miles (16,300 km) of transmission lines and about 52,000 miles (84,000 km) of distribution lines.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Regulated Electric",
+  "siege": "Kansas City, United States",
+  "effectif": 4691,
+  "site": "https://investors.evergy.com",
+  "dirigeant": "Mr. David A. Campbell J.D. (CEO, President & Chairman of the Board)",
+  "resume_en": "Evergy, Inc., together with its subsidiaries, engages in the generation, transmission, distribution, and sale of electricity in the United States. The company generates electricity through coal, landfill gas, uranium, and natural gas and oil sources, as well as solar, wind, and other renewable sources. It serves residences, commercial firms, industrials, municipalities, and other electric utilities. The company was incorporated in 2017 and is headquartered in Kansas City, Missouri.",
+  "capitalisation": 19594539008,
+  "chiffre_affaires": 6380599808,
+  "ebitda": 3006400000,
+  "resultat_net": 1063699968,
+  "marge_nette": 0.16670999,
+  "marge_operationnelle": 0.27254,
+  "croissance_ca": 0.158,
+  "croissance_bpa": 0.276,
+  "roe": 0.10058,
+  "cours_ref": 83.56,
+  "objectif": 92.67857,
+  "recommandation": "buy",
+  "nb_analystes": 14,
+  "dette_fp": 1.46623,
+  "per": 18.610245,
+  "per_prev": 18.255701,
+  "rendement_div": 0.03252984,
+  "beta": 0.461,
+  "devise_comptes": "USD"
+ }
+}

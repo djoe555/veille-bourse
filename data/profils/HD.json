@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Home Depot",
+  "url": "https://fr.wikipedia.org/wiki/Home_Depot",
+  "description_courte": "entreprise",
+  "langue": "fr",
+  "resume": "Home Depot, Inc. est une entreprise de distribution américaine pour l'équipement de la maison (bricolage, jardinage, etc.) dont le siège social est situé dans la ville d'Atlanta en Géorgie. The Home Depot est le no 1 mondial de la distribution de détail de produits de rénovation résidentielle. La commercialisation des produits est assurée au travers d'un réseau de 2 287 magasins (dont 1 981 aux États-Unis, 182 au Canada et 124 au Mexique).",
+  "activites": [
+   {
+    "titre": "Implantation",
+    "texte": "Au Québec, il y a 22 magasins qui portent le nom Home Depot. Ils sont cinquième après RONA, Groupe BMR, Réno-Dépôt, et Home Hardware. En Chine, cinq des douze Home Depot ouverts en 2006 ont fermé en raison de différences culturelles entre Chinois et Américains. En Amérique latine, les Home Depot n'ont pas eu beaucoup de succès et ont dû vendre leurs magasins, sauf au Mexique, où Home Depot est bien implanté."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Home Improvement Retail",
+  "siege": "Atlanta, United States",
+  "effectif": 470000,
+  "site": "https://www.homedepot.com",
+  "dirigeant": "Mr. Richard V. McPhail (CEO & Director)",
+  "resume_en": "The Home Depot, Inc. operates as a home improvement retailer in the United States and internationally. It sells various building materials, home improvement products, lawn and garden products, and décor products, as well as facilities maintenance, repair, and operations products. The company also offers installation services for flooring, water heaters, baths, garage doors, cabinets, cabinet makeovers, countertops, sheds, furnaces and central air systems, windows, and window coverings. In addition, it provides tool and equipment rental services. The company serves consumers, such as do-it-yourself homeowners and do-it-for-me customers; and professional renovators/remodelers, general contractors, homebuilders, maintenance professionals, handymen, property managers, building service contractors and specialty tradespeople, such as electricians, landscapers, insulation installers, plumbers, painters, pool contractors, roofers, and wallboard and ceiling installers.",
+  "capitalisation": 344408686592,
+  "chiffre_affaires": 171222007808,
+  "ebitda": 24768999424,
+  "resultat_net": 14339000320,
+  "marge_nette": 0.08375,
+  "marge_operationnelle": 0.11919,
+  "croissance_ca": 0.049,
+  "croissance_bpa": 0.028,
+  "roe": 0.94803,
+  "cours_ref": 345.15,
+  "objectif": 375.1875,
+  "recommandation": "buy",
+  "nb_analystes": 32,
+  "dette_fp": 3.4173899999999997,
+  "per": 24.221052,
+  "per_prev": 22.005957,
+  "rendement_div": 0.0066453707,
+  "beta": 0.907,
+  "devise_comptes": "USD"
+ }
+}

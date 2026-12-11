@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Hubbell Incorporated",
+  "url": "https://en.wikipedia.org/wiki/Hubbell_Incorporated",
+  "description_courte": "American industrial company",
+  "langue": "en",
+  "resume": "Hubbell Incorporated, headquartered in Shelton, Connecticut, is an American company that designs, manufactures, and sells electrical and electronic products for non-residential and residential construction, industrial, and utility applications. Hubbell was founded by Harvey Hubbell as a proprietorship in 1888, and was incorporated in Connecticut in 1905. The company is ranked 651st on the Fortune 500 list of the largest United States corporations by total revenue. The company operates two segments: the utility solutions segment, which produces items such as arresters, insulators, connectors, anchors, bushings, enclosures, cutoffs and switches and the electrical solutions segment, which produces application wiring device products, rough-in electrical products, connector and grounding products, and lighting fixtures, as well as other electrical equipment. Hubbell has manufacturing facilities in the United States, Canada, Switzerland, Puerto Rico, Mexico, China, Italy, the United Kingdom, Brazil and Australia and maintains sales offices in Singapore, China, India, Mexico, South Korea, and countries in the Middle East.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Electrical Equipment & Parts",
+  "siege": "Shelton, United States",
+  "effectif": 19600,
+  "site": "https://www.hubbell.com",
+  "dirigeant": "Mr. Gerben W. Bakker (President, CEO & Chairman)",
+  "resume_en": "Hubbell Incorporated, together with its subsidiaries, manufactures and sells electrical and utility solutions in the United States and internationally. It operates through two segments, Electrical Solutions and Utility Solutions. The Utility Solution segment offers critical components that allow the grid to transmit and distribute energy, as well as the communications and controls technologies, including utility transmission and distribution components, such as arresters, insulators, connectors, anchors, bushings, enclosures, cutouts, and switches; and solutions that serve the edge of the utility infrastructure comprising smart meters, communications systems, and protection and control devices. It sells its products under various brands and/or trademarks to the electrical distribution, substation and transmission markets, as well as markets for grid protection and controls, utility meters and advanced metering infrastructure and telcom and gas distribution markets. The Electrical Solution segment offers standard and special application wiring device products, rough-in electrical products, connector and grounding products, and other electrical equipment for use in industrial, commercial, and institutional facilities by electrical contractors, maintenance personnel, electricians, utilities, and telecommunications companies.",
+  "capitalisation": 22110406656,
+  "chiffre_affaires": 6593699840,
+  "ebitda": 1603299968,
+  "resultat_net": 907600000,
+  "marge_nette": 0.13784,
+  "marge_operationnelle": 0.20103,
+  "croissance_ca": 0.246,
+  "croissance_bpa": 0.036,
+  "roe": 0.23429,
+  "cours_ref": 418.48,
+  "objectif": 532.1539,
+  "recommandation": "buy",
+  "nb_analystes": 13,
+  "dette_fp": 1.2887,
+  "per": 24.544283,
+  "per_prev": 18.175169,
+  "rendement_div": 0.012836738,
+  "beta": 0.818,
+  "devise_comptes": "USD"
+ }
+}

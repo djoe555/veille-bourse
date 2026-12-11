@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Fidelity National Information Services",
+  "url": "https://fr.wikipedia.org/wiki/Fidelity_National_Information_Services",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Fidelity National Information Services (FIS) est une entreprise de services financiers basée à Jacksonville (Floride) en Floride.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Information Technology Services",
+  "siege": "Jacksonville, United States",
+  "effectif": 44000,
+  "site": "https://www.fisglobal.com",
+  "dirigeant": "Ms. Stephanie L. Ferris (CEO, President & Director)",
+  "resume_en": "Fidelity National Information Services, Inc. provides solutions to financial institutions, businesses, and developers worldwide. The company operates through Banking Solutions, Capital Market Solutions, and Corporate and Other segments. It provides core processing and ancillary applications; mobile and online banking; fraud, risk management, and compliance; card and retail payment; electronic funds transfer and network; wealth and retirement; and item processing and output solutions. The company also offers trading and assets, lending, leveraged and syndicated loan markets, and treasury and risk solutions. Fidelity National Information Services, Inc. was founded in 1968 and is headquartered in Jacksonville, Florida.",
+  "capitalisation": 12020765696,
+  "chiffre_affaires": 12938000384,
+  "ebitda": 3703000064,
+  "resultat_net": 3464000000,
+  "marge_nette": 0.26774,
+  "marge_operationnelle": 0.21464,
+  "croissance_ca": 0.271,
+  "croissance_bpa": 0.38,
+  "roe": 0.23042,
+  "cours_ref": 23.32,
+  "objectif": 34.26087,
+  "recommandation": "hold",
+  "nb_analystes": 23,
+  "dette_fp": 1.28433,
+  "per": 3.4857996,
+  "per_prev": 4.325383,
+  "rendement_div": 0.06963563,
+  "beta": 0.934,
+  "devise_comptes": "USD"
+ }
+}

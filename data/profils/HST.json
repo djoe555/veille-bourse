@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Host Hotels & Resorts",
+  "url": "https://en.wikipedia.org/wiki/Host_Hotels_%26_Resorts",
+  "description_courte": "International hotel company in Bethesda, Maryland, United States",
+  "langue": "en",
+  "resume": "Host Hotels & Resorts, Inc. is an American real estate investment trust that invests in hotels. The company is based in Bethesda, Maryland. As of December 31, 2024, the company owned 81 upscale hotels with approximately 43,400 rooms in the United States, Brazil, and Canada.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Hotel & Motel",
+  "siege": "Bethesda, United States",
+  "effectif": 162,
+  "site": "https://www.hosthotels.com",
+  "dirigeant": "Mr. James F. Risoleo (President, CEO & Director)",
+  "resume_en": "Host Hotels & Resorts, Inc. is an S&P 500 company and is the largest lodging real estate investment trust and one of the largest owners of luxury and upper-upscale hotels. The Company currently owns 70 properties in the United States and five properties internationally totaling approximately 41,300 rooms. The Company also holds non-controlling interests in seven domestic joint ventures. Guided by a disciplined approach to capital allocation and aggressive asset management, the Company partners with premium brands such as Marriott, Ritz-Carlton, Westin, W, The Luxury Collection, Hyatt, Fairmont, 1 Hotels, Hilton, Swissôtel, ibis and Novotel, as well as independent brands. Host Hotels & Resorts, Inc. was established in 1927 and was incorporated in Maryland.",
+  "capitalisation": 17558321152,
+  "chiffre_affaires": 6253000192,
+  "ebitda": 1714000000,
+  "resultat_net": 936000000,
+  "marge_nette": 0.14969,
+  "marge_operationnelle": 0.14969,
+  "croissance_ca": 0.014,
+  "croissance_bpa": -0.565,
+  "roe": 0.14212,
+  "cours_ref": 25.28,
+  "objectif": 26.9375,
+  "recommandation": "buy",
+  "nb_analystes": 20,
+  "dette_fp": 0.86104,
+  "per": 18.588236,
+  "per_prev": 21.593735,
+  "rendement_div": 0.03117693,
+  "beta": 1.102,
+  "devise_comptes": "USD"
+ }
+}

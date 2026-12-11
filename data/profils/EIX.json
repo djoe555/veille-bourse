@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Edison International",
+  "url": "https://fr.wikipedia.org/wiki/Edison_International",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Edison International est une société par actions américaine du secteur énergétique qui produit, transporte et distribue de l'électricité.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Regulated Electric",
+  "siege": "Rosemead, United States",
+  "effectif": 13725,
+  "site": "https://www.edison.com",
+  "dirigeant": "Dr. Pedro J. Pizarro Ph.D. (President, CEO & Director)",
+  "resume_en": "Edison International, through its subsidiaries, engages in the generation and distribution of electric power. The company supplies and delivers through its electrical infrastructure to an approximately 50,000 square-mile area of southern, central, and coastal California. It serves residential, commercial, industrial, public authorities, agricultural, street lighting, and other sectors. The company's distribution network consists of approximately 13,000 circuit-miles of lines ranging from 55 kV to 500 kV and approximately 80 transmission substations; and approximately 38,000 circuit-miles of overhead lines, approximately 32,000 circuit-miles of underground lines, and approximately 730 distribution substations. Edison International was founded in 1886 and is based in Rosemead, California.",
+  "capitalisation": 24076136448,
+  "chiffre_affaires": 18559000576,
+  "ebitda": 8088999936,
+  "resultat_net": 3636000000,
+  "marge_nette": 0.19597,
+  "marge_operationnelle": 0.28148,
+  "croissance_ca": -0.15,
+  "croissance_bpa": -0.134,
+  "roe": 0.18756,
+  "cours_ref": 62.57,
+  "objectif": 64.25,
+  "recommandation": "hold",
+  "nb_analystes": 14,
+  "dette_fp": 2.19575,
+  "per": 6.6634717,
+  "per_prev": 9.635166,
+  "rendement_div": 0.055044718,
+  "beta": 0.522,
+  "devise_comptes": "USD"
+ }
+}

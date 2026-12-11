@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "EchoStar Communications",
+  "url": "https://fr.wikipedia.org/wiki/EchoStar_Communications",
+  "description_courte": "entreprise américaine",
+  "langue": "fr",
+  "resume": "EchoStar Communications est une entreprise américaine de télécommunications par satellites qui fait partie de l'indice NASDAQ-100. En septembre 2025, AT&T rachète des bandes de fréquences à EchoStar pour un total de 23 milliards de dollars. En même temps, SpaceX rachète des bandes de fréquences à EchoStar pour 17 milliards de dollars. Cela permettra à Starlink de proposer des abonnements mobiles.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Communication Services",
+  "industrie": "Telecom Services",
+  "siege": "Englewood, United States",
+  "effectif": 12100,
+  "site": "https://www.echostar.com",
+  "dirigeant": "Mr. Charles William Ergen (Co-Founder, President, CEO & Executive Chairman of the Board)",
+  "resume_en": "EchoStar Corporation provides pay-tv services in the United States, Mexico, Canada, South and Central America, Asia, Africa, Australia, Europe, India, and the Middle East. The Pay-TV segment offers a direct broadcast and fixed satellite, owned and leased satellites, leased fiber optic networks, in-home services, and call center operation services; digital broadcast operations, including satellite uplinking/downlinking, transmission and, other services to third-party pay-TV providers; multichannel, live-linear and on-demand streaming over-the-top Internet-based domestic, international, Latino, and Freestream video programming services; and receiver systems. Its Wireless segment provides wireless communication services and products; and a range of wireless devices. The Broadband and Satellite Services offers broadband satellite technologies, and internet products and services to consumer customers, including home and small to medium-sized businesses; managed services, equipment, hardware, satellite services, and communications solutions to government and enterprise customers, as well as to the unserved and underserved consumer, enterprise, aeronautical, and government markets; and integrated multi-transport solutions that enable airline and airline service providers to deliver in-flight network connectivity.",
+  "capitalisation": 27407233024,
+  "chiffre_affaires": 12167277568,
+  "ebitda": 2000359040,
+  "resultat_net": 9890552832,
+  "marge_nette": 0.81288004,
+  "marge_operationnelle": 0.1121,
+  "croissance_ca": -0.688,
+  "roe": 0.8235,
+  "cours_ref": 94.19,
+  "objectif": 143.1,
+  "recommandation": "none",
+  "nb_analystes": 10,
+  "dette_fp": 0.56961,
+  "per": 3.3294451,
+  "per_prev": 5.487863,
+  "rendement_div": 0.0,
+  "beta": 1.109,
+  "devise_comptes": "USD"
+ }
+}

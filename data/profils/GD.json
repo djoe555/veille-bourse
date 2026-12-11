@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "General Dynamics",
+  "url": "https://fr.wikipedia.org/wiki/General_Dynamics",
+  "description_courte": "entreprise de défense américaine",
+  "langue": "fr",
+  "resume": "General Dynamics, fondée en 1952, est initialement une société de conception et de fabrication d'avions militaires travaillant principalement pour le compte du gouvernement américain. On lui doit la construction du F-16 Fighting Falcon et du F-111 Raven. En 2008, ces avions sont développés par Lockheed Martin qui a racheté en 1993 la compagnie créatrice de ces appareils. General Dynamics se classe en 2026 au troisième rang mondial pour la production d'armement.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Aerospace & Defense",
+  "siege": "Reston, United States",
+  "effectif": 117000,
+  "site": "https://www.gd.com",
+  "dirigeant": "Ms. Phebe N. Novakovic (Chairperson & CEO)",
+  "resume_en": "General Dynamics Corporation operates as an aerospace and defense company worldwide. It operates through four segments: Aerospace, Marine Systems, Combat Systems, and Technologies. The Aerospace segment produces and sells business jets; and offers aircraft maintenance and repair, management, aircraft-on-ground support, customer support and custom completion services, modifications, upgrades, and lifecycle sustainment support services. The Marine Systems segment designs and builds nuclear-powered submarines, surface combatants, and auxiliary ships for the United States Navy and Jones Act ships for commercial customers, as well as provides maintenance, modernization, and lifecycle support services for navy ships; offers and program management, planning, engineering, and design support services for submarine construction programs. The Combat Systems segment manufactures land combat solutions, such as wheeled and tracked combat vehicles, Stryker wheeled combat vehicles, piranha vehicles, weapons systems, energetics and munitions, mobile bridge systems with payloads, tactical vehicles, main battle tanks, and armored vehicles; and offers modernization programs, support and sustainment services, and development programs.",
+  "capitalisation": 101895954432,
+  "chiffre_affaires": 56519999488,
+  "ebitda": 6819999744,
+  "resultat_net": 4656999936,
+  "marge_nette": 0.082399994,
+  "marge_operationnelle": 0.10386,
+  "croissance_ca": 0.129,
+  "croissance_bpa": 0.157,
+  "roe": 0.18006,
+  "cours_ref": 377.08,
+  "objectif": 418.87183,
+  "recommandation": "buy",
+  "nb_analystes": 22,
+  "dette_fp": 0.33087000000000005,
+  "per": 21.936008,
+  "per_prev": 19.87831,
+  "rendement_div": 0.016525222,
+  "beta": 0.305,
+  "devise_comptes": "USD"
+ }
+}

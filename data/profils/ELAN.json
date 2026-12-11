@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Elanco",
+  "url": "https://fr.wikipedia.org/wiki/Elanco",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Elanco Animal Health est une entreprise pharmaceutique américaine spécialisée dans les produits vétérinaires.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Drug Manufacturers - Specialty & Generic",
+  "siege": "Indianapolis, United States",
+  "effectif": 9400,
+  "site": "https://www.elanco.com",
+  "dirigeant": "Mr. Jeffrey N. Simmons (President, CEO & Director)",
+  "resume_en": "Elanco Animal Health Incorporated, an animal health company, innovates, develops, manufactures, and markets products for pets and farm animals worldwide. The company offers pet health products, such as parasiticides, vaccines, and therapeutics that protect pets from fleas, ticks, and internal parasites under the Seresto, K-9 Advantage, Advantix, and Advocate trademarks; prescription parasiticide products, an over-the-counter treatments for the prevention and elimination of fleas and ticks under the Credelio Family, Interceptor Plus, Drontal family, and Drontal Plus; vaccines portfolio that provides differentiated prevention coverage for a number of important pet health risks; and therapeutics portfolio for the treatment of pain, otitis, cardiovascular, and dermatology indications, as well as osteoarthritis for dogs and cats under the Galliprant trademark. It also provides farm animal products that help farmers improve animal health and wellbeing, and raise livestock, such as cattle, swine, and poultry. In addition, the company offers medicated feed additives, injectable antibiotics, vaccines, insecticides and enzymes, and others under the Rumensin, Baytril, and Experior trademarks for cattle; and under the Maxiban and Monteban trademarks for the control and prevention of intestinal disease in poultry.",
+  "capitalisation": 14010152960,
+  "chiffre_affaires": 5148000256,
+  "ebitda": 1067000000,
+  "resultat_net": -147000000,
+  "marge_nette": -0.02855,
+  "marge_operationnelle": 0.07712,
+  "croissance_ca": 0.113,
+  "roe": -0.021979999,
+  "cours_ref": 28.03,
+  "objectif": 31.69231,
+  "recommandation": "buy",
+  "nb_analystes": 13,
+  "dette_fp": 0.6059100000000001,
+  "per_prev": 21.576145,
+  "rendement_div": 0.0,
+  "beta": 1.648,
+  "devise_comptes": "USD"
+ }
+}

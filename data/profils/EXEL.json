@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Exelixis",
+  "url": "https://en.wikipedia.org/wiki/Exelixis",
+  "description_courte": "American biotechnology company",
+  "langue": "en",
+  "resume": "Exelixis, Inc. is a genomics-based drug discovery company located in Alameda, California, and the producer of Cometriq, a treatment approved by the U.S. Food and Drug Administration (FDA) for medullary thyroid cancer with clinical activity in several other types of metastatic cancer.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Biotechnology",
+  "siege": "Alameda, United States",
+  "effectif": 1077,
+  "site": "https://www.exelixis.com",
+  "dirigeant": "Dr. Michael M. Morrissey Ph.D. (CEO, President & Director)",
+  "resume_en": "Exelixis, Inc., an oncology company, focuses on the discovery, development, and commercialization of new medicines for difficult-to-treat cancers in the United States. The company offers CABOMETYX tablets for the treatment of patients with advanced renal cell carcinoma who received prior anti-angiogenic therapy; and COMETRIQ capsules for the treatment of progressive and metastatic medullary thyroid cancer. Its CABOMETYX and COMETRIQ are derived from cabozantinib, an inhibitor of multiple tyrosine kinases, including MET, AXL, RET, and VEGF receptors. The company also offers COTELLIC, an inhibitor of MEK as a combination regimen to treat specific forms of advanced melanoma; and MINNEBRO, an oral non-steroidal selective blocker of the mineralocorticoid receptor for the treatment of hypertension in Japan. It develops zanzalintinib, a novel, potent oral inhibitor of kinases, including the TAM kinases, MET, and VEGF receptors; XL309, a small molecule inhibitor of USP1, a synthetic lethal target in the context of BRCA-mutated tumors; XB010, an antibody-drug conjugates (ADC) consisting of a MMAE payload conjugated to a monoclonal antibody targeting the tumor antigen 5T4; XB628, a first-in-class bispecific antibody that targets programmed cell death ligand 1and natural killer cell receptor group 2A; and XB371, a next-generation tissue factor targeting ADC with a topoisomerase inhibitor payload.",
+  "capitalisation": 16712305664,
+  "chiffre_affaires": 2496860928,
+  "ebitda": 1031900992,
+  "resultat_net": 885139968,
+  "marge_nette": 0.3545,
+  "marge_operationnelle": 0.40214002,
+  "croissance_ca": 0.102,
+  "croissance_bpa": 0.232,
+  "roe": 0.44318,
+  "cours_ref": 68.49,
+  "objectif": 61.35714,
+  "recommandation": "buy",
+  "nb_analystes": 14,
+  "dette_fp": 0.08845,
+  "per": 20.754545,
+  "per_prev": 16.023151,
+  "rendement_div": 0.0,
+  "beta": 0.431,
+  "devise_comptes": "USD"
+ }
+}

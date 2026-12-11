@@ -1,0 +1,47 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Halozyme",
+  "url": "https://en.wikipedia.org/wiki/Halozyme",
+  "description_courte": "Biotechnology company",
+  "langue": "en",
+  "resume": "Halozyme Therapeutics, Inc. is an American biotechnology company. It develops oncology therapies designed to target the tumor microenvironment. The company was founded in 1998 and went public in 2004. Halozyme is headquartered in San Diego, California.",
+  "activites": [
+   {
+    "titre": "Approved products",
+    "texte": "Hylenex: Approved by the U.S. Food and Drug Administration (FDA) on 12/02/2005. Hylenex is a hyaluronidase (human recombinant) injection indicated for use in subcutaneous fluid administration, dispersion and absorption of injected drugs, and subcutaneous urography."
+   },
+   {
+    "titre": "Product candidates",
+    "texte": "PEGPH20: A PEGylated drug candidate based on Halozyme's proprietary rHuPH20 enzyme (a recombinant human hyaluronidase enzyme). It breaks down or depletes hyaluronan (HA), which can build up in certain tumors. The goal of PEGPH20 is to break down HA so that some anti-cancer therapies and activated immune cells can better reach the cancer cells of HA-high tumors. On November 4, 2019, Halozyme announced it has halted development of PEGPH20."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Biotechnology",
+  "siege": "San Diego, United States",
+  "effectif": 423,
+  "site": "https://halozyme.com",
+  "dirigeant": "Dr. Helen I. Torley M.B. Ch. B., M.R.C.P. (President, CEO & Director)",
+  "resume_en": "Halozyme Therapeutics, Inc., a biopharmaceutical company, researches, develops, and commercializes of proprietary enzymes and devices in the United States, Switzerland, Belgium, Japan, and internationally. The company's products are based on the patented recombinant human hyaluronidase enzyme (rHuPH20) that enables delivery of injectable biologics, such as monoclonal antibodies and other therapeutic molecules, as well as small molecules and fluids. It offers Hylenex recombinant, a formulation of rHuPH20 that facilitates subcutaneous (SC) administration to enhance the dispersion and absorption of other injected drugs in SC urography and to enhance resorption of radiopaque agents; and XYOSTED, an injection for SC administration of testosterone replacement therapy. The company also provides Herceptin (trastuzumab) under the brand name Herceptin Hylecta; and Phesgo to treat breast cancer; Mabthera SC for chronic lymphocytic leukemia treatment; Tecentriq SC for IV infusion; Ocrevus SC for multiple sclerosis; HYQVIA to treat primary immunodeficiency disorders; DARZALEX to treat amyloidosis, and smoldering and multiple myeloma; epinephrine Injection to treat allergic reactions; nivolumab and relatlimab to treat metastatic or unresectable melanoma; teriparatide injections; ARGX-113; and ARGX-117 to treat severe autoimmune diseases in multifocal motor neuropathy. It has collaborations and licensing agreements with F. Hoffmann-La Roche, Ltd.",
+  "capitalisation": 11501328384,
+  "chiffre_affaires": 1802448000,
+  "ebitda": 1140414976,
+  "resultat_net": 485420000,
+  "marge_nette": 0.26931,
+  "marge_operationnelle": 0.56675,
+  "croissance_ca": 0.392,
+  "croissance_bpa": 0.406,
+  "roe": 2.16379,
+  "cours_ref": 100.88,
+  "objectif": 120.11111,
+  "recommandation": "buy",
+  "nb_analystes": 9,
+  "per": 25.157104,
+  "per_prev": 9.535458,
+  "rendement_div": 0.0,
+  "beta": 0.988,
+  "devise_comptes": "USD"
+ }
+}

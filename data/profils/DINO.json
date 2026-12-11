@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "HF Sinclair",
+  "url": "https://en.wikipedia.org/wiki/HF_Sinclair",
+  "description_courte": "American energy company",
+  "langue": "en",
+  "resume": "HF Sinclair Corporation (HF Sinclair) is an American energy company that manufactures and sells products such as gasoline, diesel fuel, jet fuel, renewable diesel, specialty lubricant products, specialty chemicals, and specialty and modified asphalt, among others. It is based in Dallas, Texas, United States. The company operates seven complex oil refineries with a total crude oil processing capacity of 678,000 barrels per stream day. It has refining facilities in El Dorado, Kansas (coking refinery - 135,000 bbl/d), Artesia, New Mexico (100,000 bbl/d), Tulsa, Oklahoma (125,000 bbl/d), Woods Cross, Utah (45,000 bbl/d), Sinclair, Wyoming (94,000 bbl/d), Anacortes, Washington (149,000 bbl/d), and Casper, Wyoming (30,000 bbl/d). The company operates three renewable diesel facilities in Sinclair, Wyoming (10,000 bbl/d), Artesia, New Mexico (9,000 bbl/d), Cheyenne, Wyoming (6,000 bbl/d) and three lubricants and specialties facilities in Mississauga (15,600 bbl/d), Petrolia, Pennsylvania and in the Netherlands. The company also operates asphalt terminals in Arizona, New Mexico, and Oklahoma. The company ranked 279th in the 2021 Fortune 500, based on its 2020 revenue.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas Refining & Marketing",
+  "siege": "Dallas, United States",
+  "effectif": 5165,
+  "site": "https://www.hfsinclair.com",
+  "dirigeant": "Mr. Franklin  Myers J.D. (CEO & Chairman of the Board)",
+  "resume_en": "HF Sinclair Corporation operates as an independent energy company in the United States. It operates through five segments: Refining, Renewables, Marketing, Lubricants & Specialties, and Midstream. The company produces and markets gasoline, diesel fuel, jet fuel, renewable diesel, specialty lubricant products, specialty chemicals, commodity and modified asphalt products, and others. It also owns and operates refineries located in Kansas, Oklahoma, New Mexico, Wyoming, Washington, and Utah, as well as markets its refined products principally in the Southwest United States and Rocky Mountains, Pacific Northwest, and in other neighboring Plains states. In addition, the company supplies fuels to 1,700 branded stations and licenses the use of the Sinclair brand at approximately 350 additional locations, as well as provision of other marketing activities. Further, the company produces base oils and other specialized lubricants; and provides petroleum product and crude oil transportation, terminalling, storage, and throughput services to the petroleum sector. Additionally, it offers hydrocarbon chemicals, including white oils, petrolatums, and waxes. The company also exports its products. HF Sinclair Corporation was incorporated in 1947 and is headquartered in Dallas, Texas.",
+  "capitalisation": 14584403968,
+  "chiffre_affaires": 34834001920,
+  "ebitda": 5416999936,
+  "resultat_net": 3500999936,
+  "marge_nette": 0.10125,
+  "marge_operationnelle": 0.139,
+  "croissance_ca": 0.497,
+  "croissance_bpa": 4.306,
+  "roe": 0.33206,
+  "cours_ref": 86.16,
+  "objectif": 116.5,
+  "recommandation": "hold",
+  "nb_analystes": 16,
+  "dette_fp": 0.28522,
+  "per": 4.3914375,
+  "per_prev": 4.917191,
+  "rendement_div": 0.023032304,
+  "beta": 0.79,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Hasbro",
+  "url": "https://fr.wikipedia.org/wiki/Hasbro",
+  "description_courte": "marque de jouet",
+  "langue": "fr",
+  "resume": "Hasbro est une société américaine spécialisée dans les jouets et les jeux qui est créée en 1923 par les frères Henry et Hillel Hassenfeld à Providence (Rhode Island). Hasbro est la contraction de « Hassenfeld Brothers ». Initialement entreprise de textile, Hassenfeld Brothers se diversifie dans les accessoires de papeterie puis dans le périscolaire avant de se convertir au jouet dans les années 1940. Hasbro est connu pour plusieurs marques et leurs déclinaisons dont M. Patate en 1952, G.I. Joe en 1964, et My Little Pony en 1983. En 1975, Hasbro arrête la production des figurines GI Joe en raison de la hausse du prix du plastique liée au premier choc pétrolier. Elle continue dans les figurines articulées avec Action Joe, produit toutefois arrêté en 1981, puis avec les Action Man. Dans les années 1980, la société décline ses marques en séries télévisées d'animation puis dans les années 2000 en longs métrages. En 1984, Hasbro entre dans les jeux de sociétés avec l'achat de Milton Bradley Company puis en 1991 avec l'achat de Tonka maison mère de Kenner, Parker Brothers et Playskool. En 1999, Hasbro achète l'éditeur de jeu de carte Wizards of the Coast. Hasbro est aussi un important producteur de jouets au travers de licences comme celles de Disney, Pokémon ou Jurassic Park.",
+  "activites": [
+   {
+    "titre": "Organisation",
+    "texte": "Hasbro est devenu un groupe de loisirs qui détient plusieurs filiales : Funskool Playskool Tiger Electronics Tonka Wizards of the Coast Avalon Hill (marque) Mirrorstone Books Hasbro Gaming Milton Bradley Company Parker Brothers Hasbro Entertainment and Licensing Hasbro Studios Hasbro Films Allspark Pictures Cake Mix Studios Discovery Family (40 %) Boulder Media Limited Backflip Studios (70 %) Mixels"
+   },
+   {
+    "titre": "Anciennes filiales",
+    "texte": "Claster Television (fermée en 2000) Empire Pencil Galoob (devenue une marque en 2005) Hasbro Interactive (vendue en 2001 à Infogrames Entertainment) Kenner Products (fermée en 2000) Larami (marque qui a été fusionnée dans la marque Nerf) Selchow and Righter Wrebbit Cranium"
+   },
+   {
+    "titre": "Marques",
+    "texte": "Hasbro possède plusieurs marques en propre dont : M. Patate My Little Pony Transformers G.I. Joe Jem et les Hologrammes Play-Doh Nerf (marque) Mixels À la suite du rachat de Parker et MB, Hasbro a repris les catalogues d'éditeurs français plus anciens comme Miro Company ou Capiepa. Hasbro est l'éditeur de jeux très connus comme Abalone, Cluedo, Monopoly, Trivial Pursuit, Puissance 4, Twister, La Course à l'héritage, La Bonne Paye, Diplomatie ou Risk. En plus de ses marques, Hasbro commercialise aussi des jeux et jouets sous licence Disney, Donjons et Dragons, Jurassic Park, Pokémon, 1, rue Sésame, Star Wars, Beyblade."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Leisure",
+  "siege": "Pawtucket, United States",
+  "effectif": 4520,
+  "site": "https://corporate.hasbro.com",
+  "dirigeant": "Mr. Christian P. Cocks (CEO & Director)",
+  "resume_en": "Hasbro, Inc. operates as a toy and game company in the United States, Europe, Canada, Mexico, Latin America, Australia, China, and Hong Kong. The company offers trading cards and collectibles, action figures, arts and crafts and creative play products, dolls, play sets, preschool toys, plush products, vehicles and toy-related specialty products, sports action products and accessories, and other consumer products; and licensed products, such as apparel, publishing products, home goods and electronics, and toy products. It also engages in the sourcing, marketing, and sale of toy and game products; and promotes its brands through the out-licensing of trademarks, characters, and other brand and intellectual property rights to third parties through the sale of branded consumer products, such as toys and apparel. In addition, the company is involved in the promotion of its brands through the development of trading cards, role-playing, and digital game experiences based on Hasbro and Wizards of the Coast games; and license certain brands to other third-party digital game developers who transform Hasbro brand-based characters and other intellectual properties, into digital gaming experiences. Further, it develops and produces of Hasbro-branded entertainment content, including film, television, children's programming, digital content, and live entertainment.",
+  "capitalisation": 16410078208,
+  "chiffre_affaires": 5181000192,
+  "ebitda": 1548400000,
+  "resultat_net": 955400000,
+  "marge_nette": 0.1844,
+  "marge_operationnelle": 0.2752,
+  "croissance_ca": 0.15,
+  "croissance_bpa": 0.689,
+  "roe": 1.3978101,
+  "cours_ref": 117.33,
+  "objectif": 128.46153,
+  "recommandation": "strong_buy",
+  "nb_analystes": 13,
+  "dette_fp": 4.1035,
+  "per": 17.485842,
+  "per_prev": 16.757479,
+  "rendement_div": 0.023294508,
+  "beta": 0.38,
+  "devise_comptes": "USD"
+ }
+}

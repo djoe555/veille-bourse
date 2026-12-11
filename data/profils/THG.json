@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Hanover Insurance",
+  "url": "https://en.wikipedia.org/wiki/Hanover_Insurance",
+  "description_courte": "Insurance company based in Worcester",
+  "langue": "en",
+  "resume": "The Hanover Insurance Group, Inc. is an insurance company based in Worcester, Massachusetts. It was the original name of a property-liability insurance firm established in 1852, and it remained a publicly traded company under that name until the early 1990s, when it changed its name to Allmerica Property & Casualty Companies. In 1996 it spun off Allmerica Financial Corporation as a property and casualty insurance and financial services holding company, which then bought out the original firm, and grew to become one of the 500 largest publicly traded companies of the United States.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance - Property & Casualty",
+  "siege": "Worcester, United States",
+  "effectif": 4900,
+  "site": "https://www.hanover.com",
+  "dirigeant": "Mr. John Conner Roche (President, CEO & Director)",
+  "resume_en": "The Hanover Insurance Group, Inc., through its subsidiaries, provides various property and casualty insurance products and services for individuals and businesses in the United States. It operates in four segments: Core Commercial, Specialty, Personal Lines, and Other. The company offers commercial multiple peril, commercial automobile, workers' compensation, and other core commercial coverage; and professional and executive lines, marine, and surety and other, as well as specialty property and casualty products comprising Hanover program business, excess and surplus business, Hanover specialty industrial, and specialty general liability business coverage. It also provides personal automobile; and homeowners and other personal lines, including residences and personal property, liability claims, personal umbrella, inland marine, fire, personal watercraft, personal cyber, and other miscellaneous coverages. In addition, the company offers insurance products for collector cars, motorcycles, off-road vehicles, condominiums, valuable items, business owners, international, and management and professional liability; and for the construction, cultural and educational institutions, financial intuitions, healthcare, human services, life sciences, manufacturing, professional services, real estate, retail, technology, and wholesale and distribution industries. It markets its products and services through independent agents and brokers.",
+  "capitalisation": 8098714112,
+  "chiffre_affaires": 6834899968,
+  "resultat_net": 747500032,
+  "marge_nette": 0.10966,
+  "marge_operationnelle": 0.14706999,
+  "croissance_ca": 0.042,
+  "croissance_bpa": -0.009,
+  "roe": 0.21767999,
+  "cours_ref": 235.61,
+  "objectif": 249.625,
+  "recommandation": "hold",
+  "nb_analystes": 8,
+  "dette_fp": 0.24530000000000002,
+  "per": 11.3110895,
+  "per_prev": 11.71315,
+  "rendement_div": 0.015860429,
+  "beta": 0.241,
+  "devise_comptes": "USD"
+ }
+}

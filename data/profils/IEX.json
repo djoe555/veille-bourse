@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "IDEX Corporation",
+  "url": "https://en.wikipedia.org/wiki/IDEX_Corporation",
+  "description_courte": "American industrial company",
+  "langue": "en",
+  "resume": "IDEX Corporation is a global industrial company based in Northbrook, Illinois. IDEX develops, designs, and manufactures fluidics systems, optics systems, fire and rescue equipment, and other specialty engineered products. As of February 2025, IDEX operated in approximately 20 countries and had approximately employed 9,000 employees. The company is publicly traded and a component of the S&P 500 index.",
+  "activites": [
+   {
+    "titre": "Operations",
+    "texte": "IDEX's name is an acronym for \"Innovation, Diversity, and Excellence.\" The company is composed of more than 50 largely decentralized businesses that operate as subsidiaries. It operates in approximately 20 countries and its business is organized into three segments: Fluid and Metering Technologies, Health and Science Technologies, and Fire and Safety and Diversified products. IDEX is headquartered in Northbrook, Illinois. Its CEO is Eric Ashleman. As of February 2025, it employs approximately 9,000 people. The company is publicly traded on the New York Stock Exchange and is included in the S&P 500."
+   },
+   {
+    "titre": "Products",
+    "texte": "IDEX manufactures industrial equipment and components for diversified markets, including the agricultural, pharmaceutical, semiconductor, and fire safety sectors. Its products include fluid-handling apparatuses like pumps, valves, and flow meters. It also makes air compressors, optical filters, hydraulic rescue tools, and fire suppression equipment."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Industrial Machinery",
+  "siege": "Northbrook, United States",
+  "effectif": 8700,
+  "site": "https://www.idexcorp.com",
+  "dirigeant": "Mr. Eric D. Ashleman (CEO, President & Director)",
+  "resume_en": "IDEX Corporation, together with its subsidiaries, provides applied solutions in the United States, North America, Europe, Asia, and internationally. It operates through three segments: Health & Science Technologies (HST), Fluid & Metering Technologies (FMT) and Fire & Safety/Diversified Products (FSDP). The HST segment designs, produces, and distributes a range of precision fluidics, positive displacement pumps, powder and liquid processing technologies, drying systems, micro-precision components, pneumatic components and sealing solutions, high performance molded and extruded sealing components, and custom mechanical and shaft seals. This segment also offers engineered hygienic mixers and valves, biocompatible medical devices and implantable products, air compressors and blowers, optical components and coatings, ultra-precision diamond tools, and laboratory and commercial equipment, as well as precision photonic solutions, technical ceramics, hermetic sealing products, porous material structures, and flow control solutions. The FMT segment designs, produces, and distributes positive displacement pumps, valves, small volume provers, flow meters, injectors, other fluid-handling pump modules, and systems; and provides flow monitoring and other services.",
+  "capitalisation": 16418904064,
+  "chiffre_affaires": 3658299904,
+  "ebitda": 995400000,
+  "resultat_net": 535800000,
+  "marge_nette": 0.14646,
+  "marge_operationnelle": 0.21392,
+  "croissance_ca": 0.083,
+  "croissance_bpa": 0.147,
+  "roe": 0.13348,
+  "cours_ref": 223.53,
+  "objectif": 262.92856,
+  "recommandation": "buy",
+  "nb_analystes": 14,
+  "dette_fp": 0.44301,
+  "per": 31.045834,
+  "per_prev": 22.736311,
+  "rendement_div": 0.012370959,
+  "beta": 0.94,
+  "devise_comptes": "USD"
+ }
+}

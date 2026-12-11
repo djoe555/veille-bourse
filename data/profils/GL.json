@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Globe Life",
+  "url": "https://en.wikipedia.org/wiki/Globe_Life",
+  "description_courte": "American financial services company",
+  "langue": "en",
+  "resume": "Globe Life Inc. is an American financial services holding company listed on the New York Stock Exchange which operates through its wholly owned subsidiaries providing life insurance, annuity, and supplemental health insurance products. The company is based in McKinney, Texas.",
+  "activites": [
+   {
+    "titre": "Subsidiaries",
+    "texte": "Globe Life Liberty National Division, McKinney, Texas Globe Life And Accident Insurance Company, Oklahoma City, Oklahoma United American Insurance Company, McKinney, Texas American Income Life Insurance Company, Waco, Texas Globe Life Insurance Company of New York, Syracuse, New York Globe Life Family Heritage Division (previously known as Family Heritage Life Insurance Company of America)"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance - Life",
+  "siege": "McKinney, United States",
+  "effectif": 3695,
+  "site": "https://home.globelifeinsurance.com",
+  "dirigeant": "Mr. Frank Martin Svoboda (Co-Chairman & Co-CEO)",
+  "resume_en": "Globe Life Inc., through its subsidiaries, provides various life and supplemental health insurance products to lower middle- and middle-income families in the United States. It operates in three segments: Life Insurance, Supplemental Health Insurance, and Investments. The company offers whole, term, and other life insurance products, as well as life insurance for children; Medicare supplement and limited-benefit supplemental health insurance products, such as accident, cancer, critical illness, heart, intensive care, and other health products; and final expense, accidental death, mortgage protection, and hospital insurance products. It sells its products through direct-to-consumer channels, exclusive independent agents, general agency independent agents, and brokers. The company was formerly known as Torchmark Corporation and changed its name to Globe Life Inc. in August 2019. Globe Life Inc. was founded in 1900 and is headquartered in McKinney, Texas.",
+  "capitalisation": 11151502336,
+  "chiffre_affaires": 6274907136,
+  "ebitda": 1652884992,
+  "resultat_net": 1185463040,
+  "marge_nette": 0.18892,
+  "marge_operationnelle": 0.25827,
+  "croissance_ca": 0.055,
+  "croissance_bpa": -0.023,
+  "roe": 0.19264,
+  "cours_ref": 147.82,
+  "objectif": 184.81818,
+  "recommandation": "none",
+  "nb_analystes": 11,
+  "dette_fp": 0.52087,
+  "per": 9.894244,
+  "per_prev": 9.025181,
+  "rendement_div": 0.008156924,
+  "beta": 0.47,
+  "devise_comptes": "USD"
+ }
+}

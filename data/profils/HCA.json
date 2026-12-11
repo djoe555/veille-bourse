@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "HCA Healthcare",
+  "url": "https://en.wikipedia.org/wiki/HCA_Healthcare",
+  "description_courte": "American healthcare facilities company",
+  "langue": "en",
+  "resume": "HCA Healthcare, Inc. (historically known as Hospital Corporation of America) is an American global for-profit operator of health care facilities that was founded in 1968. It is based in Nashville, Tennessee, and, as of May 2020, owned and operated 186 hospitals and approximately 2,400 sites of care, including surgery centers, freestanding emergency rooms, urgent care centers and physician clinics in 20 states and the United Kingdom. As of 2024, HCA Healthcare is ranked #61 on the Fortune 500 rankings of the largest United States corporations by total revenue. In the 1990s, the company engaged in illegal accounting and other crimes that resulted in the payment of more than $2 billion in federal fines and other penalties, and the dismissal of the CEO Rick Scott by the board of directors.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Care Facilities",
+  "siege": "Nashville, United States",
+  "effectif": 230000,
+  "site": "https://www.hcahealthcare.com",
+  "dirigeant": "Mr. Samuel N. Hazen (CEO & Director)",
+  "resume_en": "HCA Healthcare, Inc., through its subsidiaries, provides health care services in the United States. The company owns, manages, and operates hospitals, ASCs, freestanding emergency care facilities, urgent care facilities, walk-in clinics, diagnostic and imaging centers, radiation and oncology therapy centers, as well as rehabilitation and physical therapy centers, physician practices, home health agencies, hospices, outpatient physical therapy providers, home and community-based services providers, and various other facilities. Its general and acute care hospitals offer medical and surgical services, including inpatient care, intensive care, cardiac care, diagnostic services, and emergency services; and outpatient services, such as outpatient surgery, laboratory, radiology, respiratory therapy, cardiology, and physical therapy. The company was formerly known as HCA Holdings, Inc. HCA Healthcare, Inc. was founded in 1968 and is headquartered in Nashville, Tennessee.",
+  "capitalisation": 99668877312,
+  "chiffre_affaires": 78701002752,
+  "ebitda": 15790999552,
+  "resultat_net": 6776000000,
+  "marge_nette": 0.0861,
+  "marge_operationnelle": 0.15314001,
+  "croissance_ca": 0.036,
+  "croissance_bpa": 0.045,
+  "cours_ref": 477.13,
+  "objectif": 487.5,
+  "recommandation": "buy",
+  "nb_analystes": 22,
+  "per": 15.825208,
+  "per_prev": 15.270794,
+  "rendement_div": 0.006427896,
+  "beta": 1.08,
+  "devise_comptes": "USD"
+ }
+}

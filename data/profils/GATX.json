@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "GATX",
+  "url": "https://en.wikipedia.org/wiki/GATX",
+  "description_courte": "Equipment finance company",
+  "langue": "en",
+  "resume": "GATX Corporation is a railcar lessor that owns fleets in North America, Europe, and Asia. In addition, jointly with Rolls-Royce Limited, it owns one of the largest aircraft spare engine lease portfolios. It is headquartered in Chicago, Illinois. As of December 31, 2020, the company owned 148,939 rail cars, including 83,959 tank cars, 64,980 freight cars, and 645 locomotives. Other major car types owned include covered hoppers, open-top hopper cars, and gondolas. It primarily serves the petroleum industry (29% of 2020 revenues), chemical industry (22% of 2020 revenues), food industry (11% of 2020 revenues), mining industry (10% of 2020 revenues), and transportation industry (20% of 2020 revenues).",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Rental & Leasing Services",
+  "siege": "Chicago, United States",
+  "effectif": 2371,
+  "site": "https://www.gatx.com",
+  "dirigeant": "Mr. Robert C. Lyons C.F.A. (President, CEO & Director)",
+  "resume_en": "GATX Corporation, together its subsidiaries, operates as railcar leasing company in the United States, Canada, Mexico, Europe, and India. It operates through three segments: Rail North America, Rail International, and Engine Leasing. The company leases tank and freight railcars, and locomotives for petroleum, chemical, food/agriculture, and transportation industries. It also offers maintenance services, including the interior cleaning of railcars, routine maintenance and repair of car body and safety appliances, regulatory compliance works, wheelset replacements, interior blast and lining, exterior blast and painting, and car stenciling services. In addition, the company manufactures commercial aircraft jet engines and leases aircraft spare engines; and owns and manages tank containers that are leased to chemical, industrial gas, energy, food, cryogenic and pharmaceutical industries, transport and logistic, and tank container operators, as well as provides tank container leasing, remarketing, and inspection and maintenance services. As of December 31, 2025, it owned and operated a fleet of approximately 156,000 railcars; 567 four-axle and 60 six-axle locomotives; 456 aircraft spare engines; and 25,602 tank containers. GATX Corporation was founded in 1898 and is headquartered in Chicago, Illinois.",
+  "capitalisation": 6435763200,
+  "chiffre_affaires": 2210800128,
+  "ebitda": 1303299968,
+  "resultat_net": 384400000,
+  "marge_nette": 0.1769,
+  "marge_operationnelle": 0.30188,
+  "croissance_ca": 0.361,
+  "croissance_bpa": 0.298,
+  "roe": 0.12603,
+  "cours_ref": 184.41,
+  "objectif": 219.0,
+  "recommandation": "none",
+  "nb_analystes": 3,
+  "dette_fp": 3.41137,
+  "per": 16.841097,
+  "per_prev": 16.35625,
+  "rendement_div": 0.013512104,
+  "beta": 1.183,
+  "devise_comptes": "USD"
+ }
+}

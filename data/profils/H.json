@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Hyatt Hotels",
+  "url": "https://fr.wikipedia.org/wiki/Hyatt_Hotels",
+  "description_courte": "groupe hôtelier américain",
+  "langue": "fr",
+  "resume": "Hyatt Hotels Corporation est une chaîne internationale d'hôtels fondée en 1957 par Jay Pritzker, qui exploite des établissements dans de nombreux pays à travers le monde. Son siège est situé dans un gratte-ciel moderne à Chicago, Illinois, États-Unis.",
+  "activites": [
+   {
+    "titre": "Marques",
+    "texte": "En mars 2010, le réseau se compose d'hôtels dans 45 pays, et 38 établissements supplémentaires sont en cours de construction. Ils travaillent sous les marques: Hyatt ; Park Hyatt ; Unbound Collection by Hyatt ; Grand Hyatt ; Hyatt Regency ; Andaz ; Hyatt Centric ; Hyatt Place ; Hyatt House ; Hyatt Ziva ; Hyatt Zilara ; Hyatt Residence Club"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Lodging",
+  "siege": "Chicago, United States",
+  "effectif": 50000,
+  "site": "https://www.hyatt.com",
+  "dirigeant": "Mr. Mark Samuel Hoplamazian (President, CEO & Chairman of the Board)",
+  "resume_en": "Hyatt Hotels Corporation operates as a hospitality company in the United States and internationally. It operates through Management and Franchising, Owned and Leased, and Distribution segments. The company develops, owns, operates, manages, franchises, leases, and licenses a portfolio of properties, consisting of full-service hotels and resorts, select service hotels, and other properties, including timeshare, fractional, and other forms of residential and vacation units. It operates its properties under the Park Hyatt, Alila, Miraval, Impression by Secrets, The Unbound Collection by Hyatt, Andaz, Thompson Hotels, The Standard, Dream Hotels, The StandardX, Breathless Resorts & Spas, JdV by Hyatt, Bunkhouse Hotels, Me and All Hotels, Zoëtry Wellness & Spa Resorts, Hyatt Ziva, Hyatt Zilara, Secrets Resorts & Spas, Dreams Resorts & Spas, Hyatt Vivid Hotels & Resorts, Bahia Principe Hotels & Resorts, Alua Hotels & Resorts, Sunscape Resorts & Spas, Grand Hyatt, Hyatt Regency, Destination by Hyatt, Hyatt Centric, Hyatt Vacation Club, Hyatt, Caption by Hyatt, Unscripted by Hyatt, Hyatt Place, Hyatt House, Hyatt Studios, Hyatt Select, and UrCove brands.",
+  "capitalisation": 17845911552,
+  "chiffre_affaires": 3251000064,
+  "ebitda": 912000000,
+  "resultat_net": 186000000,
+  "marge_nette": 0.057210002,
+  "marge_operationnelle": 0.18794,
+  "croissance_ca": -0.153,
+  "roe": 0.05252,
+  "cours_ref": 191.09,
+  "objectif": 204.56,
+  "recommandation": "buy",
+  "nb_analystes": 25,
+  "dette_fp": 1.3268600000000002,
+  "per": 99.52604,
+  "per_prev": 38.297504,
+  "rendement_div": 0.0030556123,
+  "beta": 1.338,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "HealthEquity",
+  "url": "https://en.wikipedia.org/wiki/HealthEquity",
+  "description_courte": "Healthcare Company",
+  "langue": "en",
+  "resume": "HealthEquity, Inc. is an American financial technology and business services company that is designated as a non-bank health savings trustee by the IRS. This designation allows HealthEquity to be the custodian of health savings accounts regardless of which financial institution the funds are deposited with. As of July 31, 2022, HealthEquity managed 7.5 million HSA accounts, plus 7 million other consumer-directed benefits (\"CDBs\") for total accounts of 14.5 million. Total HSA assets as of July 31, 2022 were $20.5 billion, including $13.1 billion of HSA cash and $7.4 billion of HSA investments.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Health Information Services",
+  "siege": "Draper, United States",
+  "effectif": 2814,
+  "site": "https://www.healthequity.com",
+  "dirigeant": "Mr. Scott R. Cutler J.D. (CEO, President & Director)",
+  "resume_en": "HealthEquity, Inc. provides technology-enabled services platforms to consumers and employers in the United States. It offers health savings accounts (HAS); investment platform; online-only automated investment advisory services through Advisor, a Web-based tool. The company also provides flexible spending accounts (FSA) for health and dependent care; health reimbursement arrangements; and Consolidated Omnibus Budget Reconciliation Act continuation services, as well as administers pre-tax commuter benefit programs. In addition, the company offers HSA and FSA members with access to certain healthcare products, programs, and services through its marketplace. It serves clients through a direct sales force; and brokers and advisors, a network of health plans, benefits administrators, benefits brokers and consultants, and retirement plan record-keepers. HealthEquity, Inc. was incorporated in 2002 and is based in Draper, Utah.",
+  "capitalisation": 8133509120,
+  "chiffre_affaires": 1390115968,
+  "ebitda": 541427968,
+  "resultat_net": 256127008,
+  "marge_nette": 0.18425,
+  "marge_operationnelle": 0.27591,
+  "croissance_ca": 0.087,
+  "croissance_bpa": 0.458,
+  "roe": 0.12529999,
+  "cours_ref": 99.39,
+  "objectif": 121.8,
+  "recommandation": "strong_buy",
+  "nb_analystes": 15,
+  "dette_fp": 0.49591999999999997,
+  "per": 32.480392,
+  "per_prev": 18.012058,
+  "rendement_div": 0.0,
+  "beta": 0.22,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Huntington Ingalls Industries",
+  "url": "https://fr.wikipedia.org/wiki/Huntington_Ingalls_Industries",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Huntington Ingalls Industries (HII) est une entreprise de construction navale formée en mars 2011. L'entreprise, qui est spécialisée dans la construction militaire, se classe en 2026 au 13e rang mondial pour la production d'armement.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Huntington Ingalls Industries construit essentiellement des navires de guerre pour la Marine américaine, la Garde côtière américaine, l'US Marine Corps. L’entreprise fournit aussi des clients étrangers et commerciaux. La société tire son nom des fondateurs de ses deux installations principales: Collis Potter Huntington (chantier naval de Newport News) et Robert Ingalls (chantier naval de Pascagoula). Mike Petters est actuellement président de Huntington Ingalls Industries (anciennement président du chantier naval de Newport Nouvelles et président de Northrop Grumman Shipbuilding). HII est le seul concepteur et constructeur des porte-avions américains. Il est aussi l'un des deux constructeurs de sous-marins à propulsion nucléaire de type Virginia. Le carnet de commandes actuel de HII s'élève à 22,4 milliards de dollars. HII doit construire dix porte-avions de classe Gerald R."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Aerospace & Defense",
+  "siege": "Newport News, United States",
+  "effectif": 46000,
+  "site": "https://www.hii.com",
+  "dirigeant": "Mr. Christopher Douglas Kastner (President, CEO & Director)",
+  "resume_en": "Huntington Ingalls Industries, Inc. designs, builds, overhauls, and repairs military ships in the United States. It operates through three segments: Ingalls, Newport News, and Mission Technologies. The company is involved in the design and construction of non-nuclear ships comprising amphibious assault ships, surface combatants, and national security cutters for the U.S. Navy and U.S. Coast Guard. It also provides nuclear-powered ships, such as aircraft carriers and submarines, as well as refueling and overhaul, and inactivation services of nuclear-powered aircraft carriers. In addition, the company offers naval nuclear support services, including fleet services comprising design, construction, maintenance, and disposal activities for in-service the U.S. Navy nuclear ships; and maintenance services on nuclear reactor prototypes. Further, the company provides C5ISR systems and operations; application of artificial intelligence and machine learning to battlefield decisions; defensive and offensive cyberspace strategies and electronic warfare; uncrewed autonomous systems; live, virtual, and constructive solutions; platform modernization; and critical nuclear operations. The company has a strategic partnership with HD Hyundai Heavy Industries to implement intelligent mechanized welding systems at Huntington Ingalls Industries, Inc.'s Ingalls Shipbuilding division. Huntington Ingalls Industries, Inc. was founded in 1886 and is headquartered in Newport News, Virginia.",
+  "capitalisation": 12191447040,
+  "chiffre_affaires": 13530000384,
+  "ebitda": 1240999936,
+  "resultat_net": 733000000,
+  "marge_nette": 0.054180004,
+  "marge_operationnelle": 0.06829,
+  "croissance_ca": 0.108,
+  "croissance_bpa": 0.489,
+  "roe": 0.13994001,
+  "cours_ref": 309.38,
+  "objectif": 357.66666,
+  "recommandation": "buy",
+  "nb_analystes": 12,
+  "dette_fp": 0.53332,
+  "per": 16.660206,
+  "per_prev": 15.072959,
+  "rendement_div": 0.017923241,
+  "beta": 0.163,
+  "devise_comptes": "USD"
+ }
+}

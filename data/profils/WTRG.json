@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Essential Utilities",
+  "url": "https://en.wikipedia.org/wiki/Essential_Utilities",
+  "description_courte": "American utility company",
+  "langue": "en",
+  "resume": "Essential Utilities, Inc. (formerly Aqua America and Peoples Natural Gas) is an American utility company that has stakes in Illinois, Indiana, Kentucky, New Jersey, North Carolina, Ohio, Pennsylvania, Texas and Virginia. The company provides drinking water and wastewater treatment infrastructure and natural gas. Essential Utilities is the publicly traded ($WTRG) parent company that oversees the continued business of Aqua America and Peoples Natural Gas, who both continue to do business under their original names. The company began in Pennsylvania and remains headquartered in Bryn Mawr along with the water utility side of the business while the natural gas company Peoples is headquartered in Pittsburgh.",
+  "activites": [
+   {
+    "titre": "Subsidiaries",
+    "texte": "The company's largest water subsidiary is Aqua Pennsylvania, which has been a part of Aqua America since 1996 and accounts for slightly more than half of 2007 operating revenue and provides water services to 50% of the company's total customer base. Aqua Pennsylvania operates in the greater urban and suburban Philadelphia area."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Regulated Water",
+  "siege": "Bryn Mawr, United States",
+  "effectif": 3303,
+  "site": "https://www.essential.co",
+  "dirigeant": "Mr. Christopher H. Franklin (Chairman, President & CEO)",
+  "resume_en": "Essential Utilities, Inc., through its subsidiaries, operates regulated utilities that provide water, wastewater, and natural gas services in the United States. The company operates through Regulated Water; and Regulated Natural Gas segments. It also provides utility service line protection solutions and repair services to households; gas marketing and production activities; and natural gas distribution services. The company serves approximately 5.5 million residential water, commercial water, fire protection, industrial water, wastewater, and other water and utility customers in Pennsylvania, Ohio, Texas, Illinois, North Carolina, New Jersey, Indiana, Virginia, and Kentucky under the Aqua and Peoples brands. The company was formerly known as Aqua America, Inc. and changed its name to Essential Utilities, Inc. in February 2020. Essential Utilities, Inc. was founded in 1886 and is headquartered in Bryn Mawr, Pennsylvania.",
+  "capitalisation": 13648681984,
+  "chiffre_affaires": 2599981056,
+  "ebitda": 1385643008,
+  "resultat_net": 566627968,
+  "marge_nette": 0.21794,
+  "marge_operationnelle": 0.36146,
+  "croissance_ca": 0.066,
+  "croissance_bpa": 0.102,
+  "roe": 0.08127,
+  "cours_ref": 47.66,
+  "objectif": 40.0,
+  "recommandation": "none",
+  "nb_analystes": 4,
+  "dette_fp": 1.2254,
+  "per": 23.83,
+  "per_prev": 20.023779,
+  "rendement_div": 0.029307432,
+  "beta": 0.582,
+  "devise_comptes": "USD"
+ }
+}

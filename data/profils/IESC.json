@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Engineering & Construction",
+  "siege": "Houston, United States",
+  "effectif": 12583,
+  "site": "https://www.ies-co.com",
+  "dirigeant": "Mr. Matthew J. Simmes (CEO, President & Director)",
+  "resume_en": "IES Holdings, Inc. designs and installs integrated electrical and technology systems and provides infrastructure solutions and services in the United States. The Communications segment designs, builds, and maintains communications infrastructure within data centers for co-location and managed hosting customers; corporate, educational, financial, hospitality, and healthcare buildings; e-commerce distribution centers; and high-tech manufacturing facilities. It also designs and installs audio/visual, telephone, fire, and wireless access and intrusion alarm systems; and engages in designing/building, servicing, and maintaining data network systems. The Residential segment offers electrical installations to single-family housing and multi-family apartments; heating, ventilation and air conditioning and plumbing installation services; and cable television installations to residential and light commercial applications. The Infrastructure Solutions segment maintains and repairs alternating and direct current electric motors and generators, and power generating and distribution equipment; manufactures custom-engineered metal enclosed bus duct solutions used in power distribution; manufactures custom commercial and industrial generator enclosures; manufactures, re-manufactures, and repairs industrial lifting magnets; and maintains and repairs railroad main and auxiliary generators, main alternators, and traction motors.",
+  "capitalisation": 7106319360,
+  "chiffre_affaires": 4477915136,
+  "ebitda": 668288000,
+  "resultat_net": 535508992,
+  "marge_nette": 0.11983,
+  "marge_operationnelle": 0.13510999,
+  "croissance_ca": 0.548,
+  "croissance_bpa": 0.8,
+  "roe": 0.46750998,
+  "cours_ref": 178.05,
+  "objectif": 316.0,
+  "recommandation": "buy",
+  "nb_analystes": 2,
+  "dette_fp": 0.08207,
+  "per": 13.4478855,
+  "per_prev": 12.071187,
+  "rendement_div": 0.0,
+  "beta": 1.871,
+  "devise_comptes": "USD"
+ }
+}

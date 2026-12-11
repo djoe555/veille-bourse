@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "First American Financial Corporation",
+  "url": "https://en.wikipedia.org/wiki/First_American_Financial_Corporation",
+  "description_courte": "American financial services company",
+  "langue": "en",
+  "resume": "First American Financial Corporation is an American financial services company which provides title insurance and settlement services to the real estate and mortgage industries. The First American Family of Companies’ core business lines include title insurance and closing/settlement services; title plant management services; title and other real property records and images; valuation products and services; home warranty products; property and casualty insurance; and banking, trust and investment advisory services. With a total revenue of $5.8 billion in 2017, the company offers its products and services directly and through agents. In June 2010, First American Financial Corporation was established when First American split its businesses to create First American Financial Corporation which provides title and settlement services to the real estate and mortgage industry, and CoreLogic, specializing in real estate information.",
+  "activites": [
+   {
+    "titre": "Products and services",
+    "texte": "First American serves homebuyers and sellers, real estate professionals, loan originators and services, commercial property professionals, homebuilders, and others involved in residential and commercial property transactions. First American provides title insurance and closing/settlement services; title plant management services; title and other real property records and images; real estate appraisal services; home warranty products; home insurance; and banking, trust and investment advisory services."
+   },
+   {
+    "titre": "Subsidiaries and Sub-Brands",
+    "texte": "First American Financial Corporation provides services, in addition to the title insurance services, through subsidiaries and sub-brands. Examples of sub-brands and subsidiaries: Datatrace Docutech First American Data & Analytics First American Home Warranty First American Title Company"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance - Specialty",
+  "siege": "Santa Ana, United States",
+  "effectif": 19102,
+  "site": "https://www.firstam.com",
+  "dirigeant": "Mr. Mark Edward Seaton (CEO & Director)",
+  "resume_en": "First American Financial Corporation, through its subsidiaries, provides financial services. It operates through Title Insurance and Services, and Home Warranty segments. The Title Insurance and Services segment issues title insurance policies on residential and commercial property, as well as offers related products and services internationally. This segment also provides closing and/or escrow services; products, services, and solutions to mitigate risk or otherwise facilitate real estate transactions; appraisals and other valuation-related products and services; lien release, document custodial, and default-related products and services; document generation services; warehouse lending services; and subservices mortgage loans; as well as banking, trust, and wealth management services. In addition, it accommodates tax-deferred exchanges of real estate; and maintains, manages, and provides access to title plant data and records. This segment offers its products through a network of direct operations and agents in various states and in the District of Columbia, as well as in Canada, the United Kingdom, Australia, New Zealand, South Korea, and internationally. The Home Warranty segment provides home warranty products, including residential service contracts that cover residential systems, such as heating and air conditioning systems, and certain appliances against failures that occur as the result of normal usage during the coverage period.",
+  "capitalisation": 6149483008,
+  "chiffre_affaires": 8089600000,
+  "ebitda": 1357400064,
+  "resultat_net": 732499968,
+  "marge_nette": 0.090550005,
+  "marge_operationnelle": 0.14074999,
+  "croissance_ca": 0.053,
+  "croissance_bpa": -0.065,
+  "roe": 0.13675,
+  "cours_ref": 60.23,
+  "objectif": 78.4,
+  "recommandation": "none",
+  "nb_analystes": 5,
+  "dette_fp": 0.47197,
+  "per": 8.691197,
+  "per_prev": 8.828789,
+  "rendement_div": 0.037103925,
+  "beta": 1.223,
+  "devise_comptes": "USD"
+ }
+}

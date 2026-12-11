@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Globus Medical",
+  "url": "https://en.wikipedia.org/wiki/Globus_Medical",
+  "description_courte": "American medical device company",
+  "langue": "en",
+  "resume": "Globus Medical, Inc. is a publicly traded orthopedic medical device company headquartered in Audubon, Pennsylvania, United States. Globus is focused on the design, development, and commercialization of products that enable surgeons to promote healing in patients with musculoskeletal disorders.",
+  "activites": [
+   {
+    "titre": "Products",
+    "texte": "Globus develops, manufactures, and markets orthopedic implants including spine, trauma, and artificial joints. Globus Medical makes the ExcelsiusGPS surgical robotic system for spine surgery. The robot is used for transpedicular drilling and screw placement. In November 2024, the company launched its ExcesiusHub, an advanced surgical navigation system for robotic surgical procedures. The ADIRA XLIF Plate System aids in enhancing lateral spine surgery procedures."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Devices",
+  "siege": "Audubon, United States",
+  "effectif": 6000,
+  "site": "https://www.globusmedical.com",
+  "dirigeant": "Mr. Keith W. Pfeil (CEO, President & Director)",
+  "resume_en": "Globus Medical, Inc. develops and commercializes healthcare solutions for patients with musculoskeletal disorders in the United States and internationally. The company offers spine products comprising traditional fusion implants, such as pedicle screw and rod systems, plating systems, intervertebral spacers, and corpectomy devices; treatment options for motion preservation technologies consisting of dynamic stabilization, total disc replacement, and interspinous distraction devices; interventional solutions to treat vertebral compression fractures; and biologic solutions, such as allografts and synthetic alternatives. It also provides orthopedic trauma solutions, including limb reconstruction, fracture plating, intramedullary nailing, external fixation, and compression screw technologies; hip and knee arthroplasty solutions, including modular cement and cementless hip stems, acetabular cups, femoral heads, highly cross-linked liners, partial knee systems, cruciate retaining, posterior stabilized, and revision options; spinal cord stimulation services; and neuromonitoring services, which provide onsite and remote monitoring of the neurological systems.",
+  "capitalisation": 9745942528,
+  "chiffre_affaires": 3139604992,
+  "ebitda": 1025292032,
+  "resultat_net": 557635968,
+  "marge_nette": 0.17761,
+  "marge_operationnelle": 0.23763001,
+  "croissance_ca": -0.007,
+  "croissance_bpa": 0.182,
+  "roe": 0.12129,
+  "cours_ref": 73.57,
+  "objectif": 93.06667,
+  "recommandation": "buy",
+  "nb_analystes": 15,
+  "dette_fp": 0.022559999999999997,
+  "per": 18.12069,
+  "per_prev": 13.783168,
+  "rendement_div": 0.0,
+  "beta": 0.962,
+  "devise_comptes": "USD"
+ }
+}

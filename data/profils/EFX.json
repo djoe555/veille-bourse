@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Equifax",
+  "url": "https://fr.wikipedia.org/wiki/Equifax",
+  "description_courte": "société américaine d'évaluation de la cote de crédit",
+  "langue": "fr",
+  "resume": "Equifax Inc. ou Equifax est originellement une société d'évaluation de la cote de crédit, c'est-à-dire de la solvabilité et de la capacité de remboursement d'une personne ou d'une entreprise souhaitant accéder au crédit à la consommation. En Amérique du Nord et dans certains pays anglophones, ce type de \"bureau de crédit\" - aussi dénommé Rating Agencies - est très couramment chargé pour le compte de \"prêteurs\" d'évaluer les risques de défaillance de remboursement face au crédit (les francophones parlent plutôt d'Évaluation des risques-clients). Cette société dirigée par Richard Smith réalise presque 3 milliards de dollars de chiffre d'affaires annuel (avec 6.664 milliards US$ d'actifs déclarés en 2016). Fondée en 1899 à Atlanta (en Géorgie (États-Unis)) sous le nom de Retail Credit Company, cette agence privée est devenue l'un des leaders mondiaux de son domaine. Après plus de 110 ans d'activité, son siège est toujours situé à Atlanta. C'est la plus ancienne des trois plus grandes agences d'évaluation du crédit en Amérique (avec Experian et TransUnion) ; ces agences sont aussi connues sous le nom de « Big Three », par allusion au personnage du Big brother). Pour évaluer le risque de non-solvabilité (et d'autres paramètres d'intérêt pour le commerce), Equifax utilise maintenant des techniques de mégadonnées, dont la fouille de flots de données.",
+  "activites": [
+   {
+    "titre": "Services",
+    "texte": "Equifax durant la plus grande partie de son existence semble avoir principalement travaillé pour le secteur des entreprises, leur vendant des rapports sur le crédit à la consommation et les assurances ainsi que des analyses connexes, pour une large gamme de secteurs économiques et industriels. Ses clients sont des détaillants, des entreprises d'assurance, des fournisseurs de soins de santé mais aussi des services publics, des organismes gouvernementaux, et des banques, des coopératives de crédit, les sociétés de financement spécialisées et d'autres institutions financières. Equifax commercialise des rapports sur le crédit, des analyses, des données démographiques mais aussi des logiciels."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Consulting Services",
+  "siege": "Atlanta, United States",
+  "effectif": 15000,
+  "site": "https://www.equifax.com",
+  "dirigeant": "Mr. Mark W. Begor (CEO & Director)",
+  "resume_en": "Equifax Inc. operates as a data, analytics, and technology company. The company operates through three segments: Workforce Solutions, U.S. Information Solutions (USIS), and International. The Workforce Solutions segment offers services that enables customers to verify income, employment, educational history, criminal justice data, healthcare professional licensure, and sanctions of people in the United States; and employer customers with services that assist them in complying with and automating certain payroll-related and human resource management processes throughout the entire cycle of the employment relationship. The U.S. Information Solutions segment provides consumer and commercial information services, such as credit information and credit scoring, credit modeling and portfolio analytics, locate, fraud detection and prevention, identity verification, and other consulting services; mortgage services; financial marketing services; identity management services; and credit monitoring products. The International segment offers information service products, which include consumer and commercial services comprising credit and financial information, and credit scoring and modeling; and credit and other marketing products and services, as well as information, technology, and services to support debt collections and recovery management.",
+  "capitalisation": 20386732032,
+  "chiffre_affaires": 6592099840,
+  "ebitda": 2026599936,
+  "resultat_net": 742899968,
+  "marge_nette": 0.11270001,
+  "marge_operationnelle": 0.19233999,
+  "croissance_ca": 0.096,
+  "croissance_bpa": 0.388,
+  "roe": 0.15443,
+  "cours_ref": 174.22,
+  "objectif": 206.8,
+  "recommandation": "buy",
+  "nb_analystes": 20,
+  "dette_fp": 1.12843,
+  "per": 28.05475,
+  "per_prev": 18.364813,
+  "rendement_div": 0.012092972,
+  "beta": 1.268,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Healthcare Facilities",
+  "siege": "Nashville, United States",
+  "effectif": 539,
+  "site": "https://www.healthcarerealty.com",
+  "dirigeant": "Mr. Peter A. Scott (President, Chief Executive Officer & Director)",
+  "resume_en": "Healthcare Realty Trust Incorporated is a real estate investment trust (REIT) that owns and operates medical outpatient buildings primarily located around market-leading hospital campuses. The Company selectively grows its portfolio through property acquisition and development. As of September 30, 2025, the Company was invested in 579 real estate properties in 28 states totaling 33.6 million square feet and had an enterprise value of approximately 11.1 billion dollars, defined as equity market capitalization plus the principal amount of debt less cash. Healthcare Realty Trust Incorporated was incorporated in 1992 and is based in Nashville, United States.",
+  "capitalisation": 7083913216,
+  "chiffre_affaires": 1137389056,
+  "ebitda": 708841984,
+  "resultat_net": -47383000,
+  "marge_nette": -0.03951,
+  "marge_operationnelle": 0.13213,
+  "croissance_ca": -0.036,
+  "roe": -0.01018,
+  "cours_ref": 20.41,
+  "objectif": 21.5,
+  "recommandation": "none",
+  "nb_analystes": 12,
+  "dette_fp": 1.08533,
+  "per_prev": 453.55554,
+  "rendement_div": 0.04664723,
+  "beta": 0.738,
+  "devise_comptes": "USD"
+ }
+}

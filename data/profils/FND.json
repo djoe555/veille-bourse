@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Floor & Decor",
+  "url": "https://en.wikipedia.org/wiki/Floor_%26_Decor",
+  "description_courte": "American home improvement store",
+  "langue": "en",
+  "resume": "Floor & Decor Holdings, Inc., branded as Floor & Decor, is a multi-channel American specialty retailer of hard surface flooring and related accessories that was founded in 2000 and headquartered in Smyrna, Georgia, United States (a suburb of Atlanta).",
+  "activites": [
+   {
+    "titre": "Services",
+    "texte": "The company’s stores offer tile, wood, laminate, and natural stone flooring products, as well as decorative and installation accessories. The company serves professional installers, commercial businesses, and do-it-yourself customers. As of December 2021, the company operated 160 warehouse-format stores, and two small-format standalone design centers in 33 states. Floor & Decor also sells products through its online retail platform. During the first six months of 2018, the company opened five new warehouse-format stores. Floor & Decor Holdings is listed on the New York Stock Exchange and is a constituent of the Russell 1000 index."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Home Improvement Retail",
+  "siege": "Atlanta, United States",
+  "effectif": 10469,
+  "site": "https://www.flooranddecor.com",
+  "dirigeant": "Mr. Bradley S. Paulsen (President, CEO & Director)",
+  "resume_en": "Floor & Decor Holdings, Inc., together with its subsidiaries, operates as a multi-channel specialty retailer of hard surface flooring and related accessories, and commercial surfaces seller in the United States. The company offers wood-based laminate flooring, vinyl, and engineered/composite rigid core vinyl; porcelain and ceramic tile, porcelain mosaics and tile slabs; grout, mortar, backer board, tools, adhesives, underlayments, moldings, and stair treads; and decorative tiles and mosaics, such as natural stone, porcelain, ceramic, glass, wall tile, and decorative trims. The company also provides solid prefinished and unfinished hardwood, engineered hardwood, bamboo, and wood countertops; marble, limestone, travertine, slate, ledger; and vanities, shower doors, bath accessories, faucets, sinks, custom countertops, bathroom mirrors, bathroom lighting, and kitchen cabinets. It sells products through its warehouse-format stores and five small-format design studios, as well as through Website, FloorandDecor.com. The company serves professional installers, commercial businesses, and homeowners. The company was formerly known as FDO Holdings, Inc. and changed its name to Floor & Decor Holdings, Inc. in April 2017. Floor & Decor Holdings, Inc. was founded in 2000 and is headquartered in Atlanta, Georgia.",
+  "capitalisation": 4816662528,
+  "chiffre_affaires": 4746780160,
+  "ebitda": 497784000,
+  "resultat_net": 239732992,
+  "marge_nette": 0.0505,
+  "marge_operationnelle": 0.052649997,
+  "croissance_ca": 0.03,
+  "croissance_bpa": 0.149,
+  "roe": 0.09892,
+  "cours_ref": 46.21,
+  "objectif": 50.0,
+  "recommandation": "hold",
+  "nb_analystes": 22,
+  "dette_fp": 0.8024800000000001,
+  "per": 20.815315,
+  "per_prev": 24.561235,
+  "rendement_div": 0.0,
+  "beta": 1.508,
+  "devise_comptes": "USD"
+ }
+}

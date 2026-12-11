@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Entegris",
+  "url": "https://fr.wikipedia.org/wiki/Entegris",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Entegris Inc est une entreprise américaine spécialisée dans la chimie pour la fabrication de semi-conducteurs.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Chimie de spécialités et matériaux spéciaux : produits chimiques, des gaz, des matériaux et des systèmes de distribution pour les semi-conducteurs et autres procédés de fabrication. Manutention des matériaux avancés : solutions pour la surveillance, la protection, le transport et la livraison de produits chimiques et de substrats liquides critiques pour un ensemble d'applications dans l'industrie des semi-conducteurs et autres industries de haute technologie. Contrôle de microcontamination : solutions pour purifier les produits chimiques liquides critiques et les gaz utilisés dans les procédés de fabrication de semi-conducteurs et d'autres industries de haute technologie Solutions de planarisation avancées : produits chimiques, consommables et abrasifs en suspension (slurries) utilisés pour le polissage mécano-chimique (CMP) lors de la fabrication des semi-conducteurs."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Semiconductor Equipment & Materials",
+  "siege": "Billerica, United States",
+  "effectif": 7700,
+  "site": "https://www.entegris.com",
+  "dirigeant": "Mr. David W. Reeder (CEO, President & Director)",
+  "resume_en": "Entegris, Inc. provides advanced materials and process solutions for the semiconductor and other high-technology industries in North America, Taiwan, South Korea, Japan, China, Europe, and Southeast Asia. It operates in two segments, Materials Solutions (MS) and Advanced Purity Solutions (APS). The MS segment provides materials-based solutions, such as chemical vapor and atomic layer deposition materials, chemical mechanical planarization slurries and pads, ion implantation specialty gases, formulated etch and clean materials, and other specialty materials. The APS segment offers filtration, purification, and contamination-control solutions for the semiconductor manufacturing processes, semiconductor ecosystem, and other high-technology industries. The company's customers include logic and memory semiconductor device manufacturers, semiconductor equipment makers, gas and chemical manufacturing companies, and wafer grower companies; and outsourced semiconductor assembly and test facilities, flat panel display equipment makers, and manufacturers of hard disk drive components and devices. It serves manufacturers and suppliers in the solar and life science industries, electrical discharge machining customers, glass manufacturers, aerospace manufacturers, and manufacturers of biomedical implantation devices. Entegris, Inc. was founded in 1966 and is headquartered in Billerica, Massachusetts.",
+  "capitalisation": 20568408064,
+  "chiffre_affaires": 3524699904,
+  "ebitda": 997299968,
+  "resultat_net": 392800000,
+  "marge_nette": 0.11144,
+  "marge_operationnelle": 0.18636999,
+  "croissance_ca": 0.246,
+  "croissance_bpa": 1.239,
+  "roe": 0.09553,
+  "cours_ref": 134.61,
+  "objectif": 185.46667,
+  "recommandation": "buy",
+  "nb_analystes": 15,
+  "dette_fp": 0.77569,
+  "per": 57.280853,
+  "per_prev": 23.73078,
+  "rendement_div": 0.0027138884,
+  "beta": 1.397,
+  "devise_comptes": "USD"
+ }
+}

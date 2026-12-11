@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "HP Inc.",
+  "url": "https://fr.wikipedia.org/wiki/HP_Inc.",
+  "description_courte": "société américaine d'électronique et d'informatique (PC et imprimante)",
+  "langue": "fr",
+  "resume": "HP Inc. est l'une des deux entités résultant de la scission le 31 octobre 2015, de la société historique Hewlett-Packard dont le nom était celui de ses deux fondateurs.",
+  "activites": [
+   {
+    "titre": "Produits",
+    "texte": "Les produits HP Inc. sont liés à tout ce qui concerne les compatibles PC, les imprimantes et les imprimantes 3D (Binder Jetting)."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Computer Hardware",
+  "siege": "Palo Alto, United States",
+  "effectif": 50000,
+  "site": "https://www.hp.com",
+  "dirigeant": "Mr. Bruce  Broussard (Interim CEO & Director)",
+  "resume_en": "HP Inc. provides AI-powered devices, software, services and subscriptions in the United States and internationally. The company operates through three segments: Personal Systems, Printing, and Corporate Investments. The Personal Systems segment offers commercial and consumer desktops and notebooks, workstations, thin clients, retail point-of-sale systems, displays, software, hybrid systems, and endpoint security and services, as well as lifecycle services, including support and deployment, configurations, and extended warranty services. The Printing segment provides consumer and commercial printer hardware, supplies, and solutions, as well as office and home printing solutions; and focuses on graphics, 3D printing, and personalization solutions for the commercial and industrial markets. The Corporate Investments segment is involved in the business incubation and investment projects. It serves small- and medium-sized businesses, public sector, and enterprises. The company was formerly known as Hewlett-Packard Company and changed its name to HP Inc. in October 2015. HP Inc. was founded in 1939 and is headquartered in Palo Alto, California.",
+  "capitalisation": 25998628864,
+  "chiffre_affaires": 60527001600,
+  "ebitda": 4407000064,
+  "resultat_net": 2424999936,
+  "marge_nette": 0.04006,
+  "marge_operationnelle": 0.058119997,
+  "croissance_ca": 0.093,
+  "croissance_bpa": 0.005,
+  "roe": 26.795582,
+  "cours_ref": 29.35,
+  "objectif": 27.96471,
+  "recommandation": "hold",
+  "nb_analystes": 17,
+  "dette_fp": 19.75901,
+  "per": 11.882591,
+  "per_prev": 8.287449,
+  "rendement_div": 0.038572807,
+  "beta": 1.174,
+  "devise_comptes": "USD"
+ }
+}

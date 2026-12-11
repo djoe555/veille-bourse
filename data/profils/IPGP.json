@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "IPG Photonics",
+  "url": "https://en.wikipedia.org/wiki/IPG_Photonics",
+  "description_courte": "U.S. fiber laser company",
+  "langue": "en",
+  "resume": "IPG Photonics Corporation is an American manufacturer of fiber lasers. IPG Photonics developed and commercialized optical fiber lasers, which are used in a variety of applications including materials processing, medical applications and telecommunications. IPG has manufacturing facilities in the United States, Germany, and Italy. IPG was founded in 1990 by Valentin P. Gapontsev, IPG's Executive Chairman and former chief executive officer, and Igor Samartsev, IPG's Chief Technology Officer. IPG also develops and manufactures fiber amplifiers, diode lasers and several complementary products used with its lasers, such as optical delivery cables, fiber couplers, and beam switches. Its products are sold globally and primarily used for materials processing, advanced technologies, telecommunications, and medical applications. The company is headquartered in Marlborough, Massachusetts, with more than 25 facilities around the world.",
+  "activites": [
+   {
+    "titre": "US subsidiary",
+    "texte": "In 1998, IPG established the IPG Photonics Corporation headquartered in Oxford, Massachusetts. By 2000, IPG was a $52 million company. Its customers included Alcatel, Fujitsu, Lucent, Siemens, and Marconi (Reltec). During this time, IPG started developing its multi-kilowatt diode-pumped fiber lasers. In 2000, IPG introduced a 100-W diffraction-limited fiber laser using its multi-fiber side-coupling technology. In comparison, the conventional diode-pumped solid-state lasers (DPSSLs) on the market used diode bars as the pump source, with each bar typically producing 40 W of power. By the end of 2000, capital spending by telecommunications providers was reduced and IPG revenue from communications applications declined."
+   },
+   {
+    "titre": "Canadian Subsidiary",
+    "texte": "In late 2017, IPG announced the acquisition of Laser Depth Dynamics, a provider of an optical coherence tomography-based in-process quality monitoring and control solutions for laser-based welding applications. The subsidiary operates as IPG Photonics (Canada) Inc. and is located in Kingston, Ontario."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Semiconductor Equipment & Materials",
+  "siege": "Marlborough, United States",
+  "effectif": 4840,
+  "site": "https://www.ipgphotonics.com",
+  "dirigeant": "Dr. Mark Milton Gitin Ph.D. (CEO & Director)",
+  "resume_en": "IPG Photonics Corporation develops, manufactures, and sells fiber lasers, fiber amplifiers, diode lasers, and laser-based systems used in materials processing, medical, and advanced applications. The company offers laser products, including hybrid fiber-solid state lasers with green and ultraviolet wavelengths; fiber pigtailed packaged diodes and fiber coupled direct diode laser systems; and high-energy pulsed lasers, multi-wavelength and tunable lasers, and single-polarization and single-frequency lasers, as well as other versions. It also provides complementary products, such as optical fiber delivery cables, fiber couplers, beam switches, optical processing heads, process measuring and monitoring technologies, and in-line sensors and chillers. In addition, the company offers LightWELD, a handheld laser welding system; 2D compact flat sheet cutter systems; high precision laser systems for medical technology industry; multi axis Cartesian systems for fine welding, cutting, and drilling applications; laser and non-laser robotic welding and automation solutions; and related accessories for specific medical applications. The company sells and markets its products to original equipment manufacturers, system integrators, and end users through direct sales force, as well as through agreements with independent sales representatives and distributors.",
+  "capitalisation": 2836993280,
+  "chiffre_affaires": 1106048000,
+  "ebitda": 113408000,
+  "resultat_net": 40369000,
+  "marge_nette": 0.0365,
+  "marge_operationnelle": 0.04157,
+  "croissance_ca": 0.146,
+  "croissance_bpa": 1.658,
+  "roe": 0.01895,
+  "cours_ref": 66.74,
+  "objectif": 105.14286,
+  "recommandation": "buy",
+  "nb_analystes": 7,
+  "dette_fp": 0.00752,
+  "per": 71.0,
+  "per_prev": 28.365479,
+  "rendement_div": 0.0,
+  "beta": 1.027,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "General Mills",
+  "url": "https://fr.wikipedia.org/wiki/General_Mills",
+  "description_courte": "entreprise agroalimentaire américaine",
+  "langue": "fr",
+  "resume": "General Mills (anciennement appelé Capitol) est une entreprise américaine basée à Golden Valley (Minnesota, États-Unis) spécialisée dans le domaine agroalimentaire. Il s'agit du 6e groupe alimentaire mondial, avec un portefeuille de plus de 100 marques, dont de nombreuses marques leaders sur leurs marchés. Sur le marché français, General Mills France commercialise les marques Häagen-Dazs, Géant Vert, Nature Valley et Old El Paso.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Packaged Foods",
+  "siege": "Minneapolis, United States",
+  "effectif": 30000,
+  "site": "https://www.generalmills.com",
+  "dirigeant": "Mr. Jeffrey L. Harmening (Chairman & CEO)",
+  "resume_en": "General Mills, Inc. manufactures and markets branded consumer food in the United States and internationally. The company operates through four segments: North America Retail; International; North America Pet; and North America Foodservice. It offers snacks, including grain, fruit and savory snacks, nutrition bars, and frozen hot snacks; ready-to-eat cereal; convenient meals comprising meal kits, ethnic meals, pizza, soup, side dish mixes, frozen breakfast, and frozen entrees; wholesome natural pet food; refrigerated and frozen dough; baking mixes and ingredients; and ice cream products. The company also offers dog and cat food, such as dry food, wet food, fresh food, and treats. In addition, it operates 232 and franchises 376 ice cream parlors. The company markets its products under the Annie's, Betty Crocker, Bisquick, Blue Buffalo, Bugles, Cascadian Farm, Cheerios, Chex, Cinnamon Toast Crunch, Cocoa Puffs, Cookie Crisp, Dunkaroos, Edgard & Cooper, Fiber One, Fruit by the Foot, Fruit Gushers, Fruit Roll-Ups, Gardetto's, Gold Medal, Golden Grahams, Häagen-Dazs, Kitano, Kix, Lärabar, Latina, Lucky Charms, Nature Valley, Nudges, Oatmeal Crisp, Old El Paso, Pillsbury, Progresso, Tastefuls, Tiki Pets, Total, Totino's, Trix, True Solutions, Wanchai Ferry, Wheaties, Wilderness, and Yoki brands.",
+  "capitalisation": 17061866496,
+  "chiffre_affaires": 18296600576,
+  "ebitda": 3415000064,
+  "resultat_net": -894800000,
+  "marge_nette": -0.04891,
+  "marge_operationnelle": 0.15624,
+  "croissance_ca": -0.028,
+  "croissance_bpa": -0.667,
+  "roe": -0.104949996,
+  "cours_ref": 31.91,
+  "objectif": 36.11765,
+  "recommandation": "hold",
+  "nb_analystes": 17,
+  "dette_fp": 1.82422,
+  "per_prev": 10.220456,
+  "rendement_div": 0.076131046,
+  "beta": -0.015,
+  "devise_comptes": "USD"
+ }
+}

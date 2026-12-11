@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Expeditors International",
+  "url": "https://en.wikipedia.org/wiki/Expeditors_International",
+  "description_courte": "Logistics company in Washington, US",
+  "langue": "en",
+  "resume": "Expeditors International of Washington, Inc. (commonly referred to as Expeditors) is an American Fortune 500 service-based logistics company with headquarters in Bellevue, Washington. Expeditors generates highly optimized and customized supply chain solutions for clients with unified technology systems integrated through a global network of over 340+ locations in 100+ countries on six continents. As a service-based company, Expeditors does not own the aircraft, ships, or trucks used every day.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Integrated Freight & Logistics",
+  "siege": "Bellevue, United States",
+  "effectif": 20463,
+  "site": "https://www.expeditors.com",
+  "dirigeant": "Mr. Daniel R. Wall (CEO, President & Director)",
+  "resume_en": "Expeditors International of Washington, Inc., together with its subsidiaries, provides logistics services in the Americas, North Asia, South Asia, Europe, and Middle East, Africa, and India. The company offers airfreight services, such as air freight consolidation and forwarding; ocean freight and ocean services, including ocean freight consolidation, direct ocean forwarding, and order management; customs brokerage and other services, import, intra-continental ground transportation and delivery, and warehousing and distribution services; and customs clearance, purchase order management, vendor consolidation, time-definite transportation services, temperature-controlled transit, cargo insurance, specialized cargo monitoring and tracking, and other logistics solutions. It also provides optimization, trade compliance consulting, cargo insurance, cargo security, and solutions. In addition, it acts as a freight consolidator or as an agent for the airline that carries the shipment. Further, the company provides ancillary services that include preparation of shipping and customs documentation, packing, crating, insurance services, and the preparation of documentation to comply with local export and import laws. The company was incorporated in 1979 and is headquartered in Bellevue, Washington.",
+  "capitalisation": 25898309632,
+  "chiffre_affaires": 13248900096,
+  "ebitda": 1421017984,
+  "resultat_net": 1041054976,
+  "marge_nette": 0.07858,
+  "marge_operationnelle": 0.10312,
+  "croissance_ca": 0.419,
+  "croissance_bpa": 0.616,
+  "roe": 0.45082,
+  "cours_ref": 200.59,
+  "objectif": 206.5,
+  "recommandation": "hold",
+  "nb_analystes": 16,
+  "dette_fp": 0.24569,
+  "per": 25.487928,
+  "per_prev": 20.91235,
+  "rendement_div": 0.007748897,
+  "beta": 1.057,
+  "devise_comptes": "USD"
+ }
+}

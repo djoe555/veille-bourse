@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Gartner",
+  "url": "https://fr.wikipedia.org/wiki/Gartner",
+  "description_courte": "entreprise américaine de conseil",
+  "langue": "fr",
+  "resume": "Gartner Inc. est une entreprise américaine de conseil et de recherche dans le domaine des techniques avancées dont le siège social est situé à Stamford (Connecticut). Elle mène des recherches, fournit des services de consultation, tient à jour différentes statistiques et maintient un service de nouvelles spécialisées.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Gartner est constitué de 17 000 associés, incluant environ 1 280 analystes et consultants, répartis dans 100 pays. Ses revenus fiscaux de 2010 ont atteint 1,288 milliard de dollars. Elle est cotée au New York Stock Exchange (NYSE) sous le symbole IT."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Information Technology Services",
+  "siege": "Stamford, United States",
+  "effectif": 19460,
+  "site": "https://www.gartner.com",
+  "dirigeant": "Mr. Eugene A. Hall (CEO & Chairman)",
+  "resume_en": "Gartner, Inc. provides business and technology insights to support decision-making and performance on an organization's mission-critical priorities in the United States, Canada, Europe, the Middle East, Africa, and internationally. It operates through three segments: Insights, Conferences, and Consulting. The Insights segment delivers insights through subscription services, such as access to published content, data and benchmarks, and direct access to a network of business and technology experts. The Conferences segment enables executives and teams to learn, share, and network through its Symposium/Xpo series and peer-driven sessions, as well as through its conferences focused on specific business roles and topics. The Consulting segment provides technology-driven strategic initiatives, including custom analysis and on-the-ground support to senior executives. This segment also offers actionable solutions for IT-related priorities, including IT cost optimization, digital transformation, and IT sourcing optimization. The company was formerly known as Gartner Group, Inc. and changed its name to Gartner, Inc. in November 2001. Gartner, Inc. was founded in 1979 and is headquartered in Stamford, Connecticut.",
+  "capitalisation": 11461251072,
+  "chiffre_affaires": 6444344832,
+  "ebitda": 1420947968,
+  "resultat_net": 954412992,
+  "marge_nette": 0.1481,
+  "marge_operationnelle": 0.20263,
+  "croissance_ca": -0.013,
+  "croissance_bpa": 6.128,
+  "roe": 3.65755,
+  "cours_ref": 181.69,
+  "objectif": 201.84615,
+  "recommandation": "hold",
+  "nb_analystes": 13,
+  "per": 13.015043,
+  "per_prev": 10.920794,
+  "rendement_div": 0.0,
+  "beta": 0.968,
+  "devise_comptes": "USD"
+ }
+}

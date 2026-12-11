@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Graham Holdings",
+  "url": "https://fr.wikipedia.org/wiki/Graham_Holdings",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Graham Holdings Company, anciennement The Washington Post Company (NYSE : WPO) est une entreprise américaine. Elle détenait entre autres le journal The Washington Post, le magazine Newsweek et depuis septembre 2009 Foreign Policy.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Conglomerates",
+  "siege": "Arlington, United States",
+  "effectif": 12747,
+  "site": "https://www.ghco.com",
+  "dirigeant": "Mr. Timothy J. O'Shaughnessy (President & CEO)",
+  "resume_en": "Graham Holdings Company, through its subsidiaries, operates as a diversified holding company in the United States and internationally. The company provides academic preparation programs for international students; professional training and postsecondary education services, as well as English-language programs; operations support services for pre-college, certificate, undergraduate and graduate programs; exam preparation services; career and academic advisement services; and operates a sixth-form college that prepares students for A-level examinations. It also owns and operates television broadcast stations, restaurants, and entertainment venues; and offers social media management tools to connect newsrooms with their users. In addition, the company offers in-home specialty pharmacy infusion therapies; home health, hospice and palliative services; applied behavior analysis therapy; physician services for allergy, asthma and immunology patients; in-home aesthetics; and healthcare software-as-a-service technology. Further, it operates as a multi-product supplier to the commercial building industry; manufactures electrical and lifting solutions; and supplies parts used in electric utilities and industrial systems.",
+  "capitalisation": 4950182912,
+  "chiffre_affaires": 5115551744,
+  "ebitda": 688233024,
+  "resultat_net": 491320992,
+  "marge_nette": 0.09658,
+  "marge_operationnelle": 0.11484,
+  "croissance_ca": 0.037,
+  "croissance_bpa": -0.369,
+  "roe": 0.10673001,
+  "cours_ref": 1187.44,
+  "objectif": 1100.0,
+  "recommandation": "none",
+  "nb_analystes": 1,
+  "dette_fp": 0.29031,
+  "per": 10.449137,
+  "per_prev": 17.591703,
+  "rendement_div": 0.0061259274,
+  "beta": 0.691,
+  "devise_comptes": "USD"
+ }
+}

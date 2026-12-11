@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "General Motors",
+  "url": "https://fr.wikipedia.org/wiki/General_Motors",
+  "description_courte": "constructeur automobile américain",
+  "langue": "fr",
+  "resume": "General Motors Company (anciennement General Motors Corporation), souvent abrégé en GM, est un constructeur automobile américain basé à Détroit dans le Michigan, aux États-Unis, qui contrôlait encore une quinzaine de marques à la fin des années 1990. La société a été fondée en 1908 par William Crapo Durant. Son successeur Alfred P. Sloan en a fait le plus grand fabricant automobile au monde entre 1931 et 2005 et en 2011. Alors que son titre avait perdu 95 % de sa valeur, le groupe a bénéficié d'une nationalisation temporaire en 2009, qui a duré un an et demi, ses dettes ayant été remplacées par des capitaux propres (equity). Depuis 2014, la directrice de General Motors est Mary Barra et son président est l'Américain Dan Ammann. En 2014, General Motors a vendu 9,92 millions de véhicules dans le monde (augmentation de 2 % par rapport à 2013). Après la cession de Saab en 2010, le retrait de Daewoo en 2005, de Chevrolet en 2014 et la vente en 2017 de GM Europe contenant la marque Vauxhall et sa sœur allemande Opel, le groupe américain ne possède plus de présence significative sur le continent européen, préférant concentrer ses activités sur des marchés plus rentables. General Motors est le premier constructeur aux États-Unis de 1931 à 2020. Il est dépassé par Toyota en 2021, avec 2,3 millions de véhicules vendus par le japonais contre 2,2 millions pour l'américain.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Auto Manufacturers",
+  "siege": "Detroit, United States",
+  "effectif": 156000,
+  "site": "https://www.gm.com",
+  "dirigeant": "Ms. Mary T. Barra (Chairman & CEO)",
+  "resume_en": "General Motors Company designs, builds, and sells trucks, crossovers, cars, and automobile parts worldwide. It operates through GM North America, GM International, and GM Financial segments. The company markets its vehicles primarily under the Buick, Cadillac, Chevrolet, GMC, Baojun, and Wuling brand names. In addition, it sells trucks, crossovers, cars, and automobile parts through retail dealers, distributors and dealers, as well as to fleet customers, including daily rental car companies, commercial fleet customers, leasing companies, and governments. Further, the company offers various range of after-sale services through dealer network, such as maintenance, light repairs, collision repairs, vehicle accessories, and extended service warranties. Additionally, it provides automotive financing; and software-enabled services and subscriptions. General Motors Company was founded in 1908 and is based in Detroit, Michigan.",
+  "capitalisation": 68943298560,
+  "chiffre_affaires": 186952007680,
+  "ebitda": 18816999424,
+  "resultat_net": 3875000064,
+  "marge_nette": 0.021170001,
+  "marge_operationnelle": 0.0683,
+  "croissance_ca": 0.029,
+  "croissance_bpa": 1.763,
+  "roe": 0.06282,
+  "cours_ref": 81.73,
+  "objectif": 102.08333,
+  "recommandation": "buy",
+  "nb_analystes": 24,
+  "dette_fp": 2.02592,
+  "per": 18.002203,
+  "per_prev": 5.5314393,
+  "rendement_div": 0.008305248,
+  "beta": 1.415,
+  "devise_comptes": "USD"
+ }
+}

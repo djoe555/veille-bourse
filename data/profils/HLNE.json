@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Hamilton Lane",
+  "url": "https://en.wikipedia.org/wiki/Hamilton_Lane",
+  "description_courte": "American investment firm",
+  "langue": "en",
+  "resume": "Hamilton Lane Incorporated is an American alternative investment management and advisory company headquartered in Conshohocken, Pennsylvania. The company provides private markets investments to its clients. The company has 22 offices globally and has offices in North America, Europe, the Middle East and Asia-Pacific.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Asset Management",
+  "siege": "Philadelphia, United States",
+  "effectif": 785,
+  "site": "https://www.hamiltonlane.com",
+  "dirigeant": "Dr. Juan M. Delgado-Moreira C.F.A., Ph.D. (Co-CEO & Director)",
+  "resume_en": "Hamilton Lane Incorporated is a private equity and venture capital firm specializing in early venture, emerging growth, turnaround, middle market, mature, mid-venture, bridge, buyout, distressed/vulture, loan, mezzanine in growth capital companies. The firm manages alternative investment strategies like direct credit, direct, fund of fund, evergreen and real assets. For primary and secondary fund of fund investments, the firm focuses to invest in private equity, buyout, special situations, credit, growth equity, middle market, mature, turnarounds, mezzanine and venture capital funds. The firm prefers to invest in disruptive technologies and innovative companies. It prefers to invest in space, engine, alternative energy resources, environmental & facilities services, households durables, leisure products, textiles, manufacturing services, water purification, online training service, healthcare services & technology, energy, industrials, commercial services, internet software & services, consumer discretionary, health care, real estate, information technology, tech-enabled businesses, financials, utilities, and consumer services. The firm prefers to invest in Africa/Middle East, Asia/Pacific, Europe, Southeast Asia, Korea, China, India, Latin America and Caribbean, United States of America, New York, Florida, Arizona, Nevada, New Mexico, Oregon, Washington, California and surrounding states, Australia, Japan, Brazil, United Kingdom, and Canada.",
+  "capitalisation": 5215381504,
+  "chiffre_affaires": 871916992,
+  "ebitda": 390820992,
+  "resultat_net": 282492992,
+  "marge_nette": 0.32399,
+  "marge_operationnelle": 0.43702,
+  "croissance_ca": 0.071,
+  "croissance_bpa": 0.106,
+  "roe": 0.31159002,
+  "cours_ref": 77.16,
+  "objectif": 126.0,
+  "recommandation": "none",
+  "nb_analystes": 8,
+  "dette_fp": 0.18721,
+  "per": 11.448072,
+  "per_prev": 10.2125635,
+  "rendement_div": 0.027716994,
+  "beta": 1.139,
+  "devise_comptes": "USD"
+ }
+}

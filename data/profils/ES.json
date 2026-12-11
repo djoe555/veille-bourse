@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Eversource Energy",
+  "url": "https://en.wikipedia.org/wiki/Eversource_Energy",
+  "description_courte": "American Energy Corporation",
+  "langue": "en",
+  "resume": "Eversource Energy is a publicly traded, Fortune 500 energy company headquartered in Springfield, Massachusetts with additional corporate offices in Hartford, Connecticut, and Boston, Massachusetts, with several regulated subsidiaries offering retail electricity, natural gas service and water service to approximately 4 million customers in Connecticut, Massachusetts, and New Hampshire. Following its 2012 merger with Boston-based NSTAR, Northeast Utilities had more than 4,270 circuit miles of electric transmission lines, 72,000 pole miles of distribution lines, and 6,459 miles of natural gas pipeline in New England. Through predecessors New England Gas & Electric System and Commonwealth Energy Systems, Eversource is the direct legal successor of the Associated Gas & Electric System, a labyrinthine trust corporation based in Massachusetts controlling over a hundred regional gas, electric, railroad and other utility monopolies across the United States, and as distant as Manila. On February 2, 2015, this company and all its subsidiaries rebranded themselves as \"Eversource Energy\". The stock symbol changed on February 19, 2015, from \"NU\" to \"ES\".",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Regulated Electric",
+  "siege": "Springfield, United States",
+  "effectif": 10731,
+  "site": "https://www.eversource.com",
+  "dirigeant": "Mr. Joseph R. Nolan Jr. (President, CEO & Chairman)",
+  "resume_en": "Eversource Energy, a public utility holding company, engages in the energy delivery business. The company operates through Electric Distribution, Electric Transmission, Natural Gas Distribution, and Water Distribution segments. It is involved in the transmission and distribution of electricity; solar power facilities; and distribution of natural gas. The company also operates regulated water utilities that provides water services to residential, commercial, industrial, municipal and fire protection, and other customers in Connecticut, Massachusetts, and New Hampshire. The company was formerly known as Northeast Utilities and changed its name to Eversource Energy in April 2015. Eversource Energy was incorporated in 1927 and is headquartered in Springfield, Massachusetts.",
+  "capitalisation": 26502836224,
+  "chiffre_affaires": 13756639232,
+  "ebitda": 4883169792,
+  "resultat_net": 1427842048,
+  "marge_nette": 0.10379,
+  "marge_operationnelle": 0.23618001,
+  "croissance_ca": -0.075,
+  "croissance_bpa": -0.071,
+  "roe": 0.087629996,
+  "cours_ref": 70.36,
+  "objectif": 72.6,
+  "recommandation": "hold",
+  "nb_analystes": 15,
+  "dette_fp": 1.7604,
+  "per": 18.564644,
+  "per_prev": 14.321335,
+  "rendement_div": 0.043762293,
+  "beta": 0.635,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Equinix",
+  "url": "https://fr.wikipedia.org/wiki/Equinix",
+  "description_courte": "fournisseur américain de centre de données",
+  "langue": "fr",
+  "resume": "Equinix Inc (NASDAQ : EQIX) est une entreprise de centres de données. Elle est présente dans 30 pays, avec plus de 248 centres de données. Le périmètre d'activité d’Equinix comporte des services d'hébergement, de connectivité et de support.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Specialty",
+  "siege": "Redwood City, United States",
+  "effectif": 13716,
+  "site": "https://www.equinix.com",
+  "dirigeant": "Ms. Adaire Rita Fox-Martin (President, CEO & Director)",
+  "resume_en": "Equinix, Inc. has its digital infrastructure, data center footprint and interconnected ecosystems empower innovations that enhance work, life and planet. The firm connects economies, countries, organizations and communities, delivering seamless digital experiences and cutting-edge AI quickly, efficiently and everywhere. Equinix, Inc. was established on June 22, 1998 and incorporated in Delaware. Equinix, Inc. is based in Redwood City, United States.",
+  "capitalisation": 96848191488,
+  "chiffre_affaires": 10147000320,
+  "ebitda": 4689999872,
+  "resultat_net": 1648000000,
+  "marge_nette": 0.16240999,
+  "marge_operationnelle": 0.24539,
+  "croissance_ca": 0.104,
+  "croissance_bpa": 0.294,
+  "roe": 0.1145,
+  "cours_ref": 978.38,
+  "objectif": 1231.9688,
+  "recommandation": "strong_buy",
+  "nb_analystes": 32,
+  "dette_fp": 1.81481,
+  "per": 59.620964,
+  "per_prev": 48.034374,
+  "rendement_div": 0.019860571,
+  "beta": 0.965,
+  "devise_comptes": "USD"
+ }
+}

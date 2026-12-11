@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Essex Property Trust",
+  "url": "https://en.wikipedia.org/wiki/Essex_Property_Trust",
+  "description_courte": "American Real Estate Investment Trust",
+  "langue": "en",
+  "resume": "Essex Property Trust is a publicly traded real estate investment trust that invests in apartments in California and in the Seattle metropolitan area. As of December 31, 2023, the company owned interests in 252 apartment complexes, aggregating 61,997 apartment units, and 3 commercial office buildings, comprising 283,000 square feet. It is the 11th largest owner of apartments in the United States and the 26th largest apartment property manager in the United States.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Residential",
+  "siege": "San Mateo, United States",
+  "effectif": 1686,
+  "site": "https://www.essexapartmenthomes.com",
+  "dirigeant": "Ms. Angela L. Kleiman (President, CEO & Director)",
+  "resume_en": "Essex Property Trust, Inc., an S&P 500 company, is a fully integrated real estate investment trust. The firm acquires, develops, redevelops, and manages multifamily residential properties in selected West Coast markets. Essex currently has ownership interests in 258 apartment communities comprising over 62,000 apartment homes with an additional property in active development. Essex Property Trust, Inc. was incorporated in 1971 in Maryland and is based in San Mateo, United States.",
+  "capitalisation": 18537375744,
+  "chiffre_affaires": 1981277056,
+  "ebitda": 1281131008,
+  "resultat_net": 347289984,
+  "marge_nette": 0.17528999,
+  "marge_operationnelle": 0.33632,
+  "croissance_ca": 0.022,
+  "croissance_bpa": -0.405,
+  "roe": 0.06515,
+  "cours_ref": 268.65,
+  "objectif": 295.5,
+  "recommandation": "hold",
+  "nb_analystes": 25,
+  "dette_fp": 1.21003,
+  "per": 49.8423,
+  "per_prev": 42.569004,
+  "rendement_div": 0.03842866,
+  "beta": 0.678,
+  "devise_comptes": "USD"
+ }
+}

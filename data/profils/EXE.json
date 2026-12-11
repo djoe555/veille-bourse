@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Expand Energy",
+  "url": "https://en.wikipedia.org/wiki/Expand_Energy",
+  "description_courte": "American energy company",
+  "langue": "en",
+  "resume": "Expand Energy Corporation (known as Chesapeake Energy until 2024) is the largest independent natural gas producer in the U.S., based on net daily production. Headquartered in Spring, Texas, the company operates in the Appalachian Basin of the Marcellus Formation in Pennsylvania and West Virginia, as well as the Haynesville Shale in Northwestern Louisiana. In 2025, the company produced 7,183 MMcfe of natural gas per day. In 2025, 42% of production was from the Haynesville Shale, 36% of production was from Northeast Appalachia, and 22% of production was from Southwest Appalachia. As of December 31, 2025, the company had 25,880 Bcf of proved reserves. It also had interests in 6,600 gross productive wells.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas E&P",
+  "siege": "Spring, United States",
+  "effectif": 1600,
+  "site": "https://www.expandenergy.com",
+  "dirigeant": "Mr. Daniel E. Brown (President, CEO & Director)",
+  "resume_en": "Expand Energy Corporation operates as an independent natural gas production company in the United States. The company engages in acquisition, exploration, and development of properties to produce oil, natural gas, and natural gas liquids. It holds interests in the Marcellus Shale in the northern Appalachian Basin in Pennsylvania; the Marcellus and Utica Shales in Ohio and West Virginia; and the Haynesville and Bossier Shales in Louisiana and Texas. Expand Energy Corporation was formerly known as Chesapeake Energy Corporation and changed its name to Expand Energy Corporation in October 2024. The company was founded in 1989 and is based in Spring, Texas.",
+  "capitalisation": 19552849920,
+  "chiffre_affaires": 12949999616,
+  "ebitda": 6688999936,
+  "resultat_net": 2752999936,
+  "marge_nette": 0.21259001,
+  "marge_operationnelle": 0.28934,
+  "croissance_ca": 0.116,
+  "croissance_bpa": -0.018,
+  "roe": 0.14624,
+  "cours_ref": 84.66,
+  "objectif": 118.48276,
+  "recommandation": "buy",
+  "nb_analystes": 29,
+  "dette_fp": 0.23949,
+  "per": 7.2051067,
+  "per_prev": 11.200917,
+  "rendement_div": 0.02712584,
+  "beta": 0.383,
+  "devise_comptes": "USD"
+ }
+}

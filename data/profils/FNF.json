@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Fidelity National Information Services",
+  "url": "https://fr.wikipedia.org/wiki/Fidelity_National_Information_Services",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Fidelity National Information Services (FIS) est une entreprise de services financiers basée à Jacksonville (Floride) en Floride.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance - Specialty",
+  "siege": "Jacksonville, United States",
+  "effectif": 24535,
+  "site": "https://www.fnf.com",
+  "dirigeant": "Mr. Michael Joseph Nolan (Chief Executive Officer)",
+  "resume_en": "Fidelity National Financial, Inc., together with its subsidiaries, provides various insurance products in the United States. It operates through Title, F&G, and Corporate and Other segments. The company offers title insurance, escrow, and other title related services, including trust activities, trustee sales guarantees, recordings and reconveyances, and home warranty products. It also provides technology and transaction services to the real estate and mortgage industries; and mortgage transaction services, including title-related services and facilitation of production and management of mortgage loans. In addition, the company offers annuity and life insurance products, such as deferred and immediate annuities, as well as indexed universal life insurance products; and funding agreements and pension risk transfer (PRT) solutions. Further, it engages in the real estate brokerage business. Fidelity National Financial, Inc. was incorporated in 2005 and is headquartered in Jacksonville, Florida.",
+  "capitalisation": 11282872320,
+  "chiffre_affaires": 14910000128,
+  "ebitda": 2988999936,
+  "resultat_net": 1047000000,
+  "marge_nette": 0.07022,
+  "marge_operationnelle": 0.18275999,
+  "croissance_ca": -0.109,
+  "croissance_bpa": 0.782,
+  "roe": 0.15104,
+  "cours_ref": 42.07,
+  "objectif": 54.25,
+  "recommandation": "none",
+  "nb_analystes": 4,
+  "dette_fp": 0.58561,
+  "per": 10.75959,
+  "per_prev": 7.967426,
+  "rendement_div": 0.04830469,
+  "beta": 0.937,
+  "devise_comptes": "USD"
+ }
+}

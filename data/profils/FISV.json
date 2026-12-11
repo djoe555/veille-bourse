@@ -1,0 +1,25 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Fiserv",
+  "url": "https://fr.wikipedia.org/wiki/Fiserv",
+  "description_courte": "entreprise financière américaine",
+  "langue": "fr",
+  "resume": "Fiserv est une entreprise américaine qui fait partie de l'indice NASDAQ-100. Fiserv produit des cartes de crédit, est active dans les paiements et dans les dépôts de chèques de paie et dans les paiements de factures en ligne.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Banque en ligne et support en matière d'investissement, paiement en ligne, passation d'ordres sur actions, compensation de titres, gestion des plans d'épargne retraite. Gestion des transactions et des crédits, de traitement des données, de gestion de la relation client, solutions d'hébergement des activités en ligne et services d'infogérance à destination des institutions financières et des compagnies d'assurance."
+   }
+  ]
+ },
+ "yahoo": {
+  "capitalisation": 25953286144,
+  "cours_ref": 48.78,
+  "objectif": 65.48552,
+  "recommandation": "hold",
+  "nb_analystes": 29,
+  "per_prev": 6.132332,
+  "rendement_div": 0.0
+ }
+}

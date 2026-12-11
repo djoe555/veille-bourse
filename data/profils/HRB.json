@@ -1,0 +1,45 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "H&R Block",
+  "url": "https://en.wikipedia.org/wiki/H%26R_Block",
+  "description_courte": "American tax preparation company",
+  "langue": "en",
+  "resume": "H&R Block, Inc., or H&R Block, is an American tax preparation company operating in Canada, the United States, South Korea and Australia. The company was founded in 1955 in Kansas City, Missouri, by brothers Henry W. Bloch and Richard Bloch. As of 2018, H&R Block operates approximately 12,000 retail tax offices staffed by tax professionals worldwide. The company offers payroll, and business consulting services, consumer tax software, and online tax preparation/electronic filing from their website.",
+  "activites": [
+   {
+    "titre": "Retail and digital tax services",
+    "texte": "H&R Block has 70,000 employees in its 10,000 U.S. retail tax offices. In addition to the company's traditional retail tax offices, it offers digital tax preparation programs and software. It filed 23 million tax returns worldwide in 2016. The company's services Tax Pro Review and Tax Pro Go were launched in 2017. Tax Pro Review is an updated version of its former service Best of Both, where clients enter their information and do their returns online and are matched with Block tax professional reviews for help. H&R Block Tax Pro Go is marketed to online filers who do not want to or cannot visit an H&R Block office. H&R Block's tax software comes in different versions. In addition to the free edition, there are Deluxe, Premium and Self-Employed editions. Users can log on using various devices, import photos of their W-2 forms and use a searchable knowledge base."
+   },
+   {
+    "titre": "Other products and services",
+    "texte": "Following research on the potential expat market in 2013, H&R Block began its Expat Tax Services program to offer tax advice to U.S. citizens living outside the country. H&R Block maintains financial services products, including the Emerald Card pre-paid debit card and Emerald Advance line of credit. Additionally, the company's Tax Identity Shield offers identity theft protection."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Personal Services",
+  "siege": "Kansas City, United States",
+  "effectif": 4600,
+  "site": "https://www.hrblock.com",
+  "dirigeant": "Mr. Curtis A. Campbell (CEO, President & Director)",
+  "resume_en": "H&R Block, Inc., through its subsidiaries, provides assisted and do-it-yourself (DIY) tax preparation solutions in the United States, Canada, and Australia. The company offers tax preparation services, such as assisted income tax return preparation and related services through a system of retail offices operated directly or through its franchisees in person or virtually; refund transfers for clients to receive tax refunds; Peace of Mind, an extended service plan; and H&R Block Emerald Prepaid Mastercard and Spruce debit cards. It also provides H&R Block Emerald Advance, a term loan; Tax Identity Shield, a program for protection of tax identity and access to services to help restore tax identity; refund advance loans; H&R Block's Instant Refund, an advance refund; and small business financial solutions, such as payment processing, payroll and bookkeeping services. H&R Block, Inc. was incorporated in 1955 and is headquartered in Kansas City, Missouri.",
+  "capitalisation": 6043619840,
+  "chiffre_affaires": 3966177024,
+  "ebitda": 1016483968,
+  "resultat_net": 709814976,
+  "marge_nette": 0.17924999,
+  "marge_operationnelle": 0.22459,
+  "croissance_ca": 0.102,
+  "cours_ref": 49.72,
+  "objectif": 54.66667,
+  "recommandation": "hold",
+  "nb_analystes": 3,
+  "per": 9.072993,
+  "per_prev": 7.2562757,
+  "rendement_div": 0.033115134,
+  "beta": 0.449,
+  "devise_comptes": "USD"
+ }
+}

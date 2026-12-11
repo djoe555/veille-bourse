@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Fifth Third Bank",
+  "url": "https://fr.wikipedia.org/wiki/Fifth_Third_Bank",
+  "description_courte": "banque américaine",
+  "langue": "fr",
+  "resume": "La Fifth Third Bank ou FTB (ou 5/3 Bank) est une banque régionale américaine basée à Cincinnati dans l'Ohio. Elle possède 1 232 agences et 2 213 distributeur automatique de billets, dans les États de l'Ohio, du Kentucky, de l'Indiana, du Michigan, de l'Illinois, de la Floride, du Tennessee, de la Virginie-Occidentale, de la Pennsylvanie, de la Géorgie, de la Caroline du Nord et du Missouri. C'est ainsi l'une des principales banques du Midwest.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "Cincinnati, United States",
+  "effectif": 25069,
+  "site": "https://www.53.com",
+  "dirigeant": "Mr. Timothy N. Spence (Chairman, CEO & President)",
+  "resume_en": "Fifth Third Bancorp operates as the bank holding company for Fifth Third Bank, National Association that provides a range of financial products and services in the United States. It operates through three segments: Commercial Banking, Consumer and Small Business Banking, and Wealth and Asset Management. The Commercial Banking segment offers credit intermediation, cash management, and financial services; lending and depository products; and cash management, foreign exchange and international trade finance, derivatives and capital markets services, asset-based lending, real estate finance, public finance, commercial leasing, and syndicated finance for business, government, and professional customers. Its Consumer and Small Banking segment engages in the provision of a range of deposit and loan products to individuals and small businesses; residential mortgage activities, including the origination, retention and servicing of residential mortgage loans, sales and securitizations of loans, and associated hedging activities; home equity loans and lines of credit, credit cards, automobile and other indirect lending, and other consumer lending services; and home improvement and solar energy installation loans through contractors and installers.",
+  "capitalisation": 42516533248,
+  "chiffre_affaires": 11157000192,
+  "resultat_net": 2417999872,
+  "marge_nette": 0.22972,
+  "marge_operationnelle": 0.38881,
+  "croissance_ca": 0.505,
+  "croissance_bpa": -0.011,
+  "roe": 0.09422,
+  "cours_ref": 47.05,
+  "objectif": 61.34524,
+  "recommandation": "strong_buy",
+  "nb_analystes": 21,
+  "per": 15.78859,
+  "per_prev": 9.505051,
+  "rendement_div": 0.033155955,
+  "beta": 0.995,
+  "devise_comptes": "USD"
+ }
+}

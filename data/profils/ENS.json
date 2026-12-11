@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "EnerSys",
+  "url": "https://en.wikipedia.org/wiki/EnerSys",
+  "description_courte": "Stored energy systems and technology provider",
+  "langue": "en",
+  "resume": "EnerSys is a stored energy systems and technology provider for industrial applications. The company manufactures reserve-power and motive-power batteries, battery chargers, power equipment, battery accessories and outdoor equipment enclosures. The president and CEO as of 2025 is Shawn O'Connell.",
+  "activites": [
+   {
+    "titre": "Products",
+    "texte": "EnerSys produces reserve-power batteries, marketed and sold principally under the Alpha, PowerSafe, DataSafe, Hawker, Genesis, ODYSSEY and CYCLON brands. Motive-power batteries are marketed and sold principally under the Hawker, NexSys, IRONCLAD, General Battery, Fiamm Motive Power, Oldham and Express brands. EnerSys also manufactures and sells related DC power products including chargers, electronic power equipment and a wide variety of battery accessories. Motive power batteries and chargers are utilized in electric forklift trucks and other commercial and industrial electric powered vehicles. Reserve power batteries are used in the telecommunication and utility industries, uninterruptible power supplies, and other applications requiring stored energy systems. These industries include medical, aerospace and defense systems."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Electrical Equipment & Parts",
+  "siege": "Reading, United States",
+  "effectif": 9682,
+  "site": "https://www.enersys.com",
+  "dirigeant": "Mr. Shawn M. O'Connell (President, COO, CEO & Director)",
+  "resume_en": "EnerSys engages in the provision of stored energy solutions for industrial applications worldwide. It operates through three segments: Network & Infrastructure Solutions, Industrial Mobility Solutions, and Precision Power Solutions. The Network & Infrastructure Solutions segment provides power solutions and services to broadband, telecommunications, data center, and industrial utility customers. The Industrial Mobility Solutions segment provides power for electric industrial forklifts and other material handling equipment as well as transportation applications, primarily Class 8 trucks. The Precision Power Solutions segment provides energy solutions primarily for military vehicles, advanced defense programs, soldier powering and autonomous systems. It sells its products through a network of distributors, independent representatives, and internal sales forces. The company was formerly known as Yuasa, Inc. and changed its name to EnerSys in January 2001. EnerSys was founded in 1991 and is headquartered in Reading, Pennsylvania.",
+  "capitalisation": 4644780032,
+  "chiffre_affaires": 3792609024,
+  "ebitda": 641827008,
+  "resultat_net": 373696992,
+  "marge_nette": 0.098529994,
+  "marge_operationnelle": 0.13992,
+  "croissance_ca": -0.001,
+  "croissance_bpa": 0.344,
+  "roe": 0.19789,
+  "cours_ref": 130.52,
+  "objectif": 231.98,
+  "recommandation": "none",
+  "nb_analystes": 4,
+  "dette_fp": 0.45591000000000004,
+  "per": 13.091274,
+  "per_prev": 9.062631,
+  "rendement_div": 0.007825011,
+  "beta": 1.249,
+  "devise_comptes": "USD"
+ }
+}

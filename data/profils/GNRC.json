@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Generac",
+  "url": "https://en.wikipedia.org/wiki/Generac",
+  "description_courte": "American industrial company",
+  "langue": "en",
+  "resume": "Generac Holdings Inc., commonly referred to as Generac (derived from a combination of generating and AC), is an American manufacturer of backup power generation products for residential, light commercial, and industrial markets. Generac's power systems range in output from 800 watts to 250 kilowatts and are available through independent dealers, retailers, and wholesalers. Generac has headquarters in Waukesha, Wisconsin, and manufacturing facilities in Berlin, Oshkosh, Jefferson, Eagle, and Whitewater, all in Wisconsin.",
+  "activites": [
+   {
+    "titre": "Products",
+    "texte": "Generac manufactures gasoline-fueled, diesel-fueled and bi-fuel engine-driven power generation equipment, modular paralleling systems, automatic transfer switches and small engines. The company supplies products to the industrial, commercial, and portable generator markets through many different distributors. In December 2009, Generac introduced Generac Industrial Power (a rebranding of its industrial products division) to include new engines, new enclosures, ergonomic changes and aesthetic changes. This included a partnership with Fiat Powertrain Technologies to supply Generac with industrial diesel engines for use in industrial generators."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Industrial Machinery",
+  "siege": "Waukesha, United States",
+  "effectif": 9400,
+  "site": "https://www.generac.com",
+  "dirigeant": "Mr. Aaron P. Jagdfeld (Chairman, President & CEO)",
+  "resume_en": "Generac Holdings Inc. designs, manufactures, and distributes energy technology products and solutions worldwide. The company offers residential automatic standby generators, automatic transfer switch, air-cooled engine home standby generators, and liquid-cooled engine generators; Mobile Link, a remote monitoring system for home standby generators; propane tank monitoring solution; and smart home solutions, such as smart thermostats and a suite of home monitoring products. It also provides smart home energy management devices and sensors for heating and cooling system; smart doorbell cameras; and portable and inverter generators; multiple portable battery solutions; manual transfer switches; outdoor power equipment, including trimmers, field and brush mowers, log splitters, stump grinders, chipper shredders, lawn and leaf vacuums, and pressure washers and water pumps; and home energy storage systems.",
+  "capitalisation": 11990100992,
+  "chiffre_affaires": 4619158016,
+  "ebitda": 621225024,
+  "resultat_net": 301257984,
+  "marge_nette": 0.06522,
+  "marge_operationnelle": 0.08625,
+  "croissance_ca": 0.162,
+  "croissance_bpa": 0.634,
+  "roe": 0.10637,
+  "cours_ref": 203.26,
+  "objectif": 289.22223,
+  "recommandation": "buy",
+  "nb_analystes": 18,
+  "dette_fp": 0.47186999999999996,
+  "per": 40.09073,
+  "per_prev": 14.404713,
+  "rendement_div": 0.0,
+  "beta": 1.784,
+  "devise_comptes": "USD"
+ }
+}

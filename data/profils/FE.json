@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "FirstEnergy",
+  "url": "https://fr.wikipedia.org/wiki/FirstEnergy",
+  "description_courte": "entreprise énergétique américaine",
+  "langue": "fr",
+  "resume": "FirstEnergy (NYSE : FE, est une société par actions américaine du secteur énergétique qui produit, transporte et distribue de l'électricité.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Regulated Electric",
+  "siege": "Akron, United States",
+  "effectif": 11186,
+  "site": "https://www.firstenergycorp.com",
+  "dirigeant": "Mr. Brian X. Tierney (CEO, President & Chairman)",
+  "resume_en": "FirstEnergy Corp., together with its subsidiaries, engages in the generation, distribution, and transmission of electricity in the United States. It operates through Distribution, Integrated, and Stand-Alone Transmission segments. The company owns and operates coal-fired, nuclear, hydroelectric, wind, and solar power generating facilities. The company operates 252,959 distribution line miles and 24,157 transmission line miles, including overhead pole line and underground conduit carrying primary, secondary, and street lighting circuits. The company serves customers in Ohio, Pennsylvania, New Jersey, West Virginia, Maryland, and New York. FirstEnergy Corp. was incorporated in 1996 and is headquartered in Akron, Ohio.",
+  "capitalisation": 26668828672,
+  "chiffre_affaires": 16044999680,
+  "ebitda": 5133000192,
+  "resultat_net": 1200999936,
+  "marge_nette": 0.07485,
+  "marge_operationnelle": 0.21115999,
+  "croissance_ca": 0.099,
+  "croissance_bpa": 0.263,
+  "roe": 0.10041001,
+  "cours_ref": 45.57,
+  "objectif": 51.53571,
+  "recommandation": "buy",
+  "nb_analystes": 14,
+  "dette_fp": 2.07269,
+  "per": 22.121359,
+  "per_prev": 15.43694,
+  "rendement_div": 0.039207242,
+  "beta": 0.37,
+  "devise_comptes": "USD"
+ }
+}

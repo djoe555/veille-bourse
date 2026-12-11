@@ -1,0 +1,30 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Healthcare Facilities",
+  "siege": "Denver, United States",
+  "effectif": 411,
+  "site": "https://www.healthpeak.com",
+  "dirigeant": "Mr. Scott M. Brinker (President, CEO & Director)",
+  "resume_en": "Healthpeak Properties, Inc. is a fully integrated real estate investment trust (REIT) and S&P 500 company. Healthpeak owns, operates, and develops high-quality real estate for healthcare discovery and delivery. Healthpeak Properties, Inc. is based in Denver, Colorado. Healthpeak Properties, Inc. was incorporated in 1985 in Maryland.",
+  "capitalisation": 14317089792,
+  "chiffre_affaires": 3064825088,
+  "ebitda": 1588985984,
+  "resultat_net": 377118016,
+  "marge_nette": 0.12323,
+  "marge_operationnelle": 0.1574,
+  "croissance_ca": 0.163,
+  "roe": 0.04419,
+  "cours_ref": 19.72,
+  "objectif": 22.55263,
+  "recommandation": "buy",
+  "nb_analystes": 19,
+  "dette_fp": 0.895,
+  "per": 35.85454,
+  "per_prev": 164.33333,
+  "rendement_div": 0.060396038,
+  "beta": 0.938,
+  "devise_comptes": "USD"
+ }
+}

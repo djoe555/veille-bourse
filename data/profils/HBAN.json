@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Huntington Bancshares",
+  "url": "https://fr.wikipedia.org/wiki/Huntington_Bancshares",
+  "description_courte": "banque américaine",
+  "langue": "fr",
+  "resume": "Huntington Bancshares est une banque dont le siège social est situé à Columbus, dans l'Ohio. Ses actifs se chiffrent en 2015 à environ 69 milliards de dollars, avec près de 750 agences et 1 500 distributeurs automatiques. Elle est essentiellement présente dans l'Ohio avec près de 400 agences, dans le Michigan avec une centaine d'agence et dans une moindre mesure en Pennsylvanie, dans l'Indiana et en Virginie-Occidentale.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "Columbus, United States",
+  "effectif": 25898,
+  "site": "https://www.huntington.com",
+  "dirigeant": "Mr. Stephen D. Steinour (Chairman & CEO)",
+  "resume_en": "Huntington Bancshares Incorporated operates as the bank holding company for The Huntington National Bank that provides commercial, consumer, and mortgage banking services. It offers financial products and services to consumer and business customers, including deposits, lending, payments, mortgage banking, dealer financing, investment management, trust, brokerage, insurance, and other financial products and services. The company also provides 24-Hour Grace, Asterisk-Free Checking, Money Scout, $50 Safety Zone, Standby Cash, Early Pay, Instant Access, Savings Goal Getter, And Huntington Heads Up; digitally powered consumer and business financial solutions to consumer finance, regional banking, branch banking, and wealth management customers; direct and indirect consumer loans; dealer finance loans and deposits; and private banking, wealth management and legacy planning through investment and portfolio management, fiduciary administration and trust, institutional custody, and full-service retail brokerage investment services. In addition, it offers equipment financing, asset-based lending, distribution finance, structured lending, municipal financing solutions, and Huntington ChoicePay.",
+  "capitalisation": 27288342528,
+  "chiffre_affaires": 9815000064,
+  "resultat_net": 2324000000,
+  "marge_nette": 0.25369,
+  "marge_operationnelle": 0.40458,
+  "croissance_ca": 0.322,
+  "croissance_bpa": -0.195,
+  "roe": 0.09192,
+  "cours_ref": 13.54,
+  "objectif": 18.52632,
+  "recommandation": "buy",
+  "nb_analystes": 19,
+  "per": 11.09836,
+  "per_prev": 7.7467933,
+  "rendement_div": 0.044222537,
+  "beta": 0.986,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Ferguson Enterprises",
+  "url": "https://en.wikipedia.org/wiki/Ferguson_Enterprises",
+  "description_courte": "American plumbing and heating company",
+  "langue": "en",
+  "resume": "Ferguson Enterprises Inc., headquartered in Newport News, Virginia and organized in Delaware, is the largest U.S. distributor of plumbing, heating, ventilation and air conditioning (HVAC), appliances, and lighting to pipes, valves and fittings (PVF), and water and wastewater products. The company receives 95% of its revenue in the United States and 5% of its revenue in Canada. The company has 37,000 suppliers and operates from 11 regional distribution centers, four MDCs, approximately 5,900 fleet vehicles, and 1,746 branches.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Industrial Distribution",
+  "siege": "Newport News, United States",
+  "effectif": 36000,
+  "site": "https://www.corporate.ferguson.com",
+  "dirigeant": "Mr. Kevin M. Murphy (CEO, President & Director)",
+  "resume_en": "Ferguson Enterprises Inc. distributes essential water and air solutions to specialized professional in the United States and Canada. The company provides various products and services, including plumbing; pipe, valves, and fittings; heating, ventilation, and air conditioning; appliances; lighting; and water and wastewater solutions to residential and non-residential customers. It also supplies specialized water and wastewater treatment products to residential, commercial, and infrastructure contractors, as well as supplies pipe, valves, and fittings solutions to industrial customers. In addition, it offers customized solutions, such as virtual design, fabrication, valve actuation, pre-assembly, kitting, installation, and project management services, as well as after-sales support that comprises warranty, credit, project-based billing, returns and maintenance, and repair and operations support. The company sells its products through a network of distribution centers, branches, counter service and sales associates, showroom consultants, and e-commerce channels. Ferguson Enterprises Inc. was founded in 1953 and is headquartered in Newport News, Virginia.",
+  "capitalisation": 47318040576,
+  "chiffre_affaires": 32227201024,
+  "ebitda": 3178599936,
+  "resultat_net": 1947399936,
+  "marge_nette": 0.06043,
+  "marge_operationnelle": 0.0861,
+  "croissance_ca": 0.095,
+  "croissance_bpa": -0.049,
+  "cours_ref": 244.35,
+  "objectif": 292.0,
+  "recommandation": "buy",
+  "nb_analystes": 22,
+  "dette_fp": 1.22886,
+  "per": 23.117315,
+  "per_prev": 19.246614,
+  "rendement_div": 0.01658071,
+  "beta": 1.072,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Fortune Brands Innovations",
+  "url": "https://en.wikipedia.org/wiki/Fortune_Brands_Innovations",
+  "description_courte": "Home Security Manufacturer",
+  "langue": "en",
+  "resume": "Fortune Brands Innovations, Inc. (or \"Fortune Brands\") is an American manufacturer of home and security products, headquartered in Deerfield, Illinois. Its portfolio of businesses and brands includes Moen and the House of Rohl; outdoor living and security products from Therma-Tru, Larson, Fiberon, Master Lock and SentrySafe; and MasterBrand Cabinets. Fortune Brands is a Fortune 500 company and part of the S&P 400 Index. As of December 31, 2021, the company reported employing approximately 28,000 associates and posted full-year 2021 net sales of $7.7 billion.",
+  "activites": [
+   {
+    "titre": "Business segments",
+    "texte": "As of April 28, 2022, Fortune Brands has three reporting segments: Water Innovations, Outdoors & Security, and Cabinets."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Building Products & Equipment",
+  "siege": "Deerfield, United States",
+  "effectif": 10000,
+  "site": "https://www.fbin.com",
+  "dirigeant": "Mr. Jesse G. Singh B.S., M.B.A. (CEO & Director)",
+  "resume_en": "Fortune Brands Innovations, Inc. provides home, security, and digital products for residential home repair, remodeling, new construction, and security applications in the United States and internationally. It operates through three segments: Water, Outdoors, and Security. The Water segment manufactures, assembles, and sells faucets, accessories, hardware, kitchen sinks, and waste disposals, under the Moen, ROHL, Riobel, Victoria+Albert, Perrin & Rowe, Aqualisa, Shaws, Emtek, Schaub, and SpringWell brands. Its Outdoors segment manufactures and sells fiberglass and steel entry door systems under the Therma-Tru brand; storm, screen, and security doors under the Larson brand; composite decking, railing and cladding under the Fiberon brand; urethane millwork under the Fypon brand; and wide-opening exterior door systems and outdoor enclosures under the Solar Innovations brand. The Security segment offers locks, safety and security devices, connected and mechanical lock out tag out solutions, and electronic security under the Master Lock, American Lock, and Yale and August brands; and fire-resistant safes, security containers, and commercial cabinets under the SentrySafe brand. The company sells its products through various sales channels, including kitchen and bath dealers; wholesalers oriented toward builders or professional remodelers; industrial and locksmith distributors; do-it-yourself remodeling-oriented home centers; showrooms; e-commerce; and other retail outlets.",
+  "capitalisation": 5517411328,
+  "chiffre_affaires": 4356400128,
+  "ebitda": 638600000,
+  "resultat_net": 128000000,
+  "marge_nette": 0.02938,
+  "marge_operationnelle": 0.10892,
+  "croissance_ca": -0.031,
+  "croissance_bpa": -0.289,
+  "roe": 0.05483,
+  "cours_ref": 46.57,
+  "objectif": 50.58824,
+  "recommandation": "buy",
+  "nb_analystes": 17,
+  "dette_fp": 1.1193899999999999,
+  "per": 43.52336,
+  "per_prev": 17.558147,
+  "rendement_div": 0.021254428,
+  "beta": 1.274,
+  "devise_comptes": "USD"
+ }
+}

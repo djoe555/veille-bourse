@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "FormFactor",
+  "url": "https://en.wikipedia.org/wiki/FormFactor",
+  "description_courte": "Semiconductor company",
+  "langue": "en",
+  "resume": "FormFactor, Inc. is a provider of test and measurement technologies for integrated circuits, with its headquarters in Livermore, California. It provides semiconductor companies with products to improve device performance and provide test and measurement technologies for integrated circuits.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Semiconductor Equipment & Materials",
+  "siege": "Livermore, United States",
+  "effectif": 2153,
+  "site": "https://www.formfactor.com",
+  "dirigeant": "Dr. Michael D. Slessor Ph.D. (CEO, President & Director)",
+  "resume_en": "FormFactor, Inc. designs, manufactures, and sells probe cards, analytical probes, probe stations, thermal systems, cryogenic systems, and related services in the United States, South Korea, Taiwan, China, Japan, Singapore, Europe, Malaysia, and internationally. It operates in two segments: Probe Cards and Systems segments. The company provides probe cards to test various semiconductor device types, including systems- on-chip products, such as graphics, central, digital processing units, and other custom application-specific processing units; mobile application processors, microprocessors, and microcontrollers; network devices, which include switches and network processing units; dynamic random-access memory; radio-frequency amplifiers and filters; antenna-in-package devices; analog and mixed-signal integrated circuits; image sensors; co-packaged optical integrated circuits; NAND flash memory; NOR flash memory; and quantum computer processor devices. It also offers analytical probes, which are used for device characterization, electrical simulation model development, failure analysis, and prototype design debugging; probe stations, a critical tool for the development of new generations of semiconductor and electro-optical processes and designs; and thermal subsystems, which include thermal chucks and other test systems used in probe stations and other applications for precise temperature management.",
+  "capitalisation": 5695533056,
+  "chiffre_affaires": 980096000,
+  "ebitda": 251935008,
+  "resultat_net": 173628992,
+  "marge_nette": 0.17716,
+  "marge_operationnelle": 0.22025,
+  "croissance_ca": 0.384,
+  "croissance_bpa": 3.65,
+  "roe": 0.1585,
+  "cours_ref": 72.8,
+  "objectif": 137.7,
+  "recommandation": "buy",
+  "nb_analystes": 10,
+  "dette_fp": 0.0235,
+  "per": 33.394497,
+  "per_prev": 16.991919,
+  "rendement_div": 0.0,
+  "beta": 1.297,
+  "devise_comptes": "USD"
+ }
+}

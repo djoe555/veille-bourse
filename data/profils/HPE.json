@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Hewlett Packard Enterprise",
+  "url": "https://fr.wikipedia.org/wiki/Hewlett_Packard_Enterprise",
+  "description_courte": "entreprise informatique américaine",
+  "langue": "fr",
+  "resume": "Hewlett Packard Enterprise (HPE) est une entreprise américaine issue de la scission en novembre 2015 de la société Hewlett-Packard. Elle regroupe les activités de cette dernière dans les serveurs, le réseau, le stockage, les logiciels et les services aux entreprises.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Communication Equipment",
+  "siege": "Spring, United States",
+  "site": "https://www.hpe.com",
+  "dirigeant": "Mr. Antonio Fabio Neri (CEO, President & Director)",
+  "resume_en": "Hewlett Packard Enterprise Company, together with its subsidiaries, develops intelligent solutions in the United States, the Americas, Europe, the Middle East, Africa, the Asia Pacific, Japan, and internationally. It operates in five segments: Server, Hybrid Cloud, Networking, Financial Services, and Corporate Investments and Other. The company offers general-purpose servers, workload-optimized servers, and integrated systems, including HPE ProLiant Rack and Tower servers; HPE Synergy; HPE Scale Up servers; HPE Edgeline servers; HPE Cray EX; HPE Cray XD; and HPE NonStop. It also provides cloud-native and hybrid solutions, such as HPE Alletra Storage; HPE InfoSight; HPE CloudPhysics; and HPE GreenLake. In addition, the company develops and sells networking and security products and services comprising hardware products, which include Wi-Fi and private cellular access points, MX and PTX routers, and gateways, as well as QFX, EX, and CX switches; software products, such as Mist and Aruba Central; and services comprising professional, maintenance, support services, management software, and education and training programs. Further, it offers investment solutions, including leasing, financing, IT consumption, utility programs, and asset management services, as well as supports financial solutions for on-premise flexible consumption models. The company serves commercial and large enterprise groups, as well as business and public sector enterprises.",
+  "capitalisation": 57588158464,
+  "chiffre_affaires": 46739001344,
+  "ebitda": 8400000000,
+  "resultat_net": 4317000192,
+  "marge_nette": 0.094849996,
+  "marge_operationnelle": 0.10578,
+  "croissance_ca": 0.503,
+  "croissance_bpa": 10.472,
+  "roe": 0.16928,
+  "cours_ref": 43.76,
+  "objectif": 64.39238,
+  "recommandation": "buy",
+  "nb_analystes": 21,
+  "dette_fp": 0.67503,
+  "per": 14.254071,
+  "per_prev": 7.3620334,
+  "rendement_div": 0.012089076,
+  "beta": 1.52,
+  "devise_comptes": "USD"
+ }
+}

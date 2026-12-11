@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "GE Healthcare",
+  "url": "https://fr.wikipedia.org/wiki/GE_Healthcare",
+  "description_courte": "entreprise de fabrication d'appareils médicaux",
+  "langue": "fr",
+  "resume": "GE HealthCare Technologies (GEHC) est une multinationale américaine du secteur médical, implantée dans plus de 100 pays. L'entreprise fabrique et distribue notamment des outils d'imagerie servant au diagnostic médical.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Devices",
+  "siege": "Chicago, United States",
+  "effectif": 54000,
+  "site": "https://www.gehealthcare.com",
+  "dirigeant": "Mr. Peter J. Arduini (President, CEO & Director)",
+  "resume_en": "GE HealthCare Technologies Inc. engages in the development, manufacture, and marketing of products, services, and complementary digital solutions used in the diagnosis, treatment, and monitoring of patients in the United States, Canada, and internationally. The company operates through four segments: Imaging, Advanced Visualization Solutions (AVS), Patient Care Solutions (PCS), and Pharmaceutical Diagnostics (PDx). The Imaging segment offers molecular imaging, computed tomography (CT) scanning, magnetic resonance (MR) imaging, X-ray systems, and women's health products. The AVS segment provides ultrasound, image guided therapies, and interventional solutions for screening, diagnosis, treatment, and monitoring of certain diseases in clinical areas, such as women's health, cardiovascular, and comprehensive care ultrasound as well as surgical visualization and guidance products. The PCS segment provides medical devices, consumables, services, and digital solutions. Its portfolio includes patient monitoring, diagnostic cardiology, consumables and services, digital solutions, maternal infant care, and anesthesia products. The PDx segment supplies diagnostic agents, including CT, angiography and X-ray, MR, single-photon emission computed tomography, and positron emission tomography to the radiology and nuclear medicine industries.",
+  "capitalisation": 35194404864,
+  "chiffre_affaires": 21636999168,
+  "ebitda": 3596999936,
+  "resultat_net": 2152999936,
+  "marge_nette": 0.09951,
+  "marge_operationnelle": 0.1375,
+  "croissance_ca": 0.072,
+  "croissance_bpa": 0.39,
+  "roe": 0.20014,
+  "cours_ref": 77.84,
+  "objectif": 89.25857,
+  "recommandation": "buy",
+  "nb_analystes": 21,
+  "dette_fp": 0.87712,
+  "per": 16.45666,
+  "per_prev": 14.15301,
+  "rendement_div": 0.0018005712,
+  "beta": 0.682,
+  "devise_comptes": "USD"
+ }
+}

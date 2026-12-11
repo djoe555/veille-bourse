@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Electronic Components",
+  "siege": "George Town, Cayman Islands",
+  "effectif": 21521,
+  "site": "https://www.fabrinet.com",
+  "dirigeant": "Mr. Seamus  Grady (CEO & Chairman)",
+  "resume_en": "Fabrinet provides optical packaging and precision optical, electro-mechanical, and electronic manufacturing services in North America, the Asia-Pacific, Europe, and internationally. The company offers a range of advanced optical and electro-mechanical capabilities in the manufacturing process, including process design and engineering, supply chain management, manufacturing, printed circuit board assembly, packaging, integration, final assembly, and testing. Its products include switching products, including reconfigurable optical add-drop multiplexers, optical amplifiers, modulators, and other optical components and modules that enable network managers to route voice, video, and data communications traffic through fiber optic cables at various wavelengths, speeds, and over various distances. The company's products also comprise transceivers, tunable lasers, and transponders; and active optical cables, which provide high-speed interconnect capabilities for data centers and computing clusters, as well as Infiniband, Ethernet, fiber channel, and optical backplane connectivity. In addition, it provides solid state, diode-pumped, gas, and fiber lasers used in semiconductor processing, biotechnology and medical device, metrology, and material processing industries; and differential pressure, micro-gyro, fuel, and other sensors used in automobiles, as well as non-contact temperature measurement sensors for the medical industry.",
+  "capitalisation": 11636766720,
+  "chiffre_affaires": 5137427968,
+  "ebitda": 590044032,
+  "resultat_net": 480598016,
+  "marge_nette": 0.09355,
+  "marge_operationnelle": 0.100389995,
+  "croissance_ca": 0.507,
+  "croissance_bpa": 0.075,
+  "roe": 0.21,
+  "cours_ref": 325.8,
+  "objectif": 531.1111,
+  "recommandation": "none",
+  "nb_analystes": 9,
+  "dette_fp": 0.03113,
+  "per": 24.588678,
+  "per_prev": 13.574434,
+  "rendement_div": 0.0,
+  "beta": 1.36,
+  "devise_comptes": "USD"
+ }
+}

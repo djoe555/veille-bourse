@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Ecolab",
+  "url": "https://fr.wikipedia.org/wiki/Ecolab",
+  "description_courte": "entreprise",
+  "langue": "fr",
+  "resume": "Ecolab est une entreprise américaine de contrôle de produits, notamment ceux de consommation, et de l'eau et de son traitement, basée à Saint Paul dans le Minnesota.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Specialty Chemicals",
+  "siege": "Saint Paul, United States",
+  "effectif": 48000,
+  "site": "https://www.ecolab.com",
+  "dirigeant": "Mr. Christophe  Beck (CEO, President & Chairman of the Board)",
+  "resume_en": "Ecolab Inc. provides water, hygiene, and infection prevention solutions and services in the United States and internationally. The company operates through four segments: Global Water, Global Institutional & Specialty, Global Pest Elimination, and Global Life Sciences. The Global Water segment offers water treatment and process applications, and cleaning and sanitizing solutions to manufacturing, food and beverage processing, transportation, chemical, primary metals and mining, power generation, global refining, petrochemical, pulp and paper industries. The Global Institutional & Specialty segment provides cleaning and sanitizing products to the foodservice, healthcare, hospitality, lodging, government, education and retail industries. The Global Pest Elimination segment provides pest elimination services to detect, prevent, and eliminate pests comprising rodents and insects in full-service and quick-service restaurants, food and beverage processors, hotels, grocery operations, and other commercial segments, including education, life sciences, and healthcare. The Global Life Sciences segment provides cleaning and contamination control solutions to pharmaceutical and personal care manufacturers. It offers its products under the Ecolab, Kay, Purolite, and Bioquell brand names. The company sells its products through field sales and corporate account personnel, distributors, and dealers. Ecolab Inc. was founded in 1923 and is headquartered in Saint Paul, Minnesota.",
+  "capitalisation": 84140335104,
+  "chiffre_affaires": 17372299264,
+  "ebitda": 4283200000,
+  "resultat_net": 2082700032,
+  "marge_nette": 0.119890004,
+  "marge_operationnelle": 0.18465,
+  "croissance_ca": 0.127,
+  "croissance_bpa": -0.049,
+  "roe": 0.20767,
+  "cours_ref": 300.0,
+  "objectif": 344.2857,
+  "recommandation": "strong_buy",
+  "nb_analystes": 21,
+  "dette_fp": 1.33334,
+  "per": 40.816326,
+  "per_prev": 31.752752,
+  "rendement_div": 0.009425132,
+  "beta": 0.841,
+  "devise_comptes": "USD"
+ }
+}

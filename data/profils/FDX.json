@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "FedEx",
+  "url": "https://fr.wikipedia.org/wiki/FedEx",
+  "description_courte": "entreprise et compagnie aérienne de fret",
+  "langue": "fr",
+  "resume": "FedEx Corporation (code IATA : FX ; code OACI : FDX) est une entreprise américaine et compagnie aérienne spécialisée dans le transport international de fret, basée à Memphis, dans le Tennessee. Son nom est l'abréviation syllabique de Federal Express, appellation qu'elle utilise officiellement de 1973 à 1994.",
+  "activites": [
+   {
+    "titre": "Structure de marque des différentes divisions",
+    "texte": "En août 2016, FedEx annonce sa décision de regrouper l'ensemble de ses divisions sous son logo historique de couleur violet et orange caractérisé par sa flèche cachée en blanc entre le bas du second E et le X et qui exprime la vitesse, symbole de l'entreprise. Auparavant chacune des divisions portait un logo FedEx d'une couleur différente, la maison mère FedEx Corporation (Fed violet, Ex gris), FedEx Ground (Fed violet, Ex vert), FedEx Freight (Fed violet, Ex rouge), FedEx Office (Fed violet, Ex bleu) et FedEx Trade Networks (Fed violet, Ex jaune). « Il s'agit de donner à nos clients l'image de marque la plus puissante que nous puissions », a déclaré Patrick Fitzgerald, responsable marketing chez FedEx."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Integrated Freight & Logistics",
+  "siege": "Memphis, United States",
+  "effectif": 300000,
+  "site": "https://www.fedex.com",
+  "dirigeant": "Mr. Rajesh  Subramaniam (President, CEO & Director)",
+  "resume_en": "FedEx Corporation, together with its subsidiaries, provides transportation, e-commerce, and business services in the United States and internationally. The company operates through two segments, Express U.S. Domestic and Express International. It provides e-commerce and digital solutions; dataworks; printing and shipping management, including digital printing, professional finishing, document creation, design solutions, direct mail, signs and graphics, custom-branded boxes, copying, computer rental, Wi-Fi, corporate print solutions, shredding, U.S. passport processing and renewal, and digital notarization; packing services, as well as packing supplies and boxes; document and business services; and retail access for package transportation. In addition, the company offers logistics services, air and ocean cargo transportation, specialty transportation, customs brokerage, trade management tools and data, and door-to-door solutions; and third party logistics and supply chain management solutions, such as inbound logistics, warehousing and distribution, fulfillment, contract packaging and product configuration, systems integration, returns process and disposition, test, repair, refurbishment, and product liquidation. Further, it provides sales, marketing, administrative, information technology, and back-office support services. FedEx Corporation was founded in 1971 and is headquartered in Memphis, Tennessee.",
+  "capitalisation": 70264487936,
+  "chiffre_affaires": 94720000000,
+  "ebitda": 11843999744,
+  "resultat_net": 4425999872,
+  "marge_nette": 0.0468,
+  "marge_operationnelle": 0.07892,
+  "croissance_ca": 0.119,
+  "croissance_bpa": -0.689,
+  "roe": 0.14846,
+  "cours_ref": 300.02,
+  "objectif": 357.07693,
+  "recommandation": "buy",
+  "nb_analystes": 26,
+  "dette_fp": 0.9872700000000001,
+  "per": 16.173586,
+  "per_prev": 14.300831,
+  "rendement_div": 0.018133871,
+  "beta": 1.297,
+  "devise_comptes": "USD"
+ }
+}

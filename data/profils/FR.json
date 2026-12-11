@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Industrial",
+  "siege": "Chicago, United States",
+  "effectif": 151,
+  "site": "https://www.firstindustrial.com",
+  "dirigeant": "Mr. Peter E. Baccile (President, CEO & Director)",
+  "resume_en": "First Industrial Realty Trust, Inc. is a leading U.S.-only owner, operator, developer and acquirer of logistics properties. Through our fully integrated operating and investing platform, we provide high quality facilities and industry-leading customer service to multinational corporations and regional firms that are essential for their supply chains. In total, we own and have under development approximately 72.9 million square feet of industrial space concentrated in 15 target MSAs as of June 30, 2026. First Industrial Realty Trust, Inc. was established on August 10, 1993 and is based in Chicago, United States.",
+  "capitalisation": 7351326720,
+  "chiffre_affaires": 775878016,
+  "ebitda": 531995008,
+  "resultat_net": 357424000,
+  "marge_nette": 0.46089,
+  "marge_operationnelle": 0.41611,
+  "croissance_ca": 0.085,
+  "croissance_bpa": -0.102,
+  "roe": 0.1337,
+  "cours_ref": 53.65,
+  "objectif": 64.375,
+  "recommandation": "buy",
+  "nb_analystes": 16,
+  "dette_fp": 0.9268500000000001,
+  "per": 19.87037,
+  "per_prev": 29.609966,
+  "rendement_div": 0.03542805,
+  "beta": 1.016,
+  "devise_comptes": "USD"
+ }
+}

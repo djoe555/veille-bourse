@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Graco Inc.",
+  "url": "https://en.wikipedia.org/wiki/Graco_Inc.",
+  "description_courte": "American fluid-handling manufacturer",
+  "langue": "en",
+  "resume": "Graco Inc. is an American manufacturer of fluid-handling systems and equipment, headquartered in Minneapolis, Minnesota. Founded in 1926 as the Gray Company, it adopted its present name in 1969 and is listed on the New York Stock Exchange (NYSE: GGG) as a component of the S&P 400. Its products, sold worldwide, include spray-finishing, pumping, dispensing, and lubrication equipment for industrial, contractor, and process applications.",
+  "activites": [
+   {
+    "titre": "Operations",
+    "texte": "Graco classifies its business into three reportable segments: Contractor, Industrial, and Process. It distributes its products worldwide through a network of independent distributors. The Contractor segment, the largest at about 47 percent of 2024 sales, makes sprayers that apply paint to walls and other structures, with models for users ranging from do-it-yourself homeowners to professional contractors. The Industrial segment, about 29 percent of 2024 sales, comprises the Industrial and Powder divisions and supplies equipment for moving and applying paints, powder coatings, sealants, adhesives, and other fluids. The Process segment, about 24 percent of 2024 sales, comprises the Process and Lubrication divisions and makes pumps, valves, meters, and accessories that move and dispense fluids such as chemicals, oil and natural gas, water, wastewater, food, and lubricants."
+   },
+   {
+    "titre": "Products",
+    "texte": "Graco makes equipment for moving, measuring, controlling, dispensing, and spraying fluid and powder materials. Its product lines include airless and air-assisted paint sprayers, line-striping machines, industrial transfer pumps, sealant and adhesive dispensing and metering systems, and automatic lubrication systems."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Industrial Machinery",
+  "siege": "Minneapolis, United States",
+  "effectif": 4400,
+  "site": "https://www.graco.com",
+  "dirigeant": "Mr. Mark W. Sheahan J.D. (President, CEO & Director)",
+  "resume_en": "Graco Inc. designs, manufactures, and markets systems and equipment used to move, measure, mix, control, dispense, and spray fluid and powder materials in the Americas, Europe, the Middle East, Africa, and the Asia Pacific. It operates through three segments: Contractor, Industrial and Expansion Markets. The Contractor segment provides sprayers to apply paint to walls and other structures; two-component proportioning systems to spray polyurethane foam and polyurea coatings; viscous coatings to roofs, markings on roads, parking lots, athletic fields, and floors; and high-performance volumetric and gravimetric dispense, mixing, and shaking equipment. The Industrial segment designs and manufactures liquid finishing and advanced fluid dispensing equipment; pumps to move chemicals, petroleum, food, and other fluids; and systems, components, and accessories for the automatic lubrication of bearings, gears, and generators; supplies equipment for equipment maintenance and vehicle servicing applications, as well as make powder finishing products and complete powder finishing systems. The Expansion Markets segment manufactures pumps for use in the semiconductor industry; high pressure and ultra-high-pressure valves used in the oil and natural gas industry; and environmental monitoring and remediation equipment that is used to conduct ground water sampling, ground water remediation, and for landfill liquid and gas management. Graco Inc.",
+  "capitalisation": 11149279232,
+  "chiffre_affaires": 2310236928,
+  "ebitda": 733883008,
+  "resultat_net": 517480992,
+  "marge_nette": 0.22399001,
+  "marge_operationnelle": 0.27035,
+  "croissance_ca": 0.079,
+  "croissance_bpa": -0.085,
+  "roe": 0.20378,
+  "cours_ref": 69.52,
+  "objectif": 83.28571,
+  "recommandation": "buy",
+  "nb_analystes": 7,
+  "dette_fp": 0.06667,
+  "per": 22.49838,
+  "per_prev": 20.111841,
+  "rendement_div": 0.016471244,
+  "beta": 0.857,
+  "devise_comptes": "USD"
+ }
+}

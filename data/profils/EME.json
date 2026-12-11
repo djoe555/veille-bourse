@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Emcor",
+  "url": "https://en.wikipedia.org/wiki/Emcor",
+  "description_courte": "American construction company",
+  "langue": "en",
+  "resume": "EMCOR Group, Inc., is an engineering, construction, and property management company headquartered in Norwalk, Connecticut. Major clients, mostly of an industrial and/or commercial nature, include data centers, oil refineries; semiconductor, biotech, life sciences, government, and pharmaceutical facilities. It has over 100 operating subsidiaries and approximately 180 locations. The company is ranked 300th on the Fortune 500. In 2025, the company was ranked 2nd by Engineering News-Record on its list of the largest 600 specialty contractors by revenue.",
+  "activites": [
+   {
+    "titre": "Operations",
+    "texte": "The company's electrical and mechanical construction services division, representing 67% of revenues in 2024, provides construction and operation services for infrastructure such as power stations, including those that provide sustainable energy such as photovoltaic systems; food processing; road lighting and traffic control systems, and other heavy construction projects. Large projects in this division relate to data centers, data and fiber projects, and cabling, as well as semiconductor, biotech, life sciences, and pharmaceutical facilities. The company's building services division, which represented 24% of revenues in 2024, maintains mechanical systems such as HVAC, plumbing, fire safety, automation, energy, and air quality."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Engineering & Construction",
+  "siege": "Norwalk, United States",
+  "effectif": 44000,
+  "site": "https://emcorgroup.com",
+  "dirigeant": "Mr. Anthony J. Guzzi (Chairman, President & CEO)",
+  "resume_en": "EMCOR Group, Inc. provides electrical and mechanical construction and facilities, building, and industrial services in the United States and the United Kingdom. It offers design, integration, installation, startup, operation, and maintenance services related to power transmission, distribution, and generation systems; energy solutions; premises electrical and lighting systems; process instrumentation; low-voltage systems; voice and data communications systems; roadway and transit lighting, signaling, and fiber optic lines; computerized traffic control systems, and signal and communication equipment; heating, ventilation, air conditioning, refrigeration, and geothermal solutions; clean-room process ventilation systems; fire protection and suppression systems; plumbing, process, and piping systems; control and filtration systems; water and wastewater treatment systems; central plant heating and cooling systems; crane and rigging; millwright; and steel fabrication, erection, and welding services.",
+  "capitalisation": 27636512768,
+  "chiffre_affaires": 19837765632,
+  "ebitda": 2174053888,
+  "resultat_net": 1543714944,
+  "marge_nette": 0.07782,
+  "marge_operationnelle": 0.0988,
+  "croissance_ca": 0.288,
+  "croissance_bpa": 0.376,
+  "roe": 0.40552,
+  "cours_ref": 631.23,
+  "objectif": 865.8,
+  "recommandation": "buy",
+  "nb_analystes": 10,
+  "dette_fp": 0.13246,
+  "per": 18.33372,
+  "per_prev": 15.372359,
+  "rendement_div": 0.0005996552,
+  "beta": 1.167,
+  "devise_comptes": "USD"
+ }
+}

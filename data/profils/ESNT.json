@@ -1,0 +1,31 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance - Specialty",
+  "siege": "Hamilton, Bermuda",
+  "effectif": 523,
+  "site": "https://ir.essentgroup.com",
+  "dirigeant": "Mr. Mark Anthony Casale (Founder, Chairman, CEO & President)",
+  "resume_en": "Essent Group Ltd., through its subsidiaries, provides private mortgage insurance and reinsurance, and title insurance and settlement services to mortgage lenders, borrowers, and investors in the United States. It operates through two segments, Mortgage Insurance and Reinsurance. The company's mortgage insurance products include primary, pool, and master policy. It also provides information technology maintenance and development services; customer support-related services; underwriting consulting services to third-party reinsurers; and contract underwriting services, as well as credit risk management products. In addition, the company offers title insurance and settlement services; and title insurance underwriting services. It serves the originators of residential mortgage loans, such as regulated depository institutions, mortgage banks, credit unions, and other lenders. Essent Group Ltd. was founded in 2008 and is headquartered in Hamilton, Bermuda.",
+  "capitalisation": 5522002432,
+  "chiffre_affaires": 1385345024,
+  "ebitda": 858739968,
+  "resultat_net": 679870976,
+  "marge_nette": 0.49076,
+  "marge_operationnelle": 0.61589,
+  "croissance_ca": 0.2,
+  "croissance_bpa": 0.09,
+  "roe": 0.12039,
+  "cours_ref": 62.77,
+  "objectif": 70.375,
+  "recommandation": "buy",
+  "nb_analystes": 8,
+  "dette_fp": 0.08933999999999999,
+  "per": 8.705964,
+  "per_prev": 8.018917,
+  "rendement_div": 0.021481598,
+  "beta": 0.703,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Fastenal",
+  "url": "https://fr.wikipedia.org/wiki/Fastenal",
+  "description_courte": "entreprise américaine",
+  "langue": "fr",
+  "resume": "Fastenal est une entreprise de fournitures industrielles américaine qui fait partie de l'indice NASDAQ-100.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Industrial Distribution",
+  "siege": "Winona, United States",
+  "effectif": 21749,
+  "site": "https://www.fastenal.com",
+  "dirigeant": "Mr. Jeffery Michael Watts (President, CEO & Director)",
+  "resume_en": "Fastenal Company, together with its subsidiaries, engages in the wholesale distribution of industrial and construction supplies in the United States, Canada, Mexico, and internationally. It offers fasteners, and related industrial and construction supplies under the Fastenal name. The company's fastener products include threaded fasteners, bolts, nuts, screws, studs, and related washers that are used in manufactured products and construction projects, as well as in the maintenance and repair of machines. It offers miscellaneous supplies and hardware, including pins, machinery keys, concrete anchors, metal framing systems, wire ropes, strut products, rivets, and related accessories. The company serves the manufacturing market comprising original equipment manufacturers; maintenance, repair, and operations customers; non-residential construction market; farmers, truckers, railroads, mining companies, schools, and retail trades; and oil exploration, production, and refinement companies, as well as federal, state, and local governmental entities. Fastenal Company was founded in 1967 and is headquartered in Winona, Minnesota.",
+  "capitalisation": 59304013824,
+  "chiffre_affaires": 9079300096,
+  "ebitda": 2044099968,
+  "resultat_net": 1418200064,
+  "marge_nette": 0.15619999,
+  "marge_operationnelle": 0.20536,
+  "croissance_ca": 0.155,
+  "croissance_bpa": 0.207,
+  "roe": 0.35262,
+  "cours_ref": 51.69,
+  "objectif": 50.76154,
+  "recommandation": "hold",
+  "nb_analystes": 13,
+  "dette_fp": 0.10886,
+  "per": 42.024387,
+  "per_prev": 36.482338,
+  "rendement_div": 0.017964073,
+  "beta": 0.65,
+  "devise_comptes": "USD"
+ }
+}

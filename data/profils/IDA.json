@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Idacorp",
+  "url": "https://en.wikipedia.org/wiki/Idacorp",
+  "description_courte": "Electricity generating company",
+  "langue": "en",
+  "resume": "IDACORP, Inc is an electricity holding company, incorporated in Idaho with headquarters in Boise. It comprises Idaho Power Company, IDACORP Financial and Ida-West Energy. It was formed on October 1, 1998.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Regulated Electric",
+  "siege": "Boise, United States",
+  "effectif": 2174,
+  "site": "https://www.idacorpinc.com",
+  "dirigeant": "Ms. Lisa A. Grow (CEO, President & Director)",
+  "resume_en": "IDACORP, Inc., together with its subsidiaries, engages in the generation, transmission, distribution, purchase, and sale of electric energy in the United States. The company operates 17 hydropower generating plants located in southern Idaho and eastern Oregon; and three natural gas-fired plants situated in southern Idaho, as well as interests in a coal-fired and natural gas-fired steam generating plant located in Wyoming; and interests in a coal-fired steam generating plant situated in Nevada. As of December 31, 2025, it had approximately 4,730 pole miles of high-voltage transmission lines; 23 step-up transmission substations located at power plants; 21 transmission substations; 12 switching stations; 31 mixed-use transmission and distribution substations; 188 energized distribution substations; approximately 30,020 linear miles of distribution lines; and a capacity of 1,228 MWh of battery storage. The company provides electric utility services to approximately 664,000 retail customers in southern Idaho and eastern Oregon. It serves commercial and industrial customers, which involved in food processing, electronics and general manufacturing, agriculture, health care, government, education, and information technology. The company also invests in housing and other real estate tax credit investments. IDACORP, Inc. was founded in 1915 and is headquartered in Boise, Idaho.",
+  "capitalisation": 8148835840,
+  "chiffre_affaires": 1886488960,
+  "ebitda": 717139968,
+  "resultat_net": 374377984,
+  "marge_nette": 0.19845,
+  "marge_operationnelle": 0.23218,
+  "croissance_ca": 0.159,
+  "croissance_bpa": 0.208,
+  "roe": 0.09909,
+  "cours_ref": 138.38,
+  "objectif": 156.33333,
+  "recommandation": "buy",
+  "nb_analystes": 9,
+  "dette_fp": 0.99851,
+  "per": 21.191423,
+  "per_prev": 19.818287,
+  "rendement_div": 0.025026662,
+  "beta": 0.473,
+  "devise_comptes": "USD"
+ }
+}

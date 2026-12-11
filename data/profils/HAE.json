@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Haemonetics",
+  "url": "https://fr.wikipedia.org/wiki/Haemonetics",
+  "description_courte": "entreprise pharmaceutique",
+  "langue": "fr",
+  "resume": "Haemonetics Corporation est un fournisseur mondial de fournitures et de services pour les produits sanguins. La société a été fondée à Braintree, Massachusetts, par le Dr Jack Latham dans les années 1970. Aujourd'hui, la société s'est développée et possède des bureaux situés dans 16 pays. La société emploie plus de 3 000 personnes et commercialise ses produits dans plus de 50 pays. Les revenus proviennent presque également de trois principaux marchés : Asie, Europe et Amériques.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Devices",
+  "siege": "Boston, United States",
+  "effectif": 3009,
+  "site": "https://www.haemonetics.com",
+  "dirigeant": "Mr. Christopher A. Simon (CEO, President & Director)",
+  "resume_en": "Haemonetics Corporation, a medical technology company, provides a suite of hospital technologies solutions. The company operates through Plasma, Blood Center, and Hospital segments. It provides automated plasma collection systems, donor management software, and supporting software solutions, such as NexSys PCS plasmapheresis equipment system and related disposables and solutions, as well as integrated information technology platforms for plasma customers to manage their donors, operations, and supply chain; and NexLynk DMS donor management system and Donor360 tools. The company also offers treatment in electrophysiology, critical care, neurocritical care, trauma, burn surgery, spine surgery, and cancer surgery; SavvyWire, a sensor-guided 3-in-1 guidewire for TAVR procedures; and OptoWire, a pressure guidewire that measures fractional flow reserve and diastolic pressure ratio, as well as fiber optic sensor solutions used in medical devices and other critical industrial applications. In addition, it provides hospital products comprising TEG 6s system, smallest cartridge-based viscoelastic analyzer that provides a comprehensive assessment of a patient's overall hemostasis; and TEG Manager software, which connects various TEG analyzers throughout the hospital, providing clinicians remote access to active and historical test results that inform treatment decisions.",
+  "capitalisation": 5690367488,
+  "chiffre_affaires": 1382456960,
+  "ebitda": 363864992,
+  "resultat_net": 103908000,
+  "marge_nette": 0.07516,
+  "marge_operationnelle": 0.18834999,
+  "croissance_ca": 0.093,
+  "croissance_bpa": 0.235,
+  "roe": 0.11891,
+  "cours_ref": 124.96,
+  "objectif": 147.18182,
+  "recommandation": "none",
+  "nb_analystes": 11,
+  "dette_fp": 1.25071,
+  "per": 55.292034,
+  "per_prev": 19.936375,
+  "rendement_div": 0.0,
+  "beta": 0.583,
+  "devise_comptes": "USD"
+ }
+}

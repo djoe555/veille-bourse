@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "The Hartford",
+  "url": "https://fr.wikipedia.org/wiki/The_Hartford",
+  "description_courte": "compagnie d'assurances américaine",
+  "langue": "fr",
+  "resume": "The Hartford est une entreprise d'assurance américaine. Son siège social est basé à Hartford dans le Connecticut.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance - Diversified",
+  "siege": "Hartford, United States",
+  "effectif": 19200,
+  "site": "https://www.thehartford.com",
+  "dirigeant": "Mr. Christopher Jerome Swift CPA (Chairman & CEO)",
+  "resume_en": "The Hartford Insurance Group, Inc., together with its subsidiaries, provides insurance and financial services to individual and business customers in the United States, the United Kingdom, and internationally. It operates through Business Insurance, Personal Insurance, Property & Casualty Other Operations, Employee Benefits and Hartford Funds. The company offers insurance coverage, including workers' compensation, property, automobile, general and professional liability, package business, umbrella, fidelity and surety, marine, livestock, accident, health, and reinsurance through regional offices, branches, sales and policyholder service centers, independent retail agents and brokers, wholesale agents, and reinsurance brokers. The company also provides automobiles, homeowners, and personal umbrella coverages. The Property & Casualty Other Operations segment offers coverage for asbestos and environmental exposures. In addition, it provides group life, disability, and other group coverages to members of employer groups, associations, and affinity groups through direct insurance policies; reinsurance to other insurance companies; employer paid and voluntary product coverages; disability underwriting, administration, and claims processing to self-funded employer plans; leave management solution; distributes its group insurance products and services through brokers, consultants, third-party administrators, trade associations, and private exchanges.",
+  "capitalisation": 34809200640,
+  "chiffre_affaires": 29585999872,
+  "ebitda": 5957000192,
+  "resultat_net": 4318000128,
+  "marge_nette": 0.15574999,
+  "marge_operationnelle": 0.19012,
+  "croissance_ca": 0.039,
+  "croissance_bpa": 0.28,
+  "roe": 0.23251,
+  "cours_ref": 130.17,
+  "objectif": 145.38095,
+  "recommandation": "buy",
+  "nb_analystes": 21,
+  "dette_fp": 0.2316,
+  "per": 8.712852,
+  "per_prev": 9.576182,
+  "rendement_div": 0.017995052,
+  "beta": 0.452,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Honeywell Aerospace",
+  "url": "https://fr.wikipedia.org/wiki/Honeywell_Aerospace",
+  "description_courte": "entreprise",
+  "langue": "fr",
+  "resume": "Honeywell Aerospace est une société américaine fabriquant des moteurs d'avions et d'hélicoptères et de l'avionique, ainsi qu'un producteur de groupes auxiliaires de puissance (GAP). Il s'agit dune division du groupe Honeywell.",
+  "activites": [
+   {
+    "titre": "Produits",
+    "texte": "Aujourd'hui, Honeywell produit des équipements spatiaux, des moteurs à turbine , des groupes auxiliaires de puissance, des freins, des roues, des systèmes de vision synthétique des systèmes de sécurité de piste et d'autres équipements avioniques. Un GAP Honeywell a notamment été utilisé lors de l'ammerissage d'urgence du vol 1549 US Airways et une boîte noire a survécu sous la mer pendant deux années, dépassant ainsi de loin ses limites spécifiées, pour révéler les détails de l'accident du Vol 447 Air France. La société a également participé au programme américain NextGen et au programme européen SESAR de développement de l'avionique."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Aerospace & Defense",
+  "siege": "Phoenix, United States",
+  "effectif": 30000,
+  "site": "https://www.honeywellaerospace.com",
+  "dirigeant": "Mr. James E. Currier (President, CEO & Director)",
+  "resume_en": "Honeywell Aerospace Inc. supplies mission critical systems and technologies that enable the production, maintenance, and safe operation of aerospace and defense platforms. It operates through three segments: Electronic Solutions (ES), Engines & Power Systems (E&PS), and Control Systems (CS). The ES segment provides avionics, radars, flight management systems, precision inertial navigation systems, and space components; solutions that enable complex sensing protection, targeting, and communications operations in the electromagnetic spectrum; and electronic warfare solutions, as well as solutions that focus on in-flight connectivity, cockpit safety, defense radiofrequency, and counter unmanned aerial systems. It serves OEMs, airlines, defense prime contractors, and space-system integrators, as well as aftermarket maintenance, repair, and overhaul providers. The E&PS segment offers propulsion engines, small and military auxiliary power units (APUs), narrowbody and widebody APUs, electric power systems, and fuel cells and adjacencies. This segment serves aerospace original equipment manufacturers, the U.S. military branches, and scaled aftermarket service providers. The CS segment provides environmental control systems, cabin pressure control systems, thermal management systems, engine start systems, fuel control systems, flight control actuation systems, and wheels and braking systems.",
+  "capitalisation": 51872747520,
+  "chiffre_affaires": 18026000384,
+  "ebitda": 4260000000,
+  "resultat_net": 2028000000,
+  "marge_nette": 0.1125,
+  "marge_operationnelle": 0.21058,
+  "croissance_ca": 0.024,
+  "croissance_bpa": 0.128,
+  "cours_ref": 163.62,
+  "objectif": 190.5625,
+  "recommandation": "hold",
+  "nb_analystes": 16,
+  "per": 46.74857,
+  "per_prev": 18.835604,
+  "rendement_div": 0.0,
+  "devise_comptes": "USD"
+ }
+}

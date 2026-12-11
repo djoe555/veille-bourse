@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Frost Bank",
+  "url": "https://en.wikipedia.org/wiki/Frost_Bank",
+  "description_courte": "American banking and financial services company",
+  "langue": "en",
+  "resume": "Frost Bank is an American bank based in San Antonio and chartered in Texas, with 206 branches and 1,750 automated teller machines (ATM) in the state. It is the primary subsidiary of Cullen/Frost Bankers, Inc.. Frost is one of the 60 largest banks in the United States, with total assets under management of over US$53 billion. As of 2025, the bank has the largest ATM network in Texas. Frost is included on the S&P 400 index.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "San Antonio, United States",
+  "effectif": 6008,
+  "site": "https://www.frostbank.com",
+  "dirigeant": "Mr. Phillip D. Green J.D. (Chairman of the Board & CEO)",
+  "resume_en": "Cullen/Frost Bankers, Inc. operates as the bank holding company for Frost Bank that provides commercial and consumer banking services in Texas. The company offers commercial banking services to corporations, including financing for industrial and commercial properties, interim construction related to industrial and commercial properties, equipment, inventories and accounts receivables, and acquisitions; and treasury management services. It also provides consumer banking services, such as checking accounts, automated-teller machines (ATMs), overdraft facilities, installment and real estate loans, first mortgage loans, home equity loans and lines of credit, drive-in and night deposit services, safe deposit facilities, and brokerage services. In addition, the company offers international banking services comprising deposits, loans, letters of credit, foreign collections, funds transmitting, and foreign exchange services; correspondent banking activities, including check clearing, transfer of funds, fixed income security services, and securities custody and clearance services.",
+  "capitalisation": 7998902784,
+  "chiffre_affaires": 2295719936,
+  "resultat_net": 674611008,
+  "marge_nette": 0.30034,
+  "marge_operationnelle": 0.36527002,
+  "croissance_ca": 0.056,
+  "croissance_bpa": 0.063,
+  "roe": 0.16349001,
+  "cours_ref": 128.64,
+  "objectif": 173.7143,
+  "recommandation": "hold",
+  "nb_analystes": 14,
+  "per": 11.966512,
+  "per_prev": 10.631616,
+  "rendement_div": 0.03073662,
+  "beta": 0.537,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "FactSet",
+  "url": "https://fr.wikipedia.org/wiki/FactSet",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "FactSet Research Systems Inc., exerçant également sous le nom de FactSet, est une société multinationale de gestion de données financières et d'édition de logiciels. Son siège social est situé à Norwalk dans le Connecticut aux États-Unis d'Amérique.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Financial Data & Stock Exchanges",
+  "siege": "Norwalk, United States",
+  "effectif": 12444,
+  "site": "https://www.factset.com",
+  "dirigeant": "Mr. Sanoke  Viswanathan (CEO & Director)",
+  "resume_en": "FactSet Research Systems Inc., together with its subsidiaries, operates as a global data and artificial intelligence solutions provider for the financial markets in the Americas, Europe, the Middle East, Africa, and Asia Pacific. It offers data, products, and analytical applications; and workstations, portfolio analytics, and enterprise data solutions, as well as managed services for supporting data, performance, risk and reporting, and AI-enabled workflows. The company also provides financial data and market intelligence on securities, companies, industries, and people that enable clients to research advisory, dealmaking and investment ideas, as well as analyze, monitor, and manage portfolios; and solutions covering investment lifecycle of investment research, portfolio construction and analysis, trade execution, performance measurement, risk management, and reporting. In addition, it offers banking solutions that supports company and market research; wealth solutions which supports home office, advisory, and client engagement workflows; and data and technology offerings, including desktop and mobile platform, data solutions, cloud-based digital solutions, application programming interfaces, and model context protocol servers. The company serves professionals, including institutional asset managers, bankers, wealth managers, asset owners, partners, hedge funds, corporate users, private equity and venture capital professionals. FactSet Research Systems Inc.",
+  "capitalisation": 11125981184,
+  "chiffre_affaires": 2476256000,
+  "ebitda": 900307968,
+  "resultat_net": 533480992,
+  "marge_nette": 0.21544,
+  "marge_operationnelle": 0.29055,
+  "croissance_ca": 0.063,
+  "croissance_bpa": -0.154,
+  "roe": 0.25475,
+  "cours_ref": 315.58,
+  "objectif": 314.75,
+  "recommandation": "hold",
+  "nb_analystes": 16,
+  "dette_fp": 0.7704900000000001,
+  "per": 20.982712,
+  "per_prev": 14.511066,
+  "rendement_div": 0.013677903,
+  "beta": 0.694,
+  "devise_comptes": "USD"
+ }
+}

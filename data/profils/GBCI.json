@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Glacier Bancorp",
+  "url": "https://en.wikipedia.org/wiki/Glacier_Bancorp",
+  "description_courte": "U.S. banking company",
+  "langue": "en",
+  "resume": "Glacier Bancorp, Inc. is a regional multi-bank holding company headquartered in Kalispell, Montana, United States. It is a successor corporation to the Delaware corporation originally incorporated in 1990. The company provides personal and commercial banking services from 221 locations in Montana, Idaho, Utah, Washington, Wyoming, Colorado, Arizona, and, Nevada. The company offers a wide range of banking products and services, including: retail banking; business banking; real estate, commercial, agriculture, and consumer loans; mortgage origination and loan servicing. Glacier Bancorp Inc. serves individuals, small to medium-sized businesses, community organizations and public entities.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "Kalispell, United States",
+  "effectif": 4111,
+  "site": "https://www.glacierbancorp.com",
+  "dirigeant": "Mr. Randall M. Chesler (President, CEO & Director)",
+  "resume_en": "Glacier Bancorp, Inc. operates as the bank holding company for Glacier Bank that provides commercial banking services to individuals, small to medium-sized businesses, community organizations, and public entities in the United States. It offers retail banking; business banking and mortgage origination and loan servicing services. The company also accepts deposit products, including non-interest bearing deposit and interest bearing deposit accounts, such as negotiable order of withdrawal, demand deposit accounts, savings, money market deposits, fixed rate certificates of deposit, negotiated-rate jumbo certificates, and individual retirement accounts. In addition, it offers credit risk management, construction and permanent loans on residential real estate, consumer land or lot loans, unimproved land and land development loans, construction loans, commercial real estate loans, agricultural and consumer lending, home equity loans, and states and political subdivisions lending, as well as residential builder guidance lines comprising pre-sold and spec-home construction, and lot acquisition loans. Glacier Bancorp, Inc. was founded in 1955 and is headquartered in Kalispell, Montana.",
+  "capitalisation": 5393854464,
+  "chiffre_affaires": 1202989952,
+  "resultat_net": 348347008,
+  "marge_nette": 0.28957,
+  "marge_operationnelle": 0.4143,
+  "croissance_ca": 0.294,
+  "croissance_bpa": 0.404,
+  "roe": 0.08765,
+  "cours_ref": 41.42,
+  "objectif": 56.16667,
+  "recommandation": "none",
+  "nb_analystes": 6,
+  "per": 15.571427,
+  "per_prev": 11.516208,
+  "rendement_div": 0.031715978,
+  "beta": 0.778,
+  "devise_comptes": "USD"
+ }
+}

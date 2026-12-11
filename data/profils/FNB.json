@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "FNB Corporation",
+  "url": "https://en.wikipedia.org/wiki/FNB_Corporation",
+  "description_courte": "Diversified financial services corporation",
+  "langue": "en",
+  "resume": "FNB Corporation is a diversified financial services corporation based in Pittsburgh, Pennsylvania, and the holding company for its largest subsidiary, First National Bank. As of September 30, 2026, FNB has total assets of $52 billion. FNB's market coverage spans several major metropolitan areas, including Pittsburgh, Pennsylvania; Baltimore, Maryland; Cleveland, Ohio; Washington, D.C.; Charlotte, Raleigh, Durham and the Piedmont Triad (Winston-Salem, Greensboro and High Point) in North Carolina; and Charleston, South Carolina, with more than 355 offices. The company has total employment of more than 4,600.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "Pittsburgh, United States",
+  "effectif": 4128,
+  "site": "https://www.fnb-online.com",
+  "dirigeant": "Mr. Vincent J. Delie Jr. (Chairman, President & CEO)",
+  "resume_en": "F.N.B. Corporation, a bank and financial holding company, provides a range of financial products and services primarily to consumers, corporations, governments, and small- to medium-sized businesses in the United States. The company operates through three segments: Community Banking, Wealth Management, and Insurance. The Community Banking segment offers commercial and consumer banking services, including small business banking, investment real estate financing, business credit, capital market, and capital market and equipment financing services. It provides consumer banking products and services, such as deposit products, mortgage and consumer lending services, and mobile and online banking services. The Wealth Management segment provides personal and corporate fiduciary services comprising administration of decedent and trust estates; and securities brokerage and investment advisory services, mutual funds, and annuities. The Insurance segment comprises commercial and personal insurance, and reinsurance products, as well as mezzanine financing options for small- to medium-sized businesses. The company operates community banking branches in Pennsylvania, Ohio, Maryland, West Virginia, North Carolina, South Carolina, Washington, D.C., and Virginia. F.N.B. Corporation was founded in 1864 and is headquartered in Pittsburgh, Pennsylvania.",
+  "capitalisation": 5452069888,
+  "chiffre_affaires": 1762200064,
+  "resultat_net": 607000000,
+  "marge_nette": 0.34445998,
+  "marge_operationnelle": 0.42515,
+  "croissance_ca": 0.04,
+  "croissance_bpa": 0.049,
+  "roe": 0.090270005,
+  "cours_ref": 15.54,
+  "objectif": 20.5,
+  "recommandation": "none",
+  "nb_analystes": 10,
+  "per": 9.141176,
+  "per_prev": 8.229799,
+  "rendement_div": 0.031407036,
+  "beta": 0.916,
+  "devise_comptes": "USD"
+ }
+}

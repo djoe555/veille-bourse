@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Gap (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Gap_(entreprise)",
+  "description_courte": "entreprise américaine commercialisant vêtements et accessoires",
+  "langue": "fr",
+  "resume": "Gap est un groupe de magasins de vêtements basé à San Francisco aux États-Unis fondé en 1969 par Donald Fisher, car, selon la légende, ce dernier ne trouvait pas de jeans à son goût. Le nom lui a été soufflé par sa femme en référence au « generation gap » (fossé entre les générations), ou bien l'écart entre les générations.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "La chaîne Gap, son enseigne étendard, est présente aux États-Unis, tout comme au Canada, au Japon, en Chine, en Turquie, aux Émirats arabes unis, au Chili, en Australie, au Maroc, au Brésil et en Europe (Royaume-Uni, France, Allemagne…) et compte plus de 3 000 magasins dans le monde. Le groupe possède également les marques Old Navy, Banana Republic, Athleta, ainsi que l'enseigne de distribution haut de gamme Intermix rachetée début 2013. Le groupe Gap propose des collections allant du prêt à porter de grande diffusion au prêt à porter haut de gamme pour femme, homme, enfant et bébé, de vêtements, sous-vêtements, accessoires et chaussures. Elle offre aussi des petits articles pour la décoration intérieure (bougies, parfums, etc.)."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Apparel Retail",
+  "siege": "San Francisco, United States",
+  "effectif": 79000,
+  "site": "https://www.gapinc.com",
+  "dirigeant": "Mr. Richard  Dickson (CEO, President & Director)",
+  "resume_en": "The Gap, Inc. operates as an apparel retail company in the United States, Canada, Japan, Taiwan, and internationally. The company offers apparel, accessories, and personal care products for men, women, and children under the Old Navy, Gap, Banana Republic, and Athleta brands. The company offers its products through company-operated stores, franchise stores, websites, and third-party arrangements, as well as licensing partnerships. It has franchise agreements to operate Old Navy, Gap, Banana Republic, and Athleta in Asia, Europe, Latin America, the Middle East, and Africa. The Gap, Inc. was incorporated in 1969 and is headquartered in San Francisco, California.",
+  "capitalisation": 6997583360,
+  "chiffre_affaires": 15395000320,
+  "ebitda": 1546000000,
+  "resultat_net": 1322000000,
+  "marge_nette": 0.08587,
+  "marge_operationnelle": 0.06645,
+  "croissance_ca": 0.018,
+  "croissance_bpa": 0.387,
+  "roe": 0.33578998,
+  "cours_ref": 19.87,
+  "objectif": 24.21111,
+  "recommandation": "buy",
+  "nb_analystes": 18,
+  "dette_fp": 1.3657400000000002,
+  "per": 5.519445,
+  "per_prev": 7.942092,
+  "rendement_div": 0.033757336,
+  "beta": 2.027,
+  "devise_comptes": "USD"
+ }
+}

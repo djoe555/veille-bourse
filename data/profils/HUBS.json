@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "HubSpot",
+  "url": "https://fr.wikipedia.org/wiki/HubSpot",
+  "description_courte": "société américaine de logiciels marketing",
+  "langue": "fr",
+  "resume": "HubSpot est une société B2B américaine qui développe et commercialise des logiciels pour l'inbound marketing, les ventes et le service à la clientèle. HubSpot a été fondée par Brian Halligan et Dharmesh Shah en 2006. Ses produits et services sont des outils pour la gestion de la relation client, le marketing par médias sociaux, les systèmes de gestion de contenu, la génération de prospects, la mesure de l'audience d'un site Web, l'optimisation des moteurs de recherche, le clavardage et le service à la clientèle. Son siège social est à Cambridge dans le Massachusetts aux États-Unis. En mai 2019, la société a ouvert son neuvième bureau mondial et premier bureau français à Paris.",
+  "activites": [
+   {
+    "titre": "Activités européennes",
+    "texte": "En 2013, la société a ouvert son premier bureau européen à Dublin (Irlande). Les activités d'HubSpot en France ont commencé dès 2015 et la société a ouvert un bureau à Paris en mai 2019."
+   },
+   {
+    "titre": "Logiciels et services",
+    "texte": "HubSpot fournit des outils pour la gestion de la relation client, le marketing par médias sociaux, les systèmes de gestion de contenu, la génération de pistes, la mesure de l'audience d'un site Web, l'optimisation des moteurs de recherche, le clavardage et le service à la clientèle. HubSpot dispose de fonctions d'intégration pour Google Apps, Salesforce, SurveyMonkey, LinkedIn, SugarCRM, NetSuite, Microsoft Dynamics CRM et pour d'autres systèmes. La compagnie offre également des services tiers tels que des modèles et des extensions. En outre, HubSpot propose des services de conseil et une académie en ligne qui enseigne les tactiques de l'inbound marketing. Elle organise également des conférences de groupes d'utilisateurs et des programmes d'inbound marketing et de certification."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Application",
+  "siege": "Cambridge, United States",
+  "effectif": 8882,
+  "site": "https://www.hubspot.com",
+  "dirigeant": "Mr. Brian  Halligan J.D. (Co- Founder, President, CEO & Non-Executive Director)",
+  "resume_en": "HubSpot, Inc., together with its subsidiaries, provides a cloud-based customer relationship management (CRM) platform for businesses in the Americas, Europe, and the Asia Pacific. The company's CRM platform includes Marketing Hub, a toolset for marketing automation and email, social media, SEO, AEO, and reporting and analytics; Sales Hub offers email templates and tracking, conversations and live chat, meeting and call scheduling, lead and website visit alerts, lead scoring, sales automation, pipeline management, quoting, forecasting, and reporting; Service Hub, a service software designed to help businesses manage, respond, and connect with customers; and Content Hub that helps business with website pages, business blogging, video and podcast hosting, smart content, landing pages and forms, SEO recommendations, forms and lead flow, web analytics reporting, calls-to-action, and file manager. It offers Operations Hub, which provides programmable automation, data sync, data curation, and data quality tools; and Commerce Hub, a B2B commerce suite that provides payment links, invoices, quotes, subscription management, and automation and revenue reporting; and breeze, an AI that powers the customer platform that provides AI-powered insights, automation, content generation, and data enrichment, as well as Breeze Assistant, a go-to-market assistant to boost productivity and make work easier; and Breeze Agents, which helps teams automate work end-to-end from strategy to execution.",
+  "capitalisation": 8472148992,
+  "chiffre_affaires": 3587046912,
+  "ebitda": 221558000,
+  "resultat_net": 213288992,
+  "marge_nette": 0.05946,
+  "marge_operationnelle": 0.05475,
+  "croissance_ca": 0.171,
+  "croissance_bpa": 4.387,
+  "roe": 0.12246,
+  "cours_ref": 173.48,
+  "objectif": 225.52667,
+  "recommandation": "hold",
+  "nb_analystes": 27,
+  "dette_fp": 0.13765,
+  "per": 41.90338,
+  "per_prev": 10.377882,
+  "rendement_div": 0.0,
+  "beta": 1.174,
+  "devise_comptes": "USD"
+ }
+}

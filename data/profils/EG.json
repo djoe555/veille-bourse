@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Everest Group",
+  "url": "https://en.wikipedia.org/wiki/Everest_Group",
+  "description_courte": "American financial services company",
+  "langue": "en",
+  "resume": "Everest Group, Ltd. is a Delaware-based provider of reinsurance and insurance, operating for close to 50 years through subsidiaries in the U.S., Europe, Singapore, Canada, Bermuda and other territories. Everest offers property, casualty, and specialty insurance and reinsurance through its various operating affiliates located in key markets around the world.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance - Reinsurance",
+  "siege": "Hamilton, Bermuda",
+  "effectif": 3064,
+  "site": "https://www.everestglobal.com",
+  "dirigeant": "Mr. James Allan Williamson (CEO, President & Director)",
+  "resume_en": "Everest Group, Ltd., together with subsidiaries, provides reinsurance and insurance products in the United States, Europe, and internationally. It operates in two segment, Insurance and Reinsurance. The company writes property and casualty reinsurance; treaty and facultative reinsurance products; and specialty lines of business through reinsurance brokers, as well as directly with ceding companies; and writes property and casualty insurance directly, as well as through brokers, surplus lines, and general agents. It provides reinsurance products comprising mortgage, catastrophe, marine, aviation, engineering, professional line, credit and surety, motor, agriculture/crop, and political violence reinsurance products. In addition, the company offers commercial property and casualty insurance products through wholesale and retail brokers, surplus lines brokers, and program administrators. The company was formerly known as Everest Re Group, Ltd. and changed its name to Everest Group, Ltd. in July 2023.Everest Group, Ltd., was founded in 1973 and is headquartered in Hamilton, Bermuda.",
+  "capitalisation": 14907583488,
+  "chiffre_affaires": 16197000192,
+  "resultat_net": 1868000000,
+  "marge_nette": 0.11675,
+  "marge_operationnelle": 0.14935,
+  "croissance_ca": -0.144,
+  "croissance_bpa": 0.005,
+  "roe": 0.12765001,
+  "cours_ref": 402.44,
+  "objectif": 440.3125,
+  "recommandation": "none",
+  "nb_analystes": 16,
+  "dette_fp": 0.25189,
+  "per": 8.492087,
+  "per_prev": 6.6203375,
+  "rendement_div": 0.019380314,
+  "beta": 0.21,
+  "devise_comptes": "USD"
+ }
+}

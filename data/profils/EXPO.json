@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Exponent, Inc.",
+  "url": "https://en.wikipedia.org/wiki/Exponent,_Inc.",
+  "description_courte": "American company",
+  "langue": "en",
+  "resume": "Exponent, Inc. is an American engineering and scientific consulting firm. Exponent has a team of scientists, physicians, engineers, and business consultants which performs research and analysis in more than 90 technical disciplines. The company operates 20 offices in the United States and five offices overseas.",
+  "activites": [
+   {
+    "titre": "Company activities",
+    "texte": "Exponent has been involved in the investigations of many well known incidents including the now debunked report aired on Dateline in 1993 about fires and explosions involving sidesaddle fuel tanks on Chevrolet C/K trucks, the disputed Consumer Reports finding on Suzuki roll-over safety, the 2009–2010 Toyota vehicle recalls, the crash of American Airlines Flight 587 among many other aviation accidents, and the Exxon Valdez oil spill. The Federal Emergency Management Agency also hired Exponent to examine the Oklahoma City bombing damage aftermath, specifically the damage to the Alfred P. Murrah Federal Building. NASA hired Exponent in 1986 to determine the causes of the Space Shuttle Challenger disaster. In 2003, Exponent was hired by the U.S. government to investigate the Space Shuttle Columbia disaster."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Engineering & Construction",
+  "siege": "Menlo Park, United States",
+  "effectif": 1016,
+  "site": "https://www.exponent.com",
+  "dirigeant": "Dr. Catherine Ford Corrigan P.E., Ph.D. (CEO & Director)",
+  "resume_en": "Exponent, Inc., together with its subsidiaries, operates as a science and engineering consulting company in the United States and internationally. The company operates in two segments, Engineering and Other Scientific, and Environmental and Health. It provides services in the areas of biomechanics, biomedical engineering and sciences, civil and structural engineering, construction consulting, data sciences, electrical engineering and computer science, human factors, materials and corrosion engineering, mechanical engineering, metallurgical and corrosion engineering polymer and chemistry, thermal sciences, and vehicle engineering. The company also offers services in the areas of chemical regulation and food safety, ecological and biological sciences, environmental and earth sciences, and health sciences. In addition, it provides proactive and reactive product safety, litigation support, and technical, regulatory services. It serves clients in chemical, construction, consumer products, energy, food, beverage and nutrition, government, life sciences, insurance, manufacturing, technology, industrial equipment, transportation, and other sectors. The company was formerly known as The Failure Group, Inc. and changed its name to Exponent, Inc. in 1998. The company was founded in 1967 and is headquartered in Menlo Park, California.",
+  "capitalisation": 4370070528,
+  "chiffre_affaires": 583121984,
+  "ebitda": 150800992,
+  "resultat_net": 114669000,
+  "marge_nette": 0.19665001,
+  "marge_operationnelle": 0.2408,
+  "croissance_ca": 0.117,
+  "croissance_bpa": 0.164,
+  "roe": 0.32266998,
+  "cours_ref": 91.9,
+  "objectif": 97.33333,
+  "recommandation": "buy",
+  "nb_analystes": 3,
+  "dette_fp": 0.26354,
+  "per": 39.612072,
+  "per_prev": 31.482306,
+  "rendement_div": 0.013153673,
+  "beta": 0.62,
+  "devise_comptes": "USD"
+ }
+}

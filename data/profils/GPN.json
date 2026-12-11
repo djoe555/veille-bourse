@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Global Payments",
+  "url": "https://fr.wikipedia.org/wiki/Global_Payments",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Global Payments est une entreprise de services de paiement américaine.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Cartes de crédit, cartes de débit, cartes de paiement en ligne, cartes prépayées."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Business Services",
+  "siege": "Atlanta, United States",
+  "effectif": 26000,
+  "site": "https://www.globalpayments.com",
+  "dirigeant": "Mr. Cameron M. Bready CPA (CEO & Director)",
+  "resume_en": "Global Payments Inc. provides payment technology and software solutions for card, check, and digital-based payments in the Americas, Europe, and the Asia-Pacific. It offers authorization, settlement and funding, customer support, chargeback resolution, reconciliation and dispute management, terminal rental, sales and deployment, payment security, and consolidated billing and reporting services. The company also provides an array of enterprise software solutions that streamline business operations of its customers in various vertical markets; and value-added solutions and services, such as point-of-sale software, analytics and customer engagement, payroll and reporting, and human capital management. It markets its products and services through direct sales force, trade associations, agent and enterprise software providers, referral arrangements with value-added resellers, independent sales organizations, payment facilitators, and financial institutions. The company was founded in 1967 and is headquartered in Atlanta, Georgia.",
+  "capitalisation": 22885705728,
+  "chiffre_affaires": 11493521408,
+  "ebitda": 4947757056,
+  "resultat_net": 134400000,
+  "marge_nette": -0.112110004,
+  "marge_operationnelle": 0.17211,
+  "croissance_ca": 0.637,
+  "croissance_bpa": -0.599,
+  "roe": 0.00841,
+  "cours_ref": 86.48,
+  "objectif": 109.61765,
+  "recommandation": "buy",
+  "nb_analystes": 34,
+  "dette_fp": 0.9887999999999999,
+  "per": 154.42857,
+  "per_prev": 5.3422656,
+  "rendement_div": 0.010848341,
+  "beta": 0.813,
+  "devise_comptes": "USD"
+ }
+}

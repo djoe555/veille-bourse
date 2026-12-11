@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Entergy",
+  "url": "https://fr.wikipedia.org/wiki/Entergy",
+  "description_courte": "entreprise énergétique américaine",
+  "langue": "fr",
+  "resume": "Entergy Corporation est une entreprise américaine de production d'électricité, basée à La Nouvelle-Orléans en Louisiane.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Production et vente d'électricité. Production d'énergie nucléaire. Distribution de gaz naturel"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Utilities",
+  "industrie": "Utilities - Regulated Electric",
+  "siege": "New Orleans, United States",
+  "effectif": 12233,
+  "site": "https://www.entergy.com",
+  "dirigeant": "Mr. Andrew S. Marsh (Chairman of the Board & CEO)",
+  "resume_en": "Entergy Corporation, together with its subsidiaries, engages in the production and retail distribution of electricity in the United States. It generates, transmits, distributes, and sells electric power in portions of Arkansas, Louisiana, Mississippi, and Texas, including the City of New Orleans. It also engages in the ownership of interests in non-nuclear power plants that sell electric power to wholesale customers, as well as provides decommissioning services to other nuclear power plant owners. It generates electricity through gas, nuclear, coal, hydro, and solar power sources. The company sells energy to retail power providers, utilities, electric power co-operatives, power trading organizations, and other power generation companies. The company's power plants have approximately 25,000 megawatts of electric generating capacity. It delivers electricity to 3.1 million utility customers in Arkansas, Louisiana, Mississippi, and Texas. Entergy Corporation was founded in 1913 and is headquartered in New Orleans, Louisiana.",
+  "capitalisation": 49928155136,
+  "chiffre_affaires": 14035376128,
+  "ebitda": 5917136896,
+  "resultat_net": 2043619968,
+  "marge_nette": 0.1456,
+  "marge_operationnelle": 0.25015,
+  "croissance_ca": 0.145,
+  "croissance_bpa": 0.294,
+  "roe": 0.11021,
+  "cours_ref": 104.49,
+  "objectif": 121.7619,
+  "recommandation": "buy",
+  "nb_analystes": 21,
+  "dette_fp": 1.7309899999999998,
+  "per": 23.910755,
+  "per_prev": 20.437262,
+  "rendement_div": 0.023920763,
+  "beta": 0.434,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Flowserve",
+  "url": "https://en.wikipedia.org/wiki/Flowserve",
+  "description_courte": "Multinational Industrial Supply Company",
+  "langue": "en",
+  "resume": "The Flowserve Corporation is an American multinational corporation and one of the largest suppliers of industrial and environmental machinery such as pumps, valves, end face mechanical seals, automation, and services to the power, oil, gas, chemical and other industries. Headquartered in Irving, Texas, which is in the Dallas–Fort Worth Metroplex, Flowserve employs close to 16,000 employees in more than 50 countries. Flowserve sells products and offers aftermarket services to engineering and construction firms, original equipment manufacturers, distributors, and end users. The Flowserve brand name originated in 1997 with a merger of BW/IP (Borg-Warner/IP International) and Durco International.",
+  "activites": [
+   {
+    "titre": "Products",
+    "texte": "Flowserve comprises over 48 fluid motion and control products. They are in alphabetical order: ACEC Centrifugal, Accord, Aldrich, Anchor Darling, Argus, Atomac, Automax, BW Seals, Byron Jackson, Cameron, Calder, DuraClear, Durametallic, Durco, Edward, Five Star Seals, Flowserve, IDP, Innomag, Interseal, Jeumont-Schneider, Kammer, Limitorque, Logix, McCANNA/MARPAC, NAF, NAVAL, Noble Alloy, Norbro, Nordstrom, PMV, Pac-Seal, Pacific, Pacific Wietz, Pleuger, Polyvalve, Schmidt Armaturen, Scienco, Serck Audco, Sier-Bath Rotary, SIHI (Siemen & Hinsch), TKL, United Centrifugal, Valtek, Valtek EMA, Vogt, Western Land Roller, Wilson-Snyder, Worcester Controls, Worthington"
+   },
+   {
+    "titre": "Educational services",
+    "texte": "Over the years, Flowserve has extended their training centers in every region of the global market with main training centers in each region: Irving, Texas for North America, Etten-Leur, The Netherlands for Europe-Middle East-Africa, Rio de Janeiro, Brazil for Latin America, and Singapore for Asia Pacific. These main training locations are all equipped with classrooms, static power labs with complete pumping systems, and specialized practical training material. Besides the regular training offers, Educational Services offers customer specific training development supported by their own global development team. Besides these main training locations, each region also has multiple satellite training locations to serve students from around the world. There are currently 25 training locations worldwide consisting of 26 employees."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Industrial Machinery",
+  "siege": "Irving, United States",
+  "effectif": 16000,
+  "site": "https://www.flowserve.com",
+  "dirigeant": "Mr. Robert Scott Rowe (President, CEO & Director)",
+  "resume_en": "Flowserve Corporation designs, manufactures, distributes, and services industrial flow management equipment in the United States, Canada, Mexico, Europe, the Middle East, Africa, and the Asia Pacific. The company operates in two segments, Flowserve Pumps Division (FPD) and Flow Control Division (FCD). It offers custom engineered pumps, pre-configured industrial pumps, pump systems, mechanical seals, auxiliary systems, replacement parts, and related services; and manufactures gas-lubricated mechanical seals for gas pipelines and in the energy production and process markets. The company also provides equipment services, including installation, commissioning services, seal systems spare parts, repairs, advanced diagnostics, re-rate and upgrade solutions, retrofit programs, and machining and asset management solutions. In addition, it offers engineered-to-order and configured-to-order isolation valves, control valves, valve automation products and related services and equipment; and actuators, positioners, and switches used to control, direct and manage the flow of liquids, gases and multi-phase fluids, and are a part of any flow control system. Further, the company provides equipment maintenance services for flow control systems, including advanced diagnostics, repair, installation, commissioning, retrofit programs, and field machining capabilities. It sells its products under the Valtek, Argus, Worcester, Limitorque, and Durco brands.",
+  "capitalisation": 10272561152,
+  "chiffre_affaires": 4697408000,
+  "ebitda": 733502016,
+  "resultat_net": 254723008,
+  "marge_nette": 0.054229997,
+  "marge_operationnelle": 0.13294,
+  "croissance_ca": 0.054,
+  "croissance_bpa": -0.515,
+  "roe": 0.11609,
+  "cours_ref": 81.01,
+  "objectif": 91.9,
+  "recommandation": "buy",
+  "nb_analystes": 10,
+  "dette_fp": 0.94744,
+  "per": 40.505,
+  "per_prev": 17.429077,
+  "rendement_div": 0.010135136,
+  "beta": 1.246,
+  "devise_comptes": "USD"
+ }
+}

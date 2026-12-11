@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Flex (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Flex_(entreprise)",
+  "description_courte": "entreprise",
+  "langue": "fr",
+  "resume": "Flex (anciennement Flextronics) est une société d'origine américaine spécialisée dans la sous-traitance de la fabrication d'équipements électroniques. La société reprend très souvent des sites de fabrication appartenant à des grands groupes de l'industrie de l'informatique, des télécommunications, de l'automobile, de l'électronique grand public ou médicale, comme Alcatel, Bosch, Casio, Dell, Ericsson, ou Motorola.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Flextronics possède des unités de fabrication dans une trentaine de pays. La majorité de sa capacité de production est située dans les pays à faible coût de main d'œuvre comme le Brésil, la Chine, la Hongrie, l'Inde, la Malaisie, le Mexique, la Pologne et l'Ukraine. La société propose à ses clients de réaliser des économies d'échelle, de bénéficier d'un approvisionnement proche de leurs principaux débouchés commerciaux partout dans le monde et de la structure logistique générale de Flextronics."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Electronic Components",
+  "siege": "Austin, United States",
+  "effectif": 149686,
+  "site": "https://www.flex.com",
+  "dirigeant": "Ms. Revathi  Advaithi (CEO & Director)",
+  "resume_en": "Flex Ltd. provides technology innovation, supply chain, and manufacturing solutions to data center, communications, enterprise, consumer, automotive, healthcare, industrial, and power industries in the Americas, Asia, and Europe. The company operates through three segments: Integrated Technology Solutions (ITS), Regulated Manufacturing Solutions (RMS), and Cloud and Power Infrastructure (CPI). The ITS segment offers flexible supply and manufacturing solutions for communications, including high speed networking, enterprise, and satellite communications systems, as well as lifestyle solutions comprising products across commercial, home, and personal product categories. Its RMS segment includes industrial products, such as mission critical automation, energy, and industrial infrastructure; automotive products, including compute and power electronics platforms and integrated systems; and healthcare products comprising regulated manufacturing for medical devices, drug delivery, and equipment. The CPI segment provides cloud and cooling products, such as integrated compute systems supporting power dense digital infrastructure deployments and advanced liquid cooling solutions supporting higher density, power intensive rack architectures; and power products that include utility and facility level electrical infrastructure enabling power delivery and high density rack and board level power systems. The company was formerly known as Flextronics International Ltd.",
+  "capitalisation": 24617172992,
+  "chiffre_affaires": 30954000384,
+  "ebitda": 2198000128,
+  "resultat_net": 1037000000,
+  "marge_nette": 0.0335,
+  "marge_operationnelle": 0.053239997,
+  "croissance_ca": 0.248,
+  "croissance_bpa": 0.346,
+  "roe": 0.19128999,
+  "cours_ref": 66.63,
+  "objectif": 144.81818,
+  "recommandation": "none",
+  "nb_analystes": 11,
+  "dette_fp": 1.03031,
+  "per": 23.796429,
+  "per_prev": 8.426039,
+  "rendement_div": 0.0,
+  "beta": 1.819,
+  "devise_comptes": "USD"
+ }
+}

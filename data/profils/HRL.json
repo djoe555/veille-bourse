@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Hormel Foods",
+  "url": "https://en.wikipedia.org/wiki/Hormel_Foods",
+  "description_courte": "American food processing company",
+  "langue": "en",
+  "resume": "Hormel Foods Corporation, doing business as Hormel Foods or simply Hormel, is an American multinational food processing company founded in 1891 in Austin, Minnesota, by George A. Hormel as George A. Hormel & Company. The company originally focused on the packaging and selling of ham, sausage and other pork, chicken, beef and lamb products to consumers, adding Spam in 1937. By the 1980s, Hormel began offering a wider range of packaged and refrigerated foods. The company changed its name to Hormel Foods Corporation in 1993 and uses the Hormel brand on many of its products; the company's other brands include Planters, Columbus Craft Meats, Dinty Moore, Jennie-O, and Skippy. The company's products are available in over 80 countries.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Packaged Foods",
+  "siege": "Austin, United States",
+  "effectif": 18000,
+  "site": "https://www.hormelfoods.com",
+  "dirigeant": "Mr. John F. Ghingo (President, CEO & Director)",
+  "resume_en": "Hormel Foods Corporation develops, processes, and distributes various meat, nut, and other food products to foodservice, convenience stores, and commercial customers in the United States and internationally. It operates through Retail, Foodservice, and Internatd and other items that require refrigeration, as well as shelf-stable products, such as canned luncheon meats, nut butters, snack nuts, chili, shelf-stable microwaveable meals, hash, stews, tortillas, salsas, tortilla chips, and other items that do not require refrigeration. It sells its products under the HORMEL, ALWAYS TENDER, APPLEGATE, AUSTIN BLUES, BACON 1, BLACK LABEL, BREAD READY, BURKE, CAFÉ H, CERATTI, CHI-CHI'S, COLUMBUS, COMPLEATS, CORN NUTS, CURE 81, DAN'S PRIZE, DI LUSSO, DINTY MOORE, DON MIGUEL, DOÑA MARIA, EMBASA, FAST N EASY, FIRE BRAISED, FONTANINI, HERDEZ, HORMEL GATHERINGS, HOUSE OF TSANG, JENNIE-O, JUSTIN'S, LA VICTORIA, LAYOUT, LLOYD'S, MARY KITCHEN, MR. PEANUT, NATURAL CHOICE, NUT-RITION, OLD SMOKEHOUSE, OVEN READY, PILLOW PACK, PLANTERS, ROSA GRANDE, SADLER'S SMOKEHOUSE, SKIPPY, SPAM, SQUARE TABLE, SPECIAL RECIPE, VALLEY FRESH, and WHOLLY brands through sales personnel, independent brokers, and distributors. The company was formerly known as Geo. A. Hormel & Company and changed its name to Hormel Foods Corporation in January 1995. Hormel Foods Corporation was founded in 1891 and is headquartered in Austin, Minnesota.",
+  "capitalisation": 10490244096,
+  "chiffre_affaires": 12063194112,
+  "ebitda": 1281673984,
+  "resultat_net": 505699008,
+  "marge_nette": 0.04192,
+  "marge_operationnelle": 0.083850004,
+  "croissance_ca": -0.026,
+  "roe": 0.06387,
+  "cours_ref": 19.06,
+  "objectif": 21.0625,
+  "recommandation": "hold",
+  "nb_analystes": 8,
+  "dette_fp": 0.37915,
+  "per": 30.741934,
+  "per_prev": 12.115047,
+  "rendement_div": 0.060175166,
+  "beta": 0.24,
+  "devise_comptes": "USD"
+ }
+}

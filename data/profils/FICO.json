@@ -1,0 +1,29 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Application",
+  "siege": "Bozeman, United States",
+  "effectif": 3747,
+  "site": "https://www.fico.com",
+  "dirigeant": "Mr. William J. Lansing J.D. (President, CEO & Director)",
+  "resume_en": "Fair Isaac Corporation provides analytics software in the Americas, Europe, the Middle East, Africa, and the Asia Pacific. It operates through two segments, Scores and Software. The Scores segment offers business-to-business scoring solutions and services that give clients access to predictive credit and other scores that can be integrated into their transaction streams and decision-making processes, as well as business-to-consumer scoring solutions comprising myFICO.com subscription offerings. The Software segment provides decisioning capabilities, models and solutions designed for various business needs or processes, such as account origination, customer management, customer engagement, fraud detection, and marketing, as well as associated professional services. This segment also offers FICO Platform, a modern and modular set of multi-purpose intelligent decisioning capabilities designed to support artificial intelligence, and advanced analytic and decision use cases. In addition, the company offers analytic and decisioning software comprising FICO Falcon fraud manager, FICO Customer Communication Service, FICO Decision Modeler, FICO Blaze Advisor, FICO Xpress Optimization, FICO Analytics Workbench, FICO Strategy Director, FICO Data Orchestrator, FICO DMP Streaming, and FICO TRIAD Customer Manager.",
+  "capitalisation": 13344050176,
+  "chiffre_affaires": 2534873088,
+  "ebitda": 1309704960,
+  "resultat_net": 834966976,
+  "marge_nette": 0.32939,
+  "marge_operationnelle": 0.51008,
+  "croissance_ca": 0.274,
+  "croissance_bpa": 0.265,
+  "cours_ref": 624.11,
+  "objectif": 814.3142,
+  "recommandation": "buy",
+  "nb_analystes": 19,
+  "per": 17.183645,
+  "per_prev": 12.249928,
+  "rendement_div": 0.0,
+  "beta": 1.329,
+  "devise_comptes": "USD"
+ }
+}

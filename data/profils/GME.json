@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "GameStop",
+  "url": "https://fr.wikipedia.org/wiki/GameStop",
+  "description_courte": "magasin américain de jeux vidéo",
+  "langue": "fr",
+  "resume": "GameStop (EB Games, anciennement Babbage's) est une entreprise spécialisée dans la distribution de jeux vidéo et de matériel électronique. Le siège de la société est situé à Grapevine, au Texas. En janvier 2022, la société comptait 4 537 points de vente répartis dans le monde entier.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Specialty Retail",
+  "siege": "Grapevine, United States",
+  "effectif": 4000,
+  "site": "https://www.gamestop.com",
+  "dirigeant": "Mr. Ryan  Cohen (President, CEO & Executive Chairman)",
+  "resume_en": "GameStop Corp., a specialty retailer, provides games, collectibles, and entertainment products through its stores and e-commerce platforms in United States, Australia and Europe. The company sells new and pre-owned gaming platforms; accessories, such as controllers, gaming headsets, and other peripheral devices; new and pre-owned gaming software; and in-game digital currency, digital downloadable content, and full-game downloads. It also sells collectibles comprising apparel, toys, trading cards, gadgets, and other retail products for pop culture and technology enthusiasts. The company operates stores and e-commerce sites under the GameStop, EB Games, and Micromania brands; and pop culture themed stores that sell collectibles, apparel, gadgets, electronics, toys, and other retail products under the Zing Pop Culture brand. The company was formerly known as GSC Holdings Corp. GameStop Corp. was founded in 1996 and is based in Grapevine, Texas.",
+  "capitalisation": 12738251776,
+  "chiffre_affaires": 3475800064,
+  "ebitda": 617000000,
+  "resultat_net": 849500032,
+  "marge_nette": 0.24440001,
+  "marge_operationnelle": 0.1736,
+  "croissance_ca": -0.091,
+  "croissance_bpa": -0.538,
+  "roe": 0.13121,
+  "cours_ref": 25.23,
+  "objectif": 34.0,
+  "recommandation": "strong_buy",
+  "nb_analystes": 2,
+  "dette_fp": 0.3856,
+  "per": 16.82,
+  "per_prev": 18.107698,
+  "rendement_div": 0.0,
+  "beta": 1.624,
+  "devise_comptes": "USD"
+ }
+}

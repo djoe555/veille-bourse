@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Gen Digital",
+  "url": "https://fr.wikipedia.org/wiki/Gen_Digital",
+  "description_courte": "entreprise de logiciels américaine",
+  "langue": "fr",
+  "resume": "Gen Digital Inc. (anciennement Symantec Corporation puis NortonLifeLock Inc.) est une société américaine fondée en 1982, spécialisée dans les logiciels informatiques. Elle avait son siège social à Mountain View en Californie jusqu'en 2019, date à laquelle celui-ci a été transféré à Tempe en Arizona. Gen Digital est spécialisée dans l'édition de logiciels utilitaires (notamment liés à la sécurité et à la protection des données) pour PC tournant sur plateforme Microsoft. Elle s'est développée grâce à l'acquisition de sociétés tierces et le développement commercial de ses produits. Gen Digital consacre 17 % de son CA en recherche et développement.",
+  "activites": [
+   {
+    "titre": "Produits",
+    "texte": "Le groupe développe et commercialise des logiciels destinés à la protection contre les intrusions, à la sécurisation des informations et des données, à la gestion de la performance des applications, du stockage et des serveurs, à la gestion et au stockage des données, au filtrage des accès, et à l'analyse des vulnérabilités. La liste des produits Symantec s'est étendue au cours des dernières années grâce au rachat de nombreuses sociétés concurrentes. Les produits sont centrés sur la gestion des risques (sécurité, antivirus, pare-feu, sauvegarde avec Backup Exec puis NetBackup, gestion des serveurs et du parc informatique avec Altiris…). Le produit principal grand public est le logiciel Norton. Le terme Norton, utilisé dans le nom des produits de la firme, fait référence à l'ingénieur informatique Peter Norton, créateur de la société Peter Norton Computing rachetée en 1990 par Symantec."
+   },
+   {
+    "titre": "Produits (années 1990 à 2010)",
+    "texte": "1990 : Peter Norton Computing : Norton Commander, Norton Utilities 1991 : Zortech : Zortech C, Zortech C++ 1994 : Central Point Software : PC Tools 1995 : Delrina : Winfax, DelrinaFax 1998 : Binary Research : Ghost 2003 : PowerQuest : PartitionMagic, Drive Image 2004 : @stake : L0pht Heavy Industries 2005 : Veritas : Backup Exec 2007 : Altiris : Client Management Suite, Server Management Suite, Asset Management Suite, Software Virtualization Solution 2010 : PGP"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Infrastructure",
+  "siege": "Tempe, United States",
+  "effectif": 3900,
+  "site": "https://www.gendigital.com",
+  "dirigeant": "Mr. Vincent  Pilette (CEO, President & Chairman)",
+  "resume_en": "Gen Digital Inc. engages in the provision of cyber safety and trust-based solutions for individuals, families, and small businesses. The company offers security and performance management, identity protection, and online privacy, as well as technology platforms. It also provides restoration support services, digital reputation, and secure financial wellness. The company offers its products under the Norton, Avast, LifeLock, MoneyLion, Avira, AVG, ReputationDefender, and CCleaner brands. The company was formerly known as NortonLifeLock Inc. and changed its name to Gen Digital Inc. in November 2022. Gen Digital Inc. was founded in 1982 and is headquartered in Tempe, Arizona.",
+  "capitalisation": 18883977216,
+  "chiffre_affaires": 5228000256,
+  "ebitda": 2496999936,
+  "resultat_net": 1206000000,
+  "marge_nette": 0.23068,
+  "marge_operationnelle": 0.43229,
+  "croissance_ca": 0.122,
+  "croissance_bpa": 1.286,
+  "roe": 0.46402,
+  "cours_ref": 31.83,
+  "objectif": 32.275,
+  "recommandation": "buy",
+  "nb_analystes": 10,
+  "dette_fp": 2.96096,
+  "per": 16.15736,
+  "per_prev": 9.537479,
+  "rendement_div": 0.015309247,
+  "beta": 1.213,
+  "devise_comptes": "USD"
+ }
+}

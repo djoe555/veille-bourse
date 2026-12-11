@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Halliburton",
+  "url": "https://fr.wikipedia.org/wiki/Halliburton",
+  "description_courte": null,
+  "langue": "fr",
+  "resume": "Halliburton est une entreprise parapétrolière internationale et un des plus grands fournisseurs de produits, services et de solutions intégrés pour l'exploration, le développement et la production dans l'industrie pétrolière et gazière dans le monde. Halliburton est présent dans plus de 70 pays avec des centaines de filiales, sociétés affiliées, succursales, des marques et des divisions dans le monde entier. Le groupe emploie, en 2023, 47 000 personnes.",
+  "activites": [
+   {
+    "titre": "Activité",
+    "texte": "Elle fournit des services aux entreprises d'exploration et de production pétrolière, mais elle n'est pas elle-même une société d'exploitation. Elle s'est développée dans les secteurs des forages pétroliers à terre (onshore), en mer (offshore) et notamment en eaux profondes (deepwater). L'exploitation du gaz de schiste est aussi une partie importante de son activité puisqu'Halliburton est le leader mondial dans ce domaine. Cette firme est active dans la localisation des ressources en pétrole, gaz naturel, gaz de schiste et schistes bitumineux, dans les forages d'exploration, de prospection et dans la construction de puits de production, en passant par l'acquisition et la gestion des données géologiques, l'optimisation de la production des puits et champs pétrolifères ou gaziers, la formation, l’évaluation des performances des puits, etc."
+   },
+   {
+    "titre": "Energy Services",
+    "texte": "Halliburton comprend 14 services et les a regroupés en deux Divisions distinctes. La Division \"Drilling and Evaluation\" (Forage et Evaluation) et la Division \"Completion and Production\" (Achèvement et Production) . En support pour ces deux Divisions, elle offre également des services de Gestion de Projet (Management Project) mais aussi à travers Landmark & Consulting, des softwares dédiés aux besoins de l'industrie pétrolière et gazière, des services de production de modélisation et calcul numérique, des solutions pour augmenter le volume de production. Autre domaine dont l'entreprise est en pointe, c'est la fracturation hydraulique ou hydrosiliceuse du sous-sol (dite « fracking ». Halliburton est le leader mondial dans ce domaine, n’ayant que peu de concurrents (Schlumberger, suivi de Weatherford International, et Baker Hughes)."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Energy",
+  "industrie": "Oil & Gas Equipment & Services",
+  "siege": "Houston, United States",
+  "effectif": 46000,
+  "site": "https://www.halliburton.com",
+  "dirigeant": "Mr. Jeffrey Allen Miller CPA (Chairman of the Board, President & CEO)",
+  "resume_en": "Halliburton Company provides products and services to the energy industry worldwide. It operates in two segments, Completion and Production, and Drilling and Evaluation. The Completion and Production segment offers production enhancement services that include stimulation and sand control services; cementing services, such as well bonding and casing, and casing equipment; and completion tools that offer downhole solutions and services, including well completion products and services, intelligent well completions, liner hanger systems, sand control systems, multilateral systems, and service tools. This segment also provides electrical submersible pumps, as well as artificial lift services; production solutions comprising coiled tubing, hydraulic workover units, downhole tools, and pumping and nitrogen services; pipeline and process services, such as pre-commissioning, commissioning, maintenance, and decommissioning; and specialty chemicals and services. The Drilling and Evaluation segment offers drilling fluid systems, performance additives, completion fluids, solids control, specialized testing equipment, and waste management services; drilling systems and services; wireline and perforating services consisting of open-hole logging, and cased-hole and slickline; and drill bits and services comprising roller cone bits, fixed cutter bits, hole enlargement, and related downhole tools and services, as well as coring equipment and services.",
+  "capitalisation": 25004027904,
+  "chiffre_affaires": 22475999232,
+  "ebitda": 4139000064,
+  "resultat_net": 2000999936,
+  "marge_nette": 0.08903,
+  "marge_operationnelle": 0.13179,
+  "croissance_ca": 0.018,
+  "croissance_bpa": 24.0,
+  "roe": 0.18778999,
+  "cours_ref": 30.23,
+  "objectif": 43.48,
+  "recommandation": "buy",
+  "nb_analystes": 25,
+  "dette_fp": 0.73452,
+  "per": 12.70168,
+  "per_prev": 10.298461,
+  "rendement_div": 0.021607881,
+  "beta": 0.779,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "ITT Inc.",
+  "url": "https://en.wikipedia.org/wiki/ITT_Inc.",
+  "description_courte": "American worldwide manufacturing company",
+  "langue": "en",
+  "resume": "ITT Inc. is an American manufacturing company based in Stamford, Connecticut. The company produces specialty components for the aerospace, transportation, energy, and industrial markets. ITT's three business units are Industrial Process, Motion Technologies, and Connect and Control Technologies. ITT has over 10,000 employees in more than 35 countries and serves customers in more than 100 countries. The company's long-standing brands include Goulds Pumps, Cannon connectors, KONI shock absorbers, and Enidine energy absorption components. The company was founded on June 16, 1920 as International Telephone & Telegraph Corporation (I.T. & T.) in Maryland. ITT divested its telecommunications assets in 1986. In 1995, ITT split into three separate public companies: ITT Hartford Group Inc., its insurance companies group, which later changed its name to The Hartford Financial Services Group, Inc.; ITT Corp., including Sheraton Hotels and Resorts, which later merged into an expanded Starwood; and ITT Industries, which changed its name in 2006 to ITT Corporation. In 2011, ITT Corporation spun off its defense businesses into a company named Exelis, and its water technology business into a company named Xylem Inc. ITT Corporation changed its name to ITT Inc. in 2016.",
+  "activites": [
+   {
+    "titre": "German subsidiaries in the Nazi period",
+    "texte": "On August 3, 1933, Adolf Hitler received Sosthenes Behn (then the CEO of ITT) and his German representative, Henry Mann, in one of his first meetings with US businesspeople. Subsequently, Sosthenes Behn came into contact with the Keppler's circle of German bankers and businessmen who formed an inner circle of support for Hitler. Kurt Baron von Schröder and Emil Heinrich Meyer joined the ITT board, with Schröder becoming a conduit of funds from ITT to Heinrich Himmler's SS organization, according to author Antony C. Sutton, in his book, Wall Street and the Rise of Hitler. ITT subsidiaries reportedly made cash payments to SS leader Himmler. ITT, through its subsidiary C. Lorenz AG, owned 25% of Focke-Wulf, the German aircraft manufacturer and builder of some of the most successful Luftwaffe fighter aircraft."
+   },
+   {
+    "titre": "Post-war activity and acquisitions",
+    "texte": "Major General William H. Harrison served as president from 1948, until his death in 1956, with Colonel Behn as chairman. In 1951, ITT purchased Philo Farnsworth's television company to break into that market. At the time, Farnsworth was also developing the Fusor fusion reactor, which was funded by ITT until 1967. Also in 1951, ITT bought a majority interest in the Kellogg Switchboard & Supply Company (founded in 1897 as a pioneer in \"divided-multiple\" telephone switchboards) and bought the remaining shares the next year. ITT changed the company's name to ITT Kellogg. One prominent subsidiary of this firm was the American Cable and Radio Corporation, which operated the transatlantic cables of the Commercial Cable Company, among other ventures. It bought Philadelphia-based heating and air-conditioning manufacturer John J. Nesbitt Inc."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Specialty Industrial Machinery",
+  "siege": "Stamford, United States",
+  "effectif": 11600,
+  "site": "https://www.itt.com",
+  "dirigeant": "Mr. Luca  Savi (CEO, President & Director)",
+  "resume_en": "ITT Inc., together with its subsidiaries, manufactures and sells engineered critical components and customized technology solutions for the transportation, industrial, and energy markets. The company operates three segments: Motion Technologies, Industrial Process, and Connect & Control Technologies. The Motion Technologies segment manufactures brake pads, shock absorbers, energy absorption components, and damping technologies primarily for the transportation industry, including passenger cars, trucks, light and heavy-duty commercial and military vehicles, buses, and trains. This segment sells its products under the ITT Friction Technologies, KONI, Axtone, and Novitek brand names. The Industrial Process segment provides industrial pumps, valves, plant optimization, and remote monitoring systems and services; and aftermarket solutions, such as replacement parts and services. It serves various customers in the energy, chemical and petrochemical, pharmaceutical, general industrial, marine, mining, pulp and paper, food and beverage, power generation, and biopharmaceutical industries. This segment sells its products under the Goulds Pumps, Bornemann, Engineered Valves, Hamworthy Pumps, PRO Services, C'treat, Svanehøj, Rheinhütte Pumpen, and Habonim brand names.",
+  "capitalisation": 19719444480,
+  "chiffre_affaires": 5179599872,
+  "ebitda": 1100700032,
+  "resultat_net": 418100000,
+  "marge_nette": 0.08071999,
+  "marge_operationnelle": 0.15878001,
+  "croissance_ca": 0.442,
+  "croissance_bpa": -0.148,
+  "roe": 0.113620006,
+  "cours_ref": 221.07,
+  "objectif": 258.64285,
+  "recommandation": "strong_buy",
+  "nb_analystes": 14,
+  "dette_fp": 0.7632599999999999,
+  "per": 45.487656,
+  "per_prev": 22.214987,
+  "rendement_div": 0.006548342,
+  "beta": 1.197,
+  "devise_comptes": "USD"
+ }
+}

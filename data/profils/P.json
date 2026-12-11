@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Everpure",
+  "url": "https://en.wikipedia.org/wiki/Everpure",
+  "description_courte": "US data storage company",
+  "langue": "en",
+  "resume": "Everpure, Inc. (formerly known as Pure Storage) is an American publicly traded technology company headquartered in Santa Clara, California, United States. While the company originally focused on developing all-flash data storage hardware and software products, it has since expanded to provide a broader range of data management-related services. This evolution was formalized in February 2026, when the company rebranded as Everpure to reflect its shift toward integrated data management solutions.",
+  "activites": [
+   {
+    "titre": "Solutions and Services",
+    "texte": "Everpure develops all-flash storage arrays as an alternative to traditional hard disk drives (HDD) and hybrid disk/flash systems. Its all flash-systems are designed for environmental efficiency, consuming 80% less power than HDDs. The company’s Purity platform serves as the unified operating environment for its various families, including FlashArray, which was released in 2011, and the FlashBlade family, which launched in 2016 and is optimized for AI and database workloads. The company expanded its offering to include a service-led model with the 2015 launch of the Evergreen family of subscription services. These services, including Evergreen//One, are designed to reduce operational burdens and lower the total cost of ownership; notably, over 97% of arrays ever sold by the company remain in use due to this upgradeable architecture."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Computer Hardware",
+  "siege": "Santa Clara, United States",
+  "effectif": 6400,
+  "site": "https://www.everpuredata.com",
+  "dirigeant": "Mr. Charles H. Giancarlo (Chairman & CEO)",
+  "resume_en": "Everpure, Inc. provides data storage and management technologies, products, and services in the United States and internationally. Its Purity software is shared across its products and provides enterprise-class data services, such as always-on data reduction, data protection, and encryption, as well as storage protocols, such as block, file, and object. The company also provides FlashArray, including FlashArray//ST, FlashArray//X, FlashArray//C, FlashArray//XL, FlashArray//E, and FlashArray File Services, addressing databases, applications, virtual machines, and other traditional workloads; and FlashBlade integrated hardware systems comprising FlashBlade//S, FlashBlade//E, and FlashBlade//EXA for managing and processing unstructured data workloads of various types from real-time log analytics and commercial high-performance computing (HPC) to data protection and recovery. In addition, it offers cloud storage solutions, such as Portworx by Everpure, a cloud-native Kubernetes data management solution; and Evergreen/One; and Evergreen/Flex.",
+  "capitalisation": 36499824640,
+  "chiffre_affaires": 4757488128,
+  "ebitda": 489710016,
+  "resultat_net": 298873984,
+  "marge_nette": 0.06282,
+  "marge_operationnelle": 0.06734,
+  "croissance_ca": 0.514,
+  "croissance_bpa": 0.813,
+  "roe": 0.19294001,
+  "cours_ref": 109.08,
+  "objectif": 150.72221,
+  "recommandation": "buy",
+  "nb_analystes": 18,
+  "dette_fp": 0.14944000000000002,
+  "per": 125.37931,
+  "per_prev": 25.424856,
+  "rendement_div": 0.0,
+  "beta": 1.498,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Insurance Brokers",
+  "siege": "Erie, United States",
+  "effectif": 6667,
+  "site": "https://www.erieinsurance.com",
+  "dirigeant": "Mr. Brian William Bolash Esq. (Interim President & CEO)",
+  "resume_en": "Erie Indemnity Company operates as a managing attorney-in-fact for the subscribers at the Erie Insurance Exchange in the United States. It provides issuance and renewal services; sales related services, including agent compensation and sales and advertising support services; underwriting services that include underwriting and policy processing; and other services consist of customer services and administrative support services, as well as information technology services. The company was incorporated in 1925 and is based in Erie, Pennsylvania.",
+  "capitalisation": 14036168704,
+  "chiffre_affaires": 4122647040,
+  "ebitda": 834124992,
+  "resultat_net": 576137024,
+  "marge_nette": 0.13975,
+  "marge_operationnelle": 0.18275999,
+  "croissance_ca": 0.003,
+  "croissance_bpa": -0.005,
+  "roe": 0.23702,
+  "cours_ref": 268.43,
+  "recommandation": "none",
+  "dette_fp": 0.021269999999999997,
+  "per": 24.380562,
+  "per_prev": 20.137283,
+  "rendement_div": 0.021315357,
+  "beta": 0.199,
+  "devise_comptes": "USD"
+ }
+}

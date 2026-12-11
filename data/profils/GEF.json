@@ -1,0 +1,38 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Greif, Inc.",
+  "url": "https://en.wikipedia.org/wiki/Greif,_Inc.",
+  "description_courte": "American manufacturing company",
+  "langue": "en",
+  "resume": "Greif, Inc. is a global leader in industrial packaging products and services based in Delaware, Ohio. Originally a manufacturer of barrels, the company is now focused on producing steel, fiber and plastic drums, IBCs, jerrycans, plastic bottles, closures, containerboard, corrugated products and adhesives. In 2018, the company ranked 617 on the Fortune 1000.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Packaging & Containers",
+  "siege": "Delaware, United States",
+  "effectif": 12000,
+  "site": "https://www.greif.com",
+  "dirigeant": "Mr. Ole G. Rosgaard (President, CEO & Director)",
+  "resume_en": "Greif, Inc., together with its subsidiaries, produces and sells industrial packaging products and services worldwide. It operates in four segments: Customized Polymer Solutions; Durable Metal Solutions; Sustainable Fiber Solutions; and Innovative Closure Solutions. The Customized Polymer Solutions segment produces and sells polymer-based packaging products, such as plastic drums, rigid intermediate bulk containers, and small plastics for chemicals, food and beverage, agricultural, pharmaceutical, and mineral products industries. The Durable Metal Solutions segment offers metal-based packaging products, including various steel drums for the chemicals, petroleum, agriculture, and paints and coatings industries. The Sustainable Fiber Solutions segment provides fiber-based packaging products comprising fibre drums, uncoated recycled board, coated recycled board, tubes and cores, and specialty partitions made from uncoated recycled board and coated recycled board to packaging, automotive, construction, food and beverage, and building products industries. The Innovative Closure Solutions segment offers complimentary packaging products, such as paints, linings, and closure systems for industrial packaging products and related services.",
+  "capitalisation": 3485177600,
+  "chiffre_affaires": 4376800256,
+  "ebitda": 579299968,
+  "resultat_net": 261500000,
+  "marge_nette": 0.05906,
+  "marge_operationnelle": 0.077659994,
+  "croissance_ca": 0.069,
+  "roe": 0.09219,
+  "cours_ref": 62.69,
+  "objectif": 85.6,
+  "recommandation": "hold",
+  "nb_analystes": 5,
+  "dette_fp": 0.44665999999999995,
+  "per": 13.80837,
+  "per_prev": 12.959172,
+  "rendement_div": 0.03598658,
+  "beta": 0.843,
+  "devise_comptes": "USD"
+ }
+}

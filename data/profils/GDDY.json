@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "GoDaddy",
+  "url": "https://fr.wikipedia.org/wiki/GoDaddy",
+  "description_courte": "entreprise étasunienne",
+  "langue": "fr",
+  "resume": "GoDaddy est une entreprise américaine fondée en 1997 qui est spécialisée dans la gestion de noms de domaine sur Internet et la mise à disposition de services d'hébergement web. En 2010, la société gérait plus de 40 millions de noms de domaines. Elle est le plus gros registraire de nom de domaine du monde affilié à l'ICANN, et possède trois fois plus de noms de domaines que son concurrent direct. GoDaddy est connu du grand public américain pour ses campagnes publicitaires d'envergure, parmi lesquelles on peut compter ses publicités lors des éditions du Super Bowl de 2005, de 2007, de 2010, de 2011 et de 2012, et sa commandite de véhicules de course automobile, dont les voitures de pilotes vedettes tels que Dale Earnhardt Jr, Mark Martin, Ron Fellows en NASCAR ou Danica Patrick en IndyCar.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Infrastructure",
+  "siege": "Tempe, United States",
+  "effectif": 5845,
+  "site": "https://www.godaddy.com",
+  "dirigeant": "Mr. Amanpal Singh Bhutani (CEO & Director)",
+  "resume_en": "GoDaddy Inc. engages in the design and development of cloud-based products in the United States and internationally. It operates in two segments: Applications and Commerce (A&C), and Core Platform (Core). The A&C segment offers applications products, including Websites + Marketing, a mobile-optimized online tool that enables customers to build websites and e-commerce enabled online stores; and Managed WordPress, a streamlined and optimized website building that allows customers to build and manage a WordPress site; marketing tools and services, such as GoDaddy Studio and search engine optimization designed to help businesses acquire and engage customers and create content; and digital marketing services include email marketing, reputation management, and development of brand guides. This segment also offers Microsoft 365 that connects to customers' domains; email service plans with a multi-feature web interface; email backup, encryption, archiving, and other advanced e-mail security services; added security functionality services; GoDaddy Payments, a payment facilitator that enables customers to accept various forms of payments; Smart Terminal, a dual screen all-in-one point-of-sale system that allows customers to manage in-store inventory and product catalogs and accept payments; payment acceptance solutions; and online store capabilities.",
+  "capitalisation": 12066833408,
+  "chiffre_affaires": 5180599808,
+  "ebitda": 1426599936,
+  "resultat_net": 961600000,
+  "marge_nette": 0.18562001,
+  "marge_operationnelle": 0.26051,
+  "croissance_ca": 0.06,
+  "croissance_bpa": 0.377,
+  "cours_ref": 99.5,
+  "objectif": 118.0625,
+  "recommandation": "buy",
+  "nb_analystes": 16,
+  "per": 13.686382,
+  "per_prev": 8.735733,
+  "rendement_div": 0.0,
+  "beta": 0.974,
+  "devise_comptes": "USD"
+ }
+}

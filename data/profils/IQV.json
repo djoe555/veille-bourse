@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "IQVIA",
+  "url": "https://fr.wikipedia.org/wiki/IQVIA",
+  "description_courte": "multinationale américaine",
+  "langue": "fr",
+  "resume": "IQVIA, anciennement Quintiles et IMS Health, Inc, est une multinationale américaine spécialisée dans le traitement des données de santé. Elle fournit des services et des analyses associés aux données de santé, y compris les services de conseil, ainsi que des logiciels de traitement des données de santé fournis aux professionnels. Elle emploie environ 88 000 employés dans plus de 100 pays. Son action est sujets à controverse, y compris en France, concernant le traitement réellement anonyme et consenti des données médicales collectées.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "IQVIA constitue des bases de données et utilise des outils d'analyse pour ses clients, notamment les laboratoires pharmaceutique, les agences de santé publique et les assurances complémentaires. Elle déclare des activités de lobbying auprès de l'Union européenne à hauteur de 2,5 temps pleins. L'entreprise collecte et analyse des données de santé, anonymisées, pseudonymisées ou non : Des données du marché des médicaments, via un partenariat avec 14 000 pharmacies françaises, qui transmettent automatiquement leurs données de santé Des données médicalisées, via un partenariat avec des médecins et professionnels de santé La base OneKey, une base de données des professionnels de santé en France Des données publiques de l’Assurance Maladie Du fait de son activité de collecte de données et de la sensibilité de celles-ci, l’ensemble des activités d’IQVIA doit se conformer aux règles applicables…"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Diagnostics & Research",
+  "siege": "Durham, United States",
+  "effectif": 95000,
+  "site": "https://www.iqvia.com",
+  "dirigeant": "Mr. Ari  Bousbib (CEO & Chairman)",
+  "resume_en": "IQVIA Holdings Inc. provides clinical research services, commercial insights, and healthcare intelligence to the life sciences and healthcare industries in the Americas, Europe, Africa, and the Asia-Pacific. It operates through three segments: Technology & Analytics Solutions, Research & Development Solutions, and Contract Sales & Medical Solutions. The Technology & Analytics Solutions segment offers a range of cloud-based applications and associated implementation services; real world solutions that enable life sciences and provider customers to generate and disseminate evidence, which informs health care decision making and improves patients' outcomes; and strategic and implementation consulting services, such as advanced analytics and commercial processes outsourcing services. This segment also provides country level performance metrics related to sales of pharmaceutical products, prescribing trends, medical treatment, and promotional activity across various channels, including retail, hospital, and mail order; and measurement of sales or prescribing activity at the regional, zip code, and individual prescriber level. The Research & Development Solutions segment offers project management and clinical monitoring; clinical trial support; strategic planning and design services; and patient and site centric solutions, as well as central laboratory, genomic, bioanalytical, ADME, discovery, vaccine and biomarker laboratory services.",
+  "capitalisation": 42022354944,
+  "chiffre_affaires": 17311000576,
+  "ebitda": 3118000128,
+  "resultat_net": 1394000000,
+  "marge_nette": 0.08053,
+  "marge_operationnelle": 0.13887,
+  "croissance_ca": 0.08,
+  "croissance_bpa": 0.088,
+  "roe": 0.21393,
+  "cours_ref": 254.99,
+  "objectif": 311.0,
+  "recommandation": "strong_buy",
+  "nb_analystes": 19,
+  "dette_fp": 2.4023,
+  "per": 31.020681,
+  "per_prev": 18.060022,
+  "rendement_div": 0.0,
+  "beta": 1.167,
+  "devise_comptes": "USD"
+ }
+}

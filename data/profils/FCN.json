@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "FTI Consulting",
+  "url": "https://fr.wikipedia.org/wiki/FTI_Consulting",
+  "description_courte": "société d'intelligence économique basée à Washington DC",
+  "langue": "fr",
+  "resume": "FTI Consulting est un cabinet international de conseil basée à Washington DC. C'est l'une des plus grosses entreprises de conseil du monde spécialisées sur les questions de restructuration financière, d'investigation et de conformité. Elle est également présente sur le marché de la communication stratégique et, plus récemment, sur les métiers de la cybersécurité. L'entreprise a été impliquée dans la gestion des faillites de Lehman Brothers et de General Motors ou encore dans l'enquête sur la fraude de Bernard Madoff. FTI emploie plus de 8000 employés. La société est cotée sur le New York Stock Exchange.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "L'entreprise, présente dans plus de 30 pays, délivre des services de conseil économique, conseil en restructuration, investigation, conformité, cybersécurité, affaires publiques et communication stratégique. Elle se positionne à la fois sur les métiers du conseil en stratégie et sur l'intelligence économique."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Consulting Services",
+  "siege": "Washington, United States",
+  "effectif": 8281,
+  "site": "https://www.fticonsulting.com",
+  "dirigeant": "Mr. Steven H. Gunby J.D. (President, CEO & Chairman)",
+  "resume_en": "FTI Consulting, Inc. provides business advisory services to manage change, mitigate risk, and resolve disputes worldwide. The company operates through Corporate Finance; Forensic and Litigation Consulting; Economic Consulting; and Technology, and Strategic Communications segments. The Corporate Finance segment provides transactions, transformation and turnaround, and restructuring services. The Forensic and Litigation Consulting segment offers construction, projects and assets and environmental solutions, data and analytics, dispute advisory services, healthcare risk management and advisory, and risk and investigations, which include cybersecurity and financial services-related offerings. The Economic Consulting segment provides antitrust and competition economics, financial economics, and international arbitration services. The Technology segment offers blockchain and digital assets, information governance, privacy and security, investigations, litigation, M&A, and antitrust and competition services. The Strategic Communications segment provides corporate reputation, financial communications, and public affairs services.",
+  "capitalisation": 5775980032,
+  "chiffre_affaires": 3980118016,
+  "ebitda": 461196000,
+  "resultat_net": 233420992,
+  "marge_nette": 0.05865,
+  "marge_operationnelle": 0.10285,
+  "croissance_ca": 0.059,
+  "croissance_bpa": -0.096,
+  "roe": 0.15192,
+  "cours_ref": 211.93,
+  "objectif": 204.0,
+  "recommandation": "buy",
+  "nb_analystes": 2,
+  "dette_fp": 0.8221299999999999,
+  "per": 26.392279,
+  "per_prev": 19.024237,
+  "rendement_div": 0.0,
+  "beta": -0.198,
+  "devise_comptes": "USD"
+ }
+}

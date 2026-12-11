@@ -1,0 +1,36 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Flagstar Bank",
+  "url": "https://en.wikipedia.org/wiki/Flagstar_Bank",
+  "description_courte": "American bank holding company",
+  "langue": "en",
+  "resume": "Flagstar Bank, N.A. (FLG), is an American regional financial services holding company headquartered in Hicksville, New York. In 2023, the bank operated 395 branches under the names New York Community Bank, Queens County Savings Bank, Roslyn Savings Bank, Richmond County Savings Bank, Roosevelt Savings Bank, Atlantic Bank, Garden State Community Bank, Ohio Savings Bank, AmTrust Bank, Flagstar Bank, and Desert Community Bank. However, they rebranded all of these under the Flagstar name on February 21, 2024. A large majority of the loans originated by the bank are either multi-family or commercial loans, many in New York City, to buildings subject to laws regarding rent regulation in New York. However, it does not offer construction loans.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "Hicksville, United States",
+  "effectif": 5631,
+  "site": "https://www.flagstar.com",
+  "dirigeant": "Mr. Joseph M. Otting (CEO & Executive Chairman)",
+  "resume_en": "Flagstar Bank, National Association provides banking products and services in the United States. The company's deposit products include interest-bearing checking and money market, savings, and non-interest-bearing accounts, as well as certificates of deposit. It offers loan products comprising multi-family loans; commercial real estate loans; acquisition, development, and construction loans; commercial and industrial loans; one-to-four family loans; specialty finance loans and leases; warehouse loans; and home equity lines of credit, as well as other consumer loans, including overdraft loans. The company offers non-deposit investment and insurance products; and online and mobile banking services. It primarily serves individuals, small and mid-size businesses, and professional associations. The company was formerly known as Flagstar Financial, Inc. Flagstar Bank, National Association was founded in 1859 and is headquartered in Hicksville, New York.",
+  "capitalisation": 3719432448,
+  "chiffre_affaires": 2004000000,
+  "resultat_net": 63000000,
+  "marge_nette": 0.0479,
+  "marge_operationnelle": 0.16816,
+  "croissance_ca": -0.056,
+  "roe": 0.01219,
+  "cours_ref": 9.34,
+  "objectif": 13.17647,
+  "recommandation": "buy",
+  "nb_analystes": 17,
+  "per": 62.266666,
+  "per_prev": 12.926978,
+  "rendement_div": 0.004179728,
+  "beta": 1.087,
+  "devise_comptes": "USD"
+ }
+}

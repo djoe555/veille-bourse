@@ -1,0 +1,41 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "First Horizon Bank",
+  "url": "https://en.wikipedia.org/wiki/First_Horizon_Bank",
+  "description_courte": "American financial services company",
+  "langue": "en",
+  "resume": "First Horizon Corporation, formerly First Tennessee Bank, is a financial services company, founded in 1864, and based in Memphis, Tennessee. Through its banking subsidiary First Horizon Bank, it provides financial services through locations in 12 states across the Southeast, a region in which it is the fourth largest regional bank. In November 2019, First Horizon Corporation and IberiaBank Corporation agreed to merge, closing in July 2020. The combined bank is based in Memphis, Tennessee, and uses the First Horizon name. The bank gained national attention during the 2023 banking crisis, in which multiple regional banks across the United States as well as the Swiss institution Credit Suisse all collapsed and were bought out. First Horizon's stock price began to plummet in the wake of both a merger with Toronto-Dominion Bank being called off and the collapse of First Republic Bank in San Francisco.",
+  "activites": [
+   {
+    "titre": "Consumer and business banking",
+    "texte": "On October 11, 2016, First Tennessee announced the opening of its first Piedmont Triad retail branch in Winston-Salem. The bank had offered commercial banking and real estate and wealth-management services in the city since 2004. From 2003 to 2016, Winston-Salem was also the headquarters of the Mid-Atlantic Region, including the Triangle, Charlotte and Greenville in North Carolina; Richmond in Virginia; Charleston in South Carolina; and Jacksonville in Florida. The new regional headquarters was in Raleigh, where First Tennessee had four branches after buying TrustAtlantic Bank in 2015."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "Memphis, United States",
+  "effectif": 7400,
+  "site": "https://www.firsthorizon.com",
+  "dirigeant": "Mr. D. Bryan Jordan (Chairman, President & CEO)",
+  "resume_en": "First Horizon Corporation operates as the bank holding company for First Horizon Bank that provides various financial services in the United States. It operates through Regional Banking, Specialty Banking, and Corporate segments. The company offers commercial banking, business banking, consumer banking, private client investment, wealth management, financial planning, trust and asset management services, asset-based lending, commercial real estate, equipment finance/leasing, energy finance, international banking, healthcare finance, transportation and logistics finance, treasury management solutions, and loan syndications services. It also provides fixed income securities sales, trading, underwriting, and strategies for institutional clients; loan sales; portfolio advisory services; derivative sales; mortgage warehouse lending; franchise finance; corporate and correspondent banking; and mortgage origination services. Further, it provides transaction processing services, credit card products, and sale of mutual funds. First Horizon Corporation was formerly known as First Horizon National Corporation and changed its name to First Horizon Corporation in April 2004. The company was founded in 1864 and is headquartered in Memphis, Tennessee.",
+  "capitalisation": 9808092160,
+  "chiffre_affaires": 3038000128,
+  "resultat_net": 681000000,
+  "marge_nette": 0.23436001,
+  "marge_operationnelle": 0.3397,
+  "croissance_ca": -0.517,
+  "roe": 0.07916,
+  "cours_ref": 20.83,
+  "objectif": 27.08333,
+  "recommandation": "buy",
+  "nb_analystes": 21,
+  "per": 14.985612,
+  "per_prev": 8.95144,
+  "rendement_div": 0.030942336,
+  "beta": 0.629,
+  "devise_comptes": "USD"
+ }
+}

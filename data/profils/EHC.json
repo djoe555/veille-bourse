@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Encompass Health",
+  "url": "https://en.wikipedia.org/wiki/Encompass_Health",
+  "description_courte": "American health care company",
+  "langue": "en",
+  "resume": "Encompass Health Corporation, formerly Amcare and HealthSouth, based in Birmingham, Alabama, is the United States's largest provider of inpatient rehabilitative services, offering facility-based care through its network of 173 inpatient rehabilitation hospitals located in 39 states and Puerto Rico. Encompass Health's hospitals focus on providing rehabilitative treatment and care to patients who are recovering from stroke and other neurological disorders, cardiac and pulmonary conditions, brain and spinal cord injuries, complex orthopedic conditions and amputations. The company operated a home health and hospice business that was spun off as Enhabit in 2022. From 1996 to 2003, executives at the company committed accounting fraud on a large scale, leading to a scandal and financial restructuring.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Care Facilities",
+  "siege": "Birmingham, United States",
+  "effectif": 29875,
+  "site": "https://www.encompasshealth.com",
+  "dirigeant": "Mr. Mark J. Tarr (CEO, President & Director)",
+  "resume_en": "Encompass Health Corporation operates inpatient rehabilitation hospitals in the United States and Puerto Rico. The company offers specialized rehabilitative treatment, using technology and therapy, on an inpatient basis for patients recovering from a major injury or illness and seeking to regain functional ability, independence, and quality of life; medical, nursing, therapy, and ancillary services; and rehabilitative care to patients who are recovering from conditions, such as stroke and other neurological disorders, cardiac and pulmonary conditions, brain and spinal cord injuries, complex orthopedic conditions, and amputations. It offers services through the Medicare program to the federal government, managed care plans and private insurers, state governments, and other patients. The company was formerly known as HealthSouth Corporation and changed its name to Encompass Health Corporation in January 2018. Encompass Health Corporation was incorporated in 1984 and is based in Birmingham, Alabama.",
+  "capitalisation": 13151508480,
+  "chiffre_affaires": 6338100224,
+  "ebitda": 1521200000,
+  "resultat_net": 627400000,
+  "marge_nette": 0.10167,
+  "marge_operationnelle": 0.18370001,
+  "croissance_ca": 0.089,
+  "croissance_bpa": 0.216,
+  "roe": 0.25106,
+  "cours_ref": 134.03,
+  "objectif": 156.08333,
+  "recommandation": "strong_buy",
+  "nb_analystes": 12,
+  "dette_fp": 0.7872100000000001,
+  "per": 21.936169,
+  "per_prev": 19.460598,
+  "rendement_div": 0.0057953787,
+  "beta": 0.661,
+  "devise_comptes": "USD"
+ }
+}

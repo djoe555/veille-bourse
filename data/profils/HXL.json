@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Hexcel",
+  "url": "https://en.wikipedia.org/wiki/Hexcel",
+  "description_courte": "American materials company",
+  "langue": "en",
+  "resume": "Hexcel Corporation is an American public industrial materials company, based in Stamford, Connecticut. The company develops and manufactures structural materials. Hexcel was formed from the combination of California Reinforced Plastics (founded 1948), Ciba Composites (acquired 1995) and Hercules Composites Products Division (acquired 1995). The company sells its products in commercial, military and recreational markets for use in commercial and military aircraft, space launch vehicles and satellites, wind turbine blades, sports equipment and automotive products. Hexcel works with Airbus Group, The Boeing Company, and others. Since 1980, the firm has publicly traded on the New York Stock Exchange under the ticker symbol HXL.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Aerospace & Defense",
+  "siege": "Stamford, United States",
+  "effectif": 5563,
+  "site": "https://www.hexcel.com",
+  "dirigeant": "Mr. Thomas C. Gentile III (CEO, President & Chairman)",
+  "resume_en": "Hexcel Corporation develops, manufactures, and markets advanced lightweight composites technology. It operates through two segments, Composite Materials and Engineered Products. The company offers carbon fiber, reinforcements, prepregs and other fiber-reinforced matrix materials, honeycomb, resins, engineered core and composite structures for use in commercial aerospace, defense and space, and industrial applications. The Composite Materials segment manufactures and markets carbon fibers, fabrics, multi-axials, specialty reinforcements, prepregs and other fiber-reinforced matrix materials, structural adhesives, honeycomb, molding compounds, tooling materials, polyurethane systems, and laminates that are used in military aircraft, transportation, recreational products, and other industrial applications. The Engineered Products segment manufactures and markets aircraft structures and finished aircraft components, including wing to body fairings, wing panels, flight deck panels, door liners, rotorcraft blades, spars, and tip caps; and aircraft structural sub-components and semi-finished components used in rotorcraft blades, engine nacelles, and aircraft surfaces, such as flaps, wings, elevators, and fairings; and RF interference control products for military and aerospace applications.",
+  "capitalisation": 5687484928,
+  "chiffre_affaires": 2018499968,
+  "ebitda": 406500000,
+  "resultat_net": 171500000,
+  "marge_nette": 0.084960006,
+  "marge_operationnelle": 0.14129,
+  "croissance_ca": 0.088,
+  "croissance_bpa": 0.937,
+  "roe": 0.118640006,
+  "cours_ref": 75.13,
+  "objectif": 98.0,
+  "recommandation": "buy",
+  "nb_analystes": 16,
+  "dette_fp": 0.7059000000000001,
+  "per": 33.540176,
+  "per_prev": 24.25207,
+  "rendement_div": 0.009009009,
+  "beta": 1.154,
+  "devise_comptes": "USD"
+ }
+}

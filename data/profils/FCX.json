@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Freeport-McMoRan",
+  "url": "https://en.wikipedia.org/wiki/Freeport-McMoRan",
+  "description_courte": "American mining company",
+  "langue": "en",
+  "resume": "Freeport-McMoRan Inc., often called Freeport, is an American mining company based in the Freeport-McMoRan Center, in Phoenix, Arizona. Freeport Minerals merged with McMoRan Oil & Gas Company in April 1981 to form Freeport-McMoRan. The company is the world's largest producer of molybdenum, a major copper producer and operates the world's largest gold mine, the Grasberg mine in Papua, Indonesia. It was founded 1912 by the son of a Swedish banker to develop sulfur mining along the U.S. Gulf Coast concurrently with Freeport, Texas. In 1913, it incorporated as a vertically integrated holding company including numerous subsidiaries like gas and light, railroad, oil from Tampico, Mexico, and a refinery. After 1930, the company diversified by buying into manganese mines, nickel during World War II, potash and the Cuban American Manganese Corporationin the 1950s. Since 1967, the company has mined the Ertsberg deposit of gold and copper in the Grasberg mine, where since 2017 it has been holding a 49% interest. In the 1990s the Rio Tinto Group invested in Freeport and IMC Group acquired its fertilizer business. The multinational company which owns subsidiaries in the Americas, Europe, Asia, Africa has caused extensive, long-term and irreversible environmental damage in areas, where it has operated. It has been criticized for violating human rights in Papua.",
+  "activites": [
+   {
+    "titre": "Operations as of 2019",
+    "texte": "Freeport is the world's largest producer of molybdenum, and one of the largest producers of copper. In 2019, 79% of its revenues were from the sale of copper, 11% were from the sale of gold, and 8% were from the sale of molybdenum. In 2019, sales to the company's copper refining joint venture in Gresik Regency accounted for 13% of the total revenues of the company. Some of the company's mining operations have been as follows:"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Basic Materials",
+  "industrie": "Copper",
+  "siege": "Phoenix, United States",
+  "effectif": 29000,
+  "site": "https://fcx.com",
+  "dirigeant": "Ms. Kathleen Lynne Quirk (CEO, President & Director)",
+  "resume_en": "Freeport-McMoRan Inc. engages in the mining of mineral properties in North America, South America, and Indonesia. The company primarily explores for copper, gold, molybdenum, silver, and other metals. Its assets include the Grasberg minerals district in Indonesia; Morenci, Bagdad, Safford, Sierrita, and Miami in Arizona; Chino and Tyrone in New Mexico; and Henderson and Climax in Colorado, North America, as well as Cerro Verde in Peru and El Abra in Chile. The company was formerly known as Freeport-McMoRan Copper & Gold Inc. and changed its name to Freeport-McMoRan Inc. in July 2014. The company was incorporated in 1987 and is headquartered in Phoenix, Arizona.",
+  "capitalisation": 73698320384,
+  "chiffre_affaires": 26442000384,
+  "ebitda": 9959000064,
+  "resultat_net": 3436000000,
+  "marge_nette": 0.13029,
+  "marge_operationnelle": 0.28598,
+  "croissance_ca": 0.082,
+  "croissance_bpa": 0.761,
+  "roe": 0.15719,
+  "cours_ref": 51.36,
+  "objectif": 76.72273,
+  "recommandation": "buy",
+  "nb_analystes": 22,
+  "dette_fp": 0.3081,
+  "per": 21.579832,
+  "per_prev": 12.380797,
+  "rendement_div": 0.011133792,
+  "beta": 1.424,
+  "devise_comptes": "USD"
+ }
+}

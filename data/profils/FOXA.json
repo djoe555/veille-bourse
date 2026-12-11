@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Fox Corporation",
+  "url": "https://fr.wikipedia.org/wiki/Fox_Corporation",
+  "description_courte": "entreprise américaine de médias",
+  "langue": "fr",
+  "resume": "Fox Corporation (connue avant sa création sous le nom de « New Fox ») est une société de médias de masse issue d'une scission de la défunte 21st Century Fox, une part des actifs servant à sa création et l'autre part étant acquise par son concurrent The Walt Disney Company. La Fox Corporation est officiellement créée le 19 mars 2019, à la veille de la finalisation prévue de l’acquisition par Disney du reste de la 21st Century Fox. Fox Corporation, successeur légal de 21st Century Fox (qui a succédé à News Corporation), exerce ses activités principalement dans les secteurs de la télédiffusion, de la retransmission télévisuelle de l'actualité de du sport. News Corp, sa société sœur sous le contrôle de Rupert Murdoch, détient les intérêts de Murdoch dans la presse et d'autres actifs médiatiques en Australie (détenus par lui et sa famille par l'intermédiaire d'une fiducie familiale détenue à 39 % chacun). Rupert Murdoch est co-président exécutif, tandis que son fils, Lachlan Murdoch, est président-directeur général. Les actifs de la Fox comprennent Fox Broadcasting Company, Fox Télévision Stations, Fox News, Fox Business Network, les activités nationales de Fox Sports et autres.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Fox Broadcasting Company Fox Networks Group Fox Television Stations Group 28 stations MyNetworkTV Movies! (50 %) Fox News Group Fox News Channel Fox Business Network Fox News Radio Fox News Talk Fox Nation Fox Sports Net Fox Sports FS1 FS2 Fox Deportes Big Ten Network (51 %) Fox Soccer Plus Fox College Sports Fox Sports Racing Fox Sports Radio Fox Sports Digital Media Home Team Sports (HTS) – vente de publicité pour les chaînes sportives, y compris d'autres réseaux sportifs régionaux, ainsi que production commerciale et la production d'émissions et d'événements Fox Sports College Properties - détenteur des droits universitaires pour la Big East Conference, plusieurs universités : Michigan State, Auburn, San Diego State, Georgetown & USC et le Los Angeles Memorial Coliseum Impression Sports & Entertainment - droits de naming et parrainage d’événements."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Communication Services",
+  "industrie": "Entertainment",
+  "siege": "New York, United States",
+  "effectif": 10550,
+  "site": "https://www.foxcorporation.com",
+  "dirigeant": "Mr. Lachlan Keith Murdoch (Executive Chairman & CEO)",
+  "resume_en": "Fox Corporation operates as a news, sports, and entertainment company in the United States. It operates in two segments, Cable Network Programming and Television. The Cable Network Programming segment produces and licenses news and sports content for distribution through traditional cable television systems, direct broadcast satellite operators, telecommunication companies, virtual multi-channel video programming distributors, and other digital platforms. The Television segment produces, acquires, markets, and distributes programming through the FOX broadcast network; advertising-supported video-on-demand service Tubi; and operates full power broadcast television stations, including duopolies and other digital platforms. This segment also produces content for third parties. It also engages in the consumer finance marketplace; and provision of television and film production services along with office space, studio operation services, and all operations of the facility. Fox Corporation was incorporated in 2018 and is headquartered in New York, New York.",
+  "capitalisation": 40202051584,
+  "chiffre_affaires": 17959000064,
+  "ebitda": 4433999872,
+  "resultat_net": 2028999936,
+  "marge_nette": 0.11298,
+  "marge_operationnelle": 0.22295,
+  "croissance_ca": 0.223,
+  "croissance_bpa": 0.667,
+  "roe": 0.16568,
+  "cours_ref": 70.79,
+  "objectif": 80.4155,
+  "recommandation": "buy",
+  "nb_analystes": 20,
+  "dette_fp": 0.5988,
+  "per": 14.809623,
+  "per_prev": 13.293822,
+  "rendement_div": 0.008024778,
+  "beta": 0.601,
+  "devise_comptes": "USD"
+ }
+}

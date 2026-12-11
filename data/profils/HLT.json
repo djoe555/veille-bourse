@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Hilton Worldwide",
+  "url": "https://fr.wikipedia.org/wiki/Hilton_Worldwide",
+  "description_courte": "entreprise hôtelière américaine",
+  "langue": "fr",
+  "resume": "Hilton Worldwide Holdings Inc. (anciennement Hilton Hotels Corporation) est une entreprise hôtelière américaine qui gère et franchise un large portefeuille d'hôtels et de complexes hôteliers. Fondée par Conrad Hilton en mai 1919, l'entreprise est aujourd'hui dirigée par Christopher J. Nassetta. Son siège social est situé à Tysons, en Virginie, aux États-Unis. Au 31 décembre 2023, le portefeuille de l'entreprise comprenait 7 530 établissements (dont des propriétés en multipropriété) totalisant 1 182 937 chambres dans 118 pays et territoires. Hilton possède ou loue 51 établissements, gère 800 établissements et franchise 6 679 établissements à des franchisés ou entreprises indépendantes. Hilton possède 22 marques réparties sur différents segments de marché, dont Conrad Hotels & Resorts, Canopy by Hilton, Curio, Hilton Hotels & Resorts, DoubleTree by Hilton, Embassy Suites by Hilton, Hilton Garden Inn, Hampton by Hilton, Homewood Suites by Hilton, Home2 Suites by Hilton, Hilton Grand Vacations Club, Hilton Vacation Club, Hilton Club, LXR Hotels and Resorts by Hilton, Waldorf Astoria Hotels & Resorts, Signia by Hilton, Tru by Hilton, Tapestry Collection by Hilton, Tempo by Hilton, Motto by Hilton et Spark by Hilton. Sa principale filiale est Hilton Hotels & Resorts.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Lodging",
+  "siege": "McLean, United States",
+  "effectif": 182000,
+  "site": "https://www.hilton.com",
+  "dirigeant": "Mr. Christopher J. Nassetta (President, CEO & Director)",
+  "resume_en": "Hilton Worldwide Holdings Inc., a hospitality company, engages in managing, franchising, and leasing hotels and resorts. It operates in two segments, Management and Franchise, and Ownership. The company engages in the hotel management and licensing of its brand names, trademarks, and service marks. It operates a brand portfolio of luxury, lifestyle, full service, focused service, all-suites hotel, and timeshare under the Waldorf Astoria Hotels & Resorts, LXR Hotels & Resorts, Conrad Hotels & Resorts, Signia by Hilton, NoMad, Canopy by Hilton, Graduate by Hilton, Tempo by Hilton, Motto by Hilton, Hilton Hotels & Resorts, DoubleTree by Hilton, Curio Collection by Hilton, Tapestry Collection by Hilton, Outset Collection by Hilton, Embassy Suites by Hilton, Homewood Suites by Hilton, Home2 Suites by Hilton, LivSmart Studios by Hilton, Hilton Garden Inn, Hampton by Hilton, Tru by Hilton, Spark by Hilton, Hilton Grand Vacations, Small Luxury Hotels of the World, AutoCamp, and Hilton Honors brand names. The company has operations in North America, South America, and Central America, including various Caribbean nations; Europe, the Middle East, and Africa; and the Asia Pacific. Hilton Worldwide Holdings Inc. was founded in 1919 and is headquartered in McLean, Virginia.",
+  "capitalisation": 81356496896,
+  "chiffre_affaires": 5178999808,
+  "ebitda": 3227000064,
+  "resultat_net": 1700000000,
+  "marge_nette": 0.32825002,
+  "marge_operationnelle": 0.58486,
+  "croissance_ca": 0.058,
+  "croissance_bpa": 0.331,
+  "cours_ref": 365.64,
+  "objectif": 375.51852,
+  "recommandation": "buy",
+  "nb_analystes": 27,
+  "per": 49.34413,
+  "per_prev": 34.993393,
+  "rendement_div": 0.0016130334,
+  "beta": 1.052,
+  "devise_comptes": "USD"
+ }
+}

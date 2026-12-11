@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Hancock Whitney",
+  "url": "https://en.wikipedia.org/wiki/Hancock_Whitney",
+  "description_courte": "American bank holding company",
+  "langue": "en",
+  "resume": "Hancock Whitney Corp. is an American bank holding company headquartered in Gulfport, Mississippi. As of December 31, 2025, it operated 180 banking locations in Mississippi, Louisiana, Alabama, Florida and Texas and in the Nashville and Atlanta metropolitan areas. The bank is the official bank of the New Orleans Saints and issues the official debit card. The bank is also the official bank of LSU Athletics and the Louisiana Ragin' Cajuns, being the exclusive provider of credit cards for the LSU Tigers, as well as debit cards for both athletic brands.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "Gulfport, United States",
+  "effectif": 3803,
+  "site": "https://www.hancockwhitney.com",
+  "dirigeant": "Mr. John M. Hairston (President, CEO & Director)",
+  "resume_en": "Hancock Whitney Corporation operates as the financial holding company for Hancock Whitney Bank that provides traditional and online banking services to commercial, small business, and retail customers in the United States. The company offers various transaction and savings deposit products, such as brokered deposits, time deposits, and money market accounts; treasury management services; secured and unsecured loan products, including revolving credit facilities; letters of credit and similar financial guarantees; trust and investment management services to retirement plans, corporations, and individuals; and investment advisory and brokerage products. It also provides commercial and industrial loans, such as commercial non-real estate and real estate loans; construction and land development loans; residential mortgages; and consumer loans comprising second lien mortgage home loans, home equity lines of credit, and nonresidential consumer purpose loans, automobiles, recreational vehicles and boats, other personal purposes, deposit account secured loans, and small portfolio of credit card receivables.",
+  "capitalisation": 4279149312,
+  "chiffre_affaires": 1444545024,
+  "resultat_net": 408756000,
+  "marge_nette": 0.28383,
+  "marge_operationnelle": 0.40722,
+  "croissance_ca": 0.086,
+  "croissance_bpa": -0.087,
+  "roe": 0.094160005,
+  "cours_ref": 53.82,
+  "objectif": 79.125,
+  "recommandation": "none",
+  "nb_analystes": 10,
+  "per": 10.807229,
+  "per_prev": 7.54129,
+  "rendement_div": 0.035128806,
+  "beta": 1.04,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "F5 Networks",
+  "url": "https://fr.wikipedia.org/wiki/F5_Networks",
+  "description_courte": "entreprise informatique américaine",
+  "langue": "fr",
+  "resume": "F5 Networks, Inc. (NASDAQ : FFIV) est une entreprise informatique américaine fondée en 1996 établie à Seattle qui commercialise des équipements réseau.",
+  "activites": [
+   {
+    "titre": "Activités",
+    "texte": "Dans les années 1990, la société a produit l'un des premiers répartiteurs de charge. Le produit phare de la société, BIG-IP était à l'origine un répartiteur de charge mais s'est vu doté de fonctions additionnelles comme le contrôle d'accès et la sécurité applicative. Des modules complémentaires permettent la compression des données, le filtrage d'e-mail et la gestion de la bande passante. Selon Gartner, en 2011, F5 détient la majorité des parts de marché des Application Delivery Controller, les concurrents dans ce segment étant Cisco, Citrix Systems et Radware."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Infrastructure",
+  "siege": "Seattle, United States",
+  "effectif": 6632,
+  "site": "https://www.f5.com",
+  "dirigeant": "Mr. Francois  Locoh-Donou (President, CEO & Chairman)",
+  "resume_en": "F5, Inc. provides multi-cloud application security and delivery solutions in the United States, Europe, the Middle East, Africa, and the Asia Pacific region. The company's distributed cloud services enable its customers to deploy, secure, and operate applications in architecture, from on-premises to the public cloud. It also offers unified, security, networking, and application management solutions, such as web app and API protection; multi-cloud networking; application delivery and deployment; domain name system; content delivery network; and application deployment and orchestration. In addition, the company provides application security and delivery products, including NGINX Plus; NGINX One Console; NGINX Ingress Controller; WAF for NGINX; BIG-IP Packaged Software; and BIG-IP Systems. Further, it provides a range of professional services, including maintenance, consulting, training, and other technical support services. The company sells its products to large enterprise businesses, public sector institutions, governments, and service providers through distributors, value-added resellers, managed service providers, systems integrators, and other indirect channel partners. It has partnerships with public cloud providers, such as Amazon Web Services, Microsoft Azure, and Google Cloud Platform. The company was formerly known as F5 Networks, Inc. and changed its name to F5, Inc. in November 2021. F5, Inc. was incorporated in 1996 and is headquartered in Seattle, Washington.",
+  "capitalisation": 22049638400,
+  "chiffre_affaires": 3416668928,
+  "ebitda": 921758016,
+  "resultat_net": 722148992,
+  "marge_nette": 0.21136,
+  "marge_operationnelle": 0.24153,
+  "croissance_ca": 0.133,
+  "croissance_bpa": -0.01,
+  "roe": 0.19011,
+  "cours_ref": 387.27,
+  "objectif": 439.66666,
+  "recommandation": "hold",
+  "nb_analystes": 9,
+  "dette_fp": 0.06132,
+  "per": 30.932106,
+  "per_prev": 19.38593,
+  "rendement_div": 0.0,
+  "beta": 1.086,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Grand Canyon Education",
+  "url": "https://en.wikipedia.org/wiki/Grand_Canyon_Education",
+  "description_courte": "Corporation based in Phoenix, Arizona",
+  "langue": "en",
+  "resume": "Grand Canyon Education, Inc. (GCE) is an American for-profit corporation that provides services to universities, specializing in program development, online education, and operational support. Formerly affiliated with Grand Canyon University (GCU), a Christian university in Arizona, GCE became a separate publicly traded company (Nasdaq: LOPE) in 2008.",
+  "activites": [
+   {
+    "titre": "Subsidiaries",
+    "texte": "In December 2018, Grand Canyon Education announced it acquired Orbis Education Services, an education services provider that assists universities with pre-licensure healthcare program management"
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Education & Training Services",
+  "siege": "Phoenix, United States",
+  "site": "https://www.gce.com",
+  "dirigeant": "Mr. Brian E. Mueller (Chairman & CEO)",
+  "resume_en": "Grand Canyon Education, Inc. operates as an education services company in the United States. The company provides technology services, including learning management system, internal administration, infrastructure, and support services; and academic services, such as program and curriculum, faculty and related training and development, class scheduling, and skills and simulation lab sites. It also offers counseling services and support, which includes admission services, financial aid, counseling services, and field experience counseling; marketing and communication services, including lead acquisition, digital communications strategy, brand identity, media planning and strategy, video, business intelligence, analytics, and data science, and market research and insights; and back-office services, such as finance and accounting, human resources, audit, and procurement services. In addition, it provides education services to 20 university partners. Grand Canyon Education, Inc. was formerly known as Significant Education, Inc. and changed its name to Grand Canyon Education, Inc. in August 2005. The company was founded in 1949 and is headquartered in Phoenix, Arizona.",
+  "capitalisation": 2717380096,
+  "chiffre_affaires": 1148269952,
+  "ebitda": 355540992,
+  "resultat_net": 250944992,
+  "marge_nette": 0.21854,
+  "marge_operationnelle": 0.27271998,
+  "croissance_ca": 0.024,
+  "croissance_bpa": 1.879,
+  "roe": 0.35915002,
+  "cours_ref": 106.52,
+  "objectif": 184.33333,
+  "recommandation": "strong_buy",
+  "nb_analystes": 3,
+  "dette_fp": 0.17831,
+  "per": 11.44146,
+  "per_prev": 9.651462,
+  "rendement_div": 0.0,
+  "beta": 0.726,
+  "devise_comptes": "USD"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Leisure and Gaming",
+  "url": "https://en.wikipedia.org/wiki/Leisure_and_Gaming",
+  "description_courte": null,
+  "langue": "en",
+  "resume": "Leisure and Gaming plc (also \"L&G\") was formerly a holding company based in London, and listed on the London Stock Exchange with major assents in the global interactive betting and gaming industry. Its interests spanned from software development to marketing.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Real Estate",
+  "industrie": "REIT - Specialty",
+  "siege": "Wyomissing, United States",
+  "effectif": 20,
+  "site": "https://www.glpropinc.com",
+  "dirigeant": "Mr. Peter M. Carlino (Chairman of the Board & CEO)",
+  "resume_en": "GLPI is engaged in the business of acquiring, financing, and owning real estate property to be leased to gaming operators in triple-net lease arrangements, pursuant to which the tenant is responsible for all facility maintenance, insurance required in connection with the leased properties and the business conducted on the leased properties, taxes levied on or with respect to the leased properties and all utilities and other services necessary or appropriate for the leased properties and the business conducted on the leased properties.",
+  "capitalisation": 10918987776,
+  "chiffre_affaires": 1692984064,
+  "ebitda": 1615617024,
+  "resultat_net": 934534016,
+  "marge_nette": 0.55237997,
+  "marge_operationnelle": 0.78765,
+  "croissance_ca": 0.095,
+  "croissance_bpa": -0.165,
+  "roe": 0.18691999,
+  "cours_ref": 36.47,
+  "objectif": 48.8913,
+  "recommandation": "buy",
+  "nb_analystes": 23,
+  "dette_fp": 1.5658400000000001,
+  "per": 10.951953,
+  "per_prev": 11.109757,
+  "rendement_div": 0.08629989,
+  "beta": 0.654,
+  "devise_comptes": "USD"
+ }
+}

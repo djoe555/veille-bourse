@@ -1,0 +1,43 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Evercore",
+  "url": "https://fr.wikipedia.org/wiki/Evercore",
+  "description_courte": "société américaine de services financiers mondiale",
+  "langue": "fr",
+  "resume": "Evercore Inc., est une société de services financiers mondiale spécialisée dans les services de conseil en fusions et acquisitions, en gestion des investissements, en restructuration d'entreprise et en financement des marchés de capitaux. Fondée en 1995 par Roger Altman, David Offensend et Austin Beutner. Le cabinet a conseillé plus de 5 000 milliards de dollars d’opérations de fusion-acquisition, et de restructuration depuis sa création en 1995. Evercore est largement considéré comme l'une des banques d'affaires les plus prestigieuses et les plus élitistes au monde. L'activité de banque d'investissement d'Evercore conseille ses clients en matière de fusions et acquisitions, de cessions, de restructurations, de financements, d'offres publiques, de placements privés et d'autres transactions stratégiques et fournit également aux investisseurs institutionnels des recherches macro et fondamentales sur les actions, des ventes et l'exécution de transactions via Evercore ISI. L'activité de gestion des investissements d'Evercore comprend la gestion de patrimoine, la gestion d'actifs institutionnels et l'investissement en capital-investissement. Evercore a son siège à New York et sert des clients depuis 28 bureaux dans 11 pays en Amérique du Nord, en Europe, en Amérique du Sud et en Asie, avec environ 2 245 employés dans le monde.",
+  "activites": [
+   {
+    "titre": "Activités récentes",
+    "texte": "En 2009, Evercore a conseillé Wyeth dans le cadre de la plus grosse transaction de l'année. En 2010, le cabinet a conseillé Genzyme dans le cadre de la plus grande opération de santé de l'année. En août 2011, la société a finalisé l'acquisition de Lexicon Partners, une société indépendante de conseil en banque d'investissement basée au Royaume-Uni. En octobre 2011, Evercore et Kotak Mahindra Capital Company Limited (« Kotak Investment Banking ») (une filiale de Kotak Mahindra Bank Limited), ont annoncé que les deux sociétés avaient conclu une alliance stratégique exclusive pour des services de conseil en fusions et acquisitions transfrontalières entre l'Inde, les États-Unis, le Royaume-Uni et le Mexique."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Capital Markets",
+  "siege": "New York, United States",
+  "effectif": 2835,
+  "site": "https://www.evercore.com",
+  "dirigeant": "Mr. John S. Weinberg (Chairman & CEO)",
+  "resume_en": "Evercore Inc., together with its subsidiaries, operates as an independent investment banking firm in the Americas, Europe, Middle East, Africa, and Asia-Pacific. The company operates through two segments, Investment Banking & Equities, and Investment Management. The Investment Banking & Equities segment offers strategic advisory services, such as mergers, and acquisitions, strategic, defense, and shareholder advisory, special committee assignments, and real estate strategic advisory; private capital advisory and fundraising, market risk management and hedging, private capital markets and debt advisory, liability management and restructuring, and equity capital markets execution and advisory services; and research, sales, and trading professionals services on a content-led platform to its institutional investor clients. The Investment Management segment provides wealth management services to high-net-worth individuals, foundations, and endowments. The company was formerly known as Evercore Partners Inc. and changed its name to Evercore Inc. in August 2017. Evercore Inc. was founded in 1995 and is headquartered in New York, New York.",
+  "capitalisation": 10409007104,
+  "chiffre_affaires": 4838593024,
+  "resultat_net": 761249984,
+  "marge_nette": 0.15732999,
+  "marge_operationnelle": 0.22103001,
+  "croissance_ca": 0.124,
+  "croissance_bpa": 0.152,
+  "roe": 0.37969002,
+  "cours_ref": 274.06,
+  "objectif": 353.5,
+  "recommandation": "buy",
+  "nb_analystes": 10,
+  "dette_fp": 0.53405,
+  "per": 14.992341,
+  "per_prev": 12.8186,
+  "rendement_div": 0.012280886,
+  "beta": 1.438,
+  "devise_comptes": "USD"
+ }
+}

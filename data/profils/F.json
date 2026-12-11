@@ -1,0 +1,47 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Ford Motor Company",
+  "url": "https://en.wikipedia.org/wiki/Ford_Motor_Company",
+  "description_courte": "American multinational automobile manufacturer",
+  "langue": "en",
+  "resume": "The Ford Motor Company (commonly known as Ford, sometimes abbreviated as FoMoCo) is an American multinational automobile manufacturer headquartered in Dearborn, Michigan, United States. It was founded by Henry Ford and incorporated on June 16, 1903. The company sells automobiles and commercial vehicles under the Ford brand, and luxury cars under its Lincoln brand. It is listed on the New York Stock Exchange under the single-letter ticker symbol F. The Ford family holds a minority stake but, through special Class B shares, retains 40 percent of the voting rights. Ford introduced methods for large-scale manufacturing of cars and large-scale management of an industrial workforce using elaborately engineered manufacturing sequences typified by moving assembly lines. By 1914, these methods were known around the world as Fordism. In 2022, the company reorganized its automotive business into three divisions: Ford Blue for combustion vehicles, Ford Model e for electric vehicles, and Ford Pro for commercial vehicles and services. During the 2008–2010 automotive industry crisis, Ford did not receive a federal bailout, unlike General Motors and Chrysler. In 2025, Ford sold about 4.4 million vehicles at wholesale and employed about 169,000 people worldwide.",
+  "activites": [
+   {
+    "titre": "Business trends",
+    "texte": "The key trends for the Ford Motor Company are (as of the financial year ending December 31):"
+   },
+   {
+    "titre": "Operations",
+    "texte": "Ford has had manufacturing operations worldwide, including in the United States, Canada, Mexico, China, India, the United Kingdom, Germany, Turkey, Brazil, Argentina, Australia, and South Africa. Ford also helped the Soviet Union to construct Russian automaker GAZ."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Consumer Cyclical",
+  "industrie": "Auto Manufacturers",
+  "siege": "Dearborn, United States",
+  "effectif": 169000,
+  "site": "https://www.ford.com",
+  "dirigeant": "Mr. James Duncan Farley Jr. (President, CEO & Director)",
+  "resume_en": "Ford Motor Company develops, delivers, and services Ford trucks, sport utility vehicles, commercial vans and cars, and Lincoln luxury vehicles in the United States, Canada, the United Kingdom, Mexico, and internationally. It operates through Ford Blue, Ford Model e, Ford Pro, and Ford Credit segments. The company sells Ford and Lincoln internal combustion engine and hybrid vehicles, electric vehicles, service parts, accessories, and digital services for retail customers; develops EV and digital vehicle technologies, and software; and provides telematics and EV charging solutions. It also sells Ford and Lincoln vehicles, service parts, and accessories through distributors and dealers, as well as through dealerships to commercial fleet customers, daily rental car companies, and governments. In addition, it engages in vehicle-related financing and leasing activities to and through automotive dealers. Further, the company provides retail installment sale contracts for new and used vehicles; and direct financing leases for new vehicles to retail and commercial customers, such as leasing companies, government entities, daily rental companies, and fleet customers. Additionally, it offers wholesale loans to dealers to finance the purchase of vehicle inventory; and loans to dealers to finance working capital and enhance dealership facilities, purchase dealership real estate, and other dealer vehicle programs.",
+  "capitalisation": 45562609664,
+  "chiffre_affaires": 186965000192,
+  "ebitda": 7837000192,
+  "resultat_net": -7793999872,
+  "marge_nette": -0.041690003,
+  "marge_operationnelle": 0.0093,
+  "croissance_ca": -0.02,
+  "croissance_bpa": -0.167,
+  "roe": -0.18431999,
+  "cours_ref": 11.41,
+  "objectif": 15.01632,
+  "recommandation": "buy",
+  "nb_analystes": 19,
+  "dette_fp": 4.476,
+  "per_prev": 6.1155686,
+  "rendement_div": 0.052083332,
+  "beta": 1.883,
+  "devise_comptes": "USD"
+ }
+}

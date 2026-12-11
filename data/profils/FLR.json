@@ -1,0 +1,37 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Fluor (entreprise)",
+  "url": "https://fr.wikipedia.org/wiki/Fluor_(entreprise)",
+  "description_courte": "entreprise américaine",
+  "langue": "fr",
+  "resume": "Fluor Corporation (NYSE : FLR) est une entreprise du bâtiment et des travaux publics des États-Unis, basée à Irving au Texas, et devenue une société (multinationale) de portefeuille. Fluor fournit des services par l'intermédiaire de ses filiales dans les domaines suivants : Industrie pétro-gazière, infrastructures industrielles, gouvernance et énergie. C'est la plus grande entreprise d'ingénierie et de construction du classement Fortune 500 et elle se classe au 164ème rang du classement général. La société a été impliquée dans le projet Manhattan, la reconstruction qui a suivi la guerre d'Irak, et celle qui a suivi le passage de l'ouragan Katrina. Elle participe aussi à la construction de l'Oléoduc trans-Alaska.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Industrials",
+  "industrie": "Engineering & Construction",
+  "siege": "Irving, United States",
+  "effectif": 22995,
+  "site": "https://www.fluor.com",
+  "dirigeant": "Mr. James R. Breuer (CEO & Director)",
+  "resume_en": "Fluor Corporation provides engineering, procurement, and construction (EPC); fabrication and modularization; and project management services worldwide. The company operates through three segments: Urban Solutions, Energy Solutions, and Mission Solutions. The Urban Solutions segment offers EPC and project management services to the advanced technologies and manufacturing, life sciences, mining and metals, and infrastructure industries. This segment also provides professional staffing services to the company and third-party clients with technical, professional, and craft resources on a contract or permanent placement basis, as well as maintenance services. The Energy Solutions segment offers EPC services for traditional oil and gas markets, including the production and fuels, chemicals, LNG, and power markets. This segment also provides solutions to the energy transition markets, including nuclear power and other low-carbon energy sources, asset decarbonization, carbon capture, renewable fuels, waste-to-energy, green chemicals, and hydrogen; and consulting services, such as feasibility studies, process assessments, and project finance structuring. The Mission Solutions segment offers technical solutions to the U.S. and other governments, as well as it provides site management, environmental remediation, and decommissioning for nuclear remediation at governmental facilities, as well as services to commercial nuclear clients.",
+  "capitalisation": 6168226304,
+  "chiffre_affaires": 15886999552,
+  "ebitda": 396000000,
+  "resultat_net": -1140999936,
+  "marge_nette": -0.07182,
+  "marge_operationnelle": 0.0209,
+  "croissance_ca": 0.105,
+  "roe": -0.27403,
+  "cours_ref": 48.12,
+  "objectif": 59.1875,
+  "recommandation": "buy",
+  "nb_analystes": 8,
+  "dette_fp": 0.392,
+  "per_prev": 14.912653,
+  "rendement_div": 0.0,
+  "beta": 1.229,
+  "devise_comptes": "USD"
+ }
+}

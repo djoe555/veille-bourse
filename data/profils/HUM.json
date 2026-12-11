@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Humana",
+  "url": "https://fr.wikipedia.org/wiki/Humana",
+  "description_courte": "entreprise américaine de services d'assurances santé",
+  "langue": "fr",
+  "resume": "Humana Inc. (NYSE : HUM), fondée en 1961 à Louisville dans le Kentucky fait partie des 500 plus importantes entreprises des États-Unis (Fortune 500). Elle propose des services d'assurances dans la santé et dispose d'environ 11,5 millions de clients dans le pays. Humana emploie plus de 20 000 employés à travers tout le pays. À l'extérieur du pays, elle est présente à Puerto Rico et dispose d'intérêts en Europe.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Healthcare Plans",
+  "siege": "Louisville, United States",
+  "effectif": 67060,
+  "site": "https://www.humana.com",
+  "dirigeant": "Mr. James A. Rechtin M.B.A. (President, CEO & Director)",
+  "resume_en": "Humana Inc. provides medical and specialty insurance products in the United States. It operates in two segments, Insurance and CenterWell. The Insurance segment offers individual Medicare Advantage products, including health insurance benefits, including wellness programs, chronic care management, and care coordination; individual Medicare stand-alone prescription drug products (PDP); group Medicare advantage and Medicare stand-alone PDP; Medicare supplements; specialty and ancillary insurance comprising dental, vision, life and disability; and administrative services to arrange health care services for active-duty and retired military personnel and dependents, as well as pharmacy benefit managers. Its CenterWell segment operates full-service, value-based senior focused primary care centers under the Conviva Senior Primary Care and CenterWell Senior Primary Care brands; a management services organization; CenterWell Home Health, a home health provider; and OneHome, which manages post-acute patient needs, as well as provides pharmacy and hospice solutions. The company was formerly known as Extendicare Inc. and changed its name to Humana Inc. in April 1974. Humana Inc. was founded in 1961 and is headquartered in Louisville, Kentucky.",
+  "capitalisation": 51073904640,
+  "chiffre_affaires": 154185007104,
+  "ebitda": 3036000000,
+  "resultat_net": 1246000000,
+  "marge_nette": 0.00808,
+  "marge_operationnelle": 0.01822,
+  "croissance_ca": 0.261,
+  "croissance_bpa": -0.179,
+  "roe": 0.06736,
+  "cours_ref": 425.25,
+  "objectif": 508.92,
+  "recommandation": "buy",
+  "nb_analystes": 25,
+  "dette_fp": 0.70812,
+  "per": 41.60959,
+  "per_prev": 22.843155,
+  "rendement_div": 0.008349056,
+  "beta": 0.638,
+  "devise_comptes": "USD"
+ }
+}

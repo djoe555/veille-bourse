@@ -1,0 +1,30 @@
+{
+ "maj": "2026-12-11",
+ "yahoo": {
+  "secteur": "Healthcare",
+  "industrie": "Medical Instruments & Supplies",
+  "siege": "Brea, United States",
+  "effectif": 12000,
+  "site": "https://envistaco.com",
+  "dirigeant": "Mr. Paul A. Keel (President, CEO & Chairman)",
+  "resume_en": "Envista Holdings Corporation, together with its subsidiaries, develops, manufactures, markets, and sells dental products in the United States, China, and internationally. The company operates in two segments, Specialty Products & Technologies, and Equipment & Consumables. The Specialty Products & Technologies segment offers dental implant systems, guided surgery systems, biomaterials, and prefabricated and custom-built prosthetics to oral surgeons, prosthodontists and periodontists, and general dentist; and brackets and wires, tubes and bands, archwires, clear aligners, digital orthodontic treatments, retainers, and other orthodontic laboratory products, as well as provides DTX Studio Clinic, a software package offered with its imaging products. This segment offers its products under the Nobel Biocare, Alpha-Bio Tec, Implant Direct, Nobel Procera, Ormco, Spark, Orascoptic, Damon, Insignia, AOA brands. The Equipment & Consumables segment provides dental equipment and supplies, including digital imaging systems, software, and other visualization/magnification systems; endodontic systems and related products; restorative materials, rotary burs, impression materials, bonding agents, and cements; and infection prevention products. This segment offers its products under the Dexis, DTX Studio, Kerr, Metrex, Total Care, Pentron, Optibond, Harmonize, Sonicfill, Sybron Endo, and CaviWipes to dental offices, clinics, and hospitals.",
+  "capitalisation": 3686330112,
+  "chiffre_affaires": 2878099968,
+  "ebitda": 416200000,
+  "resultat_net": 633600000,
+  "marge_nette": 0.22015,
+  "marge_operationnelle": 0.10587,
+  "croissance_ca": 0.032,
+  "roe": 0.20515,
+  "cours_ref": 22.99,
+  "objectif": 28.92308,
+  "recommandation": "buy",
+  "nb_analystes": 13,
+  "dette_fp": 0.5139900000000001,
+  "per": 5.971429,
+  "per_prev": 13.723407,
+  "rendement_div": 0.0,
+  "beta": 0.914,
+  "devise_comptes": "USD"
+ }
+}

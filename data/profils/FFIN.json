@@ -1,0 +1,42 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "First Financial Bank",
+  "url": "https://en.wikipedia.org/wiki/First_Financial_Bank",
+  "description_courte": "U.S. financial services company",
+  "langue": "en",
+  "resume": "First Financial Bank is a regional bank operated by First Financial Corporation and based in Terre Haute, Indiana. It is the oldest national bank in Indiana and the fifth oldest national bank in the United States. First Financial Corporation is Vigo County's only publicly traded company.",
+  "activites": [
+   {
+    "titre": "Services",
+    "texte": "The company offers cash management services, lease financing, debit cards, online banking, and other electronically accessed banking services. First Financial Bank also provides various services, including investment advisory and wealth management, investment and brokerage, and investment consulting."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Financial Services",
+  "industrie": "Banks - Regional",
+  "siege": "Abilene, United States",
+  "effectif": 1500,
+  "site": "https://www.ffin.com",
+  "dirigeant": "Mr. David W. Bailey (CEO & President)",
+  "resume_en": "First Financial Bankshares, Inc., through its subsidiaries, provides banking services in the United States. The company offers general commercial banking services, including checking, savings and time deposits, loans, automated teller machines, drive-in and night deposit services, safe deposit facilities, remote deposit capture, internet banking, mobile banking, payroll cards, funds transfer, and other customary commercial banking service, as well as securities brokerage services. It also provides personal trust services, such as wealth management; administration of estates, oil and gas management; farm and ranch; property management; testamentary trusts; revocable and irrevocable trusts; and agency accounts. In addition, the company offers commercial and industrial; municipal; agricultural; construction and development; farm; residential; consumer auto and non-auto; and non-owner occupied and owner occupied commercial real estate loans. Further, it provides advice and specialized services related to lending, investing, purchasing, advertising, public relations, and technology services. First Financial Bankshares, Inc. was founded in 1890 and is headquartered in Abilene, Texas.",
+  "capitalisation": 3843154176,
+  "chiffre_affaires": 672481984,
+  "resultat_net": 291054016,
+  "marge_nette": 0.43280998,
+  "marge_operationnelle": 0.56808,
+  "croissance_ca": 0.258,
+  "croissance_bpa": 0.44,
+  "roe": 0.15892,
+  "cours_ref": 26.845,
+  "objectif": 34.57143,
+  "recommandation": "none",
+  "nb_analystes": 7,
+  "per": 13.289604,
+  "per_prev": 12.610686,
+  "rendement_div": 0.030147057,
+  "beta": 0.817,
+  "devise_comptes": "USD"
+ }
+}

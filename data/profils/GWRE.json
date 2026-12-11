@@ -1,0 +1,44 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Guidewire Software",
+  "url": "https://en.wikipedia.org/wiki/Guidewire_Software",
+  "description_courte": "American software company",
+  "langue": "en",
+  "resume": "Guidewire Software, Inc., commonly Guidewire, is an American software company based in San Mateo, California. It offers an industry platform for property and casualty (P&C) insurance carriers in the U.S. and worldwide.",
+  "activites": [
+   {
+    "titre": "Products",
+    "texte": "Guidewire is a recurring revenue software company as it sells term licenses. The company also sells its software as a service on a subscription revenue basis. Its three main software products are ClaimCenter, PolicyCenter, and BillingCenter, each servicing a major component of a P&C insurance carrier. There are a number of add-on modules, as well as an increasing number of value-added online services provided via Guidewire Analytics and Guidewire Marketplace. Guidewire also develops the Gosu programming language."
+   }
+  ]
+ },
+ "yahoo": {
+  "secteur": "Technology",
+  "industrie": "Software - Application",
+  "siege": "San Mateo, United States",
+  "effectif": 4235,
+  "site": "https://www.guidewire.com",
+  "dirigeant": "Mr. Michael George Rosenbaum (CEO & Director)",
+  "resume_en": "Guidewire Software, Inc. provides a platform for property and casualty (P&C) insurers the United States, Canada, other Americas, Europe, the Middle East, Africa, and Asia-Pacific. It offers Guidewire InsuranceSuite, such as PolicyCenter, ClaimCenter, BillingCenter, PricingCenter, and UnderwritingCente applications. The company also provides Guidewire InsuranceNow, a cloud-based application that offers policy administration, claims management, and billing functionality, plus pre-integrated document production, analytics, and other capabilities. In addition, it offers Guidewire Rating Management to manage the pricing of insurance services and products; Guidewire Reinsurance Management to use rules-based logic to execute reinsurance strategy through underwriting and claims processes; Guidewire Client Data Management that helps P&C insurers to capitalize on customer information; Guidewire Advanced Product Designer, a cloud-native application for insurance product design and management; Guidewire Product Content Management provides software tools and standards-based, line-of-business templates; and Guidewire ProNavigator, an AI-powered intelligent assistant.",
+  "capitalisation": 10948649984,
+  "chiffre_affaires": 1524093056,
+  "ebitda": 177324000,
+  "resultat_net": 143208992,
+  "marge_nette": 0.09396,
+  "marge_operationnelle": 0.10701,
+  "croissance_ca": 0.147,
+  "croissance_bpa": 0.167,
+  "roe": 0.10198,
+  "cours_ref": 132.5,
+  "objectif": 198.33333,
+  "recommandation": "buy",
+  "nb_analystes": 15,
+  "dette_fp": 0.55132,
+  "per": 78.86905,
+  "per_prev": 24.03519,
+  "rendement_div": 0.0,
+  "beta": 1.016,
+  "devise_comptes": "USD"
+ }
+}

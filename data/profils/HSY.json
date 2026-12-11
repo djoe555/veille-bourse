@@ -1,0 +1,39 @@
+{
+ "maj": "2026-12-11",
+ "wikipedia": {
+  "titre": "Hershey's",
+  "url": "https://fr.wikipedia.org/wiki/Hershey%27s",
+  "description_courte": "entreprise agro-alimentaire américaine",
+  "langue": "fr",
+  "resume": "Hershey's (The Hershey Company) est une entreprise agro-alimentaire américaine spécialisée dans la fabrication de confiseries. Outre ses propres recettes, elle fabrique pour le compte de Nestlé certaines marques destinées au marché nord-américain, telles que Kit Kat, Rolo ou Smarties. L'entreprise possède une filiale qui produit les réglisses Twizzlers, la Y&S Candies Inc., qu'elle a achetée en 1977.",
+  "activites": []
+ },
+ "yahoo": {
+  "secteur": "Consumer Defensive",
+  "industrie": "Confectioners",
+  "siege": "Hershey, United States",
+  "effectif": 17550,
+  "site": "https://www.thehersheycompany.com",
+  "dirigeant": "Mr. Kirk C. Tanner (President, CEO & Director)",
+  "resume_en": "The Hershey Company, together with its subsidiaries, engages in the manufacture and sale of confectionery products and pantry items in the United States and internationally. It operates through three segments: North America Confectionery, North America Salty Snacks, and International. The company offers chocolate and non-chocolate confectionery products; gum and mint refreshment products, including mints, chewing gums, and bubble gums; protein bars; pantry items, such as baking ingredients, toppings, beverages, and sundae syrups; and snack items comprising spreads, bars, snack bites, mixes, popcorn, and pretzels. It provides its products primarily under the Hershey's, Reese's, Kisses, Jolly Rancher, Almond Joy, Brookside, barkTHINS, Cadbury, Good & Plenty, Heath, Kit Kat, Payday, Rolo, Twizzlers, Sour Strips, Whoppers, York, Ice Breakers, Breath Savers, Bubble Yum, Lily's, SkinnyPop, Pirates Booty, Dot's Homestyle Pretzels, and ONE Bar brands, as well as under the Pelon Pelo Rico, IO-IO, and Sofit brands. The company markets and sells its products to wholesale distributors, chain grocery stores, mass merchandisers, chain drug stores, vending companies, wholesale clubs, convenience stores, dollar stores, concessionaires, and department stores. It exports its products in approximately 65 countries worldwide. The Hershey Company was founded in 1894 and is based in Hershey, Pennsylvania.",
+  "capitalisation": 35913187328,
+  "chiffre_affaires": 12258003968,
+  "ebitda": 3136112896,
+  "resultat_net": 1793601024,
+  "marge_nette": 0.14632,
+  "marge_operationnelle": 0.21195999,
+  "croissance_ca": 0.03,
+  "croissance_bpa": 1.118,
+  "roe": 0.37999,
+  "cours_ref": 178.69,
+  "objectif": 180.80952,
+  "recommandation": "hold",
+  "nb_analystes": 21,
+  "dette_fp": 1.1137000000000001,
+  "per": 20.2138,
+  "per_prev": 18.909433,
+  "rendement_div": 0.032118015,
+  "beta": 0.042,
+  "devise_comptes": "USD"
+ }
+}
