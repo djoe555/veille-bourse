@@ -332,3 +332,112 @@ titres:
   - { nom: Global X Uranium (US),          ticker: URA,  type: etf, secteur: ETF thématiques,    marche: US, devise: USD }
   - { nom: VanEck Uranium & Nuclear (US),  ticker: NLR,  type: etf, secteur: ETF thématiques,    marche: US, devise: USD }
   - { nom: iShares Global Clean Energy (US), ticker: ICLN, type: etf, secteur: ETF thématiques,  marche: US, devise: USD }
+  # --- ETF : les plus connus (ajout décembre 2026) ---
+  #   (PEA) = coté à Paris et éligible au PEA ; les autres en EUR sont des ETF UCITS achetables en compte-titres
+  - { nom: "Amundi PEA Monde MSCI World (PEA)", ticker: DCAM.PA, type: etf, secteur: ETF Monde & pays, marche: EU, devise: EUR }
+  - { nom: "Amundi MSCI World PEA, ex-Lyxor (PEA)", ticker: EWLD.PA, type: etf, secteur: ETF Monde & pays, marche: EU, devise: EUR }
+  - { nom: "iShares MSCI World Swap PEA (PEA)", ticker: WPEA.PA, type: etf, secteur: ETF Monde & pays, marche: EU, devise: EUR }
+  - { nom: "BNP Paribas Easy S&P 500 (PEA)", ticker: ESE.PA, type: etf, secteur: ETF Monde & pays, marche: EU, devise: EUR }
+  - { nom: "Amundi PEA Nasdaq-100, ex-Lyxor (PEA)", ticker: PANX.PA, type: etf, secteur: ETF Monde & pays, marche: EU, devise: EUR }
+  - { nom: "Amundi PEA MSCI Europe (PEA)", ticker: PCEU.PA, type: etf, secteur: ETF Monde & pays, marche: EU, devise: EUR }
+  - { nom: "Amundi Euro Stoxx 50 (PEA)", ticker: MSE.PA, type: etf, secteur: ETF Monde & pays, marche: EU, devise: EUR }
+  - { nom: "BNP Paribas Easy Stoxx Europe 600 (PEA)", ticker: ETZ.PA, type: etf, secteur: ETF Monde & pays, marche: EU, devise: EUR }
+  - { nom: "Amundi PEA Russell 2000 (PEA)", ticker: RS2K.PA, type: etf, secteur: ETF Monde & pays, marche: EU, devise: EUR }
+  - { nom: "Amundi PEA Asie émergente (PEA)", ticker: PAASI.PA, type: etf, secteur: ETF Monde & pays, marche: EU, devise: EUR }
+  - { nom: "iShares Core MSCI World (Xetra)", ticker: EUNL.DE, type: etf, secteur: ETF Monde & pays, marche: EU, devise: EUR }
+  - { nom: "Xtrackers MSCI World", ticker: XDWD.DE, type: etf, secteur: ETF Monde & pays, marche: EU, devise: EUR }
+  - { nom: "Vanguard FTSE All-World (distribution)", ticker: VWRL.AS, type: etf, secteur: ETF Monde & pays, marche: EU, devise: EUR }
+  - { nom: "Vanguard S&P 500", ticker: VUSA.AS, type: etf, secteur: ETF Monde & pays, marche: EU, devise: EUR }
+  - { nom: "iShares Nasdaq-100", ticker: SXRV.DE, type: etf, secteur: ETF Monde & pays, marche: EU, devise: EUR }
+  - { nom: "Invesco EQQQ Nasdaq-100", ticker: EQQQ.DE, type: etf, secteur: ETF Monde & pays, marche: EU, devise: EUR }
+  - { nom: "iShares Core MSCI Emerging Markets IMI", ticker: IS3N.DE, type: etf, secteur: ETF Monde & pays, marche: EU, devise: EUR }
+  - { nom: "iShares Core DAX", ticker: EXS1.DE, type: etf, secteur: ETF Monde & pays, marche: EU, devise: EUR }
+  - { nom: "iShares Stoxx Europe 600", ticker: EXSA.DE, type: etf, secteur: ETF Monde & pays, marche: EU, devise: EUR }
+  - { nom: "iShares MSCI World Small Cap", ticker: IUSN.DE, type: etf, secteur: ETF Monde & pays, marche: EU, devise: EUR }
+  - { nom: "iShares S&P 500 Information Technology", ticker: QDVE.DE, type: etf, secteur: ETF thématiques, marche: EU, devise: EUR }
+  - { nom: "iShares Stoxx Europe 600 Banks", ticker: EXV1.DE, type: etf, secteur: ETF thématiques, marche: EU, devise: EUR }
+  - { nom: "iShares Stoxx Europe 600 Oil & Gas", ticker: EXH1.DE, type: etf, secteur: ETF thématiques, marche: EU, devise: EUR }
+  - { nom: "iShares Global Clean Energy (UCITS)", ticker: IQQH.DE, type: etf, secteur: ETF thématiques, marche: EU, devise: EUR }
+  - { nom: "Xtrackers MSCI World Momentum", ticker: XDEM.DE, type: etf, secteur: ETF dividendes & facteurs, marche: EU, devise: EUR }
+  - { nom: "SPDR S&P US Dividend Aristocrats", ticker: USPY.DE, type: etf, secteur: ETF dividendes & facteurs, marche: EU, devise: EUR }
+  - { nom: "Xetra-Gold (or physique)", ticker: 4GLD.DE, type: etf, secteur: ETF or & matières premières, marche: EU, devise: EUR }
+  #   ETF américains : référence de marché, souvent non achetables par un particulier en France (pas de document DIC)
+  - { nom: "Vanguard S&P 500 (US)", ticker: VOO, type: etf, secteur: ETF Monde & pays, marche: US, devise: USD }
+  - { nom: "iShares Core S&P 500 (US)", ticker: IVV, type: etf, secteur: ETF Monde & pays, marche: US, devise: USD }
+  - { nom: "SPDR Dow Jones Industrial (US)", ticker: DIA, type: etf, secteur: ETF Monde & pays, marche: US, devise: USD }
+  - { nom: "iShares Russell 2000 (US)", ticker: IWM, type: etf, secteur: ETF Monde & pays, marche: US, devise: USD }
+  - { nom: "Invesco Nasdaq-100 QQQM (US)", ticker: QQQM, type: etf, secteur: ETF Monde & pays, marche: US, devise: USD }
+  - { nom: "Invesco S&P 500 Equal Weight (US)", ticker: RSP, type: etf, secteur: ETF Monde & pays, marche: US, devise: USD }
+  - { nom: "SPDR S&P MidCap 400 (US)", ticker: MDY, type: etf, secteur: ETF Monde & pays, marche: US, devise: USD }
+  - { nom: "iShares Core S&P Small-Cap (US)", ticker: IJR, type: etf, secteur: ETF Monde & pays, marche: US, devise: USD }
+  - { nom: "Vanguard Total World (US)", ticker: VT, type: etf, secteur: ETF Monde & pays, marche: US, devise: USD }
+  - { nom: "iShares MSCI ACWI (US)", ticker: ACWI, type: etf, secteur: ETF Monde & pays, marche: US, devise: USD }
+  - { nom: "Vanguard Total International (US)", ticker: VXUS, type: etf, secteur: ETF Monde & pays, marche: US, devise: USD }
+  - { nom: "Vanguard Developed Markets (US)", ticker: VEA, type: etf, secteur: ETF Monde & pays, marche: US, devise: USD }
+  - { nom: "iShares MSCI EAFE (US)", ticker: EFA, type: etf, secteur: ETF Monde & pays, marche: US, devise: USD }
+  - { nom: "Vanguard Emerging Markets (US)", ticker: VWO, type: etf, secteur: ETF Monde & pays, marche: US, devise: USD }
+  - { nom: "iShares MSCI Emerging Markets (US)", ticker: EEM, type: etf, secteur: ETF Monde & pays, marche: US, devise: USD }
+  - { nom: "iShares MSCI China (US)", ticker: MCHI, type: etf, secteur: ETF Monde & pays, marche: US, devise: USD }
+  - { nom: "iShares China Large-Cap (US)", ticker: FXI, type: etf, secteur: ETF Monde & pays, marche: US, devise: USD }
+  - { nom: "KraneShares China Internet (US)", ticker: KWEB, type: etf, secteur: ETF Monde & pays, marche: US, devise: USD }
+  - { nom: "iShares MSCI India (US)", ticker: INDA, type: etf, secteur: ETF Monde & pays, marche: US, devise: USD }
+  - { nom: "iShares MSCI Japan (US)", ticker: EWJ, type: etf, secteur: ETF Monde & pays, marche: US, devise: USD }
+  - { nom: "iShares MSCI Brazil (US)", ticker: EWZ, type: etf, secteur: ETF Monde & pays, marche: US, devise: USD }
+  - { nom: "iShares MSCI Germany (US)", ticker: EWG, type: etf, secteur: ETF Monde & pays, marche: US, devise: USD }
+  - { nom: "iShares MSCI United Kingdom (US)", ticker: EWU, type: etf, secteur: ETF Monde & pays, marche: US, devise: USD }
+  - { nom: "iShares MSCI Mexico (US)", ticker: EWW, type: etf, secteur: ETF Monde & pays, marche: US, devise: USD }
+  - { nom: "iShares MSCI South Korea (US)", ticker: EWY, type: etf, secteur: ETF Monde & pays, marche: US, devise: USD }
+  - { nom: "iShares MSCI Taiwan (US)", ticker: EWT, type: etf, secteur: ETF Monde & pays, marche: US, devise: USD }
+  - { nom: "Vanguard Growth (US)", ticker: VUG, type: etf, secteur: ETF dividendes & facteurs, marche: US, devise: USD }
+  - { nom: "Vanguard Value (US)", ticker: VTV, type: etf, secteur: ETF dividendes & facteurs, marche: US, devise: USD }
+  - { nom: "Schwab US Dividend Equity (US)", ticker: SCHD, type: etf, secteur: ETF dividendes & facteurs, marche: US, devise: USD }
+  - { nom: "Vanguard Dividend Appreciation (US)", ticker: VIG, type: etf, secteur: ETF dividendes & facteurs, marche: US, devise: USD }
+  - { nom: "Vanguard High Dividend Yield (US)", ticker: VYM, type: etf, secteur: ETF dividendes & facteurs, marche: US, devise: USD }
+  - { nom: "iShares Core Dividend Growth (US)", ticker: DGRO, type: etf, secteur: ETF dividendes & facteurs, marche: US, devise: USD }
+  - { nom: "JPMorgan Equity Premium Income (US)", ticker: JEPI, type: etf, secteur: ETF dividendes & facteurs, marche: US, devise: USD }
+  - { nom: "JPMorgan Nasdaq Equity Premium Income (US)", ticker: JEPQ, type: etf, secteur: ETF dividendes & facteurs, marche: US, devise: USD }
+  - { nom: "Pacer US Cash Cows 100 (US)", ticker: COWZ, type: etf, secteur: ETF dividendes & facteurs, marche: US, devise: USD }
+  - { nom: "iShares MSCI USA Momentum (US)", ticker: MTUM, type: etf, secteur: ETF dividendes & facteurs, marche: US, devise: USD }
+  - { nom: "iShares MSCI USA Quality (US)", ticker: QUAL, type: etf, secteur: ETF dividendes & facteurs, marche: US, devise: USD }
+  - { nom: "iShares MSCI USA Min Vol (US)", ticker: USMV, type: etf, secteur: ETF dividendes & facteurs, marche: US, devise: USD }
+  - { nom: "Technology Select Sector (US)", ticker: XLK, type: etf, secteur: ETF thématiques, marche: US, devise: USD }
+  - { nom: "Financial Select Sector (US)", ticker: XLF, type: etf, secteur: ETF thématiques, marche: US, devise: USD }
+  - { nom: "Health Care Select Sector (US)", ticker: XLV, type: etf, secteur: ETF thématiques, marche: US, devise: USD }
+  - { nom: "Consumer Discretionary Select Sector (US)", ticker: XLY, type: etf, secteur: ETF thématiques, marche: US, devise: USD }
+  - { nom: "Consumer Staples Select Sector (US)", ticker: XLP, type: etf, secteur: ETF thématiques, marche: US, devise: USD }
+  - { nom: "Industrial Select Sector (US)", ticker: XLI, type: etf, secteur: ETF thématiques, marche: US, devise: USD }
+  - { nom: "Materials Select Sector (US)", ticker: XLB, type: etf, secteur: ETF thématiques, marche: US, devise: USD }
+  - { nom: "Utilities Select Sector (US)", ticker: XLU, type: etf, secteur: ETF thématiques, marche: US, devise: USD }
+  - { nom: "Real Estate Select Sector (US)", ticker: XLRE, type: etf, secteur: ETF thématiques, marche: US, devise: USD }
+  - { nom: "Communication Services Select Sector (US)", ticker: XLC, type: etf, secteur: ETF thématiques, marche: US, devise: USD }
+  - { nom: "Vanguard Information Technology (US)", ticker: VGT, type: etf, secteur: ETF thématiques, marche: US, devise: USD }
+  - { nom: "Vanguard Real Estate (US)", ticker: VNQ, type: etf, secteur: ETF thématiques, marche: US, devise: USD }
+  - { nom: "iShares Semiconductor (US)", ticker: SOXX, type: etf, secteur: ETF thématiques, marche: US, devise: USD }
+  - { nom: "iShares Biotechnology (US)", ticker: IBB, type: etf, secteur: ETF thématiques, marche: US, devise: USD }
+  - { nom: "SPDR S&P Biotech (US)", ticker: XBI, type: etf, secteur: ETF thématiques, marche: US, devise: USD }
+  - { nom: "iShares US Aerospace & Defense (US)", ticker: ITA, type: etf, secteur: ETF thématiques, marche: US, devise: USD }
+  - { nom: "ARK Innovation (US)", ticker: ARKK, type: etf, secteur: ETF thématiques, marche: US, devise: USD }
+  - { nom: "Global X Lithium & Battery Tech (US)", ticker: LIT, type: etf, secteur: ETF thématiques, marche: US, devise: USD }
+  - { nom: "Invesco Solar (US)", ticker: TAN, type: etf, secteur: ETF thématiques, marche: US, devise: USD }
+  - { nom: "Global X Robotics & AI (US)", ticker: BOTZ, type: etf, secteur: ETF thématiques, marche: US, devise: USD }
+  - { nom: "First Trust Cybersecurity (US)", ticker: CIBR, type: etf, secteur: ETF thématiques, marche: US, devise: USD }
+  - { nom: "iShares Expanded Tech-Software (US)", ticker: IGV, type: etf, secteur: ETF thématiques, marche: US, devise: USD }
+  - { nom: "VanEck Gold Miners (US)", ticker: GDX, type: etf, secteur: ETF thématiques, marche: US, devise: USD }
+  - { nom: "VanEck Junior Gold Miners (US)", ticker: GDXJ, type: etf, secteur: ETF thématiques, marche: US, devise: USD }
+  - { nom: "SPDR Gold Shares (US)", ticker: GLD, type: etf, secteur: ETF or & matières premières, marche: US, devise: USD }
+  - { nom: "iShares Gold Trust (US)", ticker: IAU, type: etf, secteur: ETF or & matières premières, marche: US, devise: USD }
+  - { nom: "iShares Silver Trust (US)", ticker: SLV, type: etf, secteur: ETF or & matières premières, marche: US, devise: USD }
+  - { nom: "United States Oil Fund (US)", ticker: USO, type: etf, secteur: ETF or & matières premières, marche: US, devise: USD }
+  - { nom: "Invesco DB Commodity Index (US)", ticker: DBC, type: etf, secteur: ETF or & matières premières, marche: US, devise: USD }
+  - { nom: "iShares 20+ Year Treasury Bond (US)", ticker: TLT, type: etf, secteur: ETF obligations, marche: US, devise: USD }
+  - { nom: "iShares 7-10 Year Treasury Bond (US)", ticker: IEF, type: etf, secteur: ETF obligations, marche: US, devise: USD }
+  - { nom: "iShares 1-3 Year Treasury Bond (US)", ticker: SHY, type: etf, secteur: ETF obligations, marche: US, devise: USD }
+  - { nom: "iShares Core US Aggregate Bond (US)", ticker: AGG, type: etf, secteur: ETF obligations, marche: US, devise: USD }
+  - { nom: "Vanguard Total Bond Market (US)", ticker: BND, type: etf, secteur: ETF obligations, marche: US, devise: USD }
+  - { nom: "iShares Investment Grade Corporate Bond (US)", ticker: LQD, type: etf, secteur: ETF obligations, marche: US, devise: USD }
+  - { nom: "iShares High Yield Corporate Bond (US)", ticker: HYG, type: etf, secteur: ETF obligations, marche: US, devise: USD }
+  - { nom: "iShares TIPS Bond (US)", ticker: TIP, type: etf, secteur: ETF obligations, marche: US, devise: USD }
+  - { nom: "iShares 0-3 Month Treasury Bond (US)", ticker: SGOV, type: etf, secteur: ETF obligations, marche: US, devise: USD }
+  - { nom: "iShares Bitcoin Trust (US)", ticker: IBIT, type: etf, secteur: ETF crypto, marche: US, devise: USD }
+  - { nom: "Fidelity Wise Origin Bitcoin (US)", ticker: FBTC, type: etf, secteur: ETF crypto, marche: US, devise: USD }
+  - { nom: "iShares Ethereum Trust (US)", ticker: ETHA, type: etf, secteur: ETF crypto, marche: US, devise: USD }

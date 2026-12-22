@@ -2,7 +2,7 @@
 
 Du lundi au vendredi, **toutes les 2 heures de 8h à minuit (heure du Maroc)**, le programme :
 
-1. analyse **236 titres** : les **78 sociétés cotées à la Bourse de Casablanca**, 77 actions européennes, 64 américaines et 17 ETF, répartis par secteur (Tech, Semi-conducteurs, Pétrole & gaz, Nucléaire & uranium, Électricité & renouvelables, Banques, Santé, Luxe & conso, Défense, Auto, Télécoms, Matériaux, BTP, ETF) ;
+1. analyse **environ 1 700 titres** : toutes les sociétés cotées à la Bourse de Casablanca, plus de 1 400 actions européennes et américaines (sociétés des grands indices, mises à jour chaque mois) et **123 ETF** parmi les plus connus (dont les ETF éligibles au PEA), répartis par secteur (Tech, Semi-conducteurs, Pétrole & gaz, Nucléaire & uranium, Électricité & renouvelables, Banques, Santé, Luxe & conso, Défense, Auto, Télécoms, Matériaux, BTP, ETF) ;
 2. compare le cours actuel aux **plus bas sur 3 mois, 6 mois, 1 an et 2 ans** ;
 3. calcule les indicateurs (MM50/MM200, RSI, Bollinger, volume, volatilité, performance comparée au marché ; pour les actions : PER, dividende, dette, croissance), un **score sur 10** et un verdict 🟢 🟡 🔴 ⚪ ;
 4. met à jour **l'appli iPhone** (filtres par marché et par secteur, graphique, explication de chaque indicateur) ;
