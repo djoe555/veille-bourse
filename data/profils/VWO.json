@@ -1,0 +1,15 @@
+{
+ "maj": "2026-12-22",
+ "yahoo": {
+  "resume_en": "The index measures the investment return of stocks issued by companies located in emerging market countries. The fund employs an indexing investment approach designed to track the performance of the FTSE Emerging Markets All Cap China A Inclusion Index. It invests by sampling the index, meaning that it holds a broadly diversified collection of securities that, in the aggregate, approximates the index in terms of key characteristics.",
+  "cours_ref": 52.92,
+  "per": 4.490533,
+  "rendement_div": 0.02131459,
+  "devise_comptes": "USD",
+  "categorie": "Diversified Emerging Mkts",
+  "gestionnaire": "Vanguard",
+  "encours": 153363365888,
+  "frais": 0.06,
+  "creation": 1109894400
+ }
+}

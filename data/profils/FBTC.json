@@ -1,0 +1,13 @@
+{
+ "maj": "2026-12-22",
+ "yahoo": {
+  "resume_en": "The index is constructed using bitcoin price feeds from eligible bitcoin spot markets and a volume-weighted median price (“VWMP”) methodology, calculated every 15 seconds based on VWMP spot market data over rolling sixty-minute increments. In seeking to achieve its investment objective, the trust will hold bitcoin and will value its shares daily as of 4:00 p.m. EST using the same methodology used to calculate the index. All of the trust’s bitcoin will be held by the custodian.",
+  "cours_ref": 38.82,
+  "rendement_div": 0.0,
+  "categorie": "Digital Assets",
+  "gestionnaire": "Fidelity Investments",
+  "encours": 9806345216,
+  "frais": 0.25,
+  "creation": 1704844800
+ }
+}

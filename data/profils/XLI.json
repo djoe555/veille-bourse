@@ -1,0 +1,15 @@
+{
+ "maj": "2026-12-22",
+ "yahoo": {
+  "resume_en": "Under normal market conditions, the fund generally invests substantially all, but at least 95%, of its total assets in the securities comprising the index. The index includes companies that have been identified as Industrial companies by the Global Industry Classification Standard, including securities of companies from the following industries: aerospace and defense; industrial conglomerates; marine transportation. It is non-diversified.",
+  "cours_ref": 166.75,
+  "per": 26.302866,
+  "rendement_div": 0.007495391,
+  "devise_comptes": "USD",
+  "categorie": "Industrials",
+  "gestionnaire": "State Street Investment Management",
+  "encours": 30358349824,
+  "frais": 0.08,
+  "creation": 913766400
+ }
+}

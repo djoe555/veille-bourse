@@ -1,0 +1,15 @@
+{
+ "maj": "2026-12-22",
+ "yahoo": {
+  "resume_en": "The fund seeks to track the investment results of the MSCI EAFE Index (the “underlying index”), which has been developed by MSCI Inc. (the “index provider” or “MSCI”). The underlying index is a free float-adjusted, market capitalization-weighted index designed to measure large- and mid-capitalization equity market performance of developed markets outside of the U.S. and Canada. The underlying index includes stocks from Europe, Australasia and the Far East.",
+  "cours_ref": 98.63,
+  "per": 16.428186,
+  "rendement_div": 0.018031947,
+  "devise_comptes": "USD",
+  "categorie": "Foreign Large Blend",
+  "gestionnaire": "iShares",
+  "encours": 75071995904,
+  "frais": 0.31,
+  "creation": 997747200
+ }
+}

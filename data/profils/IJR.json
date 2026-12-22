@@ -1,0 +1,15 @@
+{
+ "maj": "2026-12-22",
+ "yahoo": {
+  "resume_en": "The fund seeks to track the investment results of the S&P SmallCap 600 (the “underlying index”), which measures the performance of the small-capitalization sector of the U.S. equity market, as determined by S&P Dow Jones Indices LLC (the “index provider” or “SPDJI”). The underlying index consists of securities from a broad range of industries.",
+  "cours_ref": 133.59,
+  "per": 15.506841,
+  "rendement_div": 0.00950987,
+  "devise_comptes": "USD",
+  "categorie": "Small Blend",
+  "gestionnaire": "iShares",
+  "encours": 103626989568,
+  "frais": 0.06,
+  "creation": 958953600
+ }
+}

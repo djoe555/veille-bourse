@@ -1,0 +1,12 @@
+{
+ "maj": "2026-12-22",
+ "yahoo": {
+  "resume_en": "The fund invests in futures contracts in an attempt to track its Index. It holds Treasury Securities, money market mutual funds and T-Bill-ETFs only for margin and/or cash management purposes. The index utilizes an Optimum YieldTM methodology, which seeks to minimize the effects of negative roll yield that may be experienced by other commodities indexes.",
+  "cours_ref": 28.46,
+  "categorie": "Commodities Broad Basket",
+  "gestionnaire": "Invesco",
+  "encours": 1609319424,
+  "frais": 0.85,
+  "creation": 1138924800
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "maj": "2026-12-22",
+ "yahoo": {
+  "resume_en": "The fund seeks to track the investment results of the MSCI Germany 25/50 Index (the “underlying index”), which is a free float-adjusted market capitalization-weighted index that is designed to measure the performance of the large- and mid-capitalization segments of the equity market in Germany. The underlying index is rebalanced quarterly using an optimization process that aims to minimize the constituent weight differences between the underlying index and the MSCI Germany Index. The fund is non-diversified.",
+  "cours_ref": 39.96,
+  "per": 17.87619,
+  "rendement_div": 0.017022358,
+  "devise_comptes": "USD",
+  "categorie": "Focused Region",
+  "gestionnaire": "iShares",
+  "encours": 2098679808,
+  "frais": 0.49,
+  "creation": 826588800
+ }
+}

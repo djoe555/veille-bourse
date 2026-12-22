@@ -1,0 +1,15 @@
+{
+ "maj": "2026-12-22",
+ "yahoo": {
+  "resume_en": "The underlying index is a float-adjusted capitalization-weighted index of equity securities issued by the approximately 1,933 smallest issuers in the Russell 3000 Index. The fund may use derivatives to gain or reduce exposure to the components of the underlying index or exposure to one or more market risk factors associated with such components.",
+  "cours_ref": 267.59,
+  "per": 14.020418,
+  "rendement_div": 0.0075596864,
+  "devise_comptes": "USD",
+  "categorie": "Small Blend",
+  "gestionnaire": "iShares",
+  "encours": 76071895040,
+  "frais": 0.19,
+  "creation": 958953600
+ }
+}
