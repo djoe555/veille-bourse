@@ -8439,7 +8439,7 @@ date,id,nom,horizon,cours,date_cible,proba_hausse,prix_median,prix_bas_80,prix_h
 2026-12-24,COWZ,Pacer US Cash Cows 100 (US),1 semaine,68.65,2026-12-31,0.232,68.5508,66.3143,70.3425,False
 2026-12-24,COWZ,Pacer US Cash Cows 100 (US),3 mois,68.65,2027-03-23,0.69,70.4896,61.9571,79.9374,False
 2026-12-24,CRM,Salesforce,1 mois,156.67,2027-01-22,0.412,156.574,139.603,181.617,False
-2026-12-24,CRM,Salesforce,1 semaine,156.67,2026-12-31,0.227,156.348,147.565,166.36,False
+2026-12-24,CRM,Salesforce,1 semaine,156.67,2026-12-31,0.226,156.348,147.565,166.36,False
 2026-12-24,CRM,Salesforce,3 mois,156.67,2027-03-23,0.635,161.9,125.427,201.39,False
 2026-12-24,CRWD,CrowdStrike,1 mois,259.64,2027-01-22,0.356,248.721,213.488,323.051,False
 2026-12-24,CRWD,CrowdStrike,1 semaine,259.64,2026-12-31,0.272,258.757,238.943,285.014,False
@@ -8915,7 +8915,7 @@ date,id,nom,horizon,cours,date_cible,proba_hausse,prix_median,prix_bas_80,prix_h
 2026-12-24,SGO.PA,Saint-Gobain,1 mois,73.66,2027-01-22,0.466,73.6142,67.2888,80.8241,False
 2026-12-24,SGO.PA,Saint-Gobain,1 semaine,73.66,2026-12-31,0.378,73.3666,70.297,76.6656,False
 2026-12-24,SGO.PA,Saint-Gobain,3 mois,73.66,2027-03-23,0.48,74.4987,61.414,88.5793,False
-2026-12-24,SGOV,iShares 0-3 Month Treasury Bond (US),1 mois,100.37,2027-01-22,0.346,100.596,97.9296,103.425,False
+2026-12-24,SGOV,iShares 0-3 Month Treasury Bond (US),1 mois,100.37,2027-01-22,0.348,100.596,97.9296,103.425,False
 2026-12-24,SGOV,iShares 0-3 Month Treasury Bond (US),1 semaine,100.37,2026-12-31,0.267,100.197,98.742,101.022,False
 2026-12-24,SGOV,iShares 0-3 Month Treasury Bond (US),3 mois,100.37,2027-03-23,0.57,103.031,94.6724,107.401,False
 2026-12-24,SHELL.AS,Shell,1 mois,45.805,2027-01-22,0.373,45.4694,41.7646,50.3982,False
@@ -9002,7 +9002,7 @@ date,id,nom,horizon,cours,date_cible,proba_hausse,prix_median,prix_bas_80,prix_h
 2026-12-24,TTE.PA,TotalEnergies,1 mois,78.89,2027-01-22,0.41,78.6081,72.2953,86.5467,False
 2026-12-24,TTE.PA,TotalEnergies,1 semaine,78.89,2026-12-31,0.351,78.5582,75.6785,81.5758,False
 2026-12-24,TTE.PA,TotalEnergies,3 mois,78.89,2027-03-23,0.637,80.9958,68.7137,95.6165,False
-2026-12-24,UEC,Uranium Energy,1 mois,5.95,2027-01-22,0.332,5.9531,4.5111,7.3233,False
+2026-12-24,UEC,Uranium Energy,1 mois,5.95,2027-01-22,0.333,5.9531,4.5111,7.3233,False
 2026-12-24,UEC,Uranium Energy,1 semaine,5.95,2026-12-31,0.283,5.9363,5.3518,6.6044,False
 2026-12-24,UEC,Uranium Energy,3 mois,5.95,2027-03-23,0.485,6.1343,3.6187,8.8865,False
 2026-12-24,ULVR.L,Unilever,1 mois,5111,2027-01-22,0.447,5083.46,4739.21,5513.93,False
@@ -9048,7 +9048,7 @@ date,id,nom,horizon,cours,date_cible,proba_hausse,prix_median,prix_bas_80,prix_h
 2026-12-24,VT,Vanguard Total World (US),1 semaine,150.92,2026-12-31,0.219,150.617,145.331,154.678,False
 2026-12-24,VT,Vanguard Total World (US),3 mois,150.92,2027-03-23,0.649,155.297,132.895,177.943,False
 2026-12-24,VTI,Vanguard Total Stock Market (US),1 mois,364.72,2027-01-22,0.505,365.955,338.295,394.924,False
-2026-12-24,VTI,Vanguard Total Stock Market (US),1 semaine,364.72,2026-12-31,0.228,363.988,350.656,375.031,False
+2026-12-24,VTI,Vanguard Total Stock Market (US),1 semaine,364.72,2026-12-31,0.228,363.988,350.656,375.054,False
 2026-12-24,VTI,Vanguard Total Stock Market (US),3 mois,364.72,2027-03-23,0.638,375.275,320.737,431.73,False
 2026-12-24,VTV,Vanguard Value (US),1 mois,223.33,2027-01-22,0.512,223.741,210.896,239.165,False
 2026-12-24,VTV,Vanguard Value (US),1 semaine,223.33,2026-12-31,0.242,223.011,216.011,228.709,False
@@ -9060,7 +9060,7 @@ date,id,nom,horizon,cours,date_cible,proba_hausse,prix_median,prix_bas_80,prix_h
 2026-12-24,VUSA.AS,Vanguard S&P 500,1 semaine,130.983,2026-12-31,0.4,130.792,126.251,134.668,False
 2026-12-24,VUSA.AS,Vanguard S&P 500,3 mois,130.983,2027-03-23,0.609,134.419,115.772,154.439,False
 2026-12-24,VWO,Vanguard Emerging Markets (US),1 mois,52.53,2027-01-22,0.521,52.6861,48.5342,57.4103,False
-2026-12-24,VWO,Vanguard Emerging Markets (US),1 semaine,52.53,2026-12-31,0.213,52.3919,50.374,54.4589,False
+2026-12-24,VWO,Vanguard Emerging Markets (US),1 semaine,52.53,2026-12-31,0.213,52.3919,50.374,54.4619,False
 2026-12-24,VWO,Vanguard Emerging Markets (US),3 mois,52.53,2027-03-23,0.665,53.9959,45.5559,63.4168,False
 2026-12-24,VWRL.AS,Vanguard FTSE All-World (distribution),1 mois,164.98,2027-01-22,0.471,164.771,152.85,176.628,False
 2026-12-24,VWRL.AS,Vanguard FTSE All-World (distribution),1 semaine,164.98,2026-12-31,0.412,164.678,159.075,169.368,False
