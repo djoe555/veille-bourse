@@ -8289,7 +8289,7 @@ date,id,nom,horizon,cours,date_cible,proba_hausse,prix_median,prix_bas_80,prix_h
 2026-12-24,ACWI,iShares MSCI ACWI (US),1 semaine,151.95,2026-12-31,0.264,151.79,146.229,156.049,False
 2026-12-24,ACWI,iShares MSCI ACWI (US),3 mois,151.95,2027-03-23,0.627,155.846,132.662,179.028,False
 2026-12-24,ADBE,Adobe,1 mois,209.3,2027-01-22,0.462,208.492,187.083,238.782,False
-2026-12-24,ADBE,Adobe,1 semaine,209.3,2026-12-31,0.265,208.65,197.905,221.515,False
+2026-12-24,ADBE,Adobe,1 semaine,209.3,2026-12-31,0.273,208.65,197.905,221.515,False
 2026-12-24,ADBE,Adobe,3 mois,209.3,2027-03-23,0.628,214.731,170.435,267.145,False
 2026-12-24,ADH,Douja Prom Addoha,1 mois,36.5,2027-01-22,0.337,37.5495,33.077,41.4159,False
 2026-12-24,ADH,Douja Prom Addoha,1 semaine,36.5,2026-12-31,0.22,36.4727,34.6546,38.2354,False
@@ -8742,7 +8742,7 @@ date,id,nom,horizon,cours,date_cible,proba_hausse,prix_median,prix_bas_80,prix_h
 2026-12-24,MOX,Maghreb Oxygène,1 semaine,329,2026-12-31,0.332,325.838,308.527,348.225,False
 2026-12-24,MOX,Maghreb Oxygène,3 mois,329,2027-03-23,0.545,339.199,269.593,416.739,False
 2026-12-24,MRK,Merck & Co,1 mois,138.86,2027-01-22,0.494,138.206,127.401,153.375,False
-2026-12-24,MRK,Merck & Co,1 semaine,138.86,2026-12-31,0.206,138.31,132.874,144.036,False
+2026-12-24,MRK,Merck & Co,1 semaine,138.86,2026-12-31,0.205,138.31,132.874,144.036,False
 2026-12-24,MRK,Merck & Co,3 mois,138.86,2027-03-23,0.624,142.563,117.967,169.746,False
 2026-12-24,MS,Morgan Stanley,1 mois,168.66,2027-01-22,0.513,167.948,152.501,188.647,False
 2026-12-24,MS,Morgan Stanley,1 semaine,168.66,2026-12-31,0.236,168.251,160.307,176.66,False
