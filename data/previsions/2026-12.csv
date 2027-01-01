@@ -12167,7 +12167,7 @@ date,id,nom,horizon,cours,date_cible,proba_hausse,prix_median,prix_bas_80,prix_h
 2026-12-31,AM.PA,Dassault Aviation,1 mois,373.8,2027-01-29,0.544,375.912,346.461,404.072,False
 2026-12-31,AM.PA,Dassault Aviation,1 semaine,373.8,2027-01-07,0.365,374.445,359.392,386.368,False
 2026-12-31,AM.PA,Dassault Aviation,3 mois,373.8,2027-03-30,0.477,379.593,323.652,442.458,False
-2026-12-31,AMD,AMD,1 mois,466.37,2027-01-29,0.467,453.475,365.532,571.956,False
+2026-12-31,AMD,AMD,1 mois,466.37,2027-01-29,0.46,453.475,365.532,571.956,False
 2026-12-31,AMD,AMD,1 semaine,466.37,2027-01-07,0.536,468.842,419.744,515.837,False
 2026-12-31,AMD,AMD,3 mois,466.37,2027-03-30,0.3,454.436,315.274,601.432,False
 2026-12-31,AMZN,Amazon,1 mois,270.02,2027-01-29,0.677,275.303,246.435,303.09,False
@@ -12287,7 +12287,7 @@ date,id,nom,horizon,cours,date_cible,proba_hausse,prix_median,prix_bas_80,prix_h
 2026-12-31,CRM,Salesforce,1 mois,152.53,2027-01-29,0.644,155.165,136.896,172.749,False
 2026-12-31,CRM,Salesforce,1 semaine,152.53,2027-01-07,0.522,153.574,144.588,162.052,False
 2026-12-31,CRM,Salesforce,3 mois,152.53,2027-03-30,0.588,158.846,124.729,196.332,False
-2026-12-31,CRWD,CrowdStrike,1 mois,269.57,2027-01-29,0.576,267.352,224.477,332.056,False
+2026-12-31,CRWD,CrowdStrike,1 mois,269.57,2027-01-29,0.586,267.352,224.477,332.323,False
 2026-12-31,CRWD,CrowdStrike,1 semaine,269.57,2027-01-07,0.624,271.445,247.858,294.955,False
 2026-12-31,CRWD,CrowdStrike,3 mois,269.57,2027-03-30,0.413,280.286,207.056,357.851,False
 2026-12-31,CS.PA,AXA,1 mois,49.02,2027-01-29,0.574,49.3171,45.8397,52.2438,False
@@ -12513,7 +12513,7 @@ date,id,nom,horizon,cours,date_cible,proba_hausse,prix_median,prix_bas_80,prix_h
 2026-12-31,JNJ,Johnson & Johnson,1 semaine,257.09,2027-01-07,0.478,258.876,247.556,265.796,False
 2026-12-31,JNJ,Johnson & Johnson,3 mois,257.09,2027-03-30,0.629,264.186,225.373,309.287,False
 2026-12-31,JPM,JPMorgan Chase,1 mois,305.29,2027-01-29,0.686,311.572,284.692,337.348,False
-2026-12-31,JPM,JPMorgan Chase,1 semaine,305.29,2027-01-07,0.54,307.531,293.773,316.198,False
+2026-12-31,JPM,JPMorgan Chase,1 semaine,305.29,2027-01-07,0.541,307.531,293.773,316.198,False
 2026-12-31,JPM,JPMorgan Chase,3 mois,305.29,2027-03-30,0.587,316.089,268.801,364.075,False
 2026-12-31,KER.PA,Kering,1 mois,145.42,2027-01-29,0.507,146.043,127.729,167.737,False
 2026-12-31,KER.PA,Kering,1 semaine,145.42,2027-01-07,0.411,145.759,136.546,155.235,False
@@ -12540,7 +12540,7 @@ date,id,nom,horizon,cours,date_cible,proba_hausse,prix_median,prix_bas_80,prix_h
 2026-12-31,LLY,Eli Lilly,1 semaine,1326.73,2027-01-07,0.504,1337.71,1273.72,1379.6,False
 2026-12-31,LLY,Eli Lilly,3 mois,1326.73,2027-03-30,0.561,1361.03,1140.65,1654.6,False
 2026-12-31,LMT,Lockheed Martin,1 mois,628.87,2027-01-29,0.617,640.417,573.223,705.512,False
-2026-12-31,LMT,Lockheed Martin,1 semaine,628.87,2027-01-07,0.543,634.008,601.207,656.168,False
+2026-12-31,LMT,Lockheed Martin,1 semaine,628.87,2027-01-07,0.543,634.191,601.207,656.168,False
 2026-12-31,LMT,Lockheed Martin,3 mois,628.87,2027-03-30,0.535,643.784,532.977,773.067,False
 2026-12-31,LQD,iShares Investment Grade Corporate Bond (US),1 mois,101.57,2027-01-29,0.617,103.485,98.6376,105.89,False
 2026-12-31,LQD,iShares Investment Grade Corporate Bond (US),1 semaine,101.57,2027-01-07,0.526,102.467,99.7052,102.809,False
@@ -12683,7 +12683,7 @@ date,id,nom,horizon,cours,date_cible,proba_hausse,prix_median,prix_bas_80,prix_h
 2026-12-31,PG,Procter & Gamble,1 mois,172.63,2027-01-29,0.614,175.814,161.757,185.938,False
 2026-12-31,PG,Procter & Gamble,1 semaine,172.63,2027-01-07,0.502,174.119,167.284,177.176,False
 2026-12-31,PG,Procter & Gamble,3 mois,172.63,2027-03-30,0.563,176.888,153.427,201.238,False
-2026-12-31,PLTR,Palantir,1 mois,210.54,2027-01-29,0.567,209.936,185.482,245.561,False
+2026-12-31,PLTR,Palantir,1 mois,210.54,2027-01-29,0.555,209.936,185.482,245.561,False
 2026-12-31,PLTR,Palantir,1 semaine,210.54,2027-01-07,0.582,212.09,196.845,223.616,False
 2026-12-31,PLTR,Palantir,3 mois,210.54,2027-03-30,0.415,213.65,166.365,274.637,False
 2026-12-31,PUST.PA,Amundi PEA Nasdaq-100,1 mois,103.7,2027-01-29,0.554,104.367,95.0342,114.119,False
@@ -12716,7 +12716,7 @@ date,id,nom,horizon,cours,date_cible,proba_hausse,prix_median,prix_bas_80,prix_h
 2026-12-31,RIS,Risma,1 mois,293,2027-01-29,0.542,297.815,270.028,328.314,False
 2026-12-31,RIS,Risma,1 semaine,293,2027-01-07,0.378,294.697,281.925,307.136,False
 2026-12-31,RIS,Risma,3 mois,293,2027-03-30,0.469,302.676,256.403,359.511,False
-2026-12-31,RMS.PA,Hermès,1 mois,1193.5,2027-01-29,0.502,1196.63,1080.63,1290.52,False
+2026-12-31,RMS.PA,Hermès,1 mois,1193.5,2027-01-29,0.497,1197.69,1080.63,1290.52,False
 2026-12-31,RMS.PA,Hermès,1 semaine,1193.5,2027-01-07,0.382,1196.05,1137.11,1243.77,False
 2026-12-31,RMS.PA,Hermès,3 mois,1193.5,2027-03-30,0.492,1213.78,973.808,1454.88,False
 2026-12-31,RNO.PA,Renault,1 mois,28.73,2027-01-29,0.486,28.7608,25.8614,32.1731,False
@@ -12780,7 +12780,7 @@ date,id,nom,horizon,cours,date_cible,proba_hausse,prix_median,prix_bas_80,prix_h
 2026-12-31,SMH,VanEck Semiconductor (US),1 semaine,431.04,2027-01-07,0.548,433.692,397.635,465.331,False
 2026-12-31,SMH,VanEck Semiconductor (US),3 mois,431.04,2027-03-30,0.464,448.377,316.445,566.967,False
 2026-12-31,SMI,SMI (Imiter),1 mois,3000,2027-01-29,0.536,3058.72,2603.77,3530.91,False
-2026-12-31,SMI,SMI (Imiter),1 semaine,3000,2027-01-07,0.454,3030.22,2832.27,3236.07,False
+2026-12-31,SMI,SMI (Imiter),1 semaine,3000,2027-01-07,0.459,3030.22,2832.27,3236.07,False
 2026-12-31,SMI,SMI (Imiter),3 mois,3000,2027-03-30,0.441,3084.11,2262.37,4125.73,False
 2026-12-31,SMR,NuScale Power,1 mois,2.86,2027-01-29,0.495,2.9101,2.1699,3.5134,False
 2026-12-31,SMR,NuScale Power,1 semaine,2.86,2027-01-07,0.429,2.875,2.5654,3.2001,False
