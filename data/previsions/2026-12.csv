@@ -12008,7 +12008,7 @@ date,id,nom,horizon,cours,date_cible,proba_hausse,prix_median,prix_bas_80,prix_h
 2026-12-30,USO,United States Oil Fund (US),1 mois,130.31,2027-01-28,0.545,128.413,116.665,151.534,False
 2026-12-30,USO,United States Oil Fund (US),1 semaine,130.31,2027-01-06,0.53,130.529,123.401,138.433,False
 2026-12-30,USO,United States Oil Fund (US),3 mois,130.31,2027-03-29,0.608,134.038,106.406,169.731,False
-2026-12-30,USPY.DE,SPDR S&P US Dividend Aristocrats,1 mois,61.12,2027-01-28,0.439,58.0361,52.0379,71.9984,False
+2026-12-30,USPY.DE,SPDR S&P US Dividend Aristocrats,1 mois,61.12,2027-01-28,0.439,58.0361,52.1181,71.9984,False
 2026-12-30,USPY.DE,SPDR S&P US Dividend Aristocrats,1 semaine,61.12,2027-01-06,0.539,61.2077,56.8678,65.5842,False
 2026-12-30,USPY.DE,SPDR S&P US Dividend Aristocrats,3 mois,61.12,2027-03-29,0.515,62.869,48.6542,83.7656,False
 2026-12-30,V,Visa,1 mois,443.11,2027-01-28,0.599,446.028,411.199,485.855,False
@@ -12242,7 +12242,7 @@ date,id,nom,horizon,cours,date_cible,proba_hausse,prix_median,prix_bas_80,prix_h
 2026-12-31,C40.PA,Amundi CAC 40,1 mois,147.52,2027-01-29,0.594,148.469,139.287,156.859,False
 2026-12-31,C40.PA,Amundi CAC 40,1 semaine,147.52,2027-01-07,0.389,147.79,143.056,151.031,False
 2026-12-31,C40.PA,Amundi CAC 40,3 mois,147.52,2027-03-30,0.585,148.791,138.139,167.856,False
-2026-12-31,CA.PA,Carrefour,1 mois,13.345,2027-01-29,0.447,13.3903,12.1383,14.8078,False
+2026-12-31,CA.PA,Carrefour,1 mois,13.345,2027-01-29,0.448,13.3903,12.1383,14.8078,False
 2026-12-31,CA.PA,Carrefour,1 semaine,13.345,2027-01-07,0.39,13.3672,12.7519,13.8862,False
 2026-12-31,CA.PA,Carrefour,3 mois,13.345,2027-03-30,0.542,13.4827,11.0991,16.2062,False
 2026-12-31,CAP.PA,Capgemini,1 mois,131.25,2027-01-29,0.564,132.07,120.056,145.644,False
@@ -12351,7 +12351,7 @@ date,id,nom,horizon,cours,date_cible,proba_hausse,prix_median,prix_bas_80,prix_h
 2026-12-31,ENGI.PA,Engie,1 semaine,26.4,2027-01-07,0.326,26.477,25.5738,27.0872,False
 2026-12-31,ENGI.PA,Engie,3 mois,26.4,2027-03-30,0.512,26.7851,23.2714,30.4669,False
 2026-12-31,ENPH,Enphase Energy,1 mois,21.42,2027-01-29,0.579,21.8074,17.5212,25.5765,False
-2026-12-31,ENPH,Enphase Energy,1 semaine,21.42,2027-01-07,0.468,21.5696,19.7309,23.4238,False
+2026-12-31,ENPH,Enphase Energy,1 semaine,21.42,2027-01-07,0.476,21.5696,19.7309,23.4238,False
 2026-12-31,ENPH,Enphase Energy,3 mois,21.42,2027-03-30,0.507,22.306,14.6063,30.1441,False
 2026-12-31,ESE.PA,BNP Paribas Easy S&P 500 (PEA),1 mois,34.9966,2027-01-29,0.574,35.2255,32.6407,37.3683,False
 2026-12-31,ESE.PA,BNP Paribas Easy S&P 500 (PEA),1 semaine,34.9966,2027-01-07,0.374,35.0641,33.7843,35.944,False
@@ -12519,7 +12519,7 @@ date,id,nom,horizon,cours,date_cible,proba_hausse,prix_median,prix_bas_80,prix_h
 2026-12-31,KER.PA,Kering,1 semaine,145.42,2027-01-07,0.411,145.759,136.546,155.235,False
 2026-12-31,KER.PA,Kering,3 mois,145.42,2027-03-30,0.464,147.805,112.965,192.111,False
 2026-12-31,KO,Coca-Cola,1 mois,93.24,2027-01-29,0.658,94.9836,87.745,100.559,False
-2026-12-31,KO,Coca-Cola,1 semaine,93.24,2027-01-07,0.476,94.0589,90.5197,95.6231,False
+2026-12-31,KO,Coca-Cola,1 semaine,93.24,2027-01-07,0.481,94.0589,90.5197,95.6231,False
 2026-12-31,KO,Coca-Cola,3 mois,93.24,2027-03-30,0.667,96.0003,84.1981,109.78,False
 2026-12-31,KWEB,KraneShares China Internet (US),1 mois,21.72,2027-01-29,0.645,22.1643,19.9929,24.5073,False
 2026-12-31,KWEB,KraneShares China Internet (US),1 semaine,21.72,2027-01-07,0.527,21.864,20.7539,22.8033,False
@@ -12681,7 +12681,7 @@ date,id,nom,horizon,cours,date_cible,proba_hausse,prix_median,prix_bas_80,prix_h
 2026-12-31,PFE,Pfizer,1 semaine,26.41,2027-01-07,0.511,26.6281,25.39,27.4642,False
 2026-12-31,PFE,Pfizer,3 mois,26.41,2027-03-30,0.606,27.1201,23.0362,31.9992,False
 2026-12-31,PG,Procter & Gamble,1 mois,172.63,2027-01-29,0.614,175.814,161.757,185.938,False
-2026-12-31,PG,Procter & Gamble,1 semaine,172.63,2027-01-07,0.502,174.119,167.284,177.176,False
+2026-12-31,PG,Procter & Gamble,1 semaine,172.63,2027-01-07,0.503,174.119,167.284,177.176,False
 2026-12-31,PG,Procter & Gamble,3 mois,172.63,2027-03-30,0.563,176.888,153.427,201.238,False
 2026-12-31,PLTR,Palantir,1 mois,210.54,2027-01-29,0.555,209.936,185.482,245.561,False
 2026-12-31,PLTR,Palantir,1 semaine,210.54,2027-01-07,0.582,212.09,196.845,223.616,False
@@ -12690,7 +12690,7 @@ date,id,nom,horizon,cours,date_cible,proba_hausse,prix_median,prix_bas_80,prix_h
 2026-12-31,PUST.PA,Amundi PEA Nasdaq-100,1 semaine,103.7,2027-01-07,0.379,103.894,99.18,108.211,False
 2026-12-31,PUST.PA,Amundi PEA Nasdaq-100,3 mois,103.7,2027-03-30,0.455,104.623,88.326,125.516,False
 2026-12-31,QCOM,Qualcomm,1 mois,158.28,2027-01-29,0.593,161.611,136.21,183.574,False
-2026-12-31,QCOM,Qualcomm,1 semaine,158.28,2027-01-07,0.529,159.254,146.092,169.204,False
+2026-12-31,QCOM,Qualcomm,1 semaine,158.28,2027-01-07,0.534,159.254,146.092,169.204,False
 2026-12-31,QCOM,Qualcomm,3 mois,158.28,2027-03-30,0.466,164.483,117.386,207.395,False
 2026-12-31,QQQ,Invesco QQQ Nasdaq-100 (US),1 mois,662.52,2027-01-29,0.693,676.448,603.635,741.793,False
 2026-12-31,QQQ,Invesco QQQ Nasdaq-100 (US),1 semaine,662.52,2027-01-07,0.518,667.095,631.578,692.912,False
@@ -12707,7 +12707,7 @@ date,id,nom,horizon,cours,date_cible,proba_hausse,prix_median,prix_bas_80,prix_h
 2026-12-31,REP.MC,Repsol,1 mois,29.45,2027-01-29,0.4,29.3786,26.5148,33.4685,False
 2026-12-31,REP.MC,Repsol,1 semaine,29.45,2027-01-07,0.379,29.5028,28.0605,30.9254,False
 2026-12-31,REP.MC,Repsol,3 mois,29.45,2027-03-30,0.531,30.1462,24.5102,36.6972,False
-2026-12-31,RHHBY,Roche (ADR),1 mois,58.09,2027-01-29,0.532,58.4308,53.9493,62.8785,False
+2026-12-31,RHHBY,Roche (ADR),1 mois,58.09,2027-01-29,0.532,58.4308,54.0159,62.8785,False
 2026-12-31,RHHBY,Roche (ADR),1 semaine,58.09,2027-01-07,0.321,58.2646,55.8772,60.1004,False
 2026-12-31,RHHBY,Roche (ADR),3 mois,58.09,2027-03-30,0.535,59.2128,50.554,68.4392,False
 2026-12-31,RI.PA,Pernod Ricard,1 mois,67.14,2027-01-29,0.52,67.5362,62.18,73.0529,False
