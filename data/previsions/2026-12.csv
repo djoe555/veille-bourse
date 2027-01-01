@@ -11222,7 +11222,7 @@ date,id,nom,horizon,cours,date_cible,proba_hausse,prix_median,prix_bas_80,prix_h
 2026-12-30,ALM,Aluminium du Maroc,1 mois,1850,2027-01-28,0.558,1875.68,1702.95,2053.84,False
 2026-12-30,ALM,Aluminium du Maroc,1 semaine,1850,2027-01-06,0.464,1852.43,1767.24,1928.99,False
 2026-12-30,ALM,Aluminium du Maroc,3 mois,1850,2027-03-29,0.548,1858.97,1589.31,2245.08,False
-2026-12-30,ALV.DE,Allianz,1 mois,486.4,2027-01-28,0.482,475.622,450.452,518.623,False
+2026-12-30,ALV.DE,Allianz,1 mois,486.4,2027-01-28,0.478,476.044,450.452,518.623,False
 2026-12-30,ALV.DE,Allianz,1 semaine,486.4,2027-01-06,0.469,487.33,468.709,498.786,False
 2026-12-30,ALV.DE,Allianz,3 mois,486.4,2027-03-29,0.57,500.123,430.863,565.387,False
 2026-12-30,AM.PA,Dassault Aviation,1 mois,372.8,2027-01-28,0.563,372.207,344.516,402.722,False
@@ -11663,7 +11663,7 @@ date,id,nom,horizon,cours,date_cible,proba_hausse,prix_median,prix_bas_80,prix_h
 2026-12-30,MAB,Maghrebail,1 mois,900,2027-01-28,0.416,900.986,828.931,1001.38,False
 2026-12-30,MAB,Maghrebail,1 semaine,900,2027-01-06,0.348,897.334,860.047,931.541,False
 2026-12-30,MAB,Maghrebail,3 mois,900,2027-03-29,0.411,900.334,782.498,1080.4,False
-2026-12-30,MBG.DE,Mercedes-Benz,1 mois,39.9,2027-01-28,0.486,39.0286,36.0603,44.0642,False
+2026-12-30,MBG.DE,Mercedes-Benz,1 mois,39.9,2027-01-28,0.486,39.0286,36.0603,44.0362,False
 2026-12-30,MBG.DE,Mercedes-Benz,1 semaine,39.9,2027-01-06,0.553,39.9548,37.9526,41.7792,False
 2026-12-30,MBG.DE,Mercedes-Benz,3 mois,39.9,2027-03-29,0.495,40.3064,32.7954,48.4231,False
 2026-12-30,MC.PA,LVMH,1 mois,370.75,2027-01-28,0.537,370.147,340.836,400.25,False
@@ -11840,7 +11840,7 @@ date,id,nom,horizon,cours,date_cible,proba_hausse,prix_median,prix_bas_80,prix_h
 2026-12-30,RHHBY,Roche (ADR),1 mois,58.56,2027-01-28,0.54,58.4866,54.1708,63.4414,False
 2026-12-30,RHHBY,Roche (ADR),1 semaine,58.56,2027-01-06,0.529,58.6636,56.31,60.451,False
 2026-12-30,RHHBY,Roche (ADR),3 mois,58.56,2027-03-29,0.576,59.3357,51.3144,69.5214,False
-2026-12-30,RHM.DE,Rheinmetall,1 mois,863,2027-01-28,0.38,824.396,736.5,999.208,False
+2026-12-30,RHM.DE,Rheinmetall,1 mois,863,2027-01-28,0.38,824.396,736.5,998.574,False
 2026-12-30,RHM.DE,Rheinmetall,1 semaine,863,2027-01-06,0.417,864.185,802.752,928.37,False
 2026-12-30,RHM.DE,Rheinmetall,3 mois,863,2027-03-29,0.441,876.062,645.293,1151.21,False
 2026-12-30,RI.PA,Pernod Ricard,1 mois,67.34,2027-01-28,0.543,67.4217,62.1916,73.4758,False
@@ -11987,7 +11987,7 @@ date,id,nom,horizon,cours,date_cible,proba_hausse,prix_median,prix_bas_80,prix_h
 2026-12-30,TTE.PA,TotalEnergies,1 mois,80.69,2027-01-28,0.513,80.6981,74.7528,87.6866,False
 2026-12-30,TTE.PA,TotalEnergies,1 semaine,80.69,2027-01-06,0.433,80.815,77.596,83.6296,False
 2026-12-30,TTE.PA,TotalEnergies,3 mois,80.69,2027-03-29,0.638,82.3913,69.9018,96.4057,False
-2026-12-30,UCG.MI,UniCredit,1 mois,83.4,2027-01-28,0.435,81.6372,74.574,92.3331,False
+2026-12-30,UCG.MI,UniCredit,1 mois,83.4,2027-01-28,0.435,81.6716,74.5826,92.3331,False
 2026-12-30,UCG.MI,UniCredit,1 semaine,83.4,2027-01-06,0.451,83.5502,79.1974,87.1382,False
 2026-12-30,UCG.MI,UniCredit,3 mois,83.4,2027-03-29,0.488,84.6739,68.1698,102.015,False
 2026-12-30,UEC,Uranium Energy,1 mois,5.48,2027-01-28,0.562,5.5553,4.1272,6.6491,False
@@ -12008,7 +12008,7 @@ date,id,nom,horizon,cours,date_cible,proba_hausse,prix_median,prix_bas_80,prix_h
 2026-12-30,USO,United States Oil Fund (US),1 mois,130.31,2027-01-28,0.545,128.413,116.665,151.534,False
 2026-12-30,USO,United States Oil Fund (US),1 semaine,130.31,2027-01-06,0.53,130.529,123.401,138.433,False
 2026-12-30,USO,United States Oil Fund (US),3 mois,130.31,2027-03-29,0.608,134.038,106.406,169.731,False
-2026-12-30,USPY.DE,SPDR S&P US Dividend Aristocrats,1 mois,61.12,2027-01-28,0.439,58.0361,52.0379,71.9984,False
+2026-12-30,USPY.DE,SPDR S&P US Dividend Aristocrats,1 mois,61.12,2027-01-28,0.439,58.0361,52.1181,71.9984,False
 2026-12-30,USPY.DE,SPDR S&P US Dividend Aristocrats,1 semaine,61.12,2027-01-06,0.539,61.2077,56.8678,65.5842,False
 2026-12-30,USPY.DE,SPDR S&P US Dividend Aristocrats,3 mois,61.12,2027-03-29,0.515,62.869,48.6542,83.7656,False
 2026-12-30,V,Visa,1 mois,443.11,2027-01-28,0.599,446.028,411.199,485.855,False
@@ -12189,7 +12189,7 @@ date,id,nom,horizon,cours,date_cible,proba_hausse,prix_median,prix_bas_80,prix_h
 2026-12-31,ATH,Auto Hall,1 semaine,56.98,2027-01-07,0.404,57.2557,54.729,59.6486,False
 2026-12-31,ATH,Auto Hall,3 mois,56.98,2027-03-30,0.462,58.4922,49.7976,71.5534,False
 2026-12-31,ATL,AtlantaSanad,1 mois,108,2027-01-29,0.472,109.669,99.1392,121.7,False
-2026-12-31,ATL,AtlantaSanad,1 semaine,108,2027-01-07,0.435,108.634,103.741,113.584,False
+2026-12-31,ATL,AtlantaSanad,1 semaine,108,2027-01-07,0.438,108.634,103.741,113.584,False
 2026-12-31,ATL,AtlantaSanad,3 mois,108,2027-03-30,0.479,111.468,93.5231,134.5,False
 2026-12-31,ATW,Attijariwafa bank,1 mois,665,2027-01-29,0.602,674.93,632.226,707.9,False
 2026-12-31,ATW,Attijariwafa bank,1 semaine,665,2027-01-07,0.417,668.165,647.613,680.599,False
@@ -12242,7 +12242,7 @@ date,id,nom,horizon,cours,date_cible,proba_hausse,prix_median,prix_bas_80,prix_h
 2026-12-31,C40.PA,Amundi CAC 40,1 mois,147.52,2027-01-29,0.594,148.469,139.287,156.859,False
 2026-12-31,C40.PA,Amundi CAC 40,1 semaine,147.52,2027-01-07,0.389,147.79,143.056,151.031,False
 2026-12-31,C40.PA,Amundi CAC 40,3 mois,147.52,2027-03-30,0.585,148.791,138.139,167.856,False
-2026-12-31,CA.PA,Carrefour,1 mois,13.345,2027-01-29,0.447,13.3903,12.1383,14.8078,False
+2026-12-31,CA.PA,Carrefour,1 mois,13.345,2027-01-29,0.448,13.3903,12.1383,14.8078,False
 2026-12-31,CA.PA,Carrefour,1 semaine,13.345,2027-01-07,0.39,13.3672,12.7519,13.8862,False
 2026-12-31,CA.PA,Carrefour,3 mois,13.345,2027-03-30,0.542,13.4827,11.0991,16.2062,False
 2026-12-31,CAP.PA,Capgemini,1 mois,131.25,2027-01-29,0.564,132.07,120.056,145.644,False
@@ -12257,8 +12257,8 @@ date,id,nom,horizon,cours,date_cible,proba_hausse,prix_median,prix_bas_80,prix_h
 2026-12-31,CDM,Crédit du Maroc,1 mois,940,2027-01-29,0.445,951.547,870.053,1045.03,False
 2026-12-31,CDM,Crédit du Maroc,1 semaine,940,2027-01-07,0.371,946.118,901.126,981.524,False
 2026-12-31,CDM,Crédit du Maroc,3 mois,940,2027-03-30,0.458,970.919,827.651,1142.43,False
-2026-12-31,CEG,Constellation Energy,1 mois,267.2,2027-01-29,0.603,272.719,232.217,311.34,False
-2026-12-31,CEG,Constellation Energy,1 semaine,267.2,2027-01-07,0.536,269.062,249.841,285.652,False
+2026-12-31,CEG,Constellation Energy,1 mois,267.2,2027-01-29,0.595,272.719,232.217,311.34,False
+2026-12-31,CEG,Constellation Energy,1 semaine,267.2,2027-01-07,0.546,269.062,249.841,285.652,False
 2026-12-31,CEG,Constellation Energy,3 mois,267.2,2027-03-30,0.492,277.421,204.835,347.855,False
 2026-12-31,CIBR,First Trust Cybersecurity (US),1 mois,122.77,2027-01-29,0.589,124.823,109.662,142.054,False
 2026-12-31,CIBR,First Trust Cybersecurity (US),1 semaine,122.77,2027-01-07,0.615,123.624,116.203,130.21,False
@@ -12345,7 +12345,7 @@ date,id,nom,horizon,cours,date_cible,proba_hausse,prix_median,prix_bas_80,prix_h
 2026-12-31,EFA,iShares MSCI EAFE (US),1 semaine,99.09,2027-01-07,0.494,99.795,96.0142,101.794,False
 2026-12-31,EFA,iShares MSCI EAFE (US),3 mois,99.09,2027-03-30,0.614,102.463,89.6839,115.753,False
 2026-12-31,EL.PA,EssilorLuxottica,1 mois,156.85,2027-01-29,0.51,157.486,140.404,174.657,False
-2026-12-31,EL.PA,EssilorLuxottica,1 semaine,156.85,2027-01-07,0.389,157.211,148.736,165.758,False
+2026-12-31,EL.PA,EssilorLuxottica,1 semaine,156.85,2027-01-07,0.394,157.211,148.736,165.758,False
 2026-12-31,EL.PA,EssilorLuxottica,3 mois,156.85,2027-03-30,0.494,159.488,126.889,199.107,False
 2026-12-31,ENGI.PA,Engie,1 mois,26.4,2027-01-29,0.547,26.5663,24.7049,28.2122,False
 2026-12-31,ENGI.PA,Engie,1 semaine,26.4,2027-01-07,0.326,26.477,25.5738,27.0872,False
@@ -12416,7 +12416,7 @@ date,id,nom,horizon,cours,date_cible,proba_hausse,prix_median,prix_bas_80,prix_h
 2026-12-31,GLD,SPDR Gold Shares (US),1 mois,326.88,2027-01-29,0.653,333.263,302.373,366.782,False
 2026-12-31,GLD,SPDR Gold Shares (US),1 semaine,326.88,2027-01-07,0.555,329.047,312.671,342.111,False
 2026-12-31,GLD,SPDR Gold Shares (US),3 mois,326.88,2027-03-30,0.565,336.889,277.785,404.775,False
-2026-12-31,GLE.PA,Société Générale,1 mois,70.82,2027-01-29,0.537,71.1498,64.2158,78.4619,False
+2026-12-31,GLE.PA,Société Générale,1 mois,70.82,2027-01-29,0.537,71.0823,64.2158,78.4619,False
 2026-12-31,GLE.PA,Société Générale,1 semaine,70.82,2027-01-07,0.4,71.0227,67.4942,73.8987,False
 2026-12-31,GLE.PA,Société Générale,3 mois,70.82,2027-03-30,0.41,71.6719,58.3065,85.66,False
 2026-12-31,GOOGL,Alphabet (Google),1 mois,281.25,2027-01-29,0.637,286.476,251.669,322.606,False
@@ -12476,8 +12476,8 @@ date,id,nom,horizon,cours,date_cible,proba_hausse,prix_median,prix_bas_80,prix_h
 2026-12-31,INDA,iShares MSCI India (US),1 mois,51.09,2027-01-29,0.645,52.0157,48.6254,54.449,False
 2026-12-31,INDA,iShares MSCI India (US),1 semaine,51.09,2027-01-07,0.476,51.4353,49.6874,52.2767,False
 2026-12-31,INDA,iShares MSCI India (US),3 mois,51.09,2027-03-30,0.666,52.3091,47.9472,58.7745,False
-2026-12-31,INGA.AS,ING,1 mois,27.715,2027-01-29,0.522,27.887,25.4718,30.366,False
-2026-12-31,INGA.AS,ING,1 semaine,27.715,2027-01-07,0.368,27.7717,26.5242,28.7727,False
+2026-12-31,INGA.AS,ING,1 mois,27.715,2027-01-29,0.522,27.887,25.4628,30.366,False
+2026-12-31,INGA.AS,ING,1 semaine,27.715,2027-01-07,0.369,27.7717,26.5242,28.7727,False
 2026-12-31,INGA.AS,ING,3 mois,27.715,2027-03-30,0.462,28.051,23.0709,33.3385,False
 2026-12-31,INTC,Intel,1 mois,55.52,2027-01-29,0.505,56.7027,43.4421,66.4357,False
 2026-12-31,INTC,Intel,1 semaine,55.52,2027-01-07,0.512,55.8226,50.1232,61.5015,False
@@ -12485,8 +12485,8 @@ date,id,nom,horizon,cours,date_cible,proba_hausse,prix_median,prix_bas_80,prix_h
 2026-12-31,INV,Involys,1 mois,100,2027-01-29,0.496,101.977,87.9066,121.727,False
 2026-12-31,INV,Involys,1 semaine,100,2027-01-07,0.392,100.472,92.852,108.218,False
 2026-12-31,INV,Involys,3 mois,100,2027-03-30,0.451,101.983,79.7748,139.553,False
-2026-12-31,ISRG,Intuitive Surgical,1 mois,430.44,2027-01-29,0.596,438.491,390.873,491.374,False
-2026-12-31,ISRG,Intuitive Surgical,1 semaine,430.44,2027-01-07,0.489,432.9,409.96,452.629,False
+2026-12-31,ISRG,Intuitive Surgical,1 mois,430.44,2027-01-29,0.596,438.491,391.6,491.374,False
+2026-12-31,ISRG,Intuitive Surgical,1 semaine,430.44,2027-01-07,0.5,432.9,409.96,452.629,False
 2026-12-31,ISRG,Intuitive Surgical,3 mois,430.44,2027-03-30,0.547,444.812,360.079,539.129,False
 2026-12-31,ITA,iShares US Aerospace & Defense (US),1 mois,73.43,2027-01-29,0.682,74.9737,68.2973,81.164,False
 2026-12-31,ITA,iShares US Aerospace & Defense (US),1 semaine,73.43,2027-01-07,0.563,73.9539,70.5382,76.5471,False
@@ -12611,8 +12611,8 @@ date,id,nom,horizon,cours,date_cible,proba_hausse,prix_median,prix_bas_80,prix_h
 2026-12-31,MUT,Mutandis,1 mois,240,2027-01-29,0.402,242.713,220.219,267.599,False
 2026-12-31,MUT,Mutandis,1 semaine,240,2027-01-07,0.362,241.392,231.038,250.867,False
 2026-12-31,MUT,Mutandis,3 mois,240,2027-03-30,0.498,247.947,210.249,292.491,False
-2026-12-31,NEE,NextEra Energy,1 mois,82.25,2027-01-29,0.628,83.8159,76.7401,90.4675,False
-2026-12-31,NEE,NextEra Energy,1 semaine,82.25,2027-01-07,0.538,82.9079,79.3309,85.087,False
+2026-12-31,NEE,NextEra Energy,1 mois,82.25,2027-01-29,0.646,83.8159,76.7401,90.4675,False
+2026-12-31,NEE,NextEra Energy,1 semaine,82.25,2027-01-07,0.53,82.9079,79.3309,85.087,False
 2026-12-31,NEE,NextEra Energy,3 mois,82.25,2027-03-30,0.587,84.3723,72.4671,97.6946,False
 2026-12-31,NFLX,Netflix,1 mois,62.34,2027-01-29,0.654,63.4961,56.4269,69.7689,False
 2026-12-31,NFLX,Netflix,1 semaine,62.34,2027-01-07,0.519,62.7292,59.3062,65.7478,False
@@ -12716,7 +12716,7 @@ date,id,nom,horizon,cours,date_cible,proba_hausse,prix_median,prix_bas_80,prix_h
 2026-12-31,RIS,Risma,1 mois,293,2027-01-29,0.542,297.815,270.028,328.314,False
 2026-12-31,RIS,Risma,1 semaine,293,2027-01-07,0.378,294.697,281.925,307.136,False
 2026-12-31,RIS,Risma,3 mois,293,2027-03-30,0.469,302.676,256.403,359.511,False
-2026-12-31,RMS.PA,Hermès,1 mois,1193.5,2027-01-29,0.502,1195.41,1079.33,1290.52,False
+2026-12-31,RMS.PA,Hermès,1 mois,1193.5,2027-01-29,0.502,1196.63,1080.63,1290.52,False
 2026-12-31,RMS.PA,Hermès,1 semaine,1193.5,2027-01-07,0.382,1196.05,1137.11,1243.77,False
 2026-12-31,RMS.PA,Hermès,3 mois,1193.5,2027-03-30,0.492,1213.78,973.808,1454.88,False
 2026-12-31,RNO.PA,Renault,1 mois,28.73,2027-01-29,0.486,28.7608,25.8614,32.1731,False
@@ -12806,7 +12806,7 @@ date,id,nom,horizon,cours,date_cible,proba_hausse,prix_median,prix_bas_80,prix_h
 2026-12-31,STLAP.PA,Stellantis,1 mois,2.886,2027-01-29,0.463,2.8981,2.401,3.4823,False
 2026-12-31,STLAP.PA,Stellantis,1 semaine,2.886,2027-01-07,0.385,2.8861,2.6504,3.1308,False
 2026-12-31,STLAP.PA,Stellantis,3 mois,2.886,2027-03-30,0.392,2.9359,2.0083,4.1763,False
-2026-12-31,STMPA.PA,STMicroelectronics,1 mois,41.815,2027-01-29,0.352,40.3986,35.2325,47.5124,False
+2026-12-31,STMPA.PA,STMicroelectronics,1 mois,41.815,2027-01-29,0.346,40.3986,35.2325,47.5124,False
 2026-12-31,STMPA.PA,STMicroelectronics,1 semaine,41.815,2027-01-07,0.404,41.8612,38.6408,44.9237,False
 2026-12-31,STMPA.PA,STMicroelectronics,3 mois,41.815,2027-03-30,0.307,41.5657,30.2547,54.4228,False
 2026-12-31,STR,Stroc Industrie,1 mois,119.05,2027-01-29,0.511,120.576,106.264,137.734,False
