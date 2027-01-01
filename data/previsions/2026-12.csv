@@ -12008,7 +12008,7 @@ date,id,nom,horizon,cours,date_cible,proba_hausse,prix_median,prix_bas_80,prix_h
 2026-12-30,USO,United States Oil Fund (US),1 mois,130.31,2027-01-28,0.545,128.413,116.665,151.534,False
 2026-12-30,USO,United States Oil Fund (US),1 semaine,130.31,2027-01-06,0.53,130.529,123.401,138.433,False
 2026-12-30,USO,United States Oil Fund (US),3 mois,130.31,2027-03-29,0.608,134.038,106.406,169.731,False
-2026-12-30,USPY.DE,SPDR S&P US Dividend Aristocrats,1 mois,61.12,2027-01-28,0.439,58.0361,52.1181,71.9984,False
+2026-12-30,USPY.DE,SPDR S&P US Dividend Aristocrats,1 mois,61.12,2027-01-28,0.439,58.0361,52.0379,71.9984,False
 2026-12-30,USPY.DE,SPDR S&P US Dividend Aristocrats,1 semaine,61.12,2027-01-06,0.539,61.2077,56.8678,65.5842,False
 2026-12-30,USPY.DE,SPDR S&P US Dividend Aristocrats,3 mois,61.12,2027-03-29,0.515,62.869,48.6542,83.7656,False
 2026-12-30,V,Visa,1 mois,443.11,2027-01-28,0.599,446.028,411.199,485.855,False
@@ -12242,7 +12242,7 @@ date,id,nom,horizon,cours,date_cible,proba_hausse,prix_median,prix_bas_80,prix_h
 2026-12-31,C40.PA,Amundi CAC 40,1 mois,147.52,2027-01-29,0.594,148.469,139.287,156.859,False
 2026-12-31,C40.PA,Amundi CAC 40,1 semaine,147.52,2027-01-07,0.389,147.79,143.056,151.031,False
 2026-12-31,C40.PA,Amundi CAC 40,3 mois,147.52,2027-03-30,0.585,148.791,138.139,167.856,False
-2026-12-31,CA.PA,Carrefour,1 mois,13.345,2027-01-29,0.448,13.3903,12.1383,14.8078,False
+2026-12-31,CA.PA,Carrefour,1 mois,13.345,2027-01-29,0.447,13.3903,12.1383,14.8078,False
 2026-12-31,CA.PA,Carrefour,1 semaine,13.345,2027-01-07,0.39,13.3672,12.7519,13.8862,False
 2026-12-31,CA.PA,Carrefour,3 mois,13.345,2027-03-30,0.542,13.4827,11.0991,16.2062,False
 2026-12-31,CAP.PA,Capgemini,1 mois,131.25,2027-01-29,0.564,132.07,120.056,145.644,False
